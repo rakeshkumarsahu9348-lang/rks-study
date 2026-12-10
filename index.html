@@ -36,7 +36,7 @@
   <div id="toast-container" class="fixed top-4 right-4 z-[70] flex flex-col gap-2 max-w-sm w-full px-4 sm:px-0 pointer-events-none"></div>
 
   <!-- Global Loading Overlay -->
-  <div id="loading-overlay" class="fixed inset-0 bg-slate-900/50 backdrop-blur-sm z-[65] flex items-center justify-center">
+  <div id="loading-overlay" class="hidden fixed inset-0 bg-slate-900/50 backdrop-blur-sm z-[65] flex items-center justify-center">
     <div class="bg-white rounded-2xl p-6 shadow-xl flex flex-col items-center gap-3">
       <div class="w-10 h-10 border-4 border-indigo-600 border-t-transparent rounded-full animate-spin"></div>
       <p id="loading-text" class="text-sm font-semibold text-slate-700">Connecting to RKS study...</p>
@@ -87,7 +87,7 @@
     <main id="app-root" class="flex-1 w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 sm:py-8 transition-all duration-300">
 
       <!-- ==================== VIEW 1: AUTHENTICATION ==================== -->
-      <section id="view-auth" class="hidden max-w-md mx-auto mt-2 sm:mt-8 fade-in">
+      <section id="view-auth" class="max-w-md mx-auto mt-2 sm:mt-8 fade-in">
         <div class="text-center mb-6">
           <div class="w-16 h-16 mx-auto rounded-2xl bg-gradient-to-br from-indigo-600 to-violet-700 text-white flex items-center justify-center font-extrabold text-2xl shadow-lg mb-3">
             RKS
@@ -688,7 +688,7 @@
   <script type="module">
     import { initializeApp } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-app.js";
     import { getAuth, signInAnonymously, signInWithCustomToken } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-auth.js";
-    import { getFirestore, doc, getDoc, setDoc, updateDoc, collection, onSnapshot } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-firestore.js";
+    import { initializeFirestore, doc, getDoc, setDoc, updateDoc, collection, onSnapshot } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-firestore.js";
 
     // =========================================================================
     // 1. NETLIFY / GITHUB PUBLIC HOSTING CONFIG, STATE & UTILITIES
@@ -1251,10 +1251,9 @@
     }
 
     // =========================================================================
-    // 3B. FIREBASE INITIALIZATION & REAL-TIME SYNC
+    // 3B. FIREBASE INITIALIZATION & REAL-TIME SYNC (LONG-POLLING ENABLED)
     // =========================================================================
     async function initFirebase() {
-      setLoading(true, "Connecting to RKS study...");
       try {
         let firebaseConfig = null;
         if (typeof __firebase_config !== "undefined" && __firebase_config) {
@@ -1263,40 +1262,52 @@
           firebaseConfig = HOSTING_CONFIG.firebaseConfig;
         }
         if (!firebaseConfig) {
-          throw new Error("Please paste your Firebase config inside HOSTING_CONFIG before deploying live.");
+          throw new Error("Missing Firebase config.");
         }
 
         app = initializeApp(firebaseConfig);
         auth = getAuth(app);
-        db = getFirestore(app);
+        // Force HTTP Long-Polling so Chromebooks & Indian mobile networks connect immediately without WebChannel hang
+        db = initializeFirestore(app, { experimentalForceLongPolling: true });
 
-        try {
-          if (typeof __initial_auth_token !== "undefined" && __initial_auth_token) {
-            await signInWithCustomToken(auth, __initial_auth_token);
-          } else {
-            await signInAnonymously(auth);
+        // Mark database ready immediately so Login/Signup buttons never hang
+        firebaseReady = true;
+        firebaseInitError = "";
+        setLoading(false);
+
+        // Background auth & admin seed (non-blocking)
+        (async () => {
+          try {
+            if (typeof __initial_auth_token !== "undefined" && __initial_auth_token) {
+              await signInWithCustomToken(auth, __initial_auth_token);
+            } else {
+              await signInAnonymously(auth);
+            }
+          } catch (authErr) {
+            console.warn("Background auth skipped:", authErr?.code || authErr);
           }
-        } catch (authErr) {
-          console.warn("Auth check bypassed, continuing with Firestore:", authErr?.code || authErr);
-        }
 
-        // Ensure Admin Account exists in Firestore without exposing password in UI
-        const adminRef = pubDoc("rks_users", ADMIN_EMAIL);
-        const adminSnap = await getDoc(adminRef);
-        if (!adminSnap.exists()) {
-          const adminHash = await sha256(_ADM_SECRET);
-          await setDoc(adminRef, {
-            name: "Rakesh Kumar Sahu (Admin)",
-            email: ADMIN_EMAIL,
-            passwordHash: adminHash,
-            isAdmin: true,
-            attemptedQuestionIds: [],
-            history: [],
-            unlockedPaper1: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10],
-            unlockedPaper2: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10],
-            createdAt: new Date().toISOString()
-          });
-        }
+          try {
+            const adminRef = pubDoc("rks_users", ADMIN_EMAIL);
+            const adminSnap = await getDoc(adminRef);
+            if (!adminSnap.exists()) {
+              const adminHash = await sha256(_ADM_SECRET);
+              await setDoc(adminRef, {
+                name: "Rakesh Kumar Sahu (Admin)",
+                email: ADMIN_EMAIL,
+                passwordHash: adminHash,
+                isAdmin: true,
+                attemptedQuestionIds: [],
+                history: [],
+                unlockedPaper1: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10],
+                unlockedPaper2: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10],
+                createdAt: new Date().toISOString()
+              });
+            }
+          } catch (seedErr) {
+            console.warn("Admin seed deferred:", seedErr?.code || seedErr);
+          }
+        })();
 
         // Real-time PhonePe & WhatsApp Settings Listener
         onSnapshot(pubDoc("rks_settings", "config"), (snap) => {
@@ -1309,7 +1320,7 @@
           if (numInput) numInput.value = phonePeConfig.number || "";
           if (upiInput) upiInput.value = phonePeConfig.upi || "";
           if (waInput) waInput.value = phonePeConfig.whatsapp || HOSTING_CONFIG.whatsappNumber || "";
-        }, (err) => console.error("Settings sync error:", err));
+        }, (err) => console.warn("Settings listener:", err?.code || err));
 
         // Real-time Payments Listener
         onSnapshot(pubCol("rks_payments"), (snap) => {
@@ -1320,7 +1331,7 @@
             renderDashboardPayments();
             if (currentUser.isAdmin) renderAdminPayments();
           }
-        }, (err) => console.error("Payments sync error:", err));
+        }, (err) => console.warn("Payments listener:", err?.code || err));
 
         // Real-time Users Listener (keeps unlocks synced across devices immediately)
         onSnapshot(pubCol("rks_users"), (snap) => {
@@ -1337,18 +1348,12 @@
             }
             if (currentUser.isAdmin) renderAdminStudents();
           }
-        }, (err) => console.error("Users sync error:", err));
-
-        firebaseReady = true;
-        firebaseInitError = "";
-        setLoading(false);
-        showView("auth");
+        }, (err) => console.warn("Users listener:", err?.code || err));
       } catch (err) {
         console.error("Firebase initialization failed:", err);
         firebaseInitError = err?.code || err?.message || "Connection error";
         setLoading(false);
-        showView("auth");
-        window.showToast(`Database error (${firebaseInitError}). Please check internet or Firebase rules.`, "error");
+        window.showToast(`Database error (${firebaseInitError}). Please check internet connection.`, "error");
       }
     }
 
@@ -1455,9 +1460,7 @@
       e.preventDefault();
       showAuthInlineError("reg-inline-error", "");
       if (!firebaseReady || !db) {
-        const msg = firebaseInitError
-          ? `Database error (${firebaseInitError}). Please refresh the page.`
-          : "Connecting to cloud database, please try again in a second.";
+        const msg = `Database error (${firebaseInitError || "offline"}). Please refresh the page.`;
         showAuthInlineError("reg-inline-error", msg);
         window.showToast(msg, "warning");
         return;
@@ -1516,8 +1519,9 @@
       } catch (err) {
         console.error("Register error:", err);
         setLoading(false);
-        showAuthInlineError("reg-inline-error", "Registration failed. Please check your internet connection and try again.");
-        window.showToast("Registration failed. Please try again.", "error");
+        const code = err?.code || "network-error";
+        showAuthInlineError("reg-inline-error", `Registration failed (${code}). Please check internet and try again.`);
+        window.showToast(`Registration failed (${code}).`, "error");
       }
     };
 
@@ -1525,9 +1529,7 @@
       e.preventDefault();
       showAuthInlineError("login-inline-error", "");
       if (!firebaseReady || !db) {
-        const msg = firebaseInitError
-          ? `Database error (${firebaseInitError}). Please refresh the page.`
-          : "Connecting to cloud database, please try again in a second.";
+        const msg = `Database error (${firebaseInitError || "offline"}). Please refresh the page.`;
         showAuthInlineError("login-inline-error", msg);
         window.showToast(msg, "warning");
         return;
@@ -1552,16 +1554,7 @@
       try {
         const enteredHash = await sha256(pwd);
         const userRef = pubDoc("rks_users", email);
-        const snap = await getDoc(userRef);
 
-        if (!snap.exists()) {
-          setLoading(false);
-          showAuthInlineError("login-inline-error", "No account found with this Email ID. Please click 'Create Account'.");
-          window.showToast("No account found with this Email ID.", "error");
-          return;
-        }
-
-        const userData = snap.data();
         if (email === ADMIN_EMAIL) {
           const expectedAdminHash = await sha256(_ADM_SECRET);
           if (enteredHash !== expectedAdminHash) {
@@ -1570,8 +1563,44 @@
             window.showToast("Incorrect password.", "error");
             return;
           }
-          userData.isAdmin = true;
-        } else if (userData.passwordHash !== enteredHash) {
+          let userData = {
+            name: "Rakesh Kumar Sahu (Admin)",
+            email: ADMIN_EMAIL,
+            passwordHash: expectedAdminHash,
+            isAdmin: true,
+            attemptedQuestionIds: [],
+            history: [],
+            unlockedPaper1: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10],
+            unlockedPaper2: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10],
+            createdAt: new Date().toISOString()
+          };
+          try {
+            const snap = await getDoc(userRef);
+            if (snap.exists()) {
+              userData = { ...userData, ...snap.data(), isAdmin: true };
+            } else {
+              await setDoc(userRef, userData);
+            }
+          } catch (dbErr) {
+            console.warn("Admin profile sync background:", dbErr);
+          }
+          currentUser = userData;
+          setLoading(false);
+          window.showToast(`Welcome back, ${currentUser.name}!`, "success");
+          onLoginSuccess();
+          return;
+        }
+
+        const snap = await getDoc(userRef);
+        if (!snap.exists()) {
+          setLoading(false);
+          showAuthInlineError("login-inline-error", "No account found with this Email ID. Please click 'Create Account'.");
+          window.showToast("No account found with this Email ID.", "error");
+          return;
+        }
+
+        const userData = snap.data();
+        if (userData.passwordHash !== enteredHash) {
           setLoading(false);
           showAuthInlineError("login-inline-error", "Incorrect password. Please try again.");
           window.showToast("Incorrect password.", "error");
@@ -1588,8 +1617,9 @@
       } catch (err) {
         console.error("Login error:", err);
         setLoading(false);
-        showAuthInlineError("login-inline-error", "Login failed. Please check your connection and try again.");
-        window.showToast("Login failed. Please try again.", "error");
+        const code = err?.code || "network-error";
+        showAuthInlineError("login-inline-error", `Login failed (${code}). Please check your internet and try again.`);
+        window.showToast(`Login failed (${code}).`, "error");
       }
     };
 
@@ -2431,7 +2461,7 @@
     };
 
     // Boot Application
-    window.addEventListener("load", initFirebase);
+    initFirebase();
   </script>
 </body>
 </html>
