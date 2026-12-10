@@ -716,6 +716,7 @@
     let auth = null;
     let db = null;
     let firebaseReady = false;
+    let firebaseInitError = "";
 
     let currentUser = null;
     let activePaper = "paper1";
@@ -1269,10 +1270,14 @@
         auth = getAuth(app);
         db = getFirestore(app);
 
-        if (typeof __initial_auth_token !== "undefined" && __initial_auth_token) {
-          await signInWithCustomToken(auth, __initial_auth_token);
-        } else {
-          await signInAnonymously(auth);
+        try {
+          if (typeof __initial_auth_token !== "undefined" && __initial_auth_token) {
+            await signInWithCustomToken(auth, __initial_auth_token);
+          } else {
+            await signInAnonymously(auth);
+          }
+        } catch (authErr) {
+          console.warn("Auth check bypassed, continuing with Firestore:", authErr?.code || authErr);
         }
 
         // Ensure Admin Account exists in Firestore without exposing password in UI
@@ -1335,13 +1340,15 @@
         }, (err) => console.error("Users sync error:", err));
 
         firebaseReady = true;
+        firebaseInitError = "";
         setLoading(false);
         showView("auth");
       } catch (err) {
         console.error("Firebase initialization failed:", err);
+        firebaseInitError = err?.code || err?.message || "Connection error";
         setLoading(false);
         showView("auth");
-        window.showToast("Could not connect to cloud database. Please check Firebase setup.", "error");
+        window.showToast(`Database error (${firebaseInitError}). Please check internet or Firebase rules.`, "error");
       }
     }
 
@@ -1447,8 +1454,10 @@
     window.handleRegister = async function (e) {
       e.preventDefault();
       showAuthInlineError("reg-inline-error", "");
-      if (!firebaseReady || !auth.currentUser) {
-        const msg = "Connecting to cloud database, please try again in a second.";
+      if (!firebaseReady || !db) {
+        const msg = firebaseInitError
+          ? `Database error (${firebaseInitError}). Please refresh the page.`
+          : "Connecting to cloud database, please try again in a second.";
         showAuthInlineError("reg-inline-error", msg);
         window.showToast(msg, "warning");
         return;
@@ -1515,8 +1524,10 @@
     window.handleLogin = async function (e) {
       e.preventDefault();
       showAuthInlineError("login-inline-error", "");
-      if (!firebaseReady || !auth.currentUser) {
-        const msg = "Connecting to cloud database, please try again in a second.";
+      if (!firebaseReady || !db) {
+        const msg = firebaseInitError
+          ? `Database error (${firebaseInitError}). Please refresh the page.`
+          : "Connecting to cloud database, please try again in a second.";
         showAuthInlineError("login-inline-error", msg);
         window.showToast(msg, "warning");
         return;
