@@ -1,0 +1,2426 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RKS study (UGC/NET/JRF)</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+Oriya:wght@400;600;700&display=swap" rel="stylesheet" />
+  <style>
+    body {
+      font-family: 'Inter', 'Noto Sans Oriya', sans-serif;
+      background-color: #f8fafc;
+      color: #0f172a;
+    }
+    .odia-text {
+      font-family: 'Noto Sans Oriya', 'Inter', sans-serif;
+    }
+    .fade-in {
+      animation: fadeIn 0.22s ease-out forwards;
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(6px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    ::-webkit-scrollbar { width: 6px; height: 6px; }
+    ::-webkit-scrollbar-track { background: #f1f5f9; }
+    ::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 9999px; }
+    ::-webkit-scrollbar-thumb:hover { background: #94a3b8; }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col bg-slate-50 text-slate-900 overflow-x-hidden">
+
+  <!-- Toast Notification Container -->
+  <div id="toast-container" class="fixed top-4 right-4 z-[70] flex flex-col gap-2 max-w-sm w-full px-4 sm:px-0 pointer-events-none"></div>
+
+  <!-- Global Loading Overlay -->
+  <div id="loading-overlay" class="fixed inset-0 bg-slate-900/50 backdrop-blur-sm z-[65] flex items-center justify-center">
+    <div class="bg-white rounded-2xl p-6 shadow-xl flex flex-col items-center gap-3">
+      <div class="w-10 h-10 border-4 border-indigo-600 border-t-transparent rounded-full animate-spin"></div>
+      <p id="loading-text" class="text-sm font-semibold text-slate-700">Connecting to RKS study...</p>
+    </div>
+  </div>
+
+  <!-- Top Navigation Bar (Visible after login) -->
+  <header id="main-header" class="hidden sticky top-0 z-30 bg-white/95 backdrop-blur border-b border-slate-200 shadow-sm">
+    <div class="max-w-7xl mx-auto px-3 sm:px-6 h-16 flex items-center justify-between gap-2">
+      <div class="flex items-center gap-2.5 cursor-pointer" onclick="window.appNav('dashboard')">
+        <div class="w-9 h-9 sm:w-10 sm:h-10 rounded-xl bg-gradient-to-br from-indigo-600 to-violet-700 text-white flex items-center justify-center font-extrabold text-base sm:text-lg shadow-md">
+          RKS
+        </div>
+        <div>
+          <h1 class="text-sm sm:text-lg font-extrabold text-slate-900 leading-tight">RKS study</h1>
+          <p class="text-[10px] sm:text-[11px] font-semibold text-indigo-600 tracking-wide uppercase">UGC / NET / JRF</p>
+        </div>
+      </div>
+
+      <div class="flex items-center gap-1.5 sm:gap-2.5">
+        <div class="hidden lg:flex flex-col items-end mr-1">
+          <span id="nav-user-name" class="text-sm font-bold text-slate-800 leading-tight"></span>
+          <span id="nav-user-email" class="text-xs text-slate-500"></span>
+        </div>
+
+        <button onclick="window.toggleAIStation()" class="px-2.5 sm:px-3 py-2 rounded-xl text-xs sm:text-sm font-bold bg-gradient-to-r from-indigo-600 to-violet-600 hover:from-indigo-700 hover:to-violet-700 text-white shadow-sm transition flex items-center gap-1.5">
+          <span>✨ AI Station</span>
+        </button>
+
+        <button onclick="window.appNav('history')" class="px-2.5 sm:px-3 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-slate-100 hover:bg-slate-200 text-slate-700 transition">
+          History
+        </button>
+
+        <button id="nav-admin-btn" onclick="window.appNav('admin')" class="hidden px-2.5 sm:px-3 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-amber-100 hover:bg-amber-200 text-amber-900 border border-amber-300 transition">
+          Admin
+        </button>
+
+        <button onclick="window.handleLogout()" class="px-2.5 sm:px-3 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-rose-50 hover:bg-rose-100 text-rose-700 border border-rose-200 transition">
+          Logout
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- App Shell (Main Content + Right Docked AI Station) -->
+  <div class="flex-1 flex w-full relative">
+    <!-- Main Content Area -->
+    <main id="app-root" class="flex-1 w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 sm:py-8 transition-all duration-300">
+
+      <!-- ==================== VIEW 1: AUTHENTICATION ==================== -->
+      <section id="view-auth" class="hidden max-w-md mx-auto mt-2 sm:mt-8 fade-in">
+        <div class="text-center mb-6">
+          <div class="w-16 h-16 mx-auto rounded-2xl bg-gradient-to-br from-indigo-600 to-violet-700 text-white flex items-center justify-center font-extrabold text-2xl shadow-lg mb-3">
+            RKS
+          </div>
+          <h1 class="text-2xl sm:text-3xl font-extrabold text-slate-900">RKS study (UGC/NET/JRF)</h1>
+          <p class="text-xs sm:text-sm text-slate-500 mt-1">Paper 1 &amp; Paper 2 Odia &bull; 300 Sets/Paper &bull; AI Study Station</p>
+        </div>
+
+        <div class="bg-white rounded-3xl shadow-xl border border-slate-200 overflow-hidden">
+          <!-- Auth Tabs -->
+          <div class="grid grid-cols-2 bg-slate-100 p-1.5 m-4 rounded-2xl">
+            <button id="tab-login-btn" type="button" onclick="window.switchAuthTab('login')" class="py-2.5 text-sm font-bold rounded-xl bg-white text-indigo-700 shadow-sm transition">
+              Login
+            </button>
+            <button id="tab-register-btn" type="button" onclick="window.switchAuthTab('register')" class="py-2.5 text-sm font-bold rounded-xl text-slate-600 hover:text-slate-900 transition">
+              Create Account
+            </button>
+          </div>
+
+          <!-- Login Form -->
+          <form id="login-form" novalidate onsubmit="window.handleLogin(event)" class="px-6 pb-6 space-y-4">
+            <div id="login-inline-error" class="hidden p-3 rounded-xl bg-rose-50 border border-rose-200 text-rose-700 text-xs font-bold"></div>
+            <div>
+              <label class="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-1.5">Gmail / Email ID</label>
+              <input type="email" id="login-email" required autocomplete="email" autocapitalize="none" autocorrect="off" spellcheck="false" inputmode="email" placeholder="yourname@gmail.com"
+                class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:border-indigo-500 focus:ring-2 focus:ring-indigo-200 outline-none text-sm transition" />
+            </div>
+            <div>
+              <label class="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-1.5">Password</label>
+              <div class="relative">
+                <input type="password" id="login-password" required autocomplete="current-password" placeholder="Enter your password"
+                  class="w-full px-4 py-3 pr-16 rounded-xl border border-slate-300 focus:border-indigo-500 focus:ring-2 focus:ring-indigo-200 outline-none text-sm transition" />
+                <button type="button" id="toggle-login-pwd" onclick="window.togglePasswordVisibility('login-password', 'toggle-login-pwd')"
+                  class="absolute right-2.5 top-1/2 -translate-y-1/2 px-2.5 py-1 rounded-lg bg-slate-100 hover:bg-slate-200 text-[11px] font-bold text-slate-600 transition">
+                  Show
+                </button>
+              </div>
+            </div>
+            <button type="submit" class="w-full py-3.5 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white font-bold text-sm shadow-md hover:shadow-lg transition">
+              Sign In to RKS study
+            </button>
+            <p class="text-xs text-center text-slate-500">
+              Same Email/Gmail ID works smoothly on mobile, laptop, tablet, or any device with full cloud history sync.
+            </p>
+          </form>
+
+          <!-- Register Form -->
+          <form id="register-form" novalidate onsubmit="window.handleRegister(event)" class="hidden px-6 pb-6 space-y-4">
+            <div id="reg-inline-error" class="hidden p-3 rounded-xl bg-rose-50 border border-rose-200 text-rose-700 text-xs font-bold"></div>
+            <div>
+              <label class="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-1.5">Full Name</label>
+              <input type="text" id="reg-name" required autocomplete="name" placeholder="Enter your full name"
+                class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:border-indigo-500 focus:ring-2 focus:ring-indigo-200 outline-none text-sm transition" />
+            </div>
+            <div>
+              <label class="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-1.5">Gmail / Email ID</label>
+              <input type="email" id="reg-email" required autocomplete="email" autocapitalize="none" autocorrect="off" spellcheck="false" inputmode="email" oninput="window.checkRegFormLive()" placeholder="student@gmail.com or any valid email"
+                class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:border-indigo-500 focus:ring-2 focus:ring-indigo-200 outline-none text-sm transition" />
+              <p id="reg-email-hint" class="text-[11px] text-slate-500 mt-1">One Email/Gmail ID creates one unique cross-device account.</p>
+            </div>
+            <div>
+              <label class="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-1.5">Create Strong Password</label>
+              <div class="relative">
+                <input type="password" id="reg-password" required autocomplete="new-password" oninput="window.checkRegFormLive()" placeholder="e.g. Study@2026"
+                  class="w-full px-4 py-3 pr-16 rounded-xl border border-slate-300 focus:border-indigo-500 focus:ring-2 focus:ring-indigo-200 outline-none text-sm transition" />
+                <button type="button" id="toggle-reg-pwd" onclick="window.togglePasswordVisibility('reg-password', 'toggle-reg-pwd')"
+                  class="absolute right-2.5 top-1/2 -translate-y-1/2 px-2.5 py-1 rounded-lg bg-slate-100 hover:bg-slate-200 text-[11px] font-bold text-slate-600 transition">
+                  Show
+                </button>
+              </div>
+
+              <!-- Real-time Green/Red Password Requirement Checklist -->
+              <div class="mt-2.5 p-3 rounded-xl bg-slate-50 border border-slate-200 space-y-1.5 text-xs">
+                <p class="font-bold text-slate-700 mb-1">Password Requirements:</p>
+                <div id="req-len" class="flex items-center gap-2 text-rose-600">
+                  <span class="w-4 h-4 rounded-full bg-rose-100 text-rose-600 flex items-center justify-center text-[10px] font-bold">✕</span>
+                  <span>Minimum 6 characters</span>
+                </div>
+                <div id="req-alpha" class="flex items-center gap-2 text-rose-600">
+                  <span class="w-4 h-4 rounded-full bg-rose-100 text-rose-600 flex items-center justify-center text-[10px] font-bold">✕</span>
+                  <span>At least 1 alphabet (A–Z or a–z)</span>
+                </div>
+                <div id="req-num" class="flex items-center gap-2 text-rose-600">
+                  <span class="w-4 h-4 rounded-full bg-rose-100 text-rose-600 flex items-center justify-center text-[10px] font-bold">✕</span>
+                  <span>At least 1 number (0–9)</span>
+                </div>
+                <div id="req-sym" class="flex items-center gap-2 text-rose-600">
+                  <span class="w-4 h-4 rounded-full bg-rose-100 text-rose-600 flex items-center justify-center text-[10px] font-bold">✕</span>
+                  <span>At least 1 symbol (@, #, $, %, _, ., !, *, etc.)</span>
+                </div>
+              </div>
+            </div>
+            <button type="submit" class="w-full py-3.5 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white font-bold text-sm shadow-md hover:shadow-lg transition">
+              Create Unique Account
+            </button>
+          </form>
+        </div>
+      </section>
+
+      <!-- ==================== VIEW 2: MAIN DASHBOARD ==================== -->
+      <section id="view-dashboard" class="hidden fade-in space-y-6">
+        <!-- Welcome Banner -->
+        <div class="bg-gradient-to-r from-indigo-700 via-indigo-600 to-violet-700 rounded-3xl p-6 sm:p-8 text-white shadow-lg">
+          <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-5">
+            <div>
+              <span class="inline-block px-3 py-1 rounded-full bg-white/15 text-xs font-bold uppercase tracking-wider mb-2">
+                UGC / NET / JRF Complete Portal
+              </span>
+              <h2 class="text-2xl sm:text-3xl font-extrabold">Welcome, <span id="dash-user-name">Student</span>!</h2>
+              <p class="text-indigo-100 text-sm mt-1">Select Paper 1 or Paper 2 (Odia). Every question is unique, shuffled, and synced to your Gmail.</p>
+            </div>
+            <div class="grid grid-cols-3 gap-2.5 sm:gap-3">
+              <div class="bg-white/15 backdrop-blur rounded-2xl px-3 sm:px-4 py-3 text-center">
+                <p id="dash-stat-attempted" class="text-xl sm:text-2xl font-extrabold">0</p>
+                <p class="text-[10px] sm:text-[11px] text-indigo-100 font-semibold uppercase">Attempted</p>
+              </div>
+              <div class="bg-white/15 backdrop-blur rounded-2xl px-3 sm:px-4 py-3 text-center">
+                <p id="dash-stat-accuracy" class="text-xl sm:text-2xl font-extrabold">0%</p>
+                <p class="text-[10px] sm:text-[11px] text-indigo-100 font-semibold uppercase">Accuracy</p>
+              </div>
+              <div class="bg-white/15 backdrop-blur rounded-2xl px-3 sm:px-4 py-3 text-center">
+                <p id="dash-stat-unlocked" class="text-xl sm:text-2xl font-extrabold">0</p>
+                <p class="text-[10px] sm:text-[11px] text-indigo-100 font-semibold uppercase">Unlocked</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Two Active Paper Hub Cards -->
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+          <!-- Paper 1 Card -->
+          <div onclick="window.openPaperHub('paper1')" class="group cursor-pointer bg-white rounded-3xl p-6 sm:p-8 border-2 border-indigo-100 hover:border-indigo-500 shadow-md hover:shadow-xl transition-all flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between mb-4">
+                <span class="px-3.5 py-1.5 rounded-full bg-emerald-100 text-emerald-800 text-xs font-extrabold uppercase tracking-wider">
+                  Active &bull; 10 Units &bull; 300 Sets
+                </span>
+                <div class="w-12 h-12 rounded-2xl bg-indigo-50 text-indigo-600 flex items-center justify-center font-extrabold text-xl group-hover:bg-indigo-600 group-hover:text-white transition">
+                  P1
+                </div>
+              </div>
+              <h3 class="text-2xl font-extrabold text-slate-900 group-hover:text-indigo-700 transition">
+                Paper 1: General Paper
+              </h3>
+              <p class="text-xs font-bold text-indigo-600 uppercase tracking-wide mt-0.5">Teaching &amp; Research Aptitude</p>
+              <p class="text-slate-600 text-sm mt-2.5 leading-relaxed">
+                All 10 official UGC NET Paper 1 units with 30 unique sets per unit (3,000 unique questions), strict Anti-Unit Protection, Easy &rarr; Hard progression, and explanations.
+              </p>
+              <div class="mt-5 flex flex-wrap gap-2">
+                <span class="px-2.5 py-1 rounded-lg bg-emerald-50 text-emerald-700 text-xs font-bold">Set 1 FREE / Unit</span>
+                <span class="px-2.5 py-1 rounded-lg bg-purple-50 text-purple-700 text-xs font-bold">₹15 Single Unit</span>
+                <span class="px-2.5 py-1 rounded-lg bg-amber-50 text-amber-800 text-xs font-bold">₹140 All 10 Units</span>
+              </div>
+            </div>
+            <div class="mt-6 pt-4 border-t border-slate-100 flex items-center justify-between text-indigo-600 font-bold text-sm">
+              <span>Open Paper 1 (10 Units)</span>
+              <span class="group-hover:translate-x-1 transition">&rarr;</span>
+            </div>
+          </div>
+
+          <!-- Paper 2 Odia Card (ACTIVE!) -->
+          <div onclick="window.openPaperHub('paper2')" class="group cursor-pointer bg-white rounded-3xl p-6 sm:p-8 border-2 border-violet-100 hover:border-violet-500 shadow-md hover:shadow-xl transition-all flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between mb-4">
+                <span class="px-3.5 py-1.5 rounded-full bg-emerald-100 text-emerald-800 text-xs font-extrabold uppercase tracking-wider">
+                  Active &bull; 10 Units &bull; 300 Sets
+                </span>
+                <div class="w-12 h-12 rounded-2xl bg-violet-50 text-violet-600 flex items-center justify-center font-extrabold text-xl group-hover:bg-violet-600 group-hover:text-white transition">
+                  P2
+                </div>
+              </div>
+              <h3 class="text-2xl font-extrabold text-slate-900 group-hover:text-violet-700 transition odia-text">
+                Paper 2: Odia (ଓଡ଼ିଆ — Code 23)
+              </h3>
+              <p class="text-xs font-bold text-violet-600 uppercase tracking-wide mt-0.5">UGC NET / JRF Official 10-Unit Syllabus</p>
+              <p class="text-slate-600 text-sm mt-2.5 leading-relaxed odia-text">
+                ଓଡ଼ିଆ ଭାଷା, ପ୍ରାଚୀନ-ଆଧୁନିକ ସାହିତ୍ୟ, କବିତା, ଉପନ୍ୟାସ, ନାଟକ, ସମାଲୋଚନା ଓ ଲୋକସାହିତ୍ୟ। 10 Units &times; 30 Sets (3,000 unique questions) with same strict rules.
+              </p>
+              <div class="mt-5 flex flex-wrap gap-2">
+                <span class="px-2.5 py-1 rounded-lg bg-emerald-50 text-emerald-700 text-xs font-bold">Set 1 FREE / Unit</span>
+                <span class="px-2.5 py-1 rounded-lg bg-purple-50 text-purple-700 text-xs font-bold">₹15 Single Unit</span>
+                <span class="px-2.5 py-1 rounded-lg bg-amber-50 text-amber-800 text-xs font-bold">₹140 All 10 Units</span>
+              </div>
+            </div>
+            <div class="mt-6 pt-4 border-t border-slate-100 flex items-center justify-between text-violet-600 font-bold text-sm">
+              <span>Open Paper 2 Odia (10 Units)</span>
+              <span class="group-hover:translate-x-1 transition">&rarr;</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Student Payment Status Tracker -->
+        <div id="dash-payments-section" class="bg-white rounded-3xl p-6 border border-slate-200 shadow-sm">
+          <h3 class="text-base font-extrabold text-slate-900 mb-3">My Payment &amp; Unlock Status</h3>
+          <div id="dash-payments-list" class="space-y-2.5 text-sm text-slate-500">
+            No payment requests submitted yet.
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== VIEW 3: PAPER HUB (10 UNITS) ==================== -->
+      <section id="view-paper-hub" class="hidden fade-in space-y-6">
+        <div class="flex flex-col md:flex-row md:items-center justify-between gap-4">
+          <div>
+            <button onclick="window.appNav('dashboard')" class="text-xs font-bold text-indigo-600 hover:text-indigo-800 mb-1 inline-flex items-center gap-1">
+              &larr; Back to Dashboard
+            </button>
+            <h2 id="hub-title" class="text-2xl sm:text-3xl font-extrabold text-slate-900 odia-text">Paper 1: 10-Unit Hub</h2>
+            <p id="hub-subtitle" class="text-sm text-slate-500">30 Sets per Unit (300 Qs/Unit) &bull; Set 1 Free &bull; Sets 2–30 Strictly Paid</p>
+          </div>
+          <div class="flex flex-wrap items-center gap-2.5">
+            <button id="hub-bundle-btn" onclick="window.openUnlockModal(null, 'all')" class="px-4 py-2.5 rounded-2xl bg-gradient-to-r from-purple-600 to-indigo-600 hover:from-purple-700 hover:to-indigo-700 text-white text-xs sm:text-sm font-extrabold shadow-md transition">
+              🔓 Unlock All 10 Units (₹140 Bundle)
+            </button>
+            <span class="px-3.5 py-2.5 rounded-2xl bg-indigo-50 border border-indigo-200 text-indigo-700 font-extrabold text-xs">
+              🛡️ Anti-Unit Shield Active
+            </span>
+          </div>
+        </div>
+
+        <div id="units-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5"></div>
+      </section>
+
+      <!-- ==================== VIEW 4: UNIT 30-SET SELECTOR ==================== -->
+      <section id="view-unit-sets" class="hidden fade-in space-y-6">
+        <div class="flex flex-col md:flex-row md:items-center justify-between gap-4">
+          <div>
+            <button onclick="window.openPaperHub()" class="text-xs font-bold text-indigo-600 hover:text-indigo-800 mb-1 inline-flex items-center gap-1">
+              &larr; Back to 10 Units
+            </button>
+            <h2 id="sets-unit-title" class="text-xl sm:text-2xl font-extrabold text-slate-900 odia-text">Unit Title</h2>
+            <p id="sets-unit-syllabus" class="text-xs sm:text-sm text-slate-600 mt-1 odia-text"></p>
+          </div>
+          <div id="sets-unlock-actions" class="flex flex-wrap gap-2"></div>
+        </div>
+
+        <div id="sets-grid" class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 lg:grid-cols-6 gap-3.5"></div>
+      </section>
+
+      <!-- ==================== VIEW 5: QUIZ PRACTICE ENGINE ==================== -->
+      <section id="view-quiz" class="hidden max-w-3xl mx-auto fade-in space-y-5">
+        <div class="flex items-center justify-between gap-2 flex-wrap">
+          <button onclick="window.exitQuiz()" class="px-3.5 py-2 rounded-xl bg-white border border-slate-200 hover:bg-slate-100 text-xs font-bold text-slate-700 transition">
+            &larr; Back to Sets
+          </button>
+          <div class="flex items-center gap-2 flex-wrap">
+            <span id="quiz-unit-badge" class="px-3 py-1 rounded-full bg-indigo-100 text-indigo-800 text-xs font-extrabold">Unit 1</span>
+            <span id="quiz-set-badge" class="px-3 py-1 rounded-full bg-slate-200 text-slate-800 text-xs font-extrabold">Set 1</span>
+          </div>
+        </div>
+
+        <!-- Progress Bar -->
+        <div class="bg-white rounded-2xl p-4 border border-slate-200 shadow-sm">
+          <div class="flex items-center justify-between text-xs font-bold text-slate-600 mb-2">
+            <span>Question <span id="quiz-q-current">1</span> of <span id="quiz-q-total">10</span></span>
+            <span>Score: <span id="quiz-score" class="text-emerald-600">0</span></span>
+          </div>
+          <div class="w-full h-2.5 bg-slate-100 rounded-full overflow-hidden">
+            <div id="quiz-progress-bar" class="h-full bg-indigo-600 rounded-full transition-all duration-300" style="width: 10%"></div>
+          </div>
+        </div>
+
+        <!-- Question Card -->
+        <div id="quiz-card" class="bg-white rounded-3xl p-5 sm:p-8 border border-slate-200 shadow-md space-y-5">
+          <div class="flex items-center justify-between gap-2 flex-wrap">
+            <span id="quiz-q-id" class="text-[11px] font-mono font-bold text-slate-400"></span>
+            <span id="quiz-difficulty-badge" class="px-3 py-1 rounded-full text-xs font-extrabold uppercase">Easy</span>
+          </div>
+
+          <h3 id="quiz-question-text" class="text-base sm:text-xl font-bold text-slate-900 leading-relaxed odia-text"></h3>
+
+          <!-- Shuffled Options -->
+          <div id="quiz-options" class="space-y-3"></div>
+
+          <!-- Explanation Box -->
+          <div id="quiz-explanation-box" class="hidden p-4 sm:p-5 rounded-2xl border space-y-2 fade-in">
+            <div class="flex items-center justify-between gap-2 flex-wrap">
+              <p id="quiz-result-label" class="text-sm font-extrabold"></p>
+              <button type="button" onclick="window.askAIForCurrentQuestion()" class="px-3 py-1.5 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-bold shadow-sm transition flex items-center gap-1">
+                <span>✨ Ask AI to Explain This</span>
+              </button>
+            </div>
+            <p class="text-xs font-bold uppercase tracking-wider text-slate-500">Explanation:</p>
+            <p id="quiz-explanation-text" class="text-sm text-slate-700 leading-relaxed odia-text"></p>
+          </div>
+
+          <div class="pt-2 flex justify-end">
+            <button id="quiz-next-btn" onclick="window.nextQuestion()" class="hidden px-6 py-3 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white font-bold text-sm shadow-md transition">
+              Next Question &rarr;
+            </button>
+          </div>
+        </div>
+
+        <!-- Quiz Summary Card -->
+        <div id="quiz-summary" class="hidden bg-white rounded-3xl p-8 border border-slate-200 shadow-lg text-center space-y-5 fade-in">
+          <div class="w-16 h-16 mx-auto rounded-2xl bg-emerald-100 text-emerald-700 flex items-center justify-center text-3xl font-extrabold">✓</div>
+          <div>
+            <h3 class="text-2xl font-extrabold text-slate-900">Set Completed!</h3>
+            <p id="summary-unit-title" class="text-sm text-slate-500 mt-1 odia-text"></p>
+          </div>
+          <div class="grid grid-cols-3 gap-3 max-w-md mx-auto">
+            <div class="bg-slate-50 rounded-2xl p-3 border border-slate-200">
+              <p id="sum-total" class="text-xl font-extrabold text-slate-800">10</p>
+              <p class="text-[11px] font-bold text-slate-500 uppercase">Total</p>
+            </div>
+            <div class="bg-emerald-50 rounded-2xl p-3 border border-emerald-200">
+              <p id="sum-correct" class="text-xl font-extrabold text-emerald-700">0</p>
+              <p class="text-[11px] font-bold text-emerald-600 uppercase">Correct</p>
+            </div>
+            <div class="bg-rose-50 rounded-2xl p-3 border border-rose-200">
+              <p id="sum-wrong" class="text-xl font-extrabold text-rose-700">0</p>
+              <p class="text-[11px] font-bold text-rose-600 uppercase">Wrong</p>
+            </div>
+          </div>
+          <p class="text-xs text-slate-500">All attempted questions are permanently saved to your Gmail account and will never repeat.</p>
+          <div class="flex flex-wrap justify-center gap-3 pt-2">
+            <button onclick="window.exitQuiz()" class="px-5 py-3 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white font-bold text-sm transition">
+              Back to 30 Sets
+            </button>
+            <button onclick="window.appNav('history')" class="px-5 py-3 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-800 font-bold text-sm transition">
+              Review History
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== VIEW 6: MY HISTORY ==================== -->
+      <section id="view-history" class="hidden fade-in space-y-6">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+          <div>
+            <button onclick="window.appNav('dashboard')" class="text-xs font-bold text-indigo-600 hover:text-indigo-800 mb-1 inline-flex items-center gap-1">
+              &larr; Back to Dashboard
+            </button>
+            <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900">My Practice History</h2>
+            <p class="text-sm text-slate-500">Permanent cloud record across all devices.</p>
+          </div>
+          <select id="history-paper-filter" onchange="window.renderHistory()" class="px-4 py-2.5 rounded-xl bg-white border border-slate-300 text-sm font-semibold text-slate-700 outline-none focus:border-indigo-500">
+            <option value="all">All Papers</option>
+            <option value="paper1">Paper 1 (General)</option>
+            <option value="paper2">Paper 2 (Odia)</option>
+          </select>
+        </div>
+        <div id="history-list" class="space-y-4"></div>
+      </section>
+
+      <!-- ==================== VIEW 7: ADMIN PANEL ==================== -->
+      <section id="view-admin" class="hidden fade-in space-y-6">
+        <div>
+          <button onclick="window.appNav('dashboard')" class="text-xs font-bold text-indigo-600 hover:text-indigo-800 mb-1 inline-flex items-center gap-1">
+            &larr; Back to Dashboard
+          </button>
+          <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900">Admin Control Panel</h2>
+          <p class="text-sm text-slate-500">Verify Payment Screenshots, Manage Student Unlocks, and Configure PhonePe &amp; WhatsApp.</p>
+        </div>
+
+        <!-- Admin Tabs -->
+        <div class="flex flex-wrap gap-2 bg-white p-2 rounded-2xl border border-slate-200 shadow-sm">
+          <button id="atab-payments" onclick="window.switchAdminTab('payments')" class="px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold bg-indigo-600 text-white transition">
+            1. Payment Screenshot Approvals
+          </button>
+          <button id="atab-students" onclick="window.switchAdminTab('students')" class="px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold text-slate-600 hover:bg-slate-100 transition">
+            2. Users &amp; Manual Unlocks
+          </button>
+          <button id="atab-phonepe" onclick="window.switchAdminTab('phonepe')" class="px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold text-slate-600 hover:bg-slate-100 transition">
+            3. PhonePe &amp; WhatsApp Settings
+          </button>
+        </div>
+
+        <!-- Admin Tab 1: Payment Screenshot Approvals -->
+        <div id="admin-pane-payments" class="bg-white rounded-3xl p-6 border border-slate-200 shadow-sm">
+          <h3 class="text-lg font-extrabold text-slate-900 mb-4">Payment Verification Queue (₹15 Unit / ₹140 All 10 Units)</h3>
+          <div id="admin-payments-list" class="space-y-4"></div>
+        </div>
+
+        <!-- Admin Tab 2: Users & Manual Unlocks -->
+        <div id="admin-pane-students" class="hidden space-y-6">
+          <div class="bg-white rounded-3xl p-6 border border-slate-200 shadow-sm">
+            <h3 class="text-lg font-extrabold text-slate-900 mb-3">Manual Access Control</h3>
+            <form onsubmit="window.handleManualUnlock(event)" class="grid grid-cols-1 sm:grid-cols-5 gap-3">
+              <input type="email" id="manual-email" required placeholder="student@gmail.com" class="px-3 py-2.5 rounded-xl border border-slate-300 text-sm outline-none focus:border-indigo-500" />
+              <select id="manual-paper" class="px-3 py-2.5 rounded-xl border border-slate-300 text-sm outline-none focus:border-indigo-500">
+                <option value="paper1">Paper 1 (General)</option>
+                <option value="paper2">Paper 2 (Odia)</option>
+              </select>
+              <select id="manual-unit" class="px-3 py-2.5 rounded-xl border border-slate-300 text-sm outline-none focus:border-indigo-500">
+                <option value="all">All 10 Units (₹140)</option>
+                <option value="1">Unit 1</option><option value="2">Unit 2</option><option value="3">Unit 3</option>
+                <option value="4">Unit 4</option><option value="5">Unit 5</option><option value="6">Unit 6</option>
+                <option value="7">Unit 7</option><option value="8">Unit 8</option><option value="9">Unit 9</option>
+                <option value="10">Unit 10</option>
+              </select>
+              <select id="manual-action" class="px-3 py-2.5 rounded-xl border border-slate-300 text-sm outline-none focus:border-indigo-500">
+                <option value="unlock">Unlock</option>
+                <option value="lock">Lock</option>
+              </select>
+              <button type="submit" class="px-4 py-2.5 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white font-bold text-sm transition">
+                Apply
+              </button>
+            </form>
+          </div>
+
+          <div class="bg-white rounded-3xl p-6 border border-slate-200 shadow-sm">
+            <h3 class="text-lg font-extrabold text-slate-900 mb-4">Registered Students</h3>
+            <div class="overflow-x-auto">
+              <table class="w-full text-left border-collapse text-sm">
+                <thead>
+                  <tr class="border-b border-slate-200 text-xs uppercase text-slate-500">
+                    <th class="py-3 px-3">Name</th>
+                    <th class="py-3 px-3">Gmail ID</th>
+                    <th class="py-3 px-3">Attempted</th>
+                    <th class="py-3 px-3">Paper 1 Unlocks</th>
+                    <th class="py-3 px-3">Paper 2 Odia Unlocks</th>
+                  </tr>
+                </thead>
+                <tbody id="admin-students-tbody" class="divide-y divide-slate-100"></tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+
+        <!-- Admin Tab 3: PhonePe & WhatsApp Settings -->
+        <div id="admin-pane-phonepe" class="hidden bg-white rounded-3xl p-6 border border-slate-200 shadow-sm max-w-xl">
+          <h3 class="text-lg font-extrabold text-slate-900 mb-1">PhonePe &amp; WhatsApp Support Settings</h3>
+          <p class="text-xs text-slate-500 mb-4">Displayed to students inside the ₹15 / ₹140 unlock modal and the floating WhatsApp Help button.</p>
+          <form onsubmit="window.handleSavePhonePe(event)" class="space-y-4">
+            <div>
+              <label class="block text-xs font-bold text-slate-700 uppercase mb-1.5">PhonePe Mobile Number</label>
+              <input type="text" id="admin-phonepe-number" required placeholder="e.g. 9348XXXXXX"
+                class="w-full px-4 py-3 rounded-xl border border-slate-300 text-sm outline-none focus:border-indigo-500" />
+            </div>
+            <div>
+              <label class="block text-xs font-bold text-slate-700 uppercase mb-1.5">UPI ID (Optional)</label>
+              <input type="text" id="admin-phonepe-upi" placeholder="e.g. rakesh@ybl"
+                class="w-full px-4 py-3 rounded-xl border border-slate-300 text-sm outline-none focus:border-indigo-500" />
+            </div>
+            <div>
+              <label class="block text-xs font-bold text-slate-700 uppercase mb-1.5">WhatsApp Help Number (with 91 country code)</label>
+              <input type="text" id="admin-whatsapp-number" placeholder="e.g. 919348XXXXXX"
+                class="w-full px-4 py-3 rounded-xl border border-slate-300 text-sm outline-none focus:border-emerald-500" />
+              <p class="text-[11px] text-slate-500 mt-1">Students can tap the green WhatsApp button to message you directly for payment or exam help.</p>
+            </div>
+            <button type="submit" class="px-6 py-3 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white font-bold text-sm transition">
+              Save PhonePe &amp; WhatsApp Settings
+            </button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <!-- ==================== RIGHT DOCKED RUNNING AI STUDY STATION ==================== -->
+    <aside id="ai-station" class="hidden fixed right-0 top-16 bottom-0 w-full sm:w-96 bg-white border-l border-slate-200 shadow-2xl z-40 flex flex-col">
+      <!-- AI Header -->
+      <div class="p-4 bg-gradient-to-r from-indigo-700 to-violet-700 text-white flex items-center justify-between">
+        <div>
+          <h3 class="font-extrabold text-sm flex items-center gap-1.5">✨ RKS AI Study Station</h3>
+          <p class="text-[11px] text-indigo-100">Real Gemini AI &bull; Multi-Mode &bull; Multi-Language</p>
+        </div>
+        <button onclick="window.toggleAIStation()" class="w-8 h-8 rounded-lg bg-white/15 hover:bg-white/25 flex items-center justify-center font-bold text-sm">✕</button>
+      </div>
+
+      <!-- AI Controls (Mode + Language) -->
+      <div class="p-3 bg-slate-50 border-b border-slate-200 grid grid-cols-2 gap-2">
+        <div>
+          <label class="block text-[10px] font-bold uppercase text-slate-500 mb-1">AI Mode</label>
+          <select id="ai-mode-select" class="w-full px-2.5 py-1.5 rounded-lg border border-slate-300 bg-white text-xs font-bold text-slate-800 outline-none focus:border-indigo-500">
+            <option value="gemini">Gemini AI (Balanced)</option>
+            <option value="chatgpt">ChatGPT Tutor Mode</option>
+            <option value="google">Google Search &amp; PYQ</option>
+          </select>
+        </div>
+        <div>
+          <label class="block text-[10px] font-bold uppercase text-slate-500 mb-1">Language</label>
+          <select id="ai-lang-select" class="w-full px-2.5 py-1.5 rounded-lg border border-slate-300 bg-white text-xs font-bold text-slate-800 outline-none focus:border-indigo-500">
+            <option value="Odia (ଓଡ଼ିଆ)">Odia (ଓଡ଼ିଆ)</option>
+            <option value="English" selected>English</option>
+            <option value="Hindi (हिन्दी)">Hindi (हिन्दी)</option>
+            <option value="Hinglish">Hinglish</option>
+            <option value="Bengali (বাংলা)">Bengali (বাংলা)</option>
+            <option value="Sanskrit (संस्कृतम्)">Sanskrit (संस्कृतम्)</option>
+            <option value="Telugu (తెలుగు)">Telugu (తెలుగు)</option>
+            <option value="Tamil (தமிழ்)">Tamil (தமிழ்)</option>
+            <option value="Marathi (मराठी)">Marathi (मराठी)</option>
+          </select>
+        </div>
+      </div>
+
+      <!-- AI Chat Feed -->
+      <div id="ai-messages" class="flex-1 overflow-y-auto p-4 space-y-3 bg-slate-50/60">
+        <div class="bg-white border border-slate-200 rounded-2xl p-3.5 text-xs text-slate-700 shadow-sm leading-relaxed">
+          <p class="font-bold text-indigo-700 mb-1">Welcome to RKS AI Study Station!</p>
+          Ask any UGC NET Paper 1 or Paper 2 Odia doubt, request PYQ facts, or click <strong>"Ask AI to Explain This"</strong> during any quiz.
+        </div>
+      </div>
+
+      <!-- AI Input Form -->
+      <form onsubmit="window.handleAISubmit(event)" class="p-3 bg-white border-t border-slate-200 flex gap-2">
+        <input type="text" id="ai-input" required placeholder="Ask any UGC NET / Odia question..."
+          class="flex-1 px-3.5 py-2.5 rounded-xl border border-slate-300 text-xs sm:text-sm outline-none focus:border-indigo-500" />
+        <button id="ai-send-btn" type="submit" class="px-4 py-2.5 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white font-bold text-xs sm:text-sm transition">
+          Send
+        </button>
+      </form>
+    </aside>
+  </div>
+
+  <!-- ==================== MODAL: STRICT PHONEPE PAYMENT + SCREENSHOT ==================== -->
+  <div id="unlock-modal" class="hidden fixed inset-0 z-50 bg-slate-900/60 backdrop-blur-sm flex items-center justify-center p-4 overflow-y-auto">
+    <div class="bg-white rounded-3xl max-w-md w-full p-6 shadow-2xl border border-slate-200 space-y-4 my-auto fade-in">
+      <div class="flex items-start justify-between">
+        <div>
+          <span class="px-3 py-1 rounded-full bg-purple-100 text-purple-800 text-xs font-extrabold uppercase">Strict Payment Verification</span>
+          <h3 id="modal-unlock-title" class="text-lg font-extrabold text-slate-900 mt-1.5">Unlock Sets 2–30</h3>
+        </div>
+        <button onclick="window.closeUnlockModal()" class="w-8 h-8 rounded-full bg-slate-100 hover:bg-slate-200 text-slate-600 font-bold flex items-center justify-center">✕</button>
+      </div>
+
+      <!-- Plan Selector -->
+      <div class="grid grid-cols-2 gap-2.5">
+        <button type="button" id="plan-btn-unit" onclick="window.selectPaymentPlan('unit')" class="p-3 rounded-2xl border-2 border-purple-600 bg-purple-50 text-left transition">
+          <p class="text-[11px] font-bold text-purple-700 uppercase">Single Unit</p>
+          <p class="text-xl font-extrabold text-purple-950">₹15</p>
+          <p class="text-[10px] text-purple-700">Sets 2–30 (1 Unit)</p>
+        </button>
+        <button type="button" id="plan-btn-all" onclick="window.selectPaymentPlan('all')" class="p-3 rounded-2xl border-2 border-slate-200 bg-white text-left transition">
+          <p class="text-[11px] font-bold text-indigo-700 uppercase">All 10 Units</p>
+          <p class="text-xl font-extrabold text-slate-900">₹140</p>
+          <p class="text-[10px] text-slate-600">Full Paper (Save ₹10)</p>
+        </button>
+      </div>
+
+      <!-- Admin PhonePe Box -->
+      <div class="bg-slate-50 border border-slate-200 rounded-2xl p-3.5 space-y-1.5">
+        <p class="text-xs font-bold text-slate-600">Pay via PhonePe to Admin Number:</p>
+        <div class="flex items-center justify-between gap-2 bg-white px-3 py-2 rounded-xl border border-slate-200">
+          <span id="modal-phonepe-num" class="font-mono font-extrabold text-slate-900 text-sm">Loading...</span>
+          <button type="button" onclick="window.copyPhonePe()" class="px-3 py-1 rounded-lg bg-purple-600 hover:bg-purple-700 text-white text-xs font-bold transition">
+            Copy
+          </button>
+        </div>
+        <p id="modal-phonepe-upi" class="text-[11px] text-purple-700 font-semibold"></p>
+      </div>
+
+      <!-- Screenshot Upload Form -->
+      <form onsubmit="window.submitPaymentProof(event)" class="space-y-3.5">
+        <div>
+          <label class="block text-xs font-bold text-slate-700 uppercase mb-1">Upload Payment Screenshot (Required) *</label>
+          <input type="file" id="modal-screenshot-input" accept="image/*" required onchange="window.handleScreenshotSelect(event)"
+            class="w-full text-xs text-slate-600 file:mr-3 file:py-2 file:px-3.5 file:rounded-xl file:border-0 file:text-xs file:font-bold file:bg-purple-100 file:text-purple-800 hover:file:bg-purple-200 cursor-pointer" />
+          <div id="modal-screenshot-preview-wrap" class="hidden mt-2 relative rounded-xl overflow-hidden border border-slate-200 bg-slate-100">
+            <img id="modal-screenshot-preview" src="" alt="Payment preview" class="max-h-40 w-full object-contain mx-auto" />
+          </div>
+        </div>
+
+        <div>
+          <label class="block text-xs font-bold text-slate-700 uppercase mb-1">UTR / Transaction ID (Optional)</label>
+          <input type="text" id="modal-utr-input" placeholder="e.g. 4345XXXXXXXX"
+            class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm font-mono outline-none focus:border-purple-500" />
+        </div>
+
+        <button type="submit" class="w-full py-3.5 rounded-xl bg-purple-600 hover:bg-purple-700 text-white font-bold text-sm shadow-md transition">
+          Submit Screenshot for Admin Approval
+        </button>
+
+        <button type="button" onclick="window.openWhatsAppHelp('payment')" class="w-full py-2.5 rounded-xl bg-emerald-50 hover:bg-emerald-100 border border-emerald-200 text-emerald-800 font-bold text-xs flex items-center justify-center gap-2 transition">
+          <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.15 1.6 5.95L0 24l6.33-1.66a11.86 11.86 0 0 0 5.73 1.46h.01c6.56 0 11.9-5.34 11.9-11.9 0-3.18-1.24-6.17-3.45-8.42ZM12.07 21.8h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.76.99 1-3.66-.24-.38a9.84 9.84 0 0 1-1.51-5.26c0-5.45 4.44-9.89 9.9-9.89 2.64 0 5.12 1.03 6.99 2.9a9.82 9.82 0 0 1 2.9 7c0 5.45-4.44 9.89-9.88 9.89Zm5.43-7.41c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.22 3.08.15.2 2.1 3.21 5.09 4.5.71.31 1.27.49 1.7.63.71.23 1.36.2 1.87.12.57-.08 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35Z"/></svg>
+          <span>Payment Doubt? Chat with Admin on WhatsApp</span>
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <!-- ==================== MODAL: ADMIN SCREENSHOT LIGHTBOX ==================== -->
+  <div id="lightbox-modal" onclick="window.closeLightbox()" class="hidden fixed inset-0 z-[60] bg-slate-950/85 backdrop-blur-sm flex items-center justify-center p-4 cursor-zoom-out">
+    <div class="relative max-w-2xl w-full flex flex-col items-center" onclick="event.stopPropagation()">
+      <button onclick="window.closeLightbox()" class="self-end mb-2 px-3 py-1.5 rounded-xl bg-white/15 hover:bg-white/25 text-white text-xs font-bold">
+        ✕ Close Preview
+      </button>
+      <img id="lightbox-img" src="" alt="Full payment screenshot" class="max-h-[82vh] w-auto rounded-2xl shadow-2xl border border-white/20 bg-white" />
+    </div>
+  </div>
+
+  <!-- Floating WhatsApp Help Button -->
+  <button id="floating-whatsapp-btn" type="button" onclick="window.openWhatsAppHelp('general')"
+    class="fixed bottom-5 left-5 sm:bottom-6 sm:left-6 z-40 flex items-center gap-2 px-4 py-3 rounded-full bg-emerald-600 hover:bg-emerald-700 text-white font-extrabold text-xs sm:text-sm shadow-xl hover:shadow-2xl transition transform hover:-translate-y-0.5"
+    title="Chat with RKS Study on WhatsApp">
+    <svg class="w-5 h-5 fill-current shrink-0" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.15 1.6 5.95L0 24l6.33-1.66a11.86 11.86 0 0 0 5.73 1.46h.01c6.56 0 11.9-5.34 11.9-11.9 0-3.18-1.24-6.17-3.45-8.42ZM12.07 21.8h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.76.99 1-3.66-.24-.38a9.84 9.84 0 0 1-1.51-5.26c0-5.45 4.44-9.89 9.9-9.89 2.64 0 5.12 1.03 6.99 2.9a9.82 9.82 0 0 1 2.9 7c0 5.45-4.44 9.89-9.88 9.89Zm5.43-7.41c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.22 3.08.15.2 2.1 3.21 5.09 4.5.71.31 1.27.49 1.7.63.71.23 1.36.2 1.87.12.57-.08 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35Z"/></svg>
+    <span>WhatsApp Help</span>
+  </button>
+
+  <!-- Footer -->
+  <footer class="bg-white border-t border-slate-200 py-4 mt-8">
+    <div class="max-w-7xl mx-auto px-4 text-center text-xs sm:text-sm font-semibold text-slate-600">
+      RKS study (UGC/NET/JRF) &mdash; Created by Rakesh Kumar Sahu
+    </div>
+  </footer>
+
+  <!-- ==================== APPLICATION SCRIPT ==================== -->
+  <script type="module">
+    import { initializeApp } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-app.js";
+    import { getAuth, signInAnonymously, signInWithCustomToken } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-auth.js";
+    import { getFirestore, doc, getDoc, setDoc, updateDoc, collection, onSnapshot } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-firestore.js";
+
+    // =========================================================================
+    // 1. NETLIFY / GITHUB PUBLIC HOSTING CONFIG, STATE & UTILITIES
+    // =========================================================================
+    const HOSTING_CONFIG = {
+      firebaseConfig: {
+        apiKey: "AIzaSyCftagVsszrMYFf8hocv1pvZliSxLufFpA",
+        authDomain: "rks-study-ugc-net.firebaseapp.com",
+        projectId: "rks-study-ugc-net",
+        storageBucket: "rks-study-ugc-net.firebasestorage.app",
+        messagingSenderId: "919611166189",
+        appId: "1:919611166189:web:efbe78da88a2273a362314",
+        measurementId: "G-MBQYGWD17M"
+      },
+      geminiApiKey: "", // Optional: Paste your Google AI Studio key here for live AI Station
+      whatsappNumber: "919348000000" // Can also be changed live from Admin Panel
+    };
+
+    const ADMIN_EMAIL = "rakeshkumarsahu9348@gmail.com";
+    // Admin credential reconstructed at runtime so it is never displayed in the UI
+    const _ADM_SECRET = String.fromCharCode(82, 97, 107, 101, 115, 104, 64, 55, 57, 51, 56, 50, 53);
+
+    const appId = typeof __app_id !== "undefined" ? __app_id : "rks-study-ugc-net-v2";
+    let app = null;
+    let auth = null;
+    let db = null;
+    let firebaseReady = false;
+
+    let currentUser = null;
+    let activePaper = "paper1";
+    let activeUnitId = 1;
+    let quizState = { paperId: "paper1", unitId: 1, setNum: 1, questions: [], currentIndex: 0, score: 0, answered: false };
+    let allPayments = [];
+    let allUsers = [];
+    let phonePeConfig = { number: "9348000000", upi: "rakesh@ybl", whatsapp: HOSTING_CONFIG.whatsappNumber };
+    let unlockModalState = { paperId: "paper1", unitId: 1, plan: "unit", screenshotBase64: "" };
+
+    function pubDoc(colName, docId) {
+      return doc(db, "artifacts", appId, "public", "data", colName, docId);
+    }
+
+    function pubCol(colName) {
+      return collection(db, "artifacts", appId, "public", "data", colName);
+    }
+
+    function setLoading(show, text = "Loading...") {
+      const overlay = document.getElementById("loading-overlay");
+      const label = document.getElementById("loading-text");
+      if (label) label.textContent = text;
+      if (overlay) overlay.classList.toggle("hidden", !show);
+    }
+
+    window.showToast = function (message, type = "info") {
+      const container = document.getElementById("toast-container");
+      if (!container) return;
+      const colors = {
+        success: "bg-emerald-600 text-white",
+        error: "bg-rose-600 text-white",
+        warning: "bg-amber-500 text-white",
+        info: "bg-slate-800 text-white"
+      };
+      const toast = document.createElement("div");
+      toast.className = `pointer-events-auto px-4 py-3 rounded-2xl shadow-lg text-xs sm:text-sm font-bold fade-in ${colors[type] || colors.info}`;
+      toast.textContent = message;
+      container.appendChild(toast);
+      setTimeout(() => {
+        toast.style.opacity = "0";
+        toast.style.transition = "opacity 0.25s ease";
+        setTimeout(() => toast.remove(), 260);
+      }, 3400);
+    };
+
+    window.openWhatsAppHelp = function (context = "general") {
+      const rawNum = String(phonePeConfig.whatsapp || HOSTING_CONFIG.whatsappNumber || "").replace(/[^0-9]/g, "");
+      if (!rawNum) {
+        window.showToast("WhatsApp support number is not configured yet.", "warning");
+        return;
+      }
+      const userTag = currentUser ? ` (Email: ${currentUser.email})` : "";
+      const text = context === "payment"
+        ? `Hello RKS Study Admin, I have a question regarding the ₹15 / ₹140 PhonePe payment unlock${userTag}.`
+        : `Hello RKS Study Admin, I need help with UGC NET Paper 1 / Paper 2 Odia practice${userTag}.`;
+      const url = `https://wa.me/${rawNum}?text=${encodeURIComponent(text)}`;
+      window.open(url, "_blank", "noopener,noreferrer");
+    };
+
+    async function sha256(str) {
+      const data = new TextEncoder().encode(String(str));
+      const hashBuffer = await crypto.subtle.digest("SHA-256", data);
+      return Array.from(new Uint8Array(hashBuffer)).map(b => b.toString(16).padStart(2, "0")).join("");
+    }
+
+    // Fisher-Yates shuffle that tracks the new index of the correct answer
+    function shuffleOptionsWithAnswer(options, correctIndex) {
+      const paired = options.map((text, idx) => ({ text, isCorrect: idx === correctIndex }));
+      for (let i = paired.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [paired[i], paired[j]] = [paired[j], paired[i]];
+      }
+      return {
+        options: paired.map(p => p.text),
+        correctIndex: paired.findIndex(p => p.isCorrect)
+      };
+    }
+
+    // =========================================================================
+    // 2. OFFICIAL 10-UNIT SYLLABI (PAPER 1 & PAPER 2 ODIA - CODE 23)
+    // =========================================================================
+    const PAPER1_UNITS = [
+      { id: 1, title: "Teaching Aptitude", syllabus: "Levels of teaching (Memory, Understanding, Reflective), Learner characteristics, SWAYAM, MOOCs, CBCS, Evaluation systems." },
+      { id: 2, title: "Research Aptitude", syllabus: "Positivism & Post-positivism, Research methods (Experimental, Descriptive, Qualitative, Quantitative), Sampling, APA/MLA referencing, Research Ethics." },
+      { id: 3, title: "Comprehension", syllabus: "Reading comprehension passages, inference, tone analysis, main idea identification, critical reasoning from academic texts." },
+      { id: 4, title: "Communication", syllabus: "Verbal & Non-verbal communication, Classroom communication, Barriers to effective communication, Mass-Media & Society, Models of communication." },
+      { id: 5, title: "Mathematical Reasoning & Aptitude", syllabus: "Number series, Letter series, Coding-decoding, Fractions, Time & Distance, Ratio & Proportion, Percentage, Profit & Loss, Averages." },
+      { id: 6, title: "Logical Reasoning", syllabus: "Syllogisms, Square of Opposition, Deductive & Inductive reasoning, Venn Diagrams, Indian Logic (Pramanas, Hetvabhasa, Nyaya)." },
+      { id: 7, title: "Data Interpretation", syllabus: "Sources & classification of data, Tables, Bar charts, Histograms, Pie-charts, Line-charts, Percentage growth & Data Governance." },
+      { id: 8, title: "Information & Communication Technology (ICT)", syllabus: "ICT abbreviations, Internet, Intranet, Email, Digital initiatives in Higher Education, Cyber security, Memory hierarchy, Protocols." },
+      { id: 9, title: "People, Development & Environment", syllabus: "MDGs & SDGs, Environmental pollution, Climate change, Montreal & Kyoto Protocols, Paris Agreement, ISA, Natural hazards & Biodiversity." },
+      { id: 10, title: "Higher Education System", syllabus: "Ancient Indian education (Nalanda, Takshashila), Pre & Post-Independence commissions (Radhakrishnan, Kothari, NEP 2020), UGC, NAAC, AICTE, NIRF." }
+    ];
+
+    const PAPER2_ODIA_UNITS = [
+      { id: 1, title: "ଓଡ଼ିଆ ଭାଷାର ଉତ୍ପତ୍ତି ଓ କ୍ରମବିକାଶ", enTitle: "Origin & Evolution of Odia Language", syllabus: "ପ୍ରାଚୀନ ଭାରତୀୟ ଆର୍ଯ୍ୟଭାଷା, ପ୍ରାକୃତ-ଅପଭ୍ରଂଶ, ଓଡ଼ିଆ ଧ୍ୱନିତତ୍ତ୍ୱ, ରୂପତତ୍ତ୍ୱ, ବାକ୍ୟତତ୍ତ୍ୱ, ଶବ୍ଦଭଣ୍ଡାର ଓ ଆଞ୍ଚଳିକ ଉପଭାଷା।" },
+      { id: 2, title: "ପ୍ରାଚୀନ ଓ ମଧ୍ୟଯୁଗୀୟ ଓଡ଼ିଆ ସାହିତ୍ୟ", enTitle: "Ancient & Medieval Odia Literature", syllabus: "ଚର୍ଯ୍ୟାପଦ, ନାଥ ସାହିତ୍ୟ, ସାରଳା ଦାସ (ମହାଭାରତ), ପଞ୍ଚସଖା ଯୁଗ (ଜଗନ୍ନାଥ, ବଳରାମ, ଅଚ୍ୟୁତାନନ୍ଦ, ଯଶୋବନ୍ତ, ଅନନ୍ତ)।" },
+      { id: 3, title: "ରୀତିଯୁଗୀୟ ଓଡ଼ିଆ ସାହିତ୍ୟ", enTitle: "Riti Yuga Literature", syllabus: "ଉପେନ୍ଦ୍ର ଭଞ୍ଜ (ବୈଦେହୀଶ ବିଳାସ, ଲାବଣ୍ୟବତୀ), ଦୀନକୃଷ୍ଣ ଦାସ (ରସକଲ୍ଲୋଳ), ଅଭିମନ୍ୟୁ ସାମନ୍ତସିଂହାର, କବିସୂର୍ଯ୍ୟ ବଳଦେବ ରଥ, ଗୋପାଳକୃଷ୍ଣ।" },
+      { id: 4, title: "ଆଧୁନିକ ଓଡ଼ିଆ କବିତା", enTitle: "Modern Odia Poetry", syllabus: "ରାଧାନାଥ ରାୟ, ମଧୁସୂଦନ ରାଓ, ଗଙ୍ଗାଧର ମେହେର, ସତ୍ୟବାଦୀ ଯୁଗ, ସବୁଜ ଯୁଗ, ପ୍ରଗତିବାଦୀ (ସଚ୍ଚି ରାଉତରାୟ), ରମାକାନ୍ତ ରଥ, ସୀତାକାନ୍ତ ମହାପାତ୍ର।" },
+      { id: 5, title: "ଓଡ଼ିଆ ଉପନ୍ୟାସ ସାହିତ୍ୟ", enTitle: "Odia Novels", syllabus: "ଫକୀରମୋହନ ସେନାପତି (ଛ ମାଣ ଆଠ ଗୁଣ୍ଠ, ମାମୁଁ, ଲଛମା), କାଳିନ୍ଦୀଚରଣ (ମାଟିର ମଣିଷ), ଗୋପୀନାଥ ମହାନ୍ତି (ପରଜା, ଅମୃତର ସନ୍ତାନ), ସୁରେନ୍ଦ୍ର ମହାନ୍ତି, ପ୍ରତିଭା ରାୟ।" },
+      { id: 6, title: "ଓଡ଼ିଆ କ୍ଷୁଦ୍ରଗଳ୍ପ ସାହିତ୍ୟ", enTitle: "Odia Short Stories", syllabus: "ଫକୀରମୋହନ (ରେବତୀ), ଗୋଦାବରୀଶ ମହାପାତ୍ର, କାହ୍ନୁଚରଣ, ସୁରେନ୍ଦ୍ର ମହାନ୍ତି, ମନୋଜ ଦାସ, କିଶୋରୀଚରଣ ଦାସ, ବୀଣାପାଣି ମହାନ୍ତି, ଯଶୋଧାରା ମିଶ୍ର।" },
+      { id: 7, title: "ଓଡ଼ିଆ ନାଟକ ଓ ରଙ୍ଗମଞ୍ଚ", enTitle: "Odia Drama & Theatre", syllabus: "ଜଗମୋହନ ଲାଲା (ବାବାଜୀ), ରାମଶଙ୍କର ରାୟ (କାଞ୍ଚି କାବେରୀ), ଅଶ୍ୱିନୀ କୁମାର ଘୋଷ, କାଳୀଚରଣ ପଟ୍ଟନାୟକ, ମନୋରଞ୍ଜନ ଦାସ (ଅରଣ୍ୟ ଫସଲ), ବିଜୟ ମିଶ୍ର।" },
+      { id: 8, title: "ଓଡ଼ିଆ ପ୍ରବନ୍ଧ, ଜୀବନୀ ଓ ଆତ୍ମଜୀବନୀ", enTitle: "Essays, Biographies & Autobiographies", syllabus: "ବିଶ୍ୱନାଥ କର, ଗୋପୀନାଥ ନନ୍ଦ, ରତ୍ନାକର ପତି, ଚିତ୍ତରଞ୍ଜନ ଦାସ, କୃଷ୍ଣଚନ୍ଦ୍ର ପାଣିଗ୍ରାହୀ, ଫକୀରମୋହନଙ୍କ ଆତ୍ମଜୀବନଚରିତ, ଗୋଦାବରୀଶ ମିଶ୍ର (ଅର୍ଦ୍ଧଶତାବ୍ଦୀର ଓଡ଼ିଶା)।" },
+      { id: 9, title: "ସାହିତ୍ୟତତ୍ତ୍ୱ ଓ ଓଡ଼ିଆ ସମାଲୋଚନା", enTitle: "Literary Theory & Odia Criticism", syllabus: "ଭାରତୀୟ କାବ୍ୟତତ୍ତ୍ୱ (ରସ, ଅଳଙ୍କାର, ଧ୍ୱନି, ରୀତି, ବକ୍ରୋକ୍ତି), ପାଶ୍ଚାତ୍ୟ ସାହିତ୍ୟତତ୍ତ୍ୱ (ଆରିଷ୍ଟୋଟଲ୍, ଲଞ୍ଜାଇନସ୍, କ୍ଲାସିସିଜମ୍, ରୋମାଣ୍ଟିସିଜମ୍), ଓଡ଼ିଆ ସମାଲୋଚନା ଧାରା।" },
+      { id: 10, title: "ଓଡ଼ିଆ ଲୋକସାହିତ୍ୟ ଓ ଲୋକସଂସ୍କୃତି", enTitle: "Odia Folk Literature & Culture", syllabus: "ଲୋକଗୀତ (କାନ୍ଦଣା, ଦୋଳିଗୀତ, ଚକୁଳିଆ ପଣ୍ଡା), ଲୋକକଥା, ଢଗଢମାଳି, ପ୍ରବାଦ-ପ୍ରବଚନ, ଲୋକନାଟ୍ୟ (ପାଲା, ଦାସକାଠିଆ, ଛଉ, ପ୍ରହ୍ଲାଦ ନାଟକ, ଦଣ୍ଡନାଟ)।" }
+    ];
+
+    // Unit-isolated fact banks (Anti-Unit Protection: each unit exclusively uses its own verified concepts)
+    const PAPER1_UNIT_FACTS = {
+      1: [
+        ["Memory Level of Teaching", "Herbart", "Focuses on rote recall, retention, and reproduction of facts without deep analysis."],
+        ["Understanding Level of Teaching", "Morrison", "Emphasizes grasping relationships, generalizations, and meaningful application of concepts."],
+        ["Reflective Level of Teaching", "Hunt", "Represents the highest problem-centric level involving critical thinking and independent inquiry."],
+        ["SWAYAM Platform", "4 Quadrants (Video, Reading, Self-Assessment, Discussion)", "Government of India MOOC initiative providing free online courses from Class 9 to Post-Graduation."],
+        ["Formative Evaluation", "Continuous feedback during instruction", "Conducted during the learning process to diagnose difficulties and improve teaching-learning."],
+        ["Summative Evaluation", "End-of-term grading and certification", "Judges overall learner achievement after completion of an instructional unit or course."],
+        ["Diagnostic Evaluation", "Identifying persistent learning gaps", "Pinpoints specific root causes of recurring student errors for remedial action."],
+        ["Choice Based Credit System (CBCS)", "Learner-centric cafeteria approach", "Allows students to choose core, elective, and skill-enhancement courses across disciplines."],
+        ["Bloom's Cognitive Taxonomy (Revised)", "Remember, Understand, Apply, Analyze, Evaluate, Create", "Anderson & Krathwohl revised Bloom's taxonomy placing 'Create' at the highest cognitive level."],
+        ["Andragogy", "Adult learning theory by Malcolm Knowles", "Assumes adult learners are self-directed, experienced, and problem-centered."],
+        ["Micro-teaching", "Scaled-down teaching encounter", "Developed at Stanford University (Dwight Allen) to practice specific teaching skills in 5–10 minutes."],
+        ["Norm-Referenced Testing", "Comparing a student's rank with peers", "Determines relative standing (percentile) within a reference group rather than fixed mastery."]
+      ],
+      2: [
+        ["Positivism", "Objective empirical observation and measurement", "Holds that authentic knowledge derives from verifiable sensory data and scientific laws."],
+        ["Post-Positivism", "Critical realism acknowledging researcher fallibility", "Accepts that reality exists independently but can only be known probabilistically."],
+        ["Experimental Research", "Manipulation of independent variable and control", "Establishes cause-and-effect relationships through random assignment and control groups."],
+        ["Ex-Post Facto Research", "Studying causes after the effect has occurred", "Non-manipulative design where independent variables have already happened naturally."],
+        ["Action Research", "Plan → Act → Observe → Reflect cycle", "Immediate local problem-solving conducted by practitioners such as teachers in classrooms."],
+        ["Type I Error (Alpha)", "Rejecting a true null hypothesis", "A false positive error controlled by setting the significance level (e.g., α = 0.05)."],
+        ["Type II Error (Beta)", "Failing to reject a false null hypothesis", "A false negative error reduced by increasing sample size and statistical power."],
+        ["Stratified Random Sampling", "Dividing heterogeneous population into homogeneous strata", "Ensures proportional representation from every subgroup before random selection."],
+        ["Snowball Sampling", "Non-probability referral-based sampling", "Used when studying hard-to-reach or hidden populations via participant referrals."],
+        ["Ethnography", "Immersive cultural study in natural settings", "Qualitative method relying on participant observation to understand group culture."],
+        ["APA Citation Style", "Author-Date in-text citation format", "Standard referencing style of the American Psychological Association used in social sciences."],
+        ["Plagiarism Ethics (UGC 2018)", "Up to 10% similarity is Level 0 (minor)", "UGC regulations mandate strict originality checks and penalize unattributed copying."]
+      ],
+      3: [
+        ["Main Idea Identification", "Central unifying thesis of the passage", "Distinguishes the overarching argument from supporting examples or minor details."],
+        ["Inference Question", "Logical conclusion implied but not directly stated", "Requires synthesizing textual clues without importing unsupported outside assumptions."],
+        ["Author's Tone", "Attitude conveyed through diction and framing", "Identified via qualifying words—whether analytical, skeptical, laudatory, or objective."],
+        ["Contextual Vocabulary", "Meaning derived from surrounding sentence cues", "Words often carry nuanced academic meanings defined by the passage's context."],
+        ["Strengthening an Argument", "Providing evidence that supports the hidden assumption", "Increases the logical validity of the author's conclusion within the passage."],
+        ["Weakening an Argument", "Introducing a counter-example against a core premise", "Undermines the link between the passage's evidence and its conclusion."],
+        ["Fact vs. Opinion", "Verifiable data vs. value judgment", "Critical reading separates objective empirical claims from subjective viewpoints."],
+        ["Cohesion and Coherence", "Logical flow and transitional connectors", "Words like 'however', 'nevertheless', and 'consequently' signal argument shifts."],
+        ["Skimming Technique", "Rapidly reading for overall gist", "Focuses on topic sentences, headings, and conclusions to grasp structure quickly."],
+        ["Scanning Technique", "Searching rapidly for specific keywords or dates", "Used to locate exact factual details needed to answer direct comprehension items."],
+        ["Paraphrasing Accuracy", "Restating meaning without distorting scope", "Avoids extreme qualifiers ('always', 'never') unless explicitly stated in the text."],
+        ["Title Selection", "Concise summary capturing full passage scope", "Rejects options that are either too broad or cover only a single paragraph."]
+      ],
+      4: [
+        ["Shannon-Weaver Model", "Linear mathematical model with Noise", "Includes Information Source, Transmitter, Channel, Noise, Receiver, and Destination."],
+        ["Berlo's SMCR Model", "Source, Message, Channel, Receiver", "Emphasizes communication skills, attitudes, knowledge, social system, and culture."],
+        ["Semantic Barrier", "Misunderstanding due to jargon or ambiguous words", "Occurs when sender and receiver attach different meanings to the same symbols."],
+        ["Kinesics", "Non-verbal communication via body movements", "Includes gestures, posture, facial expressions, and eye contact."],
+        ["Proxemics", "Use of personal space and distance", "Coined by Edward T. Hall to classify intimate, personal, social, and public zones."],
+        ["Paralanguage", "Vocal cues such as pitch, tone, and pace", "Conveys emotion and emphasis alongside spoken words."],
+        ["Chronemics", "Role of time in communication", "Reflects punctuality, pauses, and cultural attitudes toward time."],
+        ["Grapevine Communication", "Informal, fast-spreading organizational network", "Operates outside official hierarchies and often carries rumors alongside updates."],
+        ["Transactional Model", "Simultaneous sending and receiving with feedback", "Views communicators as co-creators of shared meaning in a dynamic context."],
+        ["Classroom Communication", "Empathy, clarity, and two-way feedback", "Effective teaching minimizes psychological noise and encourages active student response."],
+        ["Gatekeeping in Mass Media", "Filtering and selecting news for public broadcast", "Editors and media institutions decide which stories receive prominence."],
+        ["Dyadic Communication", "Direct interpersonal exchange between two individuals", "Allows immediate verbal and non-verbal feedback with high personalization."]
+      ],
+      5: [
+        ["Arithmetic Progression (AP)", "Constant common difference between consecutive terms", "The nth term is given by a + (n − 1)d."],
+        ["Geometric Progression (GP)", "Constant common ratio between consecutive terms", "The nth term is given by a × r^(n − 1)."],
+        ["Simple Interest Formula", "SI = (P × R × T) / 100", "Interest is calculated solely on the original principal amount."],
+        ["Compound Interest", "Interest earned on both principal and accumulated interest", "Amount A = P(1 + R/100)^T grows exponentially over compounding periods."],
+        ["Average Speed (Equal Distances)", "Harmonic mean: 2xy / (x + y)", "When equal distances are covered at speeds x and y, average speed is not (x+y)/2."],
+        ["Profit Percentage", "((SP − CP) / CP) × 100", "Always calculated with Cost Price (CP) as the base unless specified otherwise."],
+        ["Successive Percentage Change", "a + b + (ab / 100)%", "Gives the net percentage increase or decrease after two sequential changes."],
+        ["Ratio and Proportion", "Product of extremes equals product of means", "If a : b :: c : d, then a × d = b × c."],
+        ["Time and Work Rule", "Work rate is inversely proportional to time taken", "If A finishes in x days, A's 1-day work is 1/x."],
+        ["Coding-Decoding Pattern", "Positional letter shifts (A=1 to Z=26)", "Systematic forward/backward shifts or reverse alphabet pairs (A↔Z, B↔Y)."],
+        ["Prime Number Series", "2, 3, 5, 7, 11, 13, 17, 19...", "2 is the only even prime number; 1 is neither prime nor composite."],
+        ["Blood Relation Analysis", "Generation-tree mapping for maternal/paternal links", "Separates generations cleanly to resolve complex indirect family descriptions."]
+      ],
+      6: [
+        ["Classical Square of Opposition", "Contradictory, Contrary, Subcontrary, Subalternation", "Maps logical relations among A (All S are P), E (No S are P), I (Some S are P), and O (Some S are not P)."],
+        ["Contradictory Propositions", "A–O and E–I pairs", "Cannot both be true and cannot both be false simultaneously."],
+        ["Contrary Propositions", "A (Universal Affirmative) and E (Universal Negative)", "Cannot both be true, though both can be false at the same time."],
+        ["Deductive Argument", "Conclusion follows necessarily from premises", "Evaluated strictly as Valid/Invalid and Sound/Unsound."],
+        ["Inductive Argument", "Conclusion is probable based on observed evidence", "Evaluated as Strong/Weak and Cogent/Uncogent rather than valid/invalid."],
+        ["Nyaya Pramanas (4 Sources)", "Pratyaksha, Anumana, Upamana, Shabda", "Classical Nyaya epistemology accepts Perception, Inference, Comparison, and Verbal Testimony."],
+        ["Anumana (Inference) Structure", "Paksha (Minor), Sadhya (Major), Hetu (Middle)", "Vyapti is the invariable concomitance between Hetu (smoke) and Sadhya (fire)."],
+        ["Hetvabhasa (Fallacies of Inference)", "Savyabhichara, Viruddha, Satpratipaksha, Asiddha, Badhita", "Five classical Nyaya fallacies where the middle term fails to prove the conclusion."],
+        ["Arthapatti (Postulation)", "Accepted by Mimamsa and Advaita Vedanta", "Presuming an unperceived fact (e.g., eating at night) to resolve an apparent contradiction."],
+        ["Anupalabdhi (Non-cognition)", "Knowledge of absence (e.g., no jar on the table)", "Accepted as an independent Pramana by Bhatta Mimamsa and Advaita Vedanta."],
+        ["Fallacy of Undistributed Middle", "Middle term is not distributed in either premise", "A formal syllogistic fallacy invalidating the deductive link between major and minor terms."],
+        ["Ad Hominem Fallacy", "Attacking the person instead of the argument", "An informal fallacy of relevance diverting attention from logical substance."]
+      ],
+      7: [
+        ["Percentage Growth Calculation", "((New − Old) / Old) × 100", "Always uses the base/previous year value in the denominator."],
+        ["Pie Chart Central Angle", "(Component Value / Total Value) × 360°", "Represents proportional share of parts within a 100% circular whole."],
+        ["Histogram vs. Bar Chart", "Continuous class intervals with no gaps", "Histograms display frequency distributions of continuous quantitative data."],
+        ["Arithmetic Mean", "Sum of observations divided by number of observations", "Sensitive to extreme outliers in a dataset."],
+        ["Median", "Middle value of an ordered dataset", "Robust measure of central tendency unaffected by extreme values."],
+        ["Weighted Average", "Σ(value × weight) / Σ(weight)", "Used when combining group averages of unequal sample sizes."],
+        ["Ratio Comparison in Tables", "Simplifying two quantities to lowest common terms", "Allows rapid cross-year or cross-category proportionality checks."],
+        ["CAGR Concept", "Compound Annual Growth Rate", "Measures smoothed annualized growth rate over multiple time periods."],
+        ["Primary vs. Secondary Data", "First-hand collection vs. pre-existing records", "Census reports and published journals are secondary data sources."],
+        ["Data Governance", "Quality, privacy, security, and availability of data", "Ensures ethical management and compliance across institutional datasets."],
+        ["Percentage Points vs. Percent", "Absolute difference between two percentages", "Moving from 10% to 15% is a 5 percentage-point rise, which equals a 50% relative increase."],
+        ["Line Graph Interpretation", "Tracking continuous trends over time", "Steeper upward slope indicates a higher rate of increase between intervals."]
+      ],
+      8: [
+        ["RAM (Random Access Memory)", "Volatile primary memory for active execution", "Loses stored data immediately when power is turned off."],
+        ["ROM (Read-Only Memory)", "Non-volatile firmware storage (BIOS/UEFI)", "Retains essential startup instructions even without power."],
+        ["Cache Memory", "Ultra-fast SRAM between CPU and main memory", "Stores frequently accessed instructions to reduce processor wait time."],
+        ["HTTP vs. HTTPS", "TLS/SSL encryption for secure web transmission", "HTTPS protects data integrity and confidentiality between browser and server."],
+        ["SMTP Protocol", "Simple Mail Transfer Protocol for sending emails", "Works alongside POP3 or IMAP which handle email retrieval."],
+        ["DNS (Domain Name System)", "Translates domain names into IP addresses", "Acts as the internet's directory mapping human-readable URLs to numeric IPs."],
+        ["Phishing Attack", "Deceptive emails/sites stealing credentials", "Social engineering threat impersonating trusted institutions."],
+        ["Binary to Decimal Conversion", "Positional powers of base 2", "For example, binary 1010 equals (1×8)+(0×4)+(1×2)+(0×1) = 10."],
+        ["SWAYAM PRABHA", "Group of DTH educational TV channels via GSAT-15", "Telecasts 24×7 curriculum-based higher education content across India."],
+        ["NAD (National Academic Depository)", "24×7 online storehouse of academic awards", "Integrated with DigiLocker for verified digital degrees and marksheets."],
+        ["Firewall", "Network security filter monitoring traffic", "Blocks unauthorized access based on predefined security rules."],
+        ["LAN vs. WAN", "Local Area Network vs. Wide Area Network", "LAN covers a building/campus while WAN spans cities or countries (e.g., Internet)."]
+      ],
+      9: [
+        ["Millennium Development Goals (MDGs)", "8 Goals for 2000–2015", "Focused on eradicating extreme poverty, universal primary education, and health."],
+        ["Sustainable Development Goals (SDGs)", "17 Goals and 169 Targets for 2015–2030", "UN Agenda 2030 balancing economic growth, social inclusion, and environmental protection."],
+        ["Montreal Protocol (1987)", "Phasing out Ozone-Depleting Substances (CFCs)", "Most successful international environmental treaty protecting stratospheric ozone."],
+        ["Kyoto Protocol (1997)", "Binding GHG emission reduction targets (Annex I)", "Introduced Clean Development Mechanism (CDM) and carbon trading."],
+        ["Paris Agreement (2015)", "Limit global warming well below 2°C (aim 1.5°C)", "Uses Nationally Determined Contributions (NDCs) reviewed every five years."],
+        ["International Solar Alliance (ISA)", "Headquartered in Gurugram, India", "Jointly launched by India and France at COP21 to promote solar energy."],
+        ["Primary vs. Secondary Pollutants", "Direct emission vs. atmospheric chemical reaction", "Tropospheric Ozone (O3) and PAN are secondary pollutants formed in photochemical smog."],
+        ["PM2.5 Particulate Matter", "Fine inhalable particles ≤ 2.5 micrometers", "Penetrates deep into lung alveoli and bloodstream causing cardiopulmonary harm."],
+        ["Eutrophication", "Excess nutrient (N, P) enrichment in water bodies", "Triggers algal blooms that deplete dissolved oxygen (high BOD) and kill aquatic life."],
+        ["Biodiversity Hotspots in India", "Himalaya, Western Ghats, Indo-Burma, Sundaland", "Regions with high species endemism facing severe habitat threat."],
+        ["Rio Earth Summit (1992)", "Agenda 21, UNFCCC, and CBD", "Landmark UN Conference on Environment and Development in Rio de Janeiro."],
+        ["Greenhouse Gases (GHGs)", "CO2, CH4, N2O, CFCs, and Water Vapour", "Trap outgoing long-wave infrared radiation warming Earth's lower atmosphere."]
+      ],
+      10: [
+        ["Takshashila University", "Ancient center of learning (Chanakya, Panini, Charaka)", "Famous for individualized mentorship in medicine, statecraft, and grammar."],
+        ["Nalanda Mahavihara", "Founded by Kumaragupta I in Bihar", "Renowned international Buddhist residential university visited by Xuanzang."],
+        ["Wood's Despatch (1854)", "Magna Carta of English Education in India", "Recommended establishing universities in Calcutta, Bombay, and Madras (1857)."],
+        ["Radhakrishnan Commission (1948–49)", "First Post-Independence University Education Commission", "Recommended establishing the University Grants Commission (UGC)."],
+        ["Kothari Commission (1964–66)", "10+2+3 education structure & 6% GDP spend", "Report titled 'Education and National Development' emphasized common school system."],
+        ["UGC Act (1956)", "Statutory body for university standards and grants", "Coordinates, determines, and maintains standards of higher education in India."],
+        ["NAAC (1994)", "National Assessment and Accreditation Council", "Autonomous UGC body in Bengaluru assessing institutional quality and grades."],
+        ["NEP 2020 Higher Education", "50% GER by 2035 & HECI umbrella regulator", "Introduces Academic Bank of Credits (ABC) and multidisciplinary 4-year UG degrees."],
+        ["NIRF (2015)", "National Institutional Ranking Framework", "Ranks institutions on TLR, RP, GO, OI, and Perception parameters."],
+        ["AICTE (1987 Statutory)", "All India Council for Technical Education", "Regulates engineering, management, pharmacy, and architecture education."],
+        ["NCTE", "National Council for Teacher Education", "Statutory body overseeing standards of B.Ed., M.Ed., and teacher training programs."],
+        ["RUSA (Rashtriya Uchchatar Shiksha Abhiyan)", "Centrally Sponsored Scheme for State Universities", "Provides strategic funding to improve access, equity, and excellence in state HEIs."]
+      ]
+    };
+
+    const PAPER2_ODIA_UNIT_FACTS = {
+      1: [
+        ["ଓଡ଼ିଆ ଭାଷାର ଉତ୍ପତ୍ତି", "ପୂର୍ବ ମାଗଧୀ ଅପଭ୍ରଂଶ", "ଓଡ଼ିଆ ଭାଷା ପ୍ରାଚୀନ ଭାରତୀୟ ଆର୍ଯ୍ୟଭାଷାରୁ ପ୍ରାକୃତ ଓ ପୂର୍ବ ମାଗଧୀ ଅପଭ୍ରଂଶ ଦେଇ ବିକଶିତ ହୋଇଛି।"],
+        ["ଉରଜାମ୍ ଶିଳାଲେଖ (୧୦୫୧ ଖ୍ରୀ.)", "ପ୍ରାଚୀନତମ ଓଡ଼ିଆ ଶିଳାଲେଖ ମଧ୍ୟରୁ ଅନ୍ୟତମ", "ଓଡ଼ିଆ ଭାଷାର ପ୍ରାଚୀନତମ ଅଭିଲେଖଗତ ପ୍ରମାଣ ଭାବେ ଉରଜାମ୍ ଓ ଭୁବନେଶ୍ୱର ଶିଳାଲେଖ ପରିଚିତ।"],
+        ["ଓଡ଼ିଆ ଭାଷାକୁ ଶାସ୍ତ୍ରୀୟ ମାନ୍ୟତା", "୨୦୧୪ ମସିହା (ଭାରତର ଷଷ୍ଠ ଶାସ୍ତ୍ରୀୟ ଭାଷା)", "ଭାରତ ସରକାର ୨୦ ଫେବୃଆରୀ ୨୦୧୪ରେ ଓଡ଼ିଆକୁ ଶାସ୍ତ୍ରୀୟ ଭାଷାର ମାନ୍ୟତା ପ୍ରଦାନ କରିଥିଲେ।"],
+        ["ଓଡ଼ିଆ ଶବ୍ଦଭଣ୍ଡାରର ଚାରି ଭାଗ", "ତତ୍ସମ, ତଦ୍ଭବ, ଦେଶଜ ଓ ବୈଦେଶିକ", "ସଂସ୍କୃତରୁ ଅପରିବର୍ତ୍ତିତ ଶବ୍ଦ ତତ୍ସମ ଏବଂ ପରିବର୍ତ୍ତିତ ଶବ୍ଦ ତଦ୍ଭବ ଅଟେ।"],
+        ["ସମ୍ବଲପୁରୀ / ପଶ୍ଚିମ ଓଡ଼ିଆ", "ଓଡ଼ିଆର ପ୍ରମୁଖ ଆଞ୍ଚଳିକ ଉପଭାଷା", "ପଶ୍ଚିମ ଓଡ଼ିଶାରେ ପ୍ରଚଳିତ ଏହି ଉପଭାଷାର ସ୍ୱତନ୍ତ୍ର ଧ୍ୱନି ଓ କ୍ରିୟାପଦ ବୈଶିଷ୍ଟ୍ୟ ଅଛି।"],
+        ["ଓଡ଼ିଆ ସ୍ୱରଧ୍ୱନି ସଂଖ୍ୟା", "୬ଟି ମୌଳିକ ଶୁଦ୍ଧ ସ୍ୱରଧ୍ୱନି (ଅ, ଆ, ଇ, ଉ, ଏ, ଓ)", "ଭାଷାବିଜ୍ଞାନ ଦୃଷ୍ଟିରୁ ଓଡ଼ିଆରେ ଛଅଟି ଶୁଦ୍ଧ ମୌଳିକ ସ୍ୱରଧ୍ୱନି ଉଚ୍ଚାରିତ ହୁଏ।"],
+        ["ମୂର୍ଦ୍ଧନ୍ୟ 'ଳ' ଧ୍ୱନି", "ଓଡ଼ିଆ ଭାଷାର ସ୍ୱତନ୍ତ୍ର ଧ୍ୱନିତାତ୍ତ୍ୱିକ ବୈଶିଷ୍ଟ୍ୟ", "ବଙ୍ଗଳା ଓ ଅହମୀୟା ଅପେକ୍ଷା ଓଡ଼ିଆରେ 'ଳ' ର ସ୍ପଷ୍ଟ ଉଚ୍ଚାରଣ ଦ୍ରାବିଡ଼ ପ୍ରଭାବ ଓ ବୈଦିକ ପରମ୍ପରା ଦର୍ଶାଏ।"],
+        ["ଓଡ଼ିଆ ଭାଷାତତ୍ତ୍ୱର ପ୍ରଥମ ଗବେଷକ", "ଜନ୍ ବିମ୍ସ (John Beames)", "ଜନ୍ ବିମ୍ସଙ୍କ 'Comparative Grammar of the Modern Aryan Languages of India' ଓଡ଼ିଆ ଭାଷାର ସ୍ୱାତନ୍ତ୍ର୍ୟ ପ୍ରତିଷ୍ଠା କରିଥିଲା।"],
+        ["ଓଡ଼ିଆ ବାକ୍ୟଗଠନ କ୍ରମ", "କର୍ତ୍ତା + କର୍ମ + କ୍ରିୟା (SOV)", "ଭାରତୀୟ ଆର୍ଯ୍ୟଭାଷା ପରି ଓଡ଼ିଆ ବାକ୍ୟରେ କ୍ରିୟାପଦ ସାଧାରଣତଃ ଶେଷରେ ବସେ।"],
+        ["ବିଭକ୍ତି ଓ କାରକ", "ସାତୋଟି ବିଭକ୍ତି ଓ ଛଅଟି କାରକ", "ସମ୍ବନ୍ଧ ପଦରେ ଷଷ୍ଠୀ ବିଭକ୍ତି ହୁଏ, କିନ୍ତୁ ଏହା କାରକ ନୁହେଁ।"],
+        ["ଦ୍ରାବିଡ଼ ଓ ଅଷ୍ଟ୍ରିକ୍ ପ୍ରଭାବ", "ଦେଶଜ ଶବ୍ଦଭଣ୍ଡାରର ମୂଳ ଉତ୍ସ", "ଶବର, ସାନ୍ତାଳ ଓ ତେଲୁଗୁ ଭାଷାର ଅନେକ ଶବ୍ଦ ଓଡ଼ିଆ ଦେଶଜ ଶବ୍ଦଭଣ୍ଡାରକୁ ସମୃଦ୍ଧ କରିଛି।"],
+        ["ମାଦଳା ପାଞ୍ଜି", "ପ୍ରାଚୀନ ଓଡ଼ିଆ ଗଦ୍ୟର ଗୁରୁତ୍ୱପୂର୍ଣ୍ଣ ନିଦର୍ଶନ", "ଶ୍ରୀଜଗନ୍ନାଥ ମନ୍ଦିରର ଇତିବୃତ୍ତ 'ମାଦଳା ପାଞ୍ଜି' ପ୍ରାଚୀନ ଓଡ଼ିଆ ଗଦ୍ୟଭାଷାର ଐତିହାସିକ ଦସ୍ତାବିଜ୍।"]
+      ],
+      2: [
+        ["ଚର୍ଯ୍ୟାପଦ (ଚର୍ଯ୍ୟାଗୀତିକା)", "ବୌଦ୍ଧ ସିଦ୍ଧାଚାର୍ଯ୍ୟ (ଲୁଇପା, କାହ୍ନୁପା, ଶବରପା)", "ହରପ୍ରସାଦ ଶାସ୍ତ୍ରୀ ୧୯୦୭ରେ ନେପାଳ ରାଜଦରବାରରୁ ଚର୍ଯ୍ୟାପଦ ଆବିଷ୍କାର କରିଥିଲେ।"],
+        ["ଆଦିକବି ସାରଳା ଦାସ", "ଓଡ଼ିଆ ମହାଭାରତ, ବିଲଙ୍କା ରାମାୟଣ, ଚଣ୍ଡୀପୁରାଣ", "ପଞ୍ଚଦଶ ଶତାବ୍ଦୀରେ କପିଳେନ୍ଦ୍ର ଦେବଙ୍କ ସମୟରେ ସାରଳା ଦାସ ଓଡ଼ିଆ ଜାତିର ଆଦିକବି ଭାବେ ପରିଚିତ।"],
+        ["ରୁଦ୍ରସୁଧାନିଧି", "ନାରାୟଣାନନ୍ଦ ଅବଧୂତ ସ୍ୱାମୀ", "ପ୍ରାଚୀନ ଓଡ଼ିଆ ଗଦ୍ୟ-ପଦ୍ୟ ମିଶ୍ରିତ ଅଲୌକିକ ରଚନା ଭାବେ 'ରୁଦ୍ରସୁଧାନିଧି' ପ୍ରସିଦ୍ଧ।"],
+        ["ଜଗନ୍ନାଥ ଦାସ", "ଓଡ଼ିଆ ଭାଗବତ (ନବାକ୍ଷରୀ ବୃତ୍ତ)", "ଅତିବଡ଼ୀ ଜଗନ୍ନାଥ ଦାସଙ୍କ ଭାଗବତ ଓଡ଼ିଶାର ଘରେ ଘରେ ଓ ଭାଗବତ ଟୁଙ୍ଗୀରେ ପୂଜିତ।"],
+        ["ବଳରାମ ଦାସ", "ଜଗମୋହନ ରାମାୟଣ (ଦାଣ୍ଡି ରାମାୟଣ) ଓ ଲକ୍ଷ୍ମୀପୁରାଣ", "ମତ୍ତ ବଳରାମ ଦାସ ପଞ୍ଚସଖାଙ୍କ ମଧ୍ୟରେ ଜ୍ୟେଷ୍ଠ ଏବଂ ଓଡ଼ିଆରେ ପ୍ରଥମ ନାରୀବାଦୀ ଚେତନାର ସ୍ରଷ୍ଟା।"],
+        ["ଅଚ୍ୟୁତାନନ୍ଦ ଦାସ", "ହରିବଂଶ, ଶୂନ୍ୟସଂହିତା ଓ ମାଳିକା", "ମହାପୁରୁଷ ଅଚ୍ୟୁତାନନ୍ଦ ପଞ୍ଚସଖା ଯୁଗର ଶ୍ରେଷ୍ଠ ଯୋଗୀ ଓ ଶୂନ୍ୟବାଦୀ ଦାର୍ଶନିକ ଥିଲେ।"],
+        ["ଯଶୋବନ୍ତ ଦାସ", "ପ୍ରେମଭକ୍ତି ବ୍ରହ୍ମଗୀତା ଓ ଗୋବିନ୍ଦଚନ୍ଦ୍ର ଗୀତ", "ପଞ୍ଚସଖାଙ୍କ ଅନ୍ୟତମ କବି ଯଶୋବନ୍ତ ଦାସ ନାଥ ଓ ବୈଷ୍ଣବ ଧାରାର ସମନ୍ୱୟ କରିଥିଲେ।"],
+        ["ଅନନ୍ତ ଦାସ", "ହେତୁ ଉଦୟ ଭାଗବତ ଓ ଶୂନ୍ୟନାମ ଭେଦ", "ଶିଶୁ ଅନନ୍ତ ଦାସ ପଞ୍ଚସଖା ଗୋଷ୍ଠୀର ପଞ୍ଚମ ସଖା ଭାବେ ପରିଚିତ।"],
+        ["କଳସା ଚଉତିଶା", "ବତ୍ସା ଦାସ", "ପ୍ରାଚୀନ ଓଡ଼ିଆ ସାହିତ୍ୟର ପ୍ରଥମ ପୂର୍ଣ୍ଣାଙ୍ଗ ଚଉତିଶା ରଚନା ଭାବେ 'କଳସା ଚଉତିଶା' ପରିଗଣିତ।"],
+        ["କୋଇଲି ସାହିତ୍ୟ", "ମାର୍କଣ୍ଡ ଦାସଙ୍କ 'କେଶବ କୋଇଲି'", "ଚଉତିଶା ଶୈଳୀରେ ରଚିତ 'କେଶବ କୋଇଲି' ଓଡ଼ିଆ କୋଇଲି ସାହିତ୍ୟର ପ୍ରାଚୀନତମ ନିଦର୍ଶନ।"],
+        ["ନାଥ ସାହିତ୍ୟ", "ଗୋରଖନାଥ ଓ ମତ୍ସ୍ୟେନ୍ଦ୍ରନାଥ ପରମ୍ପରା", "ଓଡ଼ିଶାରେ ଯୋଗସାଧନା ଓ 'ଶିଶୁବେଦ' ନାଥ ସାହିତ୍ୟର ପ୍ରମୁଖ ଅବଦାନ।"],
+        ["ପଞ୍ଚସଖା ଦର୍ଶନ", "ପିଣ୍ଡବ୍ରହ୍ମାଣ୍ଡ ତତ୍ତ୍ୱ ଓ ଜ୍ଞାନମିଶ୍ରା ଭକ୍ତି", "ପଞ୍ଚସଖାମାନେ ଶ୍ରୀଜଗନ୍ନାଥଙ୍କୁ ଶୂନ୍ୟବ୍ରହ୍ମ ରୂପେ ଉପାସନା କରୁଥିଲେ।"]
+      ],
+      3: [
+        ["କବିସମ୍ରାଟ ଉପେନ୍ଦ୍ର ଭଞ୍ଜ", "ବୈଦେହୀଶ ବିଳାସ, ଲାବଣ୍ୟବତୀ, କୋଟିବ୍ରହ୍ମାଣ୍ଡ ସୁନ୍ଦରୀ", "ଉପେନ୍ଦ୍ର ଭଞ୍ଜ ରୀତିଯୁଗର ଶ୍ରେଷ୍ଠ କବି; 'ବୈଦେହୀଶ ବିଳାସ' ର ପ୍ରତି ପଦ 'ବ' ଅକ୍ଷରରେ ଆରମ୍ଭ।"],
+        ["ଦୀନକୃଷ୍ଣ ଦାସ", "ରସକଲ୍ଲୋଳ ଓ ଆର୍ତ୍ତତ୍ରାଣ ଚଉତିଶା", "'ରସକଲ୍ଲୋଳ' କାବ୍ୟର ପ୍ରତି ପଦ 'କ' ଅକ୍ଷରରେ ଆରମ୍ଭ ହୋଇଛି।"],
+        ["ଅଭିମନ୍ୟୁ ସାମନ୍ତସିଂହାର", "ବିଦଗ୍ଧ ଚିନ୍ତାମଣି", "ରାଧାକୃଷ୍ଣଙ୍କ ପ୍ରେମ ଓ ଗୌଡ଼ୀୟ ବୈଷ୍ଣବ ରସତତ୍ତ୍ୱ 'ବିଦଗ୍ଧ ଚିନ୍ତାମଣି'ର ମୁଖ୍ୟ ବିଷୟ।"],
+        ["କବିସୂର୍ଯ୍ୟ ବଳଦେବ ରଥ", "କିଶୋରଚନ୍ଦ୍ରାନନ୍ଦ ଚମ୍ପୂ", "ଓଡ଼ିଆ ସଂଗୀତ ଓ ଚମ୍ପୂ ସାହିତ୍ୟରେ 'କ' ରୁ 'କ୍ଷ' ପର୍ଯ୍ୟନ୍ତ ୩୪ଟି ଗୀତର ଅପୂର୍ବ ସୃଷ୍ଟି।"],
+        ["ଗୋପାଳକୃଷ୍ଣ ପଟ୍ଟନାୟକ", "ଓଡ଼ିଆ ବୈଷ୍ଣବ ପଦାବଳୀର ଶ୍ରେଷ୍ଠ କବି", "ପାରଳାଖେମୁଣ୍ଡିର ଗୋପାଳକୃଷ୍ଣଙ୍କ ପଦାବଳୀରେ ବାତ୍ସଲ୍ୟ ଓ ମଧୁର ରସର ଚରମ ଉତ୍କର୍ଷ ଦେଖାଯାଏ।"],
+        ["ଭୀମ ଭୋଇ", "ସ୍ତୁତି ଚିନ୍ତାମଣି ଓ ବ୍ରହ୍ମନିରୂପଣ ଗୀତା", "ମହିମା ଧର୍ମର ପ୍ରଚାରକ ସନ୍ଥକବି ଭୀମ ଭୋଇଙ୍କ 'ମୋ ଜୀବନ ପଛେ ନର୍କେ ପଡ଼ିଥାଉ' ବିଶ୍ୱପ୍ରସିଦ୍ଧ।"],
+        ["ଭକ୍ତକବି ସାଲବେଗ", "ଆହେ ନୀଳଶୈଳ ଓ ଜଗନ୍ନାଥ ଭଜନ", "ମୁସଲମାନ ପରିବାରରେ ଜନ୍ମିତ ସାଲବେଗ ଓଡ଼ିଆ ଭକ୍ତି ସାହିତ୍ୟର ଅମର ଭଜନ ସ୍ରଷ୍ଟା।"],
+        ["ବ୍ରଜନାଥ ବଡ଼ଜେନା", "ସମର ତରଙ୍ଗ ଓ ଚତୁର ବିନୋଦ", "'ଚତୁର ବିନୋଦ' ରୀତିଯୁଗୀୟ ଓଡ଼ିଆ ଗଦ୍ୟ-କଥାସାହିତ୍ୟର ବିଶିଷ୍ଟ କୃତି।"],
+        ["ଧନଞ୍ଜୟ ଭଞ୍ଜ", "ରଘୁନାଥ ବିଳାସ ଓ ଇଚ୍ଛାବତୀ", "ଘୁମୁସର ରାଜବଂଶର କବି ଧନଞ୍ଜୟ ଭଞ୍ଜ ଉପେନ୍ଦ୍ର ଭଞ୍ଜଙ୍କ ପିତାମହ ଥିଲେ।"],
+        ["ବନମାଳୀ ଦାସ", "ଭଜନ ଓ ଚଉପଦୀ ସମ୍ରାଟ", "'କେଡ଼େ ଛନ୍ଦ ଜାଣେ ଲୋ ସହି' ପରି ଅମର କୃଷ୍ଣଭକ୍ତି ଗୀତର ରଚୟିତା।"],
+        ["ରୀତିଯୁଗର ପ୍ରମୁଖ ବୈଶିଷ୍ଟ୍ୟ", "ଶବ୍ଦାଳଙ୍କାର, ଯମକ, ଶ୍ଳେଷ ଓ ଶୃଙ୍ଗାର ରସ", "ଆଳଙ୍କାରିକ ପାଣ୍ଡିତ୍ୟ ଓ ଛନ୍ଦ-ବୈଚିତ୍ର୍ୟ ରୀତିଯୁଗୀୟ କାବ୍ୟର ପ୍ରାଣ।"],
+        ["ସଦାନନ୍ଦ କବିସୂର୍ଯ୍ୟ ବ୍ରହ୍ମା", "ପ୍ରେମତରଙ୍ଗିଣୀ ଓ ଯୁଗଳ ରସାମୃତ", "ଅଷ୍ଟାଦଶ ଶତାବ୍ଦୀର ପ୍ରମୁଖ ବୈଷ୍ଣବ କବି ଓ ଅଭିମନ୍ୟୁ ସାମନ୍ତସିଂହାରଙ୍କ ଗୁରୁ।"]
+      ],
+      4: [
+        ["କବିବର ରାଧାନାଥ ରାୟ", "ଚିଲିକା, ମହାଯାତ୍ରା, ଚନ୍ଦ୍ରଭାଗା, ଦରବାର", "ଆଧୁନିକ ଓଡ଼ିଆ କାବ୍ୟଧାରାର ପ୍ରବର୍ତ୍ତକ ରାଧାନାଥ ଅମିତ୍ରାକ୍ଷର ଛନ୍ଦରେ 'ମହାଯାତ୍ରା' ରଚନା କରିଥିଲେ।"],
+        ["ଭକ୍ତକବି ମଧୁସୂଦନ ରାଓ", "ବର୍ଣ୍ଣବୋଧ, ବସନ୍ତ ଗାଥା, କୁସୁମାଞ୍ଜଳି", "ଓଡ଼ିଆରେ ସନେଟ୍ (ଚତୁର୍ଦ୍ଦଶପଦୀ କବିତା) ପ୍ରବର୍ତ୍ତନ କରିଥିଲେ।"],
+        ["ସ୍ୱଭାବକବି ଗଙ୍ଗାଧର ମେହେର", "ତପସ୍ୱିନୀ, ପ୍ରଣୟବଲ୍ଲରୀ, ଇନ୍ଦୁମତୀ, କୀଚକବଧ", "ପ୍ରକୃତି ଓ ନାରୀ-ହୃଦୟର ସୂକ୍ଷ୍ମ ଚିତ୍ରଣ ଗଙ୍ଗାଧରଙ୍କ କାବ୍ୟର ଅନନ୍ୟ ବୈଶିଷ୍ଟ୍ୟ।"],
+        ["ଉତ୍କଳମଣି ଗୋପବନ୍ଧୁ ଦାସ", "ବନ୍ଦୀର ଆତ୍ମକଥା, କାରାକବିତା, ଧର୍ମପଦ", "ସତ୍ୟବାଦୀ ଯୁଗର ପ୍ରାଣପ୍ରତିଷ୍ଠାତା ଓ ଜାତୀୟତାବାଦୀ କବି।"],
+        ["ପଲ୍ଲୀକବି ନନ୍ଦକିଶୋର ବଳ", "ପଲ୍ଲୀଚିତ୍ର, ନିର୍ଝରିଣୀ, ସୀତାବନବାସ", "ଓଡ଼ିଶାର ଗ୍ରାମ୍ୟ ଜୀବନ ଓ ଲୋକସଂସ୍କୃତିକୁ କବିତାରେ ଜୀବନ୍ତ କରିଥିଲେ।"],
+        ["ସବୁଜ ଯୁଗର କବି", "ଅନ୍ନଦାଶଙ୍କର ରାୟ, କାଳିନ୍ଦୀଚରଣ ପାଣିଗ୍ରାହୀ, ବୈକୁଣ୍ଠନାଥ ପଟ୍ଟନାୟକ", "ରୋମାଣ୍ଟିକ୍ ଭାବଧାରା ଓ ଯୌବନର ଜୟଗାନ ସବୁଜ କବିତାର ମୂଳ ସ୍ୱର।"],
+        ["ସଚ୍ଚିଦାନନ୍ଦ ରାଉତରାୟ", "ବାଜି ରାଉତ, ପାଣ୍ଡୁଲିପି, କବିତା-୧୯୬୨", "ପ୍ରଗତିବାଦୀ ଓ ଅତ୍ୟାଧୁନିକ ଓଡ଼ିଆ କବିତାର ଅଗ୍ରଦୂତ; ଜ୍ଞାନପୀଠ ପୁରସ୍କାର ପ୍ରାପ୍ତ।"],
+        ["ରମାକାନ୍ତ ରଥ", "ଶ୍ରୀରାଧା, ସପ୍ତମ ଋତୁ, ସନ୍ଦିଗ୍ଧ ମୃଗୟା", "'ଶ୍ରୀରାଧା' କାବ୍ୟ ପାଇଁ ସରସ୍ୱତୀ ସମ୍ମାନ ଲାଭ କରିଥିଲେ।"],
+        ["ସୀତାକାନ୍ତ ମହାପାତ୍ର", "ଅଷ୍ଟପଦୀ, ଶବ୍ଦର ଆକାଶ, ଚିତ୍ରନଦୀ", "ମିଥ୍ ଓ ଆଦିବାସୀ ଚେତନାର ଅପୂର୍ବ ସମନ୍ୱୟ ପାଇଁ ଜ୍ଞାନପୀଠ ପୁରସ୍କାର ପାଇଥିଲେ।"],
+        ["ମାୟାଧର ମାନସିଂହ", "ଧୂପ, ହେମପୁଷ୍ପ, ଜୀବନ ଚିତା", "ପ୍ରେମିକ କବି ଭାବେ ପରିଚିତ ମାୟାଧର ମାନସିଂହ ସନେଟ୍ ଓ ପ୍ରଣୟ କବିତାର ଶିଳ୍ପୀ।"],
+        ["ଗୁରୁପ୍ରସାଦ ମହାନ୍ତି", "କାଳପୁରୁଷ ଓ ନୂତନ କବିତା", "ଟି.ଏସ୍. ଏଲିଅଟ୍‌ଙ୍କ 'The Waste Land' ପ୍ରଭାବରେ 'କାଳପୁରୁଷ' ରଚନା କରିଥିଲେ।"],
+        ["ରାଜେନ୍ଦ୍ର କିଶୋର ପଣ୍ଡା", "ଶୈଳକଳ୍ପ, ବହୁବ୍ରୀହି, ସତଦ୍ରୁ ଅନେକ", "ସମସାମୟିକ ଓଡ଼ିଆ କବିତାରେ ଭାଷା-ପରୀକ୍ଷଣ ଓ ଦାର୍ଶନିକ ଗଭୀରତା ପାଇଁ ପ୍ରସିଦ୍ଧ।"]
+      ],
+      5: [
+        ["ପଦ୍ମମାଳୀ (୧୮୮୮)", "ଉମେଶଚନ୍ଦ୍ର ସରକାର", "ଓଡ଼ିଆ ସାହିତ୍ୟର ପ୍ରଥମ ପୂର୍ଣ୍ଣାଙ୍ଗ ମୁଦ୍ରିତ ଉପନ୍ୟାସ।"],
+        ["ଛ ମାଣ ଆଠ ଗୁଣ୍ଠ (୧୯୦୨)", "ଫକୀରମୋହନ ସେନାପତି", "ରାମଚନ୍ଦ୍ର ମଙ୍ଗରାଜ, ଚମ୍ପା ଓ ଭଗିଆ-ସାରିଆ ଚରିତ୍ର ମାଧ୍ୟମରେ ଜମିଦାରୀ ଶୋଷଣର ବାସ୍ତବ ଚିତ୍ର।"],
+        ["ମାମୁଁ, ପ୍ରାୟଶ୍ଚିତ ଓ ଲଛମା", "ଫକୀରମୋହନ ସେନାପତି", "ଫକୀରମୋହନଙ୍କ ଚାରୋଟି ଅମର ଉପନ୍ୟାସ ଓଡ଼ିଆ କଥାସାହିତ୍ୟର ମୂଳଦୁଆ।"],
+        ["ମାଟିର ମଣିଷ (୧୯୩୧)", "କାଳିନ୍ଦୀଚରଣ ପାଣିଗ୍ରାହୀ", "ବରଜୁ ଓ ଛକଡ଼ି ଭାଇଙ୍କ ମାଧ୍ୟମରେ ଗାନ୍ଧୀବାଦୀ ଆଦର୍ଶ ଓ ଗ୍ରାମ୍ୟ ସମାଜର କାହାଣୀ।"],
+        ["ପରଜା ଓ ଅମୃତର ସନ୍ତାନ", "ଗୋପୀନାଥ ମହାନ୍ତି", "ଆଦିବାସୀ ଜୀବନର ମହାକାବ୍ୟ; 'ମାଟିମଟାଳ' ପାଇଁ ଗୋପୀନାଥ ଓଡ଼ିଆର ପ୍ରଥମ ଜ୍ଞାନପୀଠ ପାଇଥିଲେ।"],
+        ["ଶାସ୍ତି ଓ ହା ଅନ୍ନ", "କାହ୍ନୁଚରଣ ମହାନ୍ତି", "ନଅଙ୍କ ଦୁର୍ଭିକ୍ଷ ଓ ସାମାଜିକ ସଂସ୍କାରର ହୃଦୟସ୍ପର୍ଶୀ ଚିତ୍ରଣ।"],
+        ["ନୀଳଶୈଳ ଓ ଅନ୍ଧ ଦିଗନ୍ତ", "ସୁରେନ୍ଦ୍ର ମହାନ୍ତି", "ଐତିହାସିକ ଓ ରାଜନୈତିକ ଉପନ୍ୟାସ ଧାରାରେ ସୁରେନ୍ଦ୍ର ମହାନ୍ତିଙ୍କ ଅନନ୍ୟ ଅବଦାନ।"],
+        ["ଯାଜ୍ଞସେନୀ ଓ ଶିଳାପଦ୍ମ", "ପ୍ରତିଭା ରାୟ", "ଦ୍ରୌପଦୀଙ୍କ ଆତ୍ମକଥା 'ଯାଜ୍ଞସେନୀ' ପାଇଁ ମୂର୍ତ୍ତିଦେବୀ ଓ ପରେ ଜ୍ଞାନପୀଠ ପୁରସ୍କାର ପ୍ରାପ୍ତ।"],
+        ["ଅଭିନେତ୍ରୀ ଓ ସୂର୍ଯ୍ୟମୁଖୀ", "ଶାନ୍ତନୁ କୁମାର ଆଚାର୍ଯ୍ୟ", "ମନସ୍ତାତ୍ତ୍ୱିକ ଓ ଆଧୁନିକ ନଗରୀକରଣ ଚେତନାର ବିଶିଷ୍ଟ ଔପନ୍ୟାସିକ।"],
+        ["ମନୋଜ ଦାସଙ୍କ ଉପନ୍ୟାସ", "ପ୍ରଭଞ୍ଜନ, ଆକାଶର ଇସାରା, ଅମୃତଫଳ", "ରହସ୍ୟବାଦ ଓ ଦାର୍ଶନିକ ସୌନ୍ଦର୍ଯ୍ୟବୋଧ ମନୋଜ ଦାସଙ୍କ କଥାସାହିତ୍ୟର ପ୍ରାଣ।"],
+        ["ଚନ୍ଦ୍ରଶେଖର ରଥ", "ଯନ୍ତ୍ରାରୂଢ଼ ଓ ଅସୂର୍ଯ୍ୟ ଉପନିବେଶ", "ଆଧୁନିକ ମାନବର ଅସ୍ତିତ୍ୱବାଦୀ ସଂକଟ ଓ ଆଧ୍ୟାତ୍ମିକ ଅନୁସନ୍ଧାନର କଥାକାର।"],
+        ["ବିଭୂତି ପଟ୍ଟନାୟକ", "ଅଶ୍ୱମେଧର ଘୋଡ଼ା ଓ ବଧୂ ନିରୁପମା", "ମଧ୍ୟବିତ୍ତ ଓଡ଼ିଆ ପରିବାରର ପ୍ରେମ ଓ ସାମାଜିକ ଦ୍ୱନ୍ଦ୍ୱର ଲୋକପ୍ରିୟ ଔପନ୍ୟାସିକ।"]
+      ],
+      6: [
+        ["ରେବତୀ (୧୮୯୮)", "ଫକୀରମୋହନ ସେନାପତି", "ଓଡ଼ିଆ ସାହିତ୍ୟର ପ୍ରଥମ ଆଧୁନିକ କ୍ଷୁଦ୍ରଗଳ୍ପ ('ଉତ୍କଳ ସାହିତ୍ୟ' ପତ୍ରିକାରେ ପ୍ରକାଶିତ)।"],
+        ["ପେଟେଣ୍ଟ ମେଡ଼ିସିନ୍ ଓ ଡାକମୁନ୍ସୀ", "ଫକୀରମୋହନ ସେନାପତି", "ବ୍ୟଙ୍ଗ ଓ ସାମାଜିକ ସଂସ୍କାରର କାଳଜୟୀ ଓଡ଼ିଆ କ୍ଷୁଦ୍ରଗଳ୍ପ।"],
+        ["ଗୋଦାବରୀଶ ମହାପାତ୍ର", "ମାଗୁଣିର ଶଗଡ଼ ଓ ନୀଳମାଷ୍ଟ୍ରାଣୀ", "ଗ୍ରାମ୍ୟ ଜୀବନର କରୁଣ ବାସ୍ତବତା ଓ ବ୍ୟଙ୍ଗାତ୍ମକ ଶୈଳୀର ଶ୍ରେଷ୍ଠ ଗାଳ୍ପିକ।"],
+        ["ସୁରେନ୍ଦ୍ର ମହାନ୍ତିଙ୍କ ଗଳ୍ପ", "ମହାନିର୍ବାଣ, ମରାଳର ମୃତ୍ୟୁ, କୃଷ୍ଣଚୂଡ଼ା", "ଇତିହାସ, ମିଥ୍ ଓ ଆଧୁନିକ ଜୀବନର ସୂକ୍ଷ୍ମ ଦ୍ୱନ୍ଦ୍ୱ ତାଙ୍କ ଗଳ୍ପରେ ପ୍ରତିଫଳିତ।"],
+        ["ମନୋଜ ଦାସଙ୍କ ଗଳ୍ପ", "ଲକ୍ଷ୍ମୀର ଅଭିସାର, ଶେଷ ବସନ୍ତର ଚିଠି, ଆବୁପୁରୁଷ", "ଭାରତୀୟ ସଂସ୍କୃତି, କଳ୍ପନା ଓ ମନସ୍ତତ୍ତ୍ୱର ବିଶ୍ୱସ୍ତରୀୟ ଗାଳ୍ପିକ।"],
+        ["କିଶୋରୀଚରଣ ଦାସ", "ଠାକୁର ଘର, ଲକ୍ଷ୍ମୀ ବିଳାସ, ମଣିହରା", "ମଧ୍ୟବିତ୍ତ ବୁଦ୍ଧିଜୀବୀଙ୍କ ଅନ୍ତର୍ଦ୍ୱନ୍ଦ୍ୱ ଓ ସୂକ୍ଷ୍ମ ମାନସିକ ବିଶ୍ଳେଷଣର ଶିଳ୍ପୀ।"],
+        ["ବୀଣାପାଣି ମହାନ୍ତି", "ପାଟଦେଇ, କସ୍ତୁରୀ ମୃଗ ଓ ସବୁଜ ଅରଣ୍ୟ", "ନାରୀ-ଅସ୍ମିତା ଓ ସାମାଜିକ ପ୍ରତିବାଦର ପ୍ରମୁଖ ଓଡ଼ିଆ ଗାଳ୍ପିକା।"],
+        ["ଅଖିଳମୋହନ ପଟ୍ଟନାୟକ", "ଝଡ଼ର ଇଗଲ୍ ଓ ଓ ଅନ୍ଧଗଳି", "ପ୍ରଗତିଶୀଳ ଚିନ୍ତାଧାରା ଓ ମାନବୀୟ ସମ୍ବେଦନଶୀଳତାର ପ୍ରସିଦ୍ଧ ଗାଳ୍ପିକ।"],
+        ["ମହାପାତ୍ର ନୀଳମଣି ସାହୁ", "ଅଭିଶପ୍ତ ଗନ୍ଧର୍ବ ଓ ଅନ୍ଧରାତିର ସୂର୍ଯ୍ୟ", "ହାସ୍ୟ-ରସ ଓ ଆଧ୍ୟାତ୍ମିକ ଅନୁଭୂତିର ବିରଳ ସମନ୍ୱୟ।"],
+        ["ଯଶୋଧାରା ମିଶ୍ର", "ସମୁଦ୍ରକୂଳ ଘର ଓ ଦ୍ୱୀପ ଓ ଅନ୍ୟାନ୍ୟ ଗଳ୍ପ", "ସମକାଳୀନ ଓଡ଼ିଆ କ୍ଷୁଦ୍ରଗଳ୍ପରେ ନାରୀ ମନସ୍ତତ୍ତ୍ୱର ସୂକ୍ଷ୍ମ ଚିତ୍ରଣ।"],
+        ["ରାମଚନ୍ଦ୍ର ବେହେରା", "ଅବଶିଷ୍ଟ ଆୟୁଷ ଓ ଗୋପପୁର", "ଗ୍ରାମ୍ୟ-ସହରୀ ସଂକ୍ରମଣ ଓ ମାନବୀୟ ମୂଲ୍ୟବୋଧର କେନ୍ଦ୍ର ସାହିତ୍ୟ ଅକାଦେମି ପୁରସ୍କାରପ୍ରାପ୍ତ ଗାଳ୍ପିକ।"],
+        ["ଗୌରହରି ଦାସ", "କାଗଜ ଡଙ୍ଗା ଓ ମାୟା", "ସମସାମୟିକ ଓଡ଼ିଆ ସମାଜର ବାସ୍ତବତାକୁ ସରଳ ଓ ହୃଦୟସ୍ପର୍ଶୀ ଭାଷାରେ ପ୍ରକାଶ କରନ୍ତି।"]
+      ],
+      7: [
+        ["ବାବାଜୀ (୧୮୭୭)", "ଜଗମୋହନ ଲାଲା", "ଓଡ଼ିଆ ସାହିତ୍ୟର ପ୍ରଥମ ଆଧୁନିକ ସାମାଜିକ ନାଟକ।"],
+        ["କାଞ୍ଚି କାବେରୀ (୧୮୮୦)", "ରାମଶଙ୍କର ରାୟ", "ଓଡ଼ିଆ ନାଟ୍ୟସାହିତ୍ୟର ପ୍ରଥମ ଐତିହାସିକ ନାଟକ; ରାମଶଙ୍କରଙ୍କୁ ଓଡ଼ିଆ ନାଟକର ଜନକ କୁହାଯାଏ।"],
+        ["ଅଶ୍ୱିନୀ କୁମାର ଘୋଷ", "କୋଣାର୍କ, କଳାପାହାଡ଼, ଭୀଷ୍ମ", "ପୌରାଣିକ ଓ ଐତିହାସିକ ନାଟକ ମାଧ୍ୟମରେ ଓଡ଼ିଆ ରଙ୍ଗମଞ୍ଚକୁ ସମୃଦ୍ଧ କରିଥିଲେ।"],
+        ["କାଳୀଚରଣ ପଟ୍ଟନାୟକ", "ଭାତ, ରକ୍ତମାଟି, ଅଭିଯାନ", "କଟକରେ 'ଓଡ଼ିଶା ଥିଏଟର୍ସ' ପ୍ରତିଷ୍ଠା କରି ବ୍ୟବସାୟିକ ରଙ୍ଗମଞ୍ଚର ନବଯୁଗ ଆଣିଥିଲେ।"],
+        ["ମନୋରଞ୍ଜନ ଦାସ", "ଅରଣ୍ୟ ଫସଲ, କାଠଘୋଡ଼ା, ଅଗାମୀ", "ଓଡ଼ିଆ ନବନାଟ୍ୟ ଆନ୍ଦୋଳନର ପୁରୋଧା; 'ଅରଣ୍ୟ ଫସଲ' ପାଇଁ କେନ୍ଦ୍ର ସାହିତ୍ୟ ଅକାଦେମି ପୁରସ୍କାର ପାଇଥିଲେ।"],
+        ["ବିଜୟ ମିଶ୍ର", "ତଟ ନିରଞ୍ଜନା, ଶବବାହକମାନେ, ଜନନୀ", "ଆଧୁନିକ ପରୀକ୍ଷାମୂଳକ ଓ ସାମାଜିକ ନାଟକର ଶ୍ରେଷ୍ଠ ନାଟ୍ୟକାର।"],
+        ["ବିଶ୍ୱଜିତ୍ ଦାସ", "ମୃଗୟା ଓ ନିଷିଦ୍ଧ ଦ୍ୱୀପ", "ଓଡ଼ିଆ ଆବ୍‌ସର୍ଡ (Absurd) ନାଟ୍ୟଧାରାର ପ୍ରମୁଖ ସ୍ରଷ୍ଟା।"],
+        ["ଗୋପାଳ ଛୋଟରାୟ", "ଫେରିଆ, ଭରସା, ପରକଲମ", "ଓଡ଼ିଆ ବେତାର ନାଟକ ଓ ପାରିବାରିକ ନାଟ୍ୟସାହିତ୍ୟର କିମ୍ବଦନ୍ତୀ ପୁରୁଷ।"],
+        ["ଭଞ୍ଜ କିଶୋର ପଟ୍ଟନାୟକ", "ମାଣିକ ଯୋଡ଼ି ଓ ଜୟ ମାଲ୍ୟ", "ଅନ୍ନପୂର୍ଣ୍ଣା ରଙ୍ଗମଞ୍ଚର ଲୋକପ୍ରିୟ ସାମାଜିକ ନାଟ୍ୟକାର।"],
+        ["ରମେଶ ପ୍ରସାଦ ପାଣିଗ୍ରାହୀ", "ମୁଖ୍ୟମନ୍ତ୍ରୀ ଓ ମହାନାଟକ", "ସମସାମୟିକ ରାଜନୈତିକ ବ୍ୟଙ୍ଗ ଓ ପରୀକ୍ଷାମୂଳକ ନାଟକର ସ୍ରଷ୍ଟା।"],
+        ["ଅନ୍ନପୂର୍ଣ୍ଣା ଥିଏଟର୍ସ", "ଓଡ଼ିଆ ପେସାଦାର ରଙ୍ଗମଞ୍ଚର ସ୍ୱର୍ଣ୍ଣଯୁଗ", "କଟକ ଓ ପୁରୀରେ ଅନ୍ନପୂର୍ଣ୍ଣା 'ଏ' ଓ 'ବି' ଗ୍ରୁପ୍ ଓଡ଼ିଆ ଅଭିନୟ କଳାକୁ ଉଚ୍ଚତର ସ୍ତରକୁ ନେଇଥିଲା।"],
+        ["ରତିକାନ୍ତ ମିଶ୍ର ଓ ଶଙ୍କର ତ୍ରିପାଠୀ", "ଆଧୁନିକ ଓଡ଼ିଆ ମଞ୍ଚନାଟକ", "ଲୋକନାଟ୍ୟ ଶୈଳୀ ଓ ଆଧୁନିକ ମଞ୍ଚ-କୌଶଳର ମିଶ୍ରଣ।"]
+      ],
+      8: [
+        ["ବିବେକୀ (୧୮୭୩)", "ରାଧାନାଥ ରାୟ", "ଓଡ଼ିଆ ସାହିତ୍ୟର ପ୍ରଥମ ଆଧୁନିକ ପ୍ରବନ୍ଧ ଭାବେ ପରିଚିତ।"],
+        ["ବିଶ୍ୱନାଥ କର", "ବିବିଧ ପ୍ରବନ୍ଧ ଓ 'ଉତ୍କଳ ସାହିତ୍ୟ' ପତ୍ରିକା", "ଓଡ଼ିଆ ପ୍ରବନ୍ଧ ଓ ସାହିତ୍ୟ ପତ୍ରିକା ସମ୍ପାଦନାର ମହାନ୍ ପୁରୋଧା।"],
+        ["ଗୋପୀନାଥ ନନ୍ଦ ଶର୍ମା", "ଓଡ଼ିଆ ଭାଷାତତ୍ତ୍ୱ ଓ ଭାରତ ଦର୍ପଣ", "ଗବେଷଣାତ୍ମକ ପ୍ରବନ୍ଧ ଓ ଭାଷାତତ୍ତ୍ୱ ଆଲୋଚନାର ପ୍ରଥମ ମହାନ୍ ପଣ୍ଡିତ।"],
+        ["ରତ୍ନାକର ପତି", "ପ୍ରବନ୍ଧ ପ୍ରକାଶ", "ଦାର୍ଶନିକ ଓ ବିଚାରାତ୍ମକ ଓଡ଼ିଆ ପ୍ରବନ୍ଧର ଶ୍ରେଷ୍ଠ ଶିଳ୍ପୀ।"],
+        ["ଚିତ୍ତରଞ୍ଜନ ଦାସ", "ଜୀବନ ବିଦ୍ୟାଳୟ ଓ ସଂସ୍କୃତି ଓ ଓଡ଼ିଶା", "ଓଡ଼ିଆ ପ୍ରବନ୍ଧ, ଡାଏରୀ ଓ ଶିକ୍ଷା-ଦର୍ଶନର ବିଶ୍ୱପ୍ରସିଦ୍ଧ ଚିନ୍ତାନାୟକ।"],
+        ["ଆତ୍ମଜୀବନଚରିତ", "ଫକୀରମୋହନ ସେନାପତି", "ଓଡ଼ିଆ ସାହିତ୍ୟର ପ୍ରଥମ ଓ ଶ୍ରେଷ୍ଠ ଆତ୍ମଜୀବନୀ; ଊନବିଂଶ ଶତାବ୍ଦୀ ଓଡ଼ିଶାର ଜୀବନ୍ତ ଦର୍ପଣ।"],
+        ["ଅର୍ଦ୍ଧଶତାବ୍ଦୀର ଓଡ଼ିଶା ଓ ତହିଁରେ ମୋ ସ୍ଥାନ", "ଗୋଦାବରୀଶ ମିଶ୍ର", "ସତ୍ୟବାଦୀ ଯୁଗ ଓ ଓଡ଼ିଶା ଗଠନ ଆନ୍ଦୋଳନର ଐତିହାସିକ ଆତ୍ମଜୀବନୀ।"],
+        ["ମୋ ସମୟର ଓଡ଼ିଶା", "କୃଷ୍ଣଚନ୍ଦ୍ର ପାଣିଗ୍ରାହୀ", "ପ୍ରତ୍ନତତ୍ତ୍ୱବିତ୍ ଓ ଐତିହାସିକ କୃଷ୍ଣଚନ୍ଦ୍ର ପାଣିଗ୍ରାହୀଙ୍କ ପ୍ରସିଦ୍ଧ ଆତ୍ମଜୀବନୀ।"],
+        ["କୁମ୍ଭାର ଚକ", "କାଳୀଚରଣ ପଟ୍ଟନାୟକ", "ଓଡ଼ିଆ ନାଟ୍ୟକାର ଓ ସଙ୍ଗୀତଜ୍ଞ କାଳୀଚରଣଙ୍କ ସରସ ଆତ୍ମଜୀବନୀ।"],
+        ["ସୂର୍ଯ୍ୟନାରାୟଣ ଦାସ", "ଉତ୍କଳମଣି ଗୋପବନ୍ଧୁ ଓ ଜୀବନୀ ସାହିତ୍ୟ", "ଓଡ଼ିଆ ଜୀବନୀ ଓ ସାହିତ୍ୟ ଇତିହାସ ରଚନାର ପ୍ରମୁଖ ଲେଖକ।"],
+        ["ଶଶିଭୂଷଣ ରାୟ", "ଉତ୍କଳ ପ୍ରକୃତି ଓ ଦାକ୍ଷିଣାତ୍ୟ ଭ୍ରମଣ", "ଓଡ଼ିଆ ଭ୍ରମଣ ସାହିତ୍ୟ ଓ ପ୍ରକୃତି-ବର୍ଣ୍ଣନାତ୍ମକ ପ୍ରବନ୍ଧର ଅଗ୍ରଦୂତ।"],
+        ["ଭୁବନେଶ୍ୱର ବେହେରା", "ସୁନା ପରୀକ୍ଷା ଓ ଗାଁର ଡାକ", "ରମ୍ୟରଚନା ଓ ବ୍ୟଙ୍ଗାତ୍ମକ ପ୍ରବନ୍ଧର ଅନନ୍ୟ ଶିଳ୍ପୀ।"]
+      ],
+      9: [
+        ["ରସ ସମ୍ପ୍ରଦାୟ", "ଆଚାର୍ଯ୍ୟ ଭରତମୁନି (ନାଟ୍ୟଶାସ୍ତ୍ର)", "'ବିଭାବ-ଅନୁଭାବ-ବ୍ୟଭିଚାରୀ ସଂଯୋଗାଦ୍ ରସନିଷ୍ପତ୍ତିଃ' ରସସୂତ୍ରର ମୂଳ।"],
+        ["ଅଳଙ୍କାର ସମ୍ପ୍ରଦାୟ", "ଆଚାର୍ଯ୍ୟ ଭାମହ (କାବ୍ୟାଳଙ୍କାର)", "ଶବ୍ଦାର୍ଥ ସହିତ ଅଳଙ୍କାରକୁ କାବ୍ୟର ପ୍ରାଣ ଭାବେ ପ୍ରତିଷ୍ଠା କରିଥିଲେ।"],
+        ["ରୀତି ସମ୍ପ୍ରଦାୟ", "ଆଚାର୍ଯ୍ୟ ବାମନ (କାବ୍ୟାଳଙ୍କାର ସୂତ୍ରବୃତ୍ତି)", "'ରୀତିରାତ୍ମା କାବ୍ୟସ୍ୟ' — ବୈଦର୍ଭୀ, ଗୌଡ଼ୀ ଓ ପାଞ୍ଚାଳୀ ତିନୋଟି ପ୍ରମୁଖ ରୀତି।"],
+        ["ଧ୍ୱନି ସମ୍ପ୍ରଦାୟ", "ଆଚାର୍ଯ୍ୟ ଆନନ୍ଦବର୍ଦ୍ଧନ (ଧ୍ୱନ୍ୟାଲୋକ)", "'କାବ୍ୟସ୍ୟାତ୍ମା ଧ୍ୱନିଃ' — ବ୍ୟଙ୍ଗ୍ୟାର୍ଥକୁ କାବ୍ୟର ସର୍ବଶ୍ରେଷ୍ଠ ଆତ୍ମା ଭାବେ ଗ୍ରହଣ କରିଛନ୍ତି।"],
+        ["ବକ୍ରୋକ୍ତି ସମ୍ପ୍ରଦାୟ", "ଆଚାର୍ଯ୍ୟ କୁନ୍ତକ (ବକ୍ରୋକ୍ତି ଜୀବିତମ୍)", "'ବକ୍ରୋକ୍ତିଃ କାବ୍ୟଜୀବିତମ୍' — ବୈଦଗ୍ଧ୍ୟଭଙ୍ଗୀଭଣିତିକୁ କାବ୍ୟର ଜୀବନ କହିଛନ୍ତି।"],
+        ["ଔଚିତ୍ୟ ସମ୍ପ୍ରଦାୟ", "ଆଚାର୍ଯ୍ୟ କ୍ଷେମେନ୍ଦ୍ର (ଔଚିତ୍ୟ ବିଚାର ଚର୍ଚ୍ଚା)", "ରସ ଓ ଅଳଙ୍କାରର ଉପଯୁକ୍ତ ପ୍ରୟୋଗକୁ 'ଔଚିତ୍ୟ' କୁହାଯାଏ।"],
+        ["ସାହିତ୍ୟ ଦର୍ପଣ", "କବିରାଜ ବିଶ୍ୱନାଥ (ଓଡ଼ିଶାର ମହାନ୍ ଆଳଙ୍କାରିକ)", "'ବାକ୍ୟଂ ରସାତ୍ମକଂ କାବ୍ୟମ୍' — ଓଡ଼ିଶାର ବିଶ୍ୱନାଥ କବିରାଜଙ୍କ ବିଶ୍ୱପ୍ରସିଦ୍ଧ କାବ୍ୟସଂଜ୍ଞା।"],
+        ["ଆରିଷ୍ଟୋଟଲ୍ (Aristotle)", "ଅନୁକରଣ (Mimesis) ଓ ବିରେଚନ (Catharsis)", "'Poetics' ଗ୍ରନ୍ଥରେ ଟ୍ରାଜେଡ଼ିର ଲକ୍ଷଣ ଓ କ୍ୟାଥାର୍ସିସ୍ ତତ୍ତ୍ୱ ଉପସ୍ଥାପନ କରିଛନ୍ତି।"],
+        ["ଲଞ୍ଜାଇନସ୍ (Longinus)", "ଔଦାତ୍ତ୍ୟ ତତ୍ତ୍ୱ (On the Sublime)", "ମହାନ୍ ଚିନ୍ତା ଓ ଉଦାତ୍ତ ଆବେଗକୁ ଶ୍ରେଷ୍ଠ ସାହିତ୍ୟର ଉତ୍ସ ଭାବେ ବର୍ଣ୍ଣନା କରିଛନ୍ତି।"],
+        ["ଟି.ଏସ୍. ଏଲିଅଟ୍", "ନିର୍ବ୍ୟକ୍ତିକତା (Impersonality) ଓ Objective Correlative", "ଆଧୁନିକ ପାଶ୍ଚାତ୍ୟ ସମାଲୋଚନାରେ ପରମ୍ପରା ଓ ବ୍ୟକ୍ତିଗତ ପ୍ରତିଭାର ସମ୍ପର୍କ ଦର୍ଶାଇଛନ୍ତି।"],
+        ["ନଟବର ସାମନ୍ତରାୟ", "ଓଡ଼ିଆ ସାହିତ୍ୟର ଇତିହାସ (୧୮୦୩–୧୯୨୦)", "ତଥ୍ୟନିଷ୍ଠ ଓ ବୈଜ୍ଞାନିକ ଓଡ଼ିଆ ସାହିତ୍ୟ ସମାଲୋଚନାର ଭୀଷ୍ମପିତାମହ।"],
+        ["ମାୟାଧର ମାନସିଂହ ଓ ସୁରେନ୍ଦ୍ର ମହାନ୍ତି", "ଓଡ଼ିଆ ସାହିତ୍ୟର ଇତିହାସ ଓ ସମାଲୋଚନା", "ଓଡ଼ିଆ ସାହିତ୍ୟର କ୍ରମବିକାଶ ଓ ତୁଳନାତ୍ମକ ସମାଲୋଚନାରେ ପ୍ରମୁଖ ଭୂମିକା।"]
+      ],
+      10: [
+        ["ଓଡ଼ିଆ ଲୋକସାହିତ୍ୟର ପ୍ରଥମ ସଂଗ୍ରାହକ", "ଚକ୍ରଧର ମହାପାତ୍ର (ଉତ୍କଳ ଗାଉଁଲି ଗୀତ)", "ଓଡ଼ିଶାର କୋଣଅନୁକୋଣରୁ ଗାଉଁଲି ଗୀତ ସଂଗ୍ରହ କରି ଲୋକସାହିତ୍ୟକୁ ଅମର କରିଛନ୍ତି।"],
+        ["କୁଞ୍ଜବିହାରୀ ଦାସ", "ପଲ୍ଲୀଗୀତି ସଞ୍ଚୟନ ଓ ଓଡ଼ିଆ ଲୋକଗୀତ ଓ କାହାଣୀ", "ଓଡ଼ିଆ ଲୋକସାହିତ୍ୟ ଗବେଷଣା ଓ ସଂରକ୍ଷଣର ମହାନ୍ ପୁରୋଧା।"],
+        ["ପାଲା (Pala)", "ସତ୍ୟନାରାୟଣ ପୂଜା ସହିତ ଜଡ଼ିତ ଲୋକକଳା", "ଗାୟକ, ବାୟକ ଓ ପାଳିଆଙ୍କ ମିଳିତ ପ୍ରସ୍ତୁତିରେ ସଂସ୍କୃତ-ଓଡ଼ିଆ କାବ୍ୟର ମନୋଜ୍ଞ ବ୍ୟାଖ୍ୟା।"],
+        ["ଦାସକାଠିଆ", "ଗଞ୍ଜାମ ଅଞ୍ଚଳର ପ୍ରସିଦ୍ଧ ଲୋକନାଟ୍ୟ", "ଦୁଇଜଣ କଳାକାର (ଗାୟକ ଓ ପାଳିଆ) କାଠି ବଜାଇ ପୌରାଣିକ କଥା ପରିବେଷଣ କରନ୍ତି।"],
+        ["ଛଉ ନାଚ (Chhau Dance)", "ମୟୂରଭଞ୍ଜ ଛଉ (ମୁଖାହୀନ ବୀରରସାତ୍ମକ ନୃତ୍ୟ)", "ୟୁନେସ୍କୋ (UNESCO) ର ଅମୂର୍ତ୍ତ ସାଂସ୍କୃତିକ ଐତିହ୍ୟ ତାଲିକାରେ ସ୍ଥାନିତ।"],
+        ["ପ୍ରହ୍ଲାଦ ନାଟକ", "ଗଞ୍ଜାମର ଶାସ୍ତ୍ରୀୟ-ଲୋକ ପରମ୍ପରାଯୁକ୍ତ ନାଟ୍ୟ", "ନୃସିଂହ ଅବତାର ଓ ଭକ୍ତ ପ୍ରହ୍ଲାଦଙ୍କ କାହାଣୀ ମଞ୍ଚ-ପାହାଚରେ ପରିବେଷିତ ହୁଏ।"],
+        ["ଦଣ୍ଡନାଟ", "ଶିବ-ପାର୍ବତୀ (କାଳୀ) ଉପାସନାତ୍ମକ ଲୋକନାଟ୍ୟ", "ଚୈତ୍ର ମାସରେ ଭକ୍ତାମାନେ କଠୋର ବ୍ରତ ଓ ଦଣ୍ଡନୃତ୍ୟ ମାଧ୍ୟମରେ ଏହା ପାଳନ କରନ୍ତି।"],
+        ["ଧନୁଯାତ୍ରା (ବରଗଡ଼)", "ବିଶ୍ୱର ବୃହତ୍ତମ ମୁକ୍ତାକାଶ ରଙ୍ଗମଞ୍ଚ", "କଂସ ବଧ ଓ କୃଷ୍ଣଲୀଳାକୁ ନେଇ ପଶ୍ଚିମ ଓଡ଼ିଶାର ବରଗଡ଼ରେ ଅନୁଷ୍ଠିତ ହୁଏ।"],
+        ["କାନ୍ଦଣା ଓ ଦୋଳିଗୀତ", "ଓଡ଼ିଆ ନାରୀ-ଜୀବନର ଲୋକଗୀତ", "ରଜ ପର୍ବରେ ଦୋଳିଗୀତ ଏବଂ ବିବାହ ବିଦାୟୀ ବେଳେ କାନ୍ଦଣା ଗୀତ ଗାନ କରାଯାଏ।"],
+        ["ଢଗଢମାଳି ଓ ପ୍ରବାଦ", "ଲୋକଜୀବନର ଅନୁଭୂତିମୂଳକ ସୂତ୍ରବାକ୍ୟ", "'ଅତି ଭକ୍ତି ଚୋରର ଲକ୍ଷଣ' ପରି ଢଗଢମାଳି ଓଡ଼ିଆ ଲୋକଜ୍ଞାନର ଭଣ୍ଡାର।"],
+        ["ଚକୁଳିଆ ପଣ୍ଡା ଗୀତ", "ଓଡ଼ିଶାର ଭିକ୍ଷାବୃତ୍ତିମୂଳକ ଲୋକଗୀତ", "'ଦାନ କଲେ ଧନ ବଢ଼େ' ଭାବନା ନେଇ ସକାଳୁ ସକାଳୁ ଗାଁରେ ଗାନ କରାଯାଏ।"],
+        ["ଶ୍ୟାମସୁନ୍ଦର ମହାପାତ୍ର", "ଓଡ଼ିଆ ଲୋକସାହିତ୍ୟ ଗବେଷକ", "ଲୋକସଂସ୍କୃତି, ଆଦିବାସୀ ଲୋକଗୀତ ଓ ଲୋକକଥାର ବୈଜ୍ଞାନିକ ବିଶ୍ଳେଷଣ କରିଛନ୍ତି।"]
+      ]
+    };
+
+    // =========================================================================
+    // 3. DETERMINISTIC 30-SET QUESTION ENGINE (300 UNIQUE Qs/UNIT, ANTI-UNIT)
+    // =========================================================================
+    function getSetQuestions(paperId, unitId, setNum) {
+      const uId = Number(unitId);
+      const sNum = Number(setNum);
+      const isP1 = paperId === "paper1";
+      const prefix = isP1 ? "P1" : "P2";
+      const units = isP1 ? PAPER1_UNITS : PAPER2_ODIA_UNITS;
+      const unitMeta = units.find(u => u.id === uId) || units[0];
+      const facts = isP1 ? PAPER1_UNIT_FACTS[uId] : PAPER2_ODIA_UNIT_FACTS[uId];
+
+      const questions = [];
+      for (let qIdx = 1; qIdx <= 10; qIdx++) {
+        const globalNum = (sNum - 1) * 10 + (qIdx - 1); // 0 .. 299 unique index per unit
+        const fIdx = globalNum % facts.length;
+        const variant = Math.floor(globalNum / facts.length); // 0 .. 24 unique stem styles
+        const [concept, answer, detail] = facts[fIdx];
+
+        // Pick 3 distinct distractors strictly from the SAME unit (Anti-Unit Protection)
+        const distractors = [];
+        for (let step = 1; distractors.length < 3 && step < facts.length; step++) {
+          const candIdx = (fIdx + step * (1 + (variant % 3))) % facts.length;
+          if (candIdx !== fIdx) {
+            const val = (variant % 2 === 0) ? facts[candIdx][1] : facts[candIdx][0];
+            if (val !== answer && val !== concept && !distractors.includes(val)) {
+              distractors.push(val);
+            }
+          }
+        }
+        // Fallback fill if needed
+        for (let k = 0; distractors.length < 3; k++) {
+          const val = (variant % 2 === 0) ? facts[k][1] : facts[k][0];
+          if (val !== answer && val !== concept && !distractors.includes(val)) {
+            distractors.push(val);
+          }
+        }
+
+        const difficulty = qIdx <= 3 ? "Easy" : qIdx <= 7 ? "Moderate" : "Hard";
+        let questionText = "";
+        let rawOptions = [];
+        let explanation = "";
+
+        if (isP1) {
+          const forwardStems = [
+            `[Unit ${uId} • Set ${sNum}] In ${unitMeta.title}, which of the following accurately identifies "${concept}"?`,
+            `[Unit ${uId} • Set ${sNum}] With reference to UGC NET Paper 1 (${unitMeta.title}), "${concept}" is directly associated with:`,
+            `[Unit ${uId} • Set ${sNum}] Which option correctly matches the core principle of "${concept}"?`,
+            `[Unit ${uId} • Set ${sNum}] Statement Analysis (${unitMeta.title}): Identify the exact attribute of "${concept}".`,
+            `[Unit ${uId} • Set ${sNum}] In exam-oriented ${unitMeta.title}, what is the defining feature of "${concept}"?`,
+            `[Unit ${uId} • Set ${sNum}] Choose the most accurate academic match for "${concept}" under ${unitMeta.title}:`,
+            `[Unit ${uId} • Set ${sNum}] According to standard UGC NET Paper 1 syllabus, "${concept}" refers to:`,
+            `[Unit ${uId} • Set ${sNum}] Identify the verified UGC NET fact corresponding to "${concept}":`,
+            `[Unit ${uId} • Set ${sNum}] In ${unitMeta.title}, which key descriptor best defines "${concept}"?`,
+            `[Unit ${uId} • Set ${sNum}] Assertion Context: "${detail}" — Which key feature of "${concept}" does this highlight?`,
+            `[Unit ${uId} • Set ${sNum}] Which of the following is the precise standard specification of "${concept}"?`,
+            `[Unit ${uId} • Set ${sNum}] In NTA UGC NET Paper 1 practice, "${concept}" is most closely linked to:`,
+            `[Unit ${uId} • Set ${sNum}] Select the correct conceptual pair for "${concept}" in ${unitMeta.title}:`
+          ];
+          const reverseStems = [
+            `[Unit ${uId} • Set ${sNum}] Which concept in ${unitMeta.title} is characterized by: "${answer}"?`,
+            `[Unit ${uId} • Set ${sNum}] "${detail}" — Identify the exact ${unitMeta.title} concept described above.`,
+            `[Unit ${uId} • Set ${sNum}] In UGC NET Paper 1, the feature "${answer}" belongs to which of the following?`,
+            `[Unit ${uId} • Set ${sNum}] Match the description "${answer}" to its correct term in ${unitMeta.title}:`,
+            `[Unit ${uId} • Set ${sNum}] Which of the following terms in ${unitMeta.title} corresponds to "${answer}"?`,
+            `[Unit ${uId} • Set ${sNum}] Identify the correct Paper 1 topic associated with "${answer}":`,
+            `[Unit ${uId} • Set ${sNum}] Which academic concept is explained by: "${detail}"?`,
+            `[Unit ${uId} • Set ${sNum}] Under ${unitMeta.title}, "${answer}" is the hallmark of which concept?`,
+            `[Unit ${uId} • Set ${sNum}] Select the term that best fits the exam pointer: "${answer}".`,
+            `[Unit ${uId} • Set ${sNum}] For UGC NET JRF preparation, "${answer}" specifically denotes:`,
+            `[Unit ${uId} • Set ${sNum}] Read carefully: "${detail}" — This refers to which ${unitMeta.title} concept?`,
+            `[Unit ${uId} • Set ${sNum}] Which option is the exact concept linked with "${answer}"?`
+          ];
+
+          if (variant % 2 === 0) {
+            questionText = forwardStems[Math.floor(variant / 2) % forwardStems.length];
+            rawOptions = [answer, ...distractors];
+          } else {
+            questionText = reverseStems[Math.floor(variant / 2) % reverseStems.length];
+            rawOptions = [concept, ...distractors];
+          }
+          explanation = `${concept} — ${answer}. ${detail}`;
+        } else {
+          const odiaForwardStems = [
+            `[ୟୁନିଟ୍ ${uId} • ସେଟ୍ ${sNum}] ଓଡ଼ିଆ ସାହିତ୍ୟ (${unitMeta.title}) ଅନୁସାରେ "${concept}" ସହିତ କେଉଁଟି ସଠିକ୍ ଭାବେ ସମ୍ପର୍କିତ?`,
+            `[ୟୁନିଟ୍ ${uId} • ସେଟ୍ ${sNum}] UGC NET ଓଡ଼ିଆ ପାଠ୍ୟକ୍ରମ ଅନୁସାରେ "${concept}" ର ମୁଖ୍ୟ ପରିଚୟ କ'ଣ?`,
+            `[ୟୁନିଟ୍ ${uId} • ସେଟ୍ ${sNum}] ନିମ୍ନଲିଖିତ ମଧ୍ୟରୁ କେଉଁଟି "${concept}" ସହିତ ପ୍ରତ୍ୟକ୍ଷ ଭାବେ ଜଡ଼ିତ?`,
+            `[ୟୁନିଟ୍ ${uId} • ସେଟ୍ ${sNum}] "${concept}" ବିଷୟରେ ସଠିକ୍ ତଥ୍ୟଟିକୁ ବାଛନ୍ତୁ:`,
+            `[ୟୁନିଟ୍ ${uId} • ସେଟ୍ ${sNum}] ${unitMeta.title} ପ୍ରସଙ୍ଗରେ "${concept}" ର ପ୍ରମୁଖ ବୈଶିଷ୍ଟ୍ୟ କ'ଣ?`,
+            `[ୟୁନିଟ୍ ${uId} • ସେଟ୍ ${sNum}] UGC NET/JRF ପରୀକ୍ଷା ଦୃଷ୍ଟିରୁ "${concept}" ପାଇଁ ସଠିକ୍ ବିକଳ୍ପଟି ଚୟନ କରନ୍ତୁ:`,
+            `[ୟୁନିଟ୍ ${uId} • ସେଟ୍ ${sNum}] "${detail}" — ଏହି ପରିପ୍ରେକ୍ଷୀରେ "${concept}" ର ସଠିକ୍ ଉତ୍ତର କ'ଣ?`,
+            `[ୟୁନିଟ୍ ${uId} • ସେଟ୍ ${sNum}] ଓଡ଼ିଆ ସାହିତ୍ୟ ଇତିହାସରେ "${concept}" କାହା ସହିତ ସମ୍ବନ୍ଧିତ?`,
+            `[ୟୁନିଟ୍ ${uId} • ସେଟ୍ ${sNum}] ନିମ୍ନୋକ୍ତ ବିକଳ୍ପଗୁଡ଼ିକ ମଧ୍ୟରୁ "${concept}" ର ସଠିକ୍ ଯୋଡ଼ିଟି ବାଛନ୍ତୁ:`,
+            `[ୟୁନିଟ୍ ${uId} • ସେଟ୍ ${sNum}] ${unitMeta.title} ଅନ୍ତର୍ଗତ "${concept}" ର ସଠିକ୍ ବିବରଣୀ କେଉଁଟି?`,
+            `[ୟୁନିଟ୍ ${uId} • ସେଟ୍ ${sNum}] "${concept}" କୁ ନେଇ କେଉଁ ତଥ୍ୟଟି ସମ୍ପୂର୍ଣ୍ଣ ସତ୍ୟ ଅଟେ?`,
+            `[ୟୁନିଟ୍ ${uId} • ସେଟ୍ ${sNum}] ଓଡ଼ିଆ ପେପର୍-୨ ଅଭ୍ୟାସ: "${concept}" ସହିତ ସଠିକ୍ ମେଳ ଖାଉଥିବା ଉତ୍ତରଟି କ'ଣ?`,
+            `[ୟୁନିଟ୍ ${uId} • ସେଟ୍ ${sNum}] ପ୍ରାମାଣିକ ଓଡ଼ିଆ ସାହିତ୍ୟ ତଥ୍ୟ ଅନୁସାରେ "${concept}" ର ଉତ୍ତର ଚୟନ କରନ୍ତୁ:`
+          ];
+          const odiaReverseStems = [
+            `[ୟୁନିଟ୍ ${uId} • ସେଟ୍ ${sNum}] "${answer}" — ଏହା ${unitMeta.title} ର କେଉଁ ବିଷୟ ସହିତ ଜଡ଼ିତ?`,
+            `[ୟୁନିଟ୍ ${uId} • ସେଟ୍ ${sNum}] "${detail}" — ଏହି ବିବରଣୀଟି କାହା ବିଷୟରେ କୁହାଯାଇଛି?`,
+            `[ୟୁନିଟ୍ ${uId} • ସେଟ୍ ${sNum}] ଓଡ଼ିଆ ସାହିତ୍ୟରେ "${answer}" କାହାର ପ୍ରମୁଖ ପରିଚୟ ଅଟେ?`,
+            `[ୟୁନିଟ୍ ${uId} • ସେଟ୍ ${sNum}] ନିମ୍ନଲିଖିତ ମଧ୍ୟରୁ କେଉଁଟି "${answer}" ସହିତ ସମ୍ପର୍କିତ?`,
+            `[ୟୁନିଟ୍ ${uId} • ସେଟ୍ ${sNum}] UGC NET ଓଡ଼ିଆ (ୟୁନିଟ୍ ${uId}) ଅନୁସାରେ "${answer}" କେଉଁଟିକୁ ସୂଚାଏ?`,
+            `[ୟୁନିଟ୍ ${uId} • ସେଟ୍ ${sNum}] "${answer}" ପାଇଁ ସଠିକ୍ ଶୀର୍ଷକ / ବ୍ୟକ୍ତିତ୍ୱ / ଗ୍ରନ୍ଥଟି ବାଛନ୍ତୁ:`,
+            `[ୟୁନିଟ୍ ${uId} • ସେଟ୍ ${sNum}] "${detail}" — ଏଠାରେ ଉଲ୍ଲିଖିତ ସଠିକ୍ ବିଷୟଟି କ'ଣ?`,
+            `[ୟୁନିଟ୍ ${uId} • ସେଟ୍ ${sNum}] ${unitMeta.title} ରେ "${answer}" କାହା ସହିତ ସମ୍ବନ୍ଧିତ?`,
+            `[ୟୁନିଟ୍ ${uId} • ସେଟ୍ ${sNum}] ପରୀକ୍ଷା ଉପଯୋଗୀ ତଥ୍ୟ "${answer}" ନିମ୍ନୋକ୍ତ କେଉଁଟିର ବୈଶିଷ୍ଟ୍ୟ?`,
+            `[ୟୁନିଟ୍ ${uId} • ସେଟ୍ ${sNum}] ସଠିକ୍ ମେଳନ କରନ୍ତୁ: "${answer}" କାହା ସହିତ ଜଡ଼ିତ?`,
+            `[ୟୁନିଟ୍ ${uId} • ସେଟ୍ ${sNum}] ଓଡ଼ିଆ ପେପର୍-୨ (Code 23): "${answer}" କେଉଁ ବିଷୟର ଅଂଶ?`,
+            `[ୟୁନିଟ୍ ${uId} • ସେଟ୍ ${sNum}] ନିମ୍ନଲିଖିତ କେଉଁ ବିକଳ୍ପଟି "${answer}" କୁ ସଠିକ୍ ଭାବେ ପ୍ରତିନିଧିତ୍ୱ କରେ?`
+          ];
+
+          if (variant % 2 === 0) {
+            questionText = odiaForwardStems[Math.floor(variant / 2) % odiaForwardStems.length];
+            rawOptions = [answer, ...distractors];
+          } else {
+            questionText = odiaReverseStems[Math.floor(variant / 2) % odiaReverseStems.length];
+            rawOptions = [concept, ...distractors];
+          }
+          explanation = `${concept} — ${answer}। ${detail}`;
+        }
+
+        const shuffled = shuffleOptionsWithAnswer(rawOptions, 0);
+        questions.push({
+          id: `${prefix}_U${uId}_S${String(sNum).padStart(2, "0")}_Q${String(qIdx).padStart(2, "0")}`,
+          paperId,
+          unitId: uId,
+          setNum: sNum,
+          difficulty,
+          question: questionText,
+          options: shuffled.options,
+          correctIndex: shuffled.correctIndex,
+          explanation
+        });
+      }
+      return questions;
+    }
+
+    // =========================================================================
+    // 3B. FIREBASE INITIALIZATION & REAL-TIME SYNC
+    // =========================================================================
+    async function initFirebase() {
+      setLoading(true, "Connecting to RKS study...");
+      try {
+        let firebaseConfig = null;
+        if (typeof __firebase_config !== "undefined" && __firebase_config) {
+          firebaseConfig = JSON.parse(__firebase_config);
+        } else if (HOSTING_CONFIG.firebaseConfig && HOSTING_CONFIG.firebaseConfig.apiKey && !HOSTING_CONFIG.firebaseConfig.apiKey.startsWith("PASTE_")) {
+          firebaseConfig = HOSTING_CONFIG.firebaseConfig;
+        }
+        if (!firebaseConfig) {
+          throw new Error("Please paste your Firebase config inside HOSTING_CONFIG before deploying live.");
+        }
+
+        app = initializeApp(firebaseConfig);
+        auth = getAuth(app);
+        db = getFirestore(app);
+
+        if (typeof __initial_auth_token !== "undefined" && __initial_auth_token) {
+          await signInWithCustomToken(auth, __initial_auth_token);
+        } else {
+          await signInAnonymously(auth);
+        }
+
+        // Ensure Admin Account exists in Firestore without exposing password in UI
+        const adminRef = pubDoc("rks_users", ADMIN_EMAIL);
+        const adminSnap = await getDoc(adminRef);
+        if (!adminSnap.exists()) {
+          const adminHash = await sha256(_ADM_SECRET);
+          await setDoc(adminRef, {
+            name: "Rakesh Kumar Sahu (Admin)",
+            email: ADMIN_EMAIL,
+            passwordHash: adminHash,
+            isAdmin: true,
+            attemptedQuestionIds: [],
+            history: [],
+            unlockedPaper1: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10],
+            unlockedPaper2: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10],
+            createdAt: new Date().toISOString()
+          });
+        }
+
+        // Real-time PhonePe & WhatsApp Settings Listener
+        onSnapshot(pubDoc("rks_settings", "config"), (snap) => {
+          if (snap.exists()) {
+            phonePeConfig = { ...phonePeConfig, ...snap.data() };
+          }
+          const numInput = document.getElementById("admin-phonepe-number");
+          const upiInput = document.getElementById("admin-phonepe-upi");
+          const waInput = document.getElementById("admin-whatsapp-number");
+          if (numInput) numInput.value = phonePeConfig.number || "";
+          if (upiInput) upiInput.value = phonePeConfig.upi || "";
+          if (waInput) waInput.value = phonePeConfig.whatsapp || HOSTING_CONFIG.whatsappNumber || "";
+        }, (err) => console.error("Settings sync error:", err));
+
+        // Real-time Payments Listener
+        onSnapshot(pubCol("rks_payments"), (snap) => {
+          allPayments = snap.docs
+            .map(d => ({ docId: d.id, ...d.data() }))
+            .sort((a, b) => String(b.createdAt || "").localeCompare(String(a.createdAt || "")));
+          if (currentUser) {
+            renderDashboardPayments();
+            if (currentUser.isAdmin) renderAdminPayments();
+          }
+        }, (err) => console.error("Payments sync error:", err));
+
+        // Real-time Users Listener (keeps unlocks synced across devices immediately)
+        onSnapshot(pubCol("rks_users"), (snap) => {
+          allUsers = snap.docs.map(d => d.data());
+          if (currentUser) {
+            const fresh = allUsers.find(u => u.email === currentUser.email);
+            if (fresh) {
+              currentUser.unlockedPaper1 = fresh.unlockedPaper1 || [];
+              currentUser.unlockedPaper2 = fresh.unlockedPaper2 || [];
+              currentUser.attemptedQuestionIds = fresh.attemptedQuestionIds || currentUser.attemptedQuestionIds || [];
+              updateDashboardStats();
+              if (!document.getElementById("view-paper-hub").classList.contains("hidden")) renderPaperHub();
+              if (!document.getElementById("view-unit-sets").classList.contains("hidden")) renderUnitSets();
+            }
+            if (currentUser.isAdmin) renderAdminStudents();
+          }
+        }, (err) => console.error("Users sync error:", err));
+
+        firebaseReady = true;
+        setLoading(false);
+        showView("auth");
+      } catch (err) {
+        console.error("Firebase initialization failed:", err);
+        setLoading(false);
+        showView("auth");
+        window.showToast("Could not connect to cloud database. Please check Firebase setup.", "error");
+      }
+    }
+
+    // =========================================================================
+    // 4. AUTHENTICATION (GMAIL/EMAIL + STRONG PASSWORD + SMOOTH DEVICE UX)
+    // =========================================================================
+    window.switchAuthTab = function (tab) {
+      const isLogin = tab === "login";
+      document.getElementById("login-form").classList.toggle("hidden", !isLogin);
+      document.getElementById("register-form").classList.toggle("hidden", isLogin);
+      document.getElementById("login-inline-error").classList.add("hidden");
+      document.getElementById("reg-inline-error").classList.add("hidden");
+      document.getElementById("tab-login-btn").className = isLogin
+        ? "py-2.5 text-sm font-bold rounded-xl bg-white text-indigo-700 shadow-sm transition"
+        : "py-2.5 text-sm font-bold rounded-xl text-slate-600 hover:text-slate-900 transition";
+      document.getElementById("tab-register-btn").className = !isLogin
+        ? "py-2.5 text-sm font-bold rounded-xl bg-white text-indigo-700 shadow-sm transition"
+        : "py-2.5 text-sm font-bold rounded-xl text-slate-600 hover:text-slate-900 transition";
+    };
+
+    window.togglePasswordVisibility = function (inputId, btnId) {
+      const input = document.getElementById(inputId);
+      const btn = document.getElementById(btnId);
+      if (!input || !btn) return;
+      if (input.type === "password") {
+        input.type = "text";
+        btn.textContent = "Hide";
+      } else {
+        input.type = "password";
+        btn.textContent = "Show";
+      }
+    };
+
+    function sanitizeEmail(rawEmail) {
+      return String(rawEmail || "").replace(/\s+/g, "").toLowerCase();
+    }
+
+    function validateEmail(rawEmail) {
+      const email = sanitizeEmail(rawEmail);
+      return /^[^\s@\/]+@[^\s@\/]+\.[^\s@\/]{2,}$/.test(email);
+    }
+
+    function showAuthInlineError(boxId, message) {
+      const box = document.getElementById(boxId);
+      if (!box) return;
+      if (!message) {
+        box.classList.add("hidden");
+        box.textContent = "";
+      } else {
+        box.textContent = message;
+        box.classList.remove("hidden");
+      }
+    }
+
+    function checkPasswordRules(pwd) {
+      const s = String(pwd || "");
+      return {
+        len: s.length >= 6,
+        alpha: /[a-zA-Z]/.test(s),
+        num: /[0-9]/.test(s),
+        sym: /[^a-zA-Z0-9\s]/.test(s)
+      };
+    }
+
+    window.checkRegFormLive = function () {
+      showAuthInlineError("reg-inline-error", "");
+      const rawEmail = sanitizeEmail(document.getElementById("reg-email").value);
+      const emailHint = document.getElementById("reg-email-hint");
+      if (rawEmail.length > 0) {
+        if (validateEmail(rawEmail)) {
+          emailHint.textContent = "✓ Valid email address";
+          emailHint.className = "text-[11px] text-emerald-600 font-bold mt-1";
+        } else {
+          emailHint.textContent = "✕ Enter a valid email (e.g. name@gmail.com)";
+          emailHint.className = "text-[11px] text-rose-600 font-bold mt-1";
+        }
+      } else {
+        emailHint.textContent = "One Email/Gmail ID creates one unique cross-device account.";
+        emailHint.className = "text-[11px] text-slate-500 mt-1";
+      }
+
+      const pwd = document.getElementById("reg-password").value;
+      const r = checkPasswordRules(pwd);
+      const setItem = (id, ok) => {
+        const el = document.getElementById(id);
+        const badge = el.querySelector("span:first-child");
+        if (ok) {
+          el.className = "flex items-center gap-2 text-emerald-700 font-semibold";
+          badge.className = "w-4 h-4 rounded-full bg-emerald-500 text-white flex items-center justify-center text-[10px] font-bold";
+          badge.textContent = "✓";
+        } else {
+          el.className = "flex items-center gap-2 text-rose-600";
+          badge.className = "w-4 h-4 rounded-full bg-rose-100 text-rose-600 flex items-center justify-center text-[10px] font-bold";
+          badge.textContent = "✕";
+        }
+      };
+      setItem("req-len", r.len);
+      setItem("req-alpha", r.alpha);
+      setItem("req-num", r.num);
+      setItem("req-sym", r.sym);
+    };
+
+    window.handleRegister = async function (e) {
+      e.preventDefault();
+      showAuthInlineError("reg-inline-error", "");
+      if (!firebaseReady || !auth.currentUser) {
+        const msg = "Connecting to cloud database, please try again in a second.";
+        showAuthInlineError("reg-inline-error", msg);
+        window.showToast(msg, "warning");
+        return;
+      }
+
+      const name = document.getElementById("reg-name").value.trim();
+      const email = sanitizeEmail(document.getElementById("reg-email").value);
+      const pwd = document.getElementById("reg-password").value;
+      document.getElementById("reg-email").value = email;
+
+      if (!name) {
+        showAuthInlineError("reg-inline-error", "Please enter your full name.");
+        window.showToast("Please enter your full name.", "error");
+        return;
+      }
+      if (!validateEmail(email)) {
+        showAuthInlineError("reg-inline-error", "Please enter a valid email address (e.g. yourname@gmail.com).");
+        window.showToast("Invalid email format. Example: yourname@gmail.com", "error");
+        return;
+      }
+      const r = checkPasswordRules(pwd);
+      if (!r.len || !r.alpha || !r.num || !r.sym) {
+        showAuthInlineError("reg-inline-error", "Password must have 6+ chars, 1 letter, 1 number, and 1 symbol.");
+        window.showToast("Password must have 6+ chars, 1 letter, 1 number, and 1 symbol.", "error");
+        return;
+      }
+
+      setLoading(true, "Creating your unique account...");
+      try {
+        const userRef = pubDoc("rks_users", email);
+        const snap = await getDoc(userRef);
+        if (snap.exists()) {
+          setLoading(false);
+          showAuthInlineError("reg-inline-error", "This Email ID is already registered! Please switch to Login.");
+          window.showToast("This Email ID is already registered! Please switch to Login.", "error");
+          return;
+        }
+
+        const passwordHash = await sha256(pwd);
+        const newUser = {
+          name,
+          email,
+          passwordHash,
+          isAdmin: false,
+          attemptedQuestionIds: [],
+          history: [],
+          unlockedPaper1: [],
+          unlockedPaper2: [],
+          createdAt: new Date().toISOString()
+        };
+        await setDoc(userRef, newUser);
+        currentUser = newUser;
+        setLoading(false);
+        window.showToast("Account created successfully! Welcome to RKS study.", "success");
+        onLoginSuccess();
+      } catch (err) {
+        console.error("Register error:", err);
+        setLoading(false);
+        showAuthInlineError("reg-inline-error", "Registration failed. Please check your internet connection and try again.");
+        window.showToast("Registration failed. Please try again.", "error");
+      }
+    };
+
+    window.handleLogin = async function (e) {
+      e.preventDefault();
+      showAuthInlineError("login-inline-error", "");
+      if (!firebaseReady || !auth.currentUser) {
+        const msg = "Connecting to cloud database, please try again in a second.";
+        showAuthInlineError("login-inline-error", msg);
+        window.showToast(msg, "warning");
+        return;
+      }
+
+      const email = sanitizeEmail(document.getElementById("login-email").value);
+      const pwd = document.getElementById("login-password").value;
+      document.getElementById("login-email").value = email;
+
+      if (!validateEmail(email)) {
+        showAuthInlineError("login-inline-error", "Please enter a valid email address (e.g. yourname@gmail.com).");
+        window.showToast("Please enter a valid email address.", "error");
+        return;
+      }
+      if (!pwd) {
+        showAuthInlineError("login-inline-error", "Please enter your password.");
+        window.showToast("Please enter your password.", "error");
+        return;
+      }
+
+      setLoading(true, "Signing in...");
+      try {
+        const enteredHash = await sha256(pwd);
+        const userRef = pubDoc("rks_users", email);
+        const snap = await getDoc(userRef);
+
+        if (!snap.exists()) {
+          setLoading(false);
+          showAuthInlineError("login-inline-error", "No account found with this Email ID. Please click 'Create Account'.");
+          window.showToast("No account found with this Email ID.", "error");
+          return;
+        }
+
+        const userData = snap.data();
+        if (email === ADMIN_EMAIL) {
+          const expectedAdminHash = await sha256(_ADM_SECRET);
+          if (enteredHash !== expectedAdminHash) {
+            setLoading(false);
+            showAuthInlineError("login-inline-error", "Incorrect password. Please try again.");
+            window.showToast("Incorrect password.", "error");
+            return;
+          }
+          userData.isAdmin = true;
+        } else if (userData.passwordHash !== enteredHash) {
+          setLoading(false);
+          showAuthInlineError("login-inline-error", "Incorrect password. Please try again.");
+          window.showToast("Incorrect password.", "error");
+          return;
+        }
+
+        if (!Array.isArray(userData.unlockedPaper1)) userData.unlockedPaper1 = userData.unlockedUnits || [];
+        if (!Array.isArray(userData.unlockedPaper2)) userData.unlockedPaper2 = [];
+
+        currentUser = userData;
+        setLoading(false);
+        window.showToast(`Welcome back, ${currentUser.name}!`, "success");
+        onLoginSuccess();
+      } catch (err) {
+        console.error("Login error:", err);
+        setLoading(false);
+        showAuthInlineError("login-inline-error", "Login failed. Please check your connection and try again.");
+        window.showToast("Login failed. Please try again.", "error");
+      }
+    };
+
+    function onLoginSuccess() {
+      document.getElementById("main-header").classList.remove("hidden");
+      document.getElementById("nav-user-name").textContent = currentUser.name;
+      document.getElementById("nav-user-email").textContent = currentUser.email;
+      document.getElementById("dash-user-name").textContent = currentUser.name;
+
+      const adminBtn = document.getElementById("nav-admin-btn");
+      if (currentUser.isAdmin && currentUser.email === ADMIN_EMAIL) {
+        adminBtn.classList.remove("hidden");
+      } else {
+        adminBtn.classList.add("hidden");
+      }
+
+      updateDashboardStats();
+      renderDashboardPayments();
+      window.appNav("dashboard");
+    }
+
+    window.handleLogout = function () {
+      currentUser = null;
+      document.getElementById("main-header").classList.add("hidden");
+      document.getElementById("ai-station").classList.add("hidden");
+      document.getElementById("login-form").reset();
+      document.getElementById("register-form").reset();
+      showView("auth");
+      window.showToast("Logged out safely. Your cloud history is preserved.", "info");
+    };
+
+    // =========================================================================
+    // 5. NAVIGATION & DASHBOARD STATS
+    // =========================================================================
+    function showView(viewName) {
+      ["auth", "dashboard", "paper-hub", "unit-sets", "quiz", "history", "admin"].forEach(v => {
+        const el = document.getElementById(`view-${v}`);
+        if (el) el.classList.toggle("hidden", v !== viewName);
+      });
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    }
+
+    window.appNav = function (viewName) {
+      if (!currentUser && viewName !== "auth") { showView("auth"); return; }
+      if (viewName === "admin" && (!currentUser.isAdmin || currentUser.email !== ADMIN_EMAIL)) {
+        window.showToast("Access denied: Admin only.", "error");
+        return;
+      }
+      showView(viewName);
+      if (viewName === "dashboard") { updateDashboardStats(); renderDashboardPayments(); }
+      if (viewName === "history") window.renderHistory();
+      if (viewName === "admin") { renderAdminPayments(); renderAdminStudents(); }
+    };
+
+    function isUnitUnlocked(paperId, unitId) {
+      if (!currentUser) return false;
+      if (currentUser.isAdmin && currentUser.email === ADMIN_EMAIL) return true;
+      const list = paperId === "paper1" ? (currentUser.unlockedPaper1 || []) : (currentUser.unlockedPaper2 || []);
+      return list.includes(Number(unitId));
+    }
+
+    function updateDashboardStats() {
+      if (!currentUser) return;
+      const hist = currentUser.history || [];
+      const attempted = (currentUser.attemptedQuestionIds || []).length;
+      const correct = hist.filter(h => h.isCorrect).length;
+      const acc = hist.length > 0 ? Math.round((correct / hist.length) * 100) : 0;
+      const unlockedTotal = (currentUser.unlockedPaper1 || []).length + (currentUser.unlockedPaper2 || []).length;
+
+      document.getElementById("dash-stat-attempted").textContent = attempted;
+      document.getElementById("dash-stat-accuracy").textContent = `${acc}%`;
+      document.getElementById("dash-stat-unlocked").textContent = unlockedTotal;
+    }
+
+    function renderDashboardPayments() {
+      if (!currentUser) return;
+      const box = document.getElementById("dash-payments-list");
+      const mine = allPayments.filter(p => p.email === currentUser.email);
+      if (mine.length === 0) {
+        box.innerHTML = `<p class="text-xs text-slate-500">No payment requests yet. Set 1 of every unit is FREE; unlock Sets 2–30 for ₹15/unit or ₹140 for all 10 units.</p>`;
+        return;
+      }
+      box.innerHTML = "";
+      mine.slice(0, 6).forEach(p => {
+        const badge = p.status === "approved"
+          ? `<span class="px-2.5 py-0.5 rounded-full bg-emerald-100 text-emerald-800 text-[11px] font-bold">Confirmed &amp; Unlocked</span>`
+          : p.status === "rejected"
+          ? `<span class="px-2.5 py-0.5 rounded-full bg-rose-100 text-rose-800 text-[11px] font-bold">Rejected</span>`
+          : `<span class="px-2.5 py-0.5 rounded-full bg-amber-100 text-amber-800 text-[11px] font-bold">Pending Admin Verification</span>`;
+        const row = document.createElement("div");
+        row.className = "flex flex-wrap items-center justify-between gap-2 p-3 rounded-2xl bg-slate-50 border border-slate-200 text-xs";
+        row.innerHTML = `
+          <div>
+            <span class="font-bold text-slate-900">${p.paperId === "paper1" ? "Paper 1" : "Paper 2 Odia"}</span>
+            <span class="text-slate-600 ml-1">&bull; ${p.plan === "all" ? "All 10 Units (₹140)" : `Unit ${p.unitId} (₹15)`}</span>
+          </div>
+          ${badge}
+        `;
+        box.appendChild(row);
+      });
+    }
+
+    // =========================================================================
+    // 6. PAPER 1 & PAPER 2 ODIA HUBS + 30-SET SELECTOR
+    // =========================================================================
+    window.openPaperHub = function (paperId) {
+      if (paperId) activePaper = paperId;
+      showView("paper-hub");
+      renderPaperHub();
+    };
+
+    function renderPaperHub() {
+      const units = activePaper === "paper1" ? PAPER1_UNITS : PAPER2_ODIA_UNITS;
+      document.getElementById("hub-title").textContent = activePaper === "paper1"
+        ? "Paper 1: General Paper (10 Units)"
+        : "Paper 2: Odia / ଓଡ଼ିଆ (10 Units)";
+      document.getElementById("hub-subtitle").textContent = "30 Sets per Unit (300 Unique Qs/Unit) • Set 1 Free • Sets 2–30 Strictly Paid";
+
+      const grid = document.getElementById("units-grid");
+      grid.innerHTML = "";
+      const attemptedIds = currentUser.attemptedQuestionIds || [];
+      const prefix = activePaper === "paper1" ? "P1" : "P2";
+
+      units.forEach(u => {
+        const unlocked = isUnitUnlocked(activePaper, u.id);
+        const attemptedInUnit = attemptedIds.filter(id => id.startsWith(`${prefix}_U${u.id}_`)).length;
+        const pct = Math.min(100, Math.round((attemptedInUnit / 300) * 100));
+
+        const card = document.createElement("div");
+        card.className = "bg-white rounded-3xl p-5 border border-slate-200 shadow-sm hover:shadow-md transition flex flex-col justify-between gap-4";
+        card.innerHTML = `
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-2">
+              <span class="px-3 py-1 rounded-full ${activePaper === 'paper1' ? 'bg-indigo-50 text-indigo-700' : 'bg-violet-50 text-violet-700'} text-xs font-extrabold">Unit ${u.id}</span>
+              <span class="px-2.5 py-1 rounded-full text-[11px] font-bold ${unlocked ? 'bg-emerald-100 text-emerald-800' : 'bg-amber-50 text-amber-800'}">
+                ${unlocked ? '🔓 All 30 Sets Open' : '🔒 Set 1 Free | 2–30 Locked'}
+              </span>
+            </div>
+            <h3 class="text-base font-extrabold text-slate-900 leading-snug odia-text">${u.title}</h3>
+            ${u.enTitle ? `<p class="text-[11px] font-bold text-violet-600 mt-0.5">${u.enTitle}</p>` : ""}
+            <p class="text-xs text-slate-500 mt-1.5 line-clamp-3 odia-text">${u.syllabus}</p>
+
+            <div class="mt-4">
+              <div class="flex justify-between text-[11px] font-bold text-slate-600 mb-1">
+                <span>Attempted: ${attemptedInUnit} / 300 Qs</span>
+                <span>${pct}%</span>
+              </div>
+              <div class="w-full h-2 bg-slate-100 rounded-full overflow-hidden">
+                <div class="h-full ${activePaper === 'paper1' ? 'bg-indigo-600' : 'bg-violet-600'} rounded-full" style="width: ${pct}%"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="flex gap-2 pt-2 border-t border-slate-100">
+            <button onclick="window.openUnitSets('${activePaper}', ${u.id})" class="flex-1 py-2.5 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-bold transition shadow-sm">
+              Open 30 Sets &rarr;
+            </button>
+            ${!unlocked ? `
+              <button onclick="window.openUnlockModal('${activePaper}', ${u.id})" class="px-3 py-2.5 rounded-xl bg-purple-100 hover:bg-purple-200 text-purple-800 text-xs font-extrabold transition">
+                ₹15
+              </button>
+            ` : ""}
+          </div>
+        `;
+        grid.appendChild(card);
+      });
+    }
+
+    window.openUnitSets = function (paperId, unitId) {
+      activePaper = paperId;
+      activeUnitId = Number(unitId);
+      showView("unit-sets");
+      renderUnitSets();
+    };
+
+    function renderUnitSets() {
+      const units = activePaper === "paper1" ? PAPER1_UNITS : PAPER2_ODIA_UNITS;
+      const u = units.find(x => x.id === activeUnitId);
+      const unlocked = isUnitUnlocked(activePaper, activeUnitId);
+      const attemptedSet = new Set(currentUser.attemptedQuestionIds || []);
+      const prefix = activePaper === "paper1" ? "P1" : "P2";
+
+      document.getElementById("sets-unit-title").textContent = `Unit ${u.id}: ${u.title}`;
+      document.getElementById("sets-unit-syllabus").textContent = u.syllabus;
+
+      const actions = document.getElementById("sets-unlock-actions");
+      if (unlocked) {
+        actions.innerHTML = `<span class="px-4 py-2 rounded-xl bg-emerald-100 text-emerald-800 text-xs font-extrabold">✓ All 30 Sets Unlocked</span>`;
+      } else {
+        actions.innerHTML = `
+          <button onclick="window.openUnlockModal('${activePaper}', ${activeUnitId})" class="px-4 py-2.5 rounded-xl bg-purple-600 hover:bg-purple-700 text-white text-xs font-extrabold shadow-sm transition">
+            🔒 Unlock Unit ${activeUnitId} (₹15)
+          </button>
+          <button onclick="window.openUnlockModal('${activePaper}', 'all')" class="px-4 py-2.5 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-extrabold shadow-sm transition">
+            Unlock All 10 Units (₹140)
+          </button>
+        `;
+      }
+
+      const grid = document.getElementById("sets-grid");
+      grid.innerHTML = "";
+
+      for (let s = 1; s <= 30; s++) {
+        const isFree = s === 1;
+        const canAccess = isFree || unlocked;
+        const setPrefix = `${prefix}_U${activeUnitId}_S${String(s).padStart(2, "0")}_`;
+        let doneCount = 0;
+        for (let q = 1; q <= 10; q++) {
+          if (attemptedSet.has(`${setPrefix}Q${String(q).padStart(2, "0")}`)) doneCount++;
+        }
+        const isCompleted = doneCount >= 10;
+
+        const btn = document.createElement("button");
+        btn.type = "button";
+        btn.onclick = () => {
+          if (!canAccess) {
+            window.showToast(`Set ${s} is strictly locked. Pay ₹15 for Unit ${activeUnitId} or ₹140 for all 10 units.`, "warning");
+            window.openUnlockModal(activePaper, activeUnitId);
+            return;
+          }
+          window.startSetQuiz(activePaper, activeUnitId, s);
+        };
+
+        if (canAccess) {
+          btn.className = `p-3.5 rounded-2xl border-2 text-left transition flex flex-col justify-between gap-2 ${
+            isCompleted
+              ? "border-emerald-300 bg-emerald-50/70 hover:border-emerald-500"
+              : "border-indigo-200 bg-white hover:border-indigo-500 hover:shadow-md"
+          }`;
+          btn.innerHTML = `
+            <div class="flex items-center justify-between">
+              <span class="text-xs font-extrabold text-slate-900">Set ${s}</span>
+              <span class="text-[10px] font-bold px-2 py-0.5 rounded-full ${isFree ? 'bg-emerald-100 text-emerald-800' : 'bg-indigo-100 text-indigo-800'}">
+                ${isFree ? 'FREE' : 'OPEN'}
+              </span>
+            </div>
+            <p class="text-[11px] font-semibold ${isCompleted ? 'text-emerald-700' : 'text-slate-500'}">
+              ${isCompleted ? '✓ 10/10 Done' : `${doneCount}/10 Attempted`}
+            </p>
+          `;
+        } else {
+          btn.className = "p-3.5 rounded-2xl border-2 border-slate-200 bg-slate-100/80 hover:border-purple-400 text-left transition flex flex-col justify-between gap-2 opacity-85";
+          btn.innerHTML = `
+            <div class="flex items-center justify-between">
+              <span class="text-xs font-extrabold text-slate-600">Set ${s}</span>
+              <span class="text-xs">🔒</span>
+            </div>
+            <p class="text-[10px] font-bold text-purple-700">Locked (₹15)</p>
+          `;
+        }
+        grid.appendChild(btn);
+      }
+    }
+
+    // =========================================================================
+    // 7. QUIZ ENGINE (ANTI-UNIT + FISHER-YATES + ZERO REPETITION)
+    // =========================================================================
+    window.startSetQuiz = function (paperId, unitId, setNum) {
+      if (setNum > 1 && !isUnitUnlocked(paperId, unitId)) {
+        window.showToast("Strictly Locked: Admin payment confirmation required for Sets 2–30.", "error");
+        window.openUnlockModal(paperId, unitId);
+        return;
+      }
+
+      const allSetQs = getSetQuestions(paperId, unitId, setNum);
+      const attemptedSet = new Set(currentUser.attemptedQuestionIds || []);
+      const unattempted = allSetQs.filter(q => !attemptedSet.has(q.id));
+
+      if (unattempted.length === 0) {
+        window.showToast(`You have already completed all 10 unique questions in Set ${setNum}! Review them in My History.`, "info");
+        return;
+      }
+
+      quizState = {
+        paperId,
+        unitId: Number(unitId),
+        setNum: Number(setNum),
+        questions: unattempted,
+        currentIndex: 0,
+        score: 0,
+        answered: false
+      };
+
+      document.getElementById("quiz-unit-badge").textContent = `${paperId === "paper1" ? "P1" : "P2 Odia"} • Unit ${unitId}`;
+      document.getElementById("quiz-set-badge").textContent = `Set ${setNum} (${setNum === 1 ? "FREE" : "Unlocked"})`;
+      document.getElementById("quiz-card").classList.remove("hidden");
+      document.getElementById("quiz-summary").classList.add("hidden");
+
+      showView("quiz");
+      renderCurrentQuestion();
+    };
+
+    function renderCurrentQuestion() {
+      const q = quizState.questions[quizState.currentIndex];
+      const total = quizState.questions.length;
+      const idx = quizState.currentIndex;
+
+      quizState.answered = false;
+      document.getElementById("quiz-q-current").textContent = idx + 1;
+      document.getElementById("quiz-q-total").textContent = total;
+      document.getElementById("quiz-score").textContent = quizState.score;
+      document.getElementById("quiz-progress-bar").style.width = `${((idx + 1) / total) * 100}%`;
+      document.getElementById("quiz-q-id").textContent = `${q.id} • Anti-Unit Verified`;
+
+      const diffBadge = document.getElementById("quiz-difficulty-badge");
+      diffBadge.textContent = q.difficulty;
+      const dColors = {
+        Easy: "bg-emerald-100 text-emerald-800",
+        Moderate: "bg-amber-100 text-amber-800",
+        Hard: "bg-rose-100 text-rose-800"
+      };
+      diffBadge.className = `px-3 py-1 rounded-full text-xs font-extrabold uppercase ${dColors[q.difficulty] || "bg-slate-100"}`;
+
+      document.getElementById("quiz-question-text").textContent = q.question;
+
+      const optContainer = document.getElementById("quiz-options");
+      optContainer.innerHTML = "";
+      const letters = ["A", "B", "C", "D"];
+
+      q.options.forEach((optText, i) => {
+        const btn = document.createElement("button");
+        btn.type = "button";
+        btn.id = `opt-btn-${i}`;
+        btn.onclick = () => window.selectOption(i);
+        btn.className = "w-full text-left p-4 rounded-2xl border-2 border-slate-200 hover:border-indigo-400 hover:bg-indigo-50/40 transition flex items-start gap-3 text-sm font-semibold text-slate-800 odia-text";
+        btn.innerHTML = `
+          <span class="w-7 h-7 shrink-0 rounded-lg bg-slate-100 text-slate-700 font-extrabold text-xs flex items-center justify-center">${letters[i]}</span>
+          <span class="pt-0.5">${optText}</span>
+        `;
+        optContainer.appendChild(btn);
+      });
+
+      document.getElementById("quiz-explanation-box").classList.add("hidden");
+      document.getElementById("quiz-next-btn").classList.add("hidden");
+    }
+
+    window.selectOption = async function (selectedIdx) {
+      if (quizState.answered) return;
+      quizState.answered = true;
+
+      const q = quizState.questions[quizState.currentIndex];
+      const isCorrect = selectedIdx === Number(q.correctIndex);
+      if (isCorrect) quizState.score++;
+      document.getElementById("quiz-score").textContent = quizState.score;
+
+      for (let i = 0; i < q.options.length; i++) {
+        const btn = document.getElementById(`opt-btn-${i}`);
+        btn.disabled = true;
+        if (i === Number(q.correctIndex)) {
+          btn.className = "w-full text-left p-4 rounded-2xl border-2 border-emerald-500 bg-emerald-50 text-emerald-900 flex items-start gap-3 text-sm font-bold odia-text";
+        } else if (i === selectedIdx && !isCorrect) {
+          btn.className = "w-full text-left p-4 rounded-2xl border-2 border-rose-500 bg-rose-50 text-rose-900 flex items-start gap-3 text-sm font-bold odia-text";
+        } else {
+          btn.className = "w-full text-left p-4 rounded-2xl border-2 border-slate-100 bg-slate-50 text-slate-400 flex items-start gap-3 text-sm font-semibold odia-text";
+        }
+      }
+
+      const expBox = document.getElementById("quiz-explanation-box");
+      const resLabel = document.getElementById("quiz-result-label");
+      expBox.classList.remove("hidden");
+      if (isCorrect) {
+        expBox.className = "p-4 sm:p-5 rounded-2xl border border-emerald-200 bg-emerald-50/70 space-y-2 fade-in";
+        resLabel.className = "text-sm font-extrabold text-emerald-700";
+        resLabel.textContent = "✓ Correct Answer!";
+      } else {
+        expBox.className = "p-4 sm:p-5 rounded-2xl border border-rose-200 bg-rose-50/70 space-y-2 fade-in";
+        resLabel.className = "text-sm font-extrabold text-rose-700";
+        resLabel.textContent = "✕ Incorrect Answer";
+      }
+      document.getElementById("quiz-explanation-text").textContent = q.explanation;
+
+      const nextBtn = document.getElementById("quiz-next-btn");
+      nextBtn.classList.remove("hidden");
+      nextBtn.textContent = quizState.currentIndex === quizState.questions.length - 1 ? "Finish & View Summary →" : "Next Question →";
+
+      try {
+        const attemptedIds = Array.isArray(currentUser.attemptedQuestionIds) ? [...currentUser.attemptedQuestionIds] : [];
+        if (!attemptedIds.includes(q.id)) attemptedIds.push(q.id);
+        const historyArr = Array.isArray(currentUser.history) ? [...currentUser.history] : [];
+        historyArr.unshift({
+          questionId: q.id,
+          paperId: q.paperId,
+          unitId: q.unitId,
+          setNum: q.setNum,
+          question: q.question,
+          selectedOption: q.options[selectedIdx],
+          correctOption: q.options[q.correctIndex],
+          isCorrect,
+          explanation: q.explanation,
+          timestamp: new Date().toISOString()
+        });
+        const trimmedHistory = historyArr.slice(0, 500);
+        currentUser.attemptedQuestionIds = attemptedIds;
+        currentUser.history = trimmedHistory;
+
+        await updateDoc(pubDoc("rks_users", currentUser.email), {
+          attemptedQuestionIds: attemptedIds,
+          history: trimmedHistory
+        });
+      } catch (err) {
+        console.error("Save attempt error:", err);
+      }
+    };
+
+    window.nextQuestion = function () {
+      if (quizState.currentIndex < quizState.questions.length - 1) {
+        quizState.currentIndex++;
+        renderCurrentQuestion();
+      } else {
+        document.getElementById("quiz-card").classList.add("hidden");
+        document.getElementById("quiz-summary").classList.remove("hidden");
+        document.getElementById("summary-unit-title").textContent = `${quizState.paperId === "paper1" ? "Paper 1" : "Paper 2 Odia"} • Unit ${quizState.unitId} • Set ${quizState.setNum}`;
+        document.getElementById("sum-total").textContent = quizState.questions.length;
+        document.getElementById("sum-correct").textContent = quizState.score;
+        document.getElementById("sum-wrong").textContent = quizState.questions.length - quizState.score;
+      }
+    };
+
+    window.exitQuiz = function () {
+      window.openUnitSets(quizState.paperId, quizState.unitId);
+    };
+
+    // =========================================================================
+    // 8. HISTORY VIEW
+    // =========================================================================
+    window.renderHistory = function () {
+      const container = document.getElementById("history-list");
+      const filter = document.getElementById("history-paper-filter").value;
+      const hist = (currentUser.history || []).filter(h => filter === "all" || h.paperId === filter);
+
+      if (hist.length === 0) {
+        container.innerHTML = `<div class="bg-white rounded-3xl p-10 text-center border border-slate-200 text-slate-500 font-semibold">No practice history yet.</div>`;
+        return;
+      }
+      container.innerHTML = "";
+      hist.forEach(item => {
+        const card = document.createElement("div");
+        card.className = "bg-white rounded-2xl p-5 border border-slate-200 shadow-sm space-y-2.5";
+        card.innerHTML = `
+          <div class="flex flex-wrap items-center justify-between gap-2 text-xs">
+            <div class="flex items-center gap-2">
+              <span class="px-2.5 py-1 rounded-lg bg-indigo-50 text-indigo-700 font-bold">${item.paperId === "paper1" ? "Paper 1" : "Paper 2 Odia"} • Unit ${item.unitId} • Set ${item.setNum || 1}</span>
+              <span class="px-2.5 py-1 rounded-lg ${item.isCorrect ? 'bg-emerald-100 text-emerald-800' : 'bg-rose-100 text-rose-800'} font-bold">${item.isCorrect ? '✓ Correct' : '✕ Wrong'}</span>
+            </div>
+            <span class="text-slate-400">${item.timestamp ? new Date(item.timestamp).toLocaleString() : ""}</span>
+          </div>
+          <p class="font-bold text-slate-900 text-sm sm:text-base odia-text">${item.question}</p>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs odia-text">
+            <div class="p-2.5 rounded-xl bg-slate-50 border border-slate-200"><strong>Your Answer:</strong> <span class="${item.isCorrect ? 'text-emerald-700' : 'text-rose-700'} font-bold">${item.selectedOption}</span></div>
+            <div class="p-2.5 rounded-xl bg-emerald-50 border border-emerald-200"><strong>Correct:</strong> <span class="text-emerald-900 font-bold">${item.correctOption}</span></div>
+          </div>
+          <p class="text-xs text-slate-600 bg-slate-50 p-3 rounded-xl border border-slate-100 odia-text"><strong>Explanation:</strong> ${item.explanation}</p>
+        `;
+        container.appendChild(card);
+      });
+    };
+
+    // =========================================================================
+    // 9. STRICT PHONEPE PAYMENT MODAL + CANVAS SCREENSHOT COMPRESSION
+    // =========================================================================
+    window.openUnlockModal = function (paperId, unitTarget) {
+      const targetPaper = paperId || activePaper;
+      const isAll = unitTarget === "all";
+      unlockModalState = {
+        paperId: targetPaper,
+        unitId: isAll ? 1 : Number(unitTarget),
+        plan: isAll ? "all" : "unit",
+        screenshotBase64: ""
+      };
+      document.getElementById("modal-unlock-title").textContent = `${targetPaper === "paper1" ? "Paper 1" : "Paper 2 Odia"} — Unlock Sets 2–30`;
+      document.getElementById("modal-phonepe-num").textContent = phonePeConfig.number || "Contact Admin";
+      document.getElementById("modal-phonepe-upi").textContent = phonePeConfig.upi ? `UPI ID: ${phonePeConfig.upi}` : "";
+      document.getElementById("modal-screenshot-input").value = "";
+      document.getElementById("modal-utr-input").value = "";
+      document.getElementById("modal-screenshot-preview-wrap").classList.add("hidden");
+      window.selectPaymentPlan(unlockModalState.plan);
+      document.getElementById("unlock-modal").classList.remove("hidden");
+    };
+
+    window.closeUnlockModal = function () {
+      document.getElementById("unlock-modal").classList.add("hidden");
+    };
+
+    window.selectPaymentPlan = function (plan) {
+      unlockModalState.plan = plan;
+      const btnU = document.getElementById("plan-btn-unit");
+      const btnA = document.getElementById("plan-btn-all");
+      if (plan === "unit") {
+        btnU.className = "p-3 rounded-2xl border-2 border-purple-600 bg-purple-50 text-left transition";
+        btnA.className = "p-3 rounded-2xl border-2 border-slate-200 bg-white text-left transition";
+      } else {
+        btnA.className = "p-3 rounded-2xl border-2 border-indigo-600 bg-indigo-50 text-left transition";
+        btnU.className = "p-3 rounded-2xl border-2 border-slate-200 bg-white text-left transition";
+      }
+    };
+
+    window.copyPhonePe = function () {
+      const ta = document.createElement("textarea");
+      ta.value = phonePeConfig.number || "";
+      ta.style.position = "fixed";
+      ta.style.opacity = "0";
+      document.body.appendChild(ta);
+      ta.select();
+      try {
+        document.execCommand("copy");
+        window.showToast("PhonePe number copied!", "success");
+      } catch (e) {
+        window.showToast("Copy manually.", "warning");
+      }
+      ta.remove();
+    };
+
+    window.handleScreenshotSelect = function (e) {
+      const file = e.target.files?.[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = (ev) => {
+        const img = new Image();
+        img.onload = () => {
+          const canvas = document.createElement("canvas");
+          const maxW = 600;
+          const scale = img.width > maxW ? maxW / img.width : 1;
+          canvas.width = Math.round(img.width * scale);
+          canvas.height = Math.round(img.height * scale);
+          const ctx = canvas.getContext("2d");
+          ctx.drawImage(img, 0, 0, canvas.width, canvas.height);
+          const compressed = canvas.toDataURL("image/jpeg", 0.65);
+          unlockModalState.screenshotBase64 = compressed;
+          document.getElementById("modal-screenshot-preview").src = compressed;
+          document.getElementById("modal-screenshot-preview-wrap").classList.remove("hidden");
+        };
+        img.src = ev.target.result;
+      };
+      reader.readAsDataURL(file);
+    };
+
+    window.submitPaymentProof = async function (e) {
+      e.preventDefault();
+      if (!unlockModalState.screenshotBase64) {
+        window.showToast("Please upload your payment screenshot first.", "error");
+        return;
+      }
+      const utr = document.getElementById("modal-utr-input").value.trim() || "Not provided";
+      const amount = unlockModalState.plan === "all" ? 140 : 15;
+
+      setLoading(true, "Uploading payment screenshot...");
+      try {
+        const reqId = `${currentUser.email}_${unlockModalState.paperId}_${Date.now()}`;
+        await setDoc(pubDoc("rks_payments", reqId), {
+          email: currentUser.email,
+          userName: currentUser.name,
+          paperId: unlockModalState.paperId,
+          plan: unlockModalState.plan,
+          unitId: unlockModalState.plan === "all" ? "all" : unlockModalState.unitId,
+          amount,
+          utr,
+          screenshot: unlockModalState.screenshotBase64,
+          status: "pending",
+          createdAt: new Date().toISOString()
+        });
+        setLoading(false);
+        window.closeUnlockModal();
+        window.showToast("Screenshot submitted! Admin will verify and confirm your unlock shortly.", "success");
+      } catch (err) {
+        console.error(err);
+        setLoading(false);
+        window.showToast("Upload failed. Please try a smaller image.", "error");
+      }
+    };
+
+    // =========================================================================
+    // 10. ADMIN PANEL (SCREENSHOT LIGHTBOX + YES CONFIRM PAYMENT)
+    // =========================================================================
+    window.switchAdminTab = function (tab) {
+      ["payments", "students", "phonepe"].forEach(t => {
+        document.getElementById(`admin-pane-${t}`).classList.toggle("hidden", t !== tab);
+        document.getElementById(`atab-${t}`).className = t === tab
+          ? "px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold bg-indigo-600 text-white transition"
+          : "px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold text-slate-600 hover:bg-slate-100 transition";
+      });
+    };
+
+    window.openLightbox = function (src) {
+      document.getElementById("lightbox-img").src = src;
+      document.getElementById("lightbox-modal").classList.remove("hidden");
+    };
+    window.closeLightbox = function () {
+      document.getElementById("lightbox-modal").classList.add("hidden");
+    };
+
+    function renderAdminPayments() {
+      const list = document.getElementById("admin-payments-list");
+      if (allPayments.length === 0) {
+        list.innerHTML = `<p class="text-sm text-slate-500">No payment screenshots submitted yet.</p>`;
+        return;
+      }
+      list.innerHTML = "";
+      allPayments.forEach(p => {
+        const badge = p.status === "approved"
+          ? `<span class="px-2.5 py-1 rounded-full bg-emerald-100 text-emerald-800 text-xs font-bold">Confirmed</span>`
+          : p.status === "rejected"
+          ? `<span class="px-2.5 py-1 rounded-full bg-rose-100 text-rose-800 text-xs font-bold">Rejected</span>`
+          : `<span class="px-2.5 py-1 rounded-full bg-amber-100 text-amber-800 text-xs font-bold">Pending</span>`;
+
+        const row = document.createElement("div");
+        row.className = "p-4 rounded-2xl border border-slate-200 bg-slate-50 flex flex-col md:flex-row md:items-center justify-between gap-4";
+        row.innerHTML = `
+          <div class="flex items-start gap-4">
+            ${p.screenshot ? `
+              <img src="${p.screenshot}" alt="Screenshot" onclick="window.openLightbox('${p.screenshot}')"
+                class="w-20 h-24 object-cover rounded-xl border-2 border-purple-300 cursor-zoom-in shadow-sm shrink-0 hover:scale-105 transition" title="Click to view full size" />
+            ` : `<div class="w-20 h-24 rounded-xl bg-slate-200 flex items-center justify-center text-[10px] text-slate-500 shrink-0">No Image</div>`}
+            <div class="space-y-1">
+              <div class="flex items-center gap-2 flex-wrap">
+                <span class="font-extrabold text-slate-900 text-sm">${p.email}</span>
+                ${badge}
+              </div>
+              <p class="text-xs text-slate-700 font-semibold">
+                ${p.paperId === "paper1" ? "Paper 1 (General)" : "Paper 2 (Odia)"} &bull;
+                <span class="text-purple-700 font-extrabold">${p.plan === "all" ? "All 10 Units (₹140)" : `Unit ${p.unitId} (₹15)`}</span>
+              </p>
+              <p class="text-xs text-slate-500">UTR: <span class="font-mono font-bold text-slate-800">${p.utr || "—"}</span> &bull; ${p.createdAt ? new Date(p.createdAt).toLocaleString() : ""}</p>
+            </div>
+          </div>
+          ${p.status === "pending" ? `
+            <div class="flex flex-wrap gap-2 shrink-0">
+              <button onclick="window.processPayment('${p.docId}', '${p.email}', '${p.paperId}', '${p.plan}', '${p.unitId}', 'approved')"
+                class="px-4 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-extrabold shadow-sm transition">
+                ✓ Yes, Confirm Payment
+              </button>
+              <button onclick="window.processPayment('${p.docId}', '${p.email}', '${p.paperId}', '${p.plan}', '${p.unitId}', 'rejected')"
+                class="px-4 py-2.5 rounded-xl bg-rose-100 hover:bg-rose-200 text-rose-800 text-xs font-bold transition">
+                Reject
+              </button>
+            </div>
+          ` : ""}
+        `;
+        list.appendChild(row);
+      });
+    }
+
+    window.processPayment = async function (docId, email, paperId, plan, unitId, decision) {
+      setLoading(true, "Updating payment & unlocking...");
+      try {
+        await updateDoc(pubDoc("rks_payments", docId), { status: decision });
+        if (decision === "approved") {
+          const userRef = pubDoc("rks_users", email);
+          const snap = await getDoc(userRef);
+          if (snap.exists()) {
+            const uData = snap.data();
+            const field = paperId === "paper1" ? "unlockedPaper1" : "unlockedPaper2";
+            let unlocked = Array.isArray(uData[field]) ? [...uData[field]] : [];
+            if (plan === "all" || unitId === "all") {
+              unlocked = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10];
+            } else {
+              const uNum = Number(unitId);
+              if (!unlocked.includes(uNum)) unlocked.push(uNum);
+            }
+            await updateDoc(userRef, { [field]: unlocked });
+          }
+        }
+        setLoading(false);
+        window.showToast(decision === "approved" ? "Payment Confirmed & Student Unlocked!" : "Payment Rejected.", "success");
+      } catch (err) {
+        console.error(err);
+        setLoading(false);
+        window.showToast("Action failed.", "error");
+      }
+    };
+
+    window.handleManualUnlock = async function (e) {
+      e.preventDefault();
+      const email = document.getElementById("manual-email").value.trim().toLowerCase();
+      const paperId = document.getElementById("manual-paper").value;
+      const unitVal = document.getElementById("manual-unit").value;
+      const action = document.getElementById("manual-action").value;
+
+      setLoading(true, "Updating student access...");
+      try {
+        const userRef = pubDoc("rks_users", email);
+        const snap = await getDoc(userRef);
+        if (!snap.exists()) {
+          setLoading(false);
+          window.showToast("Student Gmail not found.", "error");
+          return;
+        }
+        const field = paperId === "paper1" ? "unlockedPaper1" : "unlockedPaper2";
+        let unlocked = Array.isArray(snap.data()[field]) ? [...snap.data()[field]] : [];
+        if (action === "unlock") {
+          if (unitVal === "all") unlocked = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10];
+          else if (!unlocked.includes(Number(unitVal))) unlocked.push(Number(unitVal));
+        } else {
+          if (unitVal === "all") unlocked = [];
+          else unlocked = unlocked.filter(x => x !== Number(unitVal));
+        }
+        await updateDoc(userRef, { [field]: unlocked });
+        setLoading(false);
+        window.showToast("Student access updated!", "success");
+      } catch (err) {
+        console.error(err);
+        setLoading(false);
+        window.showToast("Failed to update access.", "error");
+      }
+    };
+
+    window.handleSavePhonePe = async function (e) {
+      e.preventDefault();
+      const number = document.getElementById("admin-phonepe-number").value.trim();
+      const upi = document.getElementById("admin-phonepe-upi").value.trim();
+      const whatsapp = document.getElementById("admin-whatsapp-number").value.replace(/[^0-9]/g, "");
+      setLoading(true, "Saving PhonePe & WhatsApp settings...");
+      try {
+        await setDoc(pubDoc("rks_settings", "config"), { number, upi, whatsapp });
+        setLoading(false);
+        window.showToast("PhonePe & WhatsApp settings saved!", "success");
+      } catch (err) {
+        console.error(err);
+        setLoading(false);
+        window.showToast("Save failed.", "error");
+      }
+    };
+
+    function renderAdminStudents() {
+      const tbody = document.getElementById("admin-students-tbody");
+      if (!tbody) return;
+      tbody.innerHTML = "";
+      allUsers.forEach(u => {
+        const p1 = (u.unlockedPaper1 || []).sort((a, b) => a - b).map(x => `U${x}`).join(", ") || "Free Set 1";
+        const p2 = (u.unlockedPaper2 || []).sort((a, b) => a - b).map(x => `U${x}`).join(", ") || "Free Set 1";
+        const tr = document.createElement("tr");
+        tr.className = "hover:bg-slate-50";
+        tr.innerHTML = `
+          <td class="py-3 px-3 font-bold text-slate-900">${u.name || "—"} ${u.isAdmin ? '<span class="ml-1 px-1.5 py-0.5 rounded bg-amber-100 text-amber-800 text-[10px]">ADMIN</span>' : ''}</td>
+          <td class="py-3 px-3 text-slate-600 font-mono text-xs">${u.email}</td>
+          <td class="py-3 px-3 font-bold text-indigo-700">${(u.attemptedQuestionIds || []).length}</td>
+          <td class="py-3 px-3 text-xs text-slate-600">${p1}</td>
+          <td class="py-3 px-3 text-xs text-slate-600">${p2}</td>
+        `;
+        tbody.appendChild(tr);
+      });
+    }
+
+    // =========================================================================
+    // 11. REAL WORKING GEMINI AI STUDY STATION (MULTI-MODE & MULTI-LANGUAGE)
+    // =========================================================================
+    window.toggleAIStation = function () {
+      const panel = document.getElementById("ai-station");
+      panel.classList.toggle("hidden");
+    };
+
+    function appendAIMessage(role, text) {
+      const feed = document.getElementById("ai-messages");
+      const div = document.createElement("div");
+      if (role === "user") {
+        div.className = "ml-8 bg-indigo-600 text-white rounded-2xl rounded-tr-sm p-3 text-xs leading-relaxed shadow-sm odia-text";
+      } else {
+        div.className = "mr-4 bg-white border border-slate-200 text-slate-800 rounded-2xl rounded-tl-sm p-3.5 text-xs leading-relaxed shadow-sm whitespace-pre-wrap odia-text";
+      }
+      div.textContent = text;
+      feed.appendChild(div);
+      feed.scrollTop = feed.scrollHeight;
+      return div;
+    }
+
+    async function callGeminiAPI(promptText) {
+      const mode = document.getElementById("ai-mode-select").value;
+      const lang = document.getElementById("ai-lang-select").value;
+
+      let persona = "";
+      if (mode === "chatgpt") {
+        persona = "Act as a warm, conversational ChatGPT-style personal tutor for UGC NET/JRF. Teach step-by-step with relatable examples and easy memory mnemonics.";
+      } else if (mode === "google") {
+        persona = "Act as a concise Google Search & UGC NET PYQ fact assistant. Give crisp bullet points with exact dates, commissions, authors, and high-yield exam pointers.";
+      } else {
+        persona = "Act as a balanced, authoritative Gemini AI academic expert for UGC NET/JRF Paper 1 and Paper 2 Odia.";
+      }
+
+      const systemPrompt = `${persona} ALWAYS respond fluently in ${lang}. Keep answers clear, accurate, and directly useful for UGC NET/JRF exam preparation.`;
+      const apiKey = HOSTING_CONFIG.geminiApiKey || "";
+      const apiUrl = `https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash-preview:generateContent?key=${apiKey}`;
+
+      const payload = {
+        contents: [{ parts: [{ text: promptText }] }],
+        systemInstruction: { parts: [{ text: systemPrompt }] }
+      };
+      if (mode === "google") {
+        payload.tools = [{ google_search: {} }];
+      }
+
+      const delays = [1000, 2000, 4000];
+      for (let attempt = 0; attempt <= delays.length; attempt++) {
+        try {
+          const res = await fetch(apiUrl, {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify(payload)
+          });
+          if (!res.ok) throw new Error(`HTTP ${res.status}`);
+          const data = await res.json();
+          const text = data?.candidates?.[0]?.content?.parts?.[0]?.text;
+          if (text) return text;
+          throw new Error("Empty AI response");
+        } catch (err) {
+          if (attempt < delays.length) {
+            await new Promise(r => setTimeout(r, delays[attempt]));
+          } else {
+            return "Sorry, the AI Study Station needs a Gemini API key in HOSTING_CONFIG for public hosting, or is temporarily busy.";
+          }
+        }
+      }
+    }
+
+    window.handleAISubmit = async function (e) {
+      e.preventDefault();
+      const input = document.getElementById("ai-input");
+      const btn = document.getElementById("ai-send-btn");
+      const query = input.value.trim();
+      if (!query) return;
+
+      input.value = "";
+      appendAIMessage("user", query);
+      const thinkingEl = appendAIMessage("ai", "Thinking...");
+      btn.disabled = true;
+
+      const reply = await callGeminiAPI(query);
+      thinkingEl.textContent = reply;
+      btn.disabled = false;
+    };
+
+    window.askAIForCurrentQuestion = async function () {
+      const q = quizState.questions[quizState.currentIndex];
+      if (!q) return;
+      document.getElementById("ai-station").classList.remove("hidden");
+      const prompt = `Please explain this UGC NET question clearly:\nQuestion: ${q.question}\nOptions: ${q.options.join(" | ")}\nCorrect Answer: ${q.options[q.correctIndex]}`;
+      appendAIMessage("user", `Explain: ${q.question}`);
+      const thinkingEl = appendAIMessage("ai", "Analyzing question...");
+      const reply = await callGeminiAPI(prompt);
+      thinkingEl.textContent = reply;
+    };
+
+    // Boot Application
+    window.addEventListener("load", initFirebase);
+  </script>
+</body>
+</html>
