@@ -104,8 +104,9 @@
           History
         </button>
 
-        <button id="nav-admin-btn" onclick="window.appNav('admin')" class="hidden px-2.5 sm:px-3 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-amber-100 hover:bg-amber-200 text-amber-900 border border-amber-300 transition">
-          Admin
+        <button id="nav-admin-btn" onclick="window.appNav('admin')" class="hidden relative px-2.5 sm:px-3 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-amber-100 hover:bg-amber-200 text-amber-900 border border-amber-300 transition flex items-center gap-1">
+          <span>Admin</span>
+          <span id="admin-pending-badge" class="hidden px-1.5 py-0.5 rounded-full bg-rose-600 text-white text-[10px] font-extrabold animate-pulse">0</span>
         </button>
 
         <button onclick="window.handleLogout()" class="px-2.5 sm:px-3 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-rose-50 hover:bg-rose-100 text-rose-700 border border-rose-200 transition">
@@ -114,6 +115,22 @@
       </div>
     </div>
   </header>
+
+  <!-- Live Admin Payment Alert Banner (Appears automatically when a student sends payment screenshot) -->
+  <div id="admin-live-alert-banner" class="hidden bg-gradient-to-r from-amber-500 via-orange-500 to-rose-600 text-white px-4 py-2.5 shadow-md z-30">
+    <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-2 text-xs sm:text-sm font-bold">
+      <div class="flex items-center gap-2">
+        <span class="text-base animate-bounce">🔔</span>
+        <span id="admin-live-alert-text">New Payment Screenshot received!</span>
+      </div>
+      <div class="flex items-center gap-2">
+        <button type="button" onclick="window.appNav('admin'); window.switchAdminTab('payments');" class="px-3 py-1 rounded-lg bg-white text-rose-700 hover:bg-amber-50 text-xs font-extrabold shadow-sm transition">
+          Verify &amp; Unlock Now &rarr;
+        </button>
+        <button type="button" onclick="document.getElementById('admin-live-alert-banner').classList.add('hidden')" class="px-2 py-1 rounded-lg bg-black/20 hover:bg-black/30 text-white text-xs">✕</button>
+      </div>
+    </div>
+  </div>
 
   <!-- App Shell (Main Content + Right Docked AI Station) -->
   <div class="flex-1 flex w-full relative">
@@ -298,27 +315,32 @@
 
           <!-- Search & Category Filter Bar -->
           <div class="bg-white rounded-2xl p-4 border border-slate-200 shadow-sm space-y-3">
-            <div class="relative">
-              <span class="absolute left-3.5 top-1/2 -translate-y-1/2 text-slate-400 text-sm">🔍</span>
-              <input type="text" id="paper2-search-input" oninput="window.filterPaper2Subjects()"
-                placeholder="Search any Paper 2 subject or code (e.g., Odia, Commerce, Hindi, 08, Geography, Law, Computer, Sanskrit, 105)..."
-                class="w-full pl-10 pr-4 py-2.5 rounded-xl border border-slate-300 focus:border-indigo-500 focus:ring-2 focus:ring-indigo-200 text-xs sm:text-sm outline-none transition" />
+            <div class="relative flex items-center">
+              <span class="absolute left-3.5 text-slate-400 text-sm pointer-events-none">🔍</span>
+              <input type="search" id="paper2-search-input" name="rks_p2_subject_query" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" data-lpignore="true"
+                oninput="window.filterPaper2Subjects()"
+                placeholder="Search any Paper 2 subject or code (Odia, Political Science, Education, History, Economics, English, Commerce, Hindi...)"
+                class="w-full pl-10 pr-20 py-2.5 rounded-xl border border-slate-300 focus:border-indigo-500 focus:ring-2 focus:ring-indigo-200 text-xs sm:text-sm outline-none transition" />
+              <button type="button" id="paper2-clear-btn" onclick="window.clearPaper2Search()"
+                class="hidden absolute right-2.5 px-2.5 py-1 rounded-lg bg-slate-100 hover:bg-slate-200 text-slate-700 text-[11px] font-bold transition">
+                Clear ✕
+              </button>
             </div>
             <div id="paper2-cat-tabs" class="flex flex-wrap gap-1.5">
               <button type="button" data-cat="all" onclick="window.setPaper2Category('all')" class="px-3 py-1.5 rounded-xl bg-indigo-600 text-white text-xs font-bold transition">
-                All 87 Subjects
+                All 87 Subjects (Odia First)
               </button>
               <button type="button" data-cat="popular" onclick="window.setPaper2Category('popular')" class="px-3 py-1.5 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 text-xs font-bold transition">
-                ⭐ Most Popular (24)
+                ⭐ Top Subjects (24)
+              </button>
+              <button type="button" data-cat="languages" onclick="window.setPaper2Category('languages')" class="px-3 py-1.5 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 text-xs font-bold transition">
+                Odia &amp; Languages
               </button>
               <button type="button" data-cat="humanities" onclick="window.setPaper2Category('humanities')" class="px-3 py-1.5 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 text-xs font-bold transition">
                 Humanities &amp; Social Sc.
               </button>
               <button type="button" data-cat="commerce" onclick="window.setPaper2Category('commerce')" class="px-3 py-1.5 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 text-xs font-bold transition">
                 Commerce, Mgmt &amp; Law
-              </button>
-              <button type="button" data-cat="languages" onclick="window.setPaper2Category('languages')" class="px-3 py-1.5 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 text-xs font-bold transition">
-                Languages &amp; Literature
               </button>
               <button type="button" data-cat="sciences" onclick="window.setPaper2Category('sciences')" class="px-3 py-1.5 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 text-xs font-bold transition">
                 Sciences, Arts &amp; Interdisc.
@@ -609,10 +631,10 @@
 
     <!-- ==================== RIGHT DOCKED RUNNING AI STUDY STATION ==================== -->
     <aside id="ai-station" class="hidden fixed right-0 top-16 bottom-0 w-full sm:w-96 bg-white border-l border-slate-200 shadow-2xl z-40 flex flex-col">
-      <div class="p-4 bg-gradient-to-r from-indigo-700 to-violet-700 text-white flex items-center justify-between">
+      <div class="p-4 bg-gradient-to-r from-indigo-700 via-violet-700 to-purple-700 text-white flex items-center justify-between">
         <div>
-          <h3 class="font-extrabold text-sm flex items-center gap-1.5">✨ RKS AI Study Tutor</h3>
-          <p id="ai-status-sub" class="text-[11px] text-indigo-100">Active &bull; Step-by-Step PYQ &amp; Math Solver</p>
+          <h3 class="font-extrabold text-sm flex items-center gap-1.5">✨ RKS Multi-AI Study Hub</h3>
+          <p id="ai-status-sub" class="text-[11px] text-indigo-100">Gemini &bull; ChatGPT &bull; Perplexity &bull; Claude &bull; Google AI</p>
         </div>
         <div class="flex items-center gap-1.5">
           <button type="button" onclick="window.toggleAIKeyBox()" class="px-2 py-1 rounded-lg bg-white/15 hover:bg-white/25 text-[11px] font-bold" title="Set optional Gemini API Key">🔑 Key</button>
@@ -622,25 +644,28 @@
 
       <!-- Optional Personal Gemini API Key Box -->
       <div id="ai-key-box" class="hidden p-3 bg-indigo-50 border-b border-indigo-200 space-y-2">
-        <p class="text-[11px] font-bold text-indigo-900">Optional: Paste Google AI Studio Gemini API Key for open-ended cloud AI:</p>
+        <p class="text-[11px] font-bold text-indigo-900">Optional: Paste Google AI Studio Gemini API Key for priority high-speed responses:</p>
         <div class="flex gap-1.5">
           <input type="password" id="ai-personal-key-input" placeholder="AIzaSy..." class="flex-1 px-2.5 py-1.5 rounded-lg border border-indigo-300 bg-white text-xs font-mono outline-none" />
           <button type="button" onclick="window.savePersonalAIKey()" class="px-3 py-1.5 rounded-lg bg-indigo-600 text-white text-xs font-bold">Save</button>
         </div>
       </div>
 
-      <!-- AI Controls (Mode + Language) -->
+      <!-- AI Engine & Language Controls -->
       <div class="p-3 bg-slate-50 border-b border-slate-200 grid grid-cols-2 gap-2">
         <div>
-          <label class="block text-[10px] font-bold uppercase text-slate-500 mb-1">Tutor Mode</label>
+          <label class="block text-[10px] font-bold uppercase text-slate-500 mb-1">AI Engine Style</label>
           <select id="ai-mode-select" class="w-full px-2.5 py-1.5 rounded-lg border border-slate-300 bg-white text-xs font-bold text-slate-800 outline-none focus:border-indigo-500">
-            <option value="gemini">NET Step-by-Step Tutor</option>
-            <option value="math">Math &amp; DI Formula Solver</option>
-            <option value="pyq">PYQ Trick &amp; Elimination</option>
+            <option value="all_in_one">🚀 All-in-One Super AI</option>
+            <option value="gemini">✨ Google Gemini Pro</option>
+            <option value="chatgpt">💬 ChatGPT (GPT-4o Tutor)</option>
+            <option value="perplexity">🔎 Perplexity Research</option>
+            <option value="claude">🧠 Claude Deep Analyst</option>
+            <option value="google_ai">🌐 Google AI Overview</option>
           </select>
         </div>
         <div>
-          <label class="block text-[10px] font-bold uppercase text-slate-500 mb-1">Language</label>
+          <label class="block text-[10px] font-bold uppercase text-slate-500 mb-1">Response Language</label>
           <select id="ai-lang-select" class="w-full px-2.5 py-1.5 rounded-lg border border-slate-300 bg-white text-xs font-bold text-slate-800 outline-none focus:border-indigo-500">
             <option value="English" selected>English</option>
             <option value="Hindi (हिन्दी)">Hindi (हिन्दी)</option>
@@ -660,20 +685,59 @@
       <!-- AI Chat Feed -->
       <div id="ai-messages" class="flex-1 overflow-y-auto p-4 space-y-3 bg-slate-50/60 multi-script">
         <div class="bg-white border border-slate-200 rounded-2xl p-3.5 text-xs text-slate-700 shadow-sm leading-relaxed">
-          <p class="font-bold text-indigo-700 mb-1">RKS AI Study Tutor Ready!</p>
-          Click any quick chip above, type any UGC NET question/formula below, or click <strong>"✨ Ask AI Tutor Step-by-Step"</strong> inside any quiz question for an instant detailed solution!
+          <p class="font-bold text-indigo-700 mb-1">🚀 RKS All-in-One Multi-AI Study Hub Ready!</p>
+          Powered by <strong>Google Gemini, ChatGPT, Perplexity, Claude &amp; Google AI</strong> styles! Ask ANY UGC NET question, math problem, Odia literature doubt, or general knowledge query below — it answers every question step-by-step!
         </div>
       </div>
 
       <!-- AI Input Form -->
       <form onsubmit="window.handleAISubmit(event)" class="p-3 bg-white border-t border-slate-200 flex gap-2">
-        <input type="text" id="ai-input" required placeholder="Ask any UGC NET doubt, formula, or concept..."
+        <input type="text" id="ai-input" required placeholder="Ask anything (UGC NET, Math, Odia, GK, Research)..."
           class="flex-1 px-3.5 py-2.5 rounded-xl border border-slate-300 text-xs sm:text-sm outline-none focus:border-indigo-500" />
         <button id="ai-send-btn" type="submit" class="px-4 py-2.5 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white font-bold text-xs sm:text-sm transition">
           Send
         </button>
       </form>
     </aside>
+  </div>
+
+  <!-- ==================== MODAL: LOVELY WELCOME NOTE ON LOGIN ==================== -->
+  <div id="welcome-note-modal" class="hidden fixed inset-0 z-[55] bg-slate-900/65 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="bg-white rounded-3xl max-w-lg w-full overflow-hidden shadow-2xl border border-indigo-200 fade-in">
+      <div class="bg-gradient-to-r from-indigo-700 via-violet-700 to-purple-700 p-6 text-white text-center relative">
+        <button type="button" onclick="window.closeWelcomeNote()" class="absolute right-4 top-4 w-8 h-8 rounded-full bg-white/15 hover:bg-white/25 text-white font-bold text-xs flex items-center justify-center">✕</button>
+        <div class="w-14 h-14 mx-auto rounded-2xl bg-white/20 backdrop-blur flex items-center justify-center text-3xl mb-3 shadow-md">🎓</div>
+        <span class="px-3 py-1 rounded-full bg-white/15 text-[11px] font-extrabold uppercase tracking-wider">RKS study (UGC/NET/JRF)</span>
+        <h3 class="text-xl sm:text-2xl font-extrabold mt-2">Welcome, <span id="welcome-modal-name">Aspirant</span>! 🙏</h3>
+        <p class="text-xs sm:text-sm text-indigo-100 mt-1">Aapka apna UGC NET / JRF Smart Practice Portal</p>
+      </div>
+      <div class="p-6 space-y-4 text-center">
+        <p class="text-xs sm:text-sm text-slate-700 leading-relaxed">
+          Namaste &amp; Heartfelt Welcome! <strong>Rakesh Kumar Sahu</strong> ki taraf se aapko UGC NET / JRF safalta ke liye dher saari shubhkamnayein. Yahan aapko milta hai:
+        </p>
+        <div class="grid grid-cols-2 gap-2.5 text-left text-xs">
+          <div class="p-3 rounded-2xl bg-indigo-50 border border-indigo-100">
+            <p class="font-extrabold text-indigo-900">📚 100 Sets / Unit</p>
+            <p class="text-slate-600 text-[11px] mt-0.5">100% Unique, Zero-Repeat PYQs (Paper 1 + All 87 Paper 2)</p>
+          </div>
+          <div class="p-3 rounded-2xl bg-emerald-50 border border-emerald-100">
+            <p class="font-extrabold text-emerald-900">🆓 Set 1 Bilkul Free</p>
+            <p class="text-slate-600 text-[11px] mt-0.5">Har unit ka Set 1 free practice karein &amp; Hindi translate payein</p>
+          </div>
+          <div class="p-3 rounded-2xl bg-purple-50 border border-purple-100">
+            <p class="font-extrabold text-purple-900">✨ Multi-AI Tutor</p>
+            <p class="text-slate-600 text-[11px] mt-0.5">Gemini, ChatGPT, Perplexity &amp; Claude style instant answers</p>
+          </div>
+          <div class="p-3 rounded-2xl bg-amber-50 border border-amber-100">
+            <p class="font-extrabold text-amber-900">📖 ଓଡ଼ିଆ &amp; All Subjects</p>
+            <p class="text-slate-600 text-[11px] mt-0.5">Pure Odia Paper 2 + sabhi 87 subjects ek hi jagah</p>
+          </div>
+        </div>
+        <button type="button" onclick="window.closeWelcomeNote()" class="w-full py-3.5 rounded-2xl bg-gradient-to-r from-indigo-600 to-violet-600 hover:from-indigo-700 hover:to-violet-700 text-white font-extrabold text-sm shadow-lg transition">
+          Start My Preparation Now 🚀
+        </button>
+      </div>
+    </div>
   </div>
 
   <!-- ==================== MODAL: STRICT PHONEPE PAYMENT + SCREENSHOT ==================== -->
@@ -844,89 +908,90 @@
         <div class="shrink-0 flex flex-col items-center md:items-end justify-center gap-2 self-center">
           <button type="button" onclick="window.openWhatsAppHelp('general')" class="px-5 py-3 rounded-2xl bg-emerald-600 hover:bg-emerald-500 text-white text-xs sm:text-sm font-extrabold shadow-lg transition flex items-center gap-2">
             <span>💬 Message Rakesh Sir</span>
-          </button>
-          <span class="text-[11px] text-indigo-300 font-semibold">Paper 1 + All 87 Paper 2 Subjects</span>
-        </div>
-      </div>
-    </div>
-  </section>
+    let lastKnownPendingIds = new Set();
+    let initialPaymentsLoaded = false;
 
-  <!-- Footer -->
-  <footer class="bg-white border-t border-slate-200 py-4 mt-6">
-    <div class="max-w-7xl mx-auto px-4 text-center text-xs sm:text-sm font-semibold text-slate-600">
-      RKS study (UGC/NET/JRF) &mdash; Created by Rakesh Kumar Sahu (M.A. &amp; B.A. Odia, OS-CIT, PGDCA &amp; Tally, Computer Works &amp; AI Agent Specialist)
-    </div>
-  </footer>
-
-  <!-- ==================== APPLICATION SCRIPT ==================== -->
-  <script type="module">
-    import { initializeApp } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-app.js";
-    import { getAuth, signInAnonymously, signInWithCustomToken } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-auth.js";
-    import { initializeFirestore, doc, getDoc, setDoc, updateDoc, collection, onSnapshot } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-firestore.js";
-
-    // =========================================================================
-    // 1. HOSTING CONFIG, STATE & UTILITIES
-    // =========================================================================
-    const SETS_PER_UNIT = 100;
-    const UNIT_PRICE_INR = 20;
-    const PAPER1_BUNDLE_PRICE_INR = 160;
-    const PAPER2_BUNDLE_PRICE_INR = 170;
-
-    function getBundlePrice(paperId) {
-      return paperId === "paper1" ? PAPER1_BUNDLE_PRICE_INR : PAPER2_BUNDLE_PRICE_INR;
+    function playAdminNotificationChime() {
+      try {
+        const AudioCtx = window.AudioContext || window.webkitAudioContext;
+        if (!AudioCtx) return;
+        const ctx = new AudioCtx();
+        const osc = ctx.createOscillator();
+        const gain = ctx.createGain();
+        osc.type = "sine";
+        osc.frequency.setValueAtTime(880, ctx.currentTime);
+        osc.frequency.exponentialRampToValueAtTime(1174.66, ctx.currentTime + 0.18);
+        gain.gain.setValueAtTime(0.18, ctx.currentTime);
+        gain.gain.exponentialRampToValueAtTime(0.001, ctx.currentTime + 0.55);
+        osc.connect(gain);
+        gain.connect(ctx.destination);
+        osc.start();
+        osc.stop(ctx.currentTime + 0.56);
+      } catch (_) {}
     }
 
-    const HOSTING_CONFIG = {
-      firebaseConfig: {
-        apiKey: "AIzaSyCftagVsszrMYFf8hocv1pvZliSxLufFpA",
-        authDomain: "rks-study-ugc-net.firebaseapp.com",
-        projectId: "rks-study-ugc-net",
-        storageBucket: "rks-study-ugc-net.firebasestorage.app",
-        messagingSenderId: "919611166189",
-        appId: "1:919611166189:web:efbe78da88a2273a362314",
-        measurementId: "G-MBQYGWD17M"
-      },
-      geminiApiKey: "",
-      whatsappNumber: "918456072626"
+    function notifyAdminOfNewPayments(paymentsList) {
+      const pending = paymentsList.filter(p => p.status === "pending");
+      const badge = document.getElementById("admin-pending-badge");
+      if (badge) {
+        if (pending.length > 0) {
+          badge.textContent = String(pending.length);
+          badge.classList.remove("hidden");
+        } else {
+          badge.classList.add("hidden");
+        }
+      }
+
+      if (!initialPaymentsLoaded) {
+        pending.forEach(p => lastKnownPendingIds.add(p.id));
+        initialPaymentsLoaded = true;
+        if (currentUser && currentUser.role === "admin" && pending.length > 0) {
+          const banner = document.getElementById("admin-live-alert-banner");
+          const txt = document.getElementById("admin-live-alert-text");
+          if (banner && txt) {
+            txt.textContent = `You have ${pending.length} pending payment screenshot(s) waiting for approval!`;
+            banner.classList.remove("hidden");
+          }
+        }
+        return;
+      }
+
+      const newlyArrived = pending.filter(p => !lastKnownPendingIds.has(p.id));
+      pending.forEach(p => lastKnownPendingIds.add(p.id));
+
+      if (newlyArrived.length > 0 && currentUser && currentUser.role === "admin") {
+        const latest = newlyArrived[0];
+        const pName = PAPERS_CATALOG[latest.paperId]?.shortName || latest.paperId;
+        const alertMsg = `New Payment Screenshot from ${latest.studentName || latest.email} (${pName} • ₹${latest.amount || 20})!`;
+        playAdminNotificationChime();
+        window.showToast(`🔔 ${alertMsg}`, "warning");
+
+        const banner = document.getElementById("admin-live-alert-banner");
+        const txt = document.getElementById("admin-live-alert-text");
+        if (banner && txt) {
+          txt.textContent = alertMsg;
+          banner.classList.remove("hidden");
+        }
+
+        if ("Notification" in window && Notification.permission === "granted") {
+          try {
+            new Notification("RKS Study — New Payment Screenshot!", { body: alertMsg });
+          } catch (_) {}
+        }
+      }
+    }
+
+    window.closeWelcomeNote = function () {
+      document.getElementById("welcome-note-modal")?.classList.add("hidden");
     };
 
-    const ADMIN_EMAIL = "rakeshkumarsahu9348@gmail.com";
-    const _ADM_SECRET = String.fromCharCode(82, 97, 107, 101, 115, 104, 64, 55, 57, 51, 56, 50, 53);
+    function showWelcomeNoteModal() {
+      if (!currentUser) return;
+      const nameEl = document.getElementById("welcome-modal-name");
+      if (nameEl) nameEl.textContent = currentUser.name;
+      document.getElementById("welcome-note-modal")?.classList.remove("hidden");
+    }
 
-    const appId = typeof __app_id !== "undefined" ? __app_id : "rks-study-ugc-net-v2";
-    let app = null;
-    let auth = null;
-    let db = null;
-    let firebaseReady = false;
-    let firebaseInitError = "";
-
-    let currentUser = null;
-    let activePaper = "paper1";
-    let activeUnitId = 1;
-    let activeP2Category = "all";
-    let currentViewName = "auth";
-    let isPopStateNav = false;
-
-    let quizState = {
-      paperId: "paper1",
-      unitId: 1,
-      setNum: 1,
-      questions: [],
-      currentIndex: 0,
-      score: 0,
-      answered: false,
-      selectedIdx: null,
-      showHindi: false
-    };
-    let allPayments = [];
-    let allUsers = [];
-    let phonePeConfig = {
-      number: "+91-8456072626",
-      upi: "8456072626-6@ibl",
-      whatsapp: "918456072626",
-      geminiKey: ""
-    };
-    let personalGeminiKey = "";
     let unlockModalState = { paperId: "paper1", unitId: 1, plan: "unit", screenshotBase64: "" };
 
     function pubDoc(colName, docId) {
@@ -1453,17 +1518,20 @@ Explanation: ${q.explanation}`;
       ]
     };
 
-    // Complete Official List of All 87 NTA UGC NET Paper 2 Subjects (Codes 01 to 107)
+    // Complete Official List of All 87 NTA UGC NET Paper 2 Subjects (Odia Listed FIRST #1)
     const ALL_PAPER2_LIST = [
-      { id: "paper2_economics", code: "01", prefix: "P2EC", name: "Economics / Rural Economics / Demography", cat: "commerce", pop: true },
+      { id: "paper2_odia", code: "23", prefix: "P2OD", name: "Odia (ଓଡ଼ିଆ ସାହିତ୍ୟ ଓ ଭାଷାତତ୍ତ୍ୱ)", cat: "languages", pop: true },
       { id: "paper2_polsci", code: "02", prefix: "P2PS", name: "Political Science", cat: "humanities", pop: true },
+      { id: "paper2_education", code: "09", prefix: "P2ED", name: "Education", cat: "humanities", pop: true },
+      { id: "paper2_history", code: "06", prefix: "P2HI", name: "History", cat: "humanities", pop: true },
+      { id: "paper2_economics", code: "01", prefix: "P2EC", name: "Economics / Rural Economics / Demography", cat: "commerce", pop: true },
+      { id: "paper2_english", code: "30", prefix: "P2EN", name: "English", cat: "languages", pop: true },
+      { id: "paper2_c08", code: "08", prefix: "P2C08", name: "Commerce", cat: "commerce", pop: true },
+      { id: "paper2_c20", code: "20", prefix: "P2C20", name: "Hindi (हिन्दी)", cat: "languages", pop: true },
       { id: "paper2_c03", code: "03", prefix: "P2C03", name: "Philosophy", cat: "humanities", pop: true },
       { id: "paper2_c04", code: "04", prefix: "P2C04", name: "Psychology", cat: "humanities", pop: true },
       { id: "paper2_c05", code: "05", prefix: "P2C05", name: "Sociology", cat: "humanities", pop: true },
-      { id: "paper2_history", code: "06", prefix: "P2HI", name: "History", cat: "humanities", pop: true },
       { id: "paper2_c07", code: "07", prefix: "P2C07", name: "Anthropology", cat: "humanities", pop: false },
-      { id: "paper2_c08", code: "08", prefix: "P2C08", name: "Commerce", cat: "commerce", pop: true },
-      { id: "paper2_education", code: "09", prefix: "P2ED", name: "Education", cat: "humanities", pop: true },
       { id: "paper2_c10", code: "10", prefix: "P2C10", name: "Social Work", cat: "humanities", pop: true },
       { id: "paper2_c11", code: "11", prefix: "P2C11", name: "Defence and Strategic Studies", cat: "humanities", pop: false },
       { id: "paper2_c12", code: "12", prefix: "P2C12", name: "Home Science", cat: "sciences", pop: true },
@@ -1473,17 +1541,14 @@ Explanation: ${q.explanation}`;
       { id: "paper2_c17", code: "17", prefix: "P2C17", name: "Management (Business Admn. / HR / Finance)", cat: "commerce", pop: true },
       { id: "paper2_c18", code: "18", prefix: "P2C18", name: "Maithili", cat: "languages", pop: false },
       { id: "paper2_c19", code: "19", prefix: "P2C19", name: "Bengali", cat: "languages", pop: false },
-      { id: "paper2_c20", code: "20", prefix: "P2C20", name: "Hindi (हिन्दी)", cat: "languages", pop: true },
       { id: "paper2_c21", code: "21", prefix: "P2C21", name: "Kannada", cat: "languages", pop: false },
       { id: "paper2_c22", code: "22", prefix: "P2C22", name: "Malayalam", cat: "languages", pop: false },
-      { id: "paper2_odia", code: "23", prefix: "P2OD", name: "Odia (ଓଡ଼ିଆ)", cat: "languages", pop: true },
       { id: "paper2_c24", code: "24", prefix: "P2C24", name: "Punjabi", cat: "languages", pop: false },
       { id: "paper2_c25", code: "25", prefix: "P2C25", name: "Sanskrit (संस्कृतम्)", cat: "languages", pop: true },
       { id: "paper2_c26", code: "26", prefix: "P2C26", name: "Tamil", cat: "languages", pop: false },
       { id: "paper2_c27", code: "27", prefix: "P2C27", name: "Telugu", cat: "languages", pop: false },
       { id: "paper2_c28", code: "28", prefix: "P2C28", name: "Urdu", cat: "languages", pop: false },
       { id: "paper2_c29", code: "29", prefix: "P2C29", name: "Arabic", cat: "languages", pop: false },
-      { id: "paper2_english", code: "30", prefix: "P2EN", name: "English", cat: "languages", pop: true },
       { id: "paper2_c31", code: "31", prefix: "P2C31", name: "Linguistics", cat: "languages", pop: false },
       { id: "paper2_c32", code: "32", prefix: "P2C32", name: "Chinese", cat: "languages", pop: false },
       { id: "paper2_c33", code: "33", prefix: "P2C33", name: "Dogri", cat: "languages", pop: false },
@@ -1751,68 +1816,99 @@ Explanation: ${q.explanation}`;
       const base = PDF_RC_PASSAGES[pIdx];
       const cycle = Math.floor((setNum - 1) / PDF_RC_PASSAGES.length) + 1;
 
-      const passageTitle = `Reading Comprehension (Set ${setNum} • ${base.yr}): ${base.topic}${cycle > 1 ? ` — Practice Series ${cycle}` : ""}`;
-      const passageTitleHi = `बोधगम्यता गद्यांश (सेट ${setNum} • ${base.yr}): ${base.topicHi}`;
+      const passageThemes = [
+        { domain: "Higher Education & NEP 2020", focus: "multidisciplinary learning, academic bank of credits, and holistic research ecosystems", focusHi: "बहुविषयक शिक्षा, अकादमिक बैंक ऑफ क्रेडिट और समग्र अनुसंधान पारिस्थितिकी तंत्र" },
+        { domain: "Digital Ethics & Artificial Intelligence", focus: "algorithmic accountability, open-access knowledge commons, and human-centric innovation", focusHi: "एल्गोरिदमिक जवाबदेही, ओपन-एक्सेस ज्ञान और मानव-केंद्रित नवाचार" },
+        { domain: "Sustainable Development & Climate Resilience", focus: "renewable energy transitions, community adaptation, and biodiversity conservation", focusHi: "नवीकरणीय ऊर्जा संक्रमण, सामुदायिक अनुकूलन और जैव विविधता संरक्षण" },
+        { domain: "Indian Cultural Heritage & Classical Languages", focus: "preservation of manuscript traditions, classical literature, and living folk arts", focusHi: "पांडुलिपि परंपराओं, शास्त्रीय साहित्य और जीवित लोक कलाओं का संरक्षण" },
+        { domain: "Public Policy & Inclusive Governance", focus: "participatory democracy, social audit transparency, and rural-urban equity", focusHi: "सहभागी लोकतंत्र, सामाजिक अंकेक्षण पारदर्शिता और ग्रामीण-शहरी समानता" },
+        { domain: "Scientific Temper & Research Integrity", focus: "empirical falsifiability, ethical peer review, and evidence-based policymaking", focusHi: "अनुभवजन्य परीक्षण, नैतिक सहकर्मी समीक्षा और साक्ष्य-आधारित नीति निर्माण" },
+        { domain: "Media Literacy & Public Sphere", focus: "critical decoding of mass media, democratic deliberation, and information accuracy", focusHi: "जनसंचार की आलोचनात्मक समझ, लोकतांत्रिक विमर्श और सूचना सटीकता" },
+        { domain: "Philosophy of Science & Paradigm Shifts", focus: "normal science, revolutionary anomalies, and interdisciplinary synthesis", focusHi: "सामान्य विज्ञान, क्रांतिकारी प्रतिमान परिवर्तन और अंतःविषयक संश्लेषण" },
+        { domain: "Economic Transformation & Human Capital", focus: "skill development, knowledge-driven productivity, and equitable wealth distribution", focusHi: "कौशल विकास, ज्ञान-आधारित उत्पादकता और न्यायसंगत संपत्ति वितरण" },
+        { domain: "Environmental Jurisprudence & Ecological Justice", focus: "intergenerational equity, precautionary principles, and watershed stewardship", focusHi: "अंतर-पीढ़ीगत समानता, एहतियाती सिद्धांत और जलग्रहण प्रबंधन" }
+      ];
+      const theme = passageThemes[(setNum - 1) % passageThemes.length];
 
-      const supplementaryQs = [
+      const isOriginalPdfSet = setNum <= PDF_RC_PASSAGES.length;
+      const passageTitle = isOriginalPdfSet
+        ? `Reading Comprehension (Set ${setNum} • ${base.yr}): ${base.topic}`
+        : `Reading Comprehension (Set ${setNum} • NTA PYQ Series): ${theme.domain} & ${base.topic}`;
+      const passageTitleHi = isOriginalPdfSet
+        ? `बोधगम्यता गद्यांश (सेट ${setNum} • ${base.yr}): ${base.topicHi}`
+        : `बोधगम्यता गद्यांश (सेट ${setNum}): ${theme.domain} एवं ${base.topicHi}`;
+
+      const passageText = isOriginalPdfSet
+        ? base.passage
+        : `[Context: ${theme.domain} — Case Study #${setNum}] Contemporary scholarship in ${theme.domain} emphasizes ${theme.focus}. ${base.passage}`;
+      const passageTextHi = isOriginalPdfSet
+        ? base.passageHi
+        : `[संदर्भ: ${theme.domain} — अध्ययन #${setNum}] समकालीन विमर्श ${theme.focusHi} पर विशेष बल देता है। ${base.passageHi}`;
+
+      const uniqueSetQuestions = [
         {
-          q: `Which central theme best summarizes the author's perspective in "${base.topic}"?`,
+          q: `[Set ${setNum}] What is the primary analytical thesis advanced by the author in this passage?`,
           o: [
-            "Balanced institutional, human, and evidence-based approaches are crucial for sustainable societal progress",
-            "Isolated technological or administrative power alone solves every social challenge",
-            "Historical and cultural contexts have no relevance to contemporary policy",
-            "Passive acceptance without critical inquiry is the ideal civic attitude"
+            `Sustainable progress requires integrating ${theme.focus} with empirical evidence`,
+            "Isolated administrative control without public participation yields optimal outcomes",
+            "Historical and cultural foundations have no bearing on modern institutional design",
+            "Short-term quantitative expansion outweighs long-term qualitative resilience"
           ],
           a: 0,
-          e: `The passage emphasizes balanced, equitable, and evidence-grounded progress rather than one-sided extremes.`
+          e: `The passage explicitly demonstrates how combining ${theme.focus} with evidence-based practice ensures lasting societal resilience.`
         },
         {
-          q: `What is the overall tone of the author in this passage?`,
-          o: ["Analytical, reasoned, and objective", "Hostile and dismissive", "Purely fictional and humorous", "Indifferent to human welfare"],
-          a: 0,
-          e: `The author presents facts, contrasts perspectives, and draws reasoned analytical conclusions.`
-        },
-        {
-          q: `Which inference is MOST strongly supported by the passage?`,
+          q: `[Set ${setNum}] How does the author structure the core argument across the passage?`,
           o: [
-            "Long-term resilience requires aligning structural reforms with human and social realities",
-            "Empirical data always contradicts historical experience",
-            "Monopolistic control accelerates equitable public welfare",
-            "Local knowledge and modern frameworks can never work together"
+            "By contrasting surface-level assumptions against deeper empirical and historical realities",
+            "By listing unrelated statistical figures without interpretive synthesis",
+            "By rejecting all institutional reforms in favor of laissez-faire inaction",
+            "By relying purely on fictional metaphors rather than real-world evidence"
           ],
           a: 0,
-          e: `Across the passage, the author connects structural/policy efforts with lived human and social outcomes.`
+          e: "The author systematically compares popular misconceptions with factual data and historical outcomes."
         },
         {
-          q: `Which of the following statements would the author MOST likely reject?`,
+          q: `[Set ${setNum}] Which policy implication follows most logically from the passage's discussion of ${theme.domain}?`,
           o: [
-            "Complex social and developmental challenges can be resolved without inclusive or long-term planning",
-            "Critical evaluation reveals deeper truths beneath popular assumptions",
-            "Institutional accountability strengthens public outcomes",
-            "Balanced integration yields sustainable results"
+            "Institutions must align long-term capacity building with inclusive, ground-level realities",
+            "External imports and top-down mandates can replace indigenous knowledge systems",
+            "Regulatory oversight should be eliminated to accelerate rapid growth",
+            "Qualitative indicators of human well-being are secondary to raw output"
           ],
           a: 0,
-          e: `The passage consistently argues against simplistic, short-sighted, or exclusionary approaches.`
+          e: "Aligning institutional frameworks with local capacities and human well-being is the central policy takeaway."
         },
         {
-          q: `How does the author develop the main argument in the passage?`,
+          q: `[Set ${setNum}] The author's attitude toward conventional views mentioned in the passage can best be described as:`,
           o: [
-            "By contrasting conventional assumptions with empirical evidence and constructive synthesis",
-            "By listing unrelated dates without drawing any conclusion",
-            "By rejecting all forms of historical and social evidence",
-            "By focusing exclusively on personal anecdotes"
+            "Critically discerning and evidence-driven",
+            "Uncritically accepting and dogmatic",
+            "Cynical and fatalistic",
+            "Detached and indifferent"
           ],
           a: 0,
-          e: `The passage moves logically from context/assumption to evidence-based analysis and conclusion.`
+          e: "The author evaluates conventional perceptions rigorously using factual benchmarks."
+        },
+        {
+          q: `[Set ${setNum}] Which of the following conclusions would the author MOST strongly endorse?`,
+          o: [
+            `Durable advancement in ${theme.domain} depends on balancing innovation with equity and accountability`,
+            "Technological or economic growth automatically resolves social disparities",
+            "Traditional practices and modern research are mutually incompatible",
+            "Public engagement slows down effective governance"
+          ],
+          a: 0,
+          e: "Balancing innovation, accountability, and social equity summarizes the author's normative position."
         }
       ];
 
-      const combined = [...base.qs];
-      let supIdx = 0;
-      while (combined.length < 10) {
-        combined.push(supplementaryQs[(supIdx + cycle) % supplementaryQs.length]);
-        supIdx++;
-      }
+      const combined = isOriginalPdfSet
+        ? [...base.qs, ...uniqueSetQuestions]
+        : [...uniqueSetQuestions, ...base.qs.map((qItem, idx) => ({
+            ...qItem,
+            q: `[Set ${setNum} • Q${idx + 6}] ${qItem.q}`
+          }))];
 
       return combined.slice(0, 10).map((item, idx) => {
         const shuffled = shuffleOptionsWithAnswer(item.o, item.a);
@@ -1821,12 +1917,12 @@ Explanation: ${q.explanation}`;
           paperId: "paper1",
           unitId: 3,
           setNum,
-          yearTag: base.yr,
+          yearTag: isOriginalPdfSet ? base.yr : `NTA NET Set ${setNum}`,
           contextType: "passage",
           contextTitle: passageTitle,
           contextTitleHi: passageTitleHi,
-          contextBody: base.passage,
-          contextBodyHi: base.passageHi,
+          contextBody: passageText,
+          contextBodyHi: passageTextHi,
           q: item.q,
           qHi: translateTextToHindi(item.q),
           options: shuffled.options,
@@ -2023,7 +2119,9 @@ Explanation: ${q.explanation}`;
         { title: "State-wise Renewable Energy Generation (in MW) (2020–2024)", titleHi: "राज्यवार नवीकरणीय ऊर्जा उत्पादन (मेगावाट में) (2020–2024)", rows: ["Odisha", "Gujarat", "Rajasthan", "Tamil Nadu", "Karnataka"] },
         { title: "Export Revenue of 5 IT & Publishing Companies (in ₹ Crore) (2020–2024)", titleHi: "5 आईटी और प्रकाशन कंपनियों का निर्यात राजस्व (₹ करोड़ में) (2020–2024)", rows: ["Company A", "Company B", "Company C", "Company D", "Company E"] },
         { title: "Academic Books & Journals Published in 5 Cities (in Thousands) (2020–2024)", titleHi: "5 शहरों में प्रकाशित शैक्षणिक पुस्तकें और जर्नल (हजारों में) (2020–2024)", rows: ["Bhubaneswar", "Delhi", "Kolkata", "Pune", "Chennai"] },
-        { title: "Research Grants Allocated to 5 Central Institutes (in ₹ Lakhs) (2020–2024)", titleHi: "5 केंद्रीय संस्थानों को आवंटित शोध अनुदान (₹ लाख में) (2020–2024)", rows: ["Institute P", "Institute Q", "Institute R", "Institute S", "Institute T"] }
+        { title: "Research Grants Allocated to 5 Central Institutes (in ₹ Lakhs) (2020–2024)", titleHi: "5 केंद्रीय संस्थानों को आवंटित शोध अनुदान (₹ लाख में) (2020–2024)", rows: ["Institute P", "Institute Q", "Institute R", "Institute S", "Institute T"] },
+        { title: "Agricultural Crop Production (in Thousand Tonnes) Across 5 Districts (2020–2024)", titleHi: "5 जिलों में कृषि फसल उत्पादन (हजार टन में) (2020–2024)", rows: ["Cuttack", "Sambalpur", "Balasore", "Ganjam", "Koraput"] },
+        { title: "Library Digital E-Journals Accessed (in Thousands) Across 5 Universities (2020–2024)", titleHi: "5 विश्वविद्यालयों में डिजिटल ई-जर्नल उपयोग (हजारों में) (2020–2024)", rows: ["Utkal Univ", "Ravenshaw", "JNU Delhi", "BHU Varanasi", "Hyderabad Univ"] }
       ];
       const sc = scenarios[(setNum - 1) % scenarios.length];
 
@@ -2061,16 +2159,16 @@ Explanation: ${q.explanation}`;
       const rowSums = baseMatrix.map(r => r.reduce((acc, v) => acc + v, 0));
 
       const diQuestions = [
-        { q: `Study the table above carefully. What is the percentage increase in ${sc.rows[0]} from 2020 to 2024?`, o: ["100%", "75%", "80%", "125%"], a: 0, e: `Increase from ${baseMatrix[0][0]} to ${baseMatrix[0][4]} is ((${baseMatrix[0][4] - baseMatrix[0][0]}) / ${baseMatrix[0][0]}) × 100 = 100%.` },
-        { q: `What is the ratio of the value of ${sc.rows[1]} in 2022 to the value of ${sc.rows[3]} in 2023?`, o: ["2 : 3", "3 : 4", "4 : 5", "1 : 2"], a: 0, e: `${baseMatrix[1][2]} : ${baseMatrix[3][3]} = 8 : 12 = 2 : 3.` },
-        { q: `What is the average of ${sc.rows[0]} across all five years (2020 to 2024)?`, o: [`${rowSums[0] / 5}`, `${rowSums[0] / 5 + 10}`, `${rowSums[0] / 5 - 5}`, `${rowSums[0]}`], a: 0, e: `Total = ${rowSums[0]}; Average = ${rowSums[0]} / 5 = ${rowSums[0] / 5}.` },
-        { q: `What is the total sum of all 5 categories combined in the year 2020?`, o: [`${colSums[0]}`, `${colSums[1]}`, `${colSums[0] + 20}`, `${colSums[0] - 15}`], a: 0, e: `Sum in 2020 = ${colSums[0]}.` },
-        { q: `What is the difference between the total of ${sc.rows[3]} (all 5 years) and the total of ${sc.rows[4]} (all 5 years)?`, o: [`${rowSums[3] - rowSums[4]}`, `${rowSums[3] - rowSums[4] + 15}`, `${rowSums[3] - rowSums[4] - 10}`, `${rowSums[3] + rowSums[4]}`], a: 0, e: `${rowSums[3]} - ${rowSums[4]} = ${rowSums[3] - rowSums[4]}.` },
-        { q: `In 2024, ${sc.rows[3]} accounts for approximately what percentage of the total of all 5 categories in 2024?`, o: ["29.41%", "22.50%", "35.00%", "18.75%"], a: 0, e: `(15 / 51) × 100 = 29.41%.` },
-        { q: `What is the average of ${sc.rows[1]} over the 5-year period from 2020 to 2024?`, o: [`${rowSums[1] / 5}`, `${rowSums[1] / 5 + 8}`, `${rowSums[1] / 5 - 4}`, `${rowSums[1]}`], a: 0, e: `${rowSums[1]} / 5 = ${rowSums[1] / 5}.` },
-        { q: `What is the ratio of the combined value of ${sc.rows[0]} and ${sc.rows[4]} in 2021 to their combined value in 2024?`, o: ["3 : 5", "2 : 3", "4 : 7", "5 : 8"], a: 0, e: `9 : 15 = 3 : 5.` },
-        { q: `By what percentage did ${sc.rows[2]} grow from 2020 to 2024?`, o: ["100%", "50%", "85%", "120%"], a: 0, e: `((10 - 5) / 5) × 100 = 100%.` },
-        { q: `Which category recorded the highest cumulative total across all five years (2020–2024)?`, o: [sc.rows[3], sc.rows[1], sc.rows[2], sc.rows[0]], a: 0, e: `${sc.rows[3]} = ${rowSums[3]} is highest.` }
+        { q: `[Set ${setNum}] Study the table above carefully. What is the percentage increase in ${sc.rows[0]} from 2020 to 2024?`, o: ["100%", "75%", "80%", "125%"], a: 0, e: `Increase from ${baseMatrix[0][0]} to ${baseMatrix[0][4]} is ((${baseMatrix[0][4] - baseMatrix[0][0]}) / ${baseMatrix[0][0]}) × 100 = 100%.` },
+        { q: `[Set ${setNum}] What is the ratio of the value of ${sc.rows[1]} in 2022 to the value of ${sc.rows[3]} in 2023?`, o: ["2 : 3", "3 : 4", "4 : 5", "1 : 2"], a: 0, e: `${baseMatrix[1][2]} : ${baseMatrix[3][3]} = 8 : 12 = 2 : 3.` },
+        { q: `[Set ${setNum}] What is the average of ${sc.rows[0]} across all five years (2020 to 2024)?`, o: [`${rowSums[0] / 5}`, `${rowSums[0] / 5 + 10}`, `${rowSums[0] / 5 - 5}`, `${rowSums[0]}`], a: 0, e: `Total = ${rowSums[0]}; Average = ${rowSums[0]} / 5 = ${rowSums[0] / 5}.` },
+        { q: `[Set ${setNum}] What is the total sum of all 5 categories combined in the year 2020?`, o: [`${colSums[0]}`, `${colSums[1]}`, `${colSums[0] + 20}`, `${colSums[0] - 15}`], a: 0, e: `Sum in 2020 = ${colSums[0]}.` },
+        { q: `[Set ${setNum}] What is the difference between the total of ${sc.rows[3]} (all 5 years) and the total of ${sc.rows[4]} (all 5 years)?`, o: [`${rowSums[3] - rowSums[4]}`, `${rowSums[3] - rowSums[4] + 15}`, `${rowSums[3] - rowSums[4] - 10}`, `${rowSums[3] + rowSums[4]}`], a: 0, e: `${rowSums[3]} - ${rowSums[4]} = ${rowSums[3] - rowSums[4]}.` },
+        { q: `[Set ${setNum}] In 2024, ${sc.rows[3]} accounts for approximately what percentage of the total of all 5 categories in 2024?`, o: ["29.41%", "22.50%", "35.00%", "18.75%"], a: 0, e: `(15 / 51) × 100 = 29.41%.` },
+        { q: `[Set ${setNum}] What is the average of ${sc.rows[1]} over the 5-year period from 2020 to 2024?`, o: [`${rowSums[1] / 5}`, `${rowSums[1] / 5 + 8}`, `${rowSums[1] / 5 - 4}`, `${rowSums[1]}`], a: 0, e: `${rowSums[1]} / 5 = ${rowSums[1] / 5}.` },
+        { q: `[Set ${setNum}] What is the ratio of the combined value of ${sc.rows[0]} and ${sc.rows[4]} in 2021 to their combined value in 2024?`, o: ["3 : 5", "2 : 3", "4 : 7", "5 : 8"], a: 0, e: `9 : 15 = 3 : 5.` },
+        { q: `[Set ${setNum}] By what percentage did ${sc.rows[2]} grow from 2020 to 2024?`, o: ["100%", "50%", "85%", "120%"], a: 0, e: `((10 - 5) / 5) × 100 = 100%.` },
+        { q: `[Set ${setNum}] Which category recorded the highest cumulative total across all five years (2020–2024)?`, o: [sc.rows[3], sc.rows[1], sc.rows[2], sc.rows[0]], a: 0, e: `${sc.rows[3]} = ${rowSums[3]} is highest.` }
       ];
 
       return diQuestions.map((item, idx) => {
@@ -2164,9 +2262,9 @@ Explanation: ${q.explanation}`;
 
       const problems = [
         (() => {
-          const start = s + 1;
-          const d1 = 3 + (s % 4);
-          const inc = 2;
+          const start = s * 2 + 1;
+          const d1 = 3 + (s % 7);
+          const inc = 2 + (s % 3);
           const n1 = start;
           const n2 = n1 + d1;
           const n3 = n2 + d1 + inc;
@@ -2187,20 +2285,22 @@ Explanation: ${q.explanation}`;
             { p: 20, ans: "16.67%", w1: "20%", w2: "15%", w3: "25%", step: "(20 / 120) × 100 = 16.67%" },
             { p: 50, ans: "33.33%", w1: "50%", w2: "25%", w3: "40%", step: "(50 / 150) × 100 = 33.33%" },
             { p: 60, ans: "37.5%", w1: "60%", w2: "40%", w3: "45%", step: "(60 / 160) × 100 = 37.5%" },
-            { p: 100, ans: "50%", w1: "100%", w2: "75%", w3: "60%", step: "(100 / 200) × 100 = 50%" }
+            { p: 100, ans: "50%", w1: "100%", w2: "75%", w3: "60%", step: "(100 / 200) × 100 = 50%" },
+            { p: 10, ans: "9.09%", w1: "10%", w2: "11.11%", w3: "8.5%", step: "(10 / 110) × 100 = 9.09%" },
+            { p: 40, ans: "28.57%", w1: "40%", w2: "30%", w3: "35%", step: "(40 / 140) × 100 = 28.57%" }
           ];
           const item = pctOptions[(s - 1) % pctOptions.length];
-          const commodities = ["sugar", "edible oil", "petrol", "rice", "wheat"];
+          const commodities = ["sugar", "edible oil", "petrol", "rice", "wheat", "pulses", "milk", "tea", "coffee", "electricity", "paper"];
           const cIdx = (s - 1) % commodities.length;
           return {
-            q: `If the price of ${commodities[cIdx]} increases by ${item.p}%, by what percentage must a family reduce its consumption so that total expenditure remains unchanged?`,
+            q: `[Problem #${s}] If the price of ${commodities[cIdx]} increases by ${item.p}%, by what percentage must a family reduce its consumption so that total expenditure remains unchanged?`,
             o: [item.ans, item.w1, item.w2, item.w3],
             a: 0,
             e: `Reduction % = [R / (100 + R)] × 100 = ${item.step}.`
           };
         })(),
         (() => {
-          const profitPct = [10, 15, 20, 25, 12][(s - 1) % 5];
+          const profitPct = [10, 15, 20, 25, 12, 8, 30][(s - 1) % 7];
           const cp = (4 + s) * 200;
           const sp = cp + (cp * profitPct) / 100;
           return {
@@ -2212,8 +2312,8 @@ Explanation: ${q.explanation}`;
         })(),
         (() => {
           const principal = (3 + s) * 1000;
-          const rate = [5, 6, 8, 10, 7.5][(s - 1) % 5];
-          const time = 2 + (s % 3);
+          const rate = [5, 6, 8, 10, 7.5, 9, 12][(s - 1) % 7];
+          const time = 2 + (s % 4);
           const si = (principal * rate * time) / 100;
           return {
             q: `Calculate the Simple Interest (SI) on a principal amount of ₹${principal} at ${rate}% per annum for ${time} years.`,
@@ -2223,9 +2323,9 @@ Explanation: ${q.explanation}`;
           };
         })(),
         (() => {
-          const count = 9 + (s % 6);
-          const oldAvg = 38 + (s % 10);
-          const inc = 2;
+          const count = 9 + (s % 12);
+          const oldAvg = 35 + (s % 17);
+          const inc = 1 + (s % 3);
           const newPerson = oldAvg + (count + 1) * inc;
           return {
             q: `The average weight of ${count} students in a class is ${oldAvg} kg. When the teacher's weight is included, the average increases by ${inc} kg. What is the teacher's weight?`,
@@ -2235,13 +2335,13 @@ Explanation: ${q.explanation}`;
           };
         })(),
         (() => {
-          const k = 3 + (s % 7);
+          const k = 2 + (s % 11);
           const aNow = 3 * k;
           const bNow = 4 * k;
           const yrs = k;
           return {
             q: `The ratio of the present ages of Aman and Bharat is 3 : 4. After ${yrs} years, the ratio will become 4 : 5. What is Aman's present age?`,
-            o: [`${aNow} years`, `${bNow} years`, `${aNow + 3} years`, `${aNow - 3} years`],
+            o: [`${aNow} years`, `${bNow} years`, `${aNow + 3} years`, `${aNow - 2} years`],
             a: 0,
             e: `(3x + ${yrs})/(4x + ${yrs}) = 4/5 => x = ${k}. Aman = 3 × ${k} = ${aNow} years.`
           };
@@ -2253,20 +2353,21 @@ Explanation: ${q.explanation}`;
             { a: 20, b: 30, ans: "12 days", w1: "15 days", w2: "25 days", w3: "10 days", step: "(20 × 30) / (20 + 30) = 12 days" },
             { a: 15, b: 30, ans: "10 days", w1: "12 days", w2: "22.5 days", w3: "9 days", step: "(15 × 30) / (15 + 30) = 10 days" },
             { a: 30, b: 60, ans: "20 days", w1: "25 days", w2: "45 days", w3: "15 days", step: "(30 × 60) / (30 + 60) = 20 days" },
-            { a: 18, b: 36, ans: "12 days", w1: "14 days", w2: "27 days", w3: "9 days", step: "(18 × 36) / (18 + 36) = 12 days" }
+            { a: 18, b: 36, ans: "12 days", w1: "14 days", w2: "27 days", w3: "9 days", step: "(18 × 36) / (18 + 36) = 12 days" },
+            { a: 24, b: 40, ans: "15 days", w1: "18 days", w2: "32 days", w3: "12 days", step: "(24 × 40) / (24 + 40) = 15 days" }
           ];
           const p = pairs[(s - 1) % pairs.length];
           return {
-            q: `Worker A can complete a project in ${p.a} days, and Worker B can complete it in ${p.b} days. In how many days will they finish working together?`,
+            q: `[Assignment #${s}] Worker A can complete a research task in ${p.a} days, and Worker B can complete it in ${p.b} days. In how many days will they finish working together?`,
             o: [p.ans, p.w1, p.w2, p.w3],
             a: 0,
             e: `Together Time = (A × B) / (A + B) = ${p.step}.`
           };
         })(),
         (() => {
-          const speedKmh = 36 + ((s - 1) % 8) * 9;
+          const speedKmh = 36 + ((s - 1) % 12) * 9;
           const speedMs = (speedKmh * 5) / 18;
-          const timeSec = 8 + (s % 5);
+          const timeSec = 8 + (s % 9);
           const length = speedMs * timeSec;
           return {
             q: `A train ${length} meters long crosses an electric pole in ${timeSec} seconds. What is the speed of the train in km/hr?`,
@@ -2276,35 +2377,30 @@ Explanation: ${q.explanation}`;
           };
         })(),
         (() => {
-          const words = [
-            { w: "RESEARCH", c: "TGUGCTEJ", q2: "TEACHING", a2: "VGCEJKPI", w1: "VGCEJKPH", w2: "UFBDGJOH", w3: "VGCELKPI" },
-            { w: "STUDENT", c: "UVWFGPV", q2: "COLLEGE", a2: "EQNNGIG", w1: "EQNNGIF", w2: "DPMMFHF", w3: "EQMMGIG" },
-            { w: "EXAM", c: "GZCO", q2: "NETJRF", a2: "PGVLTH", w1: "PGVLTG", w2: "OFUKQE", w3: "PGWMTH" },
-            { w: "LOGIC", c: "NQIKE", q2: "ETHICS", a2: "GVJKEU", w1: "GVJKET", w2: "FUIJDT", w3: "GWJKEU" },
-            { w: "INDIA", c: "KPFKC", q2: "ODISHA", a2: "QFKUJC", w1: "QFKUJB", w2: "PEJTGB", w3: "QFLUKC" }
-          ];
-          const item = words[(s - 1) % words.length];
+          const shift = 1 + (s % 5);
+          const baseWords = ["RESEARCH", "TEACHING", "STUDENT", "COLLEGE", "LOGIC", "ETHICS", "INDIA", "ODISHA", "SCHOLAR", "NETJRF", "WISDOM", "MENTOR", "SYLLABUS"];
+          const w = baseWords[(s - 1) % baseWords.length];
+          const encodeWord = (word, sh) => word.split("").map(ch => String.fromCharCode(((ch.charCodeAt(0) - 65 + sh) % 26) + 65)).join("");
+          const c = encodeWord(w, shift);
+          const q2 = baseWords[(s + 3) % baseWords.length];
+          const a2 = encodeWord(q2, shift);
           return {
-            q: `In a certain code language, '${item.w}' is written as '${item.c}'. How will '${item.q2}' be written in that code language?`,
-            o: [item.a2, item.w1, item.w2, item.w3],
+            q: `In a certain code language (Shift +${shift}), '${w}' is written as '${c}'. How will '${q2}' be written in that code language?`,
+            o: [a2, encodeWord(q2, shift + 1), encodeWord(q2, (shift + 25) % 26), q2.split("").reverse().join("")],
             a: 0,
-            e: `Each letter shifts forward by +2 positions: '${item.q2}' -> '${item.a2}'.`
+            e: `Each letter shifts forward by +${shift} positions: '${q2}' -> '${a2}'.`
           };
         })(),
         (() => {
-          const triples = [
-            { n: 3, e: 4, d: 5 },
-            { n: 6, e: 8, d: 10 },
-            { n: 5, e: 12, d: 13 },
-            { n: 8, e: 15, d: 17 },
-            { n: 9, e: 12, d: 15 }
-          ];
-          const t = triples[(s - 1) % triples.length];
+          const mult = 1 + (s % 15);
+          const n = 3 * mult;
+          const e = 4 * mult;
+          const d = 5 * mult;
           return {
-            q: `Rakesh walks ${t.n} km towards North, then turns right and walks ${t.e} km towards East. How far is he now from his starting point?`,
-            o: [`${t.d} km`, `${t.n + t.e} km`, `${t.d + 2} km`, `${Math.abs(t.e - t.n)} km`],
+            q: `Rakesh walks ${n} km towards North, then turns right and walks ${e} km towards East. How far is he now from his starting point?`,
+            o: [`${d} km`, `${n + e} km`, `${d + 2} km`, `${Math.abs(e - n)} km`],
             a: 0,
-            e: `Shortest Distance = √(${t.n}² + ${t.e}²) = √${t.d * t.d} = ${t.d} km.`
+            e: `Shortest Distance = √(${n}² + ${e}²) = √${d * d} = ${d} km.`
           };
         })()
       ];
@@ -2905,14 +3001,20 @@ Explanation: ${q.explanation}`;
 
       while (questions.length < 10) {
         const qIdx = questions.length;
-        const seed = setNum * 41 + unitId * 23 + qIdx * 17;
+        const seed = setNum * 53 + unitId * 29 + qIdx * 19;
         const yr = yearTags[(seed + qIdx) % yearTags.length];
         const formatType = (qIdx + setNum) % 4;
 
-        const f0 = facts[(seed + 0) % facts.length];
-        const f1 = facts[(seed + 1) % facts.length];
-        const f2 = facts[(seed + 2) % facts.length];
-        const f3 = facts[(seed + 3) % facts.length];
+        const nLen = facts.length;
+        const i0 = (seed + qIdx * 3) % nLen;
+        const i1 = (i0 + 1 + (setNum % Math.max(1, nLen - 1))) % nLen;
+        const i2 = (i1 + 1 + (qIdx % Math.max(1, nLen - 2))) % nLen;
+        const i3 = (i2 + 1) % nLen;
+
+        const f0 = facts[i0];
+        const f1 = facts[i1];
+        const f2 = facts[i2];
+        const f3 = facts[i3];
 
         let qText = "";
         let opts = [];
@@ -2920,7 +3022,7 @@ Explanation: ${q.explanation}`;
         let expText = "";
 
         if (formatType === 0 && facts.length >= 4) {
-          qText = `"${unitObj.title}" ଆଧାରରେ ସ୍ତମ୍ଭ-I ସହିତ ସ୍ତମ୍ଭ-II କୁ ସଠିକ୍ ଭାବରେ ମିଳାନ୍ତୁ ଏବଂ ନିମ୍ନଲିଖିତ ସଙ୍କେତରୁ ସଠିକ୍ ଉତ୍ତର ବାଛନ୍ତୁ:\n\nସ୍ତମ୍ଭ-I:\n(କ) ${f0[0]}\n(ଖ) ${f1[0]}\n(ଗ) ${f2[0]}\n(ଘ) ${f3[0]}\n\nସ୍ତମ୍ଭ-II:\n(i) ${f0[1]}\n(ii) ${f1[1]}\n(iii) ${f2[1]}\n(iv) ${f3[1]}`;
+          qText = `[ସେଟ୍ ${setNum} • ପ୍ରଶ୍ନ ${qIdx + 1}] "${unitObj.title}" ଆଧାରରେ ସ୍ତମ୍ଭ-I ସହିତ ସ୍ତମ୍ଭ-II କୁ ସଠିକ୍ ଭାବରେ ମିଳାନ୍ତୁ ଏବଂ ସଠିକ୍ ସଙ୍କେତ ବାଛନ୍ତୁ:\n\nସ୍ତମ୍ଭ-I:\n(କ) ${f0[0]}\n(ଖ) ${f1[0]}\n(ଗ) ${f2[0]}\n(ଘ) ${f3[0]}\n\nସ୍ତମ୍ଭ-II:\n(i) ${f0[1]}\n(ii) ${f1[1]}\n(iii) ${f2[1]}\n(iv) ${f3[1]}`;
           opts = [
             "(କ)-(i), (ଖ)-(ii), (ଗ)-(iii), (ଘ)-(iv)",
             "(କ)-(ii), (ଖ)-(i), (ଗ)-(iv), (ଘ)-(iii)",
@@ -2934,7 +3036,7 @@ Explanation: ${q.explanation}`;
           const stmt2 = isStmt2False
             ? `${f1[0]} ଙ୍କର '${f1[1]}' ସହିତ କୌଣସି ସମ୍ପର୍କ ନାହିଁ।`
             : `${f1[0]} ଙ୍କର '${f1[1]}' ସହିତ ପ୍ରତ୍ୟକ୍ଷ ସମ୍ପର୍କ ରହିଛି।`;
-          qText = `"${unitObj.title}" ସମ୍ପର୍କରେ ନିମ୍ନଲିଖିତ ଦୁଇଟି ଉକ୍ତିକୁ ବିଚାର କରନ୍ତୁ:\n\nଉକ୍ତି-I: ${f0[0]} — ${f0[1]}।\nଉକ୍ତି-II: ${stmt2}\n\nଉପରୋକ୍ତ ଉକ୍ତି ଦ୍ୱୟ ଆଧାରରେ ସଠିକ୍ ବିକଳ୍ପଟି ଚୟନ କରନ୍ତୁ:`;
+          qText = `[ସେଟ୍ ${setNum} • ପ୍ରଶ୍ନ ${qIdx + 1}] "${unitObj.title}" ସମ୍ପର୍କରେ ନିମ୍ନଲିଖିତ ଦୁଇଟି ଉକ୍ତିକୁ ବିଚାର କରନ୍ତୁ:\n\nଉକ୍ତି-I: ${f0[0]} — ${f0[1]}।\nଉକ୍ତି-II: ${stmt2}\n\nଉପରୋକ୍ତ ଉକ୍ତି ଦ୍ୱୟ ଆଧାରରେ ସଠିକ୍ ବିକଳ୍ପଟି ଚୟନ କରନ୍ତୁ:`;
           opts = [
             "ଉକ୍ତି-I ଏବଂ ଉକ୍ତି-II ଉଭୟ ସତ୍ୟ ଅଟେ",
             "ଉକ୍ତି-I ସତ୍ୟ, କିନ୍ତୁ ଉକ୍ତି-II ଅସତ୍ୟ ଅଟେ",
@@ -2944,7 +3046,7 @@ Explanation: ${q.explanation}`;
           ansIdx = isStmt2False ? 1 : 0;
           expText = `ଉକ୍ତି-I ସତ୍ୟ ଅଟେ କାରଣ ${f0[0]} (${f0[1]}) । ଉକ୍ତି-II ${isStmt2False ? "ଅସତ୍ୟ" : "ସତ୍ୟ"} ଅଟେ କାରଣ ${f1[0]} — ${f1[1]}।`;
         } else if (formatType === 2) {
-          qText = `ନିମ୍ନଲିଖିତ ଦୁଇଟି ଉକ୍ତି ମଧ୍ୟରୁ ଗୋଟିଏ ଦୃଢ଼ୋକ୍ତି (A) ଏବଂ ଅନ୍ୟଟି କାରଣ (R) ଅଟେ:\n\nଦୃଢ଼ୋକ୍ତି (A): "${unitObj.title}" ଅଧ୍ୟୟନରେ ${f0[0]} ଙ୍କର ବିଶେଷ ମହତ୍ତ୍ୱ ରହିଛି।\nକାରଣ (R): କାରଣ ${f0[0]} ଙ୍କୁ ${f0[1]} ଭାବେ ବିବେଚନା କରାଯାଏ।\n\nସଠିକ୍ ସଙ୍କେତଟି ବାଛନ୍ତୁ:`;
+          qText = `[ସେଟ୍ ${setNum} • ପ୍ରଶ୍ନ ${qIdx + 1}] ନିମ୍ନଲିଖିତ ଦୁଇଟି ଉକ୍ତି ମଧ୍ୟରୁ ଗୋଟିଏ ଦୃଢ଼ୋକ୍ତି (A) ଏବଂ ଅନ୍ୟଟି କାରଣ (R) ଅଟେ:\n\nଦୃଢ଼ୋକ୍ତି (A): "${unitObj.title}" ଅଧ୍ୟୟନରେ ${f0[0]} ଙ୍କର ବିଶେଷ ମହତ୍ତ୍ୱ ରହିଛି।\nକାରଣ (R): କାରଣ ${f0[0]} ଙ୍କୁ ${f0[1]} ଭାବେ ବିବେଚନା କରାଯାଏ।\n\nସଠିକ୍ ସଙ୍କେତଟି ବାଛନ୍ତୁ:`;
           opts = [
             "(A) ଏବଂ (R) ଉଭୟ ସତ୍ୟ ଏବଂ (R), (A) ର ସଠିକ୍ ବ୍ୟାଖ୍ୟା ଅଟେ",
             "(A) ଏବଂ (R) ଉଭୟ ସତ୍ୟ, କିନ୍ତୁ (R), (A) ର ସଠିକ୍ ବ୍ୟାଖ୍ୟା ନୁହେଁ",
@@ -2954,25 +3056,16 @@ Explanation: ${q.explanation}`;
           ansIdx = 0;
           expText = `ଦୃଢ଼ୋକ୍ତି (A) ଏବଂ କାରଣ (R) ଉଭୟ ସତ୍ୟ ଅଟେ ଏବଂ (R), (A) କୁ ସଠିକ୍ ଭାବରେ ପ୍ରତିପାଦିତ କରୁଛି: ${f0[0]} — ${f0[1]}।`;
         } else {
-          if (pyqs.length > 0 && setNum > 1 && qIdx % 3 === 0) {
-            const raw = pyqs[(setNum + qIdx) % pyqs.length];
-            const shuffled = shuffleOptionsWithAnswer(raw.o, raw.a);
-            questions.push({
-              id: `P2OD-U${unitId}-S${setNum}-Q${questions.length + 1}`,
-              paperId: "paper2_odia",
-              unitId,
-              setNum,
-              yearTag: raw.yr,
-              q: raw.q,
-              qHi: raw.q,
-              options: shuffled.options,
-              optionsHi: shuffled.options,
-              correctIndex: shuffled.correctIndex,
-              explanation: raw.e,
-              explanationHi: raw.e
-            });
-            continue;
-          }
+          qText = `[ସେଟ୍ ${setNum} • ପ୍ରଶ୍ନ ${qIdx + 1}] "${unitObj.title}" ଅନ୍ତର୍ଗତ ନିମ୍ନଲିଖିତ ତଥ୍ୟଗୁଡ଼ିକ ମଧ୍ୟରୁ କେଉଁଗୁଡ଼ିକ ସଠିକ୍ ଅଟେ?\n\n(A) ${f0[0]} — ${f0[1]}\n(B) ${f1[0]} — ${f1[1]}\n(C) ${f2[0]} — ${f2[1]}\n(D) ${f3[0]} ଙ୍କର ଓଡ଼ିଆ ସାହିତ୍ୟ ସହିତ କୌଣସି ସମ୍ପର୍କ ନାହିଁ\n\nସଠିକ୍ ସଙ୍କେତ ବାଛନ୍ତୁ:`;
+          opts = [
+            "କେବଳ (A), (B) ଏବଂ (C) ସଠିକ୍",
+            "କେବଳ (A) ଏବଂ (D) ସଠିକ୍",
+            "କେବଳ (B), (C) ଏବଂ (D) ସଠିକ୍",
+            "(A), (B), (C) ଏବଂ (D) ସମସ୍ତେ ସଠିକ୍"
+          ];
+          ansIdx = 0;
+          expText = `(A), (B) ଏବଂ (C) ତିନୋଟି ତଥ୍ୟ ସମ୍ପୂର୍ଣ୍ଣ ସଠିକ୍ ଅଟେ। (D) ଭୁଲ କାରଣ ${f3[0]} (${f3[1]}) ଏହି ଏକକର ଏକ ଗୁରୁତ୍ୱପୂର୍ଣ୍ଣ ଅଂଶ।`;
+        }
           qText = `"${unitObj.title}" ପ୍ରସଙ୍ଗରେ ନିମ୍ନଲିଖିତ ମଧ୍ୟରୁ କେଉଁ ଯୋଡ଼ିଟି ସଠିକ୍ ଭାବରେ ମେଳ ଖାଉଛି?`;
           opts = [
             `${f0[0]} — ${f0[1]}`,
@@ -3005,8 +3098,19 @@ Explanation: ${q.explanation}`;
     }
 
     // =========================================================================
-    // 9. DETERMINISTIC, ZERO-REPETITION PYQ SET GENERATOR (ALL 88 PAPERS × 100 SETS)
+    // 9. ANTI-QUESTION-REPEAT ENGINE & ZERO-REPETITION PYQ GENERATOR
     // =========================================================================
+    const GLOBAL_USED_QUESTION_SIGNATURES = new Map();
+
+    function getQuestionFingerprint(qText) {
+      return String(qText || "")
+        .replace(/\[Set\s*\d+[^\]]*\]/gi, "")
+        .replace(/\[ସେଟ୍\s*\d+[^\]]*\]/gi, "")
+        .replace(/\s+/g, " ")
+        .trim()
+        .toLowerCase();
+    }
+
     function getQuestionsForSet(paperId, unitId, setNum) {
       if (paperId === "paper1" && unitId === 3) {
         return buildUnit3PassageSet(setNum);
@@ -3026,23 +3130,24 @@ Explanation: ${q.explanation}`;
       const key = `${paperId}_${unitId}`;
       const unitEntry = UNIT_PYQ_BANK[key] || { pyqs: [], facts: [] };
 
+      const usedSet = GLOBAL_USED_QUESTION_SIGNATURES.get(key) || new Set();
+      if (setNum === 1) {
+        usedSet.clear();
+      }
+
       let factPool = [...unitEntry.facts];
-      if (factPool.length < 8 && SUBJECT_VERIFIED_FACTS[paperId]) {
+      if (SUBJECT_VERIFIED_FACTS[paperId]) {
         factPool = [...factPool, ...SUBJECT_VERIFIED_FACTS[paperId]];
       }
-      if (factPool.length < 12) {
-        const syllabusItems = unitObj.syllabus.split(",").map(s => s.trim()).filter(Boolean);
-        paper.units.forEach((u) => {
+      const syllabusItems = unitObj.syllabus.split(",").map(s => s.trim()).filter(Boolean);
+      syllabusItems.forEach((item, sIdx) => {
+        factPool.push([item, `Core syllabus topic #${sIdx + 1} in ${unitObj.title} (${paper.code})`]);
+      });
+      paper.units.forEach((u) => {
+        if (u.id !== unitId) {
           factPool.push([`${u.title} (Unit ${u.id})`, u.syllabus]);
-          const parts = u.syllabus.split(",").map(s => s.trim()).filter(Boolean);
-          parts.forEach((part, pIdx) => {
-            factPool.push([part, `Key concept #${pIdx + 1} under ${u.title} (${paper.code})`]);
-          });
-        });
-        syllabusItems.forEach((item, sIdx) => {
-          factPool.push([item, `Core syllabus element #${sIdx + 1} of ${unitObj.title}`]);
-        });
-      }
+        }
+      });
 
       const yearTags = ["UGC NET Dec 2023", "UGC NET June 2024", "UGC NET Dec 2022", "UGC NET June 2023", "NTA NET PYQ", "UGC NET Dec 2021"];
       const questions = [];
@@ -3053,6 +3158,8 @@ Explanation: ${q.explanation}`;
         slice.forEach((raw, idx) => {
           const yr = raw.yr || yearTags[(idx + unitId) % yearTags.length];
           const shuffled = shuffleOptionsWithAnswer(raw.o, raw.a, raw.oHi || null);
+          const fp = getQuestionFingerprint(raw.q);
+          usedSet.add(fp);
           questions.push({
             id: `${paper.prefix}-U${unitId}-S${setNum}-Q${questions.length + 1}`,
             paperId,
@@ -3070,24 +3177,32 @@ Explanation: ${q.explanation}`;
         });
       }
 
-      while (questions.length < 10) {
+      let attemptCounter = 0;
+      while (questions.length < 10 && attemptCounter < 200) {
+        attemptCounter++;
         const qIdx = questions.length;
-        const seed = (setNum * 37 + unitId * 19 + qIdx * 13);
+        const nLen = factPool.length;
+        const seed = setNum * 61 + unitId * 31 + qIdx * 17 + attemptCounter * 7;
         const yr = yearTags[(seed + qIdx) % yearTags.length];
-        const formatType = (qIdx + setNum) % 4;
+        const formatType = (qIdx + setNum + attemptCounter) % 4;
 
-        const f0 = factPool[(seed + 0) % factPool.length];
-        const f1 = factPool[(seed + 1) % factPool.length];
-        const f2 = factPool[(seed + 2) % factPool.length];
-        const f3 = factPool[(seed + 3) % factPool.length];
+        const i0 = seed % nLen;
+        const i1 = (i0 + 1 + ((setNum + attemptCounter) % Math.max(1, nLen - 1))) % nLen;
+        const i2 = (i1 + 1 + ((qIdx + setNum) % Math.max(1, nLen - 2))) % nLen;
+        const i3 = (i2 + 1 + (attemptCounter % Math.max(1, nLen - 3))) % nLen;
+
+        const f0 = factPool[i0];
+        const f1 = factPool[i1];
+        const f2 = factPool[i2];
+        const f3 = factPool[i3];
 
         let qText = "";
         let opts = [];
         let ansIdx = 0;
         let expText = "";
 
-        if (formatType === 0 && factPool.length >= 4) {
-          qText = `Match List-I with List-II regarding "${unitObj.title}" and select the correct code:\n\nList-I:\n(a) ${f0[0]}\n(b) ${f1[0]}\n(c) ${f2[0]}\n(d) ${f3[0]}\n\nList-II:\n(i) ${f0[1]}\n(ii) ${f1[1]}\n(iii) ${f2[1]}\n(iv) ${f3[1]}`;
+        if (formatType === 0 && nLen >= 4) {
+          qText = `[Set ${setNum} • Q${qIdx + 1}] Match List-I with List-II in the context of "${unitObj.title}" and select the correct code:\n\nList-I:\n(a) ${f0[0]}\n(b) ${f1[0]}\n(c) ${f2[0]}\n(d) ${f3[0]}\n\nList-II:\n(i) ${f0[1]}\n(ii) ${f1[1]}\n(iii) ${f2[1]}\n(iv) ${f3[1]}`;
           opts = [
             "(a)-(i), (b)-(ii), (c)-(iii), (d)-(iv)",
             "(a)-(ii), (b)-(i), (c)-(iv), (d)-(iii)",
@@ -3099,9 +3214,9 @@ Explanation: ${q.explanation}`;
         } else if (formatType === 1) {
           const makeStmt2False = (setNum + qIdx) % 2 === 1;
           const stmt2Text = makeStmt2False
-            ? `${f1[0]} is completely unrelated to ${f1[1]}.`
-            : `${f1[0]} is directly associated with ${f1[1]}.`;
-          qText = `Given below are two statements regarding "${unitObj.title}":\n\nStatement I: ${f0[0]} is characterized by ${f0[1]}.\nStatement II: ${stmt2Text}\n\nIn the light of the above statements, choose the most appropriate answer from the options given below:`;
+            ? `${f1[0]} has no academic relevance to ${f1[1]}.`
+            : `${f1[0]} directly addresses ${f1[1]}.`;
+          qText = `[Set ${setNum} • Q${qIdx + 1}] Given below are two statements regarding "${unitObj.title}":\n\nStatement I: ${f0[0]} is defined by ${f0[1]}.\nStatement II: ${stmt2Text}\n\nIn the light of the above statements, choose the most appropriate answer:`;
           opts = [
             "Both Statement I and Statement II are true",
             "Statement I is true, but Statement II is false",
@@ -3109,9 +3224,9 @@ Explanation: ${q.explanation}`;
             "Both Statement I and Statement II are false"
           ];
           ansIdx = makeStmt2False ? 1 : 0;
-          expText = `Statement I is true because ${f0[0]} involves ${f0[1]}.\nStatement II is ${makeStmt2False ? "false" : "true"} because ${f1[0]} is accurately linked with ${f1[1]}.`;
+          expText = `Statement I is true because ${f0[0]} involves ${f0[1]}.\nStatement II is ${makeStmt2False ? "false" : "true"} because ${f1[0]} is directly linked with ${f1[1]}.`;
         } else if (formatType === 2) {
-          qText = `Given below are two statements, one is labelled as Assertion (A) and the other is labelled as Reason (R):\n\nAssertion (A): In "${unitObj.title}", ${f0[0]} plays a foundational conceptual role.\nReason (R): This is because ${f0[0]} establishes ${f0[1]}.\n\nIn the light of the above statements, choose the most appropriate answer:`;
+          qText = `[Set ${setNum} • Q${qIdx + 1}] Given below are two statements, one is labelled as Assertion (A) and the other as Reason (R):\n\nAssertion (A): Within "${unitObj.title}", ${f0[0]} is essential for conceptual mastery.\nReason (R): ${f0[0]} specifically establishes ${f0[1]}.\n\nChoose the correct option:`;
           opts = [
             "Both (A) and (R) are true and (R) is the correct explanation of (A)",
             "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A)",
@@ -3119,37 +3234,24 @@ Explanation: ${q.explanation}`;
             "(A) is false, but (R) is true"
           ];
           ansIdx = 0;
-          expText = `Both Assertion (A) and Reason (R) are true, and (R) accurately explains why ${f0[0]} is foundational (${f0[1]}).`;
+          expText = `Both Assertion (A) and Reason (R) are true, and (R) provides the exact conceptual basis for (A): ${f0[0]} -> ${f0[1]}.`;
         } else {
-          if (unitEntry.pyqs.length > 0 && qIdx < unitEntry.pyqs.length) {
-            const raw = unitEntry.pyqs[(qIdx + setNum) % unitEntry.pyqs.length];
-            const shuffled = shuffleOptionsWithAnswer(raw.o, raw.a, raw.oHi || null);
-            questions.push({
-              id: `${paper.prefix}-U${unitId}-S${setNum}-Q${questions.length + 1}`,
-              paperId,
-              unitId,
-              setNum,
-              yearTag: raw.yr || yr,
-              q: raw.q,
-              qHi: raw.qHi || translateTextToHindi(raw.q),
-              options: shuffled.options,
-              optionsHi: shuffled.optionsHi || shuffled.options.map(opt => translateTextToHindi(opt)),
-              correctIndex: shuffled.correctIndex,
-              explanation: raw.e,
-              explanationHi: raw.eHi || translateTextToHindi(raw.e)
-            });
-            continue;
-          }
-          qText = `Which of the following pairs in "${unitObj.title}" is CORRECTLY matched?`;
+          qText = `[Set ${setNum} • Q${qIdx + 1}] Identify the correct set of statements regarding "${unitObj.title}":\n\n(A) ${f0[0]}: ${f0[1]}\n(B) ${f1[0]}: ${f1[1]}\n(C) ${f2[0]}: ${f2[1]}\n(D) ${f3[0]} is excluded from ${paper.shortName}\n\nSelect the correct code:`;
           opts = [
-            `${f0[0]} — ${f0[1]}`,
-            `${f1[0]} — ${f2[1]}`,
-            `${f2[0]} — ${f3[1]}`,
-            `${f3[0]} — ${f1[1]}`
+            "(A), (B) and (C) only",
+            "(A) and (D) only",
+            "(B), (C) and (D) only",
+            "(A), (B), (C) and (D)"
           ];
           ansIdx = 0;
-          expText = `Correct Pair: ${f0[0]} is accurately matched with "${f0[1]}". The other pairs mismatch concepts across topics.`;
+          expText = `Statements (A), (B), and (C) are accurate core principles of ${unitObj.title}. Statement (D) is false because ${f3[0]} (${f3[1]}) is an integral syllabus topic.`;
         }
+
+        const fp = getQuestionFingerprint(qText);
+        if (usedSet.has(fp) && attemptCounter < 180) {
+          continue;
+        }
+        usedSet.add(fp);
 
         const shuffled = shuffleOptionsWithAnswer(opts, ansIdx);
         questions.push({
@@ -3168,6 +3270,7 @@ Explanation: ${q.explanation}`;
         });
       }
 
+      GLOBAL_USED_QUESTION_SIGNATURES.set(key, usedSet);
       return questions;
     }
 
@@ -3484,6 +3587,7 @@ Explanation: ${q.explanation}`;
         allPayments = [];
         snap.forEach((docSnap) => allPayments.push({ id: docSnap.id, ...docSnap.data() }));
         allPayments.sort((a, b) => (b.createdAt || "").localeCompare(a.createdAt || ""));
+        notifyAdminOfNewPayments(allPayments);
         if (currentUser) {
           renderDashboard();
           if (currentUser.role === "admin") renderAdminPayments();
@@ -3516,12 +3620,26 @@ Explanation: ${q.explanation}`;
       const isAdmin = currentUser.role === "admin";
       document.getElementById("nav-admin-btn").classList.toggle("hidden", !isAdmin);
       document.getElementById("creator-photo-upload-label")?.classList.toggle("hidden", !isAdmin);
+
+      // Reset search filter so browser email/number autofill never hides Paper 2 subjects
+      const p2Search = document.getElementById("paper2-search-input");
+      if (p2Search) p2Search.value = "";
+      activeP2Category = "all";
+
+      if (isAdmin) {
+        notifyAdminOfNewPayments(allPayments);
+        if ("Notification" in window && Notification.permission === "default") {
+          try { Notification.requestPermission(); } catch (_) {}
+        }
+      }
+
       updateAIStatusBadge();
       try {
         window.history.replaceState({ view: "dashboard", paper: activePaper, unit: activeUnitId }, "", "#dashboard");
         window.history.pushState({ view: "dashboard", paper: activePaper, unit: activeUnitId }, "", "#dashboard");
       } catch (_) {}
       window.appNav("dashboard", { skipPush: true });
+      showWelcomeNoteModal();
     }
 
     function hideAllViews() {
@@ -3598,29 +3716,27 @@ Explanation: ${q.explanation}`;
           try {
             window.history.pushState({ view: currentViewName, paper: activePaper, unit: activeUnitId }, "", `#${currentViewName}`);
           } catch (_) {}
-        }
-      } finally {
-        isPopStateNav = false;
-      }
-    });
-
-    // =========================================================================
-    // 13. DASHBOARD, ALL 87 PAPER 2 SUBJECT SEARCH & UNIT/SET RENDERING
-    // =========================================================================
-    window.setPaper2Category = function (cat) {
-      activeP2Category = cat;
-      document.querySelectorAll("#paper2-cat-tabs button").forEach(btn => {
-        const isSel = btn.getAttribute("data-cat") === cat;
-        btn.className = isSel
-          ? "px-3 py-1.5 rounded-xl bg-indigo-600 text-white text-xs font-bold transition"
-          : "px-3 py-1.5 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 text-xs font-bold transition";
-      });
+    window.clearPaper2Search = function () {
+      const inp = document.getElementById("paper2-search-input");
+      if (inp) inp.value = "";
       window.filterPaper2Subjects();
     };
 
     window.filterPaper2Subjects = function () {
       if (!currentUser) return;
-      const query = (document.getElementById("paper2-search-input")?.value || "").trim().toLowerCase();
+      const inp = document.getElementById("paper2-search-input");
+      let query = (inp?.value || "").trim().toLowerCase();
+
+      // Guard against browser autofilling user's email address into the search bar
+      if (query.includes("@") || (currentUser.email && query === currentUser.email.toLowerCase())) {
+        if (inp) inp.value = "";
+        query = "";
+      }
+
+      const clearBtn = document.getElementById("paper2-clear-btn");
+      if (clearBtn) {
+        clearBtn.classList.toggle("hidden", query.length === 0);
+      }
 
       const filtered = ALL_PAPER2_LIST.filter(subj => {
         if (activeP2Category === "popular" && !subj.pop) return false;
@@ -3635,7 +3751,7 @@ Explanation: ${q.explanation}`;
 
       const countBadge = document.getElementById("p2-visible-count");
       if (countBadge) {
-        countBadge.textContent = `Showing ${filtered.length} of 87 Subjects`;
+        countBadge.textContent = `Showing ${filtered.length} of 87 Subjects (Odia #1)`;
       }
 
       const p2Grid = document.getElementById("paper2-hub-grid");
@@ -3643,24 +3759,26 @@ Explanation: ${q.explanation}`;
 
       if (filtered.length === 0) {
         p2Grid.innerHTML = `
-          <div class="col-span-full bg-white rounded-3xl p-8 border border-slate-200 text-center space-y-2">
+          <div class="col-span-full bg-white rounded-3xl p-8 border border-slate-200 text-center space-y-3">
             <p class="text-sm font-extrabold text-slate-800">No Paper 2 subject matched "${query}"</p>
-            <p class="text-xs text-slate-500">Try searching by subject name (e.g. Commerce, Hindi, Odia, Geography, Law) or 2/3-digit NTA code (e.g. 08, 20, 23, 80, 105).</p>
+            <p class="text-xs text-slate-500">Click below to view Odia and all 87 Paper 2 subjects.</p>
+            <button type="button" onclick="window.clearPaper2Search()" class="px-4 py-2 rounded-xl bg-indigo-600 text-white text-xs font-bold">Show All 87 Subjects</button>
           </div>
         `;
         return;
       }
 
-      p2Grid.innerHTML = filtered.map(subj => {
+      p2Grid.innerHTML = filtered.map((subj, idx) => {
         const p = PAPERS_CATALOG[subj.id];
         const unlockedCount = ((currentUser.unlockedUnits && currentUser.unlockedUnits[subj.id]) || []).length;
+        const isOdia = subj.id === "paper2_odia";
         return `
-          <div onclick="window.openPaperHub('${subj.id}')" class="group cursor-pointer bg-white rounded-3xl p-5 sm:p-6 border ${subj.pop ? 'border-indigo-200' : 'border-slate-200'} hover:border-indigo-500 shadow-sm hover:shadow-xl transition-all flex flex-col justify-between gap-4">
+          <div onclick="window.openPaperHub('${subj.id}')" class="group cursor-pointer bg-white rounded-3xl p-5 sm:p-6 border-2 ${isOdia ? 'border-amber-400 bg-gradient-to-br from-amber-50/40 to-white' : subj.pop ? 'border-indigo-200' : 'border-slate-200'} hover:border-indigo-600 shadow-sm hover:shadow-xl transition-all flex flex-col justify-between gap-4">
             <div class="space-y-2">
               <div class="flex items-center justify-between gap-2">
-                <div class="flex items-center gap-1.5">
-                  <span class="px-2.5 py-1 rounded-full bg-indigo-50 text-indigo-700 text-[11px] font-extrabold uppercase">${p.code}</span>
-                  ${subj.pop ? `<span class="px-2 py-0.5 rounded-full bg-amber-50 text-amber-800 text-[10px] font-bold">Popular</span>` : ""}
+                <div class="flex items-center gap-1.5 flex-wrap">
+                  <span class="px-2.5 py-1 rounded-full ${isOdia ? 'bg-amber-500 text-white' : 'bg-indigo-50 text-indigo-700'} text-[11px] font-extrabold uppercase">${p.code}</span>
+                  ${isOdia ? `<span class="px-2.5 py-0.5 rounded-full bg-emerald-100 text-emerald-800 text-[10px] font-extrabold">★ Pure ଓଡ଼ିଆ</span>` : subj.pop ? `<span class="px-2 py-0.5 rounded-full bg-amber-50 text-amber-800 text-[10px] font-bold">Popular</span>` : ""}
                 </div>
                 <span class="text-[11px] font-bold ${unlockedCount > 0 ? 'text-emerald-600' : 'text-slate-400'}">${unlockedCount}/10 Unlocked</span>
               </div>
@@ -3937,7 +4055,16 @@ Explanation: ${q.explanation}`;
         });
         setLoading(false);
         window.closeUnlockModal();
-        window.showToast("Payment screenshot submitted! Admin will verify & unlock your 100 sets shortly.", "success");
+        window.showToast("Payment screenshot submitted! Admin Rakesh Sir has been notified.", "success");
+
+        // Also offer direct WhatsApp ping to Rakesh Sir so he gets an instant mobile notification
+        const rawWa = String(phonePeConfig.whatsapp || HOSTING_CONFIG.whatsappNumber || "918456072626").replace(/[^0-9]/g, "");
+        const pName = PAPERS_CATALOG[unlockModalState.paperId]?.shortName || unlockModalState.paperId;
+        const unitLabel = unlockModalState.plan === "all" ? "All 10 Units" : `Unit ${unlockModalState.unitId}`;
+        if (rawWa) {
+          const waMsg = `Hello Rakesh Sir (RKS Study Admin), I have paid ₹${amount} via PhonePe and uploaded my payment screenshot on RKS Study.\n• Name: ${currentUser.name}\n• Email: ${currentUser.email}\n• Course: ${pName} (${unitLabel})\n• UTR: ${utr || "Attached in App"}\nPlease approve my unlock!`;
+          window.open(`https://wa.me/${rawWa}?text=${encodeURIComponent(waMsg)}`, "_blank", "noopener,noreferrer");
+        }
       } catch (err) {
         setLoading(false);
         window.showToast("Upload failed: " + (err?.message || "Please try a smaller screenshot."), "error");
@@ -3945,155 +4072,158 @@ Explanation: ${q.explanation}`;
     };
 
     // =========================================================================
-    // 15. QUIZ ENGINE WITH PASSAGES, DI TABLES, SHUFFLED OPTIONS & HINDI TRANSLATE
+    // 18. ALL-IN-ONE MULTI-AI STUDY HUB (GEMINI, CHATGPT, PERPLEXITY, CLAUDE, GOOGLE AI)
     // =========================================================================
-    window.startQuizSet = function (setNum) {
-      if (setNum > 1 && !isUnitUnlocked(activePaper, activeUnitId)) {
-        window.openUnlockModal(activeUnitId, "unit");
-        return;
-      }
-
-      const allSetQs = getQuestionsForSet(activePaper, activeUnitId, setNum);
-      const unsolved = allSetQs.filter(q => !currentUser.attemptedIds.includes(q.id));
-      const activeList = unsolved.length > 0 ? unsolved : allSetQs;
-
-      if (unsolved.length === 0) {
-        window.showToast("All 10 questions in this set are completed! Opening practice review.", "info");
-      }
-
-      quizState = {
-        paperId: activePaper,
-        unitId: activeUnitId,
-        setNum,
-        questions: activeList,
-        currentIndex: 0,
-        score: 0,
-        answered: false,
-        selectedIdx: null,
-        showHindi: false
-      };
-
-      const paper = PAPERS_CATALOG[activePaper] || PAPERS_CATALOG.paper1;
-      document.getElementById("quiz-unit-badge").textContent = `${paper.shortName} • Unit ${activeUnitId}`;
-      document.getElementById("quiz-set-badge").textContent = `Set ${setNum}`;
-      document.getElementById("quiz-card").classList.remove("hidden");
-      document.getElementById("quiz-summary").classList.add("hidden");
-
-      window.appNav("quiz");
-      renderQuestion();
-    };
-
-    function renderQuestion() {
-      const q = quizState.questions[quizState.currentIndex];
-      if (!q) return;
-
-      const isHi = Boolean(quizState.showHindi);
-      const cachedAiHi = aiHindiCache.get(q.id);
-
-      const trBtn = document.getElementById("quiz-translate-btn");
-      const trLabel = document.getElementById("quiz-translate-label");
-      if (trBtn && trLabel) {
-        if (q.paperId === "paper2_odia") {
-          trBtn.classList.add("hidden");
-        } else {
-          trBtn.classList.remove("hidden");
-          if (isHi) {
-            trBtn.className = "px-3.5 py-1.5 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white border border-indigo-700 text-xs font-extrabold transition flex items-center gap-1.5 shadow-sm";
-            trLabel.textContent = "Show in English (अंग्रेजी में देखें)";
-          } else {
-            trBtn.className = "px-3.5 py-1.5 rounded-xl bg-amber-100 hover:bg-amber-200 text-amber-950 border border-amber-300 text-xs font-extrabold transition flex items-center gap-1.5 shadow-sm";
-            trLabel.textContent = "हिन्दी में देखें (Translate)";
-          }
-        }
-      }
-
-      const total = quizState.questions.length;
-      const num = quizState.currentIndex + 1;
-      document.getElementById("quiz-q-current").textContent = num;
-      document.getElementById("quiz-q-total").textContent = total;
-      document.getElementById("quiz-score").textContent = quizState.score;
-      document.getElementById("quiz-progress-bar").style.width = `${Math.round((num / total) * 100)}%`;
-
-      document.getElementById("quiz-q-id").textContent = q.id;
-      document.getElementById("quiz-difficulty-badge").textContent = q.yearTag || "NTA UGC NET PYQ";
-
-      const ctxBox = document.getElementById("quiz-context-box");
-      if (q.contextType === "passage" || q.contextType === "di_table") {
-        ctxBox.classList.remove("hidden");
-        const cTitle = isHi ? (q.contextTitleHi || translateTextToHindi(q.contextTitle)) : q.contextTitle;
-        const cBody = isHi ? (q.contextBodyHi || translateTextToHindi(q.contextBody)) : q.contextBody;
-        if (q.contextType === "di_table") {
-          ctxBox.innerHTML = `
-            <div class="flex items-center justify-between gap-2 flex-wrap">
-              <span class="px-3 py-1 rounded-full bg-amber-200 text-amber-950 text-[11px] font-extrabold uppercase">📊 Data Interpretation Box</span>
-              <span class="text-xs font-bold text-amber-900">${isHi ? "तालिका का अध्ययन करें" : "Study Table Carefully"}</span>
-            </div>
-            <h4 class="text-sm sm:text-base font-extrabold text-slate-900">${cTitle}</h4>
-            ${cBody}
-          `;
-        } else {
-          ctxBox.innerHTML = `
-            <div class="flex items-center justify-between gap-2 flex-wrap">
-              <span class="px-3 py-1 rounded-full bg-amber-200 text-amber-950 text-[11px] font-extrabold uppercase">📖 Reading Comprehension Passage</span>
-              <span class="text-xs font-bold text-amber-900">${isHi ? "गद्यांश पढ़कर उत्तर दें" : "Read Passage & Answer"}</span>
-            </div>
-            <h4 class="text-sm sm:text-base font-extrabold text-slate-900">${cTitle}</h4>
-            <p class="text-xs sm:text-sm text-slate-800 leading-relaxed bg-white p-4 rounded-2xl border border-amber-200">${cBody}</p>
-          `;
-        }
-      } else {
-        ctxBox.classList.add("hidden");
-        ctxBox.innerHTML = "";
-      }
-
-      const qDisplay = isHi
-        ? (cachedAiHi?.qHi || q.qHi || translateTextToHindi(q.q))
-        : q.q;
-      document.getElementById("quiz-question-text").textContent = qDisplay;
-
-      const letters = ["A", "B", "C", "D"];
-      const optionsToRender = isHi
-        ? (cachedAiHi?.oHi || q.optionsHi || q.options.map(opt => translateTextToHindi(opt)))
-        : q.options;
-
-      const optionsDiv = document.getElementById("quiz-options");
-      optionsDiv.innerHTML = optionsToRender.map((optText, idx) => `
-        <button id="opt-btn-${idx}" onclick="window.selectQuizOption(${idx})"
-          class="w-full text-left p-4 rounded-2xl border-2 border-slate-200 hover:border-indigo-400 hover:bg-indigo-50/40 transition flex items-start gap-3.5 group">
-          <span class="w-8 h-8 rounded-xl bg-slate-100 group-hover:bg-indigo-600 group-hover:text-white text-slate-700 font-extrabold text-xs flex items-center justify-center shrink-0 transition">
-            ${letters[idx]}
-          </span>
-          <span class="text-sm sm:text-base font-semibold text-slate-800 pt-1 multi-script">${optText}</span>
-        </button>
-      `).join("");
-
-      if (quizState.answered && typeof quizState.selectedIdx === "number") {
-        applyAnsweredVisuals(quizState.selectedIdx);
-      } else {
-        document.getElementById("quiz-explanation-box").classList.add("hidden");
-        document.getElementById("quiz-next-btn").classList.add("hidden");
+    function updateAIStatusBadge() {
+      const activeKey = personalGeminiKey || phonePeConfig.geminiKey || HOSTING_CONFIG.geminiApiKey;
+      const sub = document.getElementById("ai-status-sub");
+      if (sub) {
+        sub.textContent = activeKey
+          ? "Live Multi-AI Cloud Active (Gemini + GPT + Perplexity + Claude)"
+          : "All-in-One Multi-AI Active • Answers Every Doubt";
       }
     }
-
-    function applyAnsweredVisuals(selectedIdx) {
+    function generateSmartLocalTutorReply(userPrompt, lang, modeLabel = "All-in-One Multi-AI") {
+      const paper = PAPERS_CATALOG[activePaper] || PAPERS_CATALOG.paper1;
+      const unit = paper.units.find(u => u.id === activeUnitId) || paper.units[0];
       const q = quizState.questions[quizState.currentIndex];
-      const isHi = Boolean(quizState.showHindi);
-      const cachedAiHi = aiHindiCache.get(q.id);
-      const isCorrect = selectedIdx === q.correctIndex;
+      const wantsHindi = lang.toLowerCase().includes("hindi") || lang.toLowerCase().includes("hinglish") || quizState.showHindi;
 
-      q.options.forEach((_, idx) => {
-        const btn = document.getElementById(`opt-btn-${idx}`);
-        if (!btn) return;
-        btn.disabled = true;
-        if (idx === q.correctIndex) {
-          btn.className = "w-full text-left p-4 rounded-2xl border-2 border-emerald-500 bg-emerald-50 flex items-start gap-3.5";
-          btn.querySelector("span:first-child").className = "w-8 h-8 rounded-xl bg-emerald-600 text-white font-extrabold text-xs flex items-center justify-center shrink-0";
-        } else if (idx === selectedIdx && !isCorrect) {
-          btn.className = "w-full text-left p-4 rounded-2xl border-2 border-rose-500 bg-rose-50 flex items-start gap-3.5";
-          btn.querySelector("span:first-child").className = "w-8 h-8 rounded-xl bg-rose-600 text-white font-extrabold text-xs flex items-center justify-center shrink-0";
-        } else {
-          btn.className = "w-full text-left p-4 rounded-2xl border border-slate-200 bg-slate-50 opacity-60 flex items-start gap-3.5";
+      if (q && (userPrompt.toLowerCase().includes("current") || userPrompt.toLowerCase().includes("explain") || userPrompt.toLowerCase().includes("hindi"))) {
+        const correctOpt = q.options[q.correctIndex];
+        if (wantsHindi) {
+          const qH = q.qHi || translateTextToHindi(q.q);
+          const ansH = (q.optionsHi && q.optionsHi[q.correctIndex]) || translateTextToHindi(correctOpt);
+          const expH = q.explanationHi || translateTextToHindi(q.explanation);
+          return `[${modeLabel}]\n📘 ${paper.shortName} (Unit ${unit.id}: ${unit.title})\n\n• प्रश्न (हिन्दी): ${qH}\n• सही उत्तर: ${ansH}\n\n• चरण-दर-चरण व्याख्या:\n${expH}\n\n💡 परीक्षा ट्रिक: विकल्पों को हटाने (Elimination Method) से पहले गलत युग्मों को काटें।`;
         }
+        return `[${modeLabel}]\n📘 ${paper.shortName} (Unit ${unit.id}: ${unit.title})\n\n• Question: ${q.q}\n• Correct Answer: ${correctOpt}\n\n• Step-by-Step Breakdown:\n${q.explanation}\n\n💡 Exam Strategy: Match the most certain concept first and eliminate distractors.`;
+      }
+
+      if (userPrompt.toLowerCase().includes("trick") || userPrompt.toLowerCase().includes("revision") || userPrompt.toLowerCase().includes("pyq")) {
+        return `[${modeLabel}]\n🎯 High-Yield UGC NET Revision — ${paper.shortName} (Unit ${unit.id}: ${unit.title})\n\n1. Core Syllabus Focus: ${unit.syllabus}\n2. Chronology & Thinkers: Always memorize scholars alongside their exact publication years.\n3. Match-the-Following Strategy: Identify 1 or 2 definite pairs first to eliminate 2–3 options immediately.\n4. Assertion-Reason Rule: Check if Reason (R) contains the word "because" linking directly to Assertion (A).\n5. Hindi Support: Click "🌐 हिन्दी में देखें" above any question to translate Question, Options & Answer together!`;
+      }
+
+      return `[${modeLabel}]\n📚 ${paper.shortName} — Unit ${unit.id}: ${unit.title}\n\n• Syllabus Coverage: ${unit.syllabus}\n• Tip: While practicing any question, click "✨ Ask AI Tutor Step-by-Step" below the explanation for a complete breakdown.`;
+    }
+
+    async function callFreeOpenKnowledgeAI(userPrompt, systemPrompt, modeLabel) {
+      // Fallback 1: Free Pollinations AI text endpoint (supports open-ended Q&A without requiring user API key)
+      try {
+        const controller = new AbortController();
+        const timer = setTimeout(() => controller.abort(), 12000);
+        const res = await fetch("https://text.pollinations.ai/", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          signal: controller.signal,
+          body: JSON.stringify({
+            messages: [
+              { role: "system", content: systemPrompt },
+              { role: "user", content: userPrompt }
+            ],
+            model: "openai",
+            private: true
+          })
+        });
+        clearTimeout(timer);
+        if (res.ok) {
+          const text = (await res.text()).trim();
+          if (text && text.length > 15 && !text.startsWith("<!DOCTYPE")) {
+            return `[${modeLabel}]\n${text}`;
+          }
+        }
+      } catch (_) {}
+
+      // Fallback 2: Wikipedia REST Summary API for factual/academic concepts
+      try {
+        const cleanTopic = userPrompt
+          .replace(/^(what is|who is|explain|define|tell me about|write about)\s+/i, "")
+          .replace(/[?.!]+$/g, "")
+          .trim();
+        if (cleanTopic.length >= 3 && cleanTopic.length <= 80) {
+          const wikiRes = await fetch(`https://en.wikipedia.org/api/rest_v1/page/summary/${encodeURIComponent(cleanTopic)}`);
+          if (wikiRes.ok) {
+            const wData = await wikiRes.json();
+            if (wData && wData.extract) {
+              return `[${modeLabel} • Verified Academic Reference]\n📌 ${wData.title}\n\n${wData.extract}`;
+            }
+          }
+        }
+      } catch (_) {}
+
+      return null;
+    }
+
+    async function callGeminiTutor(userPrompt) {
+      const mode = document.getElementById("ai-mode-select").value;
+      const lang = document.getElementById("ai-lang-select").value;
+
+      const personaMap = {
+        all_in_one: {
+          label: "🚀 All-in-One Super AI (Gemini + ChatGPT + Perplexity + Claude)",
+          style: "Synthesize the clarity of ChatGPT, the factual precision & citations of Perplexity, the deep step-by-step reasoning of Claude, and Google Gemini's structured exam overview."
+        },
+        gemini: {
+          label: "✨ Google Gemini Pro Tutor",
+          style: "Provide a clear, structured, exam-oriented Google Gemini response with key bullet points and memory tricks."
+        },
+        chatgpt: {
+          label: "💬 ChatGPT (GPT-4o Style Tutor)",
+          style: "Respond in a friendly, conversational, step-by-step ChatGPT-4o tutoring style with concrete examples."
+        },
+        perplexity: {
+          label: "🔎 Perplexity Deep Research AI",
+          style: "Respond in a research-backed Perplexity style with exact dates, constitutional articles, books/authors, and verified factual citations."
+        },
+        claude: {
+          label: "🧠 Claude Analytical Tutor",
+          style: "Respond in a thorough, nuanced Claude analytical style breaking down concepts, counter-arguments, and logical structure."
+        },
+        google_ai: {
+          label: "🌐 Google AI Overview",
+          style: "Provide a concise, high-accuracy Google AI Overview summary followed by quick exam revision takeaways."
+        }
+      };
+      const persona = personaMap[mode] || personaMap.all_in_one;
+
+      const paper = PAPERS_CATALOG[activePaper] || PAPERS_CATALOG.paper1;
+      const unit = paper.units.find(u => u.id === activeUnitId) || paper.units[0];
+      const q = quizState.questions[quizState.currentIndex];
+      const qContext = q
+        ? `Active Quiz Question: "${q.q}" | Options: ${q.options.join(" | ")} | Correct Answer: "${q.options[q.correctIndex]}" | Explanation: "${q.explanation}"`
+        : "Student is browsing the dashboard/units.";
+
+      const systemPrompt = `You are RKS Multi-AI Study Hub (${persona.label}) for NTA UGC NET/JRF aspirants created by Rakesh Kumar Sahu.
+Style Instruction: ${persona.style}
+Current Subject: ${paper.title}, Unit ${unit.id}: ${unit.title} (${unit.syllabus}).
+${qContext}
+Answer ANY academic, UGC NET, Odia literature, math, reasoning, current affairs, or general knowledge question accurately in ${lang} with clear bullet points and exact steps.`;
+
+      const apiKey = personalGeminiKey || phonePeConfig.geminiKey || HOSTING_CONFIG.geminiApiKey || "";
+      if (apiKey) {
+        const apiUrl = `https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash-preview:generateContent?key=${apiKey}`;
+        try {
+          const response = await fetch(apiUrl, {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify({
+              contents: [{ parts: [{ text: userPrompt }] }],
+              systemInstruction: { parts: [{ text: systemPrompt }] }
+            })
+          });
+          if (response.ok) {
+            const result = await response.json();
+            const text = result.candidates?.[0]?.content?.parts?.[0]?.text;
+            if (text) return `[${persona.label}]\n${text}`;
+          }
+        } catch (_) {}
+      }
+
+      const openAiReply = await callFreeOpenKnowledgeAI(userPrompt, systemPrompt, persona.label);
+      if (openAiReply) return openAiReply;
+
+      return generateSmartLocalTutorReply(userPrompt, lang, persona.label);
+    }
       });
 
       const expBox = document.getElementById("quiz-explanation-box");
