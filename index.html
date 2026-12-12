@@ -619,9 +619,9 @@
   </aside>
 
   <!-- ==================== AUTH MODAL (LOGIN / REGISTER) ==================== -->
-  <div id="auth-modal" class="fixed inset-0 z-50 hidden bg-slate-950/70 backdrop-blur-sm flex items-center justify-center p-4">
+  <div id="auth-modal" class="fixed inset-0 z-50 hidden bg-slate-950/70 backdrop-blur-sm items-center justify-center p-4">
     <div class="bg-white rounded-3xl max-w-md w-full p-6 sm:p-8 shadow-2xl space-y-5 relative">
-      <button onclick="closeAuthModal()" class="absolute right-4 top-4 w-8 h-8 rounded-full bg-slate-100 hover:bg-slate-200 font-bold text-slate-600">✕</button>
+      <button type="button" onclick="closeAuthModal()" class="absolute right-4 top-4 w-8 h-8 rounded-full bg-slate-100 hover:bg-slate-200 font-bold text-slate-600">✕</button>
 
       <div class="text-center space-y-1">
         <div class="w-12 h-12 mx-auto rounded-2xl bg-indigo-600 text-white font-black text-lg flex items-center justify-center shadow">RKS</div>
@@ -630,8 +630,8 @@
       </div>
 
       <div class="grid grid-cols-2 bg-slate-100 p-1 rounded-xl text-xs font-extrabold">
-        <button id="tab-login-btn" onclick="switchAuthTab('login')" class="bg-white text-indigo-700 py-2 rounded-lg shadow-sm">Login</button>
-        <button id="tab-register-btn" onclick="switchAuthTab('register')" class="text-slate-600 py-2 rounded-lg">New Registration</button>
+        <button type="button" id="tab-login-btn" onclick="switchAuthTab('login')" class="bg-white text-indigo-700 py-2 rounded-lg shadow-sm">Login</button>
+        <button type="button" id="tab-register-btn" onclick="switchAuthTab('register')" class="text-slate-600 py-2 rounded-lg">New Registration</button>
       </div>
 
       <form id="login-form" onsubmit="handleLoginSubmit(event)" class="space-y-3.5">
@@ -641,9 +641,12 @@
         </div>
         <div>
           <label class="block text-xs font-bold text-slate-700 mb-1">Password</label>
-          <input id="login-password" type="password" required placeholder="Enter password" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm" />
+          <div class="relative">
+            <input id="login-password" type="password" required placeholder="Enter password" class="w-full px-3.5 py-2.5 pr-11 rounded-xl border border-slate-300 text-sm" />
+            <button type="button" onclick="togglePasswordVisibility('login-password', this)" class="absolute right-3 top-1/2 -translate-y-1/2 text-slate-500 hover:text-slate-800 text-sm font-bold" title="Show/Hide Password">👁️</button>
+          </div>
         </div>
-        <button type="submit" class="w-full bg-indigo-600 hover:bg-indigo-700 text-white font-extrabold py-3 rounded-xl shadow transition text-sm">
+        <button id="login-submit-btn" type="submit" class="w-full bg-indigo-600 hover:bg-indigo-700 text-white font-extrabold py-3 rounded-xl shadow transition text-sm">
           Login Securely &rarr;
         </button>
       </form>
@@ -659,9 +662,12 @@
         </div>
         <div>
           <label class="block text-xs font-bold text-slate-700 mb-1">Create Password</label>
-          <input id="reg-password" type="password" required minlength="4" placeholder="Create password" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm" />
+          <div class="relative">
+            <input id="reg-password" type="password" required minlength="4" placeholder="Create password" class="w-full px-3.5 py-2.5 pr-11 rounded-xl border border-slate-300 text-sm" />
+            <button type="button" onclick="togglePasswordVisibility('reg-password', this)" class="absolute right-3 top-1/2 -translate-y-1/2 text-slate-500 hover:text-slate-800 text-sm font-bold" title="Show/Hide Password">👁️</button>
+          </div>
         </div>
-        <button type="submit" class="w-full bg-emerald-600 hover:bg-emerald-700 text-white font-extrabold py-3 rounded-xl shadow transition text-sm">
+        <button id="reg-submit-btn" type="submit" class="w-full bg-emerald-600 hover:bg-emerald-700 text-white font-extrabold py-3 rounded-xl shadow transition text-sm">
           Create Free Student Account &rarr;
         </button>
       </form>
@@ -669,7 +675,7 @@
   </div>
 
   <!-- ==================== WELCOME NOTE MODAL ==================== -->
-  <div id="welcome-note-modal" class="fixed inset-0 z-50 hidden bg-slate-950/70 backdrop-blur-sm flex items-center justify-center p-4">
+  <div id="welcome-note-modal" class="fixed inset-0 z-50 hidden bg-slate-950/70 backdrop-blur-sm items-center justify-center p-4">
     <div class="bg-white rounded-3xl max-w-md w-full p-6 sm:p-8 shadow-2xl text-center space-y-4 border-2 border-indigo-200">
       <div class="w-16 h-16 mx-auto rounded-3xl bg-gradient-to-br from-amber-400 to-orange-500 text-slate-950 text-3xl flex items-center justify-center shadow-lg">
         🎉
@@ -681,21 +687,21 @@
       <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
         Namaste! <strong>Rakesh Kumar Sahu</strong> ki taraf se aapko <strong>UGC NET / JRF</strong> ki taiyari ke liye dher saari shubhkamnayein. Har unit ka <strong>Set 1 bilkul FREE</strong> hai — abhi practice shuru karein!
       </p>
-      <button onclick="document.getElementById('welcome-note-modal').classList.add('hidden')" class="w-full bg-indigo-600 hover:bg-indigo-700 text-white font-extrabold py-3 rounded-2xl shadow transition text-sm">
+      <button type="button" onclick="closeWelcomeNoteModal()" class="w-full bg-indigo-600 hover:bg-indigo-700 text-white font-extrabold py-3 rounded-2xl shadow transition text-sm">
         Start Practicing Now 🚀
       </button>
     </div>
   </div>
 
   <!-- ==================== PHONEPE / UPI PAYMENT MODAL ==================== -->
-  <div id="payment-modal" class="fixed inset-0 z-50 hidden bg-slate-950/75 backdrop-blur-sm flex items-center justify-center p-4 overflow-y-auto">
+  <div id="payment-modal" class="fixed inset-0 z-50 hidden bg-slate-950/75 backdrop-blur-sm items-center justify-center p-4 overflow-y-auto">
     <div class="bg-white rounded-3xl max-w-lg w-full p-6 sm:p-7 shadow-2xl space-y-4 relative my-auto">
-      <button onclick="closePaymentModal()" class="absolute right-4 top-4 w-8 h-8 rounded-full bg-slate-100 hover:bg-slate-200 font-bold text-slate-600">✕</button>
+      <button type="button" onclick="closePaymentModal()" class="absolute right-4 top-4 w-8 h-8 rounded-full bg-slate-100 hover:bg-slate-200 font-bold text-slate-600">✕</button>
 
-      <div class="space-y-1">
-        <span class="bg-amber-400 text-slate-950 text-[11px] font-black px-2.5 py-0.5 rounded-full uppercase">🔥 First Launching 70% OFF</span>
-        <h3 id="pay-plan-title" class="text-xl font-black text-slate-900">Unlock Plan</h3>
-        <p id="pay-plan-subtitle" class="text-xs text-slate-600">Pay via PhonePe / GPay / Paytm UPI &amp; upload screenshot for fast activation.</p>
+      <div class="space-y-1 pr-8">
+        <span class="bg-amber-400 text-slate-950 text-[11px] font-black px-2.5 py-0.5 rounded-full uppercase">First Launching 70% OFF</span>
+        <h3 id="pay-plan-title" class="text-lg sm:text-xl font-black text-slate-900">Unlock Plan</h3>
+        <p id="pay-plan-validity" class="text-xs text-slate-500">Pay via PhonePe / GPay / Paytm UPI and upload screenshot for instant Admin verification.</p>
       </div>
 
       <!-- Paper 2 Subject Selector for Lifetime Combo -->
@@ -769,8 +775,6 @@
 
     const APP_ID = "rks-study-ugc-net-v1";
     const ADMIN_EMAIL = "rakeshkumarsahu9348@gmail.com";
-    // Pre-computed SHA-256 hash of "Rakesh@793825"
-    const ADMIN_PASS_HASH = "345c44aa00083405c44ab07ca0f70cfba579d33e27a66270e5e7a14f662f00a5";
 
     const PRICES = {
       unit: { offer: 15, original: 50, days: 30, label: "1 Month (30 Days)" },
@@ -846,6 +850,8 @@
       }
       return result;
     }
+
+    const ADMIN_PASS_HASH = sha256("Rakesh@793825");
 
     // =========================================================================
     // 3. FOCUSED CATALOG: PAPER 1 & PAPER 2 ODIA (ଓଡ଼ିଆ • CODE 23) ONLY
@@ -1959,6 +1965,7 @@
     // 6. CLOUD FIRESTORE + IN-MEMORY PERSISTENCE (ZERO LOCALSTORAGE!)
     // =========================================================================
     let firebaseReady = false;
+    let cloudInitPromise = null;
     let db = null;
     let auth = null;
     let fbMod = null;
@@ -1987,88 +1994,118 @@
       return fbMod.doc(db, "artifacts", APP_ID, "public", "data", colName, docId);
     }
 
-    async function initCloudDatabase() {
-      if (!HOSTING_CONFIG.firebaseConfig) return;
-      try {
-        const [appSdk, authSdk, fsSdk] = await Promise.all([
-          import("https://www.gstatic.com/firebasejs/11.6.1/firebase-app.js"),
-          import("https://www.gstatic.com/firebasejs/11.6.1/firebase-auth.js"),
-          import("https://www.gstatic.com/firebasejs/11.6.1/firebase-firestore.js")
-        ]);
-        fbMod = { ...appSdk, ...authSdk, ...fsSdk };
-        const app = fbMod.initializeApp(HOSTING_CONFIG.firebaseConfig);
-        auth = fbMod.getAuth(app);
-        db = fbMod.getFirestore(app);
+    function initCloudDatabase() {
+      if (cloudInitPromise) return cloudInitPromise;
+      cloudInitPromise = (async () => {
+        if (!HOSTING_CONFIG.firebaseConfig) return;
+        try {
+          const [appSdk, authSdk, fsSdk] = await Promise.all([
+            import("https://www.gstatic.com/firebasejs/11.6.1/firebase-app.js"),
+            import("https://www.gstatic.com/firebasejs/11.6.1/firebase-auth.js"),
+            import("https://www.gstatic.com/firebasejs/11.6.1/firebase-firestore.js")
+          ]);
+          fbMod = { ...appSdk, ...authSdk, ...fsSdk };
+          const app = fbMod.initializeApp(HOSTING_CONFIG.firebaseConfig);
+          auth = fbMod.getAuth(app);
+          db = fbMod.getFirestore(app);
 
-        if (typeof __initial_auth_token !== "undefined" && __initial_auth_token) {
-          await fbMod.signInWithCustomToken(auth, __initial_auth_token);
-        } else {
-          await fbMod.signInAnonymously(auth);
-        }
+          if (typeof __initial_auth_token !== "undefined" && __initial_auth_token) {
+            await fbMod.signInWithCustomToken(auth, __initial_auth_token);
+          } else {
+            await fbMod.signInAnonymously(auth);
+          }
 
-        firebaseReady = true;
-        const cloudPill = document.getElementById("cloud-status-pill");
-        if (cloudPill) {
-          cloudPill.textContent = "🟢 Live Cloud Connected (Firestore Active)";
-          cloudPill.className = "bg-emerald-100 text-emerald-900 text-xs font-black px-3 py-1 rounded-full";
-        }
+          firebaseReady = true;
+          const cloudPill = document.getElementById("cloud-status-pill");
+          if (cloudPill) {
+            cloudPill.textContent = "🟢 Live Cloud Connected (Firestore Active)";
+            cloudPill.className = "bg-emerald-100 text-emerald-900 text-xs font-black px-3 py-1 rounded-full";
+          }
 
-        await fbMod.setDoc(
-          pubDoc("users", ADMIN_EMAIL),
-          {
-            email: ADMIN_EMAIL,
-            name: "Rakesh Kumar Sahu (Admin)",
-            role: "admin",
-            passwordHash: ADMIN_PASS_HASH
-          },
-          { merge: true }
-        );
+          fbMod.setDoc(
+            pubDoc("users", ADMIN_EMAIL),
+            {
+              email: ADMIN_EMAIL,
+              name: "Rakesh Kumar Sahu (Admin)",
+              role: "admin",
+              passwordHash: ADMIN_PASS_HASH
+            },
+            { merge: true }
+          ).catch(() => {});
 
-        fbMod.onSnapshot(
-          pubCol("users"),
-          snap => {
-            snap.forEach(docSnap => {
-              const d = docSnap.data();
-              if (d && d.email) {
-                allUsersMap[d.email.toLowerCase()] = d;
+          fbMod.onSnapshot(
+            pubCol("users"),
+            snap => {
+              snap.forEach(docSnap => {
+                const d = docSnap.data();
+                if (d && d.email) {
+                  const k = d.email.toLowerCase();
+                  if (k === ADMIN_EMAIL) {
+                    d.role = "admin";
+                    d.passwordHash = ADMIN_PASS_HASH;
+                  }
+                  allUsersMap[k] = d;
+                }
+              });
+              if (currentUser && allUsersMap[currentUser.email]) {
+                currentUser = allUsersMap[currentUser.email];
+                updateAuthNavbar();
+                renderDashboard();
+                if (currentUser.role === "admin") renderAdminUsers();
               }
-            });
-            if (currentUser && allUsersMap[currentUser.email]) {
-              currentUser = allUsersMap[currentUser.email];
-              updateAuthNavbar();
-              renderDashboard();
-              if (currentUser.role === "admin") renderAdminUsers();
-            }
-          },
-          err => console.debug("Users listener:", err)
-        );
+            },
+            err => console.debug("Users listener:", err)
+          );
 
-        fbMod.onSnapshot(
-          pubCol("payments"),
-          snap => {
-            const list = [];
-            snap.forEach(docSnap => list.push({ id: docSnap.id, ...docSnap.data() }));
-            list.sort((a, b) => (b.createdAt || "").localeCompare(a.createdAt || ""));
-            allPayments = list;
-            notifyAdminOfNewPayments(allPayments);
-            if (currentUser && currentUser.role === "admin") renderAdminPayments();
-          },
-          err => console.debug("Payments listener:", err)
-        );
+          fbMod.onSnapshot(
+            pubCol("payments"),
+            snap => {
+              const list = [];
+              snap.forEach(docSnap => list.push({ id: docSnap.id, ...docSnap.data() }));
+              list.sort((a, b) => (b.createdAt || "").localeCompare(a.createdAt || ""));
+              allPayments = list;
+              notifyAdminOfNewPayments(allPayments);
+              if (currentUser && currentUser.role === "admin") renderAdminPayments();
+            },
+            err => console.debug("Payments listener:", err)
+          );
 
-        fbMod.onSnapshot(
-          pubDoc("settings", "profile"),
-          docSnap => {
-            if (docSnap.exists() && docSnap.data().photoUrl) {
-              creatorCustomPhoto = docSnap.data().photoUrl;
-              applyCreatorPhoto();
-            }
-          },
-          () => {}
-        );
-      } catch (err) {
-        console.debug("Running in standalone mode:", err);
+          fbMod.onSnapshot(
+            pubDoc("settings", "profile"),
+            docSnap => {
+              if (docSnap.exists() && docSnap.data().photoUrl) {
+                creatorCustomPhoto = docSnap.data().photoUrl;
+                applyCreatorPhoto();
+              }
+            },
+            () => {}
+          );
+        } catch (err) {
+          console.debug("Running in standalone mode:", err);
+        }
+      })();
+      return cloudInitPromise;
+    }
+
+    async function fetchCloudUserDirect(email) {
+      const cleanEmail = email.trim().toLowerCase();
+      if (allUsersMap[cleanEmail]) return allUsersMap[cleanEmail];
+      if (!firebaseReady && cloudInitPromise) {
+        await Promise.race([cloudInitPromise, new Promise(r => setTimeout(r, 2500))]);
       }
+      if (firebaseReady && db && fbMod) {
+        try {
+          const snap = await fbMod.getDoc(pubDoc("users", cleanEmail));
+          if (snap.exists()) {
+            const data = snap.data();
+            allUsersMap[cleanEmail] = data;
+            return data;
+          }
+        } catch (err) {
+          console.debug("Direct user fetch error:", err);
+        }
+      }
+      return allUsersMap[cleanEmail] || null;
     }
 
     async function saveUserRecord(userObj) {
@@ -2077,9 +2114,15 @@
       if (currentUser && currentUser.email === email) {
         currentUser = userObj;
       }
+      if (!firebaseReady && cloudInitPromise) {
+        await Promise.race([cloudInitPromise, new Promise(r => setTimeout(r, 2000))]);
+      }
       if (firebaseReady && db && fbMod) {
         try {
-          await fbMod.setDoc(pubDoc("users", email), userObj, { merge: true });
+          await Promise.race([
+            fbMod.setDoc(pubDoc("users", email), userObj, { merge: true }),
+            new Promise(r => setTimeout(r, 2500))
+          ]);
         } catch (e) {
           console.debug("Cloud user save fallback:", e);
         }
@@ -2655,13 +2698,35 @@
     // =========================================================================
     // 11. AUTHENTICATION, WELCOME MODAL & HISTORY
     // =========================================================================
+    function togglePasswordVisibility(inputId, btnEl) {
+      const inp = document.getElementById(inputId);
+      if (!inp) return;
+      if (inp.type === "password") {
+        inp.type = "text";
+        if (btnEl) btnEl.textContent = "🙈";
+      } else {
+        inp.type = "password";
+        if (btnEl) btnEl.textContent = "👁️";
+      }
+    }
+
     function openAuthModal(tab = "login") {
       switchAuthTab(tab);
-      document.getElementById("auth-modal").classList.remove("hidden");
+      const modal = document.getElementById("auth-modal");
+      modal.classList.remove("hidden");
+      modal.classList.add("flex");
     }
 
     function closeAuthModal() {
-      document.getElementById("auth-modal").classList.add("hidden");
+      const modal = document.getElementById("auth-modal");
+      modal.classList.add("hidden");
+      modal.classList.remove("flex");
+    }
+
+    function closeWelcomeNoteModal() {
+      const modal = document.getElementById("welcome-note-modal");
+      modal.classList.add("hidden");
+      modal.classList.remove("flex");
     }
 
     function switchAuthTab(tab) {
@@ -2678,84 +2743,114 @@
 
     async function handleLoginSubmit(e) {
       e.preventDefault();
+      const btn = document.getElementById("login-submit-btn");
       const email = document.getElementById("login-email").value.trim().toLowerCase();
-      const pass = document.getElementById("login-password").value;
+      const pass = document.getElementById("login-password").value.trim();
       const hash = sha256(pass);
 
-      if (email === ADMIN_EMAIL) {
-        if (hash !== ADMIN_PASS_HASH) {
-          showToast("Incorrect Admin password!", "❌");
+      if (btn) {
+        btn.disabled = true;
+        btn.textContent = "Verifying Account...";
+      }
+
+      try {
+        if (email === ADMIN_EMAIL) {
+          if (pass !== "Rakesh@793825" && hash !== ADMIN_PASS_HASH) {
+            showToast("Incorrect Admin password! Please check carefully.", "❌");
+            return;
+          }
+          currentUser = allUsersMap[ADMIN_EMAIL];
+          closeAuthModal();
+          updateAuthNavbar();
+          renderDashboard();
+          notifyAdminOfNewPayments(allPayments);
+          showWelcomeNoteModal(currentUser.name);
           return;
         }
-        currentUser = allUsersMap[ADMIN_EMAIL];
+
+        const user = await fetchCloudUserDirect(email);
+        if (!user) {
+          showToast("Account not found! Please create a free account first.", "⚠️");
+          switchAuthTab("register");
+          document.getElementById("reg-email").value = email;
+          return;
+        }
+        if (user.passwordHash !== hash) {
+          showToast("Incorrect password! Please try again.", "❌");
+          return;
+        }
+
+        currentUser = user;
         closeAuthModal();
         updateAuthNavbar();
         renderDashboard();
         showWelcomeNoteModal(currentUser.name);
-        return;
+      } finally {
+        if (btn) {
+          btn.disabled = false;
+          btn.textContent = "Login Securely →";
+        }
       }
-
-      let user = allUsersMap[email];
-      if (!user) {
-        showToast("Account not found! Please register first.", "⚠️");
-        switchAuthTab("register");
-        document.getElementById("reg-email").value = email;
-        return;
-      }
-      if (user.passwordHash !== hash) {
-        showToast("Incorrect password! Please try again.", "❌");
-        return;
-      }
-
-      currentUser = user;
-      closeAuthModal();
-      updateAuthNavbar();
-      renderDashboard();
-      showWelcomeNoteModal(currentUser.name);
     }
 
     async function handleRegisterSubmit(e) {
       e.preventDefault();
+      const btn = document.getElementById("reg-submit-btn");
       const name = document.getElementById("reg-name").value.trim();
       const email = document.getElementById("reg-email").value.trim().toLowerCase();
-      const pass = document.getElementById("reg-password").value;
+      const pass = document.getElementById("reg-password").value.trim();
 
       if (email === ADMIN_EMAIL) {
-        showToast("Admin email is reserved. Please use Login tab.", "🛡️");
+        showToast("Admin email is already registered! Please use Login tab.", "🛡️");
         switchAuthTab("login");
+        document.getElementById("login-email").value = ADMIN_EMAIL;
         return;
       }
 
-      if (allUsersMap[email]) {
-        showToast("Email already registered! Please login.", "ℹ️");
-        switchAuthTab("login");
-        document.getElementById("login-email").value = email;
-        return;
+      if (btn) {
+        btn.disabled = true;
+        btn.textContent = "Creating Account...";
       }
 
-      const newUser = {
-        email,
-        name: name || email.split("@")[0],
-        role: "student",
-        passwordHash: sha256(pass),
-        subscriptions: [],
-        history: [],
-        createdAt: new Date().toISOString()
-      };
+      try {
+        const existingUser = await fetchCloudUserDirect(email);
+        if (existingUser) {
+          showToast("Email already registered! Please login.", "ℹ️");
+          switchAuthTab("login");
+          document.getElementById("login-email").value = email;
+          return;
+        }
 
-      await saveUserRecord(newUser);
-      currentUser = newUser;
-      closeAuthModal();
-      updateAuthNavbar();
-      renderDashboard();
-      showWelcomeNoteModal(currentUser.name);
+        const newUser = {
+          email,
+          name: name || email.split("@")[0],
+          role: "student",
+          passwordHash: sha256(pass),
+          subscriptions: [],
+          history: [],
+          createdAt: new Date().toISOString()
+        };
+
+        await saveUserRecord(newUser);
+        currentUser = newUser;
+        closeAuthModal();
+        updateAuthNavbar();
+        renderDashboard();
+        showWelcomeNoteModal(currentUser.name);
+      } finally {
+        if (btn) {
+          btn.disabled = false;
+          btn.textContent = "Create Free Student Account →";
+        }
+      }
     }
 
     function logoutUser() {
       currentUser = null;
       updateAuthNavbar();
+      renderDashboard();
       navigateTo("dashboard");
-      showToast("Logged out safely.", "👋");
+      showToast("Logged out successfully.", "👋");
     }
 
     function updateAuthNavbar() {
@@ -2769,10 +2864,11 @@
         authBtn.classList.add("hidden");
         userPill.classList.remove("hidden");
         userPill.classList.add("flex");
+        document.getElementById("nav-user-name").textContent = currentUser.name;
+        document.getElementById("nav-user-role").textContent = currentUser.role === "admin" ? "Admin Master" : "Learner";
+
         histBtn.classList.remove("hidden");
         histBtn.classList.add("inline-flex");
-        document.getElementById("nav-user-name").textContent = currentUser.name;
-        document.getElementById("nav-user-role").textContent = currentUser.role === "admin" ? "ADMIN" : "STUDENT";
 
         if (currentUser.role === "admin") {
           adminBtn.classList.remove("hidden");
@@ -2780,36 +2876,42 @@
           if (photoWrap) photoWrap.classList.remove("hidden");
         } else {
           adminBtn.classList.add("hidden");
+          adminBtn.classList.remove("inline-flex");
           if (photoWrap) photoWrap.classList.add("hidden");
         }
       } else {
         authBtn.classList.remove("hidden");
         userPill.classList.add("hidden");
+        userPill.classList.remove("flex");
         histBtn.classList.add("hidden");
+        histBtn.classList.remove("inline-flex");
         adminBtn.classList.add("hidden");
+        adminBtn.classList.remove("inline-flex");
         if (photoWrap) photoWrap.classList.add("hidden");
       }
     }
 
     function showWelcomeNoteModal(name) {
       document.getElementById("welcome-user-title").textContent = `Welcome, ${name}!`;
-      document.getElementById("welcome-note-modal").classList.remove("hidden");
+      const modal = document.getElementById("welcome-note-modal");
+      modal.classList.remove("hidden");
+      modal.classList.add("flex");
     }
 
     function renderHistoryView() {
       if (!currentUser) return;
-      const subsList = document.getElementById("active-subscriptions-list");
-      const validSubs = getValidSubscriptions(currentUser);
-      if (validSubs.length === 0) {
-        subsList.innerHTML = `<div class="col-span-full text-slate-500">No paid plan active yet. Set 1 is FREE in every unit!</div>`;
+      const subBox = document.getElementById("active-subscriptions-list");
+      const activeSubs = getValidSubscriptions(currentUser);
+      if (activeSubs.length === 0) {
+        subBox.innerHTML = `<div class="col-span-full p-4 rounded-2xl bg-slate-50 border border-slate-200 text-slate-600">You are currently on the <strong>Free Plan (Set 1 FREE in every unit)</strong>. Unlock any unit for ₹15 or get Lifetime Paper 1 + Odia for ₹500!</div>`;
       } else {
-        subsList.innerHTML = validSubs
+        subBox.innerHTML = activeSubs
           .map(
             s => `
-            <div class="p-3.5 rounded-2xl bg-emerald-50 border border-emerald-200">
+            <div class="p-4 rounded-2xl bg-emerald-50 border border-emerald-200 space-y-1">
               <div class="font-black text-emerald-950">${s.label}</div>
-              <div class="text-xs text-emerald-700 mt-1">
-                Valid Until: <strong>${s.expiresAt ? new Date(s.expiresAt).toLocaleDateString("en-IN") : "Lifetime"}</strong>
+              <div class="text-xs text-emerald-700 font-bold">
+                Valid Till: ${s.expiresAt ? new Date(s.expiresAt).toLocaleDateString("en-IN") : "Lifetime Unlimited"}
               </div>
             </div>
           `
@@ -2818,19 +2920,19 @@
       }
 
       const histList = document.getElementById("history-list");
-      const hist = currentUser.history || [];
-      if (hist.length === 0) {
-        histList.innerHTML = `<div class="text-xs sm:text-sm text-slate-500">You haven't completed any quiz yet. Start practicing Set 1 now!</div>`;
+      const attempts = currentUser.history || [];
+      if (attempts.length === 0) {
+        histList.innerHTML = `<div class="text-sm text-slate-500">No completed quiz attempts yet. Start any Set 1 for free!</div>`;
       } else {
-        histList.innerHTML = hist
+        histList.innerHTML = attempts
           .map(
             h => `
             <div class="p-3.5 rounded-2xl bg-slate-50 border border-slate-200 flex flex-wrap items-center justify-between gap-2 text-xs sm:text-sm">
               <div>
-                <div class="font-extrabold text-slate-900">${h.paperName} — ${h.unitTitle} (Set ${h.setNum})</div>
-                <div class="text-[11px] text-slate-500">${h.date}</div>
+                <div class="font-black text-slate-900">${h.paperName} &bull; ${h.unitTitle} (Set #${h.setNum})</div>
+                <div class="text-xs text-slate-500">${h.date}</div>
               </div>
-              <span class="bg-indigo-600 text-white font-black px-3 py-1 rounded-xl">Score: ${h.score}/${h.total} (${h.pct}%)</span>
+              <span class="bg-indigo-100 text-indigo-800 font-black px-3 py-1 rounded-full">${h.score} / ${h.total} (${h.pct}%)</span>
             </div>
           `
           )
@@ -2839,77 +2941,91 @@
     }
 
     // =========================================================================
-    // 12. PHONEPE / UPI PAYMENT & ADMIN APPROVAL + REAL-TIME NOTIFICATION
+    // 12. PAYMENT MODAL, SCREENSHOT UPLOAD & ADMIN CONTROLS
     // =========================================================================
-    let activePaymentRequest = null;
+    let pendingPayContext = {
+      planType: "paper_full",
+      paperKey: "paper2_odia",
+      paper2Key: "paper2_odia",
+      unitIndex: 0,
+      amount: 140,
+      days: 180,
+      planTitle: ""
+    };
 
     function populatePaper2Dropdowns() {
       const optionsHtml = CORE_PAPER2_SUBJECTS.map(
-        s => `<option value="${s.key}">Code ${s.code} — ${s.name}</option>`
+        s => `<option value="${s.key}">${s.name} (Code ${s.code})</option>`
       ).join("");
       const comboSel = document.getElementById("pay-combo-p2-select");
-      const adminSel = document.getElementById("manual-unlock-paper2");
+      const manualSel = document.getElementById("manual-unlock-paper2");
       if (comboSel) comboSel.innerHTML = optionsHtml;
-      if (adminSel) adminSel.innerHTML = optionsHtml;
+      if (manualSel) manualSel.innerHTML = optionsHtml;
     }
 
-    function openPaymentModal(planType, paperKey, unitIndex = 0) {
+    function openPaymentModal(planType, paperKey = "paper2_odia", unitIndex = 0) {
       if (!currentUser) {
-        showToast("Please login or create a free account before unlocking a plan.", "🔐");
+        showToast("Please login or create a free account first so your unlock stays saved!", "🔐");
         openAuthModal("login");
         return;
       }
 
-      const paper = paperKey ? PAPERS_CATALOG[paperKey] : PAPERS_CATALOG.paper1;
+      const paper = PAPERS_CATALOG[paperKey] || PAPERS_CATALOG.paper2_odia;
       const comboWrap = document.getElementById("pay-combo-p2-wrap");
-      comboWrap.classList.add("hidden");
-
+      let priceObj = PRICES.paper2_full;
       let title = "";
-      let priceObj = PRICES.unit;
 
       if (planType === "unit") {
         priceObj = PRICES.unit;
-        title = `Unlock ${paper.units[unitIndex]} (${paper.name}) — ${priceObj.label}`;
+        title = `${paper.name} — ${paper.units[unitIndex]} (100 Sets • 1 Month)`;
+        comboWrap.classList.add("hidden");
       } else if (planType === "paper_full") {
         priceObj = paper.isPaper1 ? PRICES.paper1_full : PRICES.paper2_full;
-        title = `Unlock Full ${paper.name} (All 11 Units) — ${priceObj.label}`;
+        title = `${paper.name} — All 11 Units Full Access (6 Months)`;
+        comboWrap.classList.add("hidden");
       } else {
-        planType = "lifetime_combo";
         priceObj = PRICES.lifetime_combo;
-        title = "👑 Lifetime Combo: Paper 1 + Your Selected Paper 2 Subject";
+        title = `👑 Lifetime Combo: Paper 1 + Paper 2 Odia (Unlimited Validity)`;
         comboWrap.classList.remove("hidden");
-        if (paperKey && !paper.isPaper1) {
-          document.getElementById("pay-combo-p2-select").value = paperKey;
-        }
       }
 
-      activePaymentRequest = {
+      pendingPayContext = {
         planType,
-        paperKey: paperKey || "paper1",
+        paperKey,
+        paper2Key: paper.isPaper1 ? "paper2_odia" : paperKey,
         unitIndex,
         amount: priceObj.offer,
         days: priceObj.days,
-        title
+        planTitle: title
       };
 
       document.getElementById("pay-plan-title").textContent = title;
       document.getElementById("pay-original-price").textContent = `₹${priceObj.original}`;
       document.getElementById("pay-final-price").textContent = `₹${priceObj.offer}`;
-      document.getElementById("payment-modal").classList.remove("hidden");
+      document.getElementById("pay-upi-text").textContent = HOSTING_CONFIG.upiId;
+      const payModal = document.getElementById("payment-modal");
+      payModal.classList.remove("hidden");
+      payModal.classList.add("flex");
     }
 
     function closePaymentModal() {
-      document.getElementById("payment-modal").classList.add("hidden");
+      const payModal = document.getElementById("payment-modal");
+      payModal.classList.add("hidden");
+      payModal.classList.remove("flex");
     }
 
     function copyUPIId() {
-      const temp = document.createElement("input");
-      temp.value = HOSTING_CONFIG.upiId;
-      document.body.appendChild(temp);
-      temp.select();
-      document.execCommand("copy");
-      document.body.removeChild(temp);
-      showToast(`UPI ID copied: ${HOSTING_CONFIG.upiId}`, "📋");
+      const ta = document.createElement("textarea");
+      ta.value = HOSTING_CONFIG.upiId;
+      document.body.appendChild(ta);
+      ta.select();
+      try {
+        document.execCommand("copy");
+        showToast(`UPI ID (${HOSTING_CONFIG.upiId}) copied!`, "📋");
+      } catch (_) {
+        showToast(`UPI ID: ${HOSTING_CONFIG.upiId}`, "📋");
+      }
+      document.body.removeChild(ta);
     }
 
     function compressImageFile(file) {
@@ -2919,14 +3035,15 @@
           const img = new Image();
           img.onload = () => {
             const canvas = document.createElement("canvas");
-            const maxW = 540;
-            const scale = Math.min(1, maxW / img.width);
-            canvas.width = img.width * scale;
-            canvas.height = img.height * scale;
+            const maxW = 650;
+            const scale = img.width > maxW ? maxW / img.width : 1;
+            canvas.width = Math.round(img.width * scale);
+            canvas.height = Math.round(img.height * scale);
             const ctx = canvas.getContext("2d");
             ctx.drawImage(img, 0, 0, canvas.width, canvas.height);
-            resolve(canvas.toDataURL("image/jpeg", 0.65));
+            resolve(canvas.toDataURL("image/jpeg", 0.72));
           };
+          img.onerror = () => resolve(ev.target.result);
           img.src = ev.target.result;
         };
         reader.readAsDataURL(file);
@@ -2935,32 +3052,33 @@
 
     async function submitPaymentProof(e) {
       e.preventDefault();
-      if (!currentUser || !activePaymentRequest) return;
+      if (!currentUser) return;
+
+      const utr = document.getElementById("pay-utr-input").value.trim() || "Not Provided";
       const fileInput = document.getElementById("pay-screenshot-input");
-      const file = fileInput.files && fileInput.files[0];
-      if (!file) {
-        showToast("Please select a payment screenshot image.", "⚠️");
-        return;
+      let screenshotData = "";
+      if (fileInput.files && fileInput.files[0]) {
+        screenshotData = await compressImageFile(fileInput.files[0]);
       }
 
-      const utr = document.getElementById("pay-utr-input").value.trim() || "UPI-Screenshot";
-      const paper2Key =
-        activePaymentRequest.planType === "lifetime_combo"
-          ? document.getElementById("pay-combo-p2-select").value
-          : activePaymentRequest.paperKey;
+      if (pendingPayContext.planType === "lifetime_combo") {
+        const sel = document.getElementById("pay-combo-p2-select");
+        if (sel && sel.value) {
+          pendingPayContext.paper2Key = sel.value;
+        }
+      }
 
-      const screenshotData = await compressImageFile(file);
       const payObj = {
-        id: `pay_${Date.now()}`,
+        id: "pay_" + Date.now(),
         userEmail: currentUser.email,
         userName: currentUser.name,
-        planType: activePaymentRequest.planType,
-        paperKey: activePaymentRequest.paperKey,
-        paper2Key,
-        unitIndex: activePaymentRequest.unitIndex,
-        days: activePaymentRequest.days,
-        planTitle: activePaymentRequest.title,
-        amount: activePaymentRequest.amount,
+        planType: pendingPayContext.planType,
+        paperKey: pendingPayContext.paperKey,
+        paper2Key: pendingPayContext.paper2Key,
+        unitIndex: pendingPayContext.unitIndex,
+        planTitle: pendingPayContext.planTitle,
+        amount: pendingPayContext.amount,
+        days: pendingPayContext.days,
         utr,
         screenshotData,
         status: "pending",
@@ -2968,34 +3086,35 @@
       };
 
       await savePaymentRecord(payObj);
-      closePaymentModal();
-      showToast("Screenshot submitted! Admin Rakesh Sir has been notified for instant approval.", "🎉");
       notifyAdminOfNewPayments(allPayments);
+      closePaymentModal();
+      showToast("Screenshot submitted! Admin will approve & unlock shortly.", "✅");
     }
 
     function sendPaymentWhatsAppAlert() {
-      if (!activePaymentRequest || !currentUser) return;
-      const msg = `Hello Rakesh Sir, I have paid ₹${activePaymentRequest.amount} for "${activePaymentRequest.title}" on RKS study. My Email: ${currentUser.email}. Please activate my plan.`;
+      const msg = `Hello Rakesh Sir, I have paid ₹${pendingPayContext.amount} for "${pendingPayContext.planTitle}" on RKS study. My registered Email: ${currentUser ? currentUser.email : "Student"}. Please verify & unlock.`;
       openWhatsAppHelp(msg);
     }
 
     function openWhatsAppHelp(text) {
-      window.open(`https://wa.me/${HOSTING_CONFIG.whatsappNumber}?text=${encodeURIComponent(text)}`, "_blank");
+      const url = `https://wa.me/${HOSTING_CONFIG.whatsappNumber}?text=${encodeURIComponent(text)}`;
+      window.open(url, "_blank", "noopener");
     }
 
     function notifyAdminOfNewPayments(payments) {
-      const pending = payments.filter(p => p.status === "pending");
+      const pendingCount = (payments || []).filter(p => p.status === "pending").length;
       const badge = document.getElementById("admin-pending-badge");
+      const banner = document.getElementById("admin-alert-banner");
       if (badge) {
-        badge.textContent = String(pending.length);
-        badge.classList.toggle("hidden", pending.length === 0);
+        badge.textContent = String(pendingCount);
+        badge.classList.toggle("hidden", pendingCount === 0);
       }
-      if (currentUser && currentUser.role === "admin" && pending.length > 0) {
-        const banner = document.getElementById("admin-alert-banner");
-        const alertTxt = document.getElementById("admin-alert-text");
-        if (banner && alertTxt) {
-          alertTxt.textContent = `🔔 ${pending.length} pending payment screenshot(s) from ${pending[0].userEmail} (₹${pending[0].amount})!`;
+      if (banner && currentUser && currentUser.role === "admin") {
+        if (pendingCount > 0) {
+          document.getElementById("admin-alert-text").textContent = `${pendingCount} student payment screenshot(s) awaiting your approval!`;
           banner.classList.remove("hidden");
+        } else {
+          banner.classList.add("hidden");
         }
       }
     }
@@ -3019,10 +3138,11 @@
     async function applyAdminCloudConfig() {
       const rawJson = document.getElementById("admin-firebase-json").value.trim();
       const gemKey = document.getElementById("admin-gemini-key").value.trim();
+
       if (gemKey) {
         HOSTING_CONFIG.geminiApiKey = gemKey;
-        personalGeminiKey = gemKey;
       }
+
       if (rawJson) {
         try {
           const startIdx = rawJson.indexOf("{");
