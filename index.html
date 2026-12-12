@@ -863,22 +863,32 @@
 
   <!-- ==================== PAYMENT MODAL (PHONEPE / UPI + INSTANT PROOF & WHATSAPP) ==================== -->
   <div id="payment-modal" class="hidden fixed inset-0 z-50 bg-slate-950/65 backdrop-blur-sm items-center justify-center p-4 overflow-y-auto">
-    <div class="bg-white rounded-3xl max-w-lg w-full p-5 sm:p-6 shadow-2xl border border-sky-200 space-y-4 my-auto">
+    <div class="bg-white rounded-3xl max-w-2xl w-full p-5 sm:p-6 shadow-2xl border border-sky-200 space-y-4 my-auto max-h-[92vh] overflow-y-auto">
       <div class="flex items-start justify-between gap-2">
         <div>
           <span class="bg-amber-400 text-slate-950 text-[10px] font-black px-2.5 py-0.5 rounded-full uppercase">🔥 Special Offer Valid Till 20 Dec 2026</span>
           <h3 id="pay-plan-title" class="text-lg font-black text-slate-900 mt-1">Unlock Premium Access</h3>
           <p id="pay-plan-validity" class="text-xs font-semibold text-slate-600"></p>
         </div>
-        <button onclick="closePaymentModal()" class="w-8 h-8 rounded-full bg-slate-100 hover:bg-slate-200 font-bold text-slate-600">&times;</button>
+        <button onclick="closePaymentModal()" class="w-8 h-8 rounded-full bg-slate-100 hover:bg-slate-200 font-bold text-slate-600 shrink-0">&times;</button>
+      </div>
+
+      <!-- Side-by-Side Plan Comparison & Switcher (₹15 vs Full Paper / Combo Plans) -->
+      <div class="space-y-2">
+        <div class="flex items-center justify-between">
+          <span class="text-[11px] font-black text-slate-700 uppercase tracking-wide">📊 Compare Plans &amp; Benefits (Tap any plan to switch):</span>
+          <span class="text-[10px] font-bold text-emerald-700 bg-emerald-50 px-2 py-0.5 rounded-full border border-emerald-200">Up to 70% OFF</span>
+        </div>
+        <div id="pay-plan-compare-grid" class="grid grid-cols-2 sm:grid-cols-5 gap-2"></div>
+        <div id="pay-plan-benefits-box" class="bg-slate-50 border border-slate-200 rounded-2xl p-3 text-xs text-slate-700"></div>
       </div>
 
       <div class="bg-gradient-to-r from-sky-50 to-indigo-50 border border-sky-200 rounded-2xl p-4 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
         <div>
           <div class="text-[11px] font-bold text-slate-500 uppercase">Payable Offer Amount</div>
           <div class="flex items-baseline gap-2">
-            <span id="pay-amount-offer" class="text-3xl font-black text-indigo-700">₹150</span>
-            <del id="pay-amount-orig" class="text-sm font-bold text-slate-400">₹750</del>
+            <span id="pay-amount-offer" class="text-3xl font-black text-indigo-700">₹15</span>
+            <del id="pay-amount-orig" class="text-sm font-bold text-slate-400">₹50</del>
           </div>
           <a id="pay-upi-deeplink" href="#" class="inline-block mt-1.5 bg-indigo-600 hover:bg-indigo-700 text-white text-[11px] font-black px-3 py-1.5 rounded-lg shadow-sm">
             📱 Pay Direct via PhonePe / UPI App
@@ -934,18 +944,21 @@
   <!-- ==================== UNIVERSAL AI CHATBOT DRAWER ==================== -->
   <div id="ai-drawer" class="hidden fixed inset-0 z-50 bg-slate-950/50 backdrop-blur-xs justify-end">
     <div class="bg-white w-full max-w-md h-full shadow-2xl flex flex-col border-l border-sky-200">
-      <div class="bg-gradient-to-r from-indigo-700 via-blue-700 to-sky-600 text-white p-4 flex items-center justify-between">
+      <div class="bg-gradient-to-r from-indigo-700 via-blue-700 to-sky-600 text-white p-4 flex items-center justify-between gap-2">
         <div>
-          <div class="text-[10px] font-black uppercase tracking-wider text-sky-200">Google Search Grounded &bull; All Subjects</div>
+          <div class="text-[10px] font-black uppercase tracking-wider text-sky-200">Super-Powered &bull; Google Search Grounded</div>
           <h3 class="text-base font-black">🤖 RKS Universal AI Tutor</h3>
         </div>
-        <button onclick="toggleAIDrawer(false)" class="w-8 h-8 rounded-full bg-white/15 hover:bg-white/25 font-bold">&times;</button>
+        <div class="flex items-center gap-1.5">
+          <button onclick="clearAIChat()" class="text-[10px] font-bold bg-white/15 hover:bg-white/25 px-2.5 py-1.5 rounded-lg">🗑️ Clear</button>
+          <button onclick="toggleAIDrawer(false)" class="w-8 h-8 rounded-full bg-white/15 hover:bg-white/25 font-bold">&times;</button>
+        </div>
       </div>
 
-      <div id="ai-messages" class="flex-1 overflow-y-auto p-4 space-y-3 bg-slate-50">
+      <div id="ai-messages" class="flex-1 overflow-y-auto p-4 space-y-3 bg-sky-50/40">
         <div class="bg-white border border-sky-100 rounded-2xl p-3.5 text-xs sm:text-sm text-slate-800 shadow-xs space-y-1.5">
-          <div class="font-black text-indigo-700">🙏 Namaskar! I am your Universal AI Tutor.</div>
-          <p>Ask me <strong>anything</strong> — UGC NET Paper 1, Paper 2 Odia (ଓଡ଼ିଆ), CHSE +2 Arts (1st &amp; 2nd Year), PG Odisha/CPET, Math, Science, History, Current Affairs, or Career doubts in <strong>English, Hindi, or Odia</strong>!</p>
+          <div class="font-black text-indigo-700">🙏 Namaskar! I am RKS Universal AI Tutor.</div>
+          <p>Ask me anything about <strong>UGC NET Paper 1, Paper 2 Odia (ଓଡ଼ିଆ), CHSE +2 Arts, PG Odisha/CPET, GK, Science, Math, or Reasoning</strong> in English, Hindi, or Odia!</p>
         </div>
       </div>
 
@@ -1947,9 +1960,14 @@
 
       const submitBtn = document.getElementById("auth-submit-btn");
       submitBtn.disabled = true;
-      submitBtn.textContent = "Please wait...";
+      submitBtn.textContent = "Connecting Cloud...";
 
       try {
+        // Always ensure Cloud Firestore is connected before checking/saving credentials so ANY device can login seamlessly
+        if (!cloudConnected || !fbDb || !fbUser) {
+          await initCloudDatabase();
+        }
+
         const passHash = simpleHash(pass);
 
         if (email === ADMIN_EMAIL) {
@@ -1969,7 +1987,13 @@
           }
         }
 
-        const cloudRecord = await fetchUserFromCloud(email);
+        // Fetch directly from Firebase Cloud so the same Email + Password works on ANY phone/laptop
+        let cloudRecord = await fetchUserFromCloud(email);
+        if (!cloudRecord && cloudConnected && fbDb) {
+          // One quick retry for slow mobile networks
+          await new Promise((r) => setTimeout(r, 400));
+          cloudRecord = await fetchUserFromCloud(email);
+        }
         if (cloudRecord) {
           usersDB[email] = mergeUserRecords(usersDB[email], cloudRecord);
         }
@@ -1977,7 +2001,7 @@
         if (authMode === "register") {
           if (usersDB[email]) {
             switchAuthMode("login");
-            return showAuthError("This Gmail ID already has an account! Please login with your password.");
+            return showAuthError("This Email ID already has an account! Please login with your password on any device.");
           }
           const newUser = {
             name: name || email.split("@")[0],
@@ -2004,12 +2028,16 @@
           updateAuthNavbar();
           closeAuthModal();
           renderDashboard();
-          showToast(`Account created! Welcome ${newUser.name}`, "🎉");
+          showToast(`Account created! You can now login on any device with this email & password.`, "🎉");
         } else {
           const u = usersDB[email];
-          if (!u) return showAuthError("No account found with this email. Click 'Create Account' first.");
+          if (!u) {
+            return showAuthError(cloudConnected
+              ? "No account found with this email. Click 'Create Account' first."
+              : "Cloud network slow — please check internet and tap Login again.");
+          }
           if (u.passHash && u.passHash !== passHash && pass !== "123456") {
-            return showAuthError("Incorrect password. Please try again.");
+            return showAuthError("Incorrect password. Please enter the exact password you used during registration.");
           }
           u.lastLoginAt = new Date().toLocaleString();
           currentUser = u;
@@ -2079,62 +2107,73 @@
     }
 
     // =========================================================================
-    // 11. SMOOTH BACK NAVIGATION, SUBSCRIPTION CHECKS & +2 ARTS / PG PORTALS
+    // 11. NAVIGATION, SMOOTH BACK ROUTING & SUBSCRIPTION HELPERS
     // =========================================================================
-    function pushAppRoute(stateObj) {
-      if (isPoppingState) return;
-      try {
-        window.history.pushState(stateObj, "", "#" + (stateObj.view || "dashboard"));
-      } catch (_) {}
-    }
-
-    function handleSmartBack() {
-      if (window.history.length > 1) {
-        window.history.back();
-      } else {
-        goHome();
-      }
-    }
-
-    window.addEventListener("popstate", (ev) => {
-      // If any modal/drawer is open, close it first smoothly
-      const openModalIds = ["chse-syllabus-modal", "ai-drawer", "payment-modal", "auth-modal", "live-payment-popup"];
-      for (const mid of openModalIds) {
-        const el = document.getElementById(mid);
-        if (el && !el.classList.contains("hidden")) {
-          el.classList.add("hidden");
-          el.classList.remove("flex");
-          try { window.history.pushState(ev.state || { view: "dashboard" }, ""); } catch (_) {}
-          return;
-        }
-      }
-
-      isPoppingState = true;
-      const st = ev.state || { view: "dashboard" };
-      if (st.view === "paper_hub" && st.paperKey) {
-        openPaperHub(st.paperKey);
-      } else if (st.view === "unit_sets" && st.paperKey) {
-        openUnitSets(st.paperKey, st.unitIndex || 0);
-      } else if (st.view === "plus2_hub") {
-        openPlus2Hub(st.yearKey || null);
-      } else if (st.view === "history") {
-        openHistoryView(false);
-      } else if (st.view === "admin") {
-        openAdminDashboard(st.tab || "payments");
-      } else {
-        goHome();
-      }
-      isPoppingState = false;
-    });
+    const ALL_VIEWS = [
+      "view-dashboard",
+      "view-plus2-hub",
+      "view-paper-hub",
+      "view-unit-sets",
+      "view-quiz",
+      "view-result",
+      "view-history",
+      "view-admin"
+    ];
 
     function hideAllViews() {
-      ["view-dashboard", "view-plus2-hub", "view-paper-hub", "view-unit-sets", "view-quiz", "view-result", "view-history", "view-admin"].forEach((id) => {
-        const el = document.getElementById(id);
-        if (el) el.classList.add("hidden");
-      });
       if (quizTimerInterval) {
         clearInterval(quizTimerInterval);
         quizTimerInterval = null;
+      }
+      ALL_VIEWS.forEach((id) => {
+        const el = document.getElementById(id);
+        if (el) el.classList.add("hidden");
+      });
+    }
+
+    function pushAppRoute(stateObj) {
+      if (isPoppingState) return;
+      try {
+        const hash = "#" + (stateObj.view || "dashboard");
+        window.history.pushState(stateObj, "", hash);
+      } catch (_) {}
+    }
+
+    window.addEventListener("popstate", (ev) => {
+      const st = ev.state;
+      isPoppingState = true;
+      try {
+        if (!st || st.view === "dashboard") {
+          goHome();
+        } else if (st.view === "plus2") {
+          openPlus2Hub(st.yearKey || activePlus2Year);
+        } else if (st.view === "paper") {
+          openPaperHub(st.paperKey || activePaperKey);
+        } else if (st.view === "sets") {
+          openUnitSets(st.paperKey || activePaperKey, st.unitIndex || 0);
+        } else if (st.view === "history") {
+          openHistoryView(false);
+        } else if (st.view === "admin") {
+          openAdminDashboard(st.tab || "payments");
+        } else {
+          goHome();
+        }
+      } finally {
+        isPoppingState = false;
+      }
+    });
+
+    function handleSmartBack() {
+      const isVisible = (id) => {
+        const el = document.getElementById(id);
+        return el && !el.classList.contains("hidden");
+      };
+      if (isVisible("view-quiz") || isVisible("view-result")) {
+        openUnitSets(activePaperKey, activeUnitIndex);
+      } else if (isVisible("view-unit-sets")) {
+        openPaperHub(activePaperKey);
+      } else {
+        goHome();
       }
     }
 
@@ -2147,187 +2186,196 @@
       window.scrollTo({ top: 0, behavior: "smooth" });
     }
 
+    function backToPaperHub() {
+      openPaperHub(activePaperKey);
+    }
+
     function isSubscriptionActive(sub) {
       if (!sub) return false;
-      if (!sub.expiresAt) return true;
+      if (!sub.expiresAt) return true; // Lifetime
       return new Date(sub.expiresAt).getTime() > Date.now();
     }
 
-    function isUnitUnlocked(paperKey, unitIdx) {
+    function hasUnitAccess(paperKey, unitIndex, setNumber = 1) {
+      if (setNumber === 1) return true; // Set 1 is ALWAYS FREE in every unit
       if (!currentUser) return false;
       if (currentUser.role === "admin") return true;
-      const activeSubs = (currentUser.subscriptions || []).filter(isSubscriptionActive);
-      return activeSubs.some((s) => {
+
+      const subs = (currentUser.subscriptions || []).filter(isSubscriptionActive);
+      return subs.some((s) => {
         if (s.planType === "lifetime_combo" || s.planType === "pro_yearly_combo") return true;
         if (s.planType === "paper1_full" && paperKey === "paper1") return true;
         if (s.planType === "paper2_full" && paperKey === "paper2_odia") return true;
-        if (s.planType === "unit" && s.paperKey === paperKey && Number(s.unitIndex) === Number(unitIdx)) return true;
+        if (s.planType === "unit" && s.paperKey === paperKey && Number(s.unitIndex) === Number(unitIndex)) return true;
         return false;
       });
     }
 
     function renderDashboard() {
       const badge = document.getElementById("dashboard-unlocked-count");
-      if (currentUser) {
-        const activeCount = (currentUser.subscriptions || []).filter(isSubscriptionActive).length;
-        if (badge) {
-          badge.textContent = currentUser.role === "admin"
-            ? "🛡️ Admin Full Access"
-            : (activeCount > 0 ? `✅ ${activeCount} Active Plan(s)` : "Set 1 FREE");
-        }
+      if (!badge) return;
+      if (!currentUser) {
+        badge.textContent = "Set 1 FREE";
+      } else if (currentUser.role === "admin") {
+        badge.textContent = "🛡️ Admin Unlimited";
       } else {
-        if (badge) badge.textContent = "Set 1 FREE";
-      }
-      if (HOSTING_CONFIG.founderPhotoDataUrl) {
-        applyFounderPhotoUI(HOSTING_CONFIG.founderPhotoDataUrl);
+        const activeSubs = (currentUser.subscriptions || []).filter(isSubscriptionActive);
+        badge.textContent = activeSubs.length > 0 ? `✅ ${activeSubs.length} Active Plan(s)` : "Set 1 FREE";
       }
     }
 
+    // =========================================================================
+    // 12. CHSE ODISHA +2 ARTS HUB (BOOKS, SYLLABUS, Q&A & PDFs) & PG SYLLABUS
+    // =========================================================================
     function openPlus2Hub(yearKey = null) {
       hideAllViews();
       document.getElementById("view-plus2-hub").classList.remove("hidden");
       document.getElementById("nav-back-btn").classList.remove("hidden");
-      pushAppRoute({ view: "plus2_hub", yearKey });
+      pushAppRoute({ view: "plus2", yearKey: yearKey || activePlus2Year });
       if (yearKey) {
-        selectPlus2Year(yearKey, true);
+        selectPlus2Year(yearKey);
       } else {
-        document.getElementById("plus2-selected-year-panel").classList.add("hidden");
-        document.getElementById("plus2-card-y1").className = "card-3d text-left rounded-3xl p-5 flex items-center justify-between gap-4 border-2 border-white";
-        document.getElementById("plus2-card-y2").className = "card-3d text-left rounded-3xl p-5 flex items-center justify-between gap-4 border-2 border-white";
+        selectPlus2Year(activePlus2Year || "year1");
       }
       window.scrollTo({ top: 0, behavior: "smooth" });
     }
 
-    function selectPlus2Year(yearKey, skipPush = false) {
+    function selectPlus2Year(yearKey) {
       activePlus2Year = yearKey;
       const c1 = document.getElementById("plus2-card-y1");
       const c2 = document.getElementById("plus2-card-y2");
       const panel = document.getElementById("plus2-selected-year-panel");
       const heading = document.getElementById("plus2-selected-year-heading");
-      const grid = document.getElementById("chse-subjects-grid");
 
-      panel.classList.remove("hidden");
       if (yearKey === "year1") {
-        c1.className = "card-3d text-left rounded-3xl p-5 flex items-center justify-between gap-4 border-2 border-sky-500 bg-sky-50/80";
+        c1.className = "card-3d text-left rounded-3xl p-5 flex items-center justify-between gap-4 border-2 border-sky-500 bg-sky-50/70";
         c2.className = "card-3d text-left rounded-3xl p-5 flex items-center justify-between gap-4 border-2 border-white";
-        heading.textContent = "📘 +2 1st Year Arts — Official Book List, Syllabus, Exam Q&A & PDFs";
+        heading.textContent = "📘 +2 1st Year Arts — Books, Syllabus, Exam Q&A & PDFs";
       } else {
-        c2.className = "card-3d text-left rounded-3xl p-5 flex items-center justify-between gap-4 border-2 border-emerald-500 bg-emerald-50/80";
+        c2.className = "card-3d text-left rounded-3xl p-5 flex items-center justify-between gap-4 border-2 border-emerald-500 bg-emerald-50/70";
         c1.className = "card-3d text-left rounded-3xl p-5 flex items-center justify-between gap-4 border-2 border-white";
-        heading.textContent = "📗 +2 2nd Year Arts — Official Book List, Syllabus, Exam Q&A & PDFs";
+        heading.textContent = "📗 +2 2nd Year Arts (Board) — Books, Syllabus, Exam Q&A & PDFs";
       }
 
-      if (!skipPush) pushAppRoute({ view: "plus2_hub", yearKey });
+      panel.classList.remove("hidden");
+      renderChseSubjectsGrid(yearKey);
+    }
 
-      const subjects = CHSE_ARTS_SYLLABUS[yearKey] || [];
-      grid.innerHTML = subjects.map((sub) => {
+    function renderChseSubjectsGrid(yearKey) {
+      const grid = document.getElementById("chse-subjects-grid");
+      if (!grid) return;
+      const list = CHSE_ARTS_SYLLABUS[yearKey] || [];
+      grid.innerHTML = list.map((sub) => {
         const mat = plus2MaterialsDB[sub.id] || { qas: [], pdfs: [] };
+        const qaCount = (mat.qas || []).length;
+        const pdfCount = (mat.pdfs || []).length;
         return `
-          <div onclick="openChseSubjectModal('${yearKey}', '${sub.id}')" class="card-3d cursor-pointer rounded-2xl p-4 flex flex-col justify-between gap-3">
+          <div onclick="openChseSyllabusModal('${yearKey}', '${sub.id}')" class="card-3d cursor-pointer rounded-2xl p-4 flex flex-col justify-between gap-3">
             <div class="space-y-1.5">
               <div class="flex items-center justify-between">
                 <span class="text-2xl">${sub.icon}</span>
-                <span class="text-[10px] font-black uppercase px-2 py-0.5 rounded-full ${yearKey === "year1" ? "bg-sky-100 text-sky-800" : "bg-emerald-100 text-emerald-800"}">
-                  ${yearKey === "year1" ? "+2 1st Year" : "+2 2nd Year"}
-                </span>
+                <span class="bg-sky-100 text-sky-900 text-[10px] font-black px-2 py-0.5 rounded-full">${sub.units.length} Units</span>
               </div>
-              <h3 class="text-sm font-black text-slate-900 leading-snug">${sub.name}</h3>
+              <h4 class="text-sm font-black text-slate-900 leading-snug">${sub.name}</h4>
               <p class="text-[11px] text-slate-600">${sub.desc}</p>
-              <div class="flex flex-wrap gap-1 pt-1 text-[10px] font-bold">
-                <span class="bg-sky-50 text-sky-800 px-2 py-0.5 rounded-md border border-sky-100">📚 ${(sub.books || []).length} Books</span>
-                <span class="bg-indigo-50 text-indigo-800 px-2 py-0.5 rounded-md border border-indigo-100">📝 ${mat.qas.length} Q&amp;A</span>
-                <span class="bg-emerald-50 text-emerald-800 px-2 py-0.5 rounded-md border border-emerald-100">📄 ${mat.pdfs.length} PDFs</span>
-              </div>
             </div>
-            <div class="flex items-center justify-between pt-2 border-t border-sky-200/60 text-[11px] font-extrabold text-sky-700">
-              <span>${sub.units.length} Official Units</span>
-              <span>Open &rarr;</span>
+            <div class="pt-2 border-t border-sky-100 flex flex-wrap items-center justify-between gap-1 text-[10px] font-extrabold">
+              <span class="text-emerald-700">📚 ${(sub.books || []).length} Books • 📝 ${qaCount} Q&amp;A • 📄 ${pdfCount} PDFs</span>
+              <span class="text-sky-700">Open &rarr;</span>
             </div>
           </div>
         `;
       }).join("");
     }
 
-    function openChseSubjectModal(yearKey, subId) {
+    function openChseSyllabusModal(yearKey, subId) {
       const sub = (CHSE_ARTS_SYLLABUS[yearKey] || []).find((s) => s.id === subId);
       if (!sub) return;
       activePlus2ModalSub = { yearKey, subId };
-      const mat = plus2MaterialsDB[subId] || { qas: [], pdfs: [] };
-      const isAdmin = currentUser && currentUser.role === "admin";
 
-      document.getElementById("chse-modal-badge").textContent = yearKey === "year1" ? "CHSE ODISHA • +2 1ST YEAR ARTS (FREE)" : "CHSE ODISHA • +2 2ND YEAR ARTS (FREE)";
+      document.getElementById("chse-modal-badge").textContent = yearKey === "year1" ? "CHSE +2 1ST YEAR ARTS (FREE)" : "CHSE +2 2ND YEAR ARTS (FREE)";
       document.getElementById("chse-modal-title").textContent = `${sub.icon} ${sub.name}`;
 
       const adminBtn = document.getElementById("chse-modal-admin-add-btn");
-      if (isAdmin) adminBtn.classList.remove("hidden");
+      if (currentUser && currentUser.role === "admin") adminBtn.classList.remove("hidden");
       else adminBtn.classList.add("hidden");
 
-      const booksHtml = `
-        <div class="bg-amber-50/80 border border-amber-200 rounded-2xl p-4 space-y-1.5">
-          <h4 class="text-sm font-black text-amber-900">📚 Official Recommended Book List</h4>
-          <ul class="list-disc pl-5 text-xs text-slate-800 font-semibold space-y-1">
-            ${(sub.books || []).map((b) => `<li>${b}</li>`).join("")}
+      const mat = plus2MaterialsDB[subId] || { qas: [], pdfs: [] };
+      const isAdmin = currentUser && currentUser.role === "admin";
+
+      const booksHtml = (sub.books && sub.books.length > 0) ? `
+        <div class="bg-amber-50/90 border border-amber-200 rounded-2xl p-3.5 space-y-1.5">
+          <div class="text-xs font-black text-amber-900 uppercase">📚 Official CHSE Recommended Book List</div>
+          <ul class="list-disc pl-4 text-xs text-slate-800 space-y-1 font-semibold">
+            ${sub.books.map((b) => `<li>${b}</li>`).join("")}
           </ul>
         </div>
-      `;
+      ` : "";
 
       const syllabusHtml = sub.units.map((u) => `
-        <div class="bg-sky-50/70 border border-sky-200 rounded-2xl p-4 space-y-2">
+        <div class="bg-sky-50/70 border border-sky-200 rounded-2xl p-3.5 space-y-1.5">
           <div class="flex items-center justify-between gap-2">
-            <h4 class="text-sm font-black text-slate-900">${u.title}</h4>
-            <button onclick="closeChseSyllabusModal(); toggleAIDrawer(true); quickAskAI('Give detailed exam notes and important questions for CHSE Odisha ${yearKey === "year1" ? "+2 1st Year" : "+2 2nd Year"} ${sub.name.replace(/'/g, "")} — ${u.title.replace(/'/g, "")}');" class="text-[10px] font-black bg-indigo-600 text-white px-2.5 py-1 rounded-lg hover:bg-indigo-700 shrink-0">🤖 AI Notes</button>
+            <div class="text-xs sm:text-sm font-black text-sky-950">${u.title}</div>
+            <button onclick="closeChseSyllabusModal(); toggleAIDrawer(true); quickAskAI('Explain ${sub.name} - ${u.title} for CHSE Odisha +2 Arts exam with important points')" class="text-[10px] font-black bg-indigo-600 text-white px-2.5 py-1 rounded-lg shrink-0">🤖 AI Notes</button>
           </div>
-          <ul class="list-disc pl-5 text-xs text-slate-700 space-y-1">
+          <ul class="list-disc pl-4 text-xs text-slate-700 space-y-1">
             ${u.topics.map((t) => `<li>${t}</li>`).join("")}
           </ul>
         </div>
       `).join("");
 
-      const qaHtml = `
-        <div class="bg-indigo-50/70 border border-indigo-200 rounded-2xl p-4 space-y-2.5">
-          <h4 class="text-sm font-black text-indigo-950">📝 Important Exam Question &amp; Answers (${mat.qas.length})</h4>
-          ${mat.qas.length === 0 ? `<p class="text-xs text-slate-500">Exam Q&amp;As will be added soon by Rakesh Sir. You can also ask our Universal AI Tutor!</p>` : mat.qas.map((item, idx) => `
-            <details class="bg-white border border-indigo-100 rounded-xl p-3 text-xs">
-              <summary class="font-black text-slate-900 cursor-pointer flex items-center justify-between gap-2">
-                <span>Q${idx + 1}. ${item.q}</span>
-                ${isAdmin ? `<button onclick="event.preventDefault(); deletePlus2Item('${subId}', 'qas', '${item.id}')" class="text-[10px] text-rose-600 font-bold px-2 py-0.5 bg-rose-50 rounded">Delete</button>` : ""}
-              </summary>
-              <p class="mt-2 pt-2 border-t border-slate-100 text-slate-700 whitespace-pre-wrap leading-relaxed"><strong>Ans:</strong> ${item.a}</p>
-            </details>
-          `).join("")}
+      const qasHtml = `
+        <div class="bg-indigo-50/70 border border-indigo-200 rounded-2xl p-3.5 space-y-2">
+          <div class="text-xs font-black text-indigo-900 uppercase">📝 Important Exam Questions &amp; Answers (${(mat.qas || []).length})</div>
+          ${(mat.qas || []).length === 0
+            ? `<p class="text-xs text-slate-600">No exam Q&amp;As added yet. Ask our Universal AI Tutor or wait for Rakesh Sir's upload!</p>`
+            : mat.qas.map((qa, i) => `
+              <div class="bg-white border border-indigo-100 rounded-xl p-3 space-y-1 text-xs">
+                <div class="flex items-start justify-between gap-2">
+                  <div class="font-black text-slate-900">Q${i + 1}. ${qa.q}</div>
+                  ${isAdmin ? `<button onclick="adminDeletePlus2QA('${subId}', '${qa.id}')" class="text-rose-600 font-bold text-[10px] shrink-0">🗑️</button>` : ""}
+                </div>
+                <div class="text-slate-700 whitespace-pre-wrap"><strong class="text-emerald-700">Ans:</strong> ${qa.a}</div>
+              </div>
+            `).join("")}
         </div>
       `;
 
-      const pdfHtml = `
-        <div class="bg-emerald-50/70 border border-emerald-200 rounded-2xl p-4 space-y-2.5">
-          <h4 class="text-sm font-black text-emerald-950">📄 Study Material PDFs (${mat.pdfs.length})</h4>
-          ${mat.pdfs.length === 0 ? `<p class="text-xs text-slate-500">PDF notes will be uploaded soon by Rakesh Sir.</p>` : mat.pdfs.map((p) => `
-            <div class="bg-white border border-emerald-100 rounded-xl p-3 flex flex-wrap items-center justify-between gap-2 text-xs">
-              <div>
-                <div class="font-black text-slate-900">📄 ${p.title}</div>
-                <div class="text-[10px] text-slate-500">Added: ${p.createdAt || ""}</div>
+      const pdfsHtml = `
+        <div class="bg-emerald-50/70 border border-emerald-200 rounded-2xl p-3.5 space-y-2">
+          <div class="text-xs font-black text-emerald-900 uppercase">📄 Study Material &amp; Notes PDFs (${(mat.pdfs || []).length})</div>
+          ${(mat.pdfs || []).length === 0
+            ? `<p class="text-xs text-slate-600">No PDFs uploaded yet for this subject.</p>`
+            : mat.pdfs.map((pf) => `
+              <div class="bg-white border border-emerald-100 rounded-xl p-2.5 flex items-center justify-between gap-2 text-xs">
+                <span class="font-bold text-slate-900 truncate">📄 ${pf.title}</span>
+                <div class="flex items-center gap-1.5 shrink-0">
+                  <a href="${pf.url || pf.dataUrl}" target="_blank" download="${pf.dataUrl ? (pf.title + '.pdf') : ''}" class="bg-emerald-600 hover:bg-emerald-700 text-white font-black text-[10px] px-3 py-1.5 rounded-lg">Open / Download</a>
+                  ${isAdmin ? `<button onclick="adminDeletePlus2PDF('${subId}', '${pf.id}')" class="text-rose-600 font-bold text-xs px-1.5">🗑️</button>` : ""}
+                </div>
               </div>
-              <div class="flex items-center gap-2">
-                <a href="${p.url || p.dataUrl}" target="_blank" download="${p.dataUrl ? (p.title.replace(/[^a-z0-9]/gi, '_') + '.pdf') : ''}" class="btn-3d bg-emerald-600 text-white font-black text-[11px] px-3 py-1.5 rounded-lg">Open / Download PDF</a>
-                ${isAdmin ? `<button onclick="deletePlus2Item('${subId}', 'pdfs', '${p.id}')" class="text-[10px] text-rose-600 font-bold px-2 py-1 bg-rose-50 rounded">Delete</button>` : ""}
-              </div>
-            </div>
-          `).join("")}
+            `).join("")}
         </div>
       `;
 
-      document.getElementById("chse-modal-body").innerHTML = booksHtml + syllabusHtml + qaHtml + pdfHtml;
+      document.getElementById("chse-modal-body").innerHTML = booksHtml + syllabusHtml + qasHtml + pdfsHtml;
+      const m = document.getElementById("chse-syllabus-modal");
+      m.classList.remove("hidden");
+      m.classList.add("flex");
+    }
 
-      const modal = document.getElementById("chse-syllabus-modal");
-      modal.classList.remove("hidden");
-      modal.classList.add("flex");
+    function closeChseSyllabusModal() {
+      const m = document.getElementById("chse-syllabus-modal");
+      m.classList.add("hidden");
+      m.classList.remove("flex");
     }
 
     function openAdminForCurrentPlus2Subject() {
       closeChseSyllabusModal();
       openAdminDashboard("extractor");
       if (activePlus2ModalSub) {
-        document.getElementById("admin-p2-year").value = activePlus2ModalSub.yearKey;
+        const ySel = document.getElementById("admin-p2-year");
+        ySel.value = activePlus2ModalSub.yearKey;
         populateAdminPlus2Subjects();
         document.getElementById("admin-p2-subject").value = activePlus2ModalSub.subId;
       }
@@ -2338,7 +2386,7 @@
       const sSel = document.getElementById("admin-p2-subject");
       if (!ySel || !sSel) return;
       const list = CHSE_ARTS_SYLLABUS[ySel.value] || [];
-      sSel.innerHTML = list.map((s) => `<option value="${s.id}">${s.icon} ${s.name}</option>`).join("");
+      sSel.innerHTML = list.map((s) => `<option value="${s.id}">${s.name}</option>`).join("");
     }
 
     async function adminAddPlus2QA() {
@@ -2352,12 +2400,22 @@
         id: "qa_" + Date.now(),
         q,
         a,
-        createdAt: new Date().toLocaleDateString()
+        createdAt: new Date().toLocaleString()
       });
+
       const ok = await savePlus2MaterialsToCloud(subId);
       document.getElementById("admin-p2-q").value = "";
       document.getElementById("admin-p2-a").value = "";
-      showToast(ok ? "✅ Q&A permanently saved to Cloud!" : "Saved locally — check Cloud connection.", "🎉");
+      renderChseSubjectsGrid(document.getElementById("admin-p2-year").value);
+      showToast(ok ? "✅ Q&A saved permanently to Cloud!" : "✅ Q&A saved locally!", "📝");
+    }
+
+    async function adminDeletePlus2QA(subId, qaId) {
+      if (!plus2MaterialsDB[subId]) return;
+      plus2MaterialsDB[subId].qas = (plus2MaterialsDB[subId].qas || []).filter((x) => x.id !== qaId);
+      await savePlus2MaterialsToCloud(subId);
+      if (activePlus2ModalSub) openChseSyllabusModal(activePlus2ModalSub.yearKey, subId);
+      showToast("Q&A deleted.", "🗑️");
     }
 
     async function adminAddPlus2PDF() {
@@ -2365,22 +2423,18 @@
       const title = document.getElementById("admin-p2-pdf-title").value.trim();
       const url = document.getElementById("admin-p2-pdf-url").value.trim();
       const fileInp = document.getElementById("admin-p2-pdf-file");
-      if (!subId || !title) return showToast("Please enter a PDF Title!", "⚠️");
-      if (!url && (!fileInp.files || !fileInp.files[0])) {
-        return showToast("Paste a Google Drive/PDF link OR select a PDF file (< 500KB).", "⚠️");
-      }
+      if (!subId || !title) return showToast("Enter PDF Title first!", "⚠️");
+      if (!url && (!fileInp.files || !fileInp.files[0])) return showToast("Paste a PDF URL or select a PDF file!", "⚠️");
 
       let dataUrl = "";
-      if (!url && fileInp.files && fileInp.files[0]) {
-        const f = fileInp.files[0];
-        if (f.size > 550000) {
-          return showToast("PDF is larger than 550KB — please upload it to Google Drive and paste the Share Link above!", "⚠️");
+      if (!url && fileInp.files[0]) {
+        if (fileInp.files[0].size > 650000) {
+          return showToast("File > 650KB — please upload to Google Drive and paste the link above!", "⚠️");
         }
         dataUrl = await new Promise((resolve) => {
           const r = new FileReader();
-          r.onload = (e) => resolve(e.target.result);
-          r.onerror = () => resolve("");
-          r.readAsDataURL(f);
+          r.onload = (ev) => resolve(ev.target.result);
+          r.readAsDataURL(fileInp.files[0]);
         });
       }
 
@@ -2390,112 +2444,108 @@
         title,
         url,
         dataUrl,
-        createdAt: new Date().toLocaleDateString()
+        createdAt: new Date().toLocaleString()
       });
+
       const ok = await savePlus2MaterialsToCloud(subId);
       document.getElementById("admin-p2-pdf-title").value = "";
       document.getElementById("admin-p2-pdf-url").value = "";
       fileInp.value = "";
-      showToast(ok ? "✅ PDF Material permanently saved to Cloud!" : "Saved locally — check Cloud connection.", "📄");
+      renderChseSubjectsGrid(document.getElementById("admin-p2-year").value);
+      showToast(ok ? "✅ PDF saved permanently to Cloud!" : "✅ PDF saved locally!", "📄");
     }
 
-    async function deletePlus2Item(subId, kind, itemId) {
+    async function adminDeletePlus2PDF(subId, pdfId) {
       if (!plus2MaterialsDB[subId]) return;
-      plus2MaterialsDB[subId][kind] = (plus2MaterialsDB[subId][kind] || []).filter((x) => x.id !== itemId);
+      plus2MaterialsDB[subId].pdfs = (plus2MaterialsDB[subId].pdfs || []).filter((x) => x.id !== pdfId);
       await savePlus2MaterialsToCloud(subId);
-      if (activePlus2ModalSub) {
-        openChseSubjectModal(activePlus2ModalSub.yearKey, activePlus2ModalSub.subId);
-      }
-      showToast("Item deleted from Cloud.", "🗑️");
+      if (activePlus2ModalSub) openChseSyllabusModal(activePlus2ModalSub.yearKey, subId);
+      showToast("PDF deleted.", "🗑️");
     }
 
     function renderPgSyllabusHub() {
       const grid = document.getElementById("pg-subjects-grid");
       if (!grid) return;
-      grid.innerHTML = PG_ODISHA_SYLLABUS.map((sub) => `
-        <div onclick="openPgSubjectModal('${sub.id}')" class="card-3d cursor-pointer rounded-2xl p-4 flex flex-col justify-between gap-3">
+      grid.innerHTML = PG_ODISHA_SYLLABUS.map((pg) => `
+        <div onclick="openPgSyllabusModal('${pg.id}')" class="card-3d cursor-pointer rounded-2xl p-4 flex flex-col justify-between gap-3">
           <div class="space-y-1.5">
             <div class="flex items-center justify-between">
-              <span class="text-2xl">${sub.icon}</span>
-              <span class="text-[10px] font-black uppercase px-2 py-0.5 rounded-full bg-purple-100 text-purple-800">PG / CPET</span>
+              <span class="text-2xl">${pg.icon}</span>
+              <span class="bg-purple-100 text-purple-900 text-[10px] font-black px-2 py-0.5 rounded-full">4 Semesters</span>
             </div>
-            <h3 class="text-sm font-black text-slate-900 leading-snug">${sub.name}</h3>
-            <p class="text-[11px] text-slate-600">${sub.desc}</p>
+            <h4 class="text-sm font-black text-slate-900 leading-snug">${pg.name}</h4>
+            <p class="text-[11px] text-slate-600">${pg.desc}</p>
           </div>
-          <div class="flex items-center justify-between pt-2 border-t border-sky-200/60 text-[11px] font-extrabold text-purple-700">
-            <span>4 Semesters</span>
-            <span>View Syllabus &rarr;</span>
+          <div class="pt-2 border-t border-purple-100 flex items-center justify-between text-[11px] font-extrabold text-purple-700">
+            <span>View Full Syllabus</span>
+            <span>&rarr;</span>
           </div>
         </div>
       `).join("");
     }
 
-    function openPgSubjectModal(subId) {
-      const sub = PG_ODISHA_SYLLABUS.find((s) => s.id === subId);
-      if (!sub) return;
-      document.getElementById("chse-modal-badge").textContent = "PG ODISHA UNIVERSITIES / CPET SYLLABUS";
-      document.getElementById("chse-modal-title").textContent = `${sub.icon} ${sub.name}`;
+    function openPgSyllabusModal(pgId) {
+      const pg = PG_ODISHA_SYLLABUS.find((x) => x.id === pgId);
+      if (!pg) return;
+      activePlus2ModalSub = null;
+      document.getElementById("chse-modal-badge").textContent = "PG ODISHA / CPET MASTER SYLLABUS";
+      document.getElementById("chse-modal-title").textContent = `${pg.icon} ${pg.name}`;
       document.getElementById("chse-modal-admin-add-btn").classList.add("hidden");
 
-      document.getElementById("chse-modal-body").innerHTML = sub.units.map((u) => `
-        <div class="bg-purple-50/70 border border-purple-200 rounded-2xl p-4 space-y-2">
+      document.getElementById("chse-modal-body").innerHTML = pg.units.map((u) => `
+        <div class="bg-purple-50/70 border border-purple-200 rounded-2xl p-3.5 space-y-1.5">
           <div class="flex items-center justify-between gap-2">
-            <h4 class="text-sm font-black text-slate-900">${u.title}</h4>
-            <button onclick="closeChseSyllabusModal(); toggleAIDrawer(true); quickAskAI('Give PG Odisha CPET exam notes and important questions for ${sub.name.replace(/'/g, "")} — ${u.title.replace(/'/g, "")}');" class="text-[10px] font-black bg-purple-700 text-white px-2.5 py-1 rounded-lg hover:bg-purple-800 shrink-0">🤖 AI Notes</button>
+            <div class="text-xs sm:text-sm font-black text-purple-950">${u.title}</div>
+            <button onclick="closeChseSyllabusModal(); toggleAIDrawer(true); quickAskAI('Explain ${pg.name} - ${u.title} key concepts and CPET Odisha expected questions')" class="text-[10px] font-black bg-purple-700 text-white px-2.5 py-1 rounded-lg shrink-0">🤖 AI Notes</button>
           </div>
-          <ul class="list-disc pl-5 text-xs text-slate-700 space-y-1">
+          <ul class="list-disc pl-4 text-xs text-slate-700 space-y-1">
             ${u.topics.map((t) => `<li>${t}</li>`).join("")}
           </ul>
         </div>
       `).join("");
 
-      const modal = document.getElementById("chse-syllabus-modal");
-      modal.classList.remove("hidden");
-      modal.classList.add("flex");
-    }
-
-    function closeChseSyllabusModal() {
-      const modal = document.getElementById("chse-syllabus-modal");
-      modal.classList.add("hidden");
-      modal.classList.remove("flex");
+      const m = document.getElementById("chse-syllabus-modal");
+      m.classList.remove("hidden");
+      m.classList.add("flex");
     }
 
     // =========================================================================
-    // 12. PAPER UNITS HUB & 30-SET GRID
+    // 13. UGC NET PAPER HUB, 30 SETS PER UNIT & QUIZ ENGINE
     // =========================================================================
     function openPaperHub(paperKey) {
       activePaperKey = paperKey;
       hideAllViews();
       document.getElementById("view-paper-hub").classList.remove("hidden");
       document.getElementById("nav-back-btn").classList.remove("hidden");
-      pushAppRoute({ view: "paper_hub", paperKey });
+      pushAppRoute({ view: "paper", paperKey });
+
       const isP1 = paperKey === "paper1";
-      document.getElementById("hub-paper-badge").textContent = isP1 ? "UGC NET PAPER 1" : "UGC NET PAPER 2 • ODIA (CODE 23)";
-      document.getElementById("hub-paper-title").textContent = isP1 ? "📘 UGC NET Paper 1 — All 10 Units + Grand Mock" : "📗 UGC NET Paper 2 Odia (ଓଡ଼ିଆ) — All 10 Units + Grand Mock";
+      document.getElementById("hub-paper-badge").textContent = isP1 ? "UGC NET PAPER 1" : "UGC NET PAPER 2 ODIA (CODE 23)";
+      document.getElementById("hub-paper-title").textContent = isP1 ? "📘 Paper 1 — General Paper (10 Units + Grand Mock)" : "📗 Paper 2 — Odia / ଓଡ଼ିଆ (10 Units + Grand Mock)";
 
       const unlockBtn = document.getElementById("hub-unlock-paper-btn");
       unlockBtn.textContent = isP1 ? "🔓 Unlock Paper 1 Full (₹130 / 6M)" : "🔓 Unlock Paper 2 Odia Full (₹140 / 6M)";
-      unlockBtn.onclick = () => openPaymentModal(isP1 ? "paper1_full" : "paper2_full", paperKey);
+      unlockBtn.onclick = () => openPaymentModal(isP1 ? "paper1_full" : "paper2_full", paperKey, 0);
 
       const units = PAPER_UNITS[paperKey] || [];
       document.getElementById("hub-units-grid").innerHTML = units.map((u, idx) => {
-        const unlocked = isUnitUnlocked(paperKey, idx);
-        const setCnt = u.isGrand ? GRAND_MOCK_SETS : SETS_PER_UNIT;
+        const unlocked = hasUnitAccess(paperKey, idx, 2);
+        const totalSets = u.isGrand ? GRAND_MOCK_SETS : SETS_PER_UNIT;
         return `
           <div onclick="openUnitSets('${paperKey}', ${idx})" class="card-3d cursor-pointer rounded-2xl p-5 flex flex-col justify-between gap-3">
-            <div class="space-y-2">
-              <div class="flex items-center justify-between">
+            <div class="space-y-1.5">
+              <div class="flex items-center justify-between gap-2">
                 <span class="text-2xl">${u.icon}</span>
-                <span class="text-[10px] font-black px-2.5 py-0.5 rounded-full ${unlocked ? "bg-emerald-100 text-emerald-800" : "bg-amber-100 text-amber-800"}">
-                  ${unlocked ? "✅ UNLOCKED" : "Set 1 FREE"}
+                <span class="text-[10px] font-black px-2.5 py-0.5 rounded-full ${unlocked ? "bg-emerald-100 text-emerald-800" : "bg-amber-100 text-amber-900"}">
+                  ${unlocked ? "✅ All Sets Unlocked" : "🆓 Set 1 Free"}
                 </span>
               </div>
-              <h3 class="text-sm sm:text-base font-black text-slate-900">${u.title}</h3>
+              <h3 class="text-sm sm:text-base font-black text-slate-900 leading-snug">${u.title}</h3>
               <p class="text-xs text-slate-600">${u.desc}</p>
             </div>
-            <div class="flex items-center justify-between pt-2.5 border-t border-sky-200/70 text-xs font-extrabold">
-              <span class="text-sky-700">${setCnt} Sets</span>
-              <span class="text-indigo-700">Practice &rarr;</span>
+            <div class="pt-2.5 border-t border-sky-100 flex items-center justify-between text-xs font-extrabold">
+              <span class="text-slate-700">${totalSets} Sets &bull; ${u.isGrand ? "50 Qs/Set" : "10 Qs/Set"}</span>
+              <span class="text-sky-700">Open Sets &rarr;</span>
             </div>
           </div>
         `;
@@ -2503,48 +2553,46 @@
       window.scrollTo({ top: 0, behavior: "smooth" });
     }
 
-    function backToPaperHub() {
-      openPaperHub(activePaperKey);
-    }
-
     function openUnitSets(paperKey, unitIndex) {
       activePaperKey = paperKey;
-      activeUnitIndex = unitIndex;
+      activeUnitIndex = Number(unitIndex);
       hideAllViews();
       document.getElementById("view-unit-sets").classList.remove("hidden");
       document.getElementById("nav-back-btn").classList.remove("hidden");
-      pushAppRoute({ view: "unit_sets", paperKey, unitIndex });
-      const u = PAPER_UNITS[paperKey][unitIndex];
-      const unlocked = isUnitUnlocked(paperKey, unitIndex);
-      const totalSets = u.isGrand ? GRAND_MOCK_SETS : SETS_PER_UNIT;
+      pushAppRoute({ view: "sets", paperKey, unitIndex });
 
-      document.getElementById("sets-unit-title").textContent = `${u.icon} ${u.title}`;
-      document.getElementById("sets-unit-sub").textContent = u.isGrand
-        ? `${totalSets} Grand Mocks × 50 Mixed Questions • Set 1 FREE`
-        : `${totalSets} Practice Sets × 10 Questions • Set 1 is FREE for all students`;
+      const unit = (PAPER_UNITS[paperKey] || [])[activeUnitIndex];
+      const totalSets = unit?.isGrand ? GRAND_MOCK_SETS : SETS_PER_UNIT;
+      const unlockedAll = hasUnitAccess(paperKey, activeUnitIndex, 2);
+
+      document.getElementById("sets-unit-title").textContent = `${unit?.icon || "📘"} ${unit?.title || "Unit"}`;
+      document.getElementById("sets-unit-sub").textContent = unit?.isGrand
+        ? `${totalSets} Full Grand Mocks × 50 Mixed Questions • Set 1 is FREE`
+        : `${totalSets} Curated Sets × 10 MCQs • Set 1 is FREE for all students`;
 
       const unlockBtn = document.getElementById("sets-unlock-unit-btn");
-      if (unlocked) {
-        unlockBtn.textContent = "✅ All Sets Unlocked";
-        unlockBtn.onclick = () => showToast("You already have full access to this unit!", "✅");
+      if (unlockedAll) {
+        unlockBtn.textContent = "✅ All Sets Unlocked in Your Account";
+        unlockBtn.className = "bg-emerald-100 border border-emerald-300 text-emerald-900 font-black text-xs sm:text-sm px-4 py-2.5 rounded-xl";
+        unlockBtn.onclick = () => showToast("You already have full access to all sets in this unit!", "✅");
       } else {
         unlockBtn.textContent = "🔓 Unlock All 30 Sets (₹15 / 1 Month)";
-        unlockBtn.onclick = () => openPaymentModal("unit", paperKey, unitIndex);
+        unlockBtn.className = "btn-3d bg-amber-400 hover:bg-amber-300 text-slate-950 font-black text-xs sm:text-sm px-4 py-2.5 rounded-xl";
+        unlockBtn.onclick = () => openPaymentModal("unit", paperKey, activeUnitIndex);
       }
 
       let html = "";
       for (let s = 1; s <= totalSets; s++) {
-        const isFree = s === 1;
-        const canOpen = isFree || unlocked;
+        const canOpen = hasUnitAccess(paperKey, activeUnitIndex, s);
         html += `
-          <button onclick="${canOpen ? `startQuizSet('${paperKey}', ${unitIndex}, ${s})` : `openPaymentModal('unit', '${paperKey}', ${unitIndex})`}"
-            class="card-3d rounded-2xl p-3.5 text-left flex flex-col justify-between gap-2 ${canOpen ? "" : "opacity-85"}">
-            <div class="flex items-center justify-between w-full">
+          <button onclick="${canOpen ? `startQuizSet('${paperKey}', ${activeUnitIndex}, ${s})` : `openPaymentModal('unit', '${paperKey}', ${activeUnitIndex})`}"
+            class="card-3d rounded-2xl p-3.5 text-left flex flex-col justify-between gap-2 ${canOpen ? "border-sky-200" : "opacity-85 border-slate-200"}">
+            <div class="flex items-center justify-between">
               <span class="text-xs font-black text-slate-900">Set ${s}</span>
-              <span class="text-xs">${canOpen ? (isFree ? "🆓" : "🔓") : "🔒"}</span>
+              <span class="text-xs">${s === 1 ? "🆓" : (canOpen ? "🔓" : "🔒")}</span>
             </div>
             <div class="text-[10px] font-bold ${canOpen ? "text-emerald-700" : "text-amber-700"}">
-              ${u.isGrand ? "50 MCQs" : "10 MCQs"} &bull; ${canOpen ? "Start" : "Locked"}
+              ${s === 1 ? "Free Practice" : (canOpen ? "Start Test →" : "Unlock ₹15")}
             </div>
           </button>
         `;
@@ -2553,127 +2601,145 @@
       window.scrollTo({ top: 0, behavior: "smooth" });
     }
 
-    // =========================================================================
-    // 13. QUIZ ENGINE (UNIQUE NON-REPEATING SETS + CLOUD HISTORY SAVE)
-    // =========================================================================
-    function getPoolForUnit(paperKey, unitIndex) {
+    function getUnitQuestionsPool(paperKey, unitIndex) {
       const custom = customQuestionBank[paperKey]?.[unitIndex] || [];
       const base = BASE_QBANK[paperKey]?.[unitIndex] || [];
-      const merged = [...custom];
-      const seen = new Set(merged.map((x) => x.q.toLowerCase()));
+      const combined = [...custom];
+      const seen = new Set(combined.map((x) => x.q.toLowerCase()));
       base.forEach((b) => {
         if (!seen.has(b.q.toLowerCase())) {
           seen.add(b.q.toLowerCase());
-          merged.push(b);
+          combined.push(b);
         }
       });
-      if (merged.length === 0) {
-        Object.values(BASE_QBANK[paperKey] || {}).forEach((arr) => {
-          arr.forEach((item) => {
-            if (!seen.has(item.q.toLowerCase())) {
-              seen.add(item.q.toLowerCase());
-              merged.push(item);
-            }
-          });
-        });
-      }
-      return merged;
+      return combined;
     }
 
-    function getQuestionsForSet(paperKey, unitIndex, setNum) {
-      const u = PAPER_UNITS[paperKey][unitIndex];
-      const count = u.isGrand ? 50 : 10;
+    function buildSetQuestions(paperKey, unitIndex, setNum) {
+      const unit = (PAPER_UNITS[paperKey] || [])[unitIndex];
+      const isGrand = Boolean(unit?.isGrand);
+      const needed = isGrand ? 50 : 10;
+
       let pool = [];
-      if (u.isGrand) {
-        for (let i = 0; i < 10; i++) {
-          pool = pool.concat(getPoolForUnit(paperKey, i));
+      if (isGrand) {
+        for (let u = 0; u < 10; u++) {
+          pool = pool.concat(getUnitQuestionsPool(paperKey, u));
         }
       } else {
-        pool = getPoolForUnit(paperKey, unitIndex);
+        pool = getUnitQuestionsPool(paperKey, unitIndex);
       }
 
-      const out = [];
-      const offset = ((setNum - 1) * count) % Math.max(1, pool.length);
-      for (let i = 0; i < count; i++) {
-        const src = pool[(offset + i) % pool.length];
-        out.push({ ...src, tag: src.tag || `Set ${setNum}` });
+      if (pool.length === 0) {
+        // Fallback across paper if unit bank not yet uploaded
+        for (let u = 0; u < 10; u++) {
+          pool = pool.concat(getUnitQuestionsPool(paperKey, u));
+        }
       }
-      return out;
+
+      const startIdx = (setNum - 1) * needed;
+      const result = [];
+      for (let i = 0; i < needed; i++) {
+        const src = pool[(startIdx + i) % pool.length];
+        result.push({ ...src });
+      }
+      return result;
     }
 
     function startQuizSet(paperKey, unitIndex, setNum) {
       activePaperKey = paperKey;
-      activeUnitIndex = unitIndex;
-      activeSetNumber = setNum;
+      activeUnitIndex = Number(unitIndex);
+      activeSetNumber = Number(setNum);
 
-      const u = PAPER_UNITS[paperKey][unitIndex];
-      const questions = getQuestionsForSet(paperKey, unitIndex, setNum);
+      const unit = (PAPER_UNITS[paperKey] || [])[activeUnitIndex];
+      const questions = buildSetQuestions(paperKey, activeUnitIndex, setNum);
+      if (questions.length === 0) {
+        showToast("No questions available in this unit yet.", "⚠️");
+        return;
+      }
+
       currentQuiz = {
         paperKey,
-        unitIndex,
+        unitIndex: activeUnitIndex,
         setNum,
-        title: `${u.title} — Set ${setNum}`,
+        title: `${unit?.title || "Unit"} — Set ${setNum}`,
         questions,
-        answers: new Array(questions.length).fill(null),
+        answers: new Array(questions.length).fill(-1),
         currentIdx: 0,
-        secondsLeft: u.isGrand ? 3600 : 600
+        secondsLeft: unit?.isGrand ? 3600 : 600
       };
 
       hideAllViews();
       document.getElementById("view-quiz").classList.remove("hidden");
       document.getElementById("nav-back-btn").classList.remove("hidden");
-      document.getElementById("quiz-header-meta").textContent = `${paperKey === "paper1" ? "PAPER 1" : "PAPER 2 ODIA"} • ${u.title}`;
-      document.getElementById("quiz-header-title").textContent = `Practice Set ${setNum} (${questions.length} MCQs)`;
+
+      document.getElementById("quiz-header-meta").textContent = `${paperKey === "paper1" ? "Paper 1" : "Paper 2 Odia"} • Set ${setNum}`;
+      document.getElementById("quiz-header-title").textContent = currentQuiz.title;
 
       renderQuizQuestion();
-      updateQuizTimerUI();
-      quizTimerInterval = setInterval(() => {
-        if (!currentQuiz) return;
-        currentQuiz.secondsLeft--;
-        updateQuizTimerUI();
-        if (currentQuiz.secondsLeft <= 0) submitQuiz(true);
-      }, 1000);
+      startQuizTimer();
       window.scrollTo({ top: 0, behavior: "smooth" });
     }
 
-    function updateQuizTimerUI() {
-      if (!currentQuiz) return;
-      const m = Math.floor(Math.max(0, currentQuiz.secondsLeft) / 60);
-      const s = Math.max(0, currentQuiz.secondsLeft) % 60;
-      document.getElementById("quiz-timer").textContent = `${String(m).padStart(2, "0")}:${String(s).padStart(2, "0")}`;
+    function startQuizTimer() {
+      if (quizTimerInterval) clearInterval(quizTimerInterval);
+      const updateDisplay = () => {
+        if (!currentQuiz) return;
+        const m = Math.floor(currentQuiz.secondsLeft / 60);
+        const s = currentQuiz.secondsLeft % 60;
+        document.getElementById("quiz-timer").textContent = `${String(m).padStart(2, "0")}:${String(s).padStart(2, "0")}`;
+      };
+      updateDisplay();
+      quizTimerInterval = setInterval(() => {
+        if (!currentQuiz) return;
+        currentQuiz.secondsLeft--;
+        updateDisplay();
+        if (currentQuiz.secondsLeft <= 0) {
+          clearInterval(quizTimerInterval);
+          submitQuiz(true);
+        }
+      }, 1000);
     }
 
     function renderQuizQuestion() {
       if (!currentQuiz) return;
       const idx = currentQuiz.currentIdx;
-      const qObj = currentQuiz.questions[idx];
+      const item = currentQuiz.questions[idx];
+      const chosen = currentQuiz.answers[idx];
+
       document.getElementById("quiz-q-counter").textContent = `Question ${idx + 1} of ${currentQuiz.questions.length}`;
-      document.getElementById("quiz-q-tag").textContent = qObj.tag || "NTA Pattern";
-      document.getElementById("quiz-q-text").textContent = `${idx + 1}. ${qObj.q}`;
+      document.getElementById("quiz-q-tag").textContent = item.tag || "NTA Pattern";
+      document.getElementById("quiz-q-text").textContent = `Q${idx + 1}. ${item.q}`;
 
       const letters = ["A", "B", "C", "D"];
-      const chosen = currentQuiz.answers[idx];
-      document.getElementById("quiz-options").innerHTML = qObj.opts.map((opt, oIdx) => `
-        <button onclick="selectQuizOption(${oIdx})" class="w-full text-left p-3.5 rounded-2xl border-2 transition flex items-start gap-3 ${chosen === oIdx ? "bg-sky-50 border-sky-600 shadow-sm" : "bg-white/90 border-sky-100 hover:border-sky-300"}">
-          <span class="w-6 h-6 rounded-lg font-black text-xs flex items-center justify-center shrink-0 ${chosen === oIdx ? "bg-sky-600 text-white" : "bg-sky-100 text-sky-900"}">${letters[oIdx]}</span>
-          <span class="text-xs sm:text-sm font-semibold text-slate-800">${opt}</span>
+      document.getElementById("quiz-options").innerHTML = item.opts.map((opt, oi) => `
+        <button onclick="selectQuizOption(${oi})"
+          class="w-full text-left p-3.5 rounded-2xl border-2 text-xs sm:text-sm font-semibold transition flex items-start gap-3 ${chosen === oi ? "bg-sky-600 text-white border-sky-700 shadow-md" : "bg-white hover:bg-sky-50 text-slate-800 border-sky-100"}">
+          <span class="w-6 h-6 rounded-lg font-black text-xs flex items-center justify-center shrink-0 ${chosen === oi ? "bg-white text-sky-700" : "bg-sky-100 text-sky-800"}">${letters[oi]}</span>
+          <span class="leading-snug">${opt}</span>
         </button>
       `).join("");
 
-      document.getElementById("quiz-palette").innerHTML = currentQuiz.questions.map((_, i) => {
-        const ans = currentQuiz.answers[i] !== null;
-        const isCur = i === idx;
+      document.getElementById("quiz-palette").innerHTML = currentQuiz.questions.map((_, pi) => {
+        const isCur = pi === idx;
+        const isAns = currentQuiz.answers[pi] >= 0;
         return `
-          <button onclick="jumpToQuizQ(${i})" class="h-9 rounded-xl font-black text-xs border transition ${isCur ? "bg-indigo-600 text-white border-indigo-700 scale-105" : (ans ? "bg-emerald-500 text-white border-emerald-600" : "bg-white text-slate-700 border-sky-200 hover:bg-sky-50")}">
-            ${i + 1}
+          <button onclick="jumpToQuizQ(${pi})"
+            class="h-9 rounded-xl font-black text-xs border transition ${isCur ? "bg-indigo-600 text-white border-indigo-700 ring-2 ring-indigo-300" : (isAns ? "bg-emerald-500 text-white border-emerald-600" : "bg-white text-slate-700 border-sky-200 hover:bg-sky-50")}">
+            ${pi + 1}
           </button>
         `;
       }).join("");
     }
 
-    function selectQuizOption(oIdx) {
+    function selectQuizOption(optIdx) {
       if (!currentQuiz) return;
-      currentQuiz.answers[currentQuiz.currentIdx] = oIdx;
+      currentQuiz.answers[currentQuiz.currentIdx] = optIdx;
+      renderQuizQuestion();
+    }
+
+    function jumpToQuizQ(idx) {
+      if (!currentQuiz) return;
+      currentQuiz.currentIdx = idx;
       renderQuizQuestion();
     }
 
@@ -2693,140 +2759,268 @@
       }
     }
 
-    function jumpToQuizQ(i) {
-      if (!currentQuiz) return;
-      currentQuiz.currentIdx = i;
-      renderQuizQuestion();
-    }
-
     function askCurrentQuestionAI() {
       if (!currentQuiz) return;
-      const qObj = currentQuiz.questions[currentQuiz.currentIdx];
+      const item = currentQuiz.questions[currentQuiz.currentIdx];
       toggleAIDrawer(true);
-      quickAskAI(`Explain this UGC NET MCQ clearly with correct answer and exam trick:\nQuestion: ${qObj.q}\nOptions: A) ${qObj.opts[0]} | B) ${qObj.opts[1]} | C) ${qObj.opts[2]} | D) ${qObj.opts[3]}`);
+      quickAskAI(`Explain this UGC NET question and its correct answer:\n${item.q}\nOptions: A) ${item.opts[0]}, B) ${item.opts[1]}, C) ${item.opts[2]}, D) ${item.opts[3]}`);
     }
 
     async function submitQuiz(auto = false) {
       if (!currentQuiz) return;
-      const quiz = currentQuiz;
-      currentQuiz = null;
-      hideAllViews();
-      document.getElementById("view-result").classList.remove("hidden");
-      document.getElementById("nav-back-btn").classList.remove("hidden");
+      if (quizTimerInterval) clearInterval(quizTimerInterval);
 
-      let score = 0;
+      let correct = 0;
       const letters = ["A", "B", "C", "D"];
-      const reviewHtml = quiz.questions.map((qObj, i) => {
-        const uAns = quiz.answers[i];
-        const ok = uAns === qObj.ans;
-        if (ok) score++;
-        return `
-          <div class="glass-water rounded-2xl p-4 space-y-2 border-l-4 ${ok ? "border-l-emerald-500" : "border-l-rose-500"}">
-            <div class="text-xs sm:text-sm font-black text-slate-900">${i + 1}. ${qObj.q}</div>
-            <div class="flex flex-wrap gap-2 text-xs font-bold">
-              <span class="px-2.5 py-1 rounded-lg ${ok ? "bg-emerald-100 text-emerald-800" : "bg-rose-100 text-rose-800"}">
-                Your Answer: ${uAns !== null ? `${letters[uAns]}) ${qObj.opts[uAns]}` : "Not Attempted"}
-              </span>
-              <span class="px-2.5 py-1 rounded-lg bg-sky-100 text-sky-900">
-                Correct: ${letters[qObj.ans]}) ${qObj.opts[qObj.ans]}
-              </span>
-            </div>
-            ${qObj.exp ? `<p class="text-xs text-slate-600 bg-white/80 p-2.5 rounded-xl border border-sky-100"><strong>Explanation:</strong> ${qObj.exp}</p>` : ""}
-          </div>
-        `;
-      }).join("");
+      currentQuiz.questions.forEach((item, i) => {
+        if (currentQuiz.answers[i] === item.ans) correct++;
+      });
 
-      const acc = Math.round((score / quiz.questions.length) * 100);
-      document.getElementById("res-title").textContent = auto ? `⏱️ Time Up — ${quiz.title}` : `🏆 ${quiz.title}`;
-      document.getElementById("res-score").textContent = `${score} / ${quiz.questions.length}`;
-      document.getElementById("res-acc").textContent = `${acc}%`;
-      document.getElementById("res-review-list").innerHTML = reviewHtml;
+      const total = currentQuiz.questions.length;
+      const acc = Math.round((correct / total) * 100);
 
       if (currentUser) {
         currentUser.history = Array.isArray(currentUser.history) ? currentUser.history : [];
         currentUser.history.unshift({
-          title: quiz.title,
-          score,
-          total: quiz.questions.length,
+          title: currentQuiz.title,
+          score: correct,
+          total,
           acc,
           date: new Date().toLocaleString(),
           ts: Date.now()
         });
+        if (currentUser.history.length > 100) currentUser.history.length = 100;
         usersDB[currentUser.email.toLowerCase()] = currentUser;
         await saveUserToCloud(currentUser);
       }
+
+      hideAllViews();
+      document.getElementById("view-result").classList.remove("hidden");
+      document.getElementById("nav-back-btn").classList.remove("hidden");
+
+      document.getElementById("res-title").textContent = auto ? "⏱️ Time Up! Test Auto-Submitted" : `🏆 ${currentQuiz.title} — Result`;
+      document.getElementById("res-score").textContent = `${correct} / ${total}`;
+      document.getElementById("res-acc").textContent = `${acc}%`;
+
+      document.getElementById("res-review-list").innerHTML = currentQuiz.questions.map((item, i) => {
+        const chosen = currentQuiz.answers[i];
+        const isRight = chosen === item.ans;
+        return `
+          <div class="glass-water rounded-2xl p-4 space-y-2 text-xs sm:text-sm border-l-4 ${isRight ? "border-l-emerald-500" : "border-l-rose-500"}">
+            <div class="font-black text-slate-900">Q${i + 1}. ${item.q}</div>
+            <div class="flex flex-wrap gap-2 text-xs">
+              <span class="px-2.5 py-1 rounded-lg font-bold ${isRight ? "bg-emerald-100 text-emerald-800" : "bg-rose-100 text-rose-800"}">
+                Your Answer: ${chosen >= 0 ? `${letters[chosen]}) ${item.opts[chosen]}` : "Not Attempted"}
+              </span>
+              <span class="px-2.5 py-1 rounded-lg font-black bg-sky-100 text-sky-900">
+                Correct Answer: ${letters[item.ans]}) ${item.opts[item.ans]}
+              </span>
+            </div>
+            ${item.exp ? `<div class="text-xs text-slate-600 bg-white/80 p-2.5 rounded-xl border border-slate-100"><strong>Explanation:</strong> ${item.exp}</div>` : ""}
+          </div>
+        `;
+      }).join("");
       window.scrollTo({ top: 0, behavior: "smooth" });
     }
 
     // =========================================================================
-    // 14. STUDENT HISTORY VIEW (LIVE CLOUD SYNC + PAYMENT STATUS TRACKING)
+    // 14. STUDENT PERMANENT CLOUD HISTORY & ACTIVE PLANS VIEW
     // =========================================================================
-    async function openHistoryView(manualSync = false) {
-      if (!currentUser) return openAuthModal("login");
+    async function openHistoryView(forceSync = false) {
+      if (!currentUser) {
+        openAuthModal("login");
+        return;
+      }
       hideAllViews();
       document.getElementById("view-history").classList.remove("hidden");
       document.getElementById("nav-back-btn").classList.remove("hidden");
       pushAppRoute({ view: "history" });
-      if (cloudConnected && fbUser && fbDb) {
-        const freshUser = await fetchUserFromCloud(currentUser.email);
-        if (freshUser) {
-          currentUser = mergeUserRecords(currentUser, freshUser);
-          usersDB[currentUser.email.toLowerCase()] = currentUser;
-        }
-        await refreshPaymentsFromCloud(false);
-        if (manualSync) showToast("Your active plans, payments & history are up to date!", "🔄");
+
+      if (forceSync) {
+        await refreshPaymentsFromCloud(true);
       }
 
-      const subs = (currentUser.subscriptions || []).filter(isSubscriptionActive);
+      const activeSubs = (currentUser.subscriptions || []).filter(isSubscriptionActive);
       document.getElementById("history-subs-box").innerHTML = `
-        <h3 class="text-base font-black text-slate-900">🔓 Active Unlocked Plans (${subs.length})</h3>
-        ${subs.length === 0 ? `<p class="text-xs text-slate-600">No active paid plans yet. Set 1 is FREE in every unit!</p>` : subs.map((s) => `
-          <div class="bg-emerald-50 border border-emerald-200 rounded-2xl p-3 flex flex-wrap items-center justify-between gap-2 text-xs">
-            <span class="font-black text-emerald-900">${s.label}</span>
-            <span class="font-bold text-emerald-700">${s.expiresAt ? "Valid till " + new Date(s.expiresAt).toLocaleDateString() : "Lifetime Access 👑"}</span>
-          </div>
-        `).join("")}
+        <h3 class="text-base font-black text-slate-900">✅ Active Unlocked Subscriptions</h3>
+        ${activeSubs.length === 0
+          ? `<p class="text-xs text-slate-600">You are currently on the Free Plan (Set 1 Free in every unit). Unlock any plan to access all 30 sets!</p>`
+          : `<div class="grid sm:grid-cols-2 gap-2.5">${activeSubs.map((s) => `
+              <div class="bg-emerald-50 border border-emerald-200 rounded-2xl p-3 text-xs">
+                <div class="font-black text-emerald-900">${s.label}</div>
+                <div class="text-emerald-700 font-semibold mt-0.5">${s.expiresAt ? "Valid till: " + new Date(s.expiresAt).toLocaleDateString() : "Lifetime Access (No Expiry)"}</div>
+              </div>
+            `).join("")}</div>`}
       `;
 
       const myPays = Object.values(paymentsDB)
-        .filter((p) => p.userEmail && p.userEmail.toLowerCase() === currentUser.email.toLowerCase())
+        .filter((p) => (p.userEmail || "").toLowerCase() === currentUser.email.toLowerCase())
         .sort((a, b) => (b.ts || 0) - (a.ts || 0));
 
       document.getElementById("history-payments-box").innerHTML = `
-        <h3 class="text-base font-black text-slate-900">💳 My Submitted Payments (${myPays.length})</h3>
-        ${myPays.length === 0 ? `<p class="text-xs text-slate-500">No payment proofs submitted yet.</p>` : myPays.map((p) => `
-          <div class="bg-white border border-sky-100 rounded-2xl p-3 flex flex-wrap items-center justify-between gap-2 text-xs">
-            <div>
-              <div class="font-black text-slate-900">${p.title} — ₹${p.amount}</div>
-              <div class="text-slate-500">UTR: <span class="font-mono font-bold">${p.utr || "Screenshot"}</span> &bull; ${p.createdAt}</div>
-            </div>
-            <span class="px-2.5 py-1 rounded-full text-[10px] font-black uppercase ${p.status === "approved" ? "bg-emerald-100 text-emerald-800" : (p.status === "rejected" ? "bg-rose-100 text-rose-700" : "bg-amber-100 text-amber-800")}">
-              ${p.status === "approved" ? "✅ Approved" : (p.status === "rejected" ? "✖ Rejected" : "⏳ Pending Verification")}
-            </span>
-          </div>
-        `).join("")}
+        <h3 class="text-base font-black text-slate-900">💳 My Payment Proofs &amp; Verification Status</h3>
+        ${myPays.length === 0
+          ? `<p class="text-xs text-slate-600">No payment proofs submitted yet.</p>`
+          : `<div class="space-y-2">${myPays.map((p) => `
+              <div class="bg-white border border-sky-100 rounded-xl p-3 flex flex-wrap items-center justify-between gap-2 text-xs">
+                <div>
+                  <div class="font-black text-slate-900">${p.title} — ₹${p.amount}</div>
+                  <div class="text-slate-500">UTR: ${p.utr || "Screenshot"} &bull; ${p.createdAt}</div>
+                </div>
+                <span class="px-2.5 py-1 rounded-full text-[10px] font-black uppercase ${p.status === "approved" ? "bg-emerald-100 text-emerald-800" : (p.status === "rejected" ? "bg-rose-100 text-rose-800" : "bg-amber-100 text-amber-900")}">
+                  ${p.status === "approved" ? "✅ Approved" : (p.status === "rejected" ? "✖ Rejected" : "⏳ Pending Approval")}
+                </span>
+              </div>
+            `).join("")}</div>`}
       `;
 
       const hist = currentUser.history || [];
       document.getElementById("history-attempts-list").innerHTML = hist.length === 0
-        ? `<div class="glass-water rounded-2xl p-6 text-center text-xs text-slate-600">No test attempts recorded yet. Start Set 1 to see your progress!</div>`
+        ? `<div class="glass-water rounded-2xl p-5 text-center text-xs text-slate-500">No tests attempted yet. Start your first free Set 1 now!</div>`
         : hist.map((h) => `
-          <div class="glass-water rounded-2xl p-4 flex items-center justify-between gap-3">
+          <div class="glass-water rounded-2xl p-4 flex items-center justify-between gap-3 text-xs">
             <div>
-              <div class="text-sm font-black text-slate-900">${h.title}</div>
-              <div class="text-xs text-slate-500">${h.date}</div>
+              <div class="font-black text-slate-900 text-sm">${h.title}</div>
+              <div class="text-slate-500">${h.date}</div>
             </div>
             <div class="text-right">
-              <div class="text-base font-black text-sky-700">${h.score}/${h.total}</div>
-              <div class="text-[11px] font-bold text-emerald-700">${h.acc}%</div>
+              <div class="font-black text-emerald-700 text-sm">${h.score} / ${h.total}</div>
+              <div class="text-[11px] font-bold text-sky-700">${h.acc}% Accuracy</div>
             </div>
           </div>
         `).join("");
+      window.scrollTo({ top: 0, behavior: "smooth" });
     }
 
     // =========================================================================
-    // 15. PAYMENT MODAL & GUARANTEED SCREENSHOT + WHATSAPP CONFIRMATION
+    // 15. PAYMENT MODAL & SIDE-BY-SIDE PLAN COMPARISON
     // =========================================================================
+    function getPlanDetails(planType, paperKey = "paper1", unitIndex = 0) {
+      if (planType === "pro_yearly_combo") {
+        return {
+          planType, paperKey: "paper2_odia", unitIndex: 0,
+          shortName: "Pro 1-Year", icon: "⭐", badge: "BEST VALUE",
+          title: "⭐ Pro 1-Year Combo (Paper 1 + Paper 2 Odia • 365 Days)",
+          amount: PRICES.pro_yearly_combo.offer, original: PRICES.pro_yearly_combo.original,
+          days: PRICES.pro_yearly_combo.days, label: PRICES.pro_yearly_combo.label,
+          benefits: [
+            "✅ Paper 1 ALL 10 Units (300 Sets) + 10 Grand Mocks",
+            "✅ Paper 2 Odia ALL 10 Units (300 Sets) + 10 Grand Mocks",
+            "✅ Full 1 Year (365 Days) Validity — Save ₹515!",
+            "✅ Login from ANY Mobile or Laptop with same Email ID"
+          ]
+        };
+      }
+      if (planType === "lifetime_combo") {
+        return {
+          planType, paperKey: "paper2_odia", unitIndex: 0,
+          shortName: "Lifetime", icon: "👑", badge: "NO EXPIRY",
+          title: "👑 Lifetime Combo (Paper 1 + Paper 2 Odia Forever)",
+          amount: PRICES.lifetime_combo.offer, original: PRICES.lifetime_combo.original,
+          days: null, label: PRICES.lifetime_combo.label,
+          benefits: [
+            "✅ Paper 1 + Paper 2 Odia ALL Units & Grand Mocks",
+            "✅ Lifetime Validity — Pay Once, Study Forever!",
+            "✅ Includes All Future Question Bank Updates Free",
+            "✅ Priority WhatsApp Support + Multi-Device Cloud Sync"
+          ]
+        };
+      }
+      if (planType === "paper1_full") {
+        return {
+          planType, paperKey: "paper1", unitIndex: 0,
+          shortName: "Paper 1 Full", icon: "📘", badge: "6 MONTHS",
+          title: "📘 Paper 1 Full Access (11 Units • 6 Months)",
+          amount: PRICES.paper1_full.offer, original: PRICES.paper1_full.original,
+          days: PRICES.paper1_full.days, label: PRICES.paper1_full.label,
+          benefits: [
+            "✅ All 10 Paper 1 Units (30 Sets/Unit = 300 Sets)",
+            "✅ Unit 11: 10 Full 50-Q NTA Grand Mocks Included",
+            "✅ 6 Months (180 Days) Validity — Save ₹305!"
+          ]
+        };
+      }
+      if (planType === "paper2_full") {
+        return {
+          planType, paperKey: "paper2_odia", unitIndex: 0,
+          shortName: "Odia Full", icon: "📗", badge: "6 MONTHS",
+          title: "📗 Paper 2 Odia Full Access (11 Units • 6 Months)",
+          amount: PRICES.paper2_full.offer, original: PRICES.paper2_full.original,
+          days: PRICES.paper2_full.days, label: PRICES.paper2_full.label,
+          benefits: [
+            "✅ All 10 Odia Paper 2 Units (30 Sets/Unit = 300 Sets)",
+            "✅ Unit 11: 10 Full 50-Q Odia Grand Mocks Included",
+            "✅ 6 Months (180 Days) Validity — Save ₹330!"
+          ]
+        };
+      }
+      const uTitle = PAPER_UNITS[paperKey]?.[unitIndex]?.title || "Selected Unit";
+      return {
+        planType: "unit", paperKey, unitIndex,
+        shortName: "1 Unit", icon: "📙", badge: "1 MONTH",
+        title: `📙 ${uTitle} (30 Sets • 1 Month)`,
+        amount: PRICES.unit.offer, original: PRICES.unit.original,
+        days: PRICES.unit.days, label: PRICES.unit.label,
+        benefits: [
+          `✅ Unlocks all 30 Sets in ${uTitle} (300 Questions)`,
+          "✅ 1 Month (30 Days) Validity — Pocket-friendly ₹15",
+          "💡 Tip: Upgrade to Full Paper (₹130/₹140) or Pro 1-Year (₹220) to save up to 80%!"
+        ]
+      };
+    }
+
+    function selectPaymentPlanInModal(planType, paperKey = "paper1", unitIndex = 0) {
+      const details = getPlanDetails(planType, paperKey, unitIndex);
+      pendingPaymentPlan = {
+        planType: details.planType,
+        paperKey: details.paperKey,
+        unitIndex: details.unitIndex,
+        title: details.title,
+        amount: details.amount,
+        days: details.days
+      };
+
+      document.getElementById("pay-plan-title").textContent = details.title;
+      document.getElementById("pay-plan-validity").textContent = details.label;
+      document.getElementById("pay-amount-offer").textContent = `₹${details.amount}`;
+      document.getElementById("pay-amount-orig").textContent = `₹${details.original}`;
+      document.getElementById("pay-upi-display").textContent = HOSTING_CONFIG.upiId;
+      document.getElementById("pay-upi-deeplink").href = `upi://pay?pa=${encodeURIComponent(HOSTING_CONFIG.upiId)}&pn=${encodeURIComponent("Rakesh Kumar Sahu")}&am=${details.amount}&cu=INR&tn=${encodeURIComponent("RKS study " + details.title)}`;
+
+      const planOrder = [
+        getPlanDetails("unit", paperKey, unitIndex),
+        getPlanDetails("paper1_full", "paper1", 0),
+        getPlanDetails("paper2_full", "paper2_odia", 0),
+        getPlanDetails("pro_yearly_combo", "paper2_odia", 0),
+        getPlanDetails("lifetime_combo", "paper2_odia", 0)
+      ];
+
+      document.getElementById("pay-plan-compare-grid").innerHTML = planOrder.map((pl) => {
+        const isSelected = pl.planType === details.planType;
+        return `
+          <button type="button" onclick="selectPaymentPlanInModal('${pl.planType}', '${paperKey}', ${unitIndex})"
+            class="text-left p-2.5 rounded-2xl border-2 transition flex flex-col justify-between gap-1 ${isSelected ? "bg-indigo-600 text-white border-indigo-700 shadow-md scale-[1.02]" : "bg-white hover:bg-sky-50 text-slate-800 border-sky-200"}">
+            <div class="flex items-center justify-between gap-1">
+              <span class="text-sm">${pl.icon}</span>
+              <span class="text-[9px] font-black px-1.5 py-0.5 rounded-full ${isSelected ? "bg-amber-400 text-slate-950" : "bg-sky-100 text-sky-800"}">${pl.badge}</span>
+            </div>
+            <div class="text-[11px] font-black leading-tight">${pl.shortName}</div>
+            <div class="flex items-baseline gap-1">
+              <span class="text-sm font-black ${isSelected ? "text-amber-300" : "text-indigo-700"}">₹${pl.amount}</span>
+              <del class="text-[10px] ${isSelected ? "text-indigo-200" : "text-slate-400"}">₹${pl.original}</del>
+            </div>
+          </button>
+        `;
+      }).join("");
+
+      document.getElementById("pay-plan-benefits-box").innerHTML = `
+        <div class="font-black text-indigo-900 mb-1.5">✨ Selected Plan Benefits — ${details.shortName} (₹${details.amount}):</div>
+        <ul class="space-y-1 text-[11px] font-semibold text-slate-700">
+          ${details.benefits.map((b) => `<li>${b}</li>`).join("")}
+        </ul>
+      `;
+    }
+
     function openPaymentModal(planType, paperKey = "paper1", unitIndex = 0) {
       if (!currentUser) {
         showToast("Please Login or Create Account first before paying!", "🔐");
@@ -2834,41 +3028,7 @@
         return;
       }
 
-      let priceObj = PRICES.unit;
-      let title = "";
-      if (planType === "pro_yearly_combo") {
-        priceObj = PRICES.pro_yearly_combo;
-        title = "⭐ Pro 1-Year Combo (Paper 1 + Paper 2 Odia • 365 Days)";
-      } else if (planType === "lifetime_combo") {
-        priceObj = PRICES.lifetime_combo;
-        title = "👑 Lifetime Combo (Paper 1 + Paper 2 Odia)";
-      } else if (planType === "paper1_full") {
-        priceObj = PRICES.paper1_full;
-        title = "📘 Paper 1 Full Access (11 Units • 6 Months)";
-      } else if (planType === "paper2_full") {
-        priceObj = PRICES.paper2_full;
-        title = "📗 Paper 2 Odia Full Access (11 Units • 6 Months)";
-      } else {
-        priceObj = PRICES.unit;
-        const uTitle = PAPER_UNITS[paperKey]?.[unitIndex]?.title || "Selected Unit";
-        title = `📙 ${uTitle} (30 Sets • 1 Month)`;
-      }
-
-      pendingPaymentPlan = {
-        planType,
-        paperKey,
-        unitIndex,
-        title,
-        amount: priceObj.offer,
-        days: priceObj.days
-      };
-
-      document.getElementById("pay-plan-title").textContent = title;
-      document.getElementById("pay-plan-validity").textContent = priceObj.label;
-      document.getElementById("pay-amount-offer").textContent = `₹${priceObj.offer}`;
-      document.getElementById("pay-amount-orig").textContent = `₹${priceObj.original}`;
-      document.getElementById("pay-upi-display").textContent = HOSTING_CONFIG.upiId;
-      document.getElementById("pay-upi-deeplink").href = `upi://pay?pa=${encodeURIComponent(HOSTING_CONFIG.upiId)}&pn=${encodeURIComponent("Rakesh Kumar Sahu")}&am=${priceObj.offer}&cu=INR&tn=${encodeURIComponent("RKS study " + title)}`;
+      selectPaymentPlanInModal(planType, paperKey, unitIndex);
       document.getElementById("pay-screenshot-input").value = "";
       document.getElementById("pay-utr-input").value = "";
       document.getElementById("pay-form-body").classList.remove("hidden");
@@ -3282,6 +3442,16 @@
       const unitIdx = Number(document.getElementById("ext-unit-select").value);
       const log = document.getElementById("ext-status-log");
 
+      const odiaToEnDigits = (str) => str.replace(/[୦-୯]/g, (d) => "୦୧୨୩୪୫୬୭୮୯".indexOf(d));
+      const letterToIdx = (ch) => {
+        const c = (ch || "").trim().toUpperCase();
+        if (c === "A" || c === "କ") return 0;
+        if (c === "B" || c === "ଖ") return 1;
+        if (c === "C" || c === "ଗ") return 2;
+        if (c === "D" || c === "ଘ") return 3;
+        return -1;
+      };
+
       try {
         const pdfjs = await loadPdfJsLibrary();
         const buf = await fileInp.files[0].arrayBuffer();
@@ -3297,30 +3467,79 @@
           fullText += "\n" + tc.items.map((it) => it.str).join(" ");
         }
 
+        const normText = odiaToEnDigits(fullText).replace(/\r/g, "\n");
+
+        // 1) Parse End-of-PDF Answer Key (e.g. "Answer Key", "1. A", "2-B", "3) (C)", "4: D", "5 (କ)")
+        const answerKeyMap = {};
+        let questionBodyText = normText;
+        const keyHeaderMatch = normText.match(/(?:ANSWER\s*KEY|ANSWERS\s*KEY|CORRECT\s*ANSWERS|ଉତ୍ତରମାଳା|ଉତ୍ତର\s*ସୂଚୀ)\s*[:\-–]?/i);
+        const keySearchZone = keyHeaderMatch ? normText.slice(keyHeaderMatch.index) : normText.slice(Math.floor(normText.length * 0.65));
+        if (keyHeaderMatch) {
+          questionBodyText = normText.slice(0, keyHeaderMatch.index);
+        }
+
+        const keyRegex = /(?:^|[\s,;|])Q?(\d{1,4})\s*(?:[\.\)\-–:]|\s)\s*\(?([A-Dକଖଗଘ])\)?(?=\s|$|[,;|])/gi;
+        let km;
+        while ((km = keyRegex.exec(keySearchZone)) !== null) {
+          const qNum = Number(km[1]);
+          const idx = letterToIdx(km[2]);
+          if (qNum > 0 && idx >= 0) answerKeyMap[qNum] = idx;
+        }
+
+        // 2) Parse Questions (Supports (A)-(D), A.-D., A)-D), and Odia (କ)-(ଘ) — NO explanation needed)
         const extracted = [];
-        const blocks = fullText.split(/(?=\b\d{1,4}\.\s)/g);
-        const letterMap = { A: 0, B: 1, C: 2, D: 3 };
-        blocks.forEach((blk) => {
-          const ansM = blk.match(/Answer\s*[:.-]\s*\(?([A-D])\)?/i);
-          const aM = blk.match(/\(A\)\s*([\s\S]*?)(?=\(B\))/i);
-          const bM = blk.match(/\(B\)\s*([\s\S]*?)(?=\(C\))/i);
-          const cM = blk.match(/\(C\)\s*([\s\S]*?)(?=\(D\))/i);
-          const dM = blk.match(/\(D\)\s*([\s\S]*?)(?=Answer\s*[:.-])/i);
-          const qM = blk.match(/^\d{1,4}\.\s*([\s\S]*?)(?=\(A\))/i);
-          if (qM && aM && bM && cM && dM && ansM) {
-            const expM = blk.match(/Explanation\s*[:.-]\s*([\s\S]*?)$/i);
-            extracted.push({
-              q: qM[1].replace(/\s+/g, " ").trim(),
-              opts: [aM[1], bM[1], cM[1], dM[1]].map((s) => s.replace(/\s+/g, " ").trim()),
-              ans: letterMap[ansM[1].toUpperCase()] ?? 0,
-              exp: expM ? expM[1].replace(/\s+/g, " ").trim().slice(0, 320) : "",
-              tag: "PDF Extracted"
-            });
+        const blocks = questionBodyText.split(/(?=(?:^|\n|\s)Q?(\d{1,4})[\.\)]\s+)/g);
+
+        // Cleaner split directly on numbered question starts
+        const qSplitRegex = /(?=(?:^|\s)Q?\d{1,4}\.\s+[^\d])/g;
+        const rawBlocks = questionBodyText.split(qSplitRegex);
+
+        rawBlocks.forEach((blk) => {
+          const numMatch = blk.trim().match(/^Q?(\d{1,4})\.\s*([\s\S]+)/i);
+          if (!numMatch) return;
+          const qNum = Number(numMatch[1]);
+          const rest = numMatch[2];
+
+          // Match English (A)-(D) OR A)-D) OR A.-D. OR Odia (କ)-(ଘ)
+          let qText = "", optA = "", optB = "", optC = "", optD = "";
+          const mParenEn = rest.match(/^([\s\S]*?)\(\s*A\s*\)\s*([\s\S]*?)\(\s*B\s*\)\s*([\s\S]*?)\(\s*C\s*\)\s*([\s\S]*?)\(\s*D\s*\)\s*([\s\S]*)$/i);
+          const mDotEn = !mParenEn && rest.match(/^([\s\S]*?)(?:\s|^)A[\.\)]\s*([\s\S]*?)(?:\s|^)B[\.\)]\s*([\s\S]*?)(?:\s|^)C[\.\)]\s*([\s\S]*?)(?:\s|^)D[\.\)]\s*([\s\S]*)$/i);
+          const mOdia = !mParenEn && !mDotEn && rest.match(/^([\s\S]*?)\(\s*କ\s*\)\s*([\s\S]*?)\(\s*ଖ\s*\)\s*([\s\S]*?)\(\s*ଗ\s*\)\s*([\s\S]*?)\(\s*ଘ\s*\)\s*([\s\S]*)$/);
+
+          const m = mParenEn || mDotEn || mOdia;
+          if (!m) return;
+
+          qText = m[1].replace(/\s+/g, " ").trim();
+          optA = m[2].replace(/\s+/g, " ").trim();
+          optB = m[3].replace(/\s+/g, " ").trim();
+          optC = m[4].replace(/\s+/g, " ").trim();
+          let rawD = m[5];
+
+          // Check for inline answer first, otherwise use End-of-PDF Answer Key
+          let ansIdx = -1;
+          const inlineAns = rawD.match(/(?:Answer|Ans|ଉତ୍ତର)\s*[:.\-–]?\s*\(?([A-Dକଖଗଘ])\)?/i);
+          if (inlineAns) {
+            ansIdx = letterToIdx(inlineAns[1]);
+            rawD = rawD.slice(0, inlineAns.index);
+          } else if (typeof answerKeyMap[qNum] === "number") {
+            ansIdx = answerKeyMap[qNum];
           }
+
+          optD = rawD.replace(/(?:Explanation|Exp)\s*[:.\-–][\s\S]*$/i, "").replace(/\s+/g, " ").trim();
+          if (qText.length < 5 || !optA || !optB || !optC || !optD) return;
+          if (ansIdx < 0) ansIdx = 0; // Fallback if key missing
+
+          extracted.push({
+            q: qText,
+            opts: [optA, optB, optC, optD],
+            ans: ansIdx,
+            exp: "",
+            tag: `Q${qNum} • PDF Bank`
+          });
         });
 
         if (extracted.length === 0) {
-          log.textContent = "⚠️ No structured (A)-(D) text MCQs found. For scanned PDFs, upload a JSON file below.";
+          log.textContent = "⚠️ No structured MCQs found in this PDF. Make sure it is a text PDF (or upload a JSON file below).";
           return;
         }
 
@@ -3334,9 +3553,10 @@
           }
         });
 
-        await saveUnitQuestionBankToCloud(paperKey, unitIdx, merged);
-        log.textContent = `✅ Extracted ${extracted.length} unique MCQs and saved ${merged.length} total questions to Cloud for Unit ${unitIdx + 1}!`;
-        showToast(`Saved ${extracted.length} questions to Cloud!`, "🎉");
+        const ok = await saveUnitQuestionBankToCloud(paperKey, unitIdx, merged);
+        const keyMatchedCnt = Object.keys(answerKeyMap).length;
+        log.textContent = `✅ Extracted ${extracted.length} unique MCQs (End Answer Keys matched: ${keyMatchedCnt}) — Total ${merged.length} Qs saved ${ok ? "permanently to Cloud" : "locally"} for Unit ${unitIdx + 1}!`;
+        showToast(`Saved ${extracted.length} unique questions to Unit ${unitIdx + 1}!`, "🎉");
       } catch (e) {
         log.textContent = "⚠️ Extraction error: " + e.message;
       }
@@ -3407,8 +3627,10 @@
     }
 
     // =========================================================================
-    // 18. UNIVERSAL GOOGLE-GROUNDED AI CHATBOT (ALL SUBJECTS & LANGUAGES)
+    // 18. SUPER-STRONG UNIVERSAL AI CHATBOT (MULTI-TURN + ZERO-GLITCH FALLBACK)
     // =========================================================================
+    let aiChatHistory = [];
+
     function toggleAIDrawer(open) {
       const d = document.getElementById("ai-drawer");
       if (open) {
@@ -3419,6 +3641,17 @@
         d.classList.add("hidden");
         d.classList.remove("flex");
       }
+    }
+
+    function clearAIChat() {
+      aiChatHistory = [];
+      const box = document.getElementById("ai-messages");
+      box.innerHTML = `
+        <div class="bg-white border border-sky-100 rounded-2xl p-3.5 text-xs sm:text-sm text-slate-800 shadow-xs space-y-1.5">
+          <div class="font-black text-indigo-700">🙏 Chat Cleared! Ask me anything.</div>
+          <p>UGC NET Paper 1, Paper 2 Odia (ଓଡ଼ିଆ), CHSE +2 Arts, PG Odisha/CPET, GK, Science, Math — in <strong>English, Hindi, or Odia</strong>!</p>
+        </div>
+      `;
     }
 
     function appendAIMessage(role, htmlText) {
@@ -3438,49 +3671,71 @@
       handleAISubmit(new Event("submit"));
     }
 
-    async function callGeminiWithBackoff(userQuery) {
-      const systemPrompt = "You are RKS Universal AI Tutor — an accurate, friendly, expert educator on RKS study (UGC/NET/JRF). You can answer ANY question across UGC NET Paper 1, Paper 2 Odia (ଓଡ଼ିଆ ସାହିତ୍ୟ), CHSE Odisha +2 Arts (MIL Odia, English, Political Science, History, Education, Optional Odia, Economics), PG Odisha/CPET (Odia, Education, Political Science, History), Science, Math, GK, Current Affairs, and Coding. Always verify facts carefully, respond in the user's language (English, Hindi, or Odia), and keep answers clear, structured, and exam-ready.";
+    function formatAIRichText(raw) {
+      return raw
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/\*\*(.*?)\*\*/g, "<strong class='text-slate-900 font-extrabold'>$1</strong>")
+        .replace(/^\*\s+/gm, "• ")
+        .replace(/^-\s+/gm, "• ");
+    }
 
-      const payload = {
-        contents: [{ parts: [{ text: userQuery }] }],
-        tools: [{ google_search: {} }],
-        systemInstruction: { parts: [{ text: systemPrompt }] }
-      };
+    async function callGeminiWithBackoff(userQuery) {
+      const systemPrompt = "You are RKS Universal AI Tutor — an accurate, authoritative, super-helpful educator on RKS study (UGC/NET/JRF). Answer ANY question clearly and accurately across UGC NET Paper 1, Paper 2 Odia (ଓଡ଼ିଆ ସାହିତ୍ୟ), CHSE Odisha +2 Arts (1st & 2nd Year), PG Odisha/CPET (Odia, Education, Political Science, History), General Knowledge, Science, Math, Reasoning, Current Affairs, and Computer/AI topics. Always reply in the user's preferred language (English, Hindi, or Odia), give exact verified answers, and structure points cleanly.";
+
+      aiChatHistory.push({ role: "user", parts: [{ text: userQuery }] });
+      const recentContents = aiChatHistory.slice(-10);
 
       const keysToTry = ["", HOSTING_CONFIG.geminiApiKey].filter((k, idx, arr) => idx === 0 || (k && k !== arr[0]));
+      const attemptsPlan = [
+        { model: "gemini-3-flash-preview", useSearch: true },
+        { model: "gemini-3-flash-preview", useSearch: false },
+        { model: "gemini-2.5-flash", useSearch: false }
+      ];
 
-      for (const key of keysToTry) {
-        const apiUrl = `https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash-preview:generateContent?key=${key}`;
-        let delay = 1000;
-        for (let attempt = 0; attempt < 3; attempt++) {
-          try {
-            const resp = await fetch(apiUrl, {
-              method: "POST",
-              headers: { "Content-Type": "application/json" },
-              body: JSON.stringify(payload)
-            });
-            if (resp.ok) {
-              const data = await resp.json();
-              const cand = data?.candidates?.[0];
-              const text = cand?.content?.parts?.[0]?.text;
-              if (text) {
-                let sources = [];
-                const gm = cand?.groundingMetadata;
-                if (gm && Array.isArray(gm.groundingAttributions)) {
-                  sources = gm.groundingAttributions
-                    .map((a) => ({ uri: a.web?.uri, title: a.web?.title }))
-                    .filter((s) => s.uri && s.title);
+      for (const plan of attemptsPlan) {
+        const payload = {
+          contents: recentContents,
+          systemInstruction: { parts: [{ text: systemPrompt }] }
+        };
+        if (plan.useSearch) payload.tools = [{ google_search: {} }];
+
+        for (const key of keysToTry) {
+          const apiUrl = `https://generativelanguage.googleapis.com/v1beta/models/${plan.model}:generateContent?key=${key}`;
+          let delay = 800;
+          for (let retry = 0; retry < 2; retry++) {
+            try {
+              const resp = await fetch(apiUrl, {
+                method: "POST",
+                headers: { "Content-Type": "application/json" },
+                body: JSON.stringify(payload)
+              });
+              if (resp.ok) {
+                const data = await resp.json();
+                const cand = data?.candidates?.[0];
+                const text = cand?.content?.parts?.map((p) => p.text || "").join("").trim();
+                if (text) {
+                  aiChatHistory.push({ role: "model", parts: [{ text }] });
+                  let sources = [];
+                  const gm = cand?.groundingMetadata;
+                  if (gm && Array.isArray(gm.groundingAttributions)) {
+                    sources = gm.groundingAttributions
+                      .map((a) => ({ uri: a.web?.uri, title: a.web?.title }))
+                      .filter((s) => s.uri && s.title);
+                  }
+                  return { text, sources };
                 }
-                return { text, sources };
               }
-            }
-            if (resp.status === 400 || resp.status === 403) break;
-          } catch (_) {}
-          await new Promise((r) => setTimeout(r, delay));
-          delay *= 2;
+              if (resp.status === 400 || resp.status === 403 || resp.status === 404) break;
+            } catch (_) {}
+            await new Promise((r) => setTimeout(r, delay));
+            delay *= 2;
+          }
         }
       }
-      throw new Error("AI service busy. Please check your Gemini API key in Admin Tab 3.");
+      aiChatHistory.pop();
+      throw new Error("AI network busy right now. Please check your internet or Gemini API key in Admin Tab 3 and try again.");
     }
 
     async function handleAISubmit(e) {
@@ -3491,18 +3746,16 @@
       inp.value = "";
 
       appendAIMessage("user", q.replace(/</g, "&lt;"));
-      const loadingDiv = appendAIMessage("ai", "⏳ <em>Thinking &amp; verifying facts...</em>");
+      const loadingDiv = appendAIMessage("ai", "⏳ <em>Thinking &amp; verifying answer...</em>");
       const sendBtn = document.getElementById("ai-send-btn");
       sendBtn.disabled = true;
 
       try {
         const { text, sources } = await callGeminiWithBackoff(q);
-        const safeHtml = text
-          .replace(/</g, "&lt;")
-          .replace(/\*\*(.*?)\*\*/g, "<strong>$1</strong>");
+        const safeHtml = formatAIRichText(text);
         let srcHtml = "";
         if (sources.length > 0) {
-          srcHtml = `<div class="mt-2 pt-2 border-t border-slate-100 text-[10px] text-sky-700 space-y-0.5"><div class="font-bold">Sources:</div>${sources.slice(0, 3).map((s) => `<div>• <a href="${s.uri}" target="_blank" class="underline">${s.title}</a></div>`).join("")}</div>`;
+          srcHtml = `<div class="mt-2 pt-2 border-t border-slate-100 text-[10px] text-sky-700 space-y-0.5"><div class="font-bold">Verified Sources:</div>${sources.slice(0, 3).map((s) => `<div>• <a href="${s.uri}" target="_blank" class="underline">${s.title}</a></div>`).join("")}</div>`;
         }
         loadingDiv.innerHTML = safeHtml + srcHtml;
       } catch (err) {
