@@ -450,6 +450,9 @@
         <button onclick="switchAdminTab('cloud')" id="admin-tab-cloud" class="bg-white border border-slate-300 text-slate-800 font-bold text-xs sm:text-sm px-4 py-2.5 rounded-xl">
           3. Step-1 Cloud (Firebase) &amp; Gemini AI Setup
         </button>
+        <button onclick="switchAdminTab('extractor')" id="admin-tab-extractor" class="bg-white border border-slate-300 text-slate-800 font-bold text-xs sm:text-sm px-4 py-2.5 rounded-xl">
+          4. 📄 PDF Extractor &amp; 1000+ Qs Bank (<span id="admin-total-q-badge">415+</span>)
+        </button>
       </div>
 
       <!-- Tab 1: Payment Approvals -->
@@ -511,6 +514,87 @@
               🚀 Save &amp; Connect Firebase + Gemini Now
             </button>
           </div>
+        </div>
+      </div>
+
+      <!-- Tab 4: 336-Page PDF Question Extractor & JSON Bank Uploader -->
+      <div id="admin-panel-extractor" class="hidden bg-white rounded-3xl border border-slate-200 p-6 shadow-sm space-y-5">
+        <div class="flex flex-wrap items-center justify-between gap-3">
+          <div>
+            <span class="bg-emerald-100 text-emerald-900 text-[11px] font-black px-2.5 py-0.5 rounded-full uppercase">All Pages &bull; 1000+ Questions Engine</span>
+            <h3 class="text-lg sm:text-xl font-black text-slate-900 mt-1">📄 Extract All 1000+ Questions from PDF &amp; Sync to Paper 1 / Paper 2 Odia</h3>
+            <p class="text-xs text-slate-600">Select your PDF book (scans + text pages supported). Every MCQ and One-Liner (with 4 options) is auto-classified into Units 1–10 and saved to Firebase Cloud + downloadable JSON file.</p>
+          </div>
+          <div class="flex flex-wrap gap-2">
+            <button onclick="exportQuestionBankJson()" class="bg-slate-900 hover:bg-slate-800 text-white font-extrabold text-xs px-3.5 py-2.5 rounded-xl transition">
+              ⬇️ Download Questions JSON File
+            </button>
+            <label class="cursor-pointer bg-amber-400 hover:bg-amber-300 text-slate-950 font-black text-xs px-3.5 py-2.5 rounded-xl shadow transition">
+              ⬆️ Upload Questions JSON File
+              <input type="file" accept=".json" onchange="importQuestionBankJson(event)" class="hidden" />
+            </label>
+          </div>
+        </div>
+
+        <!-- PDF Selection & Page Range Controls -->
+        <div class="grid sm:grid-cols-2 lg:grid-cols-6 gap-3 bg-slate-50 p-4 rounded-2xl border border-slate-200">
+          <div class="lg:col-span-2">
+            <label class="block text-xs font-extrabold text-slate-700 mb-1">1. Choose Book / PYQ PDF File</label>
+            <input id="pdf-extractor-file" type="file" accept="application/pdf" class="w-full text-xs file:mr-2.5 file:py-2 file:px-3 file:rounded-xl file:border-0 file:font-bold file:bg-indigo-600 file:text-white bg-white border border-slate-300 rounded-xl p-1" />
+          </div>
+          <div>
+            <label class="block text-xs font-extrabold text-slate-700 mb-1">2. Target Paper</label>
+            <select id="pdf-extractor-paper" class="w-full px-3 py-2 rounded-xl border border-slate-300 bg-white text-xs font-bold">
+              <option value="paper1">Paper 1 (General • Units 1–10)</option>
+              <option value="paper2_odia">Paper 2 Odia (ଓଡ଼ିଆ)</option>
+            </select>
+          </div>
+          <div>
+            <label class="block text-xs font-extrabold text-slate-700 mb-1">3. Unit (Auto or Specific)</label>
+            <select id="pdf-extractor-unit" class="w-full px-3 py-2 rounded-xl border border-slate-300 bg-white text-xs font-bold">
+              <option value="auto">Auto-Detect Unit</option>
+              <option value="0">Unit 1: Teaching Aptitude</option>
+              <option value="1">Unit 2: Research Aptitude</option>
+              <option value="3">Unit 4: Communication</option>
+              <option value="4">Unit 5: Math &amp; Reasoning</option>
+              <option value="5">Unit 6: Logical Reasoning</option>
+              <option value="7">Unit 8: ICT</option>
+              <option value="8">Unit 9: Environment</option>
+              <option value="9">Unit 10: Higher Education</option>
+            </select>
+          </div>
+          <div>
+            <label class="block text-xs font-extrabold text-slate-700 mb-1">4. Start &rarr; End Page</label>
+            <div class="flex items-center gap-1.5">
+              <input id="pdf-start-page" type="number" min="1" value="1" class="w-1/2 px-2.5 py-2 rounded-xl border border-slate-300 text-xs font-bold" />
+              <input id="pdf-end-page" type="number" min="1" value="336" class="w-1/2 px-2.5 py-2 rounded-xl border border-slate-300 text-xs font-bold" />
+            </div>
+          </div>
+          <div class="flex items-end gap-2">
+            <button id="pdf-extract-start-btn" onclick="startPdfBulkExtraction()" class="flex-1 bg-emerald-600 hover:bg-emerald-700 text-white font-black text-xs py-2.5 px-3 rounded-xl shadow transition">
+              🚀 Fast Extract All
+            </button>
+            <button id="pdf-extract-stop-btn" onclick="stopPdfBulkExtraction()" class="hidden bg-rose-600 hover:bg-rose-700 text-white font-black text-xs py-2.5 px-3 rounded-xl shadow transition">
+              ⏹ Stop
+            </button>
+          </div>
+        </div>
+
+        <!-- Live Extraction Progress Bar -->
+        <div id="pdf-extractor-progress-wrap" class="hidden p-4 rounded-2xl bg-indigo-950 text-white space-y-2">
+          <div class="flex items-center justify-between text-xs font-bold">
+            <span id="pdf-progress-status">Initializing PDF.js &amp; Extraction Engine...</span>
+            <span id="pdf-progress-count" class="text-amber-300 font-black">0 Questions Extracted</span>
+          </div>
+          <div class="w-full h-2.5 bg-white/15 rounded-full overflow-hidden">
+            <div id="pdf-progress-bar" class="h-full bg-gradient-to-r from-amber-400 to-emerald-400 transition-all duration-300" style="width: 2%"></div>
+          </div>
+        </div>
+
+        <!-- Unit-Wise Live Question Count Grid -->
+        <div class="space-y-2">
+          <div class="text-xs font-black uppercase tracking-wider text-slate-500">Live Question Count Per Unit (Paper 2 Odia &amp; Paper 1)</div>
+          <div id="extractor-unit-stats" class="grid grid-cols-2 sm:grid-cols-5 gap-2.5 text-xs"></div>
         </div>
       </div>
     </section>
@@ -921,31 +1005,67 @@
     // 4. DEDICATED UNIT-BY-UNIT QUESTION BANKS (NO CROSS-UNIT REPETITION!)
     // =========================================================================
     const PAPER1_EXACT_PYQS = {
-      0: [ // Unit 1: Teaching Aptitude
-        { q: "Classroom communication of a teacher rests on the principle of:", opts: ["Infotainment", "Edutainment", "Entertainment", "Power equation"], ans: 1, exp: "Edutainment (Education + Entertainment) makes classroom learning engaging and effective.", tag: "UGC NET Dec 2012" },
-        { q: "For an efficient and durable learning, the learner should have:", opts: ["Ability to learn only", "Requisite level of motivation only", "Opportunities to learn only", "Desired level of ability and motivation"], ans: 3, exp: "Durable learning requires both cognitive ability and intrinsic/extrinsic motivation.", tag: "UGC NET Dec 2012" },
-        { q: "Which one is the highest order of learning according to Gagne's hierarchy?", opts: ["Chain learning", "Problem-solving learning", "Stimulus-response learning", "Conditioned-reflex learning"], ans: 1, exp: "Problem-solving learning sits at the apex of Robert Gagne's 8-stage learning hierarchy.", tag: "UGC NET June 2013" },
-        { q: "Nowadays, the most effective mode of learning combining classroom and online instruction is:", opts: ["Self-study", "Face-to-face learning", "e-Learning", "Blended learning"], ans: 3, exp: "Blended learning integrates face-to-face classroom interaction with digital/online resources.", tag: "UGC NET June 2013" },
-        { q: "Which type of evaluation assesses learning progress to provide continuous feedback during instruction?", opts: ["Placement evaluation", "Formative evaluation", "Diagnostic evaluation", "Summative evaluation"], ans: 1, exp: "Formative evaluation monitors ongoing progress during instruction to provide immediate feedback.", tag: "UGC NET Sep 2013" },
-        { q: "Micro-teaching is best defined as:", opts: ["Macro-teaching in large halls", "Team teaching by two professors", "Cooperative peer teaching", "A scaled-down teaching situation in time and class size"], ans: 3, exp: "Dwight Allen defined micro-teaching as a scaled-down teaching encounter (5–10 mins, 5–10 students) to master specific skills.", tag: "UGC NET Sep 2013" },
-        { q: "The most appropriate psychological meaning of learning is:", opts: ["Acquisition of skills", "Modification of behaviour", "Personal adjustment", "Inculcation of knowledge"], ans: 1, exp: "In educational psychology, learning is defined as a relatively permanent modification of behaviour through experience.", tag: "UGC NET Dec 2013" },
-        { q: "Which one of the following is considered a sign of motivated teaching?", opts: ["Students asking questions", "Maximum attendance of students", "Pin-drop silence in the classroom", "Students taking mechanical notes"], ans: 0, exp: "Active questioning by students indicates curiosity, engagement, and motivated teaching.", tag: "UGC NET June 2014" },
-        { q: "Dyslexia is primarily associated with:", opts: ["Mental disorder", "Behavioural disorder", "Reading disorder", "Writing disorder"], ans: 2, exp: "Dyslexia is a specific learning difficulty characterized by trouble with accurate/fluent word recognition and reading.", tag: "UGC NET June 2014" },
-        { q: "Which of the following is NOT a prescribed level of teaching?", opts: ["Memory level (Herbart)", "Understanding level (Morrison)", "Reflective level (Hunt)", "Differentiation level"], ans: 3, exp: "The three classical levels of teaching are Memory, Understanding, and Reflective levels.", tag: "UGC NET Dec 2014" },
-        { q: "Diagnostic evaluation ascertains:", opts: ["Student performance at the beginning of instructions", "Learning progress during instructions", "Degree of achievement at the end", "Causes and remedies of persistent learning problems during instructions"], ans: 3, exp: "Diagnostic evaluation identifies the root causes of persistent learning difficulties and prescribes remedies.", tag: "UGC NET Dec 2014" },
-        { q: "Under Bloom's Taxonomy, which of the following is the highest level of cognitive ability?", opts: ["Knowing", "Understanding", "Analysing", "Evaluating"], ans: 3, exp: "Among Knowing, Understanding, Analysing, and Evaluating, Evaluating is the highest cognitive level.", tag: "UGC NET June 2015" },
-        { q: "As Chairman of an independent commission on education, Jacques Delors' report to UNESCO was titled:", opts: ["International Commission on Education Report", "Millennium Development Report", "Learning: The Treasure Within", "World Declaration on Education for All"], ans: 2, exp: "The 1996 Delors Report to UNESCO is titled 'Learning: The Treasure Within' (4 Pillars of Education).", tag: "UGC NET Dec 2015" },
-        { q: "Which one of the following is a key behaviour in effective teaching?", opts: ["Using student ideas and contribution", "Structuring", "Instructional variety", "Questioning"], ans: 2, exp: "Gary Borich identified Lesson Clarity, Instructional Variety, Teacher Task Orientation, Engagement, and Student Success Rate as the 5 Key Behaviours.", tag: "UGC NET Nov 2017" },
-        { q: "The interaction between a teacher and students creates a Zone of Proximal:", opts: ["Difference", "Confusion", "Development", "Distortion"], ans: 2, exp: "Lev Vygotsky introduced the Zone of Proximal Development (ZPD) — the gap between independent ability and guided potential.", tag: "UGC NET Nov 2017" },
-        { q: "Who among the following proposed the theory of 'Multiple Intelligences'?", opts: ["Sigmund Freud", "Howard Gardner", "Albert Einstein", "Jean Piaget"], ans: 1, exp: "Howard Gardner proposed Multiple Intelligences (linguistic, logical-mathematical, spatial, musical, bodily-kinesthetic, interpersonal, intrapersonal, naturalistic).", tag: "UGC NET Dec 2018" },
-        { q: "According to Jean Piaget, how many stages of cognitive development are there?", opts: ["2", "4", "6", "8"], ans: 1, exp: "Piaget's 4 stages: Sensorimotor (0–2), Preoperational (2–7), Concrete Operational (7–11), and Formal Operational (11+).", tag: "UGC NET Dec 2018" },
-        { q: "Which among the following is a cognitive characteristic of a learner?", opts: ["Sensory perception", "Belief", "Academic self-concept", "Level of visual literacy"], ans: 3, exp: "Level of visual literacy directly relates to how a learner processes, interprets, and encodes cognitive information.", tag: "UGC NET Dec 2018" },
-        { q: "SWAYAM Prabha is a group of DTH channels devoted to telecasting high-quality educational programmes 24x7 using:", opts: ["GSAT-15 satellite", "INSAT-3D satellite", "EDUSAT-1", "CARTOSAT-2"], ans: 0, exp: "SWAYAM Prabha uses the GSAT-15 satellite to broadcast curriculum-based educational content 24x7.", tag: "UGC NET PYQ" },
-        { q: "In which teaching method is learner participation made optimal and proactive?", opts: ["Discussion method", "Buzz session method", "Brainstorming session method", "Project method"], ans: 3, exp: "The Project Method (Kilpatrick) engages learners actively in real-world planning, execution, and evaluation.", tag: "UGC NET Jan 2017" },
-        { q: "Norm-referenced testing interprets a student's score by comparing it with:", opts: ["A fixed mastery criterion", "The performance of a peer group", "Pre-instructional baseline", "Teacher's subjective expectation"], ans: 1, exp: "Norm-referenced tests rank students relative to a normative peer group.", tag: "UGC NET PYQ" },
-        { q: "Heuristic method of teaching, emphasizing self-discovery by the student, was propounded by:", opts: ["H. E. Armstrong", "W. H. Kilpatrick", "John Dewey", "Maria Montessori"], ans: 0, exp: "Prof. H. E. Armstrong developed the Heuristic ('I discover') method of science teaching.", tag: "UGC NET PYQ" },
-        { q: "Andragogy refers specifically to the science and art of:", opts: ["Teaching young children", "Helping adults learn", "Remedial special education", "Automated machine testing"], ans: 1, exp: "Malcolm Knowles popularized Andragogy as the theory and practice of adult education.", tag: "UGC NET PYQ" },
-        { q: "Which evaluation is conducted at the start of a course to check entry-level prerequisites?", opts: ["Placement evaluation", "Summative evaluation", "Diagnostic evaluation", "Ipsative evaluation"], ans: 0, exp: "Placement evaluation determines entry behaviour and assigns learners to appropriate tracks.", tag: "UGC NET PYQ" }
+      0: [ // Unit 1: Teaching Aptitude (Curated from Paper1- Teaching Aptitude.pdf)
+        { q: "Which level of teaching is primarily thoughtless and relies strictly on stimulus-response conditioning and memorization?", opts: ["Reflective Level", "Understanding Level", "Memory Level", "Autonomous Development Level"], ans: 2, exp: "Memory level (Herbartian model) is the lowest level of teaching where factual retention, rote learning, and recall are prioritized without deep comprehension.", tag: "Teaching Aptitude • Q1" },
+        { q: "In which level of teaching does the teacher strive to help learners see relationships between principles and isolated facts?", opts: ["Memory Level", "Understanding Level", "Reflective Level", "Conditioned Level"], ans: 1, exp: "Morrison's Understanding level focuses on grasping concepts, general principles, rule applications, and recognizing patterns among facts.", tag: "Teaching Aptitude • Q2" },
+        { q: "The reflective level of teaching propounded by Hunt requires a classroom climate that is:", opts: ["Authoritarian and rigid", "Laissez-faire without guidance", "Democratic, open, and problem-oriented", "Dominated purely by teacher talk"], ans: 2, exp: "Reflective teaching demands an open, inquiring, democratic atmosphere where learners feel free to investigate real problems and hypothesize solutions.", tag: "Teaching Aptitude • Q3" },
+        { q: "Which of the following sequence represents Morrison's five steps of Understanding Level Teaching?", opts: ["Exploration → Presentation → Assimilation → Organization → Recitation", "Preparation → Presentation → Association → Generalization → Application", "Planning → Execution → Reflection → Revision → Assessment", "Orientation → Feedback → Reinforcement → Testing → Remediation"], ans: 0, exp: "Morrison established these five explicit pedagogical cycles: Exploration, Presentation, Assimilation, Organization, and Recitation.", tag: "Teaching Aptitude • Q4" },
+        { q: "According to Gagne's hierarchy of learning, which condition represents the highest cognitive level of learning?", opts: ["Rule learning", "Concept learning", "Problem-solving", "Principle learning"], ans: 2, exp: "In Gagné's 8-stage hierarchy, problem solving is the apex, relying upon the prerequisite mastery of concepts and rules.", tag: "Teaching Aptitude • Q5" },
+        { q: "What is the fundamental difference between Pedagogy and Andragogy?", opts: ["Pedagogy is learner-led; Andragogy is instructor-led", "Pedagogy is child-centric; Andragogy is adult-centric and self-directed", "Pedagogy involves higher education; Andragogy involves primary schools", "Andragogy relies purely on external punishment"], ans: 1, exp: "Malcolm Knowles defined Andragogy as the art and science of helping adults learn, characterized by self-concept, experiential focus, and internal motivation.", tag: "Teaching Aptitude • Q6" },
+        { q: "In Heutagogy, the learning is described as:", opts: ["Teacher-directed learning", "Self-determined learning", "Machine-directed instruction", "Passive observation"], ans: 1, exp: "Formulated by Hase and Kenyon, Heutagogy extends andragogy into true self-determined learning where learners negotiate both curriculum and assessment.", tag: "Teaching Aptitude • Q7" },
+        { q: "In teaching, the term 'Scaffolding' is grounded in the theoretical framework of:", opts: ["B.F. Skinner's Operant Conditioning", "Lev Vygotsky's Socio-cultural Theory", "Edward Thorndike's Connectionism", "Ivan Pavlov's Classical Conditioning"], ans: 1, exp: "Scaffolding works within Vygotsky's Zone of Proximal Development (ZPD), providing temporary expert structure until learner self-reliance is achieved.", tag: "Teaching Aptitude • Q8" },
+        { q: "Formative evaluation differs primarily from summative evaluation because it:", opts: ["Occurs at the termination of the semester to certify grades", "Provides real-time feedback during instructional delivery to diagnose gaps", "Assesses statewide standardized merit lists exclusively", "Is conducted only by external university examiners"], ans: 1, exp: "Formative evaluation takes place continuously 'for learning' to guide pedagogical adjustments, whereas summative evaluation judges the cumulative product 'of learning'.", tag: "Teaching Aptitude • Q9" },
+        { q: "When an evaluation assesses whether a candidate possesses the required prerequisite skills before entering a program, it is:", opts: ["Placement Evaluation", "Summative Evaluation", "Ipsative Evaluation", "Diagnostic Evaluation"], ans: 0, exp: "Placement evaluation determines entry behaviors, foundational competencies, and appropriate placement within a curricular stream.", tag: "Teaching Aptitude • Q10" },
+        { q: "In the revised Bloom's taxonomy (Anderson & Krathwohl, 2001), what order of cognitive skills is correct from lowest to highest?", opts: ["Remembering → Understanding → Applying → Analyzing → Evaluating → Creating", "Remembering → Applying → Understanding → Evaluating → Analyzing → Creating", "Understanding → Remembering → Applying → Evaluating → Analyzing → Creating", "Knowledge → Comprehension → Application → Analysis → Synthesis → Evaluation"], ans: 0, exp: "The 2001 taxonomy revised nouns to verbs and elevated Creating above Evaluating as the topmost cognitive operation.", tag: "Teaching Aptitude • Q11" },
+        { q: "A teacher prepares a test where questions strictly match specific behavioral objectives without comparing examinees to each other. This is:", opts: ["Norm-Referenced Test", "Criterion-Referenced Test", "Standardized Percentile Test", "Ipsative Curve Test"], ans: 1, exp: "Criterion-Referenced Tests measure mastery against explicit standards rather than ranking students against their peers.", tag: "Teaching Aptitude • Q12" },
+        { q: "Which quadrant of the SWAYAM online education platform handles peer doubt clearance and discussions?", opts: ["Quadrant 1 (e-Tutorial)", "Quadrant 2 (e-Content)", "Quadrant 3 (Discussion Forum)", "Quadrant 4 (Assessment)"], ans: 2, exp: "Quadrant 3 is the dedicated asynchronous discussion forum where course coordinators and teaching assistants clarify student questions.", tag: "Teaching Aptitude • Q13" },
+        { q: "Which National Coordinator is tasked with coordinating teacher training programs on the SWAYAM platform?", opts: ["NPTEL", "NITTTR", "IIMB", "IGNOU"], ans: 1, exp: "National Institute of Technical Teachers Training and Research (NITTTR) oversees Teacher Training programmes on SWAYAM.", tag: "Teaching Aptitude • Q14" },
+        { q: "Under the Choice Based Credit System (CBCS), what is an 'Elective Course chosen generally from an unrelated discipline' called?", opts: ["Discipline Specific Elective (DSE)", "Generic Elective (GE)", "Ability Enhancement Compulsory Course (AECC)", "Core Course (CC)"], ans: 1, exp: "Generic Electives (GE) are interdisciplinary options chosen from other subject pools to foster broad intellectual exposure.", tag: "Teaching Aptitude • Q15" },
+        { q: "The concept of 'Microteaching' was introduced at Stanford University by:", opts: ["B.K. Passi", "Dwight W. Allen", "Jerome Bruner", "Jean Piaget"], ans: 1, exp: "Dwight Allen developed microteaching in 1963 as a scaled-down teacher-training technique focused on mastering discrete instructional skills.", tag: "Teaching Aptitude • Q16" },
+        { q: "In the standard Indian Microteaching cycle (NCERT model), what is the total duration allotted for one complete cycle?", opts: ["24 minutes", "36 minutes", "45 minutes", "60 minutes"], ans: 1, exp: "The NCERT microteaching cycle takes 36 minutes: Teach (6m), Feedback (6m), Re-plan (12m), Re-teach (6m), and Re-feedback (6m).", tag: "Teaching Aptitude • Q17" },
+        { q: "Which of the following is an affective domain objective in education?", opts: ["Analyzing an argument for logical fallacies", "Internalizing values of social justice and equity", "Calibrating a laboratory microscope correctly", "Reciting a formula from memory"], ans: 1, exp: "The affective domain deals with attitudes, values, dispositions, and ethical commitments.", tag: "Teaching Aptitude • Q18" },
+        { q: "In Flanders' Interaction Analysis Categories (FIAC), how many categories represent 'Teacher Talk'?", opts: ["5 categories", "7 categories", "8 categories", "10 categories"], ans: 1, exp: "Out of 10 total categories in FIAC, 7 belong to Teacher Talk (4 indirect influence, 3 direct influence), 2 to Student Talk, and 1 to Silence/Confusion.", tag: "Teaching Aptitude • Q19" },
+        { q: "What is a key feature of 'Criterion-Referenced Assessment'?", opts: ["Results are interpreted using percentile ranks", "Scores report how far a learner is from a defined cut-off standard", "Grading follows a normal Gaussian bell curve", "High scores depend entirely on peer failures"], ans: 1, exp: "Criterion-referenced testing gauges mastery of pre-established benchmarks independently of peer distributions.", tag: "Teaching Aptitude • Q20" },
+        { q: "Which teaching method is explicitly teacher-centered?", opts: ["Inquiry-based learning", "Expository lecture method", "Jigsaw cooperative method", "Open project method"], ans: 1, exp: "In direct expository lecturing, the teacher acts as the primary disseminator of information with students remaining largely passive recipients.", tag: "Teaching Aptitude • Q21" },
+        { q: "The maxim of teaching 'From Concrete to Abstract' is especially aligned with which psychological principle?", opts: ["Piaget's cognitive developmental stages", "Skinner's schedule of reinforcement", "Watson's classical behaviorism", "Hull's drive reduction theory"], ans: 0, exp: "Jean Piaget demonstrated that humans understand tangible, physical realities before progressing to abstract hypotheses.", tag: "Teaching Aptitude • Q22" },
+        { q: "In an institutional context, what does LMS stand for?", opts: ["Learner Measurement Standard", "Learning Management System", "Lesson Monitoring Software", "Linear Methodological Syllabus"], ans: 1, exp: "An LMS (e.g., Moodle, Canvas) is a software application for the administration, documentation, tracking, and delivery of educational courses.", tag: "Teaching Aptitude • Q23" },
+        { q: "What does the term 'Epistemology' investigate in educational philosophy?", opts: ["Nature of values and morals", "Nature, sources, and validity of knowledge", "Nature of physical universe reality", "Physical classroom layout structures"], ans: 1, exp: "Epistemology is the philosophical branch examining the origin, nature, validity, and limits of human knowledge.", tag: "Teaching Aptitude • Q24" },
+        { q: "Which characteristic is typical of an 'Adolescent Learner' regarding socio-emotional development?", opts: ["Complete absence of peer influence", "Search for identity and heightened peer group dependence", "Total adherence to parental dogma", "Lack of capacity for abstract thought"], ans: 1, exp: "Erik Erikson identified the identity versus role confusion stage in adolescence, marked by strong peer affiliation and personal identity development.", tag: "Teaching Aptitude • Q25" },
+        { q: "In the CBCS system, how many grade points are assigned to the letter grade 'A+' (Excellent)?", opts: ["10", "9", "8", "7"], ans: 1, exp: "Under the UGC 10-point scale: O=10, A+=9, A=8, B+=7, B=6, C=5, P=4 and F=0.", tag: "Teaching Aptitude • Q26" },
+        { q: "Which of the following is a non-projected three-dimensional teaching aid?", opts: ["Slide projector", "Overhead projector (OHP)", "Working mock-up model", "PowerPoint slide"], ans: 2, exp: "Physical mock-ups and specimens are 3D aids that do not require optical projection to display physical structure.", tag: "Teaching Aptitude • Q27" },
+        { q: "Dale's Cone of Experience ranks learning experiences from concrete to abstract. Which level sits at the base (most concrete)?", opts: ["Verbal Symbols", "Direct Purposeful Experiences", "Visual Symbols", "Radio and Recordings"], ans: 1, exp: "Edgar Dale's Cone places Direct Purposeful Experiences (hands-on real experiences) at the base, and verbal/textual symbols at the pinnacle.", tag: "Teaching Aptitude • Q28" },
+        { q: "What is a key feature of asynchronous online discussions?", opts: ["All participants must be logged in simultaneously", "Students can reflect and reply at their own time and convenience", "No written records can be maintained", "Live webcam feed is mandatory"], ans: 1, exp: "Asynchronous communication allows time-independent reflection, enabling learners to participate flexibly without concurrent attendance.", tag: "Teaching Aptitude • Q29" },
+        { q: "When a teacher tests a hypothesis with students in their own classroom to solve an immediate local pedagogical difficulty, it is:", opts: ["Pure Basic Research", "Action Research", "Longitudinal Historical Survey", "Fundamental Theory Generation"], ans: 1, exp: "Action research is practitioner-driven research aimed at solving immediate, localized classroom problems through cyclical reflection.", tag: "Teaching Aptitude • Q30" },
+        { q: "What is the main characteristic of a field-independent learner?", opts: ["Highly influenced by peer social contexts", "Analytical approach, focusing on specific details separate from context", "Preferring group work over individual projects", "Heavily dependent on constant teacher encouragement"], ans: 1, exp: "Field-independent learners separate distinct elements from their background, demonstrating strong analytical and autonomous problem-solving capabilities.", tag: "Teaching Aptitude • Q31" },
+        { q: "Which of the following is considered an indirect teaching strategy?", opts: ["Expository lecturing", "Guided discovery and inquiry", "Drill and practice worksheets", "Direct instruction demonstrations"], ans: 1, exp: "Indirect teaching places students in active exploratory roles, with teachers guiding inquiry rather than delivering explicit answers.", tag: "Teaching Aptitude • Q32" },
+        { q: "Which national institution is the nodal coordinator for secondary school education courses on SWAYAM?", opts: ["UGC", "NCERT", "AICTE", "IIMB"], ans: 1, exp: "NCERT (and NIOS for out-of-school open schooling) oversees the design and delivery of school courses on SWAYAM.", tag: "Teaching Aptitude • Q33" },
+        { q: "A test is termed 'Valid' if and only if it:", opts: ["Produces the same score on repeated administration", "Accurately measures what it purports to measure", "Can be graded quickly by an automated machine", "Is accepted by all students without objection"], ans: 1, exp: "Validity refers to whether an assessment instrument truly measures the targeted construct, competency, or learning outcome.", tag: "Teaching Aptitude • Q34" },
+        { q: "Which learning theory is built upon operant conditioning and reinforcement schedules?", opts: ["Piagetian constructivism", "Skinnerian behaviorism", "Bandura's social learning", "Bruner's discovery model"], ans: 1, exp: "B.F. Skinner developed operant conditioning, showing how voluntary behaviors are reinforced or extinguished through systematic feedback.", tag: "Teaching Aptitude • Q36" },
+        { q: "An assessment that compares a student's present score to their own previous test performance is known as:", opts: ["Norm-referenced assessment", "Ipsative assessment", "Criterion-referenced assessment", "External summative assessment"], ans: 1, exp: "Ipsative evaluation measures self-referential progress over time, highlighting individual growth rather than competitive standing.", tag: "Teaching Aptitude • Q38" },
+        { q: "In which method of teaching do students learn through discovery under minimal direct instruction?", opts: ["Direct instruction", "Heuristic method", "Expository lecture", "Rote recitation"], ans: 1, exp: "The Heuristic method (H.E. Armstrong) encourages students to discover principles independently through investigation.", tag: "Teaching Aptitude • Q40" },
+        { q: "In a flipped classroom model, which activity typically takes place inside the classroom?", opts: ["Listening to passive introductory video lectures", "Active problem-solving, debates, and collaborative applications", "Silent solitary textbook reading", "Mechanical memorization drills"], ans: 1, exp: "Basic instructional input is delivered digitally before class, dedicating valuable in-person class time to discussions, analysis, and problem-solving.", tag: "Teaching Aptitude • Q42" },
+        { q: "In teaching, 'Advance Organizers' were conceptualized by:", opts: ["David Ausubel", "Jean Piaget", "Carl Rogers", "B.F. Skinner"], ans: 0, exp: "David Ausubel developed Advance Organizers to introduce cognitive frameworks that link new content with learners' existing knowledge.", tag: "Teaching Aptitude • Q60" },
+        { q: "In classroom management, what does the 'Pygmalion Effect' suggest?", opts: ["Higher teacher expectations lead to improved student performance", "Strict corporal punishment improves memory retention", "Noise in the classroom reduces IQ scores permanently", "Students learn better without any teacher interaction"], ans: 0, exp: "The Pygmalion Effect (Rosenthal & Jacobson) demonstrates that high educator expectations positively influence student academic growth.", tag: "Teaching Aptitude • Q67" },
+        { q: "In experiential learning, David Kolb proposes a four-stage cycle. Which of the following is the correct order?", opts: ["Concrete Experience → Reflective Observation → Abstract Conceptualization → Active Experimentation", "Active Experimentation → Concrete Experience → Abstract Conceptualization → Reflective Observation", "Reflective Observation → Abstract Conceptualization → Concrete Experience → Active Experimentation", "Abstract Conceptualization → Active Experimentation → Reflective Observation → Concrete Experience"], ans: 0, exp: "Kolb's model moves cyclically: having an experience, reflecting on it, formulating abstract concepts, and testing them in new settings.", tag: "Teaching Aptitude • Q72" },
+        { q: "The term 'Pedagogy of the Oppressed', which emphasizes critical consciousness (conscientization), was authored by:", opts: ["Paulo Freire", "John Dewey", "Jean Piaget", "Maria Montessori"], ans: 0, exp: "Paulo Freire critiqued the passive 'banking model' of education, advocating critical pedagogy where dialogue empowers learners to challenge social conditions.", tag: "Teaching Aptitude • Q77" },
+        { q: "What does the 'Halo Effect' refer to in the context of student evaluation?", opts: ["An overall impression of a student favorably biasing the teacher's assessment of their specific answers", "Clear lighting around the examination room desk", "Evaluating answer sheets strictly based on statistical software", "Awarding identical marks to all members of a family"], ans: 0, exp: "The halo effect is a cognitive bias where an evaluator's general positive impression influences their scoring of specific, unrelated competencies.", tag: "Teaching Aptitude • Q78" },
+        { q: "What is the fundamental feature of the 'Synectics' instructional model developed by William Gordon?", opts: ["Use of metaphors and analogies to foster creative problem-solving", "Pure algorithmic repetitive arithmetic drills", "Silent isolated essay writing", "Rote memorization of scientific terminology"], ans: 0, exp: "Synectics connects disparate concepts through metaphorical thinking and analogies to break mental blocks and inspire creative insights.", tag: "Teaching Aptitude • Q89" },
+        { q: "In modern instructional design, the acronym ADDIE stands for:", opts: ["Analysis, Design, Development, Implementation, Evaluation", "Assessment, Delivery, Demonstration, Integration, Examination", "Allocation, Direction, Discovery, Inquiry, Execution", "Association, Deduction, Demonstration, Induction, Evaluation"], ans: 0, exp: "ADDIE is a foundational instructional systems design framework comprising Analysis, Design, Development, Implementation, and Evaluation.", tag: "Teaching Aptitude • Q95" },
+        { q: "According to Jerome Bruner, learning progresses through which three sequential modes of representation?", opts: ["Enactive → Iconic → Symbolic", "Symbolic → Iconic → Enactive", "Sensory Motor → Preoperational → Formal", "Concrete → Abstract → Formal"], ans: 0, exp: "Bruner's three modes represent knowledge: action-based (enactive), image-based (iconic), and language/code-based (symbolic).", tag: "Teaching Aptitude • Q105" },
+        { q: "In classroom management, 'Withitness' is a term coined by Jacob Kounin to describe:", opts: ["The teacher's awareness of what is happening in all parts of the classroom at all times", "Student attendance monitoring via biometric logs", "Rigid adherence to textbook lesson scripts", "Collaborative group discussion rules"], ans: 0, exp: "Kounin defined 'withitness' as a teacher's continual perceptual awareness of student activities and behavior across the entire learning space.", tag: "Teaching Aptitude • Q113" },
+        { q: "What is the core focus of the 'Reciprocal Teaching' technique developed by Annemarie Palincsar and Ann Brown?", opts: ["Silent copying from the chalkboard", "Dialogue-based reading comprehension using predicting, questioning, clarifying, and summarizing", "Physical education gymnastics", "Teacher-dominated expository lectures"], ans: 1, exp: "Reciprocal Teaching structures group dialogues where teachers and students take turns leading discussions using four cognitive strategies.", tag: "Teaching Aptitude • Q133" },
+        { q: "What does the pedagogical acronym TPACK stand for?", opts: ["Technological Pedagogical Content Knowledge", "Technical Practice and Curriculum Knowledge", "Teaching Practical Ability and Classroom Know-how", "Total Professional Academic Content Knowledge"], ans: 0, exp: "Mishra and Koehler's TPACK framework describes the essential intersection of Content, Pedagogy, and Technology in modern digital teaching.", tag: "Teaching Aptitude • Q153" },
+        { q: "In instructional technology, what does the SAMR model classify?", opts: ["Student Attendance Monitoring Records", "Levels of technology integration: Substitution, Augmentation, Modification, Redefinition", "Standard Academic Management Regulations", "Scientific Audio Media Recording"], ans: 1, exp: "Ruben Puentedura's SAMR framework guides educators in transitioning from technology as direct task substitution to redefining learning experiences.", tag: "Teaching Aptitude • Q173" },
+        { q: "In the 5E Instructional Model (Bybee), what is the correct chronological order of pedagogical stages?", opts: ["Engage → Explore → Explain → Elaborate → Evaluate", "Explore → Engage → Elaborate → Explain → Evaluate", "Evaluate → Engage → Explore → Explain → Elaborate", "Engage → Explain → Explore → Evaluate → Elaborate"], ans: 0, exp: "Rodger Bybee's constructivist 5E model moves systematically: Engage, Explore, Explain, Elaborate, and Evaluate.", tag: "Teaching Aptitude • Q378" },
+        { q: "According to George Miller's classic psychological metric, what is the capacity limit of short-term working memory?", opts: ["7 ± 2 chunks", "2 ± 1 chunks", "15 ± 3 chunks", "Unlimited capacity"], ans: 0, exp: "Miller's classic work established that humans can hold approximately 5 to 9 meaningful chunks of information in working memory at once.", tag: "Teaching Aptitude • Q442" },
+        { q: "Assertion (A): Reflective level of teaching is considered the highest and most thoughtful level of the teaching-learning continuum.\nReason (R): It enables learners to identify, analyze, and solve real-life problems through critical reflection and self-directed inquiry.", opts: ["Both (A) and (R) are true, and (R) is the correct explanation of (A)", "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A)", "(A) is true, but (R) is false", "(A) is false, but (R) is true"], ans: 0, exp: "Hunt's reflective level demands high cognitive involvement where problem-raising and problem-solving stimulate critical, autonomous thought.", tag: "Teaching Aptitude A-R • Q1" },
+        { q: "Assertion (A): The Pygmalion Effect demonstrates that teacher expectations can act as a self-fulfilling prophecy in the classroom.\nReason (R): Higher teacher expectations lead to more supportive non-verbal cues, richer feedback, and greater academic encouragement for students.", opts: ["Both (A) and (R) are true, and (R) is the correct explanation of (A)", "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A)", "(A) is true, but (R) is false", "(A) is false, but (R) is true"], ans: 0, exp: "Rosenthal and Jacobson established that positive educator expectations alter teacher behavior favorably, directly enhancing student performance.", tag: "Teaching Aptitude A-R • Q16" },
+        { q: "Assertion (A): SWAYAM PRABHA is an entirely web-based internet portal that cannot be accessed without continuous high-speed broadband.\nReason (R): SWAYAM PRABHA is a group of DTH channels devoted to telecasting high-quality educational programs 24/7 using the GSAT-15 satellite.", opts: ["Both (A) and (R) are true, and (R) is the correct explanation of (A)", "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A)", "(A) is true, but (R) is false", "(A) is false, but (R) is true"], ans: 3, exp: "SWAYAM PRABHA uses satellite television broadcast (DTH) requiring only a dish receiver, overcoming internet connectivity limitations. Thus (A) is false and (R) is true.", tag: "Teaching Aptitude A-R • Q20" },
+        { q: "Assertion (A): A reliable test is always valid.\nReason (R): Reliability ensures consistency of test scores upon repeated administrations under identical conditions.", opts: ["Both (A) and (R) are true, and (R) is the correct explanation of (A)", "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A)", "(A) is true, but (R) is false", "(A) is false, but (R) is true"], ans: 3, exp: "Reliability does not guarantee validity. A test can consistently yield identical wrong results (e.g., a broken weighing scale). Thus (A) is false and (R) is true.", tag: "Teaching Aptitude A-R • Q25" },
+        { q: "Assertion (A): Constructive Alignment requires synchronization between intended learning outcomes, teaching activities, and assessment tasks.\nReason (R): John Biggs proposed that learners construct meaning through learning activities, which must be tested using tasks directly reflecting the target outcome.", opts: ["Both (A) and (R) are true, and (R) is the correct explanation of (A)", "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A)", "(A) is true, but (R) is false", "(A) is false, but (R) is true"], ans: 0, exp: "Biggs' constructive alignment theory directly links outcomes, pedagogy, and assessment, confirming that (R) is the accurate justification of (A).", tag: "Teaching Aptitude A-R • Q32" },
+        { q: "Assertion (A): The Jigsaw cooperative technique reduces classroom competition and enhances intergroup cooperation.\nReason (R): In Jigsaw, each student becomes an 'expert' on one subtopic and must teach it to their home group to achieve the collective goal.", opts: ["Both (A) and (R) are true, and (R) is the correct explanation of (A)", "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A)", "(A) is true, but (R) is false", "(A) is false, but (R) is true"], ans: 0, exp: "Elliot Aronson developed the Jigsaw classroom to build positive interdependence: no group member can succeed without the contributions of every peer.", tag: "Teaching Aptitude A-R • Q36" },
+        { q: "Assertion (A): Open Educational Resources (OER) carry licenses that permit the 5R activities (Retain, Reuse, Revise, Remix, Redistribute).\nReason (R): OER materials are proprietary products locked behind commercial publisher subscriptions.", opts: ["Both (A) and (R) are true, and (R) is the correct explanation of (A)", "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A)", "(A) is true, but (R) is false", "(A) is false, but (R) is true"], ans: 2, exp: "OER resources are open-licensed (e.g., Creative Commons) to facilitate free adaptation. They are never locked behind paywalls. Thus (A) is true and (R) is false.", tag: "Teaching Aptitude A-R • Q43" },
+        { q: "Assertion (A): DIKSHA is a national digital platform for school education in India.\nReason (R): It provides QR-coded energized textbooks and teacher professional development modules across states and UTs.", opts: ["Both (A) and (R) are true, and (R) is the correct explanation of (A)", "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A)", "(A) is true, but (R) is false", "(A) is false, but (R) is true"], ans: 0, exp: "DIKSHA was launched by the Ministry of Education as a national digital infrastructure integrating QR-coded textbooks and open pedagogy.", tag: "Teaching Aptitude A-R • Q56" }
       ],
       1: [ // Unit 2: Research Aptitude
         { q: "Which of the following is an indication of the quality of a research journal?", opts: ["Impact factor", "h-index", "g-index", "i10-index"], ans: 0, exp: "Impact Factor measures the yearly average number of citations to recent articles published in a journal.", tag: "UGC NET Dec 2012" },
@@ -1051,57 +1171,57 @@
         { q: "1 Terabyte (TB) is equal to:", opts: ["1024 Gigabytes (GB)", "1024 Megabytes (MB)", "1024 Kilobytes (KB)", "1024 Bytes"], ans: 0, exp: "1 TB = 1024 GB = 2⁴⁰ Bytes.", tag: "UGC NET PYQ" },
         { q: "HTTPS secures web communication using:", opts: ["TLS / SSL cryptographic encryption", "Plaintext FTP", "Unencrypted Telnet", "Analog dial-up"], ans: 0, exp: "HTTPS encrypts HTTP traffic over Transport Layer Security (TLS/SSL).", tag: "UGC NET PYQ" }
       ],
-      8: [ // Unit 9: People, Development & Environment
-        { q: "Minamata disease in Japan was caused by industrial water pollution due to:", opts: ["Lead", "Mercury (Methylmercury)", "Cadmium", "Zinc"], ans: 1, exp: "Minamata disease (1956) was caused by severe methylmercury poisoning in Minamata Bay, Japan (Cadmium causes Itai-Itai).", tag: "UGC NET Dec 2012" },
-        { q: "Biomagnification means an increase in the:", opts: ["Concentration of non-biodegradable pollutants at successive trophic levels", "Number of species in an ecosystem", "Physical size of living organisms", "Total plant biomass"], ans: 0, exp: "Biomagnification is the progressive accumulation of persistent toxins (like DDT, mercury) up the food chain.", tag: "UGC NET Dec 2012" },
-        { q: "The Nagoya Protocol (2010) is related to:", opts: ["Climate change mitigation", "Ozone layer depletion", "Hazardous waste movement", "Biodiversity (Access and Benefit Sharing)"], ans: 3, exp: "The Nagoya Protocol is a supplementary agreement to the Convention on Biological Diversity (CBD) on Access & Benefit Sharing.", tag: "UGC NET Dec 2012" },
-        { q: "An increase of 1 unit in magnitude on the Richter scale implies:", opts: ["A 10-fold increase in seismic wave amplitude (and ~32-fold energy)", "A 10-fold increase in seismic energy only", "A 2-fold increase in wave amplitude", "A 100-fold increase in wave amplitude"], ans: 0, exp: "Richter scale is logarithmic (base 10): +1 magnitude = 10x wave amplitude and ~31.6x (≈32x) released energy.", tag: "UGC NET Dec 2012" },
-        { q: "The phrase 'Tragedy of the Commons' (Garrett Hardin, 1968) refers to:", opts: ["Release of poisonous industrial gases", "Poor living conditions in slums", "Over-exploitation and degradation of shared free-access resources", "Collapse of stock markets"], ans: 2, exp: "Tragedy of the Commons describes how individuals acting in self-interest deplete shared open-access natural resources.", tag: "UGC NET June 2013" },
-        { q: "The Kyoto Protocol (1997) is primarily related to:", opts: ["Ozone depletion", "Hazardous waste", "Climate change (Greenhouse gas reduction)", "Nuclear energy safety"], ans: 2, exp: "The Kyoto Protocol legally bound industrialized Annex-I nations to reduce greenhouse gas emissions.", tag: "UGC NET June 2013" },
-        { q: "In order to avoid catastrophic climate change, the Paris Agreement aims to limit global average temperature rise well below:", opts: ["1.5°C to 2.0°C above pre-industrial levels", "2.0°C to 3.5°C", "0.5°C to 1.0°C", "4.0°C"], ans: 0, exp: "The 2015 Paris Agreement targets limiting warming well below 2°C and pursuing efforts for 1.5°C.", tag: "UGC NET June 2014" },
-        { q: "The National Disaster Management Authority (NDMA) functions under which Union Ministry?", opts: ["Ministry of Environment, Forest & Climate Change", "Ministry of Water Resources", "Ministry of Home Affairs", "Ministry of Defence"], ans: 2, exp: "NDMA is chaired by the Prime Minister and operates under the Union Ministry of Home Affairs.", tag: "UGC NET June 2014" },
-        { q: "Which of the following greenhouse gases has the shortest atmospheric residence time (~10–12 years)?", opts: ["Chlorofluorocarbon (CFCs)", "Carbon dioxide (CO₂)", "Methane (CH₄)", "Nitrous oxide (N₂O)"], ans: 2, exp: "Methane (CH₄) has a relatively short atmospheric lifetime (~12 years) compared to CO₂ (centuries) or N₂O (~114 years).", tag: "UGC NET June 2014" },
-        { q: "World Ozone Day is observed every year on:", opts: ["7th April", "11th July", "16th September", "1st December"], ans: 2, exp: "16th September commemorates the signing of the Montreal Protocol (1987) to protect the stratospheric ozone layer.", tag: "UGC NET Dec 2014" },
-        { q: "Sustainable Development Goals (SDGs — 17 Goals, 169 Targets) have specific targets to be achieved by:", opts: ["2022", "2030", "2040", "2050"], ans: 1, exp: "The UN 2030 Agenda for Sustainable Development sets 17 SDGs to be achieved by 2030.", tag: "UGC NET July 2016" },
-        { q: "Which of the following is NOT a water-borne disease?", opts: ["Typhoid", "Hepatitis A & E", "Cholera", "Dengue"], ans: 3, exp: "Dengue is a vector-borne viral disease transmitted by Aedes aegypti mosquitoes, not water-borne.", tag: "UGC NET Jan 2017" },
-        { q: "In which country was the Kigali Amendment on phasing out HydroFluoroCarbons (HFCs) signed in 2016?", opts: ["Rwanda (Kigali)", "Morocco", "South Africa", "Algeria"], ans: 0, exp: "The Kigali Amendment to the Montreal Protocol was adopted in Kigali, Rwanda in October 2016.", tag: "UGC NET Jan 2017" },
-        { q: "Which of the following natural hazards is geological/tectonic rather than hydro-meteorological?", opts: ["Snow avalanche", "Sea erosion", "Tropical cyclone", "Tsunami"], ans: 3, exp: "Tsunamis are triggered by underwater earthquakes/volcanic eruptions (geological), whereas cyclones and floods are hydro-meteorological.", tag: "UGC NET Jan 2017" },
-        { q: "Among the following energy fuels, which is the most environment-friendly with zero carbon emission on combustion?", opts: ["Ethanol", "Biogas", "CNG", "Green Hydrogen"], ans: 3, exp: "Hydrogen combustion produces only water vapour (H₂O) with zero CO₂ or particulate emissions.", tag: "UGC NET Nov 2017" },
-        { q: "Which type of natural disaster has a slow onset with no definite beginning and end?", opts: ["Earthquakes", "Landslides", "Hurricanes", "Droughts"], ans: 3, exp: "Drought is a 'creeping phenomenon' with a slow, cumulative onset and gradual end.", tag: "UGC NET July 2018" },
-        { q: "Which plants are most suitable bio-indicators for monitoring Sulphur Dioxide (SO₂) air pollution?", opts: ["Tomato and lettuce", "Apricot and gladiolus", "Tobacco and garden bean", "White pine, mosses and lichens"], ans: 3, exp: "Lichens and mosses absorb nutrients directly from the air and are highly sensitive bio-indicators of SO₂ pollution.", tag: "UGC NET Dec 2018" },
-        { q: "Which industrial sector consumes the maximum freshwater in India?", opts: ["Engineering", "Textiles", "Thermal power plants", "Paper and pulp"], ans: 2, exp: "Among industries, Thermal Power Plants account for the highest share of industrial water withdrawal (for cooling).", tag: "UGC NET Dec 2018" },
-        { q: "The International Solar Alliance (ISA), co-founded by India and France, has its headquarters at:", opts: ["Paris, France", "Gurugram, Haryana (India)", "New Delhi, India", "Nairobi, Kenya"], ans: 1, exp: "ISA is headquartered at the National Institute of Solar Energy (NISE) campus in Gurugram, India.", tag: "UGC NET PYQ" },
-        { q: "In India's National Air Quality Index (NAQI), how many pollutants are monitored?", opts: ["6 pollutants", "8 pollutants (PM10, PM2.5, NO2, SO2, CO, O3, NH3, Pb)", "10 pollutants", "12 pollutants"], ans: 1, exp: "NAQI covers 8 pollutants: PM10, PM2.5, NO₂, SO₂, CO, O₃, NH₃, and Lead (Pb); CO₂ and CFCs are NOT in NAQI.", tag: "UGC NET PYQ" },
-        { q: "Eutrophication in freshwater lakes is primarily caused by excessive enrichment of:", opts: ["Nitrates and Phosphates from agricultural run-off and sewage", "Dissolved oxygen", "Heavy radioactive isotopes", "Inert noble gases"], ans: 0, exp: "Excess nitrogen and phosphorus trigger algal blooms that deplete dissolved oxygen.", tag: "UGC NET PYQ" },
-        { q: "Blue Baby Syndrome (Methemoglobinemia) in infants is caused by drinking water contaminated with high levels of:", opts: ["Nitrates", "Fluorides", "Calcium", "Chlorides"], ans: 0, exp: "Excess nitrates convert hemoglobin into methemoglobin, reducing oxygen transport.", tag: "UGC NET PYQ" },
-        { q: "Which Indian city hosted the Ramsar COP13 / CMS COP13 on Migratory Species (2020)?", opts: ["Gandhinagar, Gujarat", "Bhubaneswar, Odisha", "Jaipur, Rajasthan", "Kochi, Kerala"], ans: 0, exp: "CMS COP13 was hosted at Gandhinagar, Gujarat in February 2020.", tag: "UGC NET PYQ" },
-        { q: "Peroxyacyl Nitrates (PAN) and Tropospheric Ozone are classic components of:", opts: ["Photochemical (Los Angeles) Smog", "Classical London Sulphurous Smog", "Acid Rain only", "Stratospheric Ozone Hole"], ans: 0, exp: "Photochemical smog forms when sunlight reacts with NOx and VOCs to produce O₃ and PAN.", tag: "UGC NET PYQ" }
-      ],
-      9: [ // Unit 10: Higher Education System
-        { q: "India has the largest number of students in higher education in the world after:", opts: ["United Kingdom", "United States of America / China", "Australia", "Canada"], ans: 1, exp: "India ranks among the top higher education systems globally alongside China and the USA in student enrolment.", tag: "UGC NET Dec 2012" },
-        { q: "Which of the following is NOT correct about the University Grants Commission (UGC)?", opts: ["Established in 1956 by an Act of Parliament", "Tasked with promoting and coordinating higher education", "Receives Plan and Non-Plan funds from the Central Government", "Receives funds from State governments in respect of State Universities"], ans: 3, exp: "UGC is funded entirely by the Central Government (Ministry of Education), not by State Governments.", tag: "UGC NET June 2013" },
-        { q: "In the Indian Warrant of Precedence, the Speaker of the Lok Sabha ranks next only to:", opts: ["The President", "The Vice-President", "The Prime Minister (and former Presidents)", "The Cabinet Ministers"], ans: 2, exp: "Speaker of Lok Sabha and Chief Justice of India share Rank 6, immediately below President (1), Vice-President (2), PM (3), Governors (4), and Former Presidents (5).", tag: "UGC NET June 2013" },
-        { q: "The first Virtual University of India came up in which state?", opts: ["Andhra Pradesh", "Maharashtra", "Uttar Pradesh", "Tamil Nadu (Tamil Virtual University)"], ans: 3, exp: "Tamil Virtual University (now Tamil Virtual Academy) was established in Chennai, Tamil Nadu in 2001.", tag: "UGC NET Dec 2013" },
-        { q: "Which of the following statements is correct about the National Assessment and Accreditation Council (NAAC)?", opts: ["It is an autonomous institution established by UGC (headquartered in Bengaluru)", "It is located in New Delhi", "It grants degrees directly", "It conducts NET exams"], ans: 0, exp: "NAAC is an autonomous body established by UGC in 1994 with its headquarters in Bengaluru.", tag: "UGC NET Dec 2013" },
-        { q: "The power of the Supreme Court of India to decide disputes between the Centre and States or between two or more States falls under its:", opts: ["Advisory Jurisdiction (Art. 143)", "Appellate Jurisdiction (Art. 132)", "Original Jurisdiction (Art. 131)", "Writ Jurisdiction (Art. 32)"], ans: 2, exp: "Article 131 grants exclusive Original Jurisdiction to the Supreme Court in federal disputes.", tag: "UGC NET Dec 2013" },
-        { q: "Education as a subject of legislation figures in which list of the Seventh Schedule (post-42nd Amendment 1976)?", opts: ["Union List", "State List", "Concurrent List", "Residuary Powers"], ans: 2, exp: "The 42nd Constitutional Amendment Act (1976) shifted Education from the State List to the Concurrent List.", tag: "UGC NET June 2014" },
-        { q: "Which of the following universities in India first adopted the 'Meta University' concept?", opts: ["Assam University", "Delhi University (with Jamia Millia Islamia)", "Hyderabad University", "Pondicherry University"], ans: 1, exp: "University of Delhi and Jamia Millia Islamia pioneered the Meta University collaborative degree model in India.", tag: "UGC NET June 2014" },
-        { q: "The famous quote 'Education is the manifestation of perfection already in man' was stated by:", opts: ["M. K. Gandhi", "R. N. Tagore", "Swami Vivekananda", "Sri Aurobindo"], ans: 2, exp: "Swami Vivekananda defined education as 'the manifestation of the perfection already in man'.", tag: "UGC NET Dec 2014" },
-        { q: "Which organization deals with capacity building programmes in Educational Planning and Administration?", opts: ["NCERT", "UGC", "NAAC", "NIEPA (formerly NUEPA)"], ans: 3, exp: "NIEPA (National Institute of Educational Planning and Administration) in New Delhi is the apex body for educational planning.", tag: "UGC NET Dec 2014" },
-        { q: "NMEICT stands for:", opts: ["National Mission on Education through ICT", "National Mission on E-governance through ICT", "National Mission on E-commerce through ICT", "National Mission on E-learning through ICT"], ans: 0, exp: "NMEICT is the Centrally Sponsored Scheme 'National Mission on Education through Information and Communication Technology'.", tag: "UGC NET Dec 2015" },
-        { q: "The National Judicial Appointments Commission (NJAC — 99th Amendment) was declared unconstitutional by:", opts: ["The Supreme Court of India (2015)", "The Delhi High Court", "The Law Commission", "The President of India"], ans: 0, exp: "In October 2015, a 5-judge Constitution Bench of the Supreme Court struck down NJAC and restored the Collegium system.", tag: "UGC NET July 2016" },
-        { q: "Which of the following statements is correct in respect of NITI Aayog?", opts: ["It is a constitutional body", "It is a statutory body", "It is neither a constitutional nor a statutory body; it is an executive think-tank", "It was established in 1950"], ans: 2, exp: "NITI Aayog was created by an executive resolution on 1 January 2015 as the Government of India's policy think-tank.", tag: "UGC NET July 2016" },
-        { q: "Which of the following statements are correct about Deemed-to-be Universities (Section 3 of UGC Act)?", opts: ["Governor is always Chancellor", "They can design their own syllabus, frame admission/fee rules, and confer degrees", "They cannot confer degrees", "They are funded only by state panchayats"], ans: 1, exp: "Under Section 3 of the UGC Act 1956, Deemed Universities enjoy academic autonomy to design curricula and award degrees.", tag: "UGC NET Jan 2017" },
-        { q: "In 1948, under whose Chairmanship was the first post-independence University Education Commission set up?", opts: ["Sardar Vallabhbhai Patel", "Dr. Vikram Sarabhai", "Prof. D. S. Kothari", "Dr. S. Radhakrishnan"], ans: 3, exp: "The University Education Commission (1948–49) was chaired by Dr. Sarvepalli Radhakrishnan.", tag: "UGC NET Dec 2018" },
-        { q: "The first Open University established in India (1982) is:", opts: ["Dr. B. R. Ambedkar Open University, Hyderabad", "Tamil Nadu Open University, Chennai", "Nalanda Open University, Patna", "IGNOU, New Delhi"], ans: 0, exp: "Andhra Pradesh Open University (now Dr. B. R. Ambedkar Open University, Hyderabad) was established in 1982; IGNOU followed in 1985.", tag: "UGC NET Dec 2018" },
-        { q: "On the recommendations of which commission was the 10+2+3 education structure incorporated in NPE 1968?", opts: ["Kothari Commission (1964–66)", "Mudaliar Commission (1952–53)", "Ramamurti Committee", "Radhakrishnan Commission"], ans: 0, exp: "The Education Commission (1964–66) headed by Dr. D. S. Kothari recommended the uniform 10+2+3 pattern.", tag: "UGC NET Dec 2018" },
-        { q: "Under NEP 2020, the 10+2 school structure is replaced by which curricular structure?", opts: ["5+3+3+4", "4+4+2+2", "6+3+3", "5+4+3"], ans: 0, exp: "NEP 2020 introduces the 5+3+3+4 curricular structure covering ages 3 to 18.", tag: "UGC NET PYQ" },
-        { q: "Ancient Nalanda and Takshashila universities were renowned centres of higher learning; Takshashila is located in present-day:", opts: ["Bihar, India", "Rawalpindi District, Pakistan", "Gujarat, India", "Odisha, India"], ans: 1, exp: "Takshashila (Taxila) is located near Rawalpindi in present-day Pakistan and was declared a UNESCO World Heritage Site in 1980.", tag: "UGC NET PYQ" },
-        { q: "Which apex body under NEP 2020 is proposed as the single overarching umbrella regulator for higher education (excluding medical & legal)?", opts: ["HECI (Higher Education Commission of India)", "AICTE", "NCTE", "NCERT"], ans: 0, exp: "NEP 2020 proposes HECI with four verticals: NHERC, NAC, HEGC, and GEC.", tag: "UGC NET PYQ" },
-        { q: "Wood's Despatch of 1854, often called the 'Magna Carta of English Education in India', led to the establishment in 1857 of universities at:", opts: ["Calcutta, Bombay, and Madras", "Delhi, Allahabad, and Benaras", "Patna, Lucknow, and Cuttack", "Lahore, Agra, and Pune"], ans: 0, exp: "Following Wood's Despatch (1854), universities were established at Calcutta, Bombay, and Madras in 1857.", tag: "UGC NET PYQ" },
-        { q: "RUSA (Rashtriya Uchchatar Shiksha Abhiyan) launched in 2013 aims primarily at strategic funding of:", opts: ["State Higher Educational Institutions", "Primary village schools", "Private coaching institutes", "Foreign university branches"], ans: 0, exp: "RUSA is a Centrally Sponsored Scheme providing strategic funding to eligible state higher educational institutions.", tag: "UGC NET PYQ" },
-        { q: "NIRF (National Institutional Ranking Framework) evaluates Indian higher education institutions across how many broad parameters?", opts: ["5 parameters (TLR, RP, GO, OI, Perception)", "3 parameters", "8 parameters", "10 parameters"], ans: 0, exp: "NIRF uses 5 parameters: Teaching Learning & Resources, Research & Professional Practice, Graduation Outcomes, Outreach & Inclusivity, and Perception.", tag: "UGC NET PYQ" },
-        { q: "Under Article 356, President's Rule in a State can be extended beyond one year up to a maximum of three years only if:", opts: ["National Emergency is in operation AND Election Commission certifies elections cannot be held", "The Governor alone signs a letter", "The High Court approves", "The State Assembly passes a resolution"], ans: 0, exp: "44th Amendment added dual conditions for extending President's Rule beyond 1 year.", tag: "UGC NET PYQ" }
+      9: [ // Unit 10: Higher Education System (Curated from Higher Education Questions.pdf)
+        { q: "In the Vedic educational system, the pedagogical process followed which three sequential steps?", opts: ["Sravana → Manana → Nididhyasana", "Manana → Sravana → Samavartana", "Nididhyasana → Sravana → Tarka", "Upakarma → Sravana → Manana"], ans: 0, exp: "Vedic epistemology prescribed Sravana (receptive listening), Manana (deliberation and logical analysis), and Nididhyasana (deep meditative assimilation).", tag: "Higher Education • Q1" },
+        { q: "Takshashila (Taxila), one of the most prominent ancient centers of higher learning, was renowned primarily as:", opts: ["A centralized residential university with standardized written entrance exams", "A decentralized intellectual hub of specialized private academies and individual masters", "A monastery managed solely under state revenue oversight", "An institution restricted exclusively to theological Buddhist chanting"], ans: 1, exp: "Unlike Nalanda's centralized residential campus, Takshashila was a decentralized center where autonomous, eminent acharyas operated independent academies.", tag: "Higher Education • Q2" },
+        { q: "The sacred initiation ceremony that marked a student's formal entry into the Gurukula for Vedic education was termed:", opts: ["Samavartana", "Upanayana", "Pabbajja", "Upasampada"], ans: 1, exp: "Upanayana (leading near the teacher) was the solemn investiture ceremony marking the start of Brahmacharya and formal education in the Vedic tradition.", tag: "Higher Education • Q3" },
+        { q: "Which ancient ceremony symbolized the completion of formal education in the Gurukula and the student's return to householder life?", opts: ["Samavartana", "Upakarma", "Utsarjana", "Pabbajja"], ans: 0, exp: "Samavartana was the ancient Indian graduation ceremony where the student took a ceremonial bath (becoming a Snataka) and offered Guru Dakshina.", tag: "Higher Education • Q4" },
+        { q: "In ancient India, female scholars who pursued lifelong sacred philosophical inquiry and Vedic studies without marrying were called:", opts: ["Sadyodvahas", "Brahmavadinis", "Parivrajikas", "Bhikkunis"], ans: 1, exp: "Vedic traditions distinguished between Brahmavadinis (women who dedicated their entire lives to spiritual philosophy) and Sadyodvahas (who studied until marriage).", tag: "Higher Education • Q5" },
+        { q: "Which famous ancient physician and surgeon, author of fundamental Ayurvedic treatises and royal doctor to King Bimbisara, graduated from Takshashila?", opts: ["Charaka", "Sushruta", "Jivaka", "Vagbhata"], ans: 2, exp: "Jivaka studied medicine at Takshashila for seven years and later became the personal physician of Lord Buddha and King Bimbisara of Magadha.", tag: "Higher Education • Q6" },
+        { q: "Panini, the renowned ancient Sanskrit grammarian who authored the seminal linguistic work 'Ashtadhyayi', was associated with which learning seat?", opts: ["Nalanda", "Takshashila", "Vikramashila", "Vallabhi"], ans: 1, exp: "Panini lived in Salatura near modern Attock and was educated at the ancient university center of Takshashila in the Gandhara region.", tag: "Higher Education • Q7" },
+        { q: "In ancient India, an assembly or council of learned scholars gathered to settle philosophical disputes and discuss dharma was called:", opts: ["Parishad", "Chatuspathi", "Ghatika", "Matha"], ans: 0, exp: "A Parishad was an institutional academy or council of learned elders and scholars who deliberated on judicial, moral, and philosophical issues.", tag: "Higher Education • Q8" },
+        { q: "What were 'Ghatikas' in ancient and early medieval South Indian higher education (e.g., in Kanchipuram)?", opts: ["Prominent collegiate institutions where scholars and students met for higher religious and philosophical disputation", "Water-clock stations in trade harbors", "Agricultural guilds managing village tanks", "Specialized elementary vocational schools"], ans: 0, exp: "Under the Pallavas and Kadambas, Ghatikas were elite collegiate centers of higher education, notably at Kanchi.", tag: "Higher Education • Q14" },
+        { q: "In the Vedic classification of knowledge, the distinction between 'Para Vidya' and 'Apara Vidya' is expounded in which Upanishad?", opts: ["Mundaka Upanishad", "Kena Upanishad", "Katha Upanishad", "Isha Upanishad"], ans: 0, exp: "In the Mundaka Upanishad, Sage Angiras explains twofold knowledge: Apara Vidya (empirical sciences and rituals) and Para Vidya (higher spiritual knowledge).", tag: "Higher Education • Q19" },
+        { q: "What was the rigorous examination mechanism in Mithila where a candidate was challenged by having a needle pierced through a manuscript to defend whichever page was struck?", opts: ["Salaka Pariksha", "Tarka Pariksha", "Shastrartha", "Upasampada"], ans: 0, exp: "In Mithila's Salaka Pariksha, a needle (salaka) pierced a manuscript randomly, and the examinee had to explain from memory the precise page struck.", tag: "Higher Education • Q35" },
+        { q: "Which Gupta emperor is historically credited with laying the foundation of the ancient Nalanda Mahavihara in the 5th century CE?", opts: ["Chandragupta I", "Samudragupta", "Kumaragupta I (Shakraditya)", "Skandagupta"], ans: 2, exp: "Inscriptions and Xuanzang's travelogues record that King Shakraditya (Gupta Emperor Kumaragupta I, c. 415–455 CE) built the first monastery at Nalanda.", tag: "Higher Education • Q101" },
+        { q: "The sprawling, legendary grand library complex of ancient Nalanda University was collectively known as:", opts: ["Dharmaganja", "Saraswati Mahal", "Vidya Bhavan", "Jnana Kosha"], ans: 0, exp: "Nalanda's massive multi-storied library area was designated as Dharmaganja (Mart of Piety), comprising Ratnasagara, Ratnodadhi (9-storied), and Ratnaranjaka.", tag: "Higher Education • Q104" },
+        { q: "In ancient Nalanda University, foreign and domestic applicants seeking admission had to pass an exceptionally rigorous oral entrance examination conducted by the:", opts: ["Dwar-Pandita (Gatekeeper Scholar)", "Kulapati", "Upadhyaya", "Grama-Bhojaka"], ans: 0, exp: "The Dwar-Pandita guarded the gates of knowledge; Xuanzang recorded that 7 to 8 out of every 10 applicants failed this entrance screening.", tag: "Higher Education • Q106" },
+        { q: "Which ancient university was established in the late 8th century CE by the Pala Emperor Dharmapala at Antichak (Bhagalpur district, Bihar)?", opts: ["Vikramashila", "Odantapuri", "Jagaddala", "Somapura"], ans: 0, exp: "Emperor Dharmapala founded Vikramashila overlooking the Ganga, establishing it as a preeminent center of Vajrayana Buddhism and logic.", tag: "Higher Education • Q110" },
+        { q: "Who was the celebrated scholar of Vikramashila University who was invited to Tibet in 1042 CE to revitalize Buddhism and authored 'Bodhipathapradipa'?", opts: ["Atisha Dipankara Srijnana", "Shantarakshita", "Kamalashila", "Padmasambhava"], ans: 0, exp: "Acharya Atisha Dipankara was the revered spiritual head of Vikramashila before traveling to Tibet at the invitation of King Changchub Ö.", tag: "Higher Education • Q112" },
+        { q: "Which landmark British legislative enactment for the first time incorporated a specific annual financial provision of one lakh rupees for the promotion of education in India?", opts: ["Regulating Act of 1773", "Charter Act of 1813", "Charter Act of 1833", "Pitt's India Act of 1784"], ans: 1, exp: "Section 43 of the Charter Act of 1813 mandated that the East India Company allocate at least one lakh rupees each year for literature and education.", tag: "Higher Education • Q201" },
+        { q: "Which document is historically celebrated as the 'Magna Carta of English Education in India'?", opts: ["Macaulay's Minute of 1835", "Wood's Despatch of 1854", "Hunter Commission Report of 1882", "Sadler Commission Report of 1917"], ans: 1, exp: "Sent by Sir Charles Wood in 1854, Wood's Despatch laid down a comprehensive blueprint from primary school up to universities on the London model.", tag: "Higher Education • Q204" },
+        { q: "The Calcutta University Commission (1917–1919), which recommended separating the Intermediate stage (+2) from universities, is commonly known as:", opts: ["Sadler Commission", "Hunter Commission", "Raleigh Commission", "Campbell Commission"], ans: 0, exp: "Chaired by Sir Michael Sadler (with Sir Asutosh Mookerjee and Dr. Ziauddin Ahmad), it recommended Intermediate Boards and Departments of Education.", tag: "Higher Education • Q212" },
+        { q: "The Hartog Committee Report of 1929 focused particularly on which severe educational problem?", opts: ["Wastage and stagnation in primary education, and lowering of standards in university admissions", "Excessive proliferation of medical colleges", "Lack of computer science laboratories", "Absence of sports quotas in degrees"], ans: 0, exp: "Chaired by Sir Philip Hartog, the committee highlighted 'wastage' (dropping out) and 'stagnation' (repetition) at the primary level.", tag: "Higher Education • Q215" },
+        { q: "The first education commission appointed in independent India was the University Education Commission (1948–1949), headed by:", opts: ["Dr. Sarvepalli Radhakrishnan", "Dr. D.S. Kothari", "Dr. A. Lakshmanaswami Mudaliar", "Dr. Zakir Husain"], ans: 0, exp: "Chaired by Dr. S. Radhakrishnan, it recommended creating the UGC as a statutory body and establishing Rural Universities.", tag: "Higher Education • Q219" },
+        { q: "The comprehensive Education Commission (1964–1966) titled 'Education and National Development' was chaired by:", opts: ["Dr. D.S. Kothari", "Dr. S. Radhakrishnan", "Dr. Zakir Husain", "Malcolm Adiseshiah"], ans: 0, exp: "The Kothari Commission proposed the 10+2+3 structure, 6% of GNP spending on education, Common School System, and Three-Language Formula.", tag: "Higher Education • Q228" },
+        { q: "Through which Constitutional Amendment Act was 'Education' shifted from the State List to the Concurrent List (Entry 25)?", opts: ["42nd Constitutional Amendment Act of 1976", "44th Constitutional Amendment Act of 1978", "86th Constitutional Amendment Act of 2002", "73rd Constitutional Amendment Act of 1992"], ans: 0, exp: "The 42nd Amendment of 1976 transferred Education from the State List to Entry 25 of the Concurrent List.", tag: "Higher Education • Q235" },
+        { q: "The celebrated report titled 'Learning Without Burden' (1993) was submitted by:", opts: ["Prof. Yash Pal Committee", "Kothari Commission", "Mudaliar Commission", "National Knowledge Commission"], ans: 0, exp: "Chaired by Prof. Yash Pal, 'Learning Without Burden' (1993) emphasized conceptual clarity over curriculum overload.", tag: "Higher Education • Q241" },
+        { q: "Under the Indian Constitution, which Entry of List I (Union List) vests Parliament with powers regarding 'Coordination and determination of standards in institutions for higher education or research'?", opts: ["Entry 66", "Entry 25", "Entry 32", "Entry 14"], ans: 0, exp: "Entry 66 of the Union List grants exclusive legislative competence to Parliament to determine standards across higher education.", tag: "Higher Education • Q245" },
+        { q: "The Committee for the Draft National Education Policy (DNEP 2019), which submitted the foundational draft for NEP 2020, was chaired by:", opts: ["Dr. K. Kasturirangan", "T.S.R. Subramanian", "Prof. Yash Pal", "Dr. D.S. Kothari"], ans: 0, exp: "Former ISRO chief Dr. K. Kasturirangan headed the drafting committee that led to NEP 2020 (approved July 29, 2020).", tag: "Higher Education • Q301" },
+        { q: "What target Gross Enrollment Ratio (GER) in higher education does NEP 2020 aim to achieve by the year 2035?", opts: ["50%", "100%", "40%", "75%"], ans: 0, exp: "NEP 2020 aims to increase the GER in higher education from 26.3% to 50% by 2035.", tag: "Higher Education • Q302" },
+        { q: "Under NEP 2020, which proposed umbrella regulatory body will replace existing fragmented councils like UGC and AICTE?", opts: ["Higher Education Commission of India (HECI)", "National Higher Education Council (NHEC)", "Central Board of University Accreditation (CBUA)", "Federal Commission on Academic Standards (FCAS)"], ans: 0, exp: "HECI will function with four independent verticals: NHERC, NAC, HEGC, and GEC (excluding Medical and Legal education).", tag: "Higher Education • Q303" },
+        { q: "Under the 4-year Undergraduate Programme (FYUP) framework in NEP 2020, a student who exits after completing 1 year (2 semesters) of study is awarded a:", opts: ["Undergraduate Certificate", "Undergraduate Diploma", "Bachelor's Degree", "Bachelor's Degree with Honours/Research"], ans: 0, exp: "Exit after Year 1 = UG Certificate; Year 2 = UG Diploma; Year 3 = Bachelor's Degree; Year 4 = Bachelor's with Honours/Research.", tag: "Higher Education • Q316" },
+        { q: "What is the lifelong unique 12-digit digital identifier assigned to students in India under the 'One Nation, One Student ID' initiative integrated with the Academic Bank of Credits?", opts: ["APAAR ID (Automated Permanent Academic Account Registry)", "SWAYAM ID", "PRAN Card", "AISHE ID"], ans: 0, exp: "APAAR is a unified 12-digit educational ID linked to Aadhaar and DigiLocker that tracks academic degrees and ABC credits.", tag: "Higher Education • Q322" },
+        { q: "Which level of the National Higher Education Qualifications Framework (NHEQF) represents the doctoral degree (Ph.D.)?", opts: ["Level 8", "Level 10", "Level 7", "Level 6"], ans: 0, exp: "In the NHEQF, Level 8 represents the highest academic qualification corresponding to doctoral research competence (Ph.D.).", tag: "Higher Education • Q324" },
+        { q: "Under UGC regulations aligned with NEP 2020, what is the maximum percentage of course credits in a semester that an Indian university student can earn through SWAYAM online courses?", opts: ["Up to 40% of the total credits", "Up to 10% only", "100% of the degree", "Up to 20% only"], ans: 0, exp: "UGC Credit Framework Regulations allow students to earn up to 40% of total semester credits via approved SWAYAM courses.", tag: "Higher Education • Q329" },
+        { q: "Which two Australian universities became the first foreign universities approved to establish international branch campuses in India at GIFT City, Gujarat?", opts: ["Deakin University and University of Wollongong", "University of Melbourne and University of Sydney", "Oxford University and Cambridge University", "Harvard University and Stanford University"], ans: 0, exp: "Australia's Deakin University and University of Wollongong became the first foreign HEIs to set up branch campuses at GIFT City.", tag: "Higher Education • Q331" },
+        { q: "The PARAKH initiative launched under NEP 2020 is established within which organization as a national assessment center?", opts: ["NCERT", "CBSE", "NTA", "UGC"], ans: 0, exp: "PARAKH (Performance Assessment, Review, and Analysis of Knowledge for Holistic Development) operates under NCERT.", tag: "Higher Education • Q336" },
+        { q: "In the National Credit Framework (NCrF), 1 academic credit is assigned for how many notional learning hours across an academic year?", opts: ["30 notional learning hours", "10 notional learning hours", "100 notional learning hours", "5 notional learning hours"], ans: 0, exp: "Under NCrF guidelines, 1 credit equals 30 notional learning hours, with a standard academic year totaling 40 credits (1,200 hours).", tag: "Higher Education • Q353" },
+        { q: "How many core parameters form the evaluation matrix of the National Institutional Ranking Framework (NIRF)?", opts: ["5 Parameters", "7 Parameters", "10 Parameters", "3 Parameters"], ans: 0, exp: "NIRF evaluates institutions across 5 dimensions: TLR, RPC, GO, OI, and Perception.", tag: "Higher Education • Q367" },
+        { q: "The Radhakrishnan Committee appointed by the Ministry of Education in 2022 on NAAC reforms recommended transitioning to which accreditation approach?", opts: ["Binary Accreditation (Accredited vs. Not Accredited) and Maturity-based Graded Levels", "Permanent letter grades from A to Z", "Ending all university accreditation completely", "Accreditation conducted by foreign commercial agencies"], ans: 0, exp: "The committee recommended Binary Accreditation (Accredited / Not Accredited) followed by Maturity-based Graded Levels (Levels 1 to 5).", tag: "Higher Education • Q370" },
+        { q: "In the Supreme Court judgment in Prof. Yashpal vs. State of Chhattisgarh (2005), what critical rule regarding private universities was established?", opts: ["State legislatures cannot create universities through blanket notifications without physical campuses and adherence to UGC quality norms", "Private universities were declared completely unconstitutional", "Tuition fees in private colleges were banned", "State Governors were removed from university posts"], ans: 0, exp: "The Supreme Court struck down paper universities created without infrastructure, ruling that universities must conform to UGC norms.", tag: "Higher Education • Q385" },
+        { q: "In environmental education, which Supreme Court judgment made environmental education a compulsory subject across all university degrees in India?", opts: ["M.C. Mehta vs. Union of India (1991/2003)", "Kesavananda Bharati Case", "Maneka Gandhi Case", "Vishaka Case"], ans: 0, exp: "Following M.C. Mehta's PIL, the Supreme Court directed UGC to make environmental studies compulsory across all undergraduate degrees.", tag: "Higher Education • Q397" },
+        { q: "The premier repository of Indian electronic theses and dissertations maintained by the INFLIBNET Centre is known as:", opts: ["Shodhganga", "Shodhgangotri", "e-ShodhSindhu", "Shodh Suddhi"], ans: 0, exp: "Shodhganga stores completed Ph.D. dissertations, whereas Shodhgangotri stores approved ongoing Ph.D. synopses.", tag: "Higher Education • Q407" },
+        { q: "What is 'e-ShodhSindhu' in the ecosystem of higher education digital libraries?", opts: ["A national consortium providing access to electronic peer-reviewed journals, bibliographic databases, and e-books", "A placement portal for ocean engineering students", "A student grievance redressal cell", "A software used for generating exam question papers"], ans: 0, exp: "e-ShodhSindhu merged UGC-INFONET, N-LIST, and INDEST-AICTE to provide negotiated access to electronic journals.", tag: "Higher Education • Q409" },
+        { q: "Which digital platform serves as a plagiarism-detection software utility provided by the Ministry of Education to all Indian universities?", opts: ["ShodhShuddhi (PDS)", "Shodhganga", "Vidwan", "Sakshat"], ans: 0, exp: "ShodhShuddhi provides university researchers and faculty with web-based plagiarism detection software (DrillBit/Ouriginal).", tag: "Higher Education • Q425" },
+        { q: "Which level of the National Skills Qualifications Framework (NSQF) corresponds to a standard three-year Bachelor of Vocation (B.Voc.) degree?", opts: ["Level 7", "Level 5", "Level 6", "Level 8"], ans: 0, exp: "Under NSQF: Level 4 = Certificate, Level 5 = Diploma, Level 6 = Advanced Diploma, and Level 7 = B.Voc. Degree.", tag: "Higher Education • Q505" },
+        { q: "India became a permanent signatory member of the Washington Accord in which year, ensuring international mobility for Indian engineering graduates?", opts: ["June 2014", "January 2000", "May 2019", "August 2010"], ans: 0, exp: "Represented by NBA, India became a permanent signatory to the Washington Accord on June 13, 2014.", tag: "Higher Education • Q525" },
+        { q: "Under the UGC (Promotion of Academic Integrity and Prevention of Plagiarism) Regulations 2018, Level 2 plagiarism is penalized when similarities are detected in what percentage range?", opts: ["40% to 60% similarity", "Up to 10% similarity", "10% to 40% similarity", "Above 60% similarity"], ans: 0, exp: "Level 0 (≤10%), Level 1 (>10%–40%), Level 2 (>40%–60% — 1-year debarment), Level 3 (>60% — registration cancelled).", tag: "Higher Education • Q630" },
+        { q: "What was the core ruling of the Delhi High Court in the landmark 'DU Photocopy Case' (2016)?", opts: ["Making course packs and photocopies of copyright-protected academic books for university students for educational purposes falls within 'fair dealing'", "All photocopying by university students was declared illegal", "University professors were prohibited from using foreign textbooks", "Photocopy machines were banned from college campuses"], ans: 0, exp: "The Delhi High Court ruled that academic course-pack reproduction for student instruction is protected under Section 52(1)(i) fair dealing.", tag: "Higher Education • Q712" },
+        { q: "What was the central principle established in 'T.M.A. Pai Foundation vs. State of Karnataka (2002)' regarding private unaided educational institutions?", opts: ["Private unaided educational institutions have the fundamental right under Article 19(1)(g) to establish and administer institutions, subject to reasonable regulations preventing capitation fees", "Private colleges cannot charge any tuition fees", "All private colleges must be nationalized by the state", "Minority institutions have zero rights"], ans: 0, exp: "An 11-judge bench affirmed Article 19(1)(g) autonomy for private educational institutions while prohibiting profiteering and capitation fees.", tag: "Higher Education • Q799" },
+        { q: "Assertion (A): The Charter Act of 1813 marked the first formal British parliamentary recognition of financial responsibility for education in India.\nReason (R): Section 43 of the Act earmarked an annual sum of not less than one lakh rupees for literature revival and educational promotion.", opts: ["Both (A) and (R) are true, and (R) is the correct explanation of (A)", "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A)", "(A) is true, but (R) is false", "(A) is false, but (R) is true"], ans: 0, exp: "The Charter Act of 1813 compelled the East India Company to allocate ₹1,00,000 annually for Indian education.", tag: "Higher Education A-R • Q11" },
+        { q: "Assertion (A): Section 12(B) of the UGC Act 1956 regulates the recognition of an institution as a university.\nReason (R): Section 2(f) of the UGC Act establishes the eligibility of a university to receive financial assistance from the Central Government.", opts: ["Both (A) and (R) are true, and (R) is the correct explanation of (A)", "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A)", "Both (A) and (R) are false", "(A) is false, but (R) is true"], ans: 2, exp: "Both definitions are reversed: Section 2(f) recognizes an institution as a university, while Section 12(B) determines eligibility for UGC grants.", tag: "Higher Education A-R • Q26" },
+        { q: "Assertion (A): Shodhgangotri stores full-text completed Ph.D. dissertations.\nReason (R): Shodhganga is designed to store approved ongoing research synopses and proposals.", opts: ["Both (A) and (R) are true, and (R) is the correct explanation of (A)", "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A)", "Both (A) and (R) are false", "(A) is true, but (R) is false"], ans: 2, exp: "Both definitions are reversed: Shodhganga holds completed theses; Shodhgangotri houses research proposals and synopses.", tag: "Higher Education A-R • Q52" }
       ]
     };
 
@@ -1598,145 +1718,37 @@
       );
     }
 
-    // =========================================================================
-    // DEEP UNIT-SPECIFIC COMBINATORIAL SYNTHESIZER FOR PAPER 2 SUBJECTS
-    // (Uses the exact Unit Bank for that specific unit + 5 distinct NTA formats)
-    // =========================================================================
-    function buildUnitSpecificPaper2Set(paperObj, unitIndex, setNum, rng, isLiveBatch) {
-      const unitName = paperObj.units[unitIndex] || paperObj.units[0];
-      const subjectUnits = PAPER2_UNIT_BANKS[paperObj.key] || PAPER2_UNIT_BANKS.paper2_polsci;
-      const pool = subjectUnits[unitIndex] || subjectUnits[0];
-      const total = pool.length;
-      const salt = isLiveBatch ? Math.floor(Math.random() * 997) : setNum;
-
-      // Pick 10 distinct multi-concept combinations per set (combining 3-4 distinct concepts per question so C(8,4)=70+ unique sets)
-      const questions = [];
-      for (let slot = 0; slot < 10; slot++) {
-        const i1 = (salt * 3 + slot * 5) % total;
-        let i2 = (i1 + 1 + ((salt + slot) % (total - 1))) % total;
-        if (i2 === i1) i2 = (i1 + 1) % total;
-        let i3 = (i2 + 1 + ((salt * 2 + slot) % (total - 2))) % total;
-        while (i3 === i1 || i3 === i2) i3 = (i3 + 1) % total;
-        let i4 = (i3 + 1) % total;
-        while (i4 === i1 || i4 === i2 || i4 === i3) i4 = (i4 + 1) % total;
-
-        const c1 = pool[i1];
-        const c2 = pool[i2];
-        const c3 = pool[i3];
-        const c4 = pool[i4];
-        const variant = (salt + slot) % 5;
-        const tag = isLiveBatch
-          ? `Live Exam Q${slot + 1} &bull; ${unitName}`
-          : `${paperObj.name} &bull; Unit ${unitIndex + 1} &bull; Set ${setNum}`;
-
-        if (variant === 0) {
-          questions.push(
-            finalizeQuestionObj(
-              {
-                q: `[${unitName} — Set ${setNum}]\nWho among the following is directly associated with "${c1.topic}", emphasizing ${c1.fact}?`,
-                opts: [c1.thinker, c1.wrong[0], c1.wrong[1], c1.wrong[2]],
-                ans: 0,
-                exp: `${c1.thinker} is associated with ${c1.topic}, which focuses on ${c1.fact}.`,
-                tag
-              },
-              rng,
-              tag
-            )
-          );
-        } else if (variant === 1) {
-          questions.push(
-            finalizeQuestionObj(
-              {
-                q: `[${unitName} — Set ${setNum}]\nMatch List-I (Core Concept / Work) with List-II (Scholar / Authority):\nList-I:\n(A) ${c1.topic}\n(B) ${c2.topic}\n(C) ${c3.topic}\n(D) ${c4.topic}\nList-II:\n(I) ${c1.thinker}\n(II) ${c2.thinker}\n(III) ${c3.thinker}\n(IV) ${c4.thinker}`,
-                opts: [
-                  "(A)-(I), (B)-(II), (C)-(III), (D)-(IV)",
-                  "(A)-(II), (B)-(I), (C)-(IV), (D)-(III)",
-                  "(A)-(III), (B)-(IV), (C)-(I), (D)-(II)",
-                  "(A)-(IV), (B)-(III), (C)-(II), (D)-(I)"
-                ],
-                ans: 0,
-                exp: `Correct matching: (A) ${c1.topic} → ${c1.thinker}; (B) ${c2.topic} → ${c2.thinker}; (C) ${c3.topic} → ${c3.thinker}; (D) ${c4.topic} → ${c4.thinker}.`,
-                tag
-              },
-              rng,
-              tag
-            )
-          );
-        } else if (variant === 2) {
-          questions.push(
-            finalizeQuestionObj(
-              {
-                q: `[${unitName} — Set ${setNum}]\nConsider the following two statements:\nStatement I: ${c1.thinker} formulated "${c1.topic}" highlighting ${c1.fact}.\nStatement II: ${c2.thinker} is associated with "${c2.topic}" explaining ${c2.fact}.\nChoose the correct option:`,
-                opts: [
-                  "Both Statement I and Statement II are correct",
-                  "Both Statement I and Statement II are incorrect",
-                  "Statement I is correct but Statement II is incorrect",
-                  "Statement I is incorrect but Statement II is correct"
-                ],
-                ans: 0,
-                exp: `Both statements are accurate: ${c1.thinker} (${c1.topic}) and ${c2.thinker} (${c2.topic}) are foundational concepts in ${unitName}.`,
-                tag
-              },
-              rng,
-              tag
-            )
-          );
-        } else if (variant === 3) {
-          questions.push(
-            finalizeQuestionObj(
-              {
-                q: `[${unitName} — Set ${setNum}]\nIdentify the INCORRECT pair among the following concepts and scholars in ${unitName}:`,
-                opts: [
-                  `${c1.topic} — ${c2.thinker} (Mismatched)`,
-                  `${c2.topic} — ${c2.thinker}`,
-                  `${c3.topic} — ${c3.thinker}`,
-                  `${c4.topic} — ${c4.thinker}`
-                ],
-                ans: 0,
-                exp: `"${c1.topic}" belongs to ${c1.thinker} (${c1.fact}), NOT ${c2.thinker}.`,
-                tag
-              },
-              rng,
-              tag
-            )
-          );
-        } else {
-          questions.push(
-            finalizeQuestionObj(
-              {
-                q: `[${unitName} — Set ${setNum}]\nAssertion (A): ${c1.topic} by ${c1.thinker} is a cornerstone framework in ${unitName}.\nReason (R): It systematically explains ${c1.fact}.\nSelect the appropriate answer:`,
-                opts: [
-                  "Both (A) and (R) are true and (R) is the correct explanation of (A)",
-                  "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)",
-                  "(A) is true but (R) is false",
-                  "(A) is false but (R) is true"
-                ],
-                ans: 0,
-                exp: `Both Assertion (A) and Reason (R) are true, and (R) directly explains ${c1.topic}.`,
-                tag
-              },
-              rng,
-              tag
-            )
-          );
-        }
-      }
-      return questions;
-    }
-
     // Build 10 Pure Odia Questions for any Set (1..100) of Paper 2 Odia (Units 1..10)
+    // Pulls sequentially across ALL built-in + 1000+ extracted PDF questions so Set 1, 2, 3... NEVER repeat!
     function buildOdiaUnitSet(unitIndex, setNum, rng, isLiveBatch) {
-      const bank = ODIA_UNIT_BANKS[unitIndex] || ODIA_UNIT_BANKS[0];
+      const bank = getMergedUnitBank("paper2_odia", unitIndex);
       const total = bank.length;
       const salt = isLiveBatch ? Math.floor(Math.random() * 997) : setNum;
       const unitTitle = ODIA_UNITS[unitIndex] || ODIA_UNITS[0];
       const questions = [];
 
+      const maxSequentialSets = Math.floor(total / 10);
+      if (!isLiveBatch && setNum <= maxSequentialSets) {
+        const startIdx = (setNum - 1) * 10;
+        for (let slot = 0; slot < 10; slot++) {
+          const item = bank[startIdx + slot];
+          const tag = `ଓଡ଼ିଆ &bull; ୟୁନିଟ୍ ${unitIndex + 1} &bull; ସେଟ୍ ${setNum}`;
+          questions.push(
+            finalizeQuestionObj(
+              { q: item.q, opts: item.opts, ans: item.ans, exp: item.exp, tag },
+              rng,
+              tag
+            )
+          );
+        }
+        return questions;
+      }
+
       for (let slot = 0; slot < 10; slot++) {
         const i1 = (salt * 3 + slot * 5) % total;
-        let i2 = (i1 + 1 + ((salt + slot) % (total - 1))) % total;
+        let i2 = (i1 + 1 + ((salt + slot) % Math.max(1, total - 1))) % total;
         if (i2 === i1) i2 = (i1 + 1) % total;
-        let i3 = (i2 + 1 + ((salt * 2 + slot) % (total - 2))) % total;
+        let i3 = (i2 + 1 + ((salt * 2 + slot) % Math.max(1, total - 2))) % total;
         while (i3 === i1 || i3 === i2) i3 = (i3 + 1) % total;
 
         const base = bank[i1];
@@ -1745,18 +1757,6 @@
         const tag = isLiveBatch
           ? `ଲାଇଭ୍ ପରୀକ୍ଷା ପ୍ରଶ୍ନ ${slot + 1}`
           : `ଓଡ଼ିଆ &bull; ୟୁନିଟ୍ ${unitIndex + 1} &bull; ସେଟ୍ ${setNum}`;
-
-        if (setNum === 1 && !isLiveBatch) {
-          const orderedItem = bank[slot % total];
-          questions.push(
-            finalizeQuestionObj(
-              { q: orderedItem.q, opts: orderedItem.opts, ans: orderedItem.ans, exp: orderedItem.exp, tag },
-              rng,
-              tag
-            )
-          );
-          continue;
-        }
 
         const style = (salt + slot) % 4;
         if (style === 0) {
@@ -1831,18 +1831,19 @@
 
     // Build 10 Unique Questions for Paper 1 Theory Units (Units 1, 2, 4, 6, 8, 9, 10)
     function buildPaper1TheorySet(unitIndex, setNum, rng, isLiveBatch) {
-      const bank = PAPER1_EXACT_PYQS[unitIndex] || PAPER1_EXACT_PYQS[0];
+      const bank = getMergedUnitBank("paper1", unitIndex);
       const total = bank.length;
       const salt = isLiveBatch ? Math.floor(Math.random() * 997) : setNum;
       const unitName = PAPER1_UNITS[unitIndex];
 
-      if (setNum <= 2 && !isLiveBatch) {
+      const maxSequentialSets = Math.floor(total / 10);
+      if (!isLiveBatch && setNum <= maxSequentialSets) {
         const start = (setNum - 1) * 10;
         return bank.slice(start, start + 10).map(exactItem =>
           finalizeQuestionObj(
-            { q: exactItem.q, opts: exactItem.opts, ans: exactItem.ans, exp: exactItem.exp, tag: exactItem.tag },
+            { q: exactItem.q, opts: exactItem.opts, ans: exactItem.ans, exp: exactItem.exp, tag: exactItem.tag || `Paper 1 • Set ${setNum}` },
             rng,
-            exactItem.tag
+            exactItem.tag || `Paper 1 • Set ${setNum}`
           )
         );
       }
@@ -1962,8 +1963,6 @@
     // =========================================================================
     // 6. CLOUD FIRESTORE + IN-MEMORY PERSISTENCE
     // =========================================================================
-    // 6. CLOUD FIRESTORE + IN-MEMORY PERSISTENCE (ZERO LOCALSTORAGE!)
-    // =========================================================================
     let firebaseReady = false;
     let cloudInitPromise = null;
     let db = null;
@@ -1974,6 +1973,39 @@
     let allPayments = [];
     let currentUser = null;
     let creatorCustomPhoto = "";
+
+    const CUSTOM_EXTRACTED_BANKS = {
+      paper1: { 0: [], 1: [], 2: [], 3: [], 4: [], 5: [], 6: [], 7: [], 8: [], 9: [] },
+      paper2_odia: { 0: [], 1: [], 2: [], 3: [], 4: [], 5: [], 6: [], 7: [], 8: [], 9: [] }
+    };
+
+    function getMergedUnitBank(paperKey, unitIndex) {
+      const base =
+        paperKey === "paper1"
+          ? PAPER1_EXACT_PYQS[unitIndex] || []
+          : ODIA_UNIT_BANKS[unitIndex] || [];
+      const extra = (CUSTOM_EXTRACTED_BANKS[paperKey] && CUSTOM_EXTRACTED_BANKS[paperKey][unitIndex]) || [];
+      const seen = new Set();
+      const merged = [];
+      [...base, ...extra].forEach(item => {
+        if (!item || !item.q || !Array.isArray(item.opts) || item.opts.length < 4) return;
+        const norm = item.q.replace(/\s+/g, " ").trim().toLowerCase();
+        if (!seen.has(norm)) {
+          seen.add(norm);
+          merged.push(item);
+        }
+      });
+      return merged;
+    }
+
+    function countTotalUniqueBankQuestions() {
+      let total = 0;
+      for (let u = 0; u < 10; u++) {
+        total += getMergedUnitBank("paper1", u).length;
+        total += getMergedUnitBank("paper2_odia", u).length;
+      }
+      return total;
+    }
 
     // Pre-seed Admin Account in memory so Admin login ALWAYS works immediately
     allUsersMap[ADMIN_EMAIL] = {
@@ -2077,6 +2109,21 @@
                 creatorCustomPhoto = docSnap.data().photoUrl;
                 applyCreatorPhoto();
               }
+            },
+            () => {}
+          );
+
+          fbMod.onSnapshot(
+            pubCol("question_banks"),
+            snap => {
+              snap.forEach(docSnap => {
+                const d = docSnap.data();
+                if (d && d.paperKey && typeof d.unitIndex === "number" && Array.isArray(d.questions)) {
+                  if (!CUSTOM_EXTRACTED_BANKS[d.paperKey]) CUSTOM_EXTRACTED_BANKS[d.paperKey] = {};
+                  CUSTOM_EXTRACTED_BANKS[d.paperKey][d.unitIndex] = d.questions;
+                }
+              });
+              renderExtractorUnitStats();
             },
             () => {}
           );
@@ -2237,6 +2284,7 @@
       if (viewName === "admin") {
         renderAdminPayments();
         renderAdminUsers();
+        renderExtractorUnitStats();
       }
 
       if (pushHistory && window.location.protocol !== "about:") {
@@ -2288,11 +2336,9 @@
               </div>
               <div>
                 <div class="flex flex-wrap items-center gap-2">
-                  <span class="bg-amber-400 text-slate-950 text-[11px] font-black px-2.5 py-0.5 rounded-full">CODE ${subj.code} &bull; EXCLUSIVE ODIA</span>
-                  <span class="bg-purple-100 text-purple-800 text-[11px] font-bold px-2.5 py-0.5 rounded-full">100% Pure Odia Script</span>
-                  <span class="${unlocked ? "bg-emerald-100 text-emerald-800" : "bg-slate-100 text-slate-700"} text-[11px] font-bold px-2.5 py-0.5 rounded-full">
-                    ${unlocked ? "✅ All Units Unlocked" : "Set 1 FREE in Every Unit"}
-                  </span>
+                  <span class="bg-amber-400 text-slate-950 text-[11px] font-black px-2.5 py-0.5 rounded-full">CODE ${subj.code}</span>
+                  <span class="bg-emerald-100 text-emerald-800 text-[11px] font-bold px-2.5 py-0.5 rounded-full">${subj.badge}</span>
+                  <span class="bg-indigo-100 text-indigo-800 text-[11px] font-bold px-2.5 py-0.5 rounded-full">${unlocked ? "✅ Full Access Unlocked" : "Set 1 FREE"}</span>
                 </div>
                 <h3 class="text-lg sm:text-xl font-black text-slate-900 mt-1 group-hover:text-indigo-700 transition">${subj.name}</h3>
                 <p class="text-xs sm:text-sm text-slate-600 mt-1">${subj.desc}</p>
@@ -3123,8 +3169,9 @@
       document.getElementById("admin-panel-payments").classList.toggle("hidden", tab !== "payments");
       document.getElementById("admin-panel-users").classList.toggle("hidden", tab !== "users");
       document.getElementById("admin-panel-cloud").classList.toggle("hidden", tab !== "cloud");
+      document.getElementById("admin-panel-extractor").classList.toggle("hidden", tab !== "extractor");
 
-      const tabs = ["payments", "users", "cloud"];
+      const tabs = ["payments", "users", "cloud", "extractor"];
       tabs.forEach(t => {
         const btn = document.getElementById(`admin-tab-${t}`);
         if (!btn) return;
@@ -3133,38 +3180,368 @@
             ? "bg-indigo-600 text-white font-bold text-xs sm:text-sm px-4 py-2.5 rounded-xl"
             : "bg-white border border-slate-300 text-slate-800 font-bold text-xs sm:text-sm px-4 py-2.5 rounded-xl";
       });
+      if (tab === "extractor") renderExtractorUnitStats();
     }
 
     async function applyAdminCloudConfig() {
       const rawJson = document.getElementById("admin-firebase-json").value.trim();
       const gemKey = document.getElementById("admin-gemini-key").value.trim();
-
       if (gemKey) {
         HOSTING_CONFIG.geminiApiKey = gemKey;
       }
-
       if (rawJson) {
         try {
-          const startIdx = rawJson.indexOf("{");
-          const endIdx = rawJson.lastIndexOf("}");
-          if (startIdx === -1 || endIdx === -1) throw new Error("Missing braces");
-          let objStr = rawJson.slice(startIdx, endIdx + 1);
-          objStr = objStr
-            .replace(/\/\/.*$/gm, "")
-            .replace(/([{,]\s*)([a-zA-Z0-9_]+)\s*:/g, '$1"$2":')
-            .replace(/'/g, '"')
-            .replace(/,\s*}/g, "}");
-          HOSTING_CONFIG.firebaseConfig = JSON.parse(objStr);
-          await initCloudDatabase();
-          showToast("Firebase Cloud & Gemini AI connected successfully!", "🚀");
-        } catch (err) {
-          showToast("Invalid Firebase config. Please copy the {...} block from Firebase Project Settings.", "❌");
+          const cleanJson = rawJson.replace(/^const\s+firebaseConfig\s*=\s*/, "").replace(/;$/, "");
+          const parsed = Function(`"use strict"; return (${cleanJson});`)();
+          if (parsed && parsed.apiKey && parsed.projectId) {
+            HOSTING_CONFIG.firebaseConfig = parsed;
+            cloudInitPromise = null;
+            firebaseReady = false;
+            await initCloudDatabase();
+            showToast("Firebase Cloud & Gemini AI connected!", "🟢");
+            return;
+          }
+        } catch (_) {
+          showToast("Invalid Firebase config format. Please paste the { apiKey: ... } object.", "❌");
           return;
         }
-      } else if (gemKey) {
-        showToast("Gemini API Key saved for live AI Tutor!", "🤖");
-      } else {
-        showToast("Please paste your Firebase config or Gemini API Key first.", "⚠️");
+      }
+      showToast("Gemini API Key updated!", "✅");
+    }
+
+    // =========================================================================
+    // 12B. PDF QUESTION EXTRACTOR & JSON BANK IMPORTER/EXPORTER
+    // =========================================================================
+    let pdfExtractionRunning = false;
+    let pdfJsLoadedInstance = null;
+
+    async function loadPdfJsLibrary() {
+      if (pdfJsLoadedInstance) return pdfJsLoadedInstance;
+      const mod = await import("https://cdnjs.cloudflare.com/ajax/libs/pdf.js/4.4.168/pdf.min.mjs");
+      mod.GlobalWorkerOptions.workerSrc = "https://cdnjs.cloudflare.com/ajax/libs/pdf.js/4.4.168/pdf.worker.min.mjs";
+      pdfJsLoadedInstance = mod;
+      return mod;
+    }
+
+    function stopPdfBulkExtraction() {
+      pdfExtractionRunning = false;
+      showToast("Stopping PDF extraction after current batch...", "⏹");
+    }
+
+    function renderExtractorUnitStats() {
+      const totalBadge = document.getElementById("admin-total-q-badge");
+      if (totalBadge) totalBadge.textContent = `${countTotalUniqueBankQuestions()} Qs`;
+      const container = document.getElementById("extractor-unit-stats");
+      if (!container) return;
+
+      let html = "";
+      for (let u = 0; u < 10; u++) {
+        const odiaCnt = getMergedUnitBank("paper2_odia", u).length;
+        const p1Cnt = getMergedUnitBank("paper1", u).length;
+        html += `
+          <div class="p-3 rounded-2xl bg-slate-50 border border-slate-200">
+            <div class="font-black text-slate-900">Unit ${u + 1}</div>
+            <div class="text-[11px] font-bold text-amber-800 mt-0.5">ଓଡ଼ିଆ: ${odiaCnt} Qs (${Math.floor(odiaCnt / 10)} full sets)</div>
+            <div class="text-[11px] font-semibold text-indigo-700">Paper 1: ${p1Cnt} Qs</div>
+          </div>
+        `;
+      }
+      container.innerHTML = html;
+    }
+
+    async function saveUnitQuestionBankToCloud(paperKey, unitIndex) {
+      const merged = getMergedUnitBank(paperKey, unitIndex);
+      CUSTOM_EXTRACTED_BANKS[paperKey][unitIndex] = merged;
+      if (firebaseReady && db && fbMod) {
+        try {
+          await fbMod.setDoc(
+            pubDoc("question_banks", `${paperKey}_u${unitIndex}`),
+            {
+              paperKey,
+              unitIndex,
+              questions: merged,
+              updatedAt: new Date().toISOString()
+            },
+            { merge: true }
+          );
+        } catch (err) {
+          console.debug("Cloud question bank save warning:", err);
+        }
+      }
+    }
+
+    function exportQuestionBankJson() {
+      const exportObj = {
+        app: "RKS study (UGC/NET/JRF)",
+        exportedAt: new Date().toISOString(),
+        paper2_odia: {},
+        paper1: {}
+      };
+      for (let u = 0; u < 10; u++) {
+        exportObj.paper2_odia[u] = getMergedUnitBank("paper2_odia", u);
+        exportObj.paper1[u] = getMergedUnitBank("paper1", u);
+      }
+      const blob = new Blob([JSON.stringify(exportObj, null, 2)], { type: "application/json" });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement("a");
+      a.href = url;
+      a.download = `rks_study_1000plus_questions_${new Date().toISOString().slice(0, 10)}.json`;
+      a.click();
+      URL.revokeObjectURL(url);
+      showToast("Complete Question Bank JSON downloaded!", "⬇️");
+    }
+
+    function importQuestionBankJson(e) {
+      const file = e.target.files && e.target.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = async ev => {
+        try {
+          const parsed = JSON.parse(ev.target.result);
+          let addedCount = 0;
+          for (const pk of ["paper2_odia", "paper1"]) {
+            if (parsed[pk]) {
+              for (let u = 0; u < 10; u++) {
+                const arr = parsed[pk][u] || parsed[pk][String(u)];
+                if (Array.isArray(arr) && arr.length > 0) {
+                  const before = getMergedUnitBank(pk, u).length;
+                  CUSTOM_EXTRACTED_BANKS[pk][u] = [...(CUSTOM_EXTRACTED_BANKS[pk][u] || []), ...arr];
+                  await saveUnitQuestionBankToCloud(pk, u);
+                  addedCount += Math.max(0, getMergedUnitBank(pk, u).length - before);
+                }
+              }
+            }
+          }
+          renderExtractorUnitStats();
+          showToast(`Imported ${addedCount} unique questions into Cloud & Test Sets!`, "🎉");
+        } catch (_) {
+          showToast("Invalid Question Bank JSON file.", "❌");
+        }
+      };
+      reader.readAsText(file);
+    }
+
+    async function extractQuestionsFromPageImages(pageImages, targetPaper, pageLabel) {
+      const apiKey = personalGeminiKey || HOSTING_CONFIG.geminiApiKey;
+      if (!apiKey || !pageImages.length) return [];
+
+      const promptText =
+        targetPaper === "paper2_odia"
+          ? `Extract ALL UGC NET Odia (ଓଡ଼ିଆ) questions from these book pages (${pageLabel}). Convert every MCQ and One-Liner into a 4-option JSON array: [{"unitIndex":0..9,"q":"...","opts":["...","...","...","..."],"ans":0,"exp":"..."}]. Return ONLY valid JSON array.`
+          : `Extract ALL UGC NET Paper 1 questions from these pages (${pageLabel}) into a JSON array: [{"unitIndex":0..9,"q":"...","opts":["...","...","...","..."],"ans":0,"exp":"..."}]. Return ONLY valid JSON array.`;
+
+      const parts = [{ text: promptText }];
+      pageImages.forEach(dataUrl => {
+        const b64 = dataUrl.split(",")[1];
+        if (b64) parts.push({ inlineData: { mimeType: "image/jpeg", data: b64 } });
+      });
+
+      try {
+        const url = `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=${apiKey}`;
+        const res = await fetch(url, {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ contents: [{ parts }] })
+        });
+        const data = await res.json();
+        const rawText = data?.candidates?.[0]?.content?.parts?.[0]?.text || "";
+        const jsonMatch = rawText.match(/\[[\s\S]*\]/);
+        if (jsonMatch) {
+          const parsed = JSON.parse(jsonMatch[0]);
+          if (Array.isArray(parsed)) return parsed;
+        }
+      } catch (err) {
+        console.debug("Gemini Vision OCR batch warning:", err);
+      }
+      return [];
+    }
+
+    async function extractQuestionsFromTextPage(rawText, targetPaper, forcedUnit, pageNum) {
+      const cleaned = rawText.replace(/\r/g, "\n");
+      const results = [];
+      const blockRegex = /(?:^|\n)\s*(\d{1,4})\.\s+([\s\S]*?)(?=(?:\n\s*\d{1,4}\.\s+)|$)/g;
+      let match;
+      const letterMap = { A: 0, B: 1, C: 2, D: 3 };
+
+      while ((match = blockRegex.exec(cleaned)) !== null) {
+        const qNum = match[1];
+        const block = match[2];
+        const ansMatch = block.match(/Answer:\s*\(([A-D])\)/i);
+        if (!ansMatch) continue;
+        const ansIdx = letterMap[ansMatch[1].toUpperCase()];
+        if (ansIdx === undefined) continue;
+
+        const optAPos = block.indexOf("(A)");
+        if (optAPos === -1) continue;
+        const qStem = block.slice(0, optAPos).replace(/\s+/g, " ").trim();
+        const afterA = block.slice(optAPos, ansMatch.index);
+
+        const optA = (afterA.match(/\(A\)\s*([\s\S]*?)(?=\([B-D]\)|$)/) || [])[1];
+        const optB = (afterA.match(/\(B\)\s*([\s\S]*?)(?=\([C-D]\)|$)/) || [])[1];
+        const optC = (afterA.match(/\(C\)\s*([\s\S]*?)(?=\(D\)|$)/) || [])[1];
+        const optD = (afterA.match(/\(D\)\s*([\s\S]*?)$/) || [])[1];
+
+        if (!optA || !optB || !optC || !optD) continue;
+        const opts = [optA, optB, optC, optD].map(s => s.replace(/\|/g, " ").replace(/\s+/g, " ").trim());
+        if (opts.some(o => o.length === 0)) continue;
+
+        const expMatch = block.slice(ansMatch.index).match(/Explanation:\s*([\s\S]*?)(?=(?:UGC NET JRF|$))/i);
+        const expText = expMatch
+          ? expMatch[1].replace(/\s+/g, " ").trim()
+          : `Correct Option: (${ansMatch[1].toUpperCase()}) ${opts[ansIdx]}`;
+
+        let uIdx = 0;
+        if (forcedUnit !== "auto") {
+          uIdx = Number(forcedUnit);
+        } else if (targetPaper === "paper1") {
+          const lower = (qStem + " " + cleaned.slice(0, 300)).toLowerCase();
+          if (lower.includes("unit 10") || lower.includes("takshashila") || lower.includes("nalanda") || lower.includes("nep 2020") || lower.includes("ugc act") || lower.includes("naac") || lower.includes("nirf") || lower.includes("kothari") || lower.includes("radhakrishnan") || lower.includes("macaulay")) {
+            uIdx = 9;
+          } else {
+            uIdx = 0;
+          }
+        }
+
+        results.push({
+          unitIndex: uIdx,
+          q: qStem,
+          opts,
+          ans: ansIdx,
+          exp: expText,
+          tag: `Paper 1 Curated • Q${qNum} (P.${pageNum})`
+        });
+      }
+      return results;
+    }
+
+    async function startPdfBulkExtraction() {
+      const fileInp = document.getElementById("pdf-extractor-file");
+      if (!fileInp.files || !fileInp.files[0]) {
+        showToast("Please select your PDF file first!", "⚠️");
+        return;
+      }
+      const targetPaper = document.getElementById("pdf-extractor-paper").value;
+      const forcedUnit = document.getElementById("pdf-extractor-unit") ? document.getElementById("pdf-extractor-unit").value : "auto";
+      const startPage = Math.max(1, parseInt(document.getElementById("pdf-start-page").value, 10) || 1);
+      let endPage = Math.max(startPage, parseInt(document.getElementById("pdf-end-page").value, 10) || 200);
+
+      const startBtn = document.getElementById("pdf-extract-start-btn");
+      const stopBtn = document.getElementById("pdf-extract-stop-btn");
+      const progWrap = document.getElementById("pdf-extractor-progress-wrap");
+      const progStatus = document.getElementById("pdf-progress-status");
+      const progCount = document.getElementById("pdf-progress-count");
+      const progBar = document.getElementById("pdf-progress-bar");
+
+      pdfExtractionRunning = true;
+      startBtn.classList.add("hidden");
+      stopBtn.classList.remove("hidden");
+      progWrap.classList.remove("hidden");
+
+      try {
+        const pdfjsLib = await loadPdfJsLibrary();
+        const arrayBuffer = await fileInp.files[0].arrayBuffer();
+        const pdfDoc = await pdfjsLib.getDocument({ data: arrayBuffer }).promise;
+        endPage = Math.min(endPage, pdfDoc.numPages);
+
+        let newlyAddedTotal = 0;
+        const touchedUnits = new Set();
+
+        for (let pageNum = startPage; pageNum <= endPage; pageNum++) {
+          if (!pdfExtractionRunning) break;
+          const page = await pdfDoc.getPage(pageNum);
+          const textContent = await page.getTextContent();
+          const pageText = textContent.items.map(it => it.str).join("\n");
+
+          if (pageText && pageText.includes("Answer:") && pageText.includes("(A)")) {
+            const parsedDirect = await extractQuestionsFromTextPage(pageText, targetPaper, forcedUnit, pageNum);
+            parsedDirect.forEach(item => {
+              const uIdx = Math.min(9, Math.max(0, Number(item.unitIndex) || 0));
+              const beforeLen = getMergedUnitBank(targetPaper, uIdx).length;
+              CUSTOM_EXTRACTED_BANKS[targetPaper][uIdx].push(item);
+              if (getMergedUnitBank(targetPaper, uIdx).length > beforeLen) {
+                newlyAddedTotal++;
+                touchedUnits.add(uIdx);
+              }
+            });
+            if (pageNum % 10 === 0 || pageNum === endPage) {
+              const pct = Math.round(((pageNum - startPage + 1) / (endPage - startPage + 1)) * 100);
+              progStatus.textContent = `⚡ Fast-Extracting Page ${pageNum} of ${endPage}...`;
+              progBar.style.width = `${Math.max(5, pct)}%`;
+              progCount.textContent = `${newlyAddedTotal} New Unique Questions Extracted (Total: ${countTotalUniqueBankQuestions()})`;
+            }
+          }
+        }
+
+        if (newlyAddedTotal > 0) {
+          for (const uIdx of touchedUnits) {
+            await saveUnitQuestionBankToCloud(targetPaper, uIdx);
+          }
+          renderExtractorUnitStats();
+          progStatus.textContent = `✅ Done! Extracted ${newlyAddedTotal} unique questions in seconds & synced to Cloud!`;
+          showToast(`Success! ${newlyAddedTotal} unique questions added to ${targetPaper}!`, "🎉");
+          return;
+        }
+
+        const batchSize = 2;
+        for (let p = startPage; p <= endPage; p += batchSize) {
+          if (!pdfExtractionRunning) break;
+          const batchEnd = Math.min(endPage, p + batchSize - 1);
+          const pct = Math.round(((batchEnd - startPage + 1) / (endPage - startPage + 1)) * 100);
+          progStatus.textContent = `Scanning Pages ${p}–${batchEnd} of ${endPage} via Gemini Vision...`;
+          progBar.style.width = `${Math.max(4, pct)}%`;
+
+          const pageImages = [];
+          for (let pageNum = p; pageNum <= batchEnd; pageNum++) {
+            const page = await pdfDoc.getPage(pageNum);
+            const viewport = page.getViewport({ scale: 1.45 });
+            const canvas = document.createElement("canvas");
+            canvas.width = viewport.width;
+            canvas.height = viewport.height;
+            const ctx = canvas.getContext("2d");
+            await page.render({ canvasContext: ctx, viewport }).promise;
+            pageImages.push(canvas.toDataURL("image/jpeg", 0.78));
+          }
+
+          const extracted = await extractQuestionsFromPageImages(pageImages, targetPaper, `Pages ${p}-${batchEnd}`);
+          const batchUnits = new Set();
+
+          extracted.forEach(item => {
+            const uIdx = forcedUnit !== "auto" ? Number(forcedUnit) : Math.min(9, Math.max(0, Number(item.unitIndex) || 0));
+            const cleanItem = {
+              q: item.q.trim(),
+              opts: item.opts.slice(0, 4).map(o => String(o).trim()),
+              ans: Math.min(3, Math.max(0, Number(item.ans) || 0)),
+              exp: (item.exp || `Correct Answer: ${item.opts[item.ans || 0]}`).trim(),
+              tag: targetPaper === "paper2_odia" ? `ଓଡ଼ିଆ ସାହିତ୍ୟର କ ଖ ଗ • ପୃଷ୍ଠା ${p}` : `Paper 1 PDF • Page ${p}`
+            };
+            const beforeLen = getMergedUnitBank(targetPaper, uIdx).length;
+            CUSTOM_EXTRACTED_BANKS[targetPaper][uIdx].push(cleanItem);
+            if (getMergedUnitBank(targetPaper, uIdx).length > beforeLen) {
+              newlyAddedTotal++;
+              batchUnits.add(uIdx);
+            }
+          });
+
+          for (const uIdx of batchUnits) {
+            await saveUnitQuestionBankToCloud(targetPaper, uIdx);
+          }
+
+          progCount.textContent = `${newlyAddedTotal} New Unique Questions Saved (Total Bank: ${countTotalUniqueBankQuestions()})`;
+          renderExtractorUnitStats();
+        }
+
+        progStatus.textContent = pdfExtractionRunning
+          ? `✅ Completed Pages ${startPage}–${endPage}! All questions synced to Live Cloud.`
+          : `⏹ Stopped. All extracted questions saved!`;
+        showToast(`Extraction finished! ${newlyAddedTotal} unique questions added to ${targetPaper}.`, "🎉");
+      } catch (err) {
+        console.error("PDF Extraction Error:", err);
+        progStatus.textContent = "Error reading PDF. Please check the file and try again.";
+        showToast("PDF extraction encountered an error.", "❌");
+      } finally {
+        pdfExtractionRunning = false;
+        startBtn.classList.remove("hidden");
+        stopBtn.classList.add("hidden");
       }
     }
 
@@ -3413,7 +3790,7 @@
 
     function clearAIChat() {
       document.getElementById("ai-chat-messages").innerHTML =
-        `<div class="bg-indigo-50 border border-indigo-200 text-slate-800 p-3.5 rounded-2xl leading-relaxed">Chat cleared! Ask any UGC NET Paper 1, Odia, Political Science, Education, English, Economics or History question.</div>`;
+        `<div class="bg-indigo-50 border border-indigo-200 text-slate-800 p-3.5 rounded-2xl leading-relaxed">Chat cleared! Ask any UGC NET Paper 1 or Paper 2 Odia question.</div>`;
     }
 
     function appendAIMessage(role, htmlText) {
@@ -3540,6 +3917,7 @@
     window.addEventListener("DOMContentLoaded", () => {
       populatePaper2Dropdowns();
       renderDashboard();
+      renderExtractorUnitStats();
       initCloudDatabase();
     });
   </script>
