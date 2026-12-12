@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>RKS study (UGC/NET/JRF) — Paper 1 &amp; Paper 2 Odia (ଓଡ଼ିଆ)</title>
-  <meta name="description" content="RKS study (UGC/NET/JRF) by Rakesh Kumar Sahu — Practice 100 Sets per Unit + 50-Question Grand Mock for UGC NET Paper 1 and Paper 2 Odia (ଓଡ଼ିଆ)." />
+  <meta name="description" content="RKS study (UGC/NET/JRF) by Rakesh Kumar Sahu — Practice 30 Curated Sets per Unit + 50-Question Grand Mock for UGC NET Paper 1 and Paper 2 Odia (ଓଡ଼ିଆ)." />
   <meta name="keywords" content="RKS study, RKS UGC NET, RKS study UGC NET JRF, UGC NET Paper 1 PYQ, UGC NET Odia Paper 2, Rakesh Kumar Sahu" />
   <meta name="author" content="Rakesh Kumar Sahu" />
   <script src="https://cdn.tailwindcss.com"></script>
@@ -14,6 +14,8 @@
   <style>
     body {
       font-family: 'Inter', 'Noto Sans Oriya', 'Noto Sans Devanagari', system-ui, -apple-system, sans-serif;
+      background-image: radial-gradient(at 0% 0%, rgba(99, 102, 241, 0.08) 0px, transparent 50%),
+                        radial-gradient(at 100% 0%, rgba(245, 158, 11, 0.08) 0px, transparent 50%);
     }
     .no-scrollbar::-webkit-scrollbar {
       display: none;
@@ -29,42 +31,46 @@
     .badge-glow {
       animation: pulseGlow 2.4s infinite;
     }
+    .glass-card {
+      background: rgba(255, 255, 255, 0.92);
+      backdrop-filter: blur(12px);
+    }
   </style>
 </head>
 <body class="bg-slate-50 text-slate-900 min-h-screen flex flex-col selection:bg-indigo-600 selection:text-white">
 
   <!-- Top Launching Offer Banner -->
-  <div class="bg-gradient-to-r from-indigo-950 via-purple-900 to-indigo-950 text-white text-xs sm:text-sm py-2 px-3 text-center font-semibold border-b border-amber-400/30">
+  <div class="bg-gradient-to-r from-indigo-950 via-purple-900 to-indigo-950 text-white text-xs sm:text-sm py-2.5 px-3 text-center font-semibold border-b border-amber-400/30 shadow-sm">
     <span class="inline-flex flex-wrap items-center justify-center gap-1.5">
-      <span class="bg-amber-400 text-slate-950 font-black px-2 py-0.5 rounded-full text-[11px] uppercase tracking-wider badge-glow">🔥 First Launching 70% OFF</span>
+      <span class="bg-amber-400 text-slate-950 font-black px-2.5 py-0.5 rounded-full text-[11px] uppercase tracking-wider badge-glow">🔥 First Launching 70% OFF</span>
       <span>Set 1 FREE in Every Unit!</span>
       <span class="hidden sm:inline text-indigo-200">|</span>
-      <span class="text-amber-200">Unit: ₹15 (1M) &bull; Paper 1: ₹130 (6M) &bull; Paper 2: ₹140 (6M) &bull; Lifetime P1+P2 Combo: ₹500</span>
+      <span class="text-amber-200">Unit (30 Sets): ₹15 (1M) &bull; Paper 1: ₹130 (6M) &bull; Paper 2 Odia: ₹140 (6M) &bull; Lifetime P1+P2 Combo: ₹500</span>
     </span>
   </div>
 
   <!-- Admin New Payment Notification Banner -->
-  <div id="admin-alert-banner" class="hidden bg-rose-600 text-white px-4 py-2.5 text-xs sm:text-sm font-bold flex items-center justify-between gap-3 shadow-lg">
-    <div class="flex items-center gap-2">
-      <span class="text-lg">🔔</span>
+  <div id="admin-alert-banner" class="hidden bg-gradient-to-r from-rose-600 to-pink-600 text-white px-4 py-3 text-xs sm:text-sm font-bold flex items-center justify-between gap-3 shadow-lg animate-pulse">
+    <div class="flex items-center gap-2.5">
+      <span class="text-xl">🔔</span>
       <span id="admin-alert-text">New student payment screenshot received!</span>
     </div>
     <div class="flex items-center gap-2">
-      <button onclick="navigateTo('admin')" class="bg-white text-rose-700 px-3 py-1 rounded-lg font-extrabold hover:bg-rose-50 transition">Review Now</button>
+      <button onclick="navigateTo('admin')" class="bg-white text-rose-700 px-3.5 py-1.5 rounded-xl font-black hover:bg-rose-50 shadow transition">Review &amp; Approve</button>
       <button onclick="document.getElementById('admin-alert-banner').classList.add('hidden')" class="text-white/80 hover:text-white px-2">✕</button>
     </div>
   </div>
 
   <!-- Main Sticky Navbar -->
-  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-slate-200 shadow-sm">
+  <header class="sticky top-0 z-40 glass-card border-b border-slate-200/80 shadow-sm">
     <div class="max-w-7xl mx-auto px-3 sm:px-6 h-16 flex items-center justify-between gap-2">
       <div class="flex items-center gap-2 sm:gap-3 min-w-0">
         <button id="nav-back-btn" onclick="handleSmoothBack()" class="hidden items-center gap-1 bg-slate-100 hover:bg-slate-200 text-slate-800 font-bold text-xs sm:text-sm px-2.5 py-2 rounded-xl border border-slate-300 transition shrink-0" title="Go Back One Step">
           <span>&larr;</span>
           <span class="hidden sm:inline">Back</span>
         </button>
-        <div onclick="navigateTo('dashboard')" class="flex items-center gap-2.5 cursor-pointer min-w-0">
-          <div class="w-10 h-10 rounded-2xl bg-gradient-to-br from-indigo-600 via-violet-600 to-purple-700 text-white flex items-center justify-center font-black text-base shadow-md shrink-0">
+        <div onclick="navigateTo('dashboard')" class="flex items-center gap-2.5 cursor-pointer min-w-0 group">
+          <div class="w-10 h-10 rounded-2xl bg-gradient-to-br from-indigo-600 via-violet-600 to-purple-700 text-white flex items-center justify-center font-black text-base shadow-md group-hover:scale-105 transition shrink-0">
             RKS
           </div>
           <div class="min-w-0">
@@ -72,16 +78,16 @@
               RKS study <span class="text-indigo-600">(UGC/NET/JRF)</span>
             </div>
             <div class="text-[11px] text-slate-500 font-medium truncate">
-              Paper 1 &amp; Paper 2 Odia (ଓଡ଼ିଆ) &bull; 100 Sets/Unit + 50-Q Grand Mock
+              Paper 1 &amp; Paper 2 Odia (ଓଡ଼ିଆ) &bull; 30 Sets/Unit + 50-Q Grand Mock
             </div>
           </div>
         </div>
       </div>
 
       <div class="flex items-center gap-1.5 sm:gap-2.5 shrink-0">
-        <button onclick="toggleAITutorPanel()" class="inline-flex items-center gap-1.5 bg-gradient-to-r from-violet-600 to-indigo-600 hover:from-violet-700 hover:to-indigo-700 text-white text-xs sm:text-sm font-bold px-3 py-2 rounded-xl shadow-sm transition">
+        <button onclick="toggleAITutorPanel()" class="inline-flex items-center gap-1.5 bg-gradient-to-r from-violet-600 to-indigo-600 hover:from-violet-700 hover:to-indigo-700 text-white text-xs sm:text-sm font-bold px-3.5 py-2 rounded-xl shadow-sm hover:shadow transition">
           <span>🤖</span>
-          <span class="hidden sm:inline">Multi-AI Tutor</span>
+          <span class="hidden sm:inline">Super AI Tutor</span>
           <span class="sm:hidden">AI</span>
         </button>
 
@@ -90,7 +96,7 @@
           <span class="hidden md:inline">My History</span>
         </button>
 
-        <button id="nav-admin-btn" onclick="navigateTo('admin')" class="hidden relative items-center gap-1.5 bg-amber-500 hover:bg-amber-600 text-slate-950 text-xs sm:text-sm font-extrabold px-3 py-2 rounded-xl shadow-sm transition">
+        <button id="nav-admin-btn" onclick="navigateTo('admin')" class="hidden relative items-center gap-1.5 bg-amber-400 hover:bg-amber-300 text-slate-950 text-xs sm:text-sm font-extrabold px-3 py-2 rounded-xl shadow-sm transition">
           <span>🛡️</span>
           <span>Admin</span>
           <span id="admin-pending-badge" class="hidden -top-1.5 -right-1.5 absolute bg-rose-600 text-white text-[10px] font-black w-5 h-5 rounded-full flex items-center justify-center shadow">0</span>
@@ -126,22 +132,22 @@
     <!-- ==================== VIEW 1: DASHBOARD ==================== -->
     <section id="view-dashboard" class="space-y-8">
       <!-- Hero Banner -->
-      <div class="relative overflow-hidden rounded-3xl bg-gradient-to-br from-indigo-900 via-indigo-800 to-purple-900 text-white p-6 sm:p-10 shadow-xl">
+      <div class="relative overflow-hidden rounded-3xl bg-gradient-to-br from-slate-900 via-indigo-950 to-purple-950 text-white p-6 sm:p-10 shadow-2xl border border-indigo-500/20">
         <div class="relative z-10 grid lg:grid-cols-12 gap-6 items-center">
           <div class="lg:col-span-8 space-y-4">
-            <div class="inline-flex items-center gap-2 bg-white/15 backdrop-blur-sm px-3.5 py-1.5 rounded-full text-xs font-bold text-amber-300 border border-white/20">
+            <div class="inline-flex items-center gap-2 bg-white/10 backdrop-blur-md px-3.5 py-1.5 rounded-full text-xs font-bold text-amber-300 border border-white/15">
               <span>🎯 Focused High-Quality UGC NET / JRF Portal</span>
               <span>&bull;</span>
-              <span>Unit-Specific Non-Repeating PYQs</span>
+              <span>30 Curated Sets Per Unit</span>
             </div>
             <h1 class="text-2xl sm:text-4xl font-black tracking-tight leading-tight">
-              Crack UGC NET &amp; JRF with <span class="text-amber-300">100 Sets per Unit</span> &amp; <span class="text-emerald-300">50-Question Grand Mocks</span>
+              Crack UGC NET &amp; JRF with <span class="text-amber-300">30 Curated Sets per Unit</span> &amp; <span class="text-emerald-300">50-Question Grand Mocks</span>
             </h1>
             <p class="text-indigo-100 text-sm sm:text-base max-w-2xl leading-relaxed">
-              Dedicated high-accuracy NTA CBT test series for <strong>Paper 1 (Teaching &amp; Research Aptitude)</strong> and <strong>Paper 2 Odia (ଓଡ଼ିଆ — Code 23)</strong> — every unit has its own syllabus-specific non-repeating question bank, Hindi translation, and Multi-AI explanations.
+              Dedicated high-accuracy NTA CBT test series for <strong>Paper 1 (Teaching &amp; Research Aptitude)</strong> and <strong>Paper 2 Odia (ଓଡ଼ିଆ — Code 23)</strong> — every unit has its own non-repeating question bank, Hindi translation, permanent Cloud score history, and Super AI explanations.
             </p>
             <div class="flex flex-wrap gap-3 pt-1">
-              <button onclick="openPaperHub('paper1')" class="bg-amber-400 hover:bg-amber-300 text-slate-950 font-black px-5 py-3 rounded-2xl shadow-lg transition flex items-center gap-2 text-sm">
+              <button onclick="openPaperHub('paper1')" class="bg-amber-400 hover:bg-amber-300 text-slate-950 font-black px-5 py-3 rounded-2xl shadow-lg hover:shadow-amber-400/25 transition flex items-center gap-2 text-sm">
                 <span>📘 Start Paper 1 (Free Set 1)</span>
                 <span>&rarr;</span>
               </button>
@@ -155,14 +161,14 @@
           </div>
 
           <!-- Stats & Pricing Card -->
-          <div class="lg:col-span-4 bg-white/10 backdrop-blur-md border border-white/20 rounded-2xl p-5 space-y-3">
+          <div class="lg:col-span-4 bg-white/10 backdrop-blur-md border border-white/20 rounded-2xl p-5 space-y-3 shadow-inner">
             <div class="flex items-center justify-between">
               <span class="text-xs font-extrabold uppercase tracking-wider text-amber-300">First Launching 70% OFF</span>
               <span id="dashboard-unlocked-count" class="bg-emerald-400/20 text-emerald-200 border border-emerald-400/40 text-xs font-bold px-2.5 py-0.5 rounded-full">Set 1 Free</span>
             </div>
             <div class="space-y-2 text-xs sm:text-sm">
               <div class="flex justify-between items-center bg-white/10 px-3 py-2 rounded-xl">
-                <span>Single Unit (100 Sets &bull; 1 Month)</span>
+                <span>Single Unit (30 Sets &bull; 1 Month)</span>
                 <span class="font-black text-amber-300"><del class="text-indigo-300 font-normal mr-1">₹50</del> ₹15</span>
               </div>
               <div class="flex justify-between items-center bg-white/10 px-3 py-2 rounded-xl">
@@ -187,7 +193,7 @@
         <div class="flex flex-wrap items-center justify-between gap-2">
           <div>
             <h2 class="text-xl sm:text-2xl font-black text-slate-900">1. Compulsory General Paper (Paper 1)</h2>
-            <p class="text-xs sm:text-sm text-slate-600">10 Official NTA Units (100 Sets each) + Unit 11 Grand Mock (50 Mixed Questions &times; 10 Sets)</p>
+            <p class="text-xs sm:text-sm text-slate-600">10 Official NTA Units (30 Curated Sets each) + Unit 11 Grand Mock (50 Mixed Questions &times; 10 Sets)</p>
           </div>
           <button onclick="openPaymentModal('paper_full', 'paper1')" class="bg-indigo-600 hover:bg-indigo-700 text-white text-xs sm:text-sm font-extrabold px-4 py-2.5 rounded-xl shadow transition">
             Unlock All Paper 1 Units — ₹130 (6 Months)
@@ -202,8 +208,8 @@
             <div>
               <div class="flex flex-wrap items-center gap-2">
                 <span class="bg-indigo-600 text-white text-[11px] font-black px-2.5 py-0.5 rounded-full">CODE 00</span>
-                <span class="bg-emerald-100 text-emerald-800 text-[11px] font-bold px-2.5 py-0.5 rounded-full">Dec 2012 – Dec 2024 PYQs Included</span>
-                <span class="bg-amber-100 text-amber-800 text-[11px] font-bold px-2.5 py-0.5 rounded-full">10,500+ Unique Questions</span>
+                <span class="bg-emerald-100 text-emerald-800 text-[11px] font-bold px-2.5 py-0.5 rounded-full">30 Sets per Unit (300 Qs/Unit)</span>
+                <span class="bg-amber-100 text-amber-800 text-[11px] font-bold px-2.5 py-0.5 rounded-full">Set 1 FREE in All Units</span>
               </div>
               <h3 class="text-lg sm:text-xl font-black text-slate-900 mt-1 group-hover:text-indigo-700 transition">
                 UGC NET Paper 1: Teaching &amp; Research Aptitude
@@ -227,7 +233,7 @@
         <div class="flex flex-col md:flex-row md:items-center justify-between gap-3">
           <div>
             <h2 class="text-xl sm:text-2xl font-black text-slate-900">2. UGC NET Paper 2 — Odia (ଓଡ଼ିଆ • Code 23)</h2>
-            <p class="text-xs sm:text-sm text-slate-600">100% Pure Odia Script &bull; 10 Dedicated Units (100 Sets/Unit) + Unit 11 Grand Mock (50 Mixed Questions)</p>
+            <p class="text-xs sm:text-sm text-slate-600">100% Pure Odia Script &bull; 10 Dedicated Units (30 Sets/Unit) + Unit 11 Grand Mock (50 Mixed Questions)</p>
           </div>
           <button onclick="openPaymentModal('lifetime_combo', 'paper2_odia')" class="bg-gradient-to-r from-amber-500 to-orange-500 hover:from-amber-600 hover:to-orange-600 text-slate-950 text-xs sm:text-sm font-black px-4 py-2.5 rounded-xl shadow transition self-start md:self-auto">
             👑 Lifetime Combo: Paper 1 + Paper 2 Odia (₹500)
@@ -245,10 +251,10 @@
         <div class="space-y-1.5">
           <div class="flex flex-wrap items-center gap-2">
             <span id="hub-paper-code" class="bg-indigo-600 text-white text-xs font-black px-3 py-1 rounded-full">CODE 00</span>
-            <span id="hub-paper-badge" class="bg-emerald-100 text-emerald-800 text-xs font-bold px-3 py-1 rounded-full">10 Units &times; 100 Sets + Unit 11 Grand Mock</span>
+            <span id="hub-paper-badge" class="bg-emerald-100 text-emerald-800 text-xs font-bold px-3 py-1 rounded-full">10 Units &times; 30 Sets + Unit 11 Grand Mock</span>
           </div>
           <h2 id="hub-paper-title" class="text-2xl sm:text-3xl font-black text-slate-900">Paper Title</h2>
-          <p id="hub-paper-desc" class="text-xs sm:text-sm text-slate-600">Select any syllabus unit below to practice 100 unique PYQ sets (Set 1 is FREE).</p>
+          <p id="hub-paper-desc" class="text-xs sm:text-sm text-slate-600">Select any syllabus unit below to practice 30 unique PYQ sets (Set 1 is FREE).</p>
         </div>
 
         <div class="flex flex-wrap gap-2.5 shrink-0">
@@ -264,7 +270,7 @@
       <div id="hub-units-grid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4"></div>
     </section>
 
-    <!-- ==================== VIEW 3: UNIT SETS SELECTOR (100 SETS OR 10 GRAND MOCK SETS) ==================== -->
+    <!-- ==================== VIEW 3: UNIT SETS SELECTOR (30 SETS OR 10 GRAND MOCK SETS) ==================== -->
     <section id="view-unit-sets" class="hidden space-y-6">
       <div class="bg-white rounded-3xl border border-slate-200 p-6 shadow-sm flex flex-col lg:flex-row lg:items-center justify-between gap-4">
         <div class="space-y-1">
@@ -281,12 +287,12 @@
             <span>✨ Live Exam Questions (10 Fresh Qs)</span>
           </button>
           <button id="sets-unlock-unit-btn" onclick="openPaymentModal('unit', currentPaperKey, currentUnitIndex)" class="bg-amber-400 hover:bg-amber-300 text-slate-950 text-xs sm:text-sm font-black px-4 py-2.5 rounded-xl shadow transition">
-            Unlock All 100 Sets — ₹15 (1 Month)
+            Unlock All 30 Sets — ₹15 (1 Month)
           </button>
         </div>
       </div>
 
-      <div id="sets-grid" class="grid grid-cols-2 sm:grid-cols-4 md:grid-cols-5 lg:grid-cols-8 gap-3"></div>
+      <div id="sets-grid" class="grid grid-cols-2 sm:grid-cols-5 md:grid-cols-6 gap-3"></div>
     </section>
 
     <!-- ==================== VIEW 4: QUIZ & MOCK TEST ARENA ==================== -->
@@ -451,7 +457,7 @@
           3. Step-1 Cloud (Firebase) &amp; Gemini AI Setup
         </button>
         <button onclick="switchAdminTab('extractor')" id="admin-tab-extractor" class="bg-white border border-slate-300 text-slate-800 font-bold text-xs sm:text-sm px-4 py-2.5 rounded-xl">
-          4. 📄 PDF Extractor &amp; 1000+ Qs Bank (<span id="admin-total-q-badge">415+</span>)
+          4. 📄 PDF Extractor &amp; Qs Bank (<span id="admin-total-q-badge">415+</span>)
         </button>
       </div>
 
@@ -517,20 +523,23 @@
         </div>
       </div>
 
-      <!-- Tab 4: 336-Page PDF Question Extractor & JSON Bank Uploader -->
+      <!-- Tab 4: PDF Question Extractor & JSON Bank Uploader -->
       <div id="admin-panel-extractor" class="hidden bg-white rounded-3xl border border-slate-200 p-6 shadow-sm space-y-5">
         <div class="flex flex-wrap items-center justify-between gap-3">
           <div>
-            <span class="bg-emerald-100 text-emerald-900 text-[11px] font-black px-2.5 py-0.5 rounded-full uppercase">All Pages &bull; 1000+ Questions Engine</span>
-            <h3 class="text-lg sm:text-xl font-black text-slate-900 mt-1">📄 Extract All 1000+ Questions from PDF &amp; Sync to Paper 1 / Paper 2 Odia</h3>
-            <p class="text-xs text-slate-600">Select your PDF book (scans + text pages supported). Every MCQ and One-Liner (with 4 options) is auto-classified into Units 1–10 and saved to Firebase Cloud + downloadable JSON file.</p>
+            <span class="bg-emerald-100 text-emerald-900 text-[11px] font-black px-2.5 py-0.5 rounded-full uppercase">30 Sets/Unit &bull; Custom JSON &amp; PDF Bank</span>
+            <h3 class="text-lg sm:text-xl font-black text-slate-900 mt-1">📄 Upload Your Own Unit Questions (JSON File) or Extract from PDF</h3>
+            <p class="text-xs text-slate-600">Download the sample JSON template, add your unit-wise questions for Paper 1 or Paper 2 Odia, and upload it here — all questions immediately sync to Cloud and fill your 30 Sets per unit!</p>
           </div>
           <div class="flex flex-wrap gap-2">
+            <button onclick="downloadSampleQuestionJson()" class="bg-indigo-600 hover:bg-indigo-700 text-white font-extrabold text-xs px-3.5 py-2.5 rounded-xl shadow transition">
+              📋 Download Sample JSON Template
+            </button>
             <button onclick="exportQuestionBankJson()" class="bg-slate-900 hover:bg-slate-800 text-white font-extrabold text-xs px-3.5 py-2.5 rounded-xl transition">
-              ⬇️ Download Questions JSON File
+              ⬇️ Export Current Qs JSON
             </button>
             <label class="cursor-pointer bg-amber-400 hover:bg-amber-300 text-slate-950 font-black text-xs px-3.5 py-2.5 rounded-xl shadow transition">
-              ⬆️ Upload Questions JSON File
+              ⬆️ Upload Your Questions JSON
               <input type="file" accept=".json" onchange="importQuestionBankJson(event)" class="hidden" />
             </label>
           </div>
@@ -652,7 +661,7 @@
   <footer class="bg-white border-t border-slate-200 py-5 px-4 text-center text-xs text-slate-500 mt-8">
     <div class="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-2">
       <div class="font-bold text-slate-700">&copy; 2025–2026 RKS study (UGC/NET/JRF) &bull; Developed by Rakesh Kumar Sahu</div>
-      <div>Paper 1 &amp; Paper 2 Odia (ଓଡ଼ିଆ) &bull; 100 Sets/Unit + 50-Q Grand Mock &bull; First Launching 70% OFF</div>
+      <div>Paper 1 &amp; Paper 2 Odia (ଓଡ଼ିଆ) &bull; 30 Sets/Unit + 50-Q Grand Mock &bull; First Launching 70% OFF</div>
     </div>
   </footer>
 
@@ -973,8 +982,8 @@
         key: "paper2_odia",
         code: "23",
         name: "Odia (ଓଡ଼ିଆ — 100% Pure Odia)",
-        badge: "100% Pure Odia Script • All 10 Units + Grand Mock",
-        desc: "ଭାଷାତତ୍ତ୍ୱ, ସାରଳା-ପଞ୍ଚସଖା-ରୀତିଯୁଗ, ଆଧୁନିକ କବିତା, ଉପନ୍ୟାସ, ଗଳ୍ପ, ନାଟକ, ସାହିତ୍ୟତତ୍ତ୍ୱ ଓ ଲୋକସାହିତ୍ୟ — 100 Sets per Unit + 50-Q Grand Mock",
+        badge: "100% Pure Odia Script • 30 Sets/Unit + Grand Mock",
+        desc: "ଭାଷାତତ୍ତ୍ୱ, ସାରଳା-ପଞ୍ଚସଖା-ରୀତିଯୁଗ, ଆଧୁନିକ କବିତା, ଉପନ୍ୟାସ, ଗଳ୍ପ, ନାଟକ, ସାହିତ୍ୟତତ୍ତ୍ୱ ଓ ଲୋକସାହିତ୍ୟ — 30 Curated Sets per Unit + 50-Q Grand Mock",
         units: ODIA_UNITS
       }
     ];
@@ -1293,7 +1302,7 @@
       }
     ];
 
-    // Exact DI Tables from PDF (Sets 1-2) + 98 Parametric Tables
+    // Exact DI Tables from PDF (Sets 1-2) + Parametric Tables
     const PDF_DI_TABLES = [
       {
         title: "DI Table 1 (UGC NET Dec 2012): Government Expenditure on Social Services (% of Total Expenditure)",
@@ -1564,7 +1573,7 @@
       );
     }
 
-    // Unit 5: Mathematical Reasoning & Aptitude (100% Parametric Unique Numbers in Every Set!)
+    // Unit 5: Mathematical Reasoning & Aptitude (Parametric Unique Numbers in Every Set!)
     function buildUnit5MathSet(setNum, rng) {
       const exactMathBank = [
         { q: "Find the missing number in the series: 0, 6, 24, 60, 120, ?, 336", opts: ["240", "220", "280", "210"], ans: 3, exp: "Pattern is n³ - n: 1³-1=0, 2³-2=6, 3³-3=24, 4³-4=60, 5³-5=120, 6³-6=210, 7³-7=336.", tag: "UGC NET Dec 2012" },
@@ -1624,7 +1633,7 @@
       return dynamicItems.map(item => finalizeQuestionObj(item, rng, `Math Set ${setNum}`));
     }
 
-    // Unit 7: Data Interpretation (100 Unique Multi-Year Tables)
+    // Unit 7: Data Interpretation (Unique Multi-Year Tables)
     function buildUnit7DISet(setNum, rng) {
       if (setNum <= PDF_DI_TABLES.length) {
         const entry = PDF_DI_TABLES[setNum - 1];
@@ -1718,8 +1727,7 @@
       );
     }
 
-    // Build 10 Pure Odia Questions for any Set (1..100) of Paper 2 Odia (Units 1..10)
-    // Pulls sequentially across ALL built-in + 1000+ extracted PDF questions so Set 1, 2, 3... NEVER repeat!
+    // Build 10 Pure Odia Questions for any Set (1..30) of Paper 2 Odia (Units 1..10)
     function buildOdiaUnitSet(unitIndex, setNum, rng, isLiveBatch) {
       const bank = getMergedUnitBank("paper2_odia", unitIndex);
       const total = bank.length;
@@ -1829,7 +1837,7 @@
       return questions;
     }
 
-    // Build 10 Unique Questions for Paper 1 Theory Units (Units 1, 2, 4, 6, 8, 9, 10)
+    // Build 10 Unique Questions for Paper 1 Theory Units
     function buildPaper1TheorySet(unitIndex, setNum, rng, isLiveBatch) {
       const bank = getMergedUnitBank("paper1", unitIndex);
       const total = bank.length;
@@ -1851,9 +1859,9 @@
       const questions = [];
       for (let slot = 0; slot < 10; slot++) {
         const i1 = (salt * 5 + slot * 7) % total;
-        let i2 = (i1 + 1 + ((salt + slot) % (total - 1))) % total;
+        let i2 = (i1 + 1 + ((salt + slot) % Math.max(1, total - 1))) % total;
         if (i2 === i1) i2 = (i1 + 1) % total;
-        let i3 = (i2 + 1 + ((salt * 3 + slot) % (total - 2))) % total;
+        let i3 = (i2 + 1 + ((salt * 3 + slot) % Math.max(1, total - 2))) % total;
         while (i3 === i1 || i3 === i2) i3 = (i3 + 1) % total;
 
         const item = bank[i1];
@@ -2005,6 +2013,27 @@
         total += getMergedUnitBank("paper2_odia", u).length;
       }
       return total;
+    }
+
+    async function saveUnitQuestionBankToCloud(paperKey, unitIndex) {
+      const merged = getMergedUnitBank(paperKey, unitIndex);
+      CUSTOM_EXTRACTED_BANKS[paperKey][unitIndex] = merged;
+      if (firebaseReady && db && fbMod) {
+        try {
+          await fbMod.setDoc(
+            pubDoc("question_banks", `${paperKey}_u${unitIndex}`),
+            {
+              paperKey,
+              unitIndex: Number(unitIndex),
+              questions: merged,
+              updatedAt: new Date().toISOString()
+            },
+            { merge: true }
+          );
+        } catch (err) {
+          console.debug("Question bank cloud save warning:", err);
+        }
+      }
     }
 
     // Pre-seed Admin Account in memory so Admin login ALWAYS works immediately
@@ -2314,7 +2343,7 @@
     });
 
     // =========================================================================
-    // 9. DASHBOARD, PAPER HUB & 100-SET SELECTOR RENDERERS
+    // 9. DASHBOARD, PAPER HUB & 30-SET SELECTOR RENDERERS
     // =========================================================================
     function renderDashboard() {
       const badge = document.getElementById("dashboard-unlocked-count");
@@ -2361,7 +2390,7 @@
       document.getElementById("hub-paper-code").textContent = `CODE ${paper.code}`;
       document.getElementById("hub-paper-title").textContent = paper.name;
       document.getElementById("hub-paper-desc").textContent =
-        "Units 1–10 contain 100 Sets each (10 unique syllabus-specific PYQs/Set). Unit 11 is the 50-Question Grand Exam Mock (10 Sets).";
+        "Units 1–10 contain 30 Sets each (10 unique syllabus-specific PYQs/Set). Unit 11 is the 50-Question Grand Exam Mock (10 Sets).";
 
       const unlockBtn = document.getElementById("hub-unlock-paper-btn");
       const price = paper.isPaper1 ? PRICES.paper1_full.offer : PRICES.paper2_full.offer;
@@ -2385,11 +2414,11 @@
                 </div>
                 <h3 class="text-base font-black text-slate-900 group-hover:text-indigo-700 transition">${uTitle}</h3>
                 <p class="text-xs text-slate-600">
-                  ${isGrand ? "10 Sets &times; 50 Mixed Questions across all 10 units" : "100 Sets &times; 10 Unique Non-Repeating Questions"}
+                  ${isGrand ? "10 Sets &times; 50 Mixed Questions across all 10 units" : "30 Sets &times; 10 Unique Non-Repeating Questions"}
                 </p>
               </div>
               <div class="pt-2 border-t border-slate-100 flex items-center justify-between text-xs font-extrabold text-indigo-600">
-                <span>Open ${isGrand ? "10 Mock Sets" : "100 Practice Sets"}</span>
+                <span>Open ${isGrand ? "10 Mock Sets" : "30 Practice Sets"}</span>
                 <span>&rarr;</span>
               </div>
             </div>
@@ -2407,14 +2436,14 @@
       const paper = PAPERS_CATALOG[paperKey] || PAPERS_CATALOG.paper1;
       const unitTitle = paper.units[unitIndex] || paper.units[0];
       const isGrand = unitIndex === 10;
-      const totalSets = isGrand ? 10 : 100;
+      const totalSets = isGrand ? 10 : 30;
       const unlocked = isUnitUnlocked(paperKey, unitIndex, 2);
 
       document.getElementById("sets-paper-label").textContent = `${paper.name} (Code ${paper.code})`;
       document.getElementById("sets-unit-title").textContent = unitTitle;
       document.getElementById("sets-status-badge").textContent = unlocked
         ? "✅ Full Access Unlocked"
-        : "🔥 Set 1 FREE &bull; Sets 2–100 ₹15/Month";
+        : "🔥 Set 1 FREE &bull; Sets 2–30 ₹15/Month";
 
       const unlockBtn = document.getElementById("sets-unlock-unit-btn");
       unlockBtn.classList.toggle("hidden", unlocked);
@@ -2846,6 +2875,11 @@
       const email = document.getElementById("reg-email").value.trim().toLowerCase();
       const pass = document.getElementById("reg-password").value.trim();
 
+      if (!email || !email.includes("@")) {
+        showToast("Please enter a valid Gmail / Email ID.", "⚠️");
+        return;
+      }
+
       if (email === ADMIN_EMAIL) {
         showToast("Admin email is already registered! Please use Login tab.", "🛡️");
         switchAuthTab("login");
@@ -2855,13 +2889,13 @@
 
       if (btn) {
         btn.disabled = true;
-        btn.textContent = "Creating Account...";
+        btn.textContent = "Checking Email...";
       }
 
       try {
         const existingUser = await fetchCloudUserDirect(email);
         if (existingUser) {
-          showToast("Email already registered! Please login.", "ℹ️");
+          showToast("This Email ID already has an account! One email can create only one account — please Login.", "🔒");
           switchAuthTab("login");
           document.getElementById("login-email").value = email;
           return;
@@ -2999,6 +3033,8 @@
       planTitle: ""
     };
 
+    let lastAlertedPendingCount = 0;
+
     function populatePaper2Dropdowns() {
       const optionsHtml = CORE_PAPER2_SUBJECTS.map(
         s => `<option value="${s.key}">${s.name} (Code ${s.code})</option>`
@@ -3023,7 +3059,7 @@
 
       if (planType === "unit") {
         priceObj = PRICES.unit;
-        title = `${paper.name} — ${paper.units[unitIndex]} (100 Sets • 1 Month)`;
+        title = `${paper.name} — ${paper.units[unitIndex]} (30 Sets • 1 Month)`;
         comboWrap.classList.add("hidden");
       } else if (planType === "paper_full") {
         priceObj = paper.isPaper1 ? PRICES.paper1_full : PRICES.paper2_full;
@@ -3046,12 +3082,61 @@
       };
 
       document.getElementById("pay-plan-title").textContent = title;
+      document.getElementById("pay-plan-validity").textContent = `Validity: ${priceObj.label} • Pay via PhonePe / GPay / Paytm UPI & upload screenshot.`;
       document.getElementById("pay-original-price").textContent = `₹${priceObj.original}`;
       document.getElementById("pay-final-price").textContent = `₹${priceObj.offer}`;
       document.getElementById("pay-upi-text").textContent = HOSTING_CONFIG.upiId;
+      document.getElementById("pay-utr-input").value = "";
+      document.getElementById("pay-screenshot-input").value = "";
+
       const payModal = document.getElementById("payment-modal");
       payModal.classList.remove("hidden");
       payModal.classList.add("flex");
+    }
+
+    function playAdminNotificationChime() {
+      try {
+        const AudioCtx = window.AudioContext || window.webkitAudioContext;
+        if (!AudioCtx) return;
+        const ctx = new AudioCtx();
+        const osc = ctx.createOscillator();
+        const gain = ctx.createGain();
+        osc.type = "sine";
+        osc.frequency.setValueAtTime(880, ctx.currentTime);
+        osc.frequency.exponentialRampToValueAtTime(1174.66, ctx.currentTime + 0.18);
+        gain.gain.setValueAtTime(0.15, ctx.currentTime);
+        gain.gain.exponentialRampToValueAtTime(0.001, ctx.currentTime + 0.45);
+        osc.connect(gain);
+        gain.connect(ctx.destination);
+        osc.start();
+        osc.stop(ctx.currentTime + 0.45);
+      } catch (_) {}
+    }
+
+    function notifyAdminOfNewPayments(payments) {
+      const pendingList = (payments || []).filter(p => p.status === "pending");
+      const pendingCount = pendingList.length;
+      const badge = document.getElementById("admin-pending-badge");
+      const banner = document.getElementById("admin-alert-banner");
+      if (badge) {
+        badge.textContent = String(pendingCount);
+        badge.classList.toggle("hidden", pendingCount === 0);
+      }
+      if (banner && currentUser && currentUser.role === "admin") {
+        if (pendingCount > 0) {
+          const latest = pendingList[0];
+          document.getElementById("admin-alert-text").textContent =
+            `🔔 New Payment Alert! ${pendingCount} pending screenshot(s) — Latest: ${latest.userName} (₹${latest.amount})`;
+          banner.classList.remove("hidden");
+          if (pendingCount > lastAlertedPendingCount) {
+            playAdminNotificationChime();
+            showToast(`New payment screenshot from ${latest.userName} (₹${latest.amount})!`, "🔔");
+          }
+        } else {
+          banner.classList.add("hidden");
+        }
+      }
+      lastAlertedPendingCount = pendingCount;
     }
 
     function closePaymentModal() {
@@ -3147,24 +3232,6 @@
       window.open(url, "_blank", "noopener");
     }
 
-    function notifyAdminOfNewPayments(payments) {
-      const pendingCount = (payments || []).filter(p => p.status === "pending").length;
-      const badge = document.getElementById("admin-pending-badge");
-      const banner = document.getElementById("admin-alert-banner");
-      if (badge) {
-        badge.textContent = String(pendingCount);
-        badge.classList.toggle("hidden", pendingCount === 0);
-      }
-      if (banner && currentUser && currentUser.role === "admin") {
-        if (pendingCount > 0) {
-          document.getElementById("admin-alert-text").textContent = `${pendingCount} student payment screenshot(s) awaiting your approval!`;
-          banner.classList.remove("hidden");
-        } else {
-          banner.classList.add("hidden");
-        }
-      }
-    }
-
     function switchAdminTab(tab) {
       document.getElementById("admin-panel-payments").classList.toggle("hidden", tab !== "payments");
       document.getElementById("admin-panel-users").classList.toggle("hidden", tab !== "users");
@@ -3239,35 +3306,51 @@
         const odiaCnt = getMergedUnitBank("paper2_odia", u).length;
         const p1Cnt = getMergedUnitBank("paper1", u).length;
         html += `
-          <div class="p-3 rounded-2xl bg-slate-50 border border-slate-200">
+          <div class="p-3 rounded-2xl bg-slate-50 border border-slate-200 space-y-1">
             <div class="font-black text-slate-900">Unit ${u + 1}</div>
-            <div class="text-[11px] font-bold text-amber-800 mt-0.5">ଓଡ଼ିଆ: ${odiaCnt} Qs (${Math.floor(odiaCnt / 10)} full sets)</div>
-            <div class="text-[11px] font-semibold text-indigo-700">Paper 1: ${p1Cnt} Qs</div>
+            <div class="text-indigo-700 font-bold">Paper 1: ${p1Cnt} Qs</div>
+            <div class="text-amber-800 font-bold">Odia P2: ${odiaCnt} Qs</div>
           </div>
         `;
       }
       container.innerHTML = html;
     }
 
-    async function saveUnitQuestionBankToCloud(paperKey, unitIndex) {
-      const merged = getMergedUnitBank(paperKey, unitIndex);
-      CUSTOM_EXTRACTED_BANKS[paperKey][unitIndex] = merged;
-      if (firebaseReady && db && fbMod) {
-        try {
-          await fbMod.setDoc(
-            pubDoc("question_banks", `${paperKey}_u${unitIndex}`),
+    function downloadSampleQuestionJson() {
+      const sampleTemplate = {
+        app: "RKS study (UGC/NET/JRF)",
+        instructions: "Add your questions inside units 0 to 9 (0 = Unit 1, 1 = Unit 2 ... 9 = Unit 10). Each question needs q, opts (4 items), ans (0=A, 1=B, 2=C, 3=D), and optional exp.",
+        paper1: {
+          "0": [
             {
-              paperKey,
-              unitIndex,
-              questions: merged,
-              updatedAt: new Date().toISOString()
-            },
-            { merge: true }
-          );
-        } catch (err) {
-          console.debug("Cloud question bank save warning:", err);
+              q: "Sample Paper 1 Unit 1 Question: Which level of teaching focuses on problem-solving?",
+              opts: ["Memory Level", "Understanding Level", "Reflective Level", "Conditioned Level"],
+              ans: 2,
+              exp: "Reflective level (Hunt) focuses on critical thinking and problem-solving."
+            }
+          ],
+          "1": []
+        },
+        paper2_odia: {
+          "0": [
+            {
+              q: "ଓଡ଼ିଆ ଭାଷା କେଉଁ ଶତାବ୍ଦୀରେ ଶାସ୍ତ୍ରୀୟ ମାନ୍ୟତା ପାଇଲା?",
+              opts: ["୨୦୧୪", "୨୦୧୦", "୨୦୧୨", "୨୦୧୬"],
+              ans: 0,
+              exp: "୨୦ ଫେବୃଆରୀ ୨୦୧୪ରେ ଓଡ଼ିଆ ଭାଷା ଶାସ୍ତ୍ରୀୟ ମାନ୍ୟତା ପାଇଥିଲା।"
+            }
+          ],
+          "1": []
         }
-      }
+      };
+      const blob = new Blob([JSON.stringify(sampleTemplate, null, 2)], { type: "application/json" });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement("a");
+      a.href = url;
+      a.download = "rks_sample_unit_questions_template.json";
+      a.click();
+      URL.revokeObjectURL(url);
+      showToast("Sample JSON template downloaded! Edit & upload anytime.", "📋");
     }
 
     function exportQuestionBankJson() {
@@ -3285,7 +3368,7 @@
       const url = URL.createObjectURL(blob);
       const a = document.createElement("a");
       a.href = url;
-      a.download = `rks_study_1000plus_questions_${new Date().toISOString().slice(0, 10)}.json`;
+      a.download = `rks_study_30sets_questions_${new Date().toISOString().slice(0, 10)}.json`;
       a.click();
       URL.revokeObjectURL(url);
       showToast("Complete Question Bank JSON downloaded!", "⬇️");
@@ -3842,13 +3925,14 @@
               method: "POST",
               headers: { "Content-Type": "application/json" },
               body: JSON.stringify({
-                contents: [{ parts: [{ text: `Act as ${engineLabel} for NTA UGC NET/JRF aspirants in India (supporting English, Hindi & Odia). Answer clearly:\n${query}` }] }]
+                contents: [{ parts: [{ text: `You are an expert NTA UGC NET & JRF Academic Mentor (${engineLabel}) supporting English, Hindi, and Odia (ଓଡ଼ିଆ). Give a clear, exam-focused, well-structured answer with key facts, memory tricks, and elimination tips:\n${query}` }] }],
+                tools: [{ google_search: {} }]
               })
             });
             const data = await res.json();
             const ans = data?.candidates?.[0]?.content?.parts?.[0]?.text;
             if (ans) {
-              appendAIMessage("ai", `<div class="text-[10px] font-black text-indigo-600 uppercase mb-1">${engineLabel}</div>${ans.replace(/</g, "&lt;")}`);
+              appendAIMessage("ai", `<div class="text-[10px] font-black text-indigo-600 uppercase mb-1">${engineLabel} • Grounded</div>${ans.replace(/</g, "&lt;")}`);
               return;
             }
           } catch (_) {}
