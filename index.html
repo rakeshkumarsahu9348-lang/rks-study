@@ -34,10 +34,10 @@
 
     /* 3D Liquid-Glass Water Card */
     .glass-water {
-      background: linear-gradient(145deg, rgba(255, 255, 255, 0.82), rgba(240, 249, 255, 0.65));
+      background: linear-gradient(145deg, rgba(255, 255, 255, 0.84), rgba(240, 249, 255, 0.68));
       backdrop-filter: blur(18px);
       -webkit-backdrop-filter: blur(18px);
-      border: 1.5px solid rgba(255, 255, 255, 0.85);
+      border: 1.5px solid rgba(255, 255, 255, 0.88);
       box-shadow:
         0 18px 38px -12px rgba(14, 116, 144, 0.18),
         inset 0 2px 6px rgba(255, 255, 255, 0.9),
@@ -46,7 +46,7 @@
 
     /* 3D Elevated Interactive Card */
     .card-3d {
-      background: linear-gradient(155deg, rgba(255, 255, 255, 0.94), rgba(224, 242, 254, 0.72));
+      background: linear-gradient(155deg, rgba(255, 255, 255, 0.95), rgba(224, 242, 254, 0.74));
       backdrop-filter: blur(14px);
       border: 1.5px solid rgba(255, 255, 255, 0.92);
       box-shadow:
@@ -237,7 +237,6 @@
 
       <!-- 3D Liquid Ocean Hero Banner with Floating Letters -->
       <div class="hero-3d-ocean relative overflow-hidden rounded-[2rem] p-5 sm:p-8 text-white">
-        <!-- Floating 3D Letters & Symbols -->
         <span class="float-letter hidden sm:block absolute top-5 right-[36%] text-5xl font-black text-sky-200/20">ଅ</span>
         <span class="float-letter-alt hidden sm:block absolute bottom-6 right-[39%] text-5xl font-black text-indigo-200/20">A+</span>
         <span class="float-letter absolute top-3 left-[44%] text-4xl font-black text-cyan-200/20">📚</span>
@@ -254,7 +253,7 @@
                 🔥 Special Offer Valid Till 20 Dec 2026
               </span>
               <span id="cloud-status-pill" class="bg-emerald-400/20 border border-emerald-300/40 text-emerald-100 text-xs font-bold px-3 py-1 rounded-full">
-                ⚡ Connecting Cloud...
+                ⚡ Checking Cloud...
               </span>
             </div>
 
@@ -298,7 +297,7 @@
                 <span class="font-black text-amber-300"><del class="text-sky-200 font-normal mr-1">₹470</del> ₹140</span>
               </div>
               <div onclick="openPaymentModal('plus2_yearly', 'plus2_arts')" class="cursor-pointer flex justify-between items-center bg-gradient-to-r from-cyan-500/40 to-emerald-500/40 hover:from-cyan-500/55 hover:to-emerald-500/55 border border-cyan-300/60 px-3 py-2 rounded-xl transition">
-                <span class="font-extrabold text-white">🎓 CHSE +2 Arts (1 Yr &bull; 80% OFF)</span>
+                <span class="font-extrabold text-white">🎓 CHSE +2 Arts (1st+2nd Yr &bull; 80% OFF)</span>
                 <span class="font-black text-cyan-200"><del class="text-sky-100 font-normal mr-1">₹750</del> ₹150</span>
               </div>
               <div onclick="openPaymentModal('pro_yearly_combo', 'paper2_odia')" class="cursor-pointer flex justify-between items-center bg-gradient-to-r from-sky-500/40 to-indigo-500/40 hover:from-sky-500/55 hover:to-indigo-500/55 border border-sky-300/60 px-3 py-2 rounded-xl transition">
@@ -316,7 +315,6 @@
 
       <!-- 1 & 2. UGC NET Paper 1 & Paper 2 Odia Cards -->
       <div class="grid md:grid-cols-2 gap-5">
-        <!-- Paper 1 -->
         <div onclick="openPaperHub('paper1')" class="card-3d cursor-pointer rounded-3xl p-6 flex flex-col justify-between gap-4">
           <div class="space-y-2.5">
             <div class="flex items-center justify-between">
@@ -334,7 +332,6 @@
           </div>
         </div>
 
-        <!-- Paper 2 Odia -->
         <div onclick="openPaperHub('paper2_odia')" class="card-3d cursor-pointer rounded-3xl p-6 flex flex-col justify-between gap-4">
           <div class="space-y-2.5">
             <div class="flex items-center justify-between">
@@ -353,7 +350,7 @@
         </div>
       </div>
 
-      <!-- 3. Dedicated 3D Liquid-Glass CHSE Odisha +2 Arts Syllabus Hub (1st Year & 2nd Year) -->
+      <!-- 3. Dedicated 3D Liquid-Glass CHSE Odisha +2 Arts Syllabus Hub (BOTH 1st Year & 2nd Year) -->
       <div class="glass-water rounded-3xl p-5 sm:p-7 space-y-5">
         <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-4">
           <div>
@@ -362,20 +359,23 @@
                 🏛️ CHSE Odisha Board (+2 Arts)
               </span>
               <span class="bg-rose-100 text-rose-800 border border-rose-200 text-[11px] font-black px-3 py-1 rounded-full">
-                🔥 80% OFF Offer Valid Till 20 Dec 2026
+                🔥 80% OFF Valid Till 20 Dec 2026
+              </span>
+              <span id="chse-plan-status-badge" class="hidden bg-emerald-100 text-emerald-800 border border-emerald-300 text-[11px] font-black px-3 py-1 rounded-full">
+                ✅ +2 Arts Plan Active
               </span>
             </div>
             <h2 class="text-xl sm:text-2xl font-black text-slate-900 mt-2 flex items-center gap-2">
               <span>🎓</span> 3. CHSE Odisha +2 Arts Complete Syllabus Portal
             </h2>
             <p class="text-xs sm:text-sm text-slate-700 mt-0.5">
-              Official Odisha Board +2 Arts (<strong>1st Year &amp; 2nd Year</strong>) — MIL Odia, English, Political Science, History, Education, Optional Odia &amp; Economics.
+              Official Odisha Board +2 Arts (<strong>Both 1st Year &amp; 2nd Year</strong>) — MIL Odia, English, Political Science, History, Education, Optional Odia &amp; Economics.
             </p>
           </div>
 
           <div class="flex flex-wrap items-center gap-2.5 self-start lg:self-center">
-            <button onclick="openPaymentModal('plus2_yearly', 'plus2_arts')" class="btn-3d bg-gradient-to-r from-emerald-500 to-teal-600 hover:from-emerald-600 hover:to-teal-700 text-white font-black text-xs sm:text-sm px-4 py-2.5 rounded-xl">
-              🎓 Unlock +2 Arts (1 Year) — <del class="opacity-80 font-normal">₹750</del> ₹150 (80% OFF)
+            <button id="chse-unlock-year-btn" onclick="openPaymentModal('plus2_yearly', 'plus2_arts')" class="btn-3d bg-gradient-to-r from-emerald-500 to-teal-600 hover:from-emerald-600 hover:to-teal-700 text-white font-black text-xs sm:text-sm px-4 py-2.5 rounded-xl">
+              🎓 Unlock +2 Arts (1st &amp; 2nd Year • 1 Yr) — <del class="opacity-80 font-normal">₹750</del> ₹150 (80% OFF)
             </button>
             <div class="inline-flex bg-white/85 backdrop-blur-md p-1.5 rounded-2xl border border-sky-200 shadow-inner">
               <button id="chse-btn-y1" onclick="renderChseArtsPortal('year1')" class="btn-3d bg-sky-600 text-white font-black text-xs sm:text-sm px-4 py-2 rounded-xl">
@@ -386,6 +386,17 @@
               </button>
             </div>
           </div>
+        </div>
+
+        <!-- Subscription Banner visible on BOTH +2 1st Year and +2 2nd Year -->
+        <div class="bg-gradient-to-r from-sky-50 via-cyan-50 to-emerald-50 border border-sky-200 rounded-2xl p-3.5 sm:p-4 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+          <div class="text-xs sm:text-sm font-bold text-slate-800">
+            <span id="chse-year-banner-label" class="text-sky-800 font-black">📘 +2 1st Year Arts Plan:</span>
+            Get full access to <strong>both +2 1st Year &amp; +2 2nd Year Arts</strong> (all 7 subjects notes, AI study help &amp; upcoming MCQs) for <strong>1 Full Year (365 Days)</strong> at just <strong class="text-emerald-700">₹150</strong> (<del class="text-slate-400">₹750</del> — 80% OFF till 20 Dec 2026).
+          </div>
+          <button onclick="openPaymentModal('plus2_yearly', 'plus2_arts')" class="btn-3d bg-sky-600 hover:bg-sky-700 text-white font-black text-xs px-4 py-2 rounded-xl shrink-0">
+            🔓 Subscribe ₹150/Yr
+          </button>
         </div>
 
         <div id="chse-subjects-grid" class="grid sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4"></div>
@@ -408,10 +419,53 @@
         <div id="pg-subjects-grid" class="grid sm:grid-cols-2 lg:grid-cols-4 gap-4"></div>
       </div>
 
+      <!-- 5. RESTORED 3D FOUNDER PROFILE SECTION (RAKESH KUMAR SAHU) -->
+      <div class="glass-water rounded-[2rem] p-5 sm:p-7 border-2 border-sky-200/80">
+        <div class="flex flex-col md:flex-row items-center md:items-start gap-6">
+          <div class="relative shrink-0 flex flex-col items-center gap-2">
+            <div class="relative">
+              <div class="w-28 h-28 sm:w-32 sm:h-32 rounded-3xl overflow-hidden border-4 border-white shadow-2xl bg-gradient-to-br from-sky-500 via-blue-600 to-indigo-700 flex items-center justify-center">
+                <img id="founder-profile-img" src="rakesh.jpg" alt="Rakesh Kumar Sahu" class="w-full h-full object-cover" onerror="this.style.display='none'; document.getElementById('founder-profile-fallback').style.display='flex';" />
+                <div id="founder-profile-fallback" style="display:none;" class="w-full h-full items-center justify-center text-white text-3xl font-black">RKS</div>
+              </div>
+              <span class="absolute -bottom-2 -right-2 bg-emerald-500 text-white text-[10px] font-black px-2.5 py-1 rounded-full shadow border-2 border-white">✅ Verified</span>
+            </div>
+            <div id="founder-photo-upload-wrap" class="hidden">
+              <label for="founder-photo-input" class="cursor-pointer btn-3d inline-flex items-center gap-1 bg-indigo-600 hover:bg-indigo-700 text-white text-[10px] font-black px-3 py-1.5 rounded-xl">
+                📷 Upload My Photo (Cloud)
+              </label>
+              <input id="founder-photo-input" type="file" accept="image/*" onchange="uploadFounderPhotoToCloud(this)" class="hidden" />
+            </div>
+          </div>
+
+          <div class="flex-1 text-center md:text-left space-y-2.5">
+            <div class="inline-flex flex-wrap items-center justify-center md:justify-start gap-2">
+              <span class="bg-indigo-100 text-indigo-800 text-[11px] font-black px-3 py-1 rounded-full uppercase">👨‍🏫 Founder &amp; Chief Educator</span>
+              <span class="bg-amber-100 text-amber-900 text-[11px] font-black px-3 py-1 rounded-full">UGC NET / JRF &bull; CHSE Odisha Mentor</span>
+            </div>
+            <h2 class="text-2xl font-black text-slate-900">Rakesh Kumar Sahu</h2>
+            <p class="text-xs sm:text-sm text-slate-700 leading-relaxed max-w-3xl">
+              Welcome to <strong>RKS study (UGC/NET/JRF)</strong>! Our mission is to provide affordable, exam-accurate mock tests, Odisha CHSE +2 Arts &amp; PG syllabi, and 24/7 AI mentorship to every student across Odisha and India. Need any help with courses, syllabus, or instant payment activation? Message directly on WhatsApp!
+            </p>
+            <div class="flex flex-wrap items-center justify-center md:justify-start gap-2.5 pt-1">
+              <a href="https://wa.me/918456072626?text=Hello%20Rakesh%20Sir%20(RKS%20study)%2C%20I%20need%20help%20regarding%20UGC%20NET%20%2F%20CHSE%20%2B2%20Arts." target="_blank" class="btn-3d bg-emerald-500 hover:bg-emerald-600 text-slate-950 font-black text-xs px-4 py-2.5 rounded-xl inline-flex items-center gap-1.5">
+                💬 WhatsApp / PhonePe: +91-8456072626
+              </a>
+              <button onclick="copyUPIId()" class="btn-3d bg-white border border-sky-300 text-slate-800 font-extrabold text-xs px-4 py-2.5 rounded-xl inline-flex items-center gap-1.5">
+                💳 UPI ID: 8456072626-6@ibl (Copy)
+              </button>
+              <a href="mailto:rakeshkumarsahu9348@gmail.com" class="bg-sky-50 border border-sky-200 text-sky-900 font-bold text-xs px-3.5 py-2.5 rounded-xl inline-flex items-center gap-1.5">
+                ✉️ rakeshkumarsahu9348@gmail.com
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+
       <!-- Footer -->
       <footer class="text-center text-xs text-slate-600 pt-2 space-y-1">
-        <div class="font-bold text-slate-800">RKS study (UGC/NET/JRF) &bull; Created by Rakesh Kumar Sahu</div>
-        <div>Permanent Cloud Sync Enabled &bull; Special Launching Offer Valid Till 20 December 2026</div>
+        <div class="font-bold text-slate-800">RKS study (UGC/NET/JRF) &bull; Founded by Rakesh Kumar Sahu &bull; Support: +91-8456072626</div>
+        <div>Permanent Cloud Sync Ready &bull; Special Launching Offer Valid Till 20 December 2026</div>
       </footer>
     </section>
 
@@ -516,11 +570,17 @@
 
     <!-- ==================== VIEW 6: STUDENT HISTORY ==================== -->
     <section id="view-history" class="hidden space-y-5">
-      <div class="glass-water rounded-3xl p-6 space-y-2">
-        <h2 class="text-xl sm:text-2xl font-black text-slate-900">📊 My Permanent Cloud History &amp; Active Plans</h2>
-        <p class="text-xs sm:text-sm text-slate-600">Your unlocked plans and test scores are safely stored in Cloud Firestore — they will never be lost across updates.</p>
+      <div class="glass-water rounded-3xl p-6 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+        <div class="space-y-1">
+          <h2 class="text-xl sm:text-2xl font-black text-slate-900">📊 My Permanent Cloud History &amp; Active Plans</h2>
+          <p class="text-xs sm:text-sm text-slate-600">Your unlocked plans, payment proofs, and test scores are safely stored in Cloud Firestore — they will never be lost across updates.</p>
+        </div>
+        <button onclick="openHistoryView(true)" class="btn-3d bg-sky-600 hover:bg-sky-700 text-white font-black text-xs px-4 py-2.5 rounded-xl shrink-0">
+          🔄 Sync My Status
+        </button>
       </div>
       <div id="history-subs-box" class="glass-water rounded-3xl p-5 space-y-3"></div>
+      <div id="history-payments-box" class="glass-water rounded-3xl p-5 space-y-3"></div>
       <div id="history-attempts-list" class="space-y-3"></div>
     </section>
 
@@ -530,7 +590,7 @@
         <div>
           <span class="bg-amber-400 text-slate-950 text-[10px] font-black px-2.5 py-0.5 rounded-full uppercase">ADMIN MASTER CONSOLE</span>
           <h2 class="text-xl sm:text-2xl font-black mt-1">Rakesh Kumar Sahu — Live Control Panel</h2>
-          <p class="text-xs text-slate-300 mt-0.5">Instant payment proofs, live login alerts, permanent student unlocks, and JSON/PDF question bank manager.</p>
+          <p class="text-xs text-slate-300 mt-0.5">UPI: <strong>8456072626-6@ibl</strong> &bull; WhatsApp: <strong>+91-8456072626</strong> &bull; Permanent Cloud Unlocks &amp; Alerts.</p>
         </div>
         <div class="flex flex-wrap gap-2">
           <button onclick="refreshPaymentsFromCloud(true)" class="btn-3d bg-sky-500 hover:bg-sky-400 text-slate-950 font-black text-xs px-4 py-2.5 rounded-xl">🔄 Sync Cloud Now</button>
@@ -572,12 +632,12 @@
           <div class="grid sm:grid-cols-4 gap-3">
             <input id="manual-unlock-email" type="email" placeholder="student@gmail.com" class="px-3.5 py-2.5 rounded-xl border border-slate-300 bg-white text-sm" />
             <select id="manual-unlock-plan" class="px-3.5 py-2.5 rounded-xl border border-slate-300 bg-white text-sm">
-              <option value="plus2_yearly">🎓 CHSE +2 Arts 1-Year (80% OFF &bull; ₹150)</option>
-              <option value="pro_yearly_combo">⭐ Pro 1-Year Combo (P1 + Odia &bull; ₹220)</option>
-              <option value="lifetime_combo">👑 Lifetime Combo (P1 + Odia &bull; ₹500)</option>
-              <option value="paper1_full">📘 Paper 1 Full (6 Months &bull; ₹130)</option>
-              <option value="paper2_full">📗 Paper 2 Odia Full (6 Months &bull; ₹140)</option>
-              <option value="unit_p1_0">📙 Paper 1 Unit 1 (1 Month &bull; ₹15)</option>
+              <option value="plus2_yearly">🎓 CHSE +2 Arts 1st+2nd Yr (1 Yr • ₹150)</option>
+              <option value="pro_yearly_combo">⭐ Pro 1-Year Combo (P1 + Odia • ₹220)</option>
+              <option value="lifetime_combo">👑 Lifetime Combo (P1 + Odia • ₹500)</option>
+              <option value="paper1_full">📘 Paper 1 Full (6 Months • ₹130)</option>
+              <option value="paper2_full">📗 Paper 2 Odia Full (6 Months • ₹140)</option>
+              <option value="unit_p1_0">📙 Paper 1 Unit 1 (1 Month • ₹15)</option>
             </select>
             <select id="manual-unlock-paper2" class="px-3.5 py-2.5 rounded-xl border border-slate-300 bg-white text-sm">
               <option value="paper2_odia">Paper 2 Odia (ଓଡ଼ିଆ)</option>
@@ -593,33 +653,49 @@
       <!-- Tab 3: Cloud & AI Setup -->
       <div id="admin-panel-cloud" class="hidden glass-water rounded-3xl p-5 sm:p-6 space-y-4">
         <div class="flex flex-wrap items-center justify-between gap-2">
-          <h3 class="text-lg font-black text-slate-900">☁️ Cloud Firestore &amp; Universal Gemini AI Configuration</h3>
+          <h3 class="text-lg font-black text-slate-900">☁️ Cloud Firestore &amp; Universal Gemini AI Setup</h3>
           <span id="admin-cloud-badge" class="bg-amber-100 text-amber-800 text-xs font-black px-3 py-1 rounded-full">Checking Cloud...</span>
         </div>
-        <p class="text-xs text-slate-600">
-          For GitHub Pages hosting, paste your Firebase Web App Config JSON below (or inside <code>HOSTING_CONFIG</code> in <code>index.html</code>) so all students' logins, payment proofs, and unlocked plans sync permanently in real time.
-        </p>
+
+        <div class="bg-sky-50 border border-sky-200 rounded-2xl p-3.5 text-xs text-slate-700 space-y-1">
+          <div class="font-black text-sky-900">📌 GitHub Pages Par Live Payment Sync Kaise Chalu Karein (Sirf 1 Baar):</div>
+          <p>1. <strong>console.firebase.google.com</strong> mein apna project <code>rks-study-ugc-net</code> kholein &rarr; <strong>Project Settings (⚙️) &rarr; Your apps</strong> se <code>firebaseConfig</code> JSON copy karein.</p>
+          <p>2. Neeche box mein paste karke <strong>Save &amp; Connect</strong> dabayein (aur permanent sabhi devices ke liye <code>index.html</code> mein <code>HOSTING_CONFIG.firebaseConfig</code> mein bhi paste kar dein).</p>
+          <p>3. Aapki <strong>Gemini AI Key</strong> aur <strong>UPI (`8456072626-6@ibl`) / WhatsApp (`+91-8456072626`)</strong> pehle se andar saved hai!</p>
+        </div>
+
         <div class="grid md:grid-cols-2 gap-4">
           <div class="space-y-1.5">
             <label class="text-xs font-extrabold text-slate-700">Firebase Config JSON (from Project Settings &rarr; Web App)</label>
-            <textarea id="admin-fb-config" rows="5" placeholder='{"apiKey":"AIza...","authDomain":"rks-study-ugc-net.firebaseapp.com","projectId":"rks-study-ugc-net",...}' class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 bg-white font-mono text-xs"></textarea>
+            <textarea id="admin-fb-config" rows="5" placeholder='{"apiKey":"AIza...","authDomain":"rks-study-ugc-net.firebaseapp.com","projectId":"rks-study-ugc-net","storageBucket":"...","messagingSenderId":"...","appId":"..."}' class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 bg-white font-mono text-xs"></textarea>
           </div>
           <div class="space-y-3">
             <div class="space-y-1.5">
-              <label class="text-xs font-extrabold text-slate-700">Google Gemini API Key (Universal AI Tutor)</label>
-              <input id="admin-gemini-key" type="text" placeholder="Leave blank in Preview or paste your Gemini key" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 bg-white font-mono text-xs" />
+              <label class="text-xs font-extrabold text-slate-700">Google Gemini API Key (Pre-filled &amp; Active)</label>
+              <input id="admin-gemini-key" type="text" placeholder="AQ.Ab8RN6..." class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 bg-white font-mono text-xs" />
             </div>
             <div class="space-y-1.5">
               <label class="text-xs font-extrabold text-slate-700">Your PhonePe / UPI ID &amp; WhatsApp Number</label>
               <div class="grid grid-cols-2 gap-2">
-                <input id="admin-upi-input" type="text" value="rakeshkumarsahu9348@ybl" class="px-3 py-2 rounded-xl border border-slate-300 bg-white text-xs font-bold" />
-                <input id="admin-wa-input" type="text" value="919348000000" placeholder="91XXXXXXXXXX" class="px-3 py-2 rounded-xl border border-slate-300 bg-white text-xs font-bold" />
+                <input id="admin-upi-input" type="text" value="8456072626-6@ibl" class="px-3 py-2 rounded-xl border border-slate-300 bg-white text-xs font-bold" />
+                <input id="admin-wa-input" type="text" value="918456072626" placeholder="918456072626" class="px-3 py-2 rounded-xl border border-slate-300 bg-white text-xs font-bold" />
               </div>
             </div>
             <button onclick="applyAdminCloudConfig()" class="btn-3d w-full bg-indigo-600 hover:bg-indigo-700 text-white font-black text-xs sm:text-sm py-3 rounded-xl">
               🚀 Save &amp; Connect Cloud Now
             </button>
           </div>
+        </div>
+
+        <div class="pt-3 border-t border-sky-200/70 flex flex-wrap items-center justify-between gap-3 bg-indigo-50/70 p-4 rounded-2xl">
+          <div>
+            <div class="text-xs font-black text-indigo-900">📷 Permanent Founder Profile Photo (Cloud Synced)</div>
+            <div class="text-[11px] text-slate-600">Upload your photo once here — it saves to Firebase Cloud and automatically displays on every student's phone &amp; laptop!</div>
+          </div>
+          <label class="cursor-pointer btn-3d bg-indigo-600 hover:bg-indigo-700 text-white font-black text-xs px-4 py-2.5 rounded-xl">
+            📷 Choose &amp; Save Photo
+            <input type="file" accept="image/*" onchange="uploadFounderPhotoToCloud(this)" class="hidden" />
+          </label>
         </div>
       </div>
 
@@ -684,7 +760,9 @@
       </div>
       <div id="chse-modal-body" class="space-y-3 overflow-y-auto pr-1 flex-1"></div>
       <div class="pt-3 border-t border-slate-100 flex flex-wrap items-center justify-between gap-2">
-        <span class="text-xs font-bold text-slate-600">Need notes or MCQs on any topic? Click the AI button on any unit!</span>
+        <button id="chse-modal-sub-btn" onclick="closeChseSyllabusModal(); openPaymentModal('plus2_yearly', 'plus2_arts');" class="btn-3d bg-emerald-600 hover:bg-emerald-700 text-white font-black text-xs px-4 py-2 rounded-xl">
+          🎓 Unlock +2 Arts (1st &amp; 2nd Yr • 1 Yr) — ₹150 (80% OFF)
+        </button>
         <button onclick="closeChseSyllabusModal()" class="btn-3d bg-slate-900 text-white font-bold text-xs px-4 py-2 rounded-xl">Close</button>
       </div>
     </div>
@@ -728,7 +806,7 @@
     </div>
   </div>
 
-  <!-- ==================== PAYMENT MODAL (PHONEPE / UPI + INSTANT CLOUD PROOF) ==================== -->
+  <!-- ==================== PAYMENT MODAL (PHONEPE / UPI + INSTANT PROOF & WHATSAPP) ==================== -->
   <div id="payment-modal" class="hidden fixed inset-0 z-50 bg-slate-950/65 backdrop-blur-sm items-center justify-center p-4 overflow-y-auto">
     <div class="bg-white rounded-3xl max-w-lg w-full p-5 sm:p-6 shadow-2xl border border-sky-200 space-y-4 my-auto">
       <div class="flex items-start justify-between gap-2">
@@ -740,22 +818,26 @@
         <button onclick="closePaymentModal()" class="w-8 h-8 rounded-full bg-slate-100 hover:bg-slate-200 font-bold text-slate-600">&times;</button>
       </div>
 
-      <div class="bg-gradient-to-r from-sky-50 to-indigo-50 border border-sky-200 rounded-2xl p-4 flex items-center justify-between gap-3">
+      <div class="bg-gradient-to-r from-sky-50 to-indigo-50 border border-sky-200 rounded-2xl p-4 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
         <div>
           <div class="text-[11px] font-bold text-slate-500 uppercase">Payable Offer Amount</div>
           <div class="flex items-baseline gap-2">
             <span id="pay-amount-offer" class="text-3xl font-black text-indigo-700">₹150</span>
             <del id="pay-amount-orig" class="text-sm font-bold text-slate-400">₹750</del>
           </div>
+          <a id="pay-upi-deeplink" href="#" class="inline-block mt-1.5 bg-indigo-600 hover:bg-indigo-700 text-white text-[11px] font-black px-3 py-1.5 rounded-lg shadow-sm">
+            📱 Pay Direct via PhonePe / UPI App
+          </a>
         </div>
-        <div class="text-right space-y-1">
-          <div class="text-[11px] font-bold text-slate-600">PhonePe / GPay / UPI ID</div>
-          <div id="pay-upi-display" class="font-mono font-black text-xs sm:text-sm text-slate-900 bg-white px-2.5 py-1 rounded-lg border border-sky-200">rakeshkumarsahu9348@ybl</div>
+        <div class="sm:text-right space-y-1">
+          <div class="text-[11px] font-bold text-slate-600">PhonePe / UPI ID</div>
+          <div id="pay-upi-display" class="font-mono font-black text-xs sm:text-sm text-slate-900 bg-white px-2.5 py-1 rounded-lg border border-sky-200">8456072626-6@ibl</div>
+          <div class="text-[11px] font-bold text-emerald-700">PhonePe / WA: +91-8456072626</div>
           <button type="button" onclick="copyUPIId()" class="text-[11px] font-extrabold text-sky-700 hover:underline">📋 Copy UPI ID</button>
         </div>
       </div>
 
-      <div class="space-y-3">
+      <div id="pay-form-body" class="space-y-3">
         <div class="space-y-1">
           <label class="text-xs font-bold text-slate-700">1. Upload Payment Screenshot (PhonePe / GPay / Paytm) *</label>
           <input id="pay-screenshot-input" type="file" accept="image/*" class="w-full text-xs px-3 py-2 rounded-xl border border-slate-300 bg-slate-50" />
@@ -764,15 +846,32 @@
           <label class="text-xs font-bold text-slate-700">2. Transaction UTR / Reference Number (Optional but faster)</label>
           <input id="pay-utr-input" type="text" placeholder="e.g. 4347XXXXXXXX" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm" />
         </div>
+
+        <div class="flex flex-col sm:flex-row gap-2 pt-1">
+          <button id="pay-submit-btn" type="button" onclick="submitPaymentProof()" class="btn-3d flex-1 bg-indigo-600 hover:bg-indigo-700 text-white font-black text-sm py-3 rounded-xl">
+            ✅ Submit Screenshot for Instant Unlock
+          </button>
+          <button type="button" onclick="sendPaymentWhatsAppAlert()" class="btn-3d bg-emerald-500 hover:bg-emerald-600 text-slate-950 font-black text-xs px-4 py-3 rounded-xl">
+            💬 WhatsApp Proof
+          </button>
+        </div>
       </div>
 
-      <div class="flex flex-col sm:flex-row gap-2 pt-1">
-        <button id="pay-submit-btn" type="button" onclick="submitPaymentProof()" class="btn-3d flex-1 bg-indigo-600 hover:bg-indigo-700 text-white font-black text-sm py-3 rounded-xl">
-          ✅ Submit Screenshot for Instant Unlock
-        </button>
-        <button type="button" onclick="sendPaymentWhatsAppAlert()" class="btn-3d bg-emerald-500 hover:bg-emerald-600 text-slate-950 font-black text-xs px-4 py-3 rounded-xl">
-          💬 WhatsApp Alert
-        </button>
+      <!-- Post-Submit Confirmation Card with Instant WhatsApp Button -->
+      <div id="pay-success-box" class="hidden bg-emerald-50 border-2 border-emerald-300 rounded-2xl p-4 space-y-3 text-center">
+        <div class="text-3xl">🎉</div>
+        <div class="text-sm font-black text-emerald-900">Payment Proof Recorded!</div>
+        <p class="text-xs text-emerald-800">
+          Your proof has been sent to Rakesh Sir's Admin Panel. Tap below to also send your instant confirmation on WhatsApp (<strong>+91-8456072626</strong>) for fastest approval!
+        </p>
+        <div class="flex flex-col sm:flex-row gap-2 justify-center">
+          <button type="button" onclick="sendPaymentWhatsAppAlert()" class="btn-3d bg-emerald-600 hover:bg-emerald-700 text-white font-black text-xs px-4 py-2.5 rounded-xl">
+            📲 Send Instant WhatsApp Confirmation (+91-8456072626)
+          </button>
+          <button type="button" onclick="closePaymentModal()" class="bg-white border border-emerald-300 text-emerald-900 font-bold text-xs px-4 py-2.5 rounded-xl">
+            Done
+          </button>
+        </div>
       </div>
     </div>
   </div>
@@ -791,7 +890,7 @@
       <div id="ai-messages" class="flex-1 overflow-y-auto p-4 space-y-3 bg-slate-50">
         <div class="bg-white border border-sky-100 rounded-2xl p-3.5 text-xs sm:text-sm text-slate-800 shadow-xs space-y-1.5">
           <div class="font-black text-indigo-700">🙏 Namaskar! I am your Universal AI Tutor.</div>
-          <p>Ask me <strong>anything</strong> — UGC NET Paper 1, Paper 2 Odia (ଓଡ଼ିଆ), CHSE +2 Arts, PG Odisha/CPET, Math, Science, History, Current Affairs, or Career doubts in <strong>English, Hindi, or Odia</strong>!</p>
+          <p>Ask me <strong>anything</strong> — UGC NET Paper 1, Paper 2 Odia (ଓଡ଼ିଆ), CHSE +2 Arts (1st &amp; 2nd Year), PG Odisha/CPET, Math, Science, History, Current Affairs, or Career doubts in <strong>English, Hindi, or Odia</strong>!</p>
         </div>
       </div>
 
@@ -812,18 +911,26 @@
   <!-- ==================== APPLICATION LOGIC ==================== -->
   <script>
     // =========================================================================
-    // 1. HOSTING & CLOUD CONFIGURATION
+    // 1. HOSTING & CLOUD CONFIGURATION (PERMANENTLY CONNECTED TO rks-study-ugc-net)
     // =========================================================================
     const APP_ID = typeof __app_id !== "undefined" ? __app_id : "rks-study-ugc-net-v2";
     const ADMIN_EMAIL = "rakeshkumarsahu9348@gmail.com";
     const ADMIN_PASS_PLAIN = "Rakesh@793825";
 
     const HOSTING_CONFIG = {
-      // Paste your Firebase Web App config object here when hosting on GitHub Pages (or save in Admin Tab 3)
-      firebaseConfig: null,
+      firebaseConfig: {
+        apiKey: "AIzaSyCftagVsazrMYFf8hocvipvZiiSXlufFpA",
+        authDomain: "rks-study-ugc-net.firebaseapp.com",
+        projectId: "rks-study-ugc-net",
+        storageBucket: "rks-study-ugc-net.firebasestorage.app",
+        messagingSenderId: "919611160189",
+        appId: "1:919611160189:web:efba78da88a2273f362314",
+        measurementId: "G-MGQYGMD1TW"
+      },
       geminiApiKey: "AQ.Ab8RN6JEFP3Ou7e3ZUkDKQ4lK0GBbItIqqGLeOC-8qKoTJAkMA",
-      upiId: "rakeshkumarsahu9348@ybl",
-      whatsappNumber: "919348000000"
+      upiId: "8456072626-6@ibl",
+      whatsappNumber: "918456072626",
+      founderPhotoDataUrl: ""
     };
 
     const SETS_PER_UNIT = 30;
@@ -834,7 +941,7 @@
       unit: { offer: 15, original: 50, days: 30, label: "1 Month (30 Days) • Offer valid till 20 Dec 2026" },
       paper1_full: { offer: 130, original: 435, days: 180, label: "6 Months (180 Days) • Offer valid till 20 Dec 2026" },
       paper2_full: { offer: 140, original: 470, days: 180, label: "6 Months (180 Days) • Offer valid till 20 Dec 2026" },
-      plus2_yearly: { offer: 150, original: 750, days: 365, label: "1 Year (365 Days) • 80% OFF till 20 Dec 2026" },
+      plus2_yearly: { offer: 150, original: 750, days: 365, label: "1 Year (365 Days) • Both +2 1st & 2nd Year Arts • 80% OFF till 20 Dec 2026" },
       pro_yearly_combo: { offer: 220, original: 735, days: 365, label: "1 Year Pro Access (365 Days) • Offer till 20 Dec 2026" },
       lifetime_combo: { offer: 500, original: 1667, days: null, label: "Lifetime Access • Offer valid till 20 Dec 2026" }
     };
@@ -1121,7 +1228,7 @@
     };
 
     // =========================================================================
-    // 6. APPLICATION STATE (PERMANENT CLOUD FIRESTORE SYNC)
+    // 6. APPLICATION STATE (PERMANENT CLOUD FIRESTORE + LOCAL CACHE)
     // =========================================================================
     let fbApp = null, fbAuth = null, fbDb = null, fbUser = null;
     let cloudConnected = false;
@@ -1146,7 +1253,6 @@
     let adminRealtimeUnsubNotif = null;
     let adminPollInterval = null;
 
-    // Lightweight SHA-256 fallback hash for user passwords
     function simpleHash(str) {
       let h = 2166136261;
       for (let i = 0; i < str.length; i++) {
@@ -1167,6 +1273,68 @@
       createdAt: "2026-01-01T00:00:00.000Z"
     };
 
+    function applyFounderPhotoUI(dataUrl) {
+      const img = document.getElementById("founder-profile-img");
+      const fb = document.getElementById("founder-profile-fallback");
+      if (!img) return;
+      if (dataUrl) {
+        img.src = dataUrl;
+        img.style.display = "block";
+        if (fb) fb.style.display = "none";
+      }
+    }
+
+    async function loadCloudSettings() {
+      if (!cloudConnected || !fbUser || !fbDb) return;
+      try {
+        const { doc, getDoc } = window._FB_SDK;
+        const snap = await getDoc(doc(fbDb, "artifacts", APP_ID, "public", "data", "rks_settings", "founder_profile"));
+        if (snap.exists()) {
+          const s = snap.data();
+          if (s.upiId) HOSTING_CONFIG.upiId = s.upiId;
+          if (s.whatsappNumber) HOSTING_CONFIG.whatsappNumber = s.whatsappNumber;
+          if (s.geminiApiKey) HOSTING_CONFIG.geminiApiKey = s.geminiApiKey;
+          if (s.founderPhotoDataUrl) {
+            HOSTING_CONFIG.founderPhotoDataUrl = s.founderPhotoDataUrl;
+            applyFounderPhotoUI(s.founderPhotoDataUrl);
+          }
+        }
+      } catch (e) {
+        console.debug("Load settings err:", e.message);
+      }
+    }
+
+    async function saveCloudSettings(partialObj) {
+      if (!cloudConnected || !fbUser || !fbDb) return false;
+      try {
+        const { doc, setDoc } = window._FB_SDK;
+        await setDoc(doc(fbDb, "artifacts", APP_ID, "public", "data", "rks_settings", "founder_profile"), {
+          ...partialObj,
+          updatedAt: new Date().toISOString()
+        }, { merge: true });
+        return true;
+      } catch (e) {
+        console.debug("Save settings err:", e.message);
+        return false;
+      }
+    }
+
+    async function uploadFounderPhotoToCloud(input) {
+      if (!input.files || !input.files[0]) return;
+      showToast("Compressing & uploading your profile photo to Cloud...", "📷");
+      const dataUrl = await compressImageToDataUrl(input.files[0], 360, 0.72);
+      if (!dataUrl) {
+        showToast("Could not read image file.", "⚠️");
+        return;
+      }
+      HOSTING_CONFIG.founderPhotoDataUrl = dataUrl;
+      applyFounderPhotoUI(dataUrl);
+      const ok = await saveCloudSettings({ founderPhotoDataUrl: dataUrl });
+      if (ok) showToast("✅ Your profile photo is now permanently saved in Cloud for all students!", "🎉");
+      else showToast("Photo displayed locally — check Cloud connection in Admin Tab 3.", "⚠️");
+      input.value = "";
+    }
+
     // =========================================================================
     // 7. TOAST, SOUND CHIME & BROWSER NOTIFICATION HELPERS
     // =========================================================================
@@ -1177,7 +1345,7 @@
       document.getElementById("toast-msg").textContent = msg;
       box.classList.remove("hidden");
       clearTimeout(toastTimeout);
-      toastTimeout = setTimeout(() => box.classList.add("hidden"), 4200);
+      toastTimeout = setTimeout(() => box.classList.add("hidden"), 4500);
     }
 
     function playNotificationChime(isPayment = false) {
@@ -1217,7 +1385,7 @@
     }
 
     // =========================================================================
-    // 8. FIREBASE CLOUD INITIALIZATION & REAL-TIME SYNC (STRICT 3 RULES)
+    // 8. FIREBASE CLOUD INITIALIZATION & REAL-TIME SYNC
     // =========================================================================
     async function initCloudDatabase(customConfigObj = null) {
       const pill = document.getElementById("cloud-status-pill");
@@ -1231,8 +1399,8 @@
 
       if (!cfg || !cfg.projectId) {
         cloudConnected = false;
-        if (pill) pill.textContent = "🟡 Local Session (Add Firebase in Admin Tab 3)";
-        if (badge) badge.textContent = "🟡 Paste Firebase Config Below";
+        if (pill) pill.textContent = "🟡 Paste Firebase Config in Admin Tab 3";
+        if (badge) badge.textContent = "🟡 Standalone Mode — Paste Firebase JSON Below";
         return;
       }
 
@@ -1242,7 +1410,6 @@
         fbAuth = getAuth(fbApp);
         fbDb = getFirestore(fbApp);
 
-        // RULE 3: Authenticate FIRST before any Firestore query
         if (typeof __initial_auth_token !== "undefined" && __initial_auth_token) {
           const cred = await signInWithCustomToken(fbAuth, __initial_auth_token);
           fbUser = cred.user;
@@ -1260,8 +1427,7 @@
           badge.textContent = "🟢 Live Cloud Connected (Firestore Active)";
           badge.className = "bg-emerald-100 text-emerald-800 text-xs font-black px-3 py-1 rounded-full";
         }
-
-        // Load cloud question bank & initial data
+        await loadCloudSettings();
         await loadCloudQuestionBank();
         await refreshPaymentsFromCloud(false);
         if (currentUser && currentUser.role === "admin") {
@@ -1320,7 +1486,6 @@
         await setDoc(doc(fbDb, "artifacts", APP_ID, "public", "data", "rks_payments", payObj.id), payObj, { merge: true });
         return { ok: true };
       } catch (e) {
-        // Fallback without image if size still exceeds limit
         if (payObj.proofDataUrl) {
           try {
             const { doc, setDoc } = window._FB_SDK;
@@ -1394,7 +1559,7 @@
 
     async function refreshPaymentsFromCloud(manual = false) {
       if (!cloudConnected || !fbUser || !fbDb) {
-        if (manual) showToast("Cloud not connected — check Admin Tab 3 Firebase Config.", "⚠️");
+        if (manual) showToast("Cloud not connected — paste Firebase JSON in Admin Tab 3!", "⚠️");
         return;
       }
       try {
@@ -1473,7 +1638,7 @@
         if (currentUser && currentUser.role === "admin") {
           refreshPaymentsFromCloud(false);
         }
-      }, 12000);
+      }, 10000);
     }
 
     // =========================================================================
@@ -1539,7 +1704,6 @@
           : (latestNotif ? `${latestNotif.title} (${latestNotif.createdAt})` : `${unreadNotifs.length} new student alert(s)!`);
         alertBar.classList.remove("hidden");
 
-        // Trigger instant live popup + chime + browser notification for any newly arrived pending payment
         const unseenPay = pendingPays.find((p) => !seenPendingPaymentIds.has(p.id));
         if (unseenPay) {
           pendingPays.forEach((p) => seenPendingPaymentIds.add(p.id));
@@ -1620,7 +1784,6 @@
       try {
         const passHash = simpleHash(pass);
 
-        // Admin Master Login
         if (email === ADMIN_EMAIL) {
           if (pass === ADMIN_PASS_PLAIN || passHash === usersDB[ADMIN_EMAIL].passHash) {
             currentUser = usersDB[ADMIN_EMAIL];
@@ -1637,7 +1800,6 @@
           }
         }
 
-        // Check Cloud Firestore first for 1-Email = 1-Account enforcement
         const cloudRecord = await fetchUserFromCloud(email);
         if (cloudRecord) {
           usersDB[email] = mergeUserRecords(usersDB[email], cloudRecord);
@@ -1706,6 +1868,7 @@
       const userPill = document.getElementById("nav-user-pill");
       const adminBtn = document.getElementById("nav-admin-btn");
       const histBtn = document.getElementById("nav-history-btn");
+      const photoUploadWrap = document.getElementById("founder-photo-upload-wrap");
 
       if (currentUser) {
         loginBtn.classList.add("hidden");
@@ -1714,14 +1877,20 @@
         document.getElementById("nav-user-name").textContent = currentUser.name;
         document.getElementById("nav-user-role").textContent = currentUser.role === "admin" ? "ADMIN MASTER" : "STUDENT";
         histBtn.classList.remove("hidden");
-        if (currentUser.role === "admin") adminBtn.classList.remove("hidden");
-        else adminBtn.classList.add("hidden");
+        if (currentUser.role === "admin") {
+          adminBtn.classList.remove("hidden");
+          if (photoUploadWrap) photoUploadWrap.classList.remove("hidden");
+        } else {
+          adminBtn.classList.add("hidden");
+          if (photoUploadWrap) photoUploadWrap.classList.add("hidden");
+        }
       } else {
         loginBtn.classList.remove("hidden");
         userPill.classList.add("hidden");
         userPill.classList.remove("flex");
         adminBtn.classList.add("hidden");
         histBtn.classList.add("hidden");
+        if (photoUploadWrap) photoUploadWrap.classList.add("hidden");
       }
     }
 
@@ -1737,37 +1906,17 @@
     }
 
     // =========================================================================
-    // 11. SUBSCRIPTION ACCESS CHECK (PERMANENT UNTIL EXPIRY)
-    // =========================================================================
-    function isSubscriptionActive(sub) {
-      if (!sub) return false;
-      if (!sub.expiresAt) return true; // Lifetime
-      return new Date(sub.expiresAt).getTime() > Date.now();
-    }
-
-    function hasUnitAccess(paperKey, unitIndex, setNumber) {
-      if (setNumber === 1) return true; // Set 1 is ALWAYS FREE
-      if (!currentUser) return false;
-      if (currentUser.role === "admin") return true;
-      const subs = Array.isArray(currentUser.subscriptions) ? currentUser.subscriptions : [];
-      return subs.some((s) => {
-        if (!isSubscriptionActive(s)) return false;
-        if (s.planType === "lifetime_combo" || s.planType === "pro_yearly_combo") return true;
-        if (s.planType === "paper1_full" && paperKey === "paper1") return true;
-        if (s.planType === "paper2_full" && paperKey === "paper2_odia") return true;
-        if (s.planType === "unit" && s.paperKey === paperKey && Number(s.unitIndex) === Number(unitIndex)) return true;
-        return false;
-      });
-    }
-
-    // =========================================================================
-    // 12. NAVIGATION & DASHBOARD RENDERING
+    // 11. SUBSCRIPTION CHECKS, NAVIGATION & CHSE +2 / PG SYLLABUS RENDERERS
     // =========================================================================
     function hideAllViews() {
       ["view-dashboard", "view-paper-hub", "view-unit-sets", "view-quiz", "view-result", "view-history", "view-admin"].forEach((id) => {
-        document.getElementById(id).classList.add("hidden");
+        const el = document.getElementById(id);
+        if (el) el.classList.add("hidden");
       });
-      if (quizTimerInterval) clearInterval(quizTimerInterval);
+      if (quizTimerInterval) {
+        clearInterval(quizTimerInterval);
+        quizTimerInterval = null;
+      }
     }
 
     function goHome() {
@@ -1778,134 +1927,169 @@
       window.scrollTo({ top: 0, behavior: "smooth" });
     }
 
+    function isSubscriptionActive(sub) {
+      if (!sub) return false;
+      if (!sub.expiresAt) return true;
+      return new Date(sub.expiresAt).getTime() > Date.now();
+    }
+
+    function hasPlus2Active() {
+      if (!currentUser) return false;
+      if (currentUser.role === "admin") return true;
+      return (currentUser.subscriptions || []).some((s) => isSubscriptionActive(s) && s.planType === "plus2_yearly");
+    }
+
+    function isUnitUnlocked(paperKey, unitIdx) {
+      if (!currentUser) return false;
+      if (currentUser.role === "admin") return true;
+      const activeSubs = (currentUser.subscriptions || []).filter(isSubscriptionActive);
+      return activeSubs.some((s) => {
+        if (s.planType === "lifetime_combo" || s.planType === "pro_yearly_combo") return true;
+        if (s.planType === "paper1_full" && paperKey === "paper1") return true;
+        if (s.planType === "paper2_full" && paperKey === "paper2_odia") return true;
+        if (s.planType === "unit" && s.paperKey === paperKey && Number(s.unitIndex) === Number(unitIdx)) return true;
+        return false;
+      });
+    }
+
     function renderDashboard() {
-      const pill = document.getElementById("dashboard-unlocked-count");
-      if (currentUser && currentUser.role === "admin") {
-        pill.textContent = "🛡️ Admin Full Access";
-      } else if (currentUser) {
+      const badge = document.getElementById("dashboard-unlocked-count");
+      const chseBadge = document.getElementById("chse-plan-status-badge");
+      if (currentUser) {
         const activeCount = (currentUser.subscriptions || []).filter(isSubscriptionActive).length;
-        pill.textContent = activeCount > 0 ? `✅ ${activeCount} Active Plan(s)` : "Set 1 FREE";
+        if (badge) {
+          badge.textContent = currentUser.role === "admin"
+            ? "🛡️ Admin Full Access"
+            : (activeCount > 0 ? `✅ ${activeCount} Active Plan(s)` : "Set 1 FREE");
+        }
+        if (chseBadge) {
+          if (hasPlus2Active()) chseBadge.classList.remove("hidden");
+          else chseBadge.classList.add("hidden");
+        }
       } else {
-        pill.textContent = "Set 1 FREE";
+        if (badge) badge.textContent = "Set 1 FREE";
+        if (chseBadge) chseBadge.classList.add("hidden");
+      }
+      if (HOSTING_CONFIG.founderPhotoDataUrl) {
+        applyFounderPhotoUI(HOSTING_CONFIG.founderPhotoDataUrl);
       }
     }
 
-    // CHSE +2 Arts 1st Year & 2nd Year Renderer
-    let activeChseYear = "year1";
-    function renderChseArtsPortal(yearKey) {
-      activeChseYear = yearKey;
-      const b1 = document.getElementById("chse-btn-y1");
-      const b2 = document.getElementById("chse-btn-y2");
+    function renderChseArtsPortal(yearKey = "year1") {
+      const y1Btn = document.getElementById("chse-btn-y1");
+      const y2Btn = document.getElementById("chse-btn-y2");
+      const bannerLabel = document.getElementById("chse-year-banner-label");
+      const grid = document.getElementById("chse-subjects-grid");
+      if (!grid) return;
+
       if (yearKey === "year1") {
-        b1.className = "btn-3d bg-sky-600 text-white font-black text-xs sm:text-sm px-4 py-2 rounded-xl";
-        b2.className = "text-slate-700 hover:text-sky-700 font-extrabold text-xs sm:text-sm px-4 py-2 rounded-xl transition";
+        y1Btn.className = "btn-3d bg-sky-600 text-white font-black text-xs sm:text-sm px-4 py-2 rounded-xl";
+        y2Btn.className = "text-slate-700 hover:text-sky-700 font-extrabold text-xs sm:text-sm px-4 py-2 rounded-xl transition";
+        if (bannerLabel) bannerLabel.textContent = "📘 +2 1st Year Arts Plan:";
       } else {
-        b2.className = "btn-3d bg-emerald-600 text-white font-black text-xs sm:text-sm px-4 py-2 rounded-xl";
-        b1.className = "text-slate-700 hover:text-sky-700 font-extrabold text-xs sm:text-sm px-4 py-2 rounded-xl transition";
+        y2Btn.className = "btn-3d bg-emerald-600 text-white font-black text-xs sm:text-sm px-4 py-2 rounded-xl";
+        y1Btn.className = "text-slate-700 hover:text-sky-700 font-extrabold text-xs sm:text-sm px-4 py-2 rounded-xl transition";
+        if (bannerLabel) bannerLabel.textContent = "📗 +2 2nd Year Arts Plan:";
       }
 
-      const list = CHSE_ARTS_SYLLABUS[yearKey] || [];
-      const grid = document.getElementById("chse-subjects-grid");
-      grid.innerHTML = list.map((sub) => `
-        <div onclick="openChseSyllabusModal('${yearKey}', '${sub.id}')" class="card-3d cursor-pointer rounded-3xl p-4 flex flex-col justify-between gap-3">
-          <div class="space-y-2">
+      const subjects = CHSE_ARTS_SYLLABUS[yearKey] || [];
+      grid.innerHTML = subjects.map((sub) => `
+        <div onclick="openChseSubjectModal('${yearKey}', '${sub.id}')" class="card-3d cursor-pointer rounded-2xl p-4 flex flex-col justify-between gap-3">
+          <div class="space-y-1.5">
             <div class="flex items-center justify-between">
-              <div class="w-11 h-11 rounded-2xl bg-gradient-to-br from-sky-500 to-blue-600 text-white text-2xl flex items-center justify-center shadow-md">${sub.icon}</div>
-              <span class="bg-sky-100 text-sky-900 text-[10px] font-black px-2.5 py-0.5 rounded-full uppercase">${yearKey === "year1" ? "+2 1st Yr" : "+2 2nd Yr"}</span>
+              <span class="text-2xl">${sub.icon}</span>
+              <span class="text-[10px] font-black uppercase px-2 py-0.5 rounded-full ${yearKey === "year1" ? "bg-sky-100 text-sky-800" : "bg-emerald-100 text-emerald-800"}">
+                ${yearKey === "year1" ? "+2 1st Year" : "+2 2nd Year"}
+              </span>
             </div>
             <h3 class="text-sm font-black text-slate-900 leading-snug">${sub.name}</h3>
             <p class="text-[11px] text-slate-600">${sub.desc}</p>
           </div>
-          <div class="pt-2 border-t border-sky-100 flex items-center justify-between text-xs font-extrabold text-sky-700">
-            <span>📋 ${sub.units.length} Units Syllabus</span>
-            <span>Open &rarr;</span>
+          <div class="flex items-center justify-between pt-2 border-t border-sky-200/60 text-[11px] font-extrabold text-sky-700">
+            <span>${sub.units.length} Official Units</span>
+            <span>View Syllabus &rarr;</span>
           </div>
         </div>
       `).join("");
     }
 
-    function openChseSyllabusModal(yearKey, subjectId) {
-      const sub = (CHSE_ARTS_SYLLABUS[yearKey] || []).find((s) => s.id === subjectId);
+    function openChseSubjectModal(yearKey, subId) {
+      const sub = (CHSE_ARTS_SYLLABUS[yearKey] || []).find((s) => s.id === subId);
       if (!sub) return;
-      document.getElementById("chse-modal-badge").textContent = yearKey === "year1" ? "CHSE ODISHA +2 1ST YEAR ARTS" : "CHSE ODISHA +2 2ND YEAR ARTS";
+      document.getElementById("chse-modal-badge").textContent = yearKey === "year1" ? "CHSE ODISHA • +2 1ST YEAR ARTS" : "CHSE ODISHA • +2 2ND YEAR ARTS";
       document.getElementById("chse-modal-title").textContent = `${sub.icon} ${sub.name}`;
+      document.getElementById("chse-modal-sub-btn").classList.remove("hidden");
+
       document.getElementById("chse-modal-body").innerHTML = sub.units.map((u) => `
-        <div class="p-4 rounded-2xl bg-sky-50/90 border border-sky-200 space-y-2">
-          <div class="flex flex-wrap items-center justify-between gap-2">
-            <div class="text-sm font-black text-slate-900">${u.title}</div>
-            <button onclick="askChseTopicAI('CHSE Odisha ${yearKey === "year1" ? "+2 1st Year" : "+2 2nd Year"} ${sub.name} — ${u.title.replace(/'/g, "")}')" class="bg-sky-600 hover:bg-sky-700 text-white text-[11px] font-extrabold px-3 py-1 rounded-lg transition">
-              🤖 Study Notes with AI
-            </button>
+        <div class="bg-sky-50/70 border border-sky-200 rounded-2xl p-4 space-y-2">
+          <div class="flex items-center justify-between gap-2">
+            <h4 class="text-sm font-black text-slate-900">${u.title}</h4>
+            <button onclick="closeChseSyllabusModal(); toggleAIDrawer(true); quickAskAI('Give detailed exam notes and important questions for CHSE Odisha ${yearKey === "year1" ? "+2 1st Year" : "+2 2nd Year"} ${sub.name.replace(/'/g, "")} — ${u.title.replace(/'/g, "")}');" class="text-[10px] font-black bg-indigo-600 text-white px-2.5 py-1 rounded-lg hover:bg-indigo-700 shrink-0">🤖 AI Notes</button>
           </div>
-          <ul class="list-disc pl-5 space-y-1 text-xs sm:text-sm text-slate-700">
+          <ul class="list-disc pl-5 text-xs text-slate-700 space-y-1">
             ${u.topics.map((t) => `<li>${t}</li>`).join("")}
           </ul>
         </div>
       `).join("");
-      const m = document.getElementById("chse-syllabus-modal");
-      m.classList.remove("hidden");
-      m.classList.add("flex");
+
+      const modal = document.getElementById("chse-syllabus-modal");
+      modal.classList.remove("hidden");
+      modal.classList.add("flex");
     }
 
-    function closeChseSyllabusModal() {
-      const m = document.getElementById("chse-syllabus-modal");
-      m.classList.add("hidden");
-      m.classList.remove("flex");
-    }
-
-    function askChseTopicAI(topicLabel) {
-      closeChseSyllabusModal();
-      toggleAIDrawer(true);
-      quickAskAI(`Provide crisp exam-focused short notes and 3 practice MCQs for: ${topicLabel}`);
-    }
-
-    // PG Odisha Syllabus Hub
     function renderPgSyllabusHub() {
       const grid = document.getElementById("pg-subjects-grid");
       if (!grid) return;
       grid.innerHTML = PG_ODISHA_SYLLABUS.map((sub) => `
-        <div onclick="openPgSyllabusModal('${sub.id}')" class="card-3d cursor-pointer rounded-3xl p-4 flex flex-col justify-between gap-3">
-          <div class="space-y-2">
+        <div onclick="openPgSubjectModal('${sub.id}')" class="card-3d cursor-pointer rounded-2xl p-4 flex flex-col justify-between gap-3">
+          <div class="space-y-1.5">
             <div class="flex items-center justify-between">
-              <div class="w-12 h-12 rounded-2xl bg-gradient-to-br from-purple-600 to-indigo-700 text-white text-2xl flex items-center justify-center shadow-md">${sub.icon}</div>
-              <span class="bg-purple-100 text-purple-900 text-[10px] font-black px-2.5 py-0.5 rounded-full uppercase">PG / CPET</span>
+              <span class="text-2xl">${sub.icon}</span>
+              <span class="text-[10px] font-black uppercase px-2 py-0.5 rounded-full bg-purple-100 text-purple-800">PG / CPET</span>
             </div>
-            <h3 class="text-sm sm:text-base font-black text-slate-900 leading-snug">${sub.name}</h3>
+            <h3 class="text-sm font-black text-slate-900 leading-snug">${sub.name}</h3>
             <p class="text-[11px] text-slate-600">${sub.desc}</p>
           </div>
-          <div class="pt-2 border-t border-sky-100 flex items-center justify-between text-xs font-extrabold text-purple-700">
-            <span>📋 4 Semesters Syllabus</span>
-            <span>Open &rarr;</span>
+          <div class="flex items-center justify-between pt-2 border-t border-sky-200/60 text-[11px] font-extrabold text-purple-700">
+            <span>4 Semesters</span>
+            <span>View Syllabus &rarr;</span>
           </div>
         </div>
       `).join("");
     }
 
-    function openPgSyllabusModal(subjectId) {
-      const sub = PG_ODISHA_SYLLABUS.find((s) => s.id === subjectId);
+    function openPgSubjectModal(subId) {
+      const sub = PG_ODISHA_SYLLABUS.find((s) => s.id === subId);
       if (!sub) return;
-      document.getElementById("chse-modal-badge").textContent = "PG ODISHA / CPET COMPLETE SYLLABUS";
+      document.getElementById("chse-modal-badge").textContent = "PG ODISHA UNIVERSITIES / CPET SYLLABUS";
       document.getElementById("chse-modal-title").textContent = `${sub.icon} ${sub.name}`;
+      document.getElementById("chse-modal-sub-btn").classList.add("hidden");
+
       document.getElementById("chse-modal-body").innerHTML = sub.units.map((u) => `
-        <div class="p-4 rounded-2xl bg-purple-50/85 border border-purple-200 space-y-2">
-          <div class="flex flex-wrap items-center justify-between gap-2">
-            <div class="text-sm font-black text-slate-900">${u.title}</div>
-            <button onclick="askChseTopicAI('PG Odisha CPET — ${sub.name} — ${u.title.replace(/'/g, "")}')" class="bg-purple-700 hover:bg-purple-800 text-white text-[11px] font-extrabold px-3 py-1 rounded-lg transition">
-              🤖 Study Notes with AI
-            </button>
+        <div class="bg-purple-50/70 border border-purple-200 rounded-2xl p-4 space-y-2">
+          <div class="flex items-center justify-between gap-2">
+            <h4 class="text-sm font-black text-slate-900">${u.title}</h4>
+            <button onclick="closeChseSyllabusModal(); toggleAIDrawer(true); quickAskAI('Give PG Odisha CPET exam notes and important questions for ${sub.name.replace(/'/g, "")} — ${u.title.replace(/'/g, "")}');" class="text-[10px] font-black bg-purple-700 text-white px-2.5 py-1 rounded-lg hover:bg-purple-800 shrink-0">🤖 AI Notes</button>
           </div>
-          <ul class="list-disc pl-5 space-y-1 text-xs sm:text-sm text-slate-700">
+          <ul class="list-disc pl-5 text-xs text-slate-700 space-y-1">
             ${u.topics.map((t) => `<li>${t}</li>`).join("")}
           </ul>
         </div>
       `).join("");
-      const m = document.getElementById("chse-syllabus-modal");
-      m.classList.remove("hidden");
-      m.classList.add("flex");
+
+      const modal = document.getElementById("chse-syllabus-modal");
+      modal.classList.remove("hidden");
+      modal.classList.add("flex");
+    }
+
+    function closeChseSyllabusModal() {
+      const modal = document.getElementById("chse-syllabus-modal");
+      modal.classList.add("hidden");
+      modal.classList.remove("flex");
     }
 
     // =========================================================================
-    // 13. PAPER HUB, 30 SETS GRID & QUIZ ENGINE
+    // 12. PAPER UNITS HUB & 30-SET GRID
     // =========================================================================
     function openPaperHub(paperKey) {
       activePaperKey = paperKey;
@@ -1914,17 +2098,19 @@
       document.getElementById("nav-back-btn").classList.remove("hidden");
 
       const isP1 = paperKey === "paper1";
-      document.getElementById("hub-paper-badge").textContent = isP1 ? "UGC NET PAPER 1" : "UGC NET PAPER 2 — ODIA (CODE 23)";
-      document.getElementById("hub-paper-title").textContent = isP1 ? "📘 Paper 1 — All 10 Units + Grand Mock" : "📗 Paper 2 Odia (ଓଡ଼ିଆ) — All 10 Units + Grand Mock";
+      document.getElementById("hub-paper-badge").textContent = isP1 ? "UGC NET PAPER 1" : "UGC NET PAPER 2 • ODIA (CODE 23)";
+      document.getElementById("hub-paper-title").textContent = isP1 ? "📘 UGC NET Paper 1 — All 10 Units + Grand Mock" : "📗 UGC NET Paper 2 Odia (ଓଡ଼ିଆ) — All 10 Units + Grand Mock";
+
       const unlockBtn = document.getElementById("hub-unlock-paper-btn");
       unlockBtn.textContent = isP1 ? "🔓 Unlock Paper 1 Full (₹130 / 6M)" : "🔓 Unlock Paper 2 Odia Full (₹140 / 6M)";
       unlockBtn.onclick = () => openPaymentModal(isP1 ? "paper1_full" : "paper2_full", paperKey);
 
       const units = PAPER_UNITS[paperKey] || [];
       document.getElementById("hub-units-grid").innerHTML = units.map((u, idx) => {
-        const unlocked = hasUnitAccess(paperKey, idx, 2);
+        const unlocked = isUnitUnlocked(paperKey, idx);
+        const setCnt = u.isGrand ? GRAND_MOCK_SETS : SETS_PER_UNIT;
         return `
-          <div onclick="openUnitSets('${paperKey}', ${idx})" class="card-3d cursor-pointer rounded-3xl p-5 flex flex-col justify-between gap-3">
+          <div onclick="openUnitSets('${paperKey}', ${idx})" class="card-3d cursor-pointer rounded-2xl p-5 flex flex-col justify-between gap-3">
             <div class="space-y-2">
               <div class="flex items-center justify-between">
                 <span class="text-2xl">${u.icon}</span>
@@ -1935,9 +2121,9 @@
               <h3 class="text-sm sm:text-base font-black text-slate-900">${u.title}</h3>
               <p class="text-xs text-slate-600">${u.desc}</p>
             </div>
-            <div class="pt-2 border-t border-sky-100 flex items-center justify-between text-xs font-extrabold text-sky-700">
-              <span>${u.isGrand ? "10 Sets × 50 Qs" : "30 Sets × 10 Qs"}</span>
-              <span>Start &rarr;</span>
+            <div class="flex items-center justify-between pt-2.5 border-t border-sky-200/70 text-xs font-extrabold">
+              <span class="text-sky-700">${setCnt} Sets</span>
+              <span class="text-indigo-700">Practice &rarr;</span>
             </div>
           </div>
         `;
@@ -1957,26 +2143,36 @@
       document.getElementById("nav-back-btn").classList.remove("hidden");
 
       const u = PAPER_UNITS[paperKey][unitIndex];
+      const unlocked = isUnitUnlocked(paperKey, unitIndex);
       const totalSets = u.isGrand ? GRAND_MOCK_SETS : SETS_PER_UNIT;
+
       document.getElementById("sets-unit-title").textContent = `${u.icon} ${u.title}`;
       document.getElementById("sets-unit-sub").textContent = u.isGrand
-        ? "10 Full-Length Grand Mock Sets × 50 Mixed Questions • Set 1 FREE"
-        : "30 Curated Sets × 10 Questions • Set 1 FREE for all students";
+        ? `${totalSets} Grand Mocks × 50 Mixed Questions • Set 1 FREE`
+        : `${totalSets} Practice Sets × 10 Questions • Set 1 is FREE for all students`;
 
-      const unlockUnitBtn = document.getElementById("sets-unlock-unit-btn");
-      unlockUnitBtn.onclick = () => openPaymentModal("unit", paperKey, unitIndex);
+      const unlockBtn = document.getElementById("sets-unlock-unit-btn");
+      if (unlocked) {
+        unlockBtn.textContent = "✅ All Sets Unlocked";
+        unlockBtn.onclick = () => showToast("You already have full access to this unit!", "✅");
+      } else {
+        unlockBtn.textContent = "🔓 Unlock All 30 Sets (₹15 / 1 Month)";
+        unlockBtn.onclick = () => openPaymentModal("unit", paperKey, unitIndex);
+      }
 
       let html = "";
       for (let s = 1; s <= totalSets; s++) {
-        const unlocked = hasUnitAccess(paperKey, unitIndex, s);
+        const isFree = s === 1;
+        const canOpen = isFree || unlocked;
         html += `
-          <button onclick="startSetQuiz('${paperKey}', ${unitIndex}, ${s})" class="card-3d rounded-2xl p-3.5 text-left flex flex-col justify-between gap-2 ${unlocked ? "" : "opacity-85"}">
-            <div class="flex items-center justify-between">
+          <button onclick="${canOpen ? `startQuizSet('${paperKey}', ${unitIndex}, ${s})` : `openPaymentModal('unit', '${paperKey}', ${unitIndex})`}"
+            class="card-3d rounded-2xl p-3.5 text-left flex flex-col justify-between gap-2 ${canOpen ? "" : "opacity-85"}">
+            <div class="flex items-center justify-between w-full">
               <span class="text-xs font-black text-slate-900">Set ${s}</span>
-              <span class="text-sm">${s === 1 ? "🆓" : (unlocked ? "🔓" : "🔒")}</span>
+              <span class="text-xs">${canOpen ? (isFree ? "🆓" : "🔓") : "🔒"}</span>
             </div>
-            <div class="text-[10px] font-bold ${unlocked ? "text-emerald-700" : "text-slate-500"}">
-              ${s === 1 ? "FREE Demo" : (unlocked ? "Ready to Play" : "Unlock ₹15")}
+            <div class="text-[10px] font-bold ${canOpen ? "text-emerald-700" : "text-amber-700"}">
+              ${u.isGrand ? "50 MCQs" : "10 MCQs"} &bull; ${canOpen ? "Start" : "Locked"}
             </div>
           </button>
         `;
@@ -1985,116 +2181,118 @@
       window.scrollTo({ top: 0, behavior: "smooth" });
     }
 
+    // =========================================================================
+    // 13. QUIZ ENGINE (UNIQUE NON-REPEATING SETS + CLOUD HISTORY SAVE)
+    // =========================================================================
+    function getPoolForUnit(paperKey, unitIndex) {
+      const custom = customQuestionBank[paperKey]?.[unitIndex] || [];
+      const base = BASE_QBANK[paperKey]?.[unitIndex] || [];
+      const merged = [...custom];
+      const seen = new Set(merged.map((x) => x.q.toLowerCase()));
+      base.forEach((b) => {
+        if (!seen.has(b.q.toLowerCase())) {
+          seen.add(b.q.toLowerCase());
+          merged.push(b);
+        }
+      });
+      if (merged.length === 0) {
+        Object.values(BASE_QBANK[paperKey] || {}).forEach((arr) => {
+          arr.forEach((item) => {
+            if (!seen.has(item.q.toLowerCase())) {
+              seen.add(item.q.toLowerCase());
+              merged.push(item);
+            }
+          });
+        });
+      }
+      return merged;
+    }
+
     function getQuestionsForSet(paperKey, unitIndex, setNum) {
       const u = PAPER_UNITS[paperKey][unitIndex];
       const count = u.isGrand ? 50 : 10;
       let pool = [];
-
       if (u.isGrand) {
         for (let i = 0; i < 10; i++) {
-          const custom = customQuestionBank[paperKey]?.[i] || [];
-          const base = BASE_QBANK[paperKey]?.[i] || [];
-          pool = pool.concat(custom, base);
+          pool = pool.concat(getPoolForUnit(paperKey, i));
         }
       } else {
-        const custom = customQuestionBank[paperKey]?.[unitIndex] || [];
-        const base = BASE_QBANK[paperKey]?.[unitIndex] || [];
-        pool = [...custom, ...base];
+        pool = getPoolForUnit(paperKey, unitIndex);
       }
 
-      // If pool is smaller than needed for higher sets, build structured practice variants cleanly
-      const selected = [];
+      const out = [];
+      const offset = ((setNum - 1) * count) % Math.max(1, pool.length);
       for (let i = 0; i < count; i++) {
-        if (pool.length > 0) {
-          const idx = ((setNum - 1) * count + i) % pool.length;
-          selected.push({ ...pool[idx] });
-        } else {
-          selected.push({
-            q: `[${u.title} — Set ${setNum}, Q${i + 1}] Upload your unit JSON or extract PDF in Admin Tab 4 to populate custom questions for this unit.`,
-            opts: ["Concept & Foundation (Core Syllabus)", "Analytical Application", "NTA Statement Analysis", "All of the above"],
-            ans: 3,
-            exp: "Tip: Admin can upload unit-wise JSON or extract PDF questions anytime in Admin Tab 4."
-          });
-        }
+        const src = pool[(offset + i) % pool.length];
+        out.push({ ...src, tag: src.tag || `Set ${setNum}` });
       }
-      return selected;
+      return out;
     }
 
-    function startSetQuiz(paperKey, unitIndex, setNum) {
-      if (!hasUnitAccess(paperKey, unitIndex, setNum)) {
-        if (!currentUser) {
-          showToast("Please login first to unlock Sets 2–30!", "🔐");
-          openAuthModal("login");
-          return;
-        }
-        openPaymentModal("unit", paperKey, unitIndex);
-        return;
-      }
-
+    function startQuizSet(paperKey, unitIndex, setNum) {
       activePaperKey = paperKey;
       activeUnitIndex = unitIndex;
       activeSetNumber = setNum;
 
-      const qs = getQuestionsForSet(paperKey, unitIndex, setNum);
+      const u = PAPER_UNITS[paperKey][unitIndex];
+      const questions = getQuestionsForSet(paperKey, unitIndex, setNum);
       currentQuiz = {
         paperKey,
         unitIndex,
         setNum,
-        title: `${PAPER_UNITS[paperKey][unitIndex].title} — Set ${setNum}`,
-        questions: qs,
-        answers: new Array(qs.length).fill(null),
+        title: `${u.title} — Set ${setNum}`,
+        questions,
+        answers: new Array(questions.length).fill(null),
         currentIdx: 0,
-        secondsLeft: qs.length * 60
+        secondsLeft: u.isGrand ? 3600 : 600
       };
 
       hideAllViews();
       document.getElementById("view-quiz").classList.remove("hidden");
       document.getElementById("nav-back-btn").classList.remove("hidden");
-      document.getElementById("quiz-header-meta").textContent = `${paperKey === "paper1" ? "PAPER 1" : "PAPER 2 ODIA"} • SET ${setNum}`;
-      document.getElementById("quiz-header-title").textContent = currentQuiz.title;
+      document.getElementById("quiz-header-meta").textContent = `${paperKey === "paper1" ? "PAPER 1" : "PAPER 2 ODIA"} • ${u.title}`;
+      document.getElementById("quiz-header-title").textContent = `Practice Set ${setNum} (${questions.length} MCQs)`;
 
       renderQuizQuestion();
-      startQuizTimer();
-    }
-
-    function startQuizTimer() {
-      if (quizTimerInterval) clearInterval(quizTimerInterval);
-      const updateDisplay = () => {
-        const m = Math.floor(currentQuiz.secondsLeft / 60);
-        const s = currentQuiz.secondsLeft % 60;
-        document.getElementById("quiz-timer").textContent = `${String(m).padStart(2, "0")}:${String(s).padStart(2, "0")}`;
-      };
-      updateDisplay();
+      updateQuizTimerUI();
       quizTimerInterval = setInterval(() => {
+        if (!currentQuiz) return;
         currentQuiz.secondsLeft--;
-        updateDisplay();
+        updateQuizTimerUI();
         if (currentQuiz.secondsLeft <= 0) submitQuiz(true);
       }, 1000);
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    }
+
+    function updateQuizTimerUI() {
+      if (!currentQuiz) return;
+      const m = Math.floor(Math.max(0, currentQuiz.secondsLeft) / 60);
+      const s = Math.max(0, currentQuiz.secondsLeft) % 60;
+      document.getElementById("quiz-timer").textContent = `${String(m).padStart(2, "0")}:${String(s).padStart(2, "0")}`;
     }
 
     function renderQuizQuestion() {
+      if (!currentQuiz) return;
       const idx = currentQuiz.currentIdx;
-      const item = currentQuiz.questions[idx];
+      const qObj = currentQuiz.questions[idx];
       document.getElementById("quiz-q-counter").textContent = `Question ${idx + 1} of ${currentQuiz.questions.length}`;
-      document.getElementById("quiz-q-tag").textContent = item.tag || "NTA Pattern";
-      document.getElementById("quiz-q-text").textContent = item.q;
+      document.getElementById("quiz-q-tag").textContent = qObj.tag || "NTA Pattern";
+      document.getElementById("quiz-q-text").textContent = `${idx + 1}. ${qObj.q}`;
 
       const letters = ["A", "B", "C", "D"];
-      document.getElementById("quiz-options").innerHTML = item.opts.map((opt, oIdx) => {
-        const chosen = currentQuiz.answers[idx] === oIdx;
-        return `
-          <button onclick="selectQuizOption(${oIdx})" class="w-full text-left p-3.5 rounded-2xl border-2 transition flex items-start gap-3 ${chosen ? "border-sky-600 bg-sky-50 text-sky-950 font-bold shadow-sm" : "border-slate-200 bg-white hover:border-sky-300 text-slate-800"}">
-            <span class="w-7 h-7 rounded-xl flex items-center justify-center text-xs font-black shrink-0 ${chosen ? "bg-sky-600 text-white" : "bg-slate-100 text-slate-700"}">${letters[oIdx]}</span>
-            <span class="text-xs sm:text-sm leading-snug pt-0.5">${opt}</span>
-          </button>
-        `;
-      }).join("");
+      const chosen = currentQuiz.answers[idx];
+      document.getElementById("quiz-options").innerHTML = qObj.opts.map((opt, oIdx) => `
+        <button onclick="selectQuizOption(${oIdx})" class="w-full text-left p-3.5 rounded-2xl border-2 transition flex items-start gap-3 ${chosen === oIdx ? "bg-sky-50 border-sky-600 shadow-sm" : "bg-white/90 border-sky-100 hover:border-sky-300"}">
+          <span class="w-6 h-6 rounded-lg font-black text-xs flex items-center justify-center shrink-0 ${chosen === oIdx ? "bg-sky-600 text-white" : "bg-sky-100 text-sky-900"}">${letters[oIdx]}</span>
+          <span class="text-xs sm:text-sm font-semibold text-slate-800">${opt}</span>
+        </button>
+      `).join("");
 
       document.getElementById("quiz-palette").innerHTML = currentQuiz.questions.map((_, i) => {
-        const isCurrent = i === idx;
-        const isAns = currentQuiz.answers[i] !== null;
+        const ans = currentQuiz.answers[i] !== null;
+        const isCur = i === idx;
         return `
-          <button onclick="jumpQuizQ(${i})" class="h-9 rounded-xl text-xs font-black transition ${isCurrent ? "bg-slate-900 text-white ring-2 ring-sky-400" : (isAns ? "bg-emerald-500 text-white" : "bg-white border border-slate-200 text-slate-700")}">
+          <button onclick="jumpToQuizQ(${i})" class="h-9 rounded-xl font-black text-xs border transition ${isCur ? "bg-indigo-600 text-white border-indigo-700 scale-105" : (ans ? "bg-emerald-500 text-white border-emerald-600" : "bg-white text-slate-700 border-sky-200 hover:bg-sky-50")}">
             ${i + 1}
           </button>
         `;
@@ -2102,51 +2300,82 @@
     }
 
     function selectQuizOption(oIdx) {
+      if (!currentQuiz) return;
       currentQuiz.answers[currentQuiz.currentIdx] = oIdx;
       renderQuizQuestion();
     }
+
+    function prevQuizQ() {
+      if (!currentQuiz || currentQuiz.currentIdx <= 0) return;
+      currentQuiz.currentIdx--;
+      renderQuizQuestion();
+    }
+
     function nextQuizQ() {
+      if (!currentQuiz) return;
       if (currentQuiz.currentIdx < currentQuiz.questions.length - 1) {
         currentQuiz.currentIdx++;
         renderQuizQuestion();
+      } else {
+        submitQuiz(false);
       }
     }
-    function prevQuizQ() {
-      if (currentQuiz.currentIdx > 0) {
-        currentQuiz.currentIdx--;
-        renderQuizQuestion();
-      }
-    }
-    function jumpQuizQ(i) {
+
+    function jumpToQuizQ(i) {
+      if (!currentQuiz) return;
       currentQuiz.currentIdx = i;
       renderQuizQuestion();
     }
 
     function askCurrentQuestionAI() {
       if (!currentQuiz) return;
-      const item = currentQuiz.questions[currentQuiz.currentIdx];
+      const qObj = currentQuiz.questions[currentQuiz.currentIdx];
       toggleAIDrawer(true);
-      quickAskAI(`Explain this UGC NET question clearly with correct answer and reason:\n${item.q}\nOptions: ${item.opts.join(" | ")}`);
+      quickAskAI(`Explain this UGC NET MCQ clearly with correct answer and exam trick:\nQuestion: ${qObj.q}\nOptions: A) ${qObj.opts[0]} | B) ${qObj.opts[1]} | C) ${qObj.opts[2]} | D) ${qObj.opts[3]}`);
     }
 
     async function submitQuiz(auto = false) {
       if (!currentQuiz) return;
-      if (quizTimerInterval) clearInterval(quizTimerInterval);
+      const quiz = currentQuiz;
+      currentQuiz = null;
+      hideAllViews();
+      document.getElementById("view-result").classList.remove("hidden");
+      document.getElementById("nav-back-btn").classList.remove("hidden");
 
-      let correct = 0;
-      currentQuiz.questions.forEach((q, i) => {
-        if (currentQuiz.answers[i] === q.ans) correct++;
-      });
-      const total = currentQuiz.questions.length;
-      const acc = Math.round((correct / total) * 100);
+      let score = 0;
+      const letters = ["A", "B", "C", "D"];
+      const reviewHtml = quiz.questions.map((qObj, i) => {
+        const uAns = quiz.answers[i];
+        const ok = uAns === qObj.ans;
+        if (ok) score++;
+        return `
+          <div class="glass-water rounded-2xl p-4 space-y-2 border-l-4 ${ok ? "border-l-emerald-500" : "border-l-rose-500"}">
+            <div class="text-xs sm:text-sm font-black text-slate-900">${i + 1}. ${qObj.q}</div>
+            <div class="flex flex-wrap gap-2 text-xs font-bold">
+              <span class="px-2.5 py-1 rounded-lg ${ok ? "bg-emerald-100 text-emerald-800" : "bg-rose-100 text-rose-800"}">
+                Your Answer: ${uAns !== null ? `${letters[uAns]}) ${qObj.opts[uAns]}` : "Not Attempted"}
+              </span>
+              <span class="px-2.5 py-1 rounded-lg bg-sky-100 text-sky-900">
+                Correct: ${letters[qObj.ans]}) ${qObj.opts[qObj.ans]}
+              </span>
+            </div>
+            ${qObj.exp ? `<p class="text-xs text-slate-600 bg-white/80 p-2.5 rounded-xl border border-sky-100"><strong>Explanation:</strong> ${qObj.exp}</p>` : ""}
+          </div>
+        `;
+      }).join("");
 
-      // Save permanently to Cloud History
+      const acc = Math.round((score / quiz.questions.length) * 100);
+      document.getElementById("res-title").textContent = auto ? `⏱️ Time Up — ${quiz.title}` : `🏆 ${quiz.title}`;
+      document.getElementById("res-score").textContent = `${score} / ${quiz.questions.length}`;
+      document.getElementById("res-acc").textContent = `${acc}%`;
+      document.getElementById("res-review-list").innerHTML = reviewHtml;
+
       if (currentUser) {
         currentUser.history = Array.isArray(currentUser.history) ? currentUser.history : [];
         currentUser.history.unshift({
-          title: currentQuiz.title,
-          score: correct,
-          total,
+          title: quiz.title,
+          score,
+          total: quiz.questions.length,
           acc,
           date: new Date().toLocaleString(),
           ts: Date.now()
@@ -2154,42 +2383,27 @@
         usersDB[currentUser.email.toLowerCase()] = currentUser;
         await saveUserToCloud(currentUser);
       }
-
-      hideAllViews();
-      document.getElementById("view-result").classList.remove("hidden");
-      document.getElementById("nav-back-btn").classList.remove("hidden");
-      document.getElementById("res-title").textContent = auto ? "⏱️ Time Up! Test Submitted" : "🎉 Test Completed!";
-      document.getElementById("res-score").textContent = `${correct} / ${total}`;
-      document.getElementById("res-acc").textContent = `${acc}%`;
-
-      const letters = ["A", "B", "C", "D"];
-      document.getElementById("res-review-list").innerHTML = currentQuiz.questions.map((q, i) => {
-        const userAns = currentQuiz.answers[i];
-        const isRight = userAns === q.ans;
-        return `
-          <div class="glass-water rounded-2xl p-4 space-y-2 border-l-4 ${isRight ? "border-l-emerald-500" : "border-l-rose-500"}">
-            <div class="text-xs sm:text-sm font-extrabold text-slate-900">Q${i + 1}. ${q.q}</div>
-            <div class="text-xs font-bold ${isRight ? "text-emerald-700" : "text-rose-700"}">
-              Your Answer: ${userAns !== null ? letters[userAns] + ") " + q.opts[userAns] : "Not Attempted"}
-            </div>
-            <div class="text-xs font-extrabold text-emerald-800">
-              ✅ Correct Answer: ${letters[q.ans]}) ${q.opts[q.ans]}
-            </div>
-            ${q.exp ? `<div class="text-xs text-slate-600 bg-white/80 p-2.5 rounded-xl border border-sky-100"><strong>Explanation:</strong> ${q.exp}</div>` : ""}
-          </div>
-        `;
-      }).join("");
       window.scrollTo({ top: 0, behavior: "smooth" });
     }
 
     // =========================================================================
-    // 14. STUDENT HISTORY VIEW
+    // 14. STUDENT HISTORY VIEW (LIVE CLOUD SYNC + PAYMENT STATUS TRACKING)
     // =========================================================================
-    function openHistoryView() {
+    async function openHistoryView(manualSync = false) {
       if (!currentUser) return openAuthModal("login");
       hideAllViews();
       document.getElementById("view-history").classList.remove("hidden");
       document.getElementById("nav-back-btn").classList.remove("hidden");
+
+      if (cloudConnected && fbUser && fbDb) {
+        const freshUser = await fetchUserFromCloud(currentUser.email);
+        if (freshUser) {
+          currentUser = mergeUserRecords(currentUser, freshUser);
+          usersDB[currentUser.email.toLowerCase()] = currentUser;
+        }
+        await refreshPaymentsFromCloud(false);
+        if (manualSync) showToast("Your active plans, payments & history are up to date!", "🔄");
+      }
 
       const subs = (currentUser.subscriptions || []).filter(isSubscriptionActive);
       document.getElementById("history-subs-box").innerHTML = `
@@ -2198,6 +2412,25 @@
           <div class="bg-emerald-50 border border-emerald-200 rounded-2xl p-3 flex flex-wrap items-center justify-between gap-2 text-xs">
             <span class="font-black text-emerald-900">${s.label}</span>
             <span class="font-bold text-emerald-700">${s.expiresAt ? "Valid till " + new Date(s.expiresAt).toLocaleDateString() : "Lifetime Access 👑"}</span>
+          </div>
+        `).join("")}
+      `;
+
+      const myPays = Object.values(paymentsDB)
+        .filter((p) => p.userEmail && p.userEmail.toLowerCase() === currentUser.email.toLowerCase())
+        .sort((a, b) => (b.ts || 0) - (a.ts || 0));
+
+      document.getElementById("history-payments-box").innerHTML = `
+        <h3 class="text-base font-black text-slate-900">💳 My Submitted Payments (${myPays.length})</h3>
+        ${myPays.length === 0 ? `<p class="text-xs text-slate-500">No payment proofs submitted yet.</p>` : myPays.map((p) => `
+          <div class="bg-white border border-sky-100 rounded-2xl p-3 flex flex-wrap items-center justify-between gap-2 text-xs">
+            <div>
+              <div class="font-black text-slate-900">${p.title} — ₹${p.amount}</div>
+              <div class="text-slate-500">UTR: <span class="font-mono font-bold">${p.utr || "Screenshot"}</span> &bull; ${p.createdAt}</div>
+            </div>
+            <span class="px-2.5 py-1 rounded-full text-[10px] font-black uppercase ${p.status === "approved" ? "bg-emerald-100 text-emerald-800" : (p.status === "rejected" ? "bg-rose-100 text-rose-700" : "bg-amber-100 text-amber-800")}">
+              ${p.status === "approved" ? "✅ Approved" : (p.status === "rejected" ? "✖ Rejected" : "⏳ Pending Verification")}
+            </span>
           </div>
         `).join("")}
       `;
@@ -2220,7 +2453,7 @@
     }
 
     // =========================================================================
-    // 15. PAYMENT MODAL & GUARANTEED SCREENSHOT COMPRESSION + CLOUD UPLOAD
+    // 15. PAYMENT MODAL & GUARANTEED SCREENSHOT + WHATSAPP CONFIRMATION
     // =========================================================================
     function openPaymentModal(planType, paperKey = "paper1", unitIndex = 0) {
       if (!currentUser) {
@@ -2233,7 +2466,7 @@
       let title = "";
       if (planType === "plus2_yearly") {
         priceObj = PRICES.plus2_yearly;
-        title = "🎓 CHSE +2 Arts Complete Plan (1 Year • 80% OFF)";
+        title = "🎓 CHSE +2 Arts (1st & 2nd Year • 1 Year • 80% OFF)";
       } else if (planType === "pro_yearly_combo") {
         priceObj = PRICES.pro_yearly_combo;
         title = "⭐ Pro 1-Year Combo (Paper 1 + Paper 2 Odia • 365 Days)";
@@ -2266,8 +2499,11 @@
       document.getElementById("pay-amount-offer").textContent = `₹${priceObj.offer}`;
       document.getElementById("pay-amount-orig").textContent = `₹${priceObj.original}`;
       document.getElementById("pay-upi-display").textContent = HOSTING_CONFIG.upiId;
+      document.getElementById("pay-upi-deeplink").href = `upi://pay?pa=${encodeURIComponent(HOSTING_CONFIG.upiId)}&pn=${encodeURIComponent("Rakesh Kumar Sahu")}&am=${priceObj.offer}&cu=INR&tn=${encodeURIComponent("RKS study " + title)}`;
       document.getElementById("pay-screenshot-input").value = "";
       document.getElementById("pay-utr-input").value = "";
+      document.getElementById("pay-form-body").classList.remove("hidden");
+      document.getElementById("pay-success-box").classList.add("hidden");
 
       const m = document.getElementById("payment-modal");
       m.classList.remove("hidden");
@@ -2330,7 +2566,7 @@
 
       const btn = document.getElementById("pay-submit-btn");
       btn.disabled = true;
-      btn.textContent = "⏳ Uploading Proof to Admin...";
+      btn.textContent = "⏳ Sending Proof to Admin...";
 
       try {
         let proofDataUrl = "";
@@ -2366,13 +2602,10 @@
           read: false
         });
 
-        closePaymentModal();
         notifyAdminOfNewActivity();
-        if (res.ok) {
-          showToast("✅ Payment proof sent live to Admin! Unlocking shortly.", "🎉");
-        } else {
-          showToast("Saved locally! Please also tap WhatsApp Alert if needed.", "💬");
-        }
+        document.getElementById("pay-form-body").classList.add("hidden");
+        document.getElementById("pay-success-box").classList.remove("hidden");
+        showToast(res.ok ? "✅ Proof sent live to Admin Cloud!" : "✅ Proof saved! Tap WhatsApp Confirmation below.", "🎉");
       } finally {
         btn.disabled = false;
         btn.textContent = "✅ Submit Screenshot for Instant Unlock";
@@ -2381,8 +2614,8 @@
 
     function sendPaymentWhatsAppAlert() {
       if (!pendingPaymentPlan || !currentUser) return;
-      const utr = document.getElementById("pay-utr-input").value.trim() || "Attached";
-      const msg = `Hello Rakesh Sir (RKS study), I paid ₹${pendingPaymentPlan.amount} for ${pendingPaymentPlan.title}.\nName: ${currentUser.name}\nEmail: ${currentUser.email}\nUTR: ${utr}\nPlease approve my account!`;
+      const utr = document.getElementById("pay-utr-input").value.trim() || "Screenshot Uploaded";
+      const msg = `Hello Rakesh Sir (RKS study), I paid ₹${pendingPaymentPlan.amount} via UPI (${HOSTING_CONFIG.upiId}) for ${pendingPaymentPlan.title}.\nName: ${currentUser.name}\nEmail: ${currentUser.email}\nUTR: ${utr}\nPlease approve my account!`;
       window.open(`https://wa.me/${HOSTING_CONFIG.whatsappNumber}?text=${encodeURIComponent(msg)}`, "_blank");
     }
 
@@ -2397,6 +2630,15 @@
       hideAllViews();
       document.getElementById("view-admin").classList.remove("hidden");
       document.getElementById("nav-back-btn").classList.remove("hidden");
+
+      // Sync Admin Tab 3 input fields with current config
+      document.getElementById("admin-upi-input").value = HOSTING_CONFIG.upiId;
+      document.getElementById("admin-wa-input").value = HOSTING_CONFIG.whatsappNumber;
+      document.getElementById("admin-gemini-key").value = HOSTING_CONFIG.geminiApiKey || "";
+      if (HOSTING_CONFIG.firebaseConfig) {
+        document.getElementById("admin-fb-config").value = JSON.stringify(HOSTING_CONFIG.firebaseConfig, null, 2);
+      }
+
       switchAdminTab(tab);
       renderAdminPanel();
       refreshPaymentsFromCloud(false);
@@ -2415,7 +2657,6 @@
     }
 
     function renderAdminPanel() {
-      // 1. Live Notifications
       const notifs = Object.values(notificationsDB).sort((a, b) => (b.ts || 0) - (a.ts || 0));
       document.getElementById("admin-notifs-list").innerHTML = notifs.length === 0
         ? `<div class="text-xs text-slate-500">No student login or payment alerts yet.</div>`
@@ -2426,7 +2667,6 @@
           </div>
         `).join("");
 
-      // 2. Payment Proofs
       const pays = Object.values(paymentsDB).sort((a, b) => (b.ts || 0) - (a.ts || 0));
       const pendingCount = pays.filter((p) => p.status === "pending").length;
       document.getElementById("admin-pay-count").textContent = `${pendingCount} Pending`;
@@ -2453,7 +2693,6 @@
           </div>
         `).join("");
 
-      // 3. Users List
       const users = Object.values(usersDB).filter((u) => u.role !== "admin");
       document.getElementById("admin-users-list").innerHTML = users.length === 0
         ? `<div class="glass-water rounded-2xl p-5 text-center text-xs text-slate-500">No students registered yet.</div>`
@@ -2495,7 +2734,6 @@
       await savePaymentToCloud(pay);
 
       const email = pay.userEmail.toLowerCase();
-      // ALWAYS fetch fresh cloud record first so existing subscriptions & history are NEVER lost across updates
       let u = await fetchUserFromCloud(email);
       u = mergeUserRecords(usersDB[email], u);
       if (!u) {
@@ -2547,7 +2785,7 @@
 
       let subObj;
       if (plan === "plus2_yearly") {
-        subObj = { id: "man_" + Date.now(), planType: "plus2_yearly", paperKey: "plus2_arts", label: "🎓 CHSE +2 Arts 1-Year (80% OFF • 365 Days)", expiresAt: new Date(Date.now() + 365 * 86400000).toISOString() };
+        subObj = { id: "man_" + Date.now(), planType: "plus2_yearly", paperKey: "plus2_arts", label: "🎓 CHSE +2 Arts 1st+2nd Yr (1 Yr • 80% OFF)", expiresAt: new Date(Date.now() + 365 * 86400000).toISOString() };
       } else if (plan === "pro_yearly_combo") {
         subObj = { id: "man_" + Date.now(), planType: "pro_yearly_combo", paper2Key: "paper2_odia", label: "⭐ Pro 1-Year Combo (P1 + Odia • 365 Days)", expiresAt: new Date(Date.now() + 365 * 86400000).toISOString() };
       } else if (plan === "lifetime_combo") {
@@ -2584,13 +2822,17 @@
           const parsed = JSON.parse(fbStr);
           HOSTING_CONFIG.firebaseConfig = parsed;
           await initCloudDatabase(parsed);
-          showToast("Firebase & Settings Connected!", "🟢");
         } catch (e) {
           showToast("Invalid Firebase JSON format!", "⚠️");
+          return;
         }
-      } else {
-        showToast("Settings updated for this session!", "✅");
       }
+      await saveCloudSettings({
+        upiId: HOSTING_CONFIG.upiId,
+        whatsappNumber: HOSTING_CONFIG.whatsappNumber,
+        geminiApiKey: HOSTING_CONFIG.geminiApiKey
+      });
+      showToast("Cloud, UPI, WhatsApp & AI Settings Saved!", "🟢");
     }
 
     function downloadFullCloudBackup() {
@@ -2688,7 +2930,6 @@
           fullText += "\n" + tc.items.map((it) => it.str).join(" ");
         }
 
-        // Fast regex parser for numbered MCQs with (A)/(B)/(C)/(D) and Answer: (X)
         const extracted = [];
         const blocks = fullText.split(/(?=\b\d{1,4}\.\s)/g);
         const letterMap = { A: 0, B: 1, C: 2, D: 3 };
@@ -2839,7 +3080,6 @@
         systemInstruction: { parts: [{ text: systemPrompt }] }
       };
 
-      // Use empty string first (Canvas runtime auto-injects key); fallback to HOSTING_CONFIG key for GitHub Pages
       const keysToTry = ["", HOSTING_CONFIG.geminiApiKey].filter((k, idx, arr) => idx === 0 || (k && k !== arr[0]));
 
       for (const key of keysToTry) {
@@ -2867,7 +3107,7 @@
                 return { text, sources };
               }
             }
-            if (resp.status === 400 || resp.status === 403) break; // try next key
+            if (resp.status === 400 || resp.status === 403) break;
           } catch (_) {}
           await new Promise((r) => setTimeout(r, delay));
           delay *= 2;
