@@ -155,6 +155,7 @@
   <div id="admin-payment-alert-bar" class="hidden relative z-40 bg-gradient-to-r from-rose-600 via-red-600 to-rose-700 text-white text-xs sm:text-sm py-2.5 px-4 font-bold flex flex-wrap items-center justify-center gap-3 shadow-lg">
     <span class="animate-pulse">🚨 <span id="admin-alert-text">New student payment proof received!</span></span>
     <button onclick="openAdminDashboard('payments')" class="bg-white text-rose-700 font-black px-3.5 py-1 rounded-lg text-xs hover:bg-rose-50 transition shadow">Verify &amp; Approve Now &rarr;</button>
+    <button onclick="playPaymentAlertSound(true)" class="bg-amber-400 hover:bg-amber-300 text-slate-950 font-black px-3 py-1 rounded-lg text-xs shadow transition">🔔 Test Sound</button>
     <button onclick="refreshPaymentsFromCloud(true)" class="bg-rose-900/60 hover:bg-rose-900 text-white font-bold px-3 py-1 rounded-lg text-xs border border-white/30 transition">🔄 Sync Now</button>
   </div>
 
@@ -609,6 +610,7 @@
           <p class="text-xs text-slate-300 mt-0.5">UPI: <strong>8456072626-6@ibl</strong> &bull; WhatsApp: <strong>+91-8456072626</strong> &bull; Permanent Cloud Unlocks &amp; Alerts.</p>
         </div>
         <div class="flex flex-wrap gap-2">
+          <button onclick="playPaymentAlertSound(true)" class="btn-3d bg-amber-400 hover:bg-amber-300 text-slate-950 font-black text-xs px-4 py-2.5 rounded-xl">🔔 Test Alert Sound</button>
           <button onclick="refreshPaymentsFromCloud(true)" class="btn-3d bg-sky-500 hover:bg-sky-400 text-slate-950 font-black text-xs px-4 py-2.5 rounded-xl">🔄 Sync Cloud Now</button>
           <button onclick="downloadFullCloudBackup()" class="btn-3d bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-black text-xs px-4 py-2.5 rounded-xl">⬇️ Backup JSON</button>
         </div>
@@ -826,17 +828,18 @@
 
         <div class="grid md:grid-cols-2 gap-4">
           <div class="bg-indigo-50/70 border border-indigo-200 rounded-2xl p-4 space-y-2.5">
-            <div class="text-xs font-black text-indigo-900 uppercase">📝 Add Important Exam Q&amp;A</div>
-            <input id="admin-p2-q" type="text" placeholder="Enter Exam Question..." class="w-full px-3 py-2 rounded-xl border border-indigo-200 bg-white text-xs" />
-            <textarea id="admin-p2-a" rows="3" placeholder="Enter Detailed Answer..." class="w-full px-3 py-2 rounded-xl border border-indigo-200 bg-white text-xs"></textarea>
-            <button type="button" onclick="adminAddPlus2QA()" class="btn-3d w-full bg-indigo-600 hover:bg-indigo-700 text-white font-black text-xs py-2.5 rounded-xl">➕ Save Q&amp;A to Cloud</button>
+            <div class="text-xs font-black text-indigo-900 uppercase">📝 Add Important Exam Q&amp;A / Long Notes (Unlimited Text)</div>
+            <input id="admin-p2-q" type="text" placeholder="Enter Question / Chapter Heading..." class="w-full px-3 py-2 rounded-xl border border-indigo-200 bg-white text-xs" />
+            <textarea id="admin-p2-a" rows="5" placeholder="Paste full detailed answer or long study notes (stays permanently saved in Cloud)..." class="w-full px-3 py-2 rounded-xl border border-indigo-200 bg-white text-xs"></textarea>
+            <button type="button" onclick="adminAddPlus2QA()" class="btn-3d w-full bg-indigo-600 hover:bg-indigo-700 text-white font-black text-xs py-2.5 rounded-xl">➕ Save Q&amp;A / Notes Permanently to Cloud</button>
           </div>
           <div class="bg-emerald-50/70 border border-emerald-200 rounded-2xl p-4 space-y-2.5">
-            <div class="text-xs font-black text-emerald-900 uppercase">📄 Add Study Material PDF</div>
-            <input id="admin-p2-pdf-title" type="text" placeholder="PDF Title (e.g. Unit 1 Notes)" class="w-full px-3 py-2 rounded-xl border border-emerald-200 bg-white text-xs" />
-            <input id="admin-p2-pdf-url" type="url" placeholder="Paste Google Drive / PDF Link (Recommended)" class="w-full px-3 py-2 rounded-xl border border-emerald-200 bg-white text-xs" />
-            <input id="admin-p2-pdf-file" type="file" accept=".pdf" class="w-full text-xs bg-white px-2.5 py-1.5 rounded-xl border border-emerald-200" />
-            <button type="button" onclick="adminAddPlus2PDF()" class="btn-3d w-full bg-emerald-600 hover:bg-emerald-700 text-white font-black text-xs py-2.5 rounded-xl">➕ Upload PDF to Cloud</button>
+            <div class="text-xs font-black text-emerald-900 uppercase">📄 Add Study Material PDF (Permanent Cloud)</div>
+            <input id="admin-p2-pdf-title" type="text" placeholder="PDF Title (e.g. Unit 1 Complete Notes)" class="w-full px-3 py-2 rounded-xl border border-emerald-200 bg-white text-xs" />
+            <input id="admin-p2-pdf-url" type="url" placeholder="Paste Google Drive / PDF Link (for large PDFs)" class="w-full px-3 py-2 rounded-xl border border-emerald-200 bg-white text-xs" />
+            <div class="text-[10px] font-bold text-emerald-800">OR Upload PDF file directly (saved permanently in its own Cloud doc, up to 700 KB):</div>
+            <input id="admin-p2-pdf-file" type="file" accept=".pdf,application/pdf" class="w-full text-xs bg-white px-2.5 py-1.5 rounded-xl border border-emerald-200" />
+            <button id="admin-p2-pdf-btn" type="button" onclick="adminAddPlus2PDF()" class="btn-3d w-full bg-emerald-600 hover:bg-emerald-700 text-white font-black text-xs py-2.5 rounded-xl">➕ Upload PDF Permanently to Cloud</button>
           </div>
         </div>
       </div>
@@ -923,37 +926,51 @@
       </div>
 
       <div class="bg-gradient-to-r from-sky-50 to-indigo-50 border border-sky-200 rounded-2xl p-4 space-y-3">
-        <div class="flex flex-wrap items-center justify-between gap-2 pb-2.5 border-b border-sky-200/70">
+        <!-- Price Summary Strip -->
+        <div class="flex flex-wrap items-center justify-between gap-2 bg-white/90 border border-sky-200 rounded-2xl px-4 py-2.5">
           <div>
-            <div class="text-[11px] font-bold text-slate-500 uppercase">Payable Offer Amount</div>
+            <div class="text-[10px] font-black text-slate-500 uppercase">Payable Offer Amount</div>
             <div class="flex items-baseline gap-2">
-              <span id="pay-amount-offer" class="text-3xl font-black text-indigo-700">₹15</span>
-              <del id="pay-amount-orig" class="text-sm font-bold text-slate-400">₹50</del>
+              <span id="pay-amount-offer" class="text-2xl font-black text-emerald-700">₹15</span>
+              <del id="pay-amount-orig" class="text-xs font-bold text-slate-400">₹50</del>
             </div>
           </div>
-          <a id="pay-upi-deeplink" href="#" class="btn-3d bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-black px-4 py-2.5 rounded-xl shadow-sm">
-            📱 Pay Direct via PhonePe / UPI App
+          <a id="pay-upi-deeplink" href="#" class="btn-3d bg-gradient-to-r from-indigo-600 to-sky-600 text-white font-black text-xs px-4 py-2.5 rounded-xl">
+            ⚡ Pay via Any UPI App
           </a>
         </div>
 
-        <!-- 3 Dedicated Extra Boxes: PhonePe Number + UPI ID + Compact QR Code -->
-        <div class="grid sm:grid-cols-12 gap-3 items-stretch">
-          <!-- Extra Box 1: PhonePe Number -->
-          <div class="sm:col-span-4 bg-white border-2 border-emerald-200 rounded-2xl p-3 flex flex-col justify-between gap-2 shadow-xs">
-            <div class="text-[10px] font-black text-emerald-700 uppercase tracking-wider">📞 PhonePe / WhatsApp Number</div>
-            <div id="pay-phone-display" class="font-mono font-black text-sm text-slate-900 bg-emerald-50 px-2.5 py-1.5 rounded-xl border border-emerald-100 text-center">+91-8456072626</div>
-            <button type="button" onclick="copyPhoneNumber()" class="btn-3d w-full bg-emerald-600 hover:bg-emerald-700 text-white font-black text-[11px] py-1.5 rounded-xl">📋 Copy Number</button>
+        <!-- 4 Dedicated Boxes: PhonePe Direct Number + UPI ID + Contact/WhatsApp + Compact QR Code -->
+        <div class="grid sm:grid-cols-2 gap-3 items-stretch">
+          <!-- Box 1: PhonePe Direct Number -->
+          <div class="bg-white border-2 border-purple-200 rounded-2xl p-3 flex flex-col justify-between gap-2 shadow-xs">
+            <div class="text-[10px] font-black text-purple-800 uppercase tracking-wider">📱 PhonePe Direct Number</div>
+            <div id="pay-phonepe-display" class="font-mono font-black text-sm text-slate-900 bg-purple-50 px-2.5 py-1.5 rounded-xl border border-purple-100 text-center">+91-8456072626</div>
+            <div class="grid grid-cols-2 gap-1.5">
+              <button type="button" onclick="copyPhonePeDirectNumber()" class="btn-3d bg-purple-600 hover:bg-purple-700 text-white font-black text-[11px] py-1.5 rounded-xl">📋 Copy No.</button>
+              <a id="pay-phonepe-direct-btn" href="#" class="btn-3d bg-indigo-600 hover:bg-indigo-700 text-white font-black text-[11px] py-1.5 rounded-xl text-center">⚡ PhonePe</a>
+            </div>
           </div>
 
-          <!-- Extra Box 2: UPI ID -->
-          <div class="sm:col-span-4 bg-white border-2 border-sky-200 rounded-2xl p-3 flex flex-col justify-between gap-2 shadow-xs">
-            <div class="text-[10px] font-black text-sky-700 uppercase tracking-wider">💳 PhonePe / UPI ID</div>
+          <!-- Box 2: UPI ID -->
+          <div class="bg-white border-2 border-sky-200 rounded-2xl p-3 flex flex-col justify-between gap-2 shadow-xs">
+            <div class="text-[10px] font-black text-sky-700 uppercase tracking-wider">💳 UPI ID (All UPI Apps)</div>
             <div id="pay-upi-display" class="font-mono font-black text-xs sm:text-sm text-slate-900 bg-sky-50 px-2 py-1.5 rounded-xl border border-sky-100 text-center break-all">8456072626-6@ibl</div>
             <button type="button" onclick="copyUPIId()" class="btn-3d w-full bg-sky-600 hover:bg-sky-700 text-white font-black text-[11px] py-1.5 rounded-xl">📋 Copy UPI ID</button>
           </div>
 
-          <!-- Extra Box 3: Compact Scannable QR Code -->
-          <div class="sm:col-span-4 bg-white border-2 border-indigo-200 rounded-2xl p-2.5 flex flex-col items-center justify-center gap-1.5 shadow-xs">
+          <!-- Box 3: Contact / WhatsApp Support Number -->
+          <div class="bg-white border-2 border-emerald-200 rounded-2xl p-3 flex flex-col justify-between gap-2 shadow-xs">
+            <div class="text-[10px] font-black text-emerald-700 uppercase tracking-wider">📞 Contact / WhatsApp Help</div>
+            <div id="pay-phone-display" class="font-mono font-black text-sm text-slate-900 bg-emerald-50 px-2.5 py-1.5 rounded-xl border border-emerald-100 text-center">+91-8456072626</div>
+            <div class="grid grid-cols-2 gap-1.5">
+              <a id="pay-call-link" href="tel:+918456072626" class="btn-3d bg-slate-800 hover:bg-slate-900 text-white font-black text-[11px] py-1.5 rounded-xl text-center">📞 Call</a>
+              <button type="button" onclick="copyPhoneNumber()" class="btn-3d bg-emerald-600 hover:bg-emerald-700 text-white font-black text-[11px] py-1.5 rounded-xl">📋 Copy</button>
+            </div>
+          </div>
+
+          <!-- Box 4: Compact Scannable QR Code -->
+          <div class="bg-white border-2 border-indigo-200 rounded-2xl p-2.5 flex flex-col items-center justify-center gap-1.5 shadow-xs">
             <div class="text-[10px] font-black text-indigo-800 uppercase tracking-wider">📷 Scan &amp; Pay QR</div>
             <div class="w-24 h-24 rounded-xl border border-slate-200 bg-white p-1 flex items-center justify-center overflow-hidden">
               <img id="pay-qr-img" src="" alt="PhonePe UPI QR Code" class="w-full h-full object-contain" onerror="this.style.display='none'; document.getElementById('pay-qr-fallback').style.display='flex';" />
@@ -2246,6 +2263,22 @@
     // =========================================================================
     // 6. GLOBAL APP STATE & LOCAL STORAGE
     // =========================================================================
+    const LS_KEYS = {
+      CONFIG: APP_ID + "_config_v2",
+      USER: APP_ID + "_current_user_v2",
+      USERS: APP_ID + "_all_users_v2",
+      PAYMENTS: APP_ID + "_all_payments_v2",
+      NOTIFS: APP_ID + "_all_notifs_v2",
+      CUSTOM_Q: APP_ID + "_custom_qbank_v2",
+      PLUS2: APP_ID + "_plus2_content_v2",
+      HISTORY: APP_ID + "_set_history_v2"
+    };
+
+    function safeJsonParse(raw, fallback) {
+      if (!raw) return fallback;
+      try { return JSON.parse(raw); } catch { return fallback; }
+    }
+
     let fbApp = null, fbAuth = null, fbDb = null, isCloudReady = false;
     let currentUser = null; // { email, name, isAdmin, passHash }
     let allUsersMap = {}; // email -> { name, email, passHash, unlocks: { key: { expiresAt, label } }, createdAt }
@@ -2270,20 +2303,93 @@
     let livePopupPaymentId = null;
     let shownPopupIds = new Set();
     let aiChatHistory = [];
+    let activeViewId = "view-dashboard";
+    let lastBackWarnTime = 0;
+    let sharedAudioCtx = null;
 
-    const LS_KEYS = {
-      USER: "rks_current_user_v2",
-      USERS: "rks_users_map_v2",
-      PAYMENTS: "rks_payments_list_v2",
-      NOTIFS: "rks_notifs_list_v2",
-      CUSTOM_Q: "rks_custom_qbank_v2",
-      PLUS2: "rks_plus2_content_v2",
-      HISTORY: "rks_set_history_v2",
-      CONFIG: "rks_runtime_config_v2"
-    };
+    // Unlock Web Audio Context on first user tap so Admin Payment Alert Sound ALWAYS plays reliably
+    function ensureAudioUnlocked() {
+      try {
+        const AudioCtx = window.AudioContext || window.webkitAudioContext;
+        if (!AudioCtx) return null;
+        if (!sharedAudioCtx) sharedAudioCtx = new AudioCtx();
+        if (sharedAudioCtx.state === "suspended") sharedAudioCtx.resume();
+        return sharedAudioCtx;
+      } catch { return null; }
+    }
+    window.addEventListener("pointerdown", ensureAudioUnlocked, { passive: true });
+    window.addEventListener("keydown", ensureAudioUnlocked, { passive: true });
 
-    function safeJsonParse(str, fallback) {
-      try { return str ? JSON.parse(str) : fallback; } catch { return fallback; }
+    // Plays a clear 3-note chime (cash/alert ring) when a new student payment arrives
+    function playPaymentAlertSound(isManualTest = false) {
+      try {
+        const ctx = ensureAudioUnlocked();
+        if (!ctx) {
+          if (isManualTest) showToast("Sound not supported on this browser", "⚠️");
+          return;
+        }
+        const now = ctx.currentTime;
+        const notes = [880, 1174.66, 1567.98, 1760]; // A5 -> D6 -> G6 -> A6 crisp alert
+        notes.forEach((freq, idx) => {
+          const osc = ctx.createOscillator();
+          const gain = ctx.createGain();
+          osc.type = "triangle";
+          osc.frequency.setValueAtTime(freq, now + idx * 0.14);
+          gain.gain.setValueAtTime(0.001, now + idx * 0.14);
+          gain.gain.exponentialRampToValueAtTime(0.32, now + idx * 0.14 + 0.02);
+          gain.gain.exponentialRampToValueAtTime(0.001, now + idx * 0.14 + 0.36);
+          osc.connect(gain);
+          gain.connect(ctx.destination);
+          osc.start(now + idx * 0.14);
+          osc.stop(now + idx * 0.14 + 0.38);
+        });
+        if (isManualTest) showToast("Payment Alert Sound is Working!", "🔔");
+      } catch (e) {
+        if (isManualTest) showToast("Tap screen once to allow alert sound", "⚠️");
+      }
+    }
+
+    // Merge-safe User Record combiner — NEVER deletes any existing subscription/unlock during updates or syncs!
+    function mergeUserRecords(existing, incoming) {
+      if (!existing) return incoming;
+      if (!incoming) return existing;
+      const mergedUnlocks = { ...(existing.unlocks || {}) };
+      const incUnlocks = incoming.unlocks || {};
+      Object.keys(incUnlocks).forEach(k => {
+        const cur = mergedUnlocks[k];
+        const nxt = incUnlocks[k];
+        if (!cur) {
+          mergedUnlocks[k] = nxt;
+        } else if (!cur.expiresAt || !nxt.expiresAt) {
+          // Lifetime (null expiresAt) always wins
+          mergedUnlocks[k] = !nxt.expiresAt ? nxt : cur;
+        } else {
+          // Keep whichever expiry date is later
+          mergedUnlocks[k] = (nxt.expiresAt > cur.expiresAt) ? nxt : cur;
+        }
+      });
+      return {
+        ...existing,
+        ...incoming,
+        name: incoming.name || existing.name,
+        passHash: incoming.passHash || existing.passHash,
+        unlocks: mergedUnlocks
+      };
+    }
+
+    // Merge-safe +2 Arts Subject Content combiner — NEVER loses uploaded Q&A or PDFs!
+    function mergePlus2SubjectData(existing, incoming) {
+      const a = existing || { qa: [], pdfs: [] };
+      const b = incoming || { qa: [], pdfs: [] };
+      const qaMap = new Map();
+      [...(a.qa || []), ...(b.qa || [])].forEach(item => {
+        if (item && item.q) qaMap.set(item.id || (item.q.slice(0, 80) + "::" + (item.a || "").slice(0, 40)), item);
+      });
+      const pdfMap = new Map();
+      [...(a.pdfs || []), ...(b.pdfs || [])].forEach(item => {
+        if (item && item.title) pdfMap.set(item.id || (item.title + "::" + (item.url || "").slice(0, 60)), item);
+      });
+      return { qa: Array.from(qaMap.values()), pdfs: Array.from(pdfMap.values()) };
     }
 
     function loadLocalState() {
@@ -2355,7 +2461,12 @@
 
     function copyPhoneNumber() {
       const num = "+" + (HOSTING_CONFIG.whatsappNumber || "918456072626");
-      copyTextFallback(num, "PhonePe/WhatsApp Number copied: " + num);
+      copyTextFallback(num, "Contact / WhatsApp Number copied: " + num);
+    }
+
+    function copyPhonePeDirectNumber() {
+      const raw = (HOSTING_CONFIG.whatsappNumber || "918456072626").replace(/^91/, "");
+      copyTextFallback(raw, "PhonePe Direct Number copied: " + raw);
     }
 
     function simpleHash(str) {
@@ -2448,8 +2559,26 @@
         }
         const p2Snap = await window._FB_SDK.getDoc(cloudDocRef("settings", "plus2_content"));
         if (p2Snap.exists()) {
-          plus2CloudContent = p2Snap.data().subjects || {};
+          const legacySubjects = p2Snap.data().subjects || {};
+          Object.keys(legacySubjects).forEach(sid => {
+            plus2CloudContent[sid] = mergePlus2SubjectData(plus2CloudContent[sid], legacySubjects[sid]);
+          });
         }
+        // Load dedicated per-item +2 Arts Q&A and PDF collections (prevents 1MB limit & guarantees zero data loss)
+        const p2QaSnap = await window._FB_SDK.getDocs(cloudColRef("plus2_qa"));
+        p2QaSnap.forEach(docSnap => {
+          const d = docSnap.data();
+          if (d && d.subjId && d.q) {
+            plus2CloudContent[d.subjId] = mergePlus2SubjectData(plus2CloudContent[d.subjId], { qa: [{ id: docSnap.id, q: d.q, a: d.a, createdAt: d.createdAt || 0 }], pdfs: [] });
+          }
+        });
+        const p2PdfSnap = await window._FB_SDK.getDocs(cloudColRef("plus2_pdfs"));
+        p2PdfSnap.forEach(docSnap => {
+          const d = docSnap.data();
+          if (d && d.subjId && d.title && (d.url || d.pdfDataUrl)) {
+            plus2CloudContent[d.subjId] = mergePlus2SubjectData(plus2CloudContent[d.subjId], { qa: [], pdfs: [{ id: docSnap.id, title: d.title, url: d.url || d.pdfDataUrl, isFile: !!d.pdfDataUrl, createdAt: d.createdAt || 0 }] });
+          }
+        });
         const qSnap = await window._FB_SDK.getDocs(cloudColRef("custom_qbank"));
         qSnap.forEach(docSnap => {
           const d = docSnap.data();
@@ -2474,16 +2603,19 @@
           allPaymentsList = arr;
           saveLocalState();
           refreshAdminAlertsAndUI(true);
-        });
+        }, err => console.warn("Payments listener:", err.message));
         window._FB_SDK.onSnapshot(cloudColRef("users"), snap => {
           snap.forEach(d => {
             const u = d.data();
-            if (u && u.email) allUsersMap[normalizeEmail(u.email)] = u;
+            if (u && u.email) {
+              const em = normalizeEmail(u.email);
+              allUsersMap[em] = mergeUserRecords(allUsersMap[em], u);
+            }
           });
           saveLocalState();
           updateDashboardUnlockBadge();
           if (currentUser && currentUser.isAdmin) renderAdminUsers();
-        });
+        }, err => console.warn("Users listener:", err.message));
         window._FB_SDK.onSnapshot(cloudColRef("notifs"), snap => {
           const arr = [];
           snap.forEach(d => arr.push({ id: d.id, ...d.data() }));
@@ -2491,7 +2623,7 @@
           allNotifsList = arr;
           saveLocalState();
           if (currentUser && currentUser.isAdmin) renderAdminNotifs();
-        });
+        }, err => console.warn("Notifs listener:", err.message));
       } catch (e) {
         console.warn("Realtime listener warning:", e.message);
       }
@@ -2513,7 +2645,10 @@
         const uSnap = await window._FB_SDK.getDocs(cloudColRef("users"));
         uSnap.forEach(d => {
           const u = d.data();
-          if (u && u.email) allUsersMap[normalizeEmail(u.email)] = u;
+          if (u && u.email) {
+            const em = normalizeEmail(u.email);
+            allUsersMap[em] = mergeUserRecords(allUsersMap[em], u);
+          }
         });
 
         saveLocalState();
@@ -2527,13 +2662,19 @@
 
     async function pushUserToCloud(email) {
       const em = normalizeEmail(email);
-      const u = allUsersMap[em];
-      if (!u) return;
+      const localU = allUsersMap[em];
+      if (!localU) return;
       saveLocalState();
       if (!isCloudReady) return;
       try {
         const safeId = em.replace(/[^a-z0-9]/g, "_");
-        await window._FB_SDK.setDoc(cloudDocRef("users", safeId), u, { merge: true });
+        const ref = cloudDocRef("users", safeId);
+        // Always read existing Cloud doc first and merge unlocks so NO subscription is ever overwritten or deleted!
+        const snap = await window._FB_SDK.getDoc(ref);
+        const finalRecord = snap.exists() ? mergeUserRecords(snap.data(), localU) : localU;
+        allUsersMap[em] = finalRecord;
+        saveLocalState();
+        await window._FB_SDK.setDoc(ref, finalRecord, { merge: true });
       } catch (e) { console.warn("User cloud save error:", e.message); }
     }
 
@@ -2547,48 +2688,50 @@
     }
 
     // =========================================================================
-    // 9. UNLOCK & ACCESS VERIFICATION
+    // 9. ACCESS & SUBSCRIPTION UNLOCK CHECKERS
     // =========================================================================
+    function isUnlockActive(entry) {
+      if (!entry) return false;
+      if (!entry.expiresAt) return true; // Lifetime
+      return Number(entry.expiresAt) > Date.now();
+    }
+
     function isUnitUnlocked(paperKey, unitIdx) {
-      if (currentUser && currentUser.isAdmin) return true;
       if (!currentUser) return false;
-      const u = allUsersMap[normalizeEmail(currentUser.email)];
+      if (currentUser.isAdmin) return true;
+      const em = normalizeEmail(currentUser.email);
+      const u = allUsersMap[em];
       if (!u || !u.unlocks) return false;
-      const now = Date.now();
-      const checkKey = (k) => {
-        const rec = u.unlocks[k];
-        if (!rec) return false;
-        if (!rec.expiresAt) return true; // lifetime
-        return rec.expiresAt > now;
-      };
-      if (checkKey("lifetime_combo") || checkKey("pro_yearly_combo")) return true;
-      if (paperKey === "paper1" && checkKey("paper1_full")) return true;
-      if (paperKey === "paper2_odia" && checkKey("paper2_full")) return true;
-      if (checkKey(`unit_${paperKey}_${unitIdx}`)) return true;
+      const ul = u.unlocks;
+      if (isUnlockActive(ul.lifetime_combo) || isUnlockActive(ul.pro_yearly_combo)) return true;
+      if (paperKey === "paper1" && isUnlockActive(ul.paper1_full)) return true;
+      if (paperKey === "paper2_odia" && isUnlockActive(ul.paper2_full)) return true;
+      if (isUnlockActive(ul[`unit_${paperKey}_${unitIdx}`])) return true;
       return false;
     }
 
     function updateDashboardUnlockBadge() {
-      const el = document.getElementById("dashboard-unlocked-count");
-      if (!el) return;
-      if (currentUser && currentUser.isAdmin) {
-        el.textContent = "👑 Admin Full Access";
-        return;
-      }
+      const badge = document.getElementById("dashboard-unlocked-count");
+      if (!badge) return;
       if (!currentUser) {
-        el.textContent = "Set 1 FREE";
+        badge.textContent = "Set 1 FREE";
         return;
       }
-      let cnt = 0;
-      for (let i = 0; i < 11; i++) {
-        if (isUnitUnlocked("paper1", i)) cnt++;
-        if (isUnitUnlocked("paper2_odia", i)) cnt++;
+      if (currentUser.isAdmin) {
+        badge.textContent = "🛡️ Admin Full Access";
+        return;
       }
-      el.textContent = cnt > 0 ? `✅ ${cnt}/22 Units Unlocked` : "Set 1 FREE";
+      const em = normalizeEmail(currentUser.email);
+      const u = allUsersMap[em];
+      const ul = (u && u.unlocks) ? u.unlocks : {};
+      if (isUnlockActive(ul.lifetime_combo)) { badge.textContent = "👑 Lifetime Unlocked"; return; }
+      if (isUnlockActive(ul.pro_yearly_combo)) { badge.textContent = "⭐ Pro 1-Year Active"; return; }
+      const activeCount = Object.values(ul).filter(isUnlockActive).length;
+      badge.textContent = activeCount > 0 ? `✅ ${activeCount} Plan(s) Active` : "Set 1 FREE";
     }
 
     // =========================================================================
-    // 10. NAVIGATION & VIEW MANAGEMENT
+    // 10. NAVIGATION & SMOOTH BROWSER/MOBILE BACK-BUTTON HISTORY ENGINE
     // =========================================================================
     function hideAllViews() {
       ["view-dashboard", "view-plus2-hub", "view-paper-hub", "view-unit-sets", "view-quiz", "view-result", "view-admin"].forEach(id => {
@@ -2597,30 +2740,89 @@
       });
     }
 
-    function showView(id) {
+    function pushAppHistory(stateObj, hashTag) {
+      try {
+        window.history.pushState(stateObj, "", hashTag);
+      } catch {}
+    }
+
+    function showView(id, skipHistoryPush = false) {
       clearInterval(quizTimerHandle);
       hideAllViews();
       const el = document.getElementById(id);
       if (el) el.classList.remove("hidden");
+      activeViewId = id;
       const backBtn = document.getElementById("nav-back-btn");
       if (backBtn) backBtn.classList.toggle("hidden", id === "view-dashboard");
+      if (!skipHistoryPush && id !== "view-dashboard") {
+        pushAppHistory({ view: id, paperKey: activePaperKey, unitIndex: activeUnitIndex, plus2Year: currentPlus2Year }, "#" + id.replace("view-", ""));
+      }
       window.scrollTo({ top: 0, behavior: "smooth" });
     }
 
-    function goHome() {
-      showView("view-dashboard");
+    function goHome(skipHistoryPush = false) {
+      showView("view-dashboard", true);
+      if (!skipHistoryPush) {
+        try { window.history.replaceState({ view: "view-dashboard" }, "", "#dashboard"); } catch {}
+      }
       updateDashboardUnlockBadge();
     }
 
+    function closeAnyOpenOverlay() {
+      const overlays = [
+        { id: "live-payment-popup", fn: closeLivePaymentPopup },
+        { id: "payment-modal", fn: closePaymentModal },
+        { id: "auth-modal", fn: closeAuthModal },
+        { id: "chse-syllabus-modal", fn: closeChseSyllabusModal },
+        { id: "ai-drawer", fn: () => toggleAIDrawer(false) }
+      ];
+      for (const o of overlays) {
+        const el = document.getElementById(o.id);
+        if (el && !el.classList.contains("hidden")) {
+          o.fn();
+          return true;
+        }
+      }
+      return false;
+    }
+
     function handleSmartBack() {
-      if (!document.getElementById("view-quiz").classList.contains("hidden") || !document.getElementById("view-result").classList.contains("hidden")) {
-        openUnitSets(activePaperKey, activeUnitIndex);
-      } else if (!document.getElementById("view-unit-sets").classList.contains("hidden")) {
-        openPaperHub(activePaperKey);
-      } else {
-        goHome();
+      if (closeAnyOpenOverlay()) return;
+      if (activeViewId === "view-quiz" || activeViewId === "view-result") {
+        openUnitSets(activePaperKey, activeUnitIndex, true);
+      } else if (activeViewId === "view-unit-sets") {
+        openPaperHub(activePaperKey, true);
+      } else if (activeViewId !== "view-dashboard") {
+        goHome(true);
       }
     }
+
+    // Intercept Mobile/Browser Back Button smoothly so it NEVER kicks users out to Google!
+    window.addEventListener("popstate", (ev) => {
+      if (closeAnyOpenOverlay()) {
+        pushAppHistory({ view: activeViewId }, "#" + activeViewId.replace("view-", ""));
+        return;
+      }
+      if (activeViewId === "view-quiz" || activeViewId === "view-result") {
+        openUnitSets(activePaperKey, activeUnitIndex, true);
+        return;
+      }
+      if (activeViewId === "view-unit-sets") {
+        openPaperHub(activePaperKey, true);
+        return;
+      }
+      if (activeViewId !== "view-dashboard") {
+        goHome(true);
+        return;
+      }
+      // Already on Dashboard — protect against accidental exit to Google
+      const now = Date.now();
+      if (now - lastBackWarnTime > 2500) {
+        lastBackWarnTime = now;
+        showToast("Already on Home — press Back again to exit", "🏠");
+        pushAppHistory({ view: "view-dashboard", guard: true }, "#dashboard");
+      }
+    });
 
     function backToPaperHub() {
       openPaperHub(activePaperKey);
@@ -2879,49 +3081,72 @@
           <ul class="list-disc list-inside text-xs text-slate-700 space-y-1">${s.units.map(u => `<li>${escapeHtml(u)}</li>`).join("")}</ul>
         </div>
         <div class="bg-emerald-50/70 border border-emerald-200 rounded-2xl p-3.5 space-y-2">
-          <div class="text-xs font-black text-emerald-900 uppercase">📝 Important Exam Q&amp;A (${allQa.length})</div>
+          <div class="text-xs font-black text-emerald-900 uppercase">📝 Important Exam Q&amp;A &amp; Study Notes (${allQa.length})</div>
           ${allQa.map((item, i) => `
-            <div class="bg-white rounded-xl p-3 border border-emerald-100 text-xs space-y-1">
+            <div class="bg-white rounded-xl p-3 border border-emerald-100 text-xs space-y-1.5">
               <div class="font-black text-slate-900">Q${i + 1}. ${escapeHtml(item.q)}</div>
-              <div class="text-slate-700 leading-relaxed"><strong>Ans:</strong> ${escapeHtml(item.a)}</div>
+              <div class="text-slate-700 leading-relaxed whitespace-pre-wrap break-words"><strong>Ans:</strong> ${escapeHtml(item.a)}</div>
             </div>
           `).join("")}
         </div>
         <div class="bg-amber-50/80 border border-amber-200 rounded-2xl p-3.5 space-y-2">
           <div class="text-xs font-black text-amber-900 uppercase">📄 Study Material PDFs (${allPdfs.length})</div>
-          ${allPdfs.length ? allPdfs.map(p => `
-            <a href="${escapeHtml(p.url)}" target="_blank" class="flex items-center justify-between bg-white hover:bg-amber-100/50 border border-amber-200 rounded-xl px-3 py-2 text-xs font-bold text-amber-950 transition">
-              <span>📄 ${escapeHtml(p.title)}</span>
-              <span class="text-sky-700 font-black">Open / Download ↗</span>
-            </a>
+          ${allPdfs.length ? allPdfs.map((p, pIdx) => `
+            <div class="flex items-center justify-between gap-2 bg-white hover:bg-amber-100/50 border border-amber-200 rounded-xl px-3 py-2 text-xs font-bold text-amber-950 transition">
+              <span class="truncate">📄 ${escapeHtml(p.title)}</span>
+              <button type="button" onclick="openPlus2PdfItem('${s.id}', ${pIdx})" class="text-sky-700 hover:underline font-black shrink-0">Open / Download ↗</button>
+            </div>
           `).join("") : `<div class="text-xs text-slate-500">More PDFs will be uploaded by Rakesh Sir soon!</div>`}
         </div>
       `;
       const m = document.getElementById("chse-syllabus-modal");
       m.classList.remove("hidden");
       m.classList.add("flex");
+      pushAppHistory({ view: activeViewId, modal: "chse" }, "#chse-notes");
+    }
+
+    function openPlus2PdfItem(subjId, idx) {
+      const yr = currentModalPlus2Subj ? currentModalPlus2Subj.yearKey : currentPlus2Year;
+      const baseSubj = (CHSE_ARTS_SYLLABUS[yr] || []).find(x => x.id === subjId);
+      const extra = plus2CloudContent[subjId] || { pdfs: [] };
+      const allPdfs = [...((baseSubj && baseSubj.pdfs) || []), ...(extra.pdfs || [])];
+      const item = allPdfs[idx];
+      if (!item || !item.url) return;
+      if (item.url.startsWith("data:application/pdf")) {
+        const a = document.createElement("a");
+        a.href = item.url;
+        a.download = (item.title || "RKS_Study_Notes").replace(/[^a-zA-Z0-9_\u0B00-\u0B7F]/g, "_") + ".pdf";
+        a.click();
+        showToast("Downloading PDF: " + item.title, "📄");
+      } else {
+        window.open(item.url, "_blank");
+      }
     }
 
     function closeChseSyllabusModal() {
       const m = document.getElementById("chse-syllabus-modal");
-      m.classList.add("hidden");
-      m.classList.remove("flex");
-    }
-
-    function openAdminForCurrentPlus2Subject() {
-      closeChseSyllabusModal();
-      openAdminDashboard("extractor");
-      if (currentModalPlus2Subj) {
-        document.getElementById("admin-p2-year").value = currentModalPlus2Subj.yearKey;
-        populateAdminPlus2Subjects();
-        document.getElementById("admin-p2-subject").value = currentModalPlus2Subj.id;
+      if (m) {
+        m.classList.add("hidden");
+        m.classList.remove("flex");
       }
     }
 
-    // =========================================================================
-    // 13. PAPER HUB & 30-SET UNIT GRID
-    // =========================================================================
-    function openPaperHub(paperKey) {
+    function openAdminForCurrentPlus2Subject() {
+      const target = currentModalPlus2Subj;
+      closeChseSyllabusModal();
+      openAdminDashboard("extractor");
+      if (target) {
+        const yrSel = document.getElementById("admin-p2-year");
+        if (yrSel) {
+          yrSel.value = target.yearKey;
+          populateAdminPlus2Subjects();
+          const subjSel = document.getElementById("admin-p2-subject");
+          if (subjSel) subjSel.value = target.id;
+        }
+      }
+    }
+
+    function openPaperHub(paperKey, skipHistoryPush = false) {
       activePaperKey = paperKey;
       const isP1 = paperKey === "paper1";
       document.getElementById("hub-paper-badge").textContent = isP1 ? "UGC NET PAPER 1" : "UGC NET PAPER 2 • ଓଡ଼ିଆ (CODE 23)";
@@ -2955,10 +3180,10 @@
         `;
       }).join("");
 
-      showView("view-paper-hub");
+      showView("view-paper-hub", skipHistoryPush);
     }
 
-    function openUnitSets(paperKey, unitIdx) {
+    function openUnitSets(paperKey, unitIdx, skipHistoryPush = false) {
       activePaperKey = paperKey;
       activeUnitIndex = unitIdx;
       const u = PAPER_UNITS[paperKey][unitIdx];
@@ -3000,7 +3225,7 @@
         `;
       }
       document.getElementById("sets-grid").innerHTML = html;
-      showView("view-unit-sets");
+      showView("view-unit-sets", skipHistoryPush);
     }
 
     // =========================================================================
@@ -3219,53 +3444,80 @@
 
       document.getElementById("pay-plan-title").textContent = title;
       document.getElementById("pay-plan-validity").textContent = p.label;
-      document.getElementById("pay-amount-offer").textContent = `₹${p.offer}`;
-      document.getElementById("pay-amount-orig").textContent = `₹${p.original}`;
+      const offerEl = document.getElementById("pay-amount-offer");
+      if (offerEl) offerEl.textContent = `₹${p.offer}`;
+      const origEl = document.getElementById("pay-amount-orig");
+      if (origEl) origEl.textContent = `₹${p.original}`;
       document.getElementById("pay-upi-display").textContent = upi;
       document.getElementById("pay-phone-display").textContent = "+" + wa;
+      const ppDisplay = document.getElementById("pay-phonepe-display");
+      if (ppDisplay) ppDisplay.textContent = "+" + wa;
+      const callLink = document.getElementById("pay-call-link");
+      if (callLink) callLink.href = "tel:+" + wa;
 
       const deepLink = `upi://pay?pa=${encodeURIComponent(upi)}&pn=${encodeURIComponent("Rakesh Kumar Sahu RKS Study")}&am=${p.offer}&cu=INR&tn=${encodeURIComponent("RKS Study " + planKey)}`;
-      document.getElementById("pay-upi-deeplink").href = deepLink;
+      const upiDeepEl = document.getElementById("pay-upi-deeplink");
+      if (upiDeepEl) upiDeepEl.href = deepLink;
+      const ppDirectBtn = document.getElementById("pay-phonepe-direct-btn");
+      if (ppDirectBtn) ppDirectBtn.href = `phonepe://pay?pa=${encodeURIComponent(upi)}&pn=${encodeURIComponent("Rakesh Kumar Sahu")}&am=${p.offer}&cu=INR&tn=${encodeURIComponent("RKS Study " + planKey)}`;
 
       const qrImg = document.getElementById("pay-qr-img");
       const qrFb = document.getElementById("pay-qr-fallback");
-      if (HOSTING_CONFIG.paymentQrDataUrl) {
-        qrImg.src = HOSTING_CONFIG.paymentQrDataUrl;
-        qrImg.style.display = "block";
-        qrFb.style.display = "none";
-      } else {
-        qrImg.src = `https://api.qrserver.com/v1/create-qr-code/?size=180x180&data=${encodeURIComponent(deepLink)}`;
-        qrImg.style.display = "block";
-        qrFb.style.display = "none";
+      if (qrImg && qrFb) {
+        if (HOSTING_CONFIG.paymentQrDataUrl) {
+          qrImg.src = HOSTING_CONFIG.paymentQrDataUrl;
+          qrImg.style.display = "block";
+          qrFb.style.display = "none";
+        } else {
+          qrImg.src = `https://api.qrserver.com/v1/create-qr-code/?size=180x180&data=${encodeURIComponent(deepLink)}`;
+          qrImg.style.display = "block";
+          qrFb.style.display = "none";
+        }
       }
 
-      const planOrder = [
-        { k: "unit", short: "1 Unit", price: "₹15", sub: "1 Month" },
-        { k: "paper1_full", short: "Paper 1", price: "₹130", sub: "6 Months" },
-        { k: "paper2_full", short: "Odia P2", price: "₹140", sub: "6 Months" },
-        { k: "pro_yearly_combo", short: "⭐ Pro 1Yr", price: "₹220", sub: "P1+Odia" },
-        { k: "lifetime_combo", short: "👑 Lifetime", price: "₹500", sub: "No Expiry" }
-      ];
-      document.getElementById("pay-plan-selector").innerHTML = planOrder.map(item => `
-        <button type="button" onclick="currentPayContext.planKey='${item.k}'; renderPaymentModalState();"
-          class="p-2 rounded-xl border-2 text-center transition ${planKey === item.k ? "bg-indigo-600 text-white border-indigo-700 shadow" : "bg-slate-50 hover:bg-sky-50 text-slate-800 border-slate-200"}">
-          <div class="text-[10px] font-black">${item.short}</div>
-          <div class="text-sm font-black">${item.price}</div>
-          <div class="text-[9px] font-bold opacity-85">${item.sub}</div>
-        </button>
-      `).join("");
+      // Render side-by-side plan selector pills
+      const selector = document.getElementById("pay-plan-selector");
+      if (selector) {
+        const planMeta = [
+          { key: "unit", short: "1 Unit", sub: "1M • ₹15" },
+          { key: "paper1_full", short: "Paper 1", sub: "6M • ₹130" },
+          { key: "paper2_full", short: "Odia P2", sub: "6M • ₹140" },
+          { key: "pro_yearly_combo", short: "⭐ 1-Yr", sub: "365D • ₹220" },
+          { key: "lifetime_combo", short: "👑 Life", sub: "Perm • ₹500" }
+        ];
+        selector.innerHTML = planMeta.map(pm => {
+          const active = pm.key === planKey;
+          return `
+            <button type="button" onclick="switchPayPlan('${pm.key}')"
+              class="rounded-xl px-2 py-2 text-center border-2 transition ${active ? "bg-indigo-600 text-white border-indigo-700 shadow" : "bg-slate-50 hover:bg-sky-50 text-slate-800 border-slate-200"}">
+              <div class="text-[11px] font-black leading-tight">${pm.short}</div>
+              <div class="text-[10px] font-bold ${active ? "text-amber-300" : "text-emerald-700"}">${pm.sub}</div>
+            </button>
+          `;
+        }).join("");
+      }
 
-      const benefits = {
-        unit: "✅ All 30 Practice Sets (300 MCQs) in this unit unlocked for 30 days.",
-        paper1_full: "✅ All 10 Paper 1 Units (3,000 MCQs) + 10 NTA Grand Mocks unlocked for 6 months.",
-        paper2_full: "✅ All 10 Odia Paper 2 Units (3,000 MCQs) + 10 Odia Grand Mocks unlocked for 6 months.",
-        pro_yearly_combo: "⭐ BEST VALUE: Full Paper 1 (3,000 MCQs) + Full Paper 2 Odia (3,000 MCQs) + All Grand Mocks for 1 Full Year!",
-        lifetime_combo: "👑 PERMANENT LIFETIME ACCESS: All 6,000+ MCQs (Paper 1 + Odia) + future updates forever!"
-      };
-      document.getElementById("pay-benefits-box").innerHTML = `<strong>Plan Benefits:</strong> ${benefits[planKey] || ""}`;
+      // Render selected plan benefits
+      const benBox = document.getElementById("pay-benefits-box");
+      if (benBox) {
+        const benefitsMap = {
+          unit: ["✅ All 30 Practice Sets (300 MCQs) in this unit", "✅ Instant score & answer review for 1 Month"],
+          paper1_full: ["✅ All 10 Paper 1 Units (3,000 MCQs) + 10 Grand Mocks", "✅ Valid for 6 Months across all devices"],
+          paper2_full: ["✅ All 10 Odia Paper 2 Units (3,000 MCQs) + 10 Grand Mocks", "✅ Valid for 6 Months across all devices"],
+          pro_yearly_combo: ["✅ Paper 1 + Paper 2 Odia Full Access (6,000 MCQs + Grand Mocks)", "✅ Full 1-Year (365 Days) Priority Support"],
+          lifetime_combo: ["✅ Permanent Lifetime Access to Paper 1 + Paper 2 Odia (No Expiry)", "✅ All future question updates included free"]
+        };
+        const items = benefitsMap[planKey] || benefitsMap.unit;
+        benBox.innerHTML = items.map(t => `<div class="font-bold">${t}</div>`).join("");
+      }
     }
 
-    function compressImageFile(file, maxW = 640, quality = 0.72) {
+    function switchPayPlan(planKey) {
+      currentPayContext.planKey = planKey;
+      renderPaymentModalState();
+    }
+
+    function compressImageFile(file, maxW = 720, quality = 0.78) {
       return new Promise((resolve, reject) => {
         const reader = new FileReader();
         reader.onload = ev => {
@@ -3288,36 +3540,44 @@
     }
 
     async function submitPaymentProof() {
+      if (!currentUser) {
+        showToast("Please login first!", "🔐");
+        openAuthModal("login");
+        return;
+      }
       const fileInp = document.getElementById("pay-screenshot-input");
       const utr = (document.getElementById("pay-utr-input").value || "").trim();
-      const file = fileInp.files && fileInp.files[0];
-
+      const file = fileInp && fileInp.files && fileInp.files[0];
       if (!file && !utr) {
         showToast("Please upload payment screenshot or enter UTR number!", "⚠️");
         return;
       }
 
       const btn = document.getElementById("pay-submit-btn");
-      btn.disabled = true;
-      btn.textContent = "⏳ Submitting Proof...";
+      if (btn) { btn.disabled = true; btn.textContent = "⏳ Submitting Proof..."; }
 
       let screenshotDataUrl = "";
-      try {
-        if (file) screenshotDataUrl = await compressImageFile(file, 600, 0.7);
-      } catch (e) { console.warn("Image compress error:", e); }
+      if (file) {
+        try { screenshotDataUrl = await compressImageFile(file, 720, 0.75); } catch {}
+      }
 
       const { planKey, paperKey, unitIndex } = currentPayContext;
       const p = PRICES[planKey] || PRICES.unit;
+      let planTitle = p.label;
+      if (planKey === "unit" && PAPER_UNITS[paperKey] && PAPER_UNITS[paperKey][unitIndex]) {
+        planTitle = `${PAPER_UNITS[paperKey][unitIndex].title} (30 Sets)`;
+      }
+
       const rec = {
-        id: "pay_" + Date.now(),
+        id: "pay_" + Date.now() + "_" + Math.floor(Math.random() * 1000),
         email: normalizeEmail(currentUser.email),
-        name: currentUser.name,
+        name: currentUser.name || "Student",
         planKey,
-        planTitle: document.getElementById("pay-plan-title").textContent,
+        planTitle,
         paperKey,
         unitIndex,
         amount: p.offer,
-        utr: utr || "Screenshot Uploaded",
+        utr: utr || "Screenshot Attached",
         screenshotDataUrl,
         status: "pending",
         createdAt: Date.now()
@@ -3329,77 +3589,111 @@
       if (isCloudReady) {
         try {
           await window._FB_SDK.setDoc(cloudDocRef("payments", rec.id), rec);
-          await pushNotif(`💳 New ₹${rec.amount} payment proof from ${rec.name} (${rec.email})`);
-        } catch (e) { console.warn("Cloud payment save error:", e.message); }
+        } catch (e) {
+          console.warn("Cloud payment save error:", e.message);
+        }
       }
+      await pushNotif(`💳 New ₹${rec.amount} payment proof from ${rec.name} (${rec.email}) for ${planTitle}`);
 
-      btn.disabled = false;
-      btn.textContent = "✅ Submit Screenshot for Instant Unlock";
+      if (fileInp) fileInp.value = "";
+      document.getElementById("pay-utr-input").value = "";
+      if (btn) { btn.disabled = false; btn.textContent = "✅ Submit Screenshot for Instant Unlock"; }
+
       document.getElementById("pay-form-body").classList.add("hidden");
       document.getElementById("pay-success-box").classList.remove("hidden");
-      refreshAdminAlertsAndUI(false);
-      showToast("Payment proof sent to Admin Panel!", "🎉");
+      refreshAdminAlertsAndUI(true);
+      showToast("Payment proof sent to Rakesh Sir!", "🎉");
     }
 
     function sendPaymentWhatsAppAlert() {
-      const { planKey } = currentPayContext;
+      const { planKey, paperKey, unitIndex } = currentPayContext;
       const p = PRICES[planKey] || PRICES.unit;
-      const utr = (document.getElementById("pay-utr-input").value || "").trim();
       const wa = HOSTING_CONFIG.whatsappNumber || "918456072626";
-      const msg = `Hello Rakesh Sir (RKS study), I have paid ₹${p.offer} for ${document.getElementById("pay-plan-title").textContent}.%0AName: ${currentUser ? currentUser.name : ""}%0AEmail: ${currentUser ? currentUser.email : ""}%0AUTR: ${utr || "Attached screenshot"}%0APlease unlock my account!`;
-      window.open(`https://wa.me/${wa}?text=${msg}`, "_blank");
+      const utr = (document.getElementById("pay-utr-input")?.value || "").trim();
+      const name = currentUser ? currentUser.name : "Student";
+      const email = currentUser ? currentUser.email : "Not logged in";
+      const planLabel = planKey === "unit" && PAPER_UNITS[paperKey]?.[unitIndex]
+        ? PAPER_UNITS[paperKey][unitIndex].title
+        : p.label;
+
+      const msg = `Namaskar Rakesh Sir (RKS study)!\nI have paid ₹${p.offer} for: ${planLabel}\nName: ${name}\nEmail: ${email}\nUTR/Ref: ${utr || "Attaching screenshot"}\nPlease approve & unlock my account.`;
+      window.open(`https://wa.me/${wa}?text=${encodeURIComponent(msg)}`, "_blank");
     }
 
     // =========================================================================
-    // 16. ADMIN DASHBOARD (PAYMENTS, USERS, CLOUD/AI, BULK EXTRACTOR, +2 ARTS)
+    // 16. ADMIN DASHBOARD, LIVE ALERTS & SOUND NOTIFICATION ENGINE
     // =========================================================================
+    function refreshAdminAlertsAndUI(fromRealtime = false) {
+      const pending = allPaymentsList.filter(p => p.status === "pending");
+      const isAdmin = !!(currentUser && currentUser.isAdmin);
+
+      const badge = document.getElementById("nav-admin-badge");
+      if (badge) {
+        badge.textContent = String(pending.length);
+        badge.classList.toggle("hidden", !isAdmin || pending.length === 0);
+      }
+
+      const bar = document.getElementById("admin-payment-alert-bar");
+      const barText = document.getElementById("admin-alert-text");
+      if (bar) {
+        if (isAdmin && pending.length > 0) {
+          bar.classList.remove("hidden");
+          if (barText) {
+            barText.textContent = `${pending.length} Pending Payment Proof${pending.length > 1 ? "s" : ""} — Latest: ${pending[0].name} (₹${pending[0].amount})`;
+          }
+        } else {
+          bar.classList.add("hidden");
+        }
+      }
+
+      if (isAdmin && fromRealtime && pending.length > 0) {
+        const newest = pending[0];
+        if (newest && !shownPopupIds.has(newest.id)) {
+          shownPopupIds.add(newest.id);
+          playPaymentAlertSound(false);
+          openLivePaymentPopup(newest);
+        }
+      }
+
+      if (isAdmin && activeViewId === "view-admin") {
+        renderAdminPayments();
+        renderAdminNotifs();
+      }
+    }
+
     function openAdminDashboard(tab = "payments") {
       if (!currentUser || !currentUser.isAdmin) {
-        showToast("Admin access only!", "🔒");
+        showToast("Admin access only! Please login with Admin account.", "🛡️");
+        openAuthModal("login");
         return;
       }
       showView("view-admin");
       switchAdminTab(tab);
-      populateAdminCloudInputs();
-      updateExtractorPaperOptions();
-      populateAdminPlus2Subjects();
       renderAdminPayments();
       renderAdminNotifs();
       renderAdminUsers();
+      populateAdminCloudInputs();
+      updateExtractorPaperOptions();
+      populateAdminPlus2Subjects();
     }
 
     function switchAdminTab(tab) {
-      ["payments", "users", "cloud", "extractor"].forEach(t => {
-        document.getElementById(`admin-panel-${t}`).classList.toggle("hidden", t !== tab);
-        document.getElementById(`admin-tab-${t}`).className = t === tab
-          ? "btn-3d bg-indigo-600 text-white font-black text-xs sm:text-sm px-4 py-2.5 rounded-xl"
-          : "bg-white border border-sky-200 text-slate-700 font-bold text-xs sm:text-sm px-4 py-2.5 rounded-xl";
-      });
-    }
-
-    function refreshAdminAlertsAndUI(triggerPopup) {
-      const pending = allPaymentsList.filter(p => p.status === "pending");
-      const bar = document.getElementById("admin-payment-alert-bar");
-      const badge = document.getElementById("nav-admin-badge");
-      const isAdmin = !!(currentUser && currentUser.isAdmin);
-
-      if (bar) bar.classList.toggle("hidden", !(isAdmin && pending.length > 0));
-      if (isAdmin && pending.length > 0) {
-        document.getElementById("admin-alert-text").textContent = `${pending.length} pending student payment(s) awaiting approval!`;
-      }
-      if (badge) {
-        badge.textContent = pending.length;
-        badge.classList.toggle("hidden", !(isAdmin && pending.length > 0));
-      }
-      if (isAdmin) renderAdminPayments();
-
-      if (triggerPopup && isAdmin && pending.length > 0) {
-        const latest = pending[0];
-        if (!shownPopupIds.has(latest.id)) {
-          shownPopupIds.add(latest.id);
-          openLivePaymentPopup(latest);
+      const tabs = ["payments", "users", "cloud", "extractor"];
+      tabs.forEach(t => {
+        const panel = document.getElementById("admin-panel-" + t);
+        const btn = document.getElementById("admin-tab-" + t);
+        const active = t === tab;
+        if (panel) panel.classList.toggle("hidden", !active);
+        if (btn) {
+          btn.className = active
+            ? "btn-3d bg-indigo-600 text-white font-black text-xs sm:text-sm px-4 py-2.5 rounded-xl"
+            : "bg-white border border-sky-200 text-slate-700 font-bold text-xs sm:text-sm px-4 py-2.5 rounded-xl";
         }
-      }
+      });
+      if (tab === "payments") { renderAdminPayments(); renderAdminNotifs(); }
+      if (tab === "users") renderAdminUsers();
+      if (tab === "cloud") populateAdminCloudInputs();
+      if (tab === "extractor") { updateExtractorPaperOptions(); populateAdminPlus2Subjects(); }
     }
 
     function openLivePaymentPopup(pay) {
@@ -3825,31 +4119,75 @@
       const q = (document.getElementById("admin-p2-q").value || "").trim();
       const a = (document.getElementById("admin-p2-a").value || "").trim();
       if (!q || !a) { showToast("Enter both Question and Answer!", "⚠️"); return; }
-      if (!plus2CloudContent[subjId]) plus2CloudContent[subjId] = { qa: [], pdfs: [] };
-      plus2CloudContent[subjId].qa.push({ q, a });
+      const itemId = "qa_" + Date.now();
+      const rec = { id: itemId, subjId, q, a, createdAt: Date.now() };
+      plus2CloudContent[subjId] = mergePlus2SubjectData(plus2CloudContent[subjId], { qa: [rec], pdfs: [] });
       saveLocalState();
       if (isCloudReady) {
-        try { await window._FB_SDK.setDoc(cloudDocRef("settings", "plus2_content"), { subjects: plus2CloudContent }, { merge: true }); } catch {}
+        try {
+          // Save each Q&A as its own Firestore doc so even huge text notes stay permanently & never hit size limits
+          await window._FB_SDK.setDoc(cloudDocRef("plus2_qa", itemId), rec);
+        } catch (e) {
+          showToast("Saved locally (Cloud warning: " + e.message + ")", "⚠️");
+        }
       }
       document.getElementById("admin-p2-q").value = "";
       document.getElementById("admin-p2-a").value = "";
-      showToast("CHSE +2 Q&A saved to Cloud!", "✅");
+      showToast("CHSE +2 Q&A / Long Notes saved permanently!", "✅");
     }
 
     async function adminAddPlus2PDF() {
       const subjId = document.getElementById("admin-p2-subject").value;
       const title = (document.getElementById("admin-p2-pdf-title").value || "").trim();
-      let url = (document.getElementById("admin-p2-pdf-url").value || "").trim();
-      if (!title || !url) { showToast("Enter PDF Title and Google Drive / PDF URL!", "⚠️"); return; }
-      if (!plus2CloudContent[subjId]) plus2CloudContent[subjId] = { qa: [], pdfs: [] };
-      plus2CloudContent[subjId].pdfs.push({ title, url });
-      saveLocalState();
-      if (isCloudReady) {
-        try { await window._FB_SDK.setDoc(cloudDocRef("settings", "plus2_content"), { subjects: plus2CloudContent }, { merge: true }); } catch {}
+      const urlInput = (document.getElementById("admin-p2-pdf-url").value || "").trim();
+      const fileInp = document.getElementById("admin-p2-pdf-file");
+      const file = fileInp && fileInp.files && fileInp.files[0];
+
+      if (!title) { showToast("Enter a PDF Title first!", "⚠️"); return; }
+      if (!urlInput && !file) { showToast("Paste a PDF link OR select a PDF file to upload!", "⚠️"); return; }
+
+      const btn = document.getElementById("admin-p2-pdf-btn");
+      if (btn) { btn.disabled = true; btn.textContent = "⏳ Uploading PDF to Cloud..."; }
+
+      let finalUrl = urlInput;
+      let pdfDataUrl = "";
+      if (!finalUrl && file) {
+        if (file.size > 720 * 1024) {
+          if (btn) { btn.disabled = false; btn.textContent = "➕ Upload PDF Permanently to Cloud"; }
+          showToast("PDF is over 700 KB — upload it to Google Drive and paste the link above for unlimited size!", "⚠️");
+          return;
+        }
+        pdfDataUrl = await new Promise((resolve, reject) => {
+          const r = new FileReader();
+          r.onload = ev => resolve(ev.target.result);
+          r.onerror = reject;
+          r.readAsDataURL(file);
+        });
+        finalUrl = pdfDataUrl;
       }
+
+      const itemId = "pdf_" + Date.now();
+      const rec = { id: itemId, subjId, title, url: urlInput || "", pdfDataUrl, createdAt: Date.now() };
+      plus2CloudContent[subjId] = mergePlus2SubjectData(plus2CloudContent[subjId], {
+        qa: [],
+        pdfs: [{ id: itemId, title, url: finalUrl, isFile: !!pdfDataUrl, createdAt: rec.createdAt }]
+      });
+      saveLocalState();
+
+      if (isCloudReady) {
+        try {
+          // Each PDF stored in its own dedicated Cloud document so it NEVER disappears!
+          await window._FB_SDK.setDoc(cloudDocRef("plus2_pdfs", itemId), rec);
+        } catch (e) {
+          showToast("Cloud PDF warning: " + e.message, "⚠️");
+        }
+      }
+
       document.getElementById("admin-p2-pdf-title").value = "";
       document.getElementById("admin-p2-pdf-url").value = "";
-      showToast("CHSE +2 PDF added to Cloud!", "📄");
+      if (fileInp) fileInp.value = "";
+      if (btn) { btn.disabled = false; btn.textContent = "➕ Upload PDF Permanently to Cloud"; }
+      showToast("CHSE +2 PDF saved permanently in Cloud!", "📄");
     }
 
     // =========================================================================
@@ -3927,6 +4265,10 @@
       applyBrandingAssets();
       renderPgSyllabusGrid();
       updateAuthHeaderUI();
+      try {
+        window.history.replaceState({ view: "view-dashboard" }, "", "#dashboard");
+        window.history.pushState({ view: "view-dashboard", guard: true }, "", "#dashboard");
+      } catch {}
       if (window._FB_SDK) initFirebaseCloud();
     }
 
