@@ -1,0 +1,318 @@
+{
+"app": "RKS study (UGC/NET/JRF)",
+"paperKey": "paper1",
+"unitNumber": 4,
+"unitTitle": "Unit 4: Communication (Part 5: Sets 31-35 Assertion-Reason)",
+"sets": {
+"31": [
+{
+"q": "Assertion (A): Communication is complete only when the receiver decodes the message and provides feedback to the sender.\nReason (R): Without feedback, the sender cannot verify whether the intended meaning was accurately understood or distorted by noise.",
+"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"ans": 0,
+"tag": "Assertion-Reason • Communication Process"
+},
+{
+"q": "Assertion (A): Barnlund's Transactional Model views human communication as a one-way linear transmission from a passive audience to an active speaker.\nReason (R): In transactional communication, participants act simultaneously as senders and receivers continuously co-creating shared meaning.",
+"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"ans": 3,
+"tag": "Assertion-Reason • Models of Communication"
+},
+{
+"q": "Assertion (A): Effective communication between a teacher and students requires overlapping Fields of Experience (Wilbur Schramm).\nReason (R): Shared language, cultural references, and background knowledge enable learners to decode symbolic messages accurately.",
+"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"ans": 0,
+"tag": "Assertion-Reason • Schramm's Model"
+},
+{
+"q": "Assertion (A): Frank Dance's Helical Model depicts communication as moving backward to repeat exact past states.\nReason (R): The helix illustrates that communication is dynamic, continuous, irreversible, and constantly shaped by prior interactions.",
+"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"ans": 3,
+"tag": "Assertion-Reason • Helical Model"
+},
+{
+"q": "Assertion (A): Planned redundancy in a lecture helps overcome physical and semantic noise.\nReason (R): Summarizing and restating key concepts in varied words reinforces comprehension when students miss an initial explanation.",
+"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"ans": 0,
+"tag": "Assertion-Reason • Information Theory"
+},
+{
+"q": "Assertion (A): Intrapersonal communication has no impact on a person's external interpersonal interactions.\nReason (R): Internal self-talk, self-concept, and emotional regulation directly shape how confidently and empathetically an individual communicates with others.",
+"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"ans": 3,
+"tag": "Assertion-Reason • Intrapersonal Communication"
+},
+{
+"q": "Assertion (A): Face-to-face dialogue possesses higher Channel Richness than a printed notice board.\nReason (R): Face-to-face interaction simultaneously transmits verbal words, vocal tone, facial expressions, and immediate two-way feedback.",
+"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"ans": 0,
+"tag": "Assertion-Reason • Media Richness"
+},
+{
+"q": "Assertion (A): In Aristotle's rhetorical model, Ethos refers to the logical statistics used in a speech.\nReason (R): Ethos represents the speaker's moral character, credibility, and goodwill, whereas Logos refers to logical reasoning and evidence.",
+"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"ans": 3,
+"tag": "Assertion-Reason • Rhetoric"
+},
+{
+"q": "Assertion (A): Phatic communication (such as warm greetings before a class) is a waste of academic time.\nReason (R): Phatic expressions establish social rapport, psychological safety, and channel readiness before complex instruction begins.",
+"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"ans": 3,
+"tag": "Assertion-Reason • Phatic Function"
+},
+{
+"q": "Assertion (A): Concreteness and clarity in academic instructions reduce student confusion and errors.\nReason (R): Specific facts, clear deadlines, and unambiguous language minimize divergent interpretations by receivers.",
+"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"ans": 0,
+"tag": "Assertion-Reason • 7 Cs of Communication"
+}
+],
+"32": [
+{
+"q": "Assertion (A): When verbal words contradict non-verbal body language, listeners generally trust the non-verbal cues.\nReason (R): Facial expressions, posture, and vocal tone are largely spontaneous and harder to consciously manipulate than spoken words.",
+"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"ans": 0,
+"tag": "Assertion-Reason • Non-Verbal Primacy"
+},
+{
+"q": "Assertion (A): Proxemics studies how variations in vocal pitch and speaking speed alter message meaning.\nReason (R): Proxemics examines the communicative use of physical space and interpersonal distance, whereas vocalics is studied under Paralanguage.",
+"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"ans": 3,
+"tag": "Assertion-Reason • Proxemics vs Paralanguage"
+},
+{
+"q": "Assertion (A): Teacher immediacy behaviors such as eye contact, smiling, and open posture enhance student motivation.\nReason (R): Immediacy reduces perceived psychological distance between teacher and learners, fostering a supportive classroom climate.",
+"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"ans": 0,
+"tag": "Assertion-Reason • Classroom Immediacy"
+},
+{
+"q": "Assertion (A): High-context cultures rely exclusively on detailed written contracts with zero non-verbal interpretation.\nReason (R): High-context communication embeds meaning deeply in shared cultural norms, interpersonal relationships, and subtle non-verbal cues.",
+"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"ans": 3,
+"tag": "Assertion-Reason • Intercultural Context"
+},
+{
+"q": "Assertion (A): Chronemics plays a significant role in organizational and classroom communication.\nReason (R): Punctuality, waiting times, and allocation of speaking time communicate respect, status, and priority.",
+"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"ans": 0,
+"tag": "Assertion-Reason • Chronemics"
+},
+{
+"q": "Assertion (A): Emblems in Kinesics have universal identical meanings across every culture worldwide.\nReason (R): Gestures like hand signs are culturally learned conventions and can carry completely different meanings across societies.",
+"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"ans": 3,
+"tag": "Assertion-Reason • Cultural Gestures"
+},
+{
+"q": "Assertion (A): Strategic pauses during a lecture improve student comprehension and note-taking.\nReason (R): Brief silence gives learners cognitive processing time to absorb complex points and formulate thoughtful questions.",
+"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"ans": 0,
+"tag": "Assertion-Reason • Paralanguage"
+},
+{
+"q": "Assertion (A): Oculesics (eye contact) is a powerful regulator of turn-taking in group discussions.\nReason (R): Making or averting eye gaze signals readiness to speak, invites responses from peers, and conveys attentiveness.",
+"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"ans": 0,
+"tag": "Assertion-Reason • Oculesics"
+},
+{
+"q": "Assertion (A): Haptic communication (touch) requires high cultural and professional sensitivity in educational settings.\nReason (R): Norms governing appropriate physical contact vary sharply across cultures, genders, and institutional roles.",
+"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"ans": 0,
+"tag": "Assertion-Reason • Haptics"
+},
+{
+"q": "Assertion (A): Classroom seating layout has zero influence on student participation rates.\nReason (R): Semi-circular or U-shaped seating increases direct eye contact and peer-to-peer dialogue compared to rigid rows facing backs.",
+"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"ans": 3,
+"tag": "Assertion-Reason • Environmental Cues"
+}
+],
+"33": [
+{
+"q": "Assertion (A): Semantic barriers occur even when both sender and receiver speak the exact same national language.\nReason (R): Ambiguous words, specialized jargon, and differing connotative associations can cause two speakers to attach different meanings to the same word.",
+"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"ans": 0,
+"tag": "Assertion-Reason • Semantic Barriers"
+},
+{
+"q": "Assertion (A): Grapevine communication in an organization always spreads 100% false malicious rumors.\nReason (R): While grapevine networks can carry rumors, they also transmit rapid informal feedback and social bonding among colleagues.",
+"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"ans": 3,
+"tag": "Assertion-Reason • Grapevine"
+},
+{
+"q": "Assertion (A): Active listening requires suspending premature judgment while the speaker is still explaining their point.\nReason (R): Jumping to conclusions or preparing rebuttals mid-sentence blocks accurate comprehension of the speaker's full message.",
+"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"ans": 0,
+"tag": "Assertion-Reason • Active Listening"
+},
+{
+"q": "Assertion (A): Upward distortion occurs when subordinates hide operational problems from senior administrators.\nReason (R): Fear of punitive authority and status hierarchy discourage candid upward reporting in rigid organizations.",
+"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"ans": 0,
+"tag": "Assertion-Reason • Organizational Barriers"
+},
+{
+"q": "Assertion (A): Information overload improves decision accuracy among students and managers.\nReason (R): Exceeding cognitive processing capacity causes fatigue, selective omission of critical facts, and slower, error-prone decisions.",
+"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"ans": 3,
+"tag": "Assertion-Reason • Information Overload"
+},
+{
+"q": "Assertion (A): Ethnocentrism is a major psychological and cultural barrier to effective intercultural communication.\nReason (R): Assuming one's own cultural norms are the sole natural standard leads to stereotyping and misinterpreting others' behaviors.",
+"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"ans": 0,
+"tag": "Assertion-Reason • Intercultural Barriers"
+},
+{
+"q": "Assertion (A): Code-switching in a multilingual Indian classroom can enhance conceptual clarity for diverse learners.\nReason (R): Bridging English academic terminology with familiar regional languages helps students connect abstract concepts to lived experience.",
+"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"ans": 0,
+"tag": "Assertion-Reason • Multilingual Classroom"
+},
+{
+"q": "Assertion (A): Defensive listening fosters healthy collaborative problem-solving in academic teams.\nReason (R): Defensive listeners misread constructive feedback as personal attacks, escalating conflict instead of resolving issues.",
+"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"ans": 3,
+"tag": "Assertion-Reason • Listening Barriers"
+},
+{
+"q": "Assertion (A): Expanding the 'Open Arena' in the Johari Window improves teamwork and trust.\nReason (R): Mutual feedback and transparent self-disclosure reduce blind spots and hidden agendas among team members.",
+"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"ans": 0,
+"tag": "Assertion-Reason • Johari Window"
+},
+{
+"q": "Assertion (A): All-Channel (decentralized) communication networks outperform Wheel networks on complex, non-routine tasks.\nReason (R): Open multi-directional sharing allows every member to contribute expertise and cross-check solutions collaboratively.",
+"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"ans": 0,
+"tag": "Assertion-Reason • Communication Networks"
+}
+],
+"34": [
+{
+"q": "Assertion (A): Agenda-Setting Theory asserts that news media dictate exact opinions to passive audiences.\nReason (R): By selecting which stories receive prominent coverage, media shape the public's perception of which issues are most important to think about.",
+"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"ans": 3,
+"tag": "Assertion-Reason • Agenda-Setting"
+},
+{
+"q": "Assertion (A): Uses and Gratifications Theory views media audiences as active decision-makers rather than passive victims.\nReason (R): Individuals purposefully select specific media platforms and content to satisfy cognitive, emotional, social, or entertainment needs.",
+"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"ans": 0,
+"tag": "Assertion-Reason • Uses & Gratifications"
+},
+{
+"q": "Assertion (A): George Gerbner's Cultivation Theory links heavy long-term television violence exposure to 'Mean World Syndrome'.\nReason (R): Repeated consumption of dramatized crime cultivates an exaggerated belief that the real world is far more dangerous than actual statistics show.",
+"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"ans": 0,
+"tag": "Assertion-Reason • Cultivation Theory"
+},
+{
+"q": "Assertion (A): Elisabeth Noelle-Neumann's Spiral of Silence explains why minority viewpoints often disappear from public debate.\nReason (R): Fear of social isolation leads individuals who perceive their views as unpopular to self-censor rather than speak out.",
+"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"ans": 0,
+"tag": "Assertion-Reason • Spiral of Silence"
+},
+{
+"q": "Assertion (A): Traditional folk media (like Pala, Daskathia, and Nukkad Natak) remain vital for rural development communication.\nReason (R): Folk media use familiar local dialects, cultural symbols, and live participatory performance that resonate deeply with grassroots audiences.",
+"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"ans": 0,
+"tag": "Assertion-Reason • Folk Media"
+},
+{
+"q": "Assertion (A): Social media echo chambers strengthen democratic consensus by exposing users equally to all opposing viewpoints.\nReason (R): Algorithmic personalization and selective following often insulate users inside ideological bubbles that reinforce confirmation bias.",
+"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"ans": 3,
+"tag": "Assertion-Reason • Digital Media"
+},
+{
+"q": "Assertion (A): In Stuart Hall's Reception Theory, audiences always accept the dominant ideological message encoded by media producers.\nReason (R): Audiences actively decode media texts through dominant, negotiated, or oppositional readings shaped by their own social backgrounds.",
+"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"ans": 3,
+"tag": "Assertion-Reason • Reception Theory"
+},
+{
+"q": "Assertion (A): Paid news undermines journalistic credibility and democratic accountability.\nReason (R): Disguising paid political or corporate promotion as independent editorial reporting deceives readers and erodes public trust.",
+"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"ans": 0,
+"tag": "Assertion-Reason • Media Ethics"
+},
+{
+"q": "Assertion (A): Media convergence has dissolved rigid boundaries between print, broadcast, and digital communication.\nReason (R): Single digital platforms now integrate text, audio, live video, and interactive user feedback simultaneously.",
+"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"ans": 0,
+"tag": "Assertion-Reason • Media Convergence"
+},
+{
+"q": "Assertion (A): Knowledge Gap Hypothesis suggests that mass media campaigns automatically eliminate inequality between educated and less-educated groups.\nReason (R): Higher socioeconomic and educated segments often acquire and process mediated information faster, potentially widening the knowledge gap.",
+"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"ans": 3,
+"tag": "Assertion-Reason • Knowledge Gap"
+}
+],
+"35": [
+{
+"q": "Assertion (A): According to the Elaboration Likelihood Model (ELM), attitude change via the Central Route is more durable than via the Peripheral Route.\nReason (R): Central-route persuasion relies on careful cognitive scrutiny of logical evidence and arguments rather than superficial celebrity cues.",
+"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"ans": 0,
+"tag": "Assertion-Reason • Persuasion Theory"
+},
+{
+"q": "Assertion (A): Groupthink enhances critical decision-making in academic committees by encouraging vigorous dissent.\nReason (R): Groupthink suppresses critical evaluation of alternatives in favor of premature conformity and harmony, often causing flawed decisions.",
+"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"ans": 3,
+"tag": "Assertion-Reason • Group Dynamics"
+},
+{
+"q": "Assertion (A): Communication Accommodation Theory (Howard Giles) explains how effective teachers adjust their speech pace and vocabulary to match learners.\nReason (R): Positive convergence reduces social distance and improves mutual comprehension in diverse classrooms.",
+"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"ans": 0,
+"tag": "Assertion-Reason • Accommodation Theory"
+},
+{
+"q": "Assertion (A): In journalism, the Inverted Pyramid structure places the most critical facts in the opening lead paragraph.\nReason (R): Readers can immediately grasp the core news summary even if they stop reading halfway through the article.",
+"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"ans": 0,
+"tag": "Assertion-Reason • Journalism Structure"
+},
+{
+"q": "Assertion (A): Inoculation Theory builds audience resistance against manipulation by exposing them to weakened counterarguments alongside refutations.\nReason (R): Pre-emptive cognitive defense strengthens critical counter-arguing before encountering stronger persuasive attacks.",
+"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"ans": 0,
+"tag": "Assertion-Reason • Inoculation Theory"
+},
+{
+"q": "Assertion (A): Multimodal communication in classrooms impairs learning by confusing students.\nReason (R): Integrating clear spoken explanation with diagrams, gestures, and interactive visuals engages multiple sensory pathways and strengthens retention.",
+"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"ans": 3,
+"tag": "Assertion-Reason • Multimodal Learning"
+},
+{
+"q": "Assertion (A): Media and Information Literacy (MIL) is essential for democratic citizenship in the digital age.\nReason (R): MIL equips citizens to verify sources, recognize deepfakes and propaganda, and participate ethically in public discourse.",
+"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"ans": 0,
+"tag": "Assertion-Reason • UNESCO MIL"
+},
+{
+"q": "Assertion (A): Using 'I-statements' instead of accusatory 'You-statements' de-escalates interpersonal conflict.\nReason (R): Expressing one's own observations and feelings non-defensively reduces blame and invites constructive dialogue.",
+"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"ans": 0,
+"tag": "Assertion-Reason • Conflict Resolution"
+},
+{
+"q": "Assertion (A): Gatekeeping in mass media has disappeared completely in the age of social media.\nReason (R): Algorithmic ranking, platform content moderation, and editorial curation continue to filter which information gains visibility.",
+"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"ans": 3,
+"tag": "Assertion-Reason • Digital Gatekeeping"
+},
+{
+"q": "Assertion (A): Ethical communication in academia demands truthfulness, respect for diverse perspectives, and accountability.\nReason (R): Trustworthy scholarly and pedagogical communities thrive on transparent, fair, and empathetic exchange of ideas.",
+"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"ans": 0,
+"tag": "Assertion-Reason • Communication Ethics"
+}
+]
+}
+}
