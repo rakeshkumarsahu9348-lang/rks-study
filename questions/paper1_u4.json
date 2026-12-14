@@ -1,0 +1,372 @@
+{
+"app": "RKS study (UGC/NET/JRF)",
+"paperKey": "paper1",
+"unitNumber": 4,
+"unitTitle": "Unit 4: Communication",
+"totalSets": 30,
+"sets": {
+"1": [
+{
+"q": "The English word 'Communication' is derived from the Latin word 'communis' (or 'communicare'), which literally means:",
+"opts": [
+"To command or instruct",
+"To share or make common",
+"To broadcast via radio",
+"To debate aggressively"
+],
+"ans": 1,
+"tag": "Concept of Communication"
+},
+{
+"q": "Internal dialogue, self-reflection, and thinking within one's own mind represent which type of communication?",
+"opts": [
+"Interpersonal Communication",
+"Group Communication",
+"Intrapersonal Communication",
+"Mass Communication"
+],
+"ans": 2,
+"tag": "Types of Communication"
+},
+{
+"q": "In non-verbal communication, the study of body movements, gestures, posture, and facial expressions is termed:",
+"opts": [
+"Kinesics",
+"Proxemics",
+"Chronemics",
+"Haptics"
+],
+"ans": 0,
+"tag": "Non-Verbal Communication"
+},
+{
+"q": "Coined by anthropologist Edward T. Hall, 'Proxemics' refers to the study of:",
+"opts": [
+"Tone and pitch of the human voice",
+"Use of personal space and physical distance in communication",
+"Punctuality and time management",
+"Written grammar and syntax"
+],
+"ans": 1,
+"tag": "Non-Verbal Communication"
+},
+{
+"q": "Vocal cues such as pitch, volume, speaking rate, pauses, and tone of voice that accompany spoken words are collectively called:",
+"opts": [
+"Artifacts",
+"Paralanguage (Vocalics)",
+"Oculesics",
+"Semiotics"
+],
+"ans": 1,
+"tag": "Non-Verbal Communication"
+},
+{
+"q": "The study of how time is perceived, structured, and used to communicate messages (such as punctuality or waiting time) is known as:",
+"opts": [
+"Chronemics",
+"Kinesics",
+"Haptics",
+"Olfactics"
+],
+"ans": 0,
+"tag": "Non-Verbal Communication"
+},
+{
+"q": "In organizational communication, the informal, unofficial network through which rumors and casual information spread rapidly is called:",
+"opts": [
+"Vertical Chain",
+"Formal Circular",
+"Grapevine Communication",
+"Statutory Notice"
+],
+"ans": 2,
+"tag": "Organizational Communication"
+},
+{
+"q": "Which of the following is an example of 'Asynchronous Communication'?",
+"opts": [
+"Live face-to-face classroom discussion",
+"Real-time telephone conversation",
+"Live video conferencing webinar",
+"Email and online discussion forum posts"
+],
+"ans": 3,
+"tag": "Modes of Communication"
+},
+{
+"q": "Direct, face-to-face interaction between exactly two individuals (such as a teacher counseling one student) is specifically called:",
+"opts": [
+"Dyadic Communication",
+"Mass Communication",
+"Public Speaking",
+"Intrapersonal Communication"
+],
+"ans": 0,
+"tag": "Types of Communication"
+},
+{
+"q": "When two department heads of equal rank in a university exchange information to coordinate exam schedules, it is an example of:",
+"opts": [
+"Downward Communication",
+"Upward Communication",
+"Horizontal (Lateral) Communication",
+"Mass Communication"
+],
+"ans": 2,
+"tag": "Organizational Communication"
+}
+],
+"2": [
+{
+"q": "Which famous linear communication model (1949), often called the 'Mother of all Models', first introduced the technical concept of 'Noise'?",
+"opts": [
+"Aristotle's Model",
+"Shannon-Weaver Model",
+"Barnlund's Transactional Model",
+"Helical Model of Dance"
+],
+"ans": 1,
+"tag": "Communication Models"
+},
+{
+"q": "In David Berlo's SMCR Model of Communication, what do the letters S, M, C, and R stand for?",
+"opts": [
+"System, Media, Code, Response",
+"Speaker, Microphone, Cable, Radio",
+"Source, Message, Channel, Receiver",
+"Signal, Mode, Context, Reaction"
+],
+"ans": 2,
+"tag": "Communication Models"
+},
+{
+"q": "Wilbur Schramm's Interactive Model of Communication emphasizes that effective understanding occurs only when sender and receiver share an overlapping:",
+"opts": [
+"Field of Experience",
+"Internet Bandwidth",
+"Physical Building",
+"Financial Budget"
+],
+"ans": 0,
+"tag": "Communication Models"
+},
+{
+"q": "In Aristotle's classical model of persuasive communication, the three modes of persuasion—Ethos, Pathos, and Logos—refer respectively to:",
+"opts": [
+"Speed, Volume, and Clarity",
+"Credibility, Emotion, and Logic",
+"Writing, Reading, and Listening",
+"Sender, Channel, and Noise"
+],
+"ans": 1,
+"tag": "Communication Models"
+},
+{
+"q": "When a teacher uses overly complex technical jargon or words with multiple ambiguous meanings that confuse students, it creates a:",
+"opts": [
+"Physical Barrier",
+"Semantic Barrier",
+"Mechanical Barrier",
+"Geographical Barrier"
+],
+"ans": 1,
+"tag": "Barriers to Communication"
+},
+{
+"q": "Prejudice, closed-mindedness, anger, and selective perception during a lecture are classic examples of:",
+"opts": [
+"Psychological Barriers",
+"Physiological Barriers",
+"Technological Barriers",
+"Architectural Barriers"
+],
+"ans": 0,
+"tag": "Barriers to Communication"
+},
+{
+"q": "Loud construction noise outside a classroom, poor ventilation, or a malfunctioning microphone are categorized under:",
+"opts": [
+"Semantic Barriers",
+"Cultural Barriers",
+"Physical (Environmental) Barriers",
+"Linguistic Barriers"
+],
+"ans": 2,
+"tag": "Barriers to Communication"
+},
+{
+"q": "Judging another culture's communication customs solely by the standards of one's own culture—a major intercultural barrier—is called:",
+"opts": [
+"Empathy",
+"Ethnocentrism",
+"Cosmopolitanism",
+"Active Listening"
+],
+"ans": 1,
+"tag": "Intercultural Communication"
+},
+{
+"q": "Which element converts one-way information transmission into a true two-way interactive classroom communication process?",
+"opts": [
+"Noise",
+"Encoding",
+"Feedback",
+"Redundancy"
+],
+"ans": 2,
+"tag": "Classroom Communication"
+},
+{
+"q": "In effective classroom communication, 'Empathy' on the part of the teacher means:",
+"opts": [
+"Ignoring students' doubts to finish the syllabus fast",
+"Understanding the message and learning difficulties from the student's perspective",
+"Speaking continuously without pausing",
+"Using only written notices instead of talking"
+],
+"ans": 1,
+"tag": "Classroom Communication"
+}
+],
+"3": [
+{
+"q": "Who coined the famous media theory phrases 'The medium is the message' and 'Global Village'?",
+"opts": [
+"Marshall McLuhan",
+"Noam Chomsky",
+"Harold Lasswell",
+"George Gerbner"
+],
+"ans": 0,
+"tag": "Mass Media Theories"
+},
+{
+"q": "According to the 'Agenda-Setting Theory' (proposed by McCombs and Shaw), mass media is most powerful in:",
+"opts": [
+"Forcing citizens to buy specific products",
+"Telling the public what issues to think about by highlighting certain topics",
+"Eliminating all interpersonal conversations",
+"Replacing formal university degrees"
+],
+"ans": 1,
+"tag": "Mass Media Theories"
+},
+{
+"q": "In mass media studies, the process by which editors and news organizations filter, select, and decide which news stories reach the public is known as:",
+"opts": [
+"Gatekeeping",
+"Encoding",
+"Brainstorming",
+"Crowdsourcing"
+],
+"ans": 0,
+"tag": "Mass Media & Society"
+},
+{
+"q": "In a democratic society, the term 'Fourth Estate' traditionally refers to:",
+"opts": [
+"The Judiciary",
+"The Executive Branch",
+"The Press and News Media",
+"The Armed Forces"
+],
+"ans": 2,
+"tag": "Mass Media & Society"
+},
+{
+"q": "India's historic Satellite Instructional Television Experiment (SITE) in 1975–76 for rural education was conducted jointly by ISRO and:",
+"opts": [
+"UNESCO",
+"NASA",
+"WHO",
+"UNICEF"
+],
+"ans": 1,
+"tag": "Indian Educational Media"
+},
+{
+"q": "'Gyan Vani', an educational FM radio network dedicated to higher, adult, and school education in India, is operated by:",
+"opts": [
+"AICTE",
+"NCERT",
+"IGNOU",
+"CSIR"
+],
+"ans": 2,
+"tag": "Indian Educational Media"
+},
+{
+"q": "'Gyan Darshan' is an exclusive 24-hour Indian educational television channel launched collaboratively by MHRD, Prasar Bharati, and:",
+"opts": [
+"IGNOU",
+"RBI",
+"NITI Aayog",
+"SEBI"
+],
+"ans": 0,
+"tag": "Indian Educational Media"
+},
+{
+"q": "'Prasar Bharati', India's statutory autonomous public service broadcaster, comprises which two major broadcast wings?",
+"opts": [
+"PTI and UNI",
+"Doordarshan and All India Radio (Akashvani)",
+"NPTEL and SWAYAM",
+"NFDC and CBFC"
+],
+"ans": 1,
+"tag": "Indian Media Institutions"
+},
+{
+"q": "The 'Press Council of India' (PCI) is a statutory, quasi-judicial body established primarily to:",
+"opts": [
+"Censor all private text messages",
+"Preserve the freedom of the press and maintain high standards of journalism",
+"Manufacture printing paper for newspapers",
+"Conduct university entrance examinations"
+],
+"ans": 1,
+"tag": "Indian Media Institutions"
+},
+{
+"q": "The term 'Yellow Journalism' in mass communication refers to:",
+"opts": [
+"Scientific peer-reviewed journal publishing",
+"Sensationalized, exaggerated, or poorly verified news reporting aimed at boosting circulation or clicks",
+"Agricultural weather bulletins for farmers",
+"Official government gazette notifications"
+],
+"ans": 1,
+"tag": "Mass Media Ethics"
+}
+],
+"4": [],
+"5": [],
+"6": [],
+"7": [],
+"8": [],
+"9": [],
+"10": [],
+"11": [],
+"12": [],
+"13": [],
+"14": [],
+"15": [],
+"16": [],
+"17": [],
+"18": [],
+"19": [],
+"20": [],
+"21": [],
+"22": [],
+"23": [],
+"24": [],
+"25": [],
+"26": [],
+"27": [],
+"28": [],
+"29": [],
+"30": []
+}
+}
