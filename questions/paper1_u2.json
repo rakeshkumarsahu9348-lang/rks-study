@@ -677,12 +677,678 @@
 "tag": "Research Metrics"
 }
 ],
-"7": [],
-"8": [],
-"9": [],
-"10": [],
-"11": [],
-"12": [],
+"7": [
+{
+"q": "Which research paradigm emphasizes understanding subjective human meanings, social constructions, and cultural contexts rather than universal quantitative laws?",
+"opts": [
+"Positivism",
+"Interpretivism / Constructivism",
+"Strict Empiricism",
+"Logical Atomism"
+],
+"ans": 1,
+"tag": "Research Paradigms"
+},
+{
+"q": "In research philosophy, 'Ontology' deals primarily with:",
+"opts": [
+"The nature of reality and what exists to be known",
+"Statistical sampling formulas",
+"Citation formatting rules",
+"Laboratory safety equipment"
+],
+"ans": 0,
+"tag": "Research Philosophy"
+},
+{
+"q": "'Epistemology' in research methodology refers to the study of:",
+"opts": [
+"The nature, origin, and limits of valid knowledge and how we know what we know",
+"Ethical values in clinical trials",
+"Software programming languages",
+"Library classification numbers"
+],
+"ans": 0,
+"tag": "Research Philosophy"
+},
+{
+"q": "Which philosophical branch of research examines the role of the researcher's personal values and ethical biases in the inquiry process?",
+"opts": [
+"Ontology",
+"Axiology",
+"Methodology",
+"Taxonomy"
+],
+"ans": 1,
+"tag": "Research Philosophy"
+},
+{
+"q": "A 'Cross-Sectional Research' design collects data:",
+"opts": [
+"From a single cohort repeatedly over 20 years",
+"From different age or demographic groups at a single point in time",
+"Only from historical manuscripts",
+"Exclusively in physics laboratories"
+],
+"ans": 1,
+"tag": "Research Designs"
+},
+{
+"q": "What is 'Diagnostic Research' primarily aimed at?",
+"opts": [
+"Identifying the underlying frequency and root causes of a specific problem or condition",
+"Formulating abstract metaphysical theories",
+"Predicting stock market prices",
+"Translating ancient texts"
+],
+"ans": 0,
+"tag": "Types of Research"
+},
+{
+"q": "In 'Descriptive Research', the primary goal of the researcher is to:",
+"opts": [
+"Manipulate variables to prove cause-and-effect",
+"Accurately portray the characteristics, frequencies, or current status of a population or phenomenon as it exists",
+"Create fictional narratives",
+"Eliminate all control variables"
+],
+"ans": 1,
+"tag": "Types of Research"
+},
+{
+"q": "Which type of research evaluates the merit, worth, or effectiveness of an existing educational program, policy, or social intervention?",
+"opts": [
+"Evaluative Research",
+"Pure Mathematical Research",
+"Ethnomethodology",
+"Phenomenology"
+],
+"ans": 0,
+"tag": "Types of Research"
+},
+{
+"q": "'Empirical Research' is strictly characterized by reliance on:",
+"opts": [
+"Direct observation, measurable experience, and verifiable evidence rather than pure speculation",
+"Authority and tradition alone",
+"Unverified personal opinions",
+"Literary imagination"
+],
+"ans": 0,
+"tag": "Characteristics of Research"
+},
+{
+"q": "What does 'Replicability' mean as a hallmark of scientific research?",
+"opts": [
+"Copying another researcher's thesis word-for-word",
+"Another independent researcher can repeat the study using the same procedures and obtain consistent results",
+"Publishing the same paper in two journals",
+"Using only one participant"
+],
+"ans": 1,
+"tag": "Characteristics of Research"
+}
+],
+"8": [
+{
+"q": "In a research study examining how 'Study Hours' affect 'Exam Scores' depending on 'Sleep Quality', 'Sleep Quality' acts as a:",
+"opts": [
+"Moderator Variable",
+"Dependent Variable",
+"Criterion Variable",
+"Constant"
+],
+"ans": 0,
+"tag": "Variables"
+},
+{
+"q": "A variable that explains the internal mechanism or pathway through which an independent variable influences a dependent variable (e.g., Teaching Method → Student Motivation → Exam Score) is called a:",
+"opts": [
+"Mediating (Intervening) Variable",
+"Dichotomous Variable",
+"Control Group",
+"Nominal Constant"
+],
+"ans": 0,
+"tag": "Variables"
+},
+{
+"q": "Which type of hypothesis predicts the specific direction of the relationship or difference (e.g., 'Group A will score significantly higher than Group B')?",
+"opts": [
+"Null Hypothesis",
+"Directional (One-Tailed) Alternative Hypothesis",
+"Non-Directional (Two-Tailed) Hypothesis",
+"Statistical Zero Hypothesis"
+],
+"ans": 1,
+"tag": "Hypothesis"
+},
+{
+"q": "A 'Non-Directional Hypothesis' states that:",
+"opts": [
+"There is no difference between two groups",
+"A difference or relationship exists between variables, without specifying whether it is positive or negative",
+"Variable X is always greater than Variable Y",
+"The study requires no data"
+],
+"ans": 1,
+"tag": "Hypothesis"
+},
+{
+"q": "Which of the following is a 'Non-Probability Sampling' technique where the researcher divides the population into subgroups and fills fixed numerical targets conveniently?",
+"opts": [
+"Stratified Random Sampling",
+"Quota Sampling",
+"Cluster Random Sampling",
+"Systematic Random Sampling"
+],
+"ans": 1,
+"tag": "Sampling"
+},
+{
+"q": "In 'Multi-Stage Random Sampling', how is the final sample obtained?",
+"opts": [
+"By selecting only convenient volunteers on the street",
+"By progressively selecting random units at hierarchical levels (e.g., States → Districts → Blocks → Schools → Students)",
+"By asking friends to refer other friends",
+"By studying the entire population"
+],
+"ans": 1,
+"tag": "Probability Sampling"
+},
+{
+"q": "What is a 'Sampling Frame' in survey research?",
+"opts": [
+"A wooden frame for holding graphs",
+"A complete, accurate list of all eligible units/members in the target population from which the sample is drawn",
+"The final chapter of a PhD thesis",
+"A statistical software menu"
+],
+"ans": 1,
+"tag": "Sampling"
+},
+{
+"q": "The difference between a sample statistic (such as sample mean) and the true population parameter is known as:",
+"opts": [
+"Plagiarism",
+"Sampling Error",
+"Construct Validity",
+"Data Fabrication"
+],
+"ans": 1,
+"tag": "Sampling Theory"
+},
+{
+"q": "Ranking students as 1st, 2nd, and 3rd in a race without knowing the exact time gap between them represents which scale of measurement?",
+"opts": [
+"Nominal Scale",
+"Ordinal Scale",
+"Interval Scale",
+"Ratio Scale"
+],
+"ans": 1,
+"tag": "Measurement Scales"
+},
+{
+"q": "Which of the following is a 'Likert Scale' commonly used in social science questionnaires?",
+"opts": [
+"A 5-point or 7-point summated rating scale ranging from 'Strongly Disagree' to 'Strongly Agree'",
+"A binary Yes/No switch",
+"A thermometer measuring temperature",
+"A weighing balance"
+],
+"ans": 0,
+"tag": "Research Tools"
+}
+],
+"9": [
+{
+"q": "In experimental research, 'Internal Validity' refers to:",
+"opts": [
+"How well the findings can be generalized to the outside world",
+"The degree of confidence that observed changes in the dependent variable were caused solely by the independent variable and not extraneous factors",
+"The physical size of the laboratory",
+"The number of pages in the questionnaire"
+],
+"ans": 1,
+"tag": "Experimental Validity"
+},
+{
+"q": "'External Validity' in research refers to the extent to which study findings can be:",
+"opts": [
+"Generalized to other populations, settings, and time periods beyond the immediate study sample",
+"Kept confidential in a locked cabinet",
+"Verified by a single participant",
+"Calculated without computers"
+],
+"ans": 0,
+"tag": "Experimental Validity"
+},
+{
+"q": "Which threat to internal validity occurs when natural biological or psychological changes in participants over time (such as growing older or fatigued) affect scores?",
+"opts": [
+"Maturation",
+"History",
+"Selection Bias",
+"Hawthorne Effect"
+],
+"ans": 0,
+"tag": "Threats to Validity"
+},
+{
+"q": "The 'Hawthorne Effect' in behavioral research occurs when participants:",
+"opts": [
+"Drop out of the study early",
+"Alter or improve their behavior simply because they know they are being observed in a study",
+"Forget how to read the questionnaire",
+"Refuse to sign consent forms"
+],
+"ans": 1,
+"tag": "Research Bias"
+},
+{
+"q": "In a 'Solomon Four-Group Design', what is the primary advantage over a standard pretest-posttest control group design?",
+"opts": [
+"It requires only four participants in total",
+"It isolates and controls for the sensitizing effect of pre-testing on post-test scores",
+"It eliminates the need for a control group",
+"It avoids all statistical analysis"
+],
+"ans": 1,
+"tag": "Experimental Designs"
+},
+{
+"q": "Which qualitative data collection technique involves a researcher immersing themselves in a community's daily life while recording detailed field notes?",
+"opts": [
+"Participant Observation",
+"Structured Mailed Questionnaire",
+"Online Multiple-Choice Poll",
+"Laboratory Blood Test"
+],
+"ans": 0,
+"tag": "Data Collection"
+},
+{
+"q": "In qualitative research, 'Data Saturation' is reached when:",
+"opts": [
+"The hard drive runs out of storage space",
+"Additional interviews or observations yield no new themes, codes, or insights",
+"Exactly 10 participants have been interviewed",
+"All participants give identical one-word answers"
+],
+"ans": 1,
+"tag": "Qualitative Research"
+},
+{
+"q": "What is 'Member Checking' (Respondent Validation) in qualitative research?",
+"opts": [
+"Checking student ID cards at the door",
+"Returning interview transcripts or preliminary interpretations to participants to verify accuracy and credibility",
+"Counting the number of words in a thesis",
+"Paying participants after an experiment"
+],
+"ans": 1,
+"tag": "Qualitative Trustworthiness"
+},
+{
+"q": "Which qualitative research method analyzes patterns, themes, and meanings within written texts, speeches, media articles, or interview transcripts systematically?",
+"opts": [
+"Content Analysis / Thematic Analysis",
+"Factorial ANOVA",
+"Linear Regression",
+"Chi-Square Goodness of Fit"
+],
+"ans": 0,
+"tag": "Qualitative Analysis"
+},
+{
+"q": "In focus group discussions (FGD), what is the ideal group size typically recommended by qualitative researchers?",
+"opts": [
+"2 participants",
+"6 to 10 participants",
+"50 to 100 participants",
+"500 participants"
+],
+"ans": 1,
+"tag": "Qualitative Methods"
+}
+],
+"10": [
+{
+"q": "Which measure of central tendency is most sensitive to extreme outliers in a skewed dataset?",
+"opts": [
+"Arithmetic Mean",
+"Median",
+"Mode",
+"Interquartile Range"
+],
+"ans": 0,
+"tag": "Descriptive Statistics"
+},
+{
+"q": "When data are measured on a Nominal scale (such as favorite color or religion), which is the ONLY appropriate measure of central tendency?",
+"opts": [
+"Mean",
+"Median",
+"Mode",
+"Geometric Mean"
+],
+"ans": 2,
+"tag": "Descriptive Statistics"
+},
+{
+"q": "In a perfectly symmetrical 'Normal Probability Curve (Bell Curve)', which relationship holds true?",
+"opts": [
+"Mean = Median = Mode",
+"Mean > Median > Mode",
+"Mean < Median < Mode",
+"Mean is always zero while Mode is 100"
+],
+"ans": 0,
+"tag": "Normal Distribution"
+},
+{
+"q": "In a Normal Distribution, approximately what percentage of observations fall within ±1 Standard Deviation (SD) of the Mean?",
+"opts": [
+"50%",
+"68.26%",
+"95.44%",
+"99.73%"
+],
+"ans": 1,
+"tag": "Normal Distribution"
+},
+{
+"q": "A Pearson correlation coefficient of r = -0.85 indicates:",
+"opts": [
+"A weak positive linear relationship",
+"A strong negative (inverse) linear relationship between two variables",
+"Zero relationship between variables",
+"A calculation error because r cannot be negative"
+],
+"ans": 1,
+"tag": "Correlation"
+},
+{
+"q": "Which non-parametric test is the direct alternative to the independent-samples Student's t-test when data are ordinal or non-normally distributed?",
+"opts": [
+"Mann-Whitney U Test",
+"One-Way ANOVA",
+"Pearson's r",
+"Z-test"
+],
+"ans": 0,
+"tag": "Non-Parametric Tests"
+},
+{
+"q": "Which non-parametric test serves as the non-parametric counterpart to One-Way ANOVA for comparing three or more independent groups?",
+"opts": [
+"Kruskal-Wallis H Test",
+"Paired t-test",
+"McNemar Test",
+"Simple Regression"
+],
+"ans": 0,
+"tag": "Non-Parametric Tests"
+},
+{
+"q": "What is 'Statistical Power' (1 - β) in hypothesis testing?",
+"opts": [
+"The probability of rejecting a true null hypothesis",
+"The probability of correctly rejecting a false null hypothesis (detecting a true effect when it actually exists)",
+"The speed of a computer processor",
+"The number of pages in a statistical table"
+],
+"ans": 1,
+"tag": "Hypothesis Testing"
+},
+{
+"q": "In regression analysis, what does the 'Coefficient of Determination' (R²) represent?",
+"opts": [
+"The proportion of variance in the dependent variable explained by the independent variable(s)",
+"The sample size divided by two",
+"The p-value of the constant term",
+"The number of missing questionnaires"
+],
+"ans": 0,
+"tag": "Regression Analysis"
+},
+{
+"q": "In a positively skewed distribution (tail extending toward the right), which order is typically observed?",
+"opts": [
+"Mean > Median > Mode",
+"Mode > Median > Mean",
+"Mean = Median = Mode",
+"Median > Mean > Mode"
+],
+"ans": 0,
+"tag": "Skewness"
+}
+],
+"11": [
+{
+"q": "In APA 7th edition referencing style, how is an in-text citation formatted for a work with THREE or more authors?",
+"opts": [
+"List all authors every single time",
+"Cite only the first author's surname followed by 'et al.' and the year (e.g., (Mohanty et al., 2024))",
+"Omit the year completely",
+"Use only the publisher's name"
+],
+"ans": 1,
+"tag": "APA Referencing"
+},
+{
+"q": "In academic citations, what does the Latin abbreviation 'op. cit.' (opere citato) mean?",
+"opts": [
+"In the work previously cited by the same author",
+"And others",
+"For example",
+"Unpublished manuscript"
+],
+"ans": 0,
+"tag": "Citation Terminology"
+},
+{
+"q": "Which of the following is an open-source, widely used statistical programming environment favored by quantitative researchers?",
+"opts": [
+"R (RStudio)",
+"CorelDRAW",
+"Adobe Premiere",
+"VLC"
+],
+"ans": 0,
+"tag": "ICT in Research"
+},
+{
+"q": "Which qualitative data analysis software (CAQDAS) is commonly used for coding interviews, audio, and textual themes?",
+"opts": [
+"NVivo / ATLAS.ti",
+"AutoCAD",
+"Tally Prime",
+"Photoshop"
+],
+"ans": 0,
+"tag": "ICT in Research"
+},
+{
+"q": "What is 'ShodhShuddhi' (PDS — Plagiarism Detection Software), an initiative of the Ministry of Education executed by INFLIBNET?",
+"opts": [
+"A national initiative providing web-based plagiarism detection software access to universities across India",
+"A scholarship scheme for school students",
+"An online railway booking portal",
+"A weather forecasting satellite"
+],
+"ans": 0,
+"tag": "ICT & Ethics"
+},
+{
+"q": "What is 'ORCID' in scholarly research and publishing?",
+"opts": [
+"Open Researcher and Contributor ID — a persistent unique digital identifier distinguishing individual researchers",
+"Organization for Regional College Infrastructure Development",
+"Online Registry of Copyrights in India",
+"Optical Recognition Code for Digital Images"
+],
+"ans": 0,
+"tag": "Scholarly Identity"
+},
+{
+"q": "What does 'DOI' stand for in academic journal articles?",
+"opts": [
+"Digital Object Identifier",
+"Department of Information",
+"Document Order Index",
+"Data Output Interface"
+],
+"ans": 0,
+"tag": "Scholarly Publishing"
+},
+{
+"q": "What are 'Predatory Journals' in academic publishing?",
+"opts": [
+"High-impact peer-reviewed journals indexed in Scopus",
+"Exploitative journals that charge publication fees without providing genuine peer review or editorial quality",
+"Journals published exclusively by national academies",
+"Open-access repositories managed by universities"
+],
+"ans": 1,
+"tag": "Publication Ethics"
+},
+{
+"q": "Under the UGC Plagiarism Regulations (2018), what penalty is imposed on a student for 'Level 2' plagiarism (similarity above 40% to 60%)?",
+"opts": [
+"Student is debarred from submitting a revised script for a period of 1 year",
+"No penalty is imposed",
+"Registration is permanently cancelled immediately",
+"Student receives a gold medal"
+],
+"ans": 0,
+"tag": "UGC Plagiarism Rules"
+},
+{
+"q": "What is 'Data Falsification' in research misconduct?",
+"opts": [
+"Manipulating research materials, equipment, or processes, or changing/omitting data so that the research is not accurately represented",
+"Reporting negative results honestly",
+"Using random sampling",
+"Citing primary sources"
+],
+"ans": 0,
+"tag": "Research Ethics"
+}
+],
+"12": [
+{
+"q": "In a scholarly research paper, the 'IMRaD' structure stands for:",
+"opts": [
+"Introduction, Methods, Results, and Discussion",
+"Index, Methodology, References, and Data",
+"Inquiry, Measurement, Review, and Design",
+"Hypothesis, Model, Report, and Defense"
+],
+"ans": 0,
+"tag": "Research Writing"
+},
+{
+"q": "What is a 'Literature Review' primarily intended to achieve in a thesis or research proposal?",
+"opts": [
+"Copy summaries of 100 books without critical analysis",
+"Critically synthesize existing scholarship, identify theoretical frameworks, and pinpoint the specific 'research gap'",
+"List personal opinions without citations",
+"Replace data collection completely"
+],
+"ans": 1,
+"tag": "Literature Review"
+},
+{
+"q": "What is a 'Pilot Study' in empirical research?",
+"opts": [
+"A study conducted exclusively on airplane pilots",
+"A small-scale preliminary trial run conducted to test feasibility, clarity of instruments, and procedures before the main full-scale study",
+"The final concluding chapter of a dissertation",
+"A national census survey"
+],
+"ans": 1,
+"tag": "Research Design"
+},
+{
+"q": "In research ethics, 'Debriefing' refers to:",
+"opts": [
+"Post-study explanation provided to participants clarifying the full nature of the study, especially if minor deception was used",
+"Forbidding participants from asking questions",
+"Deleting participant records without backup",
+"Publishing participants' private phone numbers"
+],
+"ans": 0,
+"tag": "Research Ethics"
+},
+{
+"q": "Which ethical principle requires protecting participants' personal identities so that responses cannot be traced back to any individual?",
+"opts": [
+"Anonymity and Confidentiality",
+"Fabrication",
+"Plagiarism",
+"Ghost Authorship"
+],
+"ans": 0,
+"tag": "Research Ethics"
+},
+{
+"q": "What is 'Ghost Authorship' in academic publishing?",
+"opts": [
+"Writing a novel about supernatural ghosts",
+"Omitting the name of a person who made substantial research/writing contributions from the author list",
+"Listing all lab technicians in acknowledgments",
+"Publishing under a university banner"
+],
+"ans": 1,
+"tag": "Publication Ethics"
+},
+{
+"q": "What is 'Gift (Honorary) Authorship'?",
+"opts": [
+"Including someone as a co-author who made little or no intellectual contribution to the study (e.g., out of deference or seniority)",
+"Giving a free copy of a book to a library",
+"Thanking a funding agency in the footnote",
+"Publishing an open-access paper"
+],
+"ans": 0,
+"tag": "Publication Ethics"
+},
+{
+"q": "In academic conferences, what is the key difference between a 'Workshop' and a 'Seminar'?",
+"opts": [
+"A workshop emphasizes hands-on practical skill training and active exercises, whereas a seminar focuses on scholarly paper presentation and theoretical discussion",
+"A workshop lasts 5 years while a seminar lasts 5 minutes",
+"Seminars are only for engineers",
+"Workshops forbid participant interaction"
+],
+"ans": 0,
+"tag": "Academic Events"
+},
+{
+"q": "Which Google tool allows researchers to search scholarly literature, track citations, and view an author's h-index and i10-index?",
+"opts": [
+"Google Scholar",
+"Google Maps",
+"Google Photos",
+"Google Earth"
+],
+"ans": 0,
+"tag": "ICT in Research"
+},
+{
+"q": "What does an 'i10-index' of 8 on Google Scholar indicate?",
+"opts": [
+"The researcher has 8 publications that have each been cited at least 10 times",
+"The researcher has published 10 papers with 8 citations total",
+"The researcher has co-authored 80 papers",
+"The researcher has worked for 10 years"
+],
+"ans": 0,
+"tag": "Research Metrics"
+}
+],
 "13": [],
 "14": [],
 "15": [],
