@@ -1,0 +1,938 @@
+{
+"app": "RKS study (UGC/NET/JRF)",
+"paperKey": "paper1",
+"unitNumber": 8,
+"unitTitle": "Unit 8: ICT (Part 2: Sets 21-35 = 150 Unique MCQs)",
+"sets": {
+"21": [
+{
+"q": "Which of the following is a non-volatile optical storage disc that typically holds around 4.7 GB (single-layer, single-sided)?",
+"opts": ["DVD", "CPU Register", "L1 Cache", "SRAM"],
+"ans": 0,
+"tag": "Storage Media"
+},
+{
+"q": "What does the acronym 'SSD' stand for in modern computer storage?",
+"opts": ["Solid State Drive", "System Software Disk", "Serial Storage Device", "Static Sector Directory"],
+"ans": 0,
+"tag": "Storage Devices"
+},
+{
+"q": "Which component inside the CPU holds the memory address of the next instruction to be fetched and executed?",
+"opts": ["Program Counter (PC)", "Hard Disk Controller", "Sound Card", "Power Supply"],
+"ans": 0,
+"tag": "CPU Registers"
+},
+{
+"q": "What is the decimal equivalent of the binary number 10101?",
+"opts": ["21", "22", "23", "24"],
+"ans": 0,
+"tag": "Number Systems"
+},
+{
+"q": "What is the binary equivalent of the decimal number 19?",
+"opts": ["10011", "10101", "11001", "10110"],
+"ans": 0,
+"tag": "Number Systems"
+},
+{
+"q": "Which memory type is faster than RAM and located directly on or very close to the CPU chip?",
+"opts": ["Cache Memory", "Magnetic Tape", "Optical CD-ROM", "External Pen Drive"],
+"ans": 0,
+"tag": "Memory Hierarchy"
+},
+{
+"q": "In digital data units, 1 Terabyte (TB) in binary storage terminology equals:",
+"opts": ["1024 Gigabytes (GB)", "1024 Kilobytes (KB)", "1000 Bytes", "512 Megabytes (MB)"],
+"ans": 0,
+"tag": "Data Units"
+},
+{
+"q": "Which character encoding standard assigns 7-bit or 8-bit codes primarily to English characters, digits, and basic punctuation?",
+"opts": ["ASCII", "Unicode UTF-8", "UTF-32", "ISCII-Extended"],
+"ans": 0,
+"tag": "Character Encoding"
+},
+{
+"q": "What does 'BIOS' perform during the Power-On Self-Test (POST)?",
+"opts": ["Checks basic hardware components like RAM, keyboard, and display before handing control to the operating system", "Compiles Python source code", "Formats external USB drives", "Sends emails via SMTP"],
+"ans": 0,
+"tag": "System Boot"
+},
+{
+"q": "Which of the following is an example of Application Software rather than System Software?",
+"opts": ["Spreadsheet / Word Processor", "Operating System Kernel", "Device Driver", "BIOS Firmware"],
+"ans": 0,
+"tag": "Software Types"
+}
+],
+"22": [
+{
+"q": "Which network protocol is used to resolve a known IPv4 address into its corresponding physical MAC address on a local network?",
+"opts": ["ARP (Address Resolution Protocol)", "SMTP", "FTP", "POP3"],
+"ans": 0,
+"tag": "Network Protocols"
+},
+{
+"q": "Which protocol is used for sending outgoing emails from an email client to an outgoing mail server?",
+"opts": ["SMTP (Simple Mail Transfer Protocol)", "HTTP", "DNS", "ARP"],
+"ans": 0,
+"tag": "Email Protocols"
+},
+{
+"q": "What does 'IMAP' allow a user to do with emails compared to basic POP3 download-and-delete?",
+"opts": ["Synchronize and manage email folders/messages directly on the mail server across multiple devices", "Print physical letters at a post office", "Encrypt Wi-Fi routers", "Compile C programs"],
+"ans": 0,
+"tag": "Email Protocols"
+},
+{
+"q": "In a URL like 'https://swayam.gov.in/nc_details', what does 'https' specify?",
+"opts": ["The secure transfer protocol used to load the resource", "The physical hard drive number", "The computer's MAC address", "The printer model"],
+"ans": 0,
+"tag": "Web Architecture"
+},
+{
+"q": "How many bits make up a standard IPv4 address?",
+"opts": ["32 bits", "64 bits", "128 bits", "256 bits"],
+"ans": 0,
+"tag": "IP Addressing"
+},
+{
+"q": "Which network topology uses a single central backbone cable to which all devices connect?",
+"opts": ["Bus Topology", "Star Topology", "Mesh Topology", "Ring Topology"],
+"ans": 0,
+"tag": "Network Topologies"
+},
+{
+"q": "Which device regenerates or amplifies weakened signals over long network cable runs?",
+"opts": ["Repeater", "Keyboard", "Scanner", "Speaker"],
+"ans": 0,
+"tag": "Network Hardware"
+},
+{
+"q": "What is 'MAC Spoofing' in computer networking?",
+"opts": ["Changing or falsifying the hardware MAC address transmitted by a network interface to bypass access controls or mask identity", "Cleaning dust from a keyboard", "Printing a document in color", "Defragmenting a drive"],
+"ans": 0,
+"tag": "Network Security"
+},
+{
+"q": "What is a 'Man-in-the-Middle (MitM)' attack?",
+"opts": ["An attacker secretly intercepts or alters communication between two parties who believe they are talking directly to each other", "A physical sports match", "A backup hard drive", "A spell-checker tool"],
+"ans": 0,
+"tag": "Cyberattacks"
+},
+{
+"q": "Why should public open Wi-Fi hotspots be treated cautiously when accessing sensitive banking or exam accounts?",
+"opts": ["Because unencrypted open networks carry higher risk of eavesdropping or rogue hotspots unless protected by HTTPS and a trusted VPN", "Because public Wi-Fi damages batteries", "Because open Wi-Fi blocks all browsers", "Because Wi-Fi works only indoors"],
+"ans": 0,
+"tag": "Wireless Security"
+}
+],
+"23": [
+{
+"q": "Which digital initiative of the Ministry of Education provides free online courses from Class 9 to Post-Graduation with credit transfer facility?",
+"opts": ["SWAYAM", "FASTag", "BHIM", "IRCTC"],
+"ans": 0,
+"tag": "Higher Ed ICT"
+},
+{
+"q": "Which initiative provides a single-window discovery portal for open-access educational resources across Indian institutions, managed by IIT Kharagpur?",
+"opts": ["National Digital Library of India (NDLI)", "Tally", "Photoshop", "VLC"],
+"ans": 0,
+"tag": "Digital Repositories"
+},
+{
+"q": "What is 'e-ShodhSindhu' primarily designed to support in Indian higher education?",
+"opts": ["Consortium-based access to scholarly e-journals, archival databases, and research literature for universities and colleges", "Online train ticket booking", "Agricultural crop loans", "Highway toll collection"],
+"ans": 0,
+"tag": "Research ICT"
+},
+{
+"q": "Which platform serves as India's national repository for approved PhD synopses and research proposals?",
+"opts": ["ShodhGangotri", "Shodhganga", "DigiLocker", "UMANG"],
+"ans": 0,
+"tag": "Research Repositories"
+},
+{
+"q": "What is 'SWAYAM PRABHA'?",
+"opts": ["A group of educational DTH television channels dedicated to telecasting high-quality educational content 24×7", "A mobile wallet app", "A railway reservation app", "A weather radar network"],
+"ans": 0,
+"tag": "DTH Education"
+},
+{
+"q": "Which organization acts as the INFLIBNET center in India for library automation and academic research networking?",
+"opts": ["Information and Library Network (INFLIBNET) Centre, Gandhinagar", "ISRO", "RBI", "SEBI"],
+"ans": 0,
+"tag": "Library ICT"
+},
+{
+"q": "What is 'FOSSEE' in Indian higher education ICT?",
+"opts": ["Promoting Free/Libre and Open-Source Software for Education and research", "A private commercial coaching chain", "A railway freight service", "A banking payment gateway"],
+"ans": 0,
+"tag": "Open Source ICT"
+},
+{
+"q": "Which initiative provides free self-paced audio-video tutorials on open-source software in multiple Indian languages?",
+"opts": ["Spoken Tutorial (IIT Bombay)", "BHIM", "IRCTC", "FASTag"],
+"ans": 0,
+"tag": "Digital Learning"
+},
+{
+"q": "What is 'e-Yantra'?",
+"opts": ["An initiative promoting hands-on learning in robotics and embedded systems across engineering colleges", "A highway toll app", "A weather forecast map", "A tax portal"],
+"ans": 0,
+"tag": "Technical ICT"
+},
+{
+"q": "How does 'ICT in Inclusive Education' assist learners with dyslexia or reading difficulties?",
+"opts": ["Through text-to-speech readers, dyslexia-friendly fonts, adjustable spacing, and audio-visual explanations", "By removing all text and audio aids", "By using tiny illegible fonts", "By banning digital devices"],
+"ans": 0,
+"tag": "Inclusive EdTech"
+}
+],
+"24": [
+{
+"q": "In a spreadsheet (like MS Excel / LibreOffice Calc), what does the formula =COUNT(A1:A10) return?",
+"opts": ["The count of cells containing numeric values in the range A1 through A10", "The sum of all numbers in A1:A10", "The largest number in A1:A10", "The average of A1:A10"],
+"ans": 0,
+"tag": "Spreadsheet Functions"
+},
+{
+"q": "Which keyboard shortcut is standard for 'Redo' (reapplying an undone action) in most Windows/Linux editors?",
+"opts": ["Ctrl + Y", "Ctrl + Z", "Ctrl + C", "Ctrl + X"],
+"ans": 0,
+"tag": "Keyboard Shortcuts"
+},
+{
+"q": "Which keyboard shortcut is commonly used to 'Find and Replace' text in word processors and editors?",
+"opts": ["Ctrl + H", "Ctrl + P", "Ctrl + S", "Ctrl + A"],
+"ans": 0,
+"tag": "Keyboard Shortcuts"
+},
+{
+"q": "Which file extension is standard for a PowerPoint presentation file?",
+"opts": [".pptx", ".csv", ".mp3", ".exe"],
+"ans": 0,
+"tag": "File Extensions"
+},
+{
+"q": "Which file extension is commonly used for lossless audio or compressed audio files?",
+"opts": [".mp3 / .wav", ".docx", ".xlsx", ".html"],
+"ans": 0,
+"tag": "Audio Formats"
+},
+{
+"q": "What is 'Edge Computing' in modern ICT?",
+"opts": ["Processing data closer to where it is generated (at local devices/gateways near the 'edge' of the network) rather than sending every byte to a distant data center", "Sitting on the edge of a table", "Printing documents at page margins", "Disconnecting all sensors"],
+"ans": 0,
+"tag": "Emerging ICT"
+},
+{
+"q": "What does 'Big Data' typically refer to in information technology?",
+"opts": ["Extremely large, complex, and rapidly growing datasets (often described by Volume, Velocity, Variety, and Veracity) that traditional tools struggle to process efficiently", "A single small text file", "A printed telephone book", "A simple calculator"],
+"ans": 0,
+"tag": "Data Science & ICT"
+},
+{
+"q": "What is 'Open Data' in e-governance and public research?",
+"opts": ["Publicly accessible, machine-readable data made available freely for reuse, analysis, and innovation without restrictive paywalls", "Secret military passwords", "Private personal bank statements", "Locked commercial software"],
+"ans": 0,
+"tag": "E-Governance & Data"
+},
+{
+"q": "What does 'CAPTCHA' stand for in web security and forms?",
+"opts": ["Completely Automated Public Turing test to tell Computers and Humans Apart", "Central Automated Protocol for Transferring Text and Audio", "Computerized Access Control for Public Terminals and Apps", "None of these"],
+"ans": 0,
+"tag": "Web Security"
+},
+{
+"q": "Why do websites use CAPTCHA challenges on login or registration pages?",
+"opts": ["To prevent automated bots from flooding forms, scraping data, or launching automated password-guessing attacks", "To slow down human users intentionally", "To format hard drives", "To translate languages"],
+"ans": 0,
+"tag": "Web Security"
+}
+],
+"25": [
+{
+"q": "What is the binary equivalent of the decimal number 13?",
+"opts": ["1101", "1011", "1110", "1001"],
+"ans": 0,
+"tag": "Number Systems"
+},
+{
+"q": "What is the decimal equivalent of the binary number 10010?",
+"opts": ["18", "16", "20", "22"],
+"ans": 0,
+"tag": "Number Systems"
+},
+{
+"q": "In computer architecture, which unit fetches instructions from memory, decodes them, and generates control signals?",
+"opts": ["Control Unit (CU)", "Hard Disk Drive", "Optical Scanner", "Monitor"],
+"ans": 0,
+"tag": "CPU Architecture"
+},
+{
+"q": "Which type of memory is non-volatile and stores permanent startup instructions that are rarely modified?",
+"opts": ["ROM (Read-Only Memory)", "SRAM", "DRAM", "CPU Register"],
+"ans": 0,
+"tag": "Memory Types"
+},
+{
+"q": "What is 'Spooling' in operating systems?",
+"opts": ["Buffering data in a queue/spool (such as a print spooler) so fast processors can continue working while slower peripherals process jobs", "Deleting temporary files", "Cooling the monitor", "Encrypting Wi-Fi"],
+"ans": 0,
+"tag": "Operating Systems"
+},
+{
+"q": "What is 'Open-Source Software' (OSS)?",
+"opts": ["Software whose source code is publicly available under an open license allowing inspection, modification, and redistribution", "Software that cannot be installed on any PC", "A physical computer cable", "A printed textbook"],
+"ans": 0,
+"tag": "Software Licensing"
+},
+{
+"q": "What is 'Malware'?",
+"opts": ["Malicious software designed to disrupt, damage, or gain unauthorized access to computer systems", "A spreadsheet formula", "A computer keyboard", "A monitor stand"],
+"ans": 0,
+"tag": "Cybersecurity"
+},
+{
+"q": "Which of the following is a primary defense against unauthorized network intrusion?",
+"opts": ["Firewall, strong unique passwords, 2FA, and timely software patches", "Disabling all updates forever", "Sharing passwords publicly", "Opening unknown email attachments"],
+"ans": 0,
+"tag": "Cyber Hygiene"
+},
+{
+"q": "In SWAYAM MOOCs, what are the four quadrants?",
+"opts": ["e-Tutorial, e-Content, Discussion Forum, and Self-Assessment", "Read, Write, Speak, Listen", "Input, Process, Output, Storage", "Plan, Do, Check, Act"],
+"ans": 0,
+"tag": "SWAYAM"
+},
+{
+"q": "Why is 'Digital Literacy' vital for students and teachers in higher education?",
+"opts": ["It supports ethical research, critical evaluation of online sources, safe digital practices, and effective online learning", "It replaces books permanently", "It encourages copying without credit", "It requires zero security awareness"],
+"ans": 0,
+"tag": "Digital Literacy"
+}
+],
+"26": [
+{
+"q": "What is the binary equivalent of the decimal number 21?",
+"opts": ["10101", "10011", "11001", "10111"],
+"ans": 0,
+"tag": "Number Systems"
+},
+{
+"q": "What is the decimal equivalent of the binary number 11100?",
+"opts": ["28", "26", "30", "24"],
+"ans": 0,
+"tag": "Number Systems"
+},
+{
+"q": "Which storage device uses spinning magnetic platters coated with magnetic material?",
+"opts": ["Hard Disk Drive (HDD)", "Solid State Drive (SSD)", "SRAM Cache", "Flash Pen Drive"],
+"ans": 0,
+"tag": "Storage Hardware"
+},
+{
+"q": "What does 'RAM' stand for in computer memory?",
+"opts": ["Random Access Memory", "Readily Available Module", "Rapid Arithmetic Memory", "Remote Access Monitor"],
+"ans": 0,
+"tag": "Memory Terminology"
+},
+{
+"q": "Which component performs mathematical addition, subtraction, multiplication, division, and logical comparisons (AND, OR, NOT)?",
+"opts": ["Arithmetic Logic Unit (ALU)", "Control Unit (CU)", "Power Cable", "Printer"],
+"ans": 0,
+"tag": "CPU Components"
+},
+{
+"q": "What is a 'Compiler' vs an 'Interpreter'?",
+"opts": ["A compiler translates the whole program before execution, whereas an interpreter translates and executes line-by-line", "Both are hardware printers", "An interpreter only works on mice", "There is no difference"],
+"ans": 0,
+"tag": "Language Translators"
+},
+{
+"q": "What is 'Firmware'?",
+"opts": ["Low-level software programmed into non-volatile hardware memory (such as router firmware or motherboard UEFI/BIOS)", "A type of computer virus", "A text font", "A spreadsheet cell"],
+"ans": 0,
+"tag": "Firmware"
+},
+{
+"q": "Which device connects a Local Area Network (LAN) to the wider Internet and routes packets between networks?",
+"opts": ["Router", "Mouse", "Scanner", "Speaker"],
+"ans": 0,
+"tag": "Network Devices"
+},
+{
+"q": "What is 'Phishing'?",
+"opts": ["Deceptive messages or fake websites impersonating trusted entities to trick users into sharing passwords, OTPs, or financial details", "Cleaning hard disk sectors", "Increasing monitor brightness", "Printing photos"],
+"ans": 0,
+"tag": "Cyber Threats"
+},
+{
+"q": "What is 'Two-Factor Authentication' (2FA)?",
+"opts": ["Requiring two independent verification factors (such as password + one-time code/device prompt) to access an account", "Using two identical passwords", "Logging in twice on one page", "Disabling all passwords"],
+"ans": 0,
+"tag": "Security Controls"
+}
+],
+"27": [
+{
+"q": "Which protocol is used for secure encrypted web browsing (HTTP over TLS/SSL)?",
+"opts": ["HTTPS", "HTTP (unencrypted)", "FTP (unencrypted)", "Telnet"],
+"ans": 0,
+"tag": "Web Security"
+},
+{
+"q": "What does 'DNS' stand for in Internet networking?",
+"opts": ["Domain Name System", "Digital Network Server", "Data Name Service", "Dynamic Node System"],
+"ans": 0,
+"tag": "Networking"
+},
+{
+"q": "How many bits are in an IPv6 address?",
+"opts": ["128 bits", "32 bits", "64 bits", "16 bits"],
+"ans": 0,
+"tag": "IPv6"
+},
+{
+"q": "What is a 'MAC Address'?",
+"opts": ["A unique hardware identifier assigned to a network interface card (NIC)", "A computer virus", "An email password", "A web browser tab"],
+"ans": 0,
+"tag": "Networking Hardware"
+},
+{
+"q": "Which network topology connects every device to a central switch or hub?",
+"opts": ["Star Topology", "Ring Topology", "Bus Topology", "Mesh Topology"],
+"ans": 0,
+"tag": "Topologies"
+},
+{
+"q": "What is 'Ransomware'?",
+"opts": ["Malicious software that encrypts/locks access to files or systems and demands ransom payment", "A free word processor", "A cooling fan", "A backup drive"],
+"ans": 0,
+"tag": "Malware"
+},
+{
+"q": "What is 'Spyware'?",
+"opts": ["Software that secretly monitors user activity or gathers personal data without informed consent", "A screen protector", "A printer driver", "A spreadsheet chart"],
+"ans": 0,
+"tag": "Malware"
+},
+{
+"q": "What is a 'Computer Worm'?",
+"opts": ["Self-replicating malware that spreads across networks automatically without needing a user to open an infected host file", "A garden earthworm", "A text editor", "A keyboard key"],
+"ans": 0,
+"tag": "Malware"
+},
+{
+"q": "What is a 'Trojan Horse' in cybersecurity?",
+"opts": ["Malware disguised inside seemingly legitimate or useful software or files to deceive users", "A firewall rule", "An antivirus scanner", "A web browser"],
+"ans": 0,
+"tag": "Malware"
+},
+{
+"q": "Why is keeping offline or cloud backups essential in cybersecurity?",
+"opts": ["Backups allow recovery of critical data after accidental deletion, hardware failure, or ransomware attacks", "Backups make the monitor larger", "Backups replace passwords", "Backups stop electricity"],
+"ans": 0,
+"tag": "Data Resilience"
+}
+],
+"28": [
+{
+"q": "Which Indian national platform provides digital access to authentic official documents and certificates?",
+"opts": ["DigiLocker", "IRCTC", "FASTag", "Tally"],
+"ans": 0,
+"tag": "Digital India"
+},
+{
+"q": "What is 'Shodhganga'?",
+"opts": ["India's national repository of electronic theses and dissertations submitted to universities", "A satellite launch vehicle", "A banking app", "A railway timetable"],
+"ans": 0,
+"tag": "Research ICT"
+},
+{
+"q": "What is 'ShodhGangotri'?",
+"opts": ["A repository of research synopses/proposals approved by universities for doctoral/M.Phil. research", "A weather station", "A payment wallet", "A bus ticket app"],
+"ans": 0,
+"tag": "Research ICT"
+},
+{
+"q": "What is 'SWAYAM PRABHA'?",
+"opts": ["Educational DTH TV channels telecasting curriculum-based content across India", "A social media platform", "A gaming app", "A bank loan scheme"],
+"ans": 0,
+"tag": "Higher Ed ICT"
+},
+{
+"q": "What is 'NDLI' (National Digital Library of India)?",
+"opts": ["A digital repository of educational resources across subjects and levels, developed by IIT Kharagpur", "A mobile payment switch", "A railway booking portal", "A weather forecast app"],
+"ans": 0,
+"tag": "Digital Libraries"
+},
+{
+"q": "What does 'MOOC' stand for?",
+"opts": ["Massive Open Online Course", "Modern Offline Operational Curriculum", "Modular Objective Oral Examination", "Ministry of Online Open Colleges"],
+"ans": 0,
+"tag": "Online Learning"
+},
+{
+"q": "Which of the following is a 'Synchronous' online learning activity?",
+"opts": ["Participating in a live interactive virtual class/webinar in real time", "Watching a recorded video later", "Reading a static PDF offline", "Submitting a form asynchronously"],
+"ans": 0,
+"tag": "E-Learning"
+},
+{
+"q": "Which of the following is an 'Asynchronous' online learning activity?",
+"opts": ["Studying recorded lectures, reading e-content, and posting on forums at one's own pace", "Live two-way video call", "Real-time live chat Q&A", "Live radio call-in"],
+"ans": 0,
+"tag": "E-Learning"
+},
+{
+"q": "What is 'Blended Learning'?",
+"opts": ["Combining face-to-face classroom instruction with online digital learning tools and resources", "Mixing two unrelated exams", "Teaching without teachers", "Eliminating all books"],
+"ans": 0,
+"tag": "Pedagogy & ICT"
+},
+{
+"q": "What is 'Open Educational Resources' (OER)?",
+"opts": ["Educational materials openly licensed to allow free use, adaptation, and sharing", "Paid private coaching videos", "Encrypted commercial software", "Locked exam papers"],
+"ans": 0,
+"tag": "OER"
+}
+],
+"29": [
+{
+"q": "In spreadsheet software, what does =MIN(A1:A5) calculate?",
+"opts": ["The smallest numeric value in cells A1 through A5", "The largest numeric value in A1:A5", "The average of A1:A5", "The total sum of A1:A5"],
+"ans": 0,
+"tag": "Spreadsheets"
+},
+{
+"q": "In spreadsheet software, what does =MAX(A1:A5) calculate?",
+"opts": ["The largest numeric value in cells A1 through A5", "The smallest numeric value in A1:A5", "The count of empty cells", "The sum divided by 5"],
+"ans": 0,
+"tag": "Spreadsheets"
+},
+{
+"q": "Which keyboard shortcut is standard for 'Copy'?",
+"opts": ["Ctrl + C", "Ctrl + V", "Ctrl + X", "Ctrl + Z"],
+"ans": 0,
+"tag": "Shortcuts"
+},
+{
+"q": "Which keyboard shortcut is standard for 'Paste'?",
+"opts": ["Ctrl + V", "Ctrl + C", "Ctrl + X", "Ctrl + A"],
+"ans": 0,
+"tag": "Shortcuts"
+},
+{
+"q": "Which keyboard shortcut is standard for 'Undo'?",
+"opts": ["Ctrl + Z", "Ctrl + Y", "Ctrl + P", "Ctrl + S"],
+"ans": 0,
+"tag": "Shortcuts"
+},
+{
+"q": "What is 'Cloud Computing'?",
+"opts": ["On-demand delivery of computing resources (servers, storage, databases, software) over the internet", "Flying drones over clouds", "Printing on blue paper", "Disconnecting from networks"],
+"ans": 0,
+"tag": "Cloud Computing"
+},
+{
+"q": "What does 'SaaS' stand for in cloud computing?",
+"opts": ["Software as a Service", "System as a Storage", "Server as a Security", "Storage as a System"],
+"ans": 0,
+"tag": "Cloud Models"
+},
+{
+"q": "What does 'IaaS' stand for in cloud computing?",
+"opts": ["Infrastructure as a Service", "Internet as a System", "Interface as a Service", "Information as a Storage"],
+"ans": 0,
+"tag": "Cloud Models"
+},
+{
+"q": "What does 'PaaS' stand for in cloud computing?",
+"opts": ["Platform as a Service", "Program as a Storage", "Protocol as a Service", "Processor as a System"],
+"ans": 0,
+"tag": "Cloud Models"
+},
+{
+"q": "What is 'IoT' (Internet of Things)?",
+"opts": ["Interconnected physical devices, sensors, and objects exchanging data over the internet", "A single calculator", "A printed phone book", "A keyboard cable"],
+"ans": 0,
+"tag": "Emerging ICT"
+}
+],
+"30": [
+{
+"q": "What is the binary equivalent of the decimal number 10?",
+"opts": ["1010", "1100", "1001", "1110"],
+"ans": 0,
+"tag": "Number Systems"
+},
+{
+"q": "What is the decimal equivalent of the binary number 1111?",
+"opts": ["15", "14", "16", "12"],
+"ans": 0,
+"tag": "Number Systems"
+},
+{
+"q": "Which memory unit is smallest among KB, MB, GB, and TB?",
+"opts": ["Kilobyte (KB)", "Megabyte (MB)", "Gigabyte (GB)", "Terabyte (TB)"],
+"ans": 0,
+"tag": "Storage Units"
+},
+{
+"q": "Which memory unit is largest among KB, MB, GB, and TB?",
+"opts": ["Terabyte (TB)", "Gigabyte (GB)", "Megabyte (MB)", "Kilobyte (KB)"],
+"ans": 0,
+"tag": "Storage Units"
+},
+{
+"q": "What is the primary purpose of 'Virtual Memory'?",
+"opts": ["Using secondary storage space to extend effective memory capacity when running larger or multiple programs", "Replacing the monitor", "Cooling the CPU", "Printing documents"],
+"ans": 0,
+"tag": "Operating Systems"
+},
+{
+"q": "What is a 'Device Driver'?",
+"opts": ["System software that enables the OS to communicate with specific hardware devices", "A vehicle driver", "A web browser", "A spreadsheet"],
+"ans": 0,
+"tag": "System Software"
+},
+{
+"q": "What is 'VPN' (Virtual Private Network)?",
+"opts": ["An encrypted network connection/tunnel enhancing privacy and secure remote access over public networks", "A physical printer", "A keyboard shortcut", "A screen filter"],
+"ans": 0,
+"tag": "Network Security"
+},
+{
+"q": "What is 'Blockchain'?",
+"opts": ["A distributed, cryptographically linked ledger of records shared across network nodes", "A bicycle chain", "A text font", "A monitor stand"],
+"ans": 0,
+"tag": "Emerging ICT"
+},
+{
+"q": "What is 'Artificial Intelligence' (AI)?",
+"opts": ["Computer systems performing tasks requiring human-like intelligence such as reasoning, pattern recognition, or language processing", "A mechanical typewriter", "A manual ledger", "A flashlight"],
+"ans": 0,
+"tag": "AI & ICT"
+},
+{
+"q": "Why should digital information and AI outputs be verified critically in academic study?",
+"opts": ["Because digital sources and AI models can contain inaccuracies, bias, or outdated information that must be checked against reliable evidence", "Because verification is forbidden", "Because sources never matter", "Because AI never errs"],
+"ans": 0,
+"tag": "Digital Literacy"
+}
+],
+"31": [
+{
+"q": "Assertion (A): CPU Registers are faster than Cache memory, which in turn is faster than main RAM.\nReason (R): Memory access speed generally increases as storage moves closer to the processor core and decreases in capacity.",
+"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"ans": 0,
+"tag": "Assertion-Reason • Memory Hierarchy"
+},
+{
+"q": "Assertion (A): ROM is volatile memory and loses its contents whenever the computer is switched off.\nReason (R): ROM is non-volatile memory that retains firmware instructions even without electrical power.",
+"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"ans": 3,
+"tag": "Assertion-Reason • ROM vs RAM"
+},
+{
+"q": "Assertion (A): An interpreter translates and executes program instructions line-by-line.\nReason (R): Line-by-line execution helps spot errors early during development, whereas a compiler translates the entire source program before running it.",
+"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"ans": 0,
+"tag": "Assertion-Reason • Translators"
+},
+{
+"q": "Assertion (A): HTTPS encrypts data transmitted between a browser and a web server.\nReason (R): Encryption protects sensitive information such as passwords and credentials from eavesdropping on the network.",
+"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"ans": 0,
+"tag": "Assertion-Reason • HTTPS"
+},
+{
+"q": "Assertion (A): Ransomware is a helpful utility that speeds up computer booting.\nReason (R): Ransomware is malicious software that restricts or encrypts access to files/systems and demands payment.",
+"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"ans": 3,
+"tag": "Assertion-Reason • Ransomware"
+},
+{
+"q": "Assertion (A): Domain Name System (DNS) translates human-friendly domain names into numerical IP addresses.\nReason (R): Network routing relies on numerical IP addresses to locate destination hosts across the Internet.",
+"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"ans": 0,
+"tag": "Assertion-Reason • DNS"
+},
+{
+"q": "Assertion (A): SWAYAM provides structured online courses across school and higher education levels in India.\nReason (R): Courses follow a four-quadrant model combining video lectures, reading material, discussion forums, and self-assessment.",
+"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"ans": 0,
+"tag": "Assertion-Reason • SWAYAM"
+},
+{
+"q": "Assertion (A): Two-Factor Authentication (2FA) relies solely on repeating the same password twice.\nReason (R): 2FA combines two distinct verification factors to strengthen account protection against password compromise.",
+"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"ans": 3,
+"tag": "Assertion-Reason • 2FA"
+},
+{
+"q": "Assertion (A): Regular backups help protect vital academic and personal files against data loss.\nReason (R): Hardware failure, accidental deletion, or cyber incidents can otherwise cause permanent loss of unbacked data.",
+"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"ans": 0,
+"tag": "Assertion-Reason • Backups"
+},
+{
+"q": "Assertion (A): Digital literacy includes evaluating source credibility and practicing ethical online behavior.\nReason (R): Technical access alone is insufficient without critical thinking, privacy awareness, and academic honesty.",
+"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"ans": 0,
+"tag": "Assertion-Reason • Digital Literacy"
+}
+],
+"32": [
+{
+"q": "Assertion (A): In binary number representation, each digit position represents a power of 2.\nReason (R): Binary is a base-2 positional numeral system using digits 0 and 1.",
+"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"ans": 0,
+"tag": "Assertion-Reason • Binary System"
+},
+{
+"q": "Assertion (A): Hexadecimal (base-16) uses digits 0–9 and letters A–F.\nReason (R): Letters A through F represent decimal values 10 through 15 respectively in base-16 notation.",
+"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"ans": 0,
+"tag": "Assertion-Reason • Hexadecimal"
+},
+{
+"q": "Assertion (A): Solid State Drives (SSDs) contain spinning magnetic platters.\nReason (R): SSDs use non-volatile flash memory chips without mechanical spinning platters.",
+"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"ans": 3,
+"tag": "Assertion-Reason • SSD Storage"
+},
+{
+"q": "Assertion (A): Operating systems manage hardware resources and provide an interface for running application programs.\nReason (R): Without an operating system managing memory, files, and I/O devices, user applications cannot run smoothly on general-purpose computers.",
+"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"ans": 0,
+"tag": "Assertion-Reason • Operating System"
+},
+{
+"q": "Assertion (A): Phishing relies on tricking users into disclosing sensitive credentials.\nReason (R): Attackers often use deceptive messages or look-alike websites to impersonate trusted organizations.",
+"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"ans": 0,
+"tag": "Assertion-Reason • Phishing"
+},
+{
+"q": "Assertion (A): A Firewall filters network traffic based on security rules.\nReason (R): Filtering helps block unauthorized access while permitting legitimate traffic.",
+"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"ans": 0,
+"tag": "Assertion-Reason • Firewall"
+},
+{
+"q": "Assertion (A): Open Educational Resources (OER) are always locked behind paid commercial subscriptions.\nReason (R): OER are openly licensed learning and teaching materials that allow free use, adaptation, and sharing.",
+"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"ans": 3,
+"tag": "Assertion-Reason • OER"
+},
+{
+"q": "Assertion (A): Blended learning combines face-to-face classroom teaching with online digital learning activities.\nReason (R): Combining in-person interaction with flexible digital resources supports diverse learning paces and engagement.",
+"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"ans": 0,
+"tag": "Assertion-Reason • Blended Learning"
+},
+{
+"q": "Assertion (A): Cloud computing enables on-demand access to shared computing resources over the Internet.\nReason (R): Users can scale storage or computing services up or down without buying and maintaining local physical servers.",
+"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"ans": 0,
+"tag": "Assertion-Reason • Cloud Computing"
+},
+{
+"q": "Assertion (A): Installing timely software security updates reduces vulnerability to known exploits.\nReason (R): Vendors release patches to fix discovered software flaws before attackers can exploit them widely.",
+"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"ans": 0,
+"tag": "Assertion-Reason • Security Patches"
+}
+],
+"33": [
+{
+"q": "Assertion (A): IPv6 addresses are 128 bits long.\nReason (R): The expanded 128-bit address space of IPv6 provides a vastly larger number of unique IP addresses than 32-bit IPv4.",
+"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"ans": 0,
+"tag": "Assertion-Reason • IPv6"
+},
+{
+"q": "Assertion (A): Spyware operates openly with full user consent and visible pop-up notifications.\nReason (R): Spyware covertly monitors user activity or collects information without user permission.",
+"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"ans": 3,
+"tag": "Assertion-Reason • Spyware"
+},
+{
+"q": "Assertion (A): Shodhganga supports academic research by providing open access to Indian electronic theses and dissertations.\nReason (R): Open access to theses helps scholars discover prior research and uphold originality.",
+"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"ans": 0,
+"tag": "Assertion-Reason • Shodhganga"
+},
+{
+"q": "Assertion (A): Synchronous online learning takes place in real time.\nReason (R): Live interactive classes and webinars allow immediate real-time interaction between instructor and learners.",
+"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"ans": 0,
+"tag": "Assertion-Reason • Synchronous Learning"
+},
+{
+"q": "Assertion (A): Asynchronous online learning allows learners to study materials at flexible times.\nReason (R): Recorded lectures, reading resources, and forum posts can be accessed when convenient for the learner.",
+"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"ans": 0,
+"tag": "Assertion-Reason • Asynchronous Learning"
+},
+{
+"q": "Assertion (A): A router connects different networks and forwards data packets toward their destinations.\nReason (R): Routers use network addressing information to route packets across interconnected networks.",
+"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"ans": 0,
+"tag": "Assertion-Reason • Router"
+},
+{
+"q": "Assertion (A): Virtual memory uses secondary storage space to extend effective memory capacity.\nReason (R): This allows systems to run larger or multiple programs even when physical RAM is limited.",
+"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"ans": 0,
+"tag": "Assertion-Reason • Virtual Memory"
+},
+{
+"q": "Assertion (A): Using weak passwords like '123456' across every account enhances cybersecurity.\nReason (R): Short or predictable passwords are easily guessed or cracked by automated attacks.",
+"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"ans": 3,
+"tag": "Assertion-Reason • Password Hygiene"
+},
+{
+"q": "Assertion (A): CAPTCHA helps distinguish human users from automated bots on web forms.\nReason (R): Automated bots struggle with certain challenges designed to block automated mass submissions.",
+"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"ans": 0,
+"tag": "Assertion-Reason • CAPTCHA"
+},
+{
+"q": "Assertion (A): Unicode enables digital representation of scripts across many languages including Indian scripts.\nReason (R): Unlike legacy single-byte encodings limited to basic characters, Unicode provides a broad character set for global scripts.",
+"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"ans": 0,
+"tag": "Assertion-Reason • Unicode"
+}
+],
+"34": [
+{
+"q": "Assertion (A): Arithmetic Logic Unit (ALU) performs arithmetic and logical operations inside the CPU.\nReason (R): Mathematical calculations and logical comparisons are core processing tasks of the ALU.",
+"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"ans": 0,
+"tag": "Assertion-Reason • ALU"
+},
+{
+"q": "Assertion (A): A computer worm requires a user to double-click an infected file before spreading.\nReason (R): Worms can self-replicate and spread across networks automatically without human file execution.",
+"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"ans": 3,
+"tag": "Assertion-Reason • Computer Worm"
+},
+{
+"q": "Assertion (A): Star topology connects devices centrally through a hub or switch.\nReason (R): In a star layout, individual devices link to a central hub/switch rather than forming a single closed ring.",
+"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"ans": 0,
+"tag": "Assertion-Reason • Star Topology"
+},
+{
+"q": "Assertion (A): NDLI provides digital learning resources across disciplines and educational levels.\nReason (R): Aggregating digital educational materials into a searchable portal broadens access for students and researchers.",
+"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"ans": 0,
+"tag": "Assertion-Reason • NDLI"
+},
+{
+"q": "Assertion (A): Device drivers enable operating systems to interact with hardware peripherals.\nReason (R): Drivers translate OS commands into hardware-specific signals understood by devices like printers or graphics cards.",
+"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"ans": 0,
+"tag": "Assertion-Reason • Device Drivers"
+},
+{
+"q": "Assertion (A): Social engineering attacks exploit human trust, urgency, or curiosity.\nReason (R): Attackers manipulate human psychology rather than relying solely on technical software flaws.",
+"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"ans": 0,
+"tag": "Assertion-Reason • Social Engineering"
+},
+{
+"q": "Assertion (A): A Terabyte (TB) is smaller than a Megabyte (MB).\nReason (R): In standard storage hierarchy, 1 TB equals 1024 GB, making it much larger than 1 MB.",
+"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"ans": 3,
+"tag": "Assertion-Reason • Storage Units"
+},
+{
+"q": "Assertion (A): Open-source software allows users to view and modify source code under open licensing terms.\nReason (R): Transparency and collaborative improvement are core features of open-source software ecosystems.",
+"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"ans": 0,
+"tag": "Assertion-Reason • Open Source"
+},
+{
+"q": "Assertion (A): A Trojan Horse disguises malicious code inside seemingly legitimate software.\nReason (R): Users may install it willingly thinking it is a harmless or useful program.",
+"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"ans": 0,
+"tag": "Assertion-Reason • Trojan Horse"
+},
+{
+"q": "Assertion (A): Critical evaluation of online information is essential in modern research and study.\nReason (R): Not every online source is peer-reviewed or accurate, so verifying reliability protects academic quality.",
+"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"ans": 0,
+"tag": "Assertion-Reason • Information Evaluation"
+}
+],
+"35": [
+{
+"q": "Assertion (A): Cache memory reduces average memory access time for frequently used data.\nReason (R): Storing recently or frequently accessed data in faster cache memory avoids slower main memory lookups.",
+"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"ans": 0,
+"tag": "Assertion-Reason • Cache Memory"
+},
+{
+"q": "Assertion (A): Unencrypted HTTP transmits data in plain text without transport encryption.\nReason (R): HTTPS adds encryption to protect data in transit between client and server.",
+"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"ans": 0,
+"tag": "Assertion-Reason • Transport Security"
+},
+{
+"q": "Assertion (A): DigiLocker supports digital storage and verification of official documents.\nReason (R): Digital verification reduces physical paperwork and speeds up administrative processes.",
+"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"ans": 0,
+"tag": "Assertion-Reason • DigiLocker"
+},
+{
+"q": "Assertion (A): Sharing OTPs or account passwords with strangers is safe if they claim to be bank officials.\nReason (R): OTPs and passwords are secret authentication credentials that should never be shared with untrusted callers.",
+"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"ans": 3,
+"tag": "Assertion-Reason • OTP Safety"
+},
+{
+"q": "Assertion (A): Internet of Things (IoT) connects everyday physical devices with sensors and network connectivity.\nReason (R): Connected devices can collect and exchange data to enable monitoring and automation.",
+"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"ans": 0,
+"tag": "Assertion-Reason • IoT"
+},
+{
+"q": "Assertion (A): Virtual Labs enable remote online experimentation and simulation.\nReason (R): Simulated labs help learners explore experiments where physical laboratory access is limited or supplementary practice is helpful.",
+"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"ans": 0,
+"tag": "Assertion-Reason • Virtual Labs"
+},
+{
+"q": "Assertion (A): Spreadsheet formulas always begin with an equals sign (=) in standard spreadsheet tools.\nReason (R): The leading equals sign signals to the spreadsheet software that the cell contains a formula or expression to evaluate.",
+"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"ans": 0,
+"tag": "Assertion-Reason • Spreadsheets"
+},
+{
+"q": "Assertion (A): Blockchain stores records in cryptographically linked blocks across a distributed network.\nReason (R): Cryptographic linking and distributed consensus make unauthorized alteration of historical records difficult.",
+"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"ans": 0,
+"tag": "Assertion-Reason • Blockchain"
+},
+{
+"q": "Assertion (A): Assistive technologies help make digital learning accessible to learners with disabilities.\nReason (R): Tools like screen readers, captions, and Braille displays remove accessibility barriers in digital education.",
+"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"ans": 0,
+"tag": "Assertion-Reason • Assistive Tech"
+},
+{
+"q": "Assertion (A): Mastering ICT fundamentals, digital initiatives, and cyber safety is vital for UGC NET Paper 1.\nReason (R): Unit 8 tests computer basics, networking, e-learning platforms like SWAYAM/NDLI/Shodhganga, and digital security.",
+"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"ans": 0,
+"tag": "Assertion-Reason • Unit 8 Mastery"
+}
+]
+}
+}
