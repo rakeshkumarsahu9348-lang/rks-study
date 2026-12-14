@@ -1,0 +1,418 @@
+{
+"app": "RKS study (UGC/NET/JRF)",
+"paperKey": "paper1",
+"unitNumber": 3,
+"unitTitle": "Unit 3: Comprehension (Part 3: Sets 11-15)",
+"sets": {
+"11": [
+{
+"passageTitle": "📖 Passage 11: Urban Heat Islands & Green Roof Infrastructure",
+"passage": "Rapid urbanization replaces permeable soil and tree canopies with heat-absorbing asphalt roads, concrete buildings, and dark rooftops, creating 'Urban Heat Islands' (UHIs) where city temperatures run several degrees warmer than surrounding rural areas. Elevated urban temperatures intensify heatstroke risks among outdoor workers, drive up peak summer electricity demand for air conditioning, and worsen ground-level ozone smog. Green roofs—planted with drought-tolerant native vegetation over waterproof membranes—cool buildings naturally through evapotranspiration, insulate interiors against summer heat and winter cold, retain stormwater runoff, and extend roof lifespan.",
+"q": "What causes 'Urban Heat Islands' according to the passage?",
+"opts": ["Replacing permeable soil and tree canopies with heat-absorbing asphalt and concrete surfaces", "Planting too many native trees across city parks", "Using underground metro rail systems", "Building low-rise mud cottages"],
+"ans": 0,
+"tag": "Reading Comprehension"
+},
+{
+"passageTitle": "📖 Passage 11: Urban Heat Islands & Green Roof Infrastructure",
+"passage": "Rapid urbanization replaces permeable soil and tree canopies with heat-absorbing asphalt roads, concrete buildings, and dark rooftops, creating 'Urban Heat Islands' (UHIs) where city temperatures run several degrees warmer than surrounding rural areas. Elevated urban temperatures intensify heatstroke risks among outdoor workers, drive up peak summer electricity demand for air conditioning, and worsen ground-level ozone smog. Green roofs—planted with drought-tolerant native vegetation over waterproof membranes—cool buildings naturally through evapotranspiration, insulate interiors against summer heat and winter cold, retain stormwater runoff, and extend roof lifespan.",
+"q": "Which of the following is NOT mentioned as a consequence of elevated urban temperatures?",
+"opts": ["Higher heatstroke risks for outdoor workers", "Increased peak summer electricity demand for cooling", "Worsening ground-level ozone smog", "Complete elimination of monsoon clouds"],
+"ans": 3,
+"tag": "Reading Comprehension"
+},
+{
+"passageTitle": "📖 Passage 11: Urban Heat Islands & Green Roof Infrastructure",
+"passage": "Rapid urbanization replaces permeable soil and tree canopies with heat-absorbing asphalt roads, concrete buildings, and dark rooftops, creating 'Urban Heat Islands' (UHIs) where city temperatures run several degrees warmer than surrounding rural areas. Elevated urban temperatures intensify heatstroke risks among outdoor workers, drive up peak summer electricity demand for air conditioning, and worsen ground-level ozone smog. Green roofs—planted with drought-tolerant native vegetation over waterproof membranes—cool buildings naturally through evapotranspiration, insulate interiors against summer heat and winter cold, retain stormwater runoff, and extend roof lifespan.",
+"q": "How do green roofs cool buildings naturally?",
+"opts": ["By running heavy diesel generators on rooftops", "Through evapotranspiration, thermal insulation, and shading", "By painting roofs black to trap sunlight", "By pumping hot air downward"],
+"ans": 1,
+"tag": "Reading Comprehension"
+},
+{
+"passageTitle": "📖 Passage 11: Urban Heat Islands & Green Roof Infrastructure",
+"passage": "Rapid urbanization replaces permeable soil and tree canopies with heat-absorbing asphalt roads, concrete buildings, and dark rooftops, creating 'Urban Heat Islands' (UHIs) where city temperatures run several degrees warmer than surrounding rural areas. Elevated urban temperatures intensify heatstroke risks among outdoor workers, drive up peak summer electricity demand for air conditioning, and worsen ground-level ozone smog. Green roofs—planted with drought-tolerant native vegetation over waterproof membranes—cool buildings naturally through evapotranspiration, insulate interiors against summer heat and winter cold, retain stormwater runoff, and extend roof lifespan.",
+"q": "Why does the passage recommend 'drought-tolerant native vegetation' for green roofs?",
+"opts": ["Because native plants thrive in local climate conditions with lower water demand and higher resilience", "Because exotic plants are illegal on rooftops", "Because native plants require daily chemical spraying", "Because they grow ten meters tall in one week"],
+"ans": 0,
+"tag": "Inference"
+},
+{
+"passageTitle": "📖 Passage 11: Urban Heat Islands & Green Roof Infrastructure",
+"passage": "Rapid urbanization replaces permeable soil and tree canopies with heat-absorbing asphalt roads, concrete buildings, and dark rooftops, creating 'Urban Heat Islands' (UHIs) where city temperatures run several degrees warmer than surrounding rural areas. Elevated urban temperatures intensify heatstroke risks among outdoor workers, drive up peak summer electricity demand for air conditioning, and worsen ground-level ozone smog. Green roofs—planted with drought-tolerant native vegetation over waterproof membranes—cool buildings naturally through evapotranspiration, insulate interiors against summer heat and winter cold, retain stormwater runoff, and extend roof lifespan.",
+"q": "In the first sentence, the word 'permeable' most closely means:",
+"opts": ["Allowing liquids or water to pass through", "Completely sealed against water", "Made of polished steel", "Frozen solid"],
+"ans": 0,
+"tag": "Vocabulary in Context"
+},
+{
+"passageTitle": "📖 Passage 11: Urban Heat Islands & Green Roof Infrastructure",
+"passage": "Rapid urbanization replaces permeable soil and tree canopies with heat-absorbing asphalt roads, concrete buildings, and dark rooftops, creating 'Urban Heat Islands' (UHIs) where city temperatures run several degrees warmer than surrounding rural areas. Elevated urban temperatures intensify heatstroke risks among outdoor workers, drive up peak summer electricity demand for air conditioning, and worsen ground-level ozone smog. Green roofs—planted with drought-tolerant native vegetation over waterproof membranes—cool buildings naturally through evapotranspiration, insulate interiors against summer heat and winter cold, retain stormwater runoff, and extend roof lifespan.",
+"q": "How do green roofs benefit municipal drainage systems during heavy rain?",
+"opts": ["They retain stormwater runoff, easing pressure on storm drains", "They double the speed of flash floods", "They block all rainwater from ever reaching the ground", "They turn rainwater into solid ice"],
+"ans": 0,
+"tag": "Inference"
+},
+{
+"passageTitle": "📖 Passage 11: Urban Heat Islands & Green Roof Infrastructure",
+"passage": "Rapid urbanization replaces permeable soil and tree canopies with heat-absorbing asphalt roads, concrete buildings, and dark rooftops, creating 'Urban Heat Islands' (UHIs) where city temperatures run several degrees warmer than surrounding rural areas. Elevated urban temperatures intensify heatstroke risks among outdoor workers, drive up peak summer electricity demand for air conditioning, and worsen ground-level ozone smog. Green roofs—planted with drought-tolerant native vegetation over waterproof membranes—cool buildings naturally through evapotranspiration, insulate interiors against summer heat and winter cold, retain stormwater runoff, and extend roof lifespan.",
+"q": "What does 'intensify' mean in the second sentence?",
+"opts": ["Reduce or weaken", "Increase or make more severe", "Ignore quietly", "Measure precisely"],
+"ans": 1,
+"tag": "Vocabulary in Context"
+},
+{
+"passageTitle": "📖 Passage 11: Urban Heat Islands & Green Roof Infrastructure",
+"passage": "Rapid urbanization replaces permeable soil and tree canopies with heat-absorbing asphalt roads, concrete buildings, and dark rooftops, creating 'Urban Heat Islands' (UHIs) where city temperatures run several degrees warmer than surrounding rural areas. Elevated urban temperatures intensify heatstroke risks among outdoor workers, drive up peak summer electricity demand for air conditioning, and worsen ground-level ozone smog. Green roofs—planted with drought-tolerant native vegetation over waterproof membranes—cool buildings naturally through evapotranspiration, insulate interiors against summer heat and winter cold, retain stormwater runoff, and extend roof lifespan.",
+"q": "Why do green roofs extend the lifespan of a building's underlying roof structure?",
+"opts": ["They shield the waterproof membrane from harsh UV rays and extreme temperature swings", "They make concrete heavier than steel", "They prevent rainwater from evaporating", "They eliminate structural maintenance forever"],
+"ans": 0,
+"tag": "Inference"
+},
+{
+"passageTitle": "📖 Passage 11: Urban Heat Islands & Green Roof Infrastructure",
+"passage": "Rapid urbanization replaces permeable soil and tree canopies with heat-absorbing asphalt roads, concrete buildings, and dark rooftops, creating 'Urban Heat Islands' (UHIs) where city temperatures run several degrees warmer than surrounding rural areas. Elevated urban temperatures intensify heatstroke risks among outdoor workers, drive up peak summer electricity demand for air conditioning, and worsen ground-level ozone smog. Green roofs—planted with drought-tolerant native vegetation over waterproof membranes—cool buildings naturally through evapotranspiration, insulate interiors against summer heat and winter cold, retain stormwater runoff, and extend roof lifespan.",
+"q": "What is the author's primary purpose in writing this passage?",
+"opts": ["To explain the urban heat island effect and highlight green roofs as a multi-benefit solution", "To criticize all forms of city architecture", "To sell air conditioners", "To describe rural farming tools"],
+"ans": 0,
+"tag": "Main Idea"
+},
+{
+"passageTitle": "📖 Passage 11: Urban Heat Islands & Green Roof Infrastructure",
+"passage": "Rapid urbanization replaces permeable soil and tree canopies with heat-absorbing asphalt roads, concrete buildings, and dark rooftops, creating 'Urban Heat Islands' (UHIs) where city temperatures run several degrees warmer than surrounding rural areas. Elevated urban temperatures intensify heatstroke risks among outdoor workers, drive up peak summer electricity demand for air conditioning, and worsen ground-level ozone smog. Green roofs—planted with drought-tolerant native vegetation over waterproof membranes—cool buildings naturally through evapotranspiration, insulate interiors against summer heat and winter cold, retain stormwater runoff, and extend roof lifespan.",
+"q": "Which title best summarizes the passage?",
+"opts": ["Urban Heat Islands and the Cooling Role of Green Roofs", "Why Concrete Is Stronger Than Granite", "Summer Vacation Destinations in Mountains", "History of Electric Fans"],
+"ans": 0,
+"tag": "Main Idea"
+}
+],
+"12": [
+{
+"passageTitle": "📖 Passage 12: Algorithmic Bias & Transparency in Automated Decision Systems",
+"passage": "Automated decision systems powered by machine learning increasingly assist institutions in loan approvals, hiring screening, medical triage, and university admissions. While algorithms promise speed and consistency, they are not objective oracles; if trained on historical data reflecting past societal inequalities or underrepresentation, they can automate and amplify discrimination at scale. Ensuring fairness requires diverse training datasets, rigorous bias audits across demographic subgroups, human-in-the-loop oversight for high-stakes decisions, and clear explanations whenever an automated system negatively affects an individual.",
+"q": "Why are machine-learning decision systems described as 'not objective oracles' in the passage?",
+"opts": ["Because they can inherit and amplify historical biases present in their training data", "Because they cannot perform calculations quickly", "Because they only work on typewriters", "Because they predict winning lottery numbers"],
+"ans": 0,
+"tag": "Reading Comprehension"
+},
+{
+"passageTitle": "📖 Passage 12: Algorithmic Bias & Transparency in Automated Decision Systems",
+"passage": "Automated decision systems powered by machine learning increasingly assist institutions in loan approvals, hiring screening, medical triage, and university admissions. While algorithms promise speed and consistency, they are not objective oracles; if trained on historical data reflecting past societal inequalities or underrepresentation, they can automate and amplify discrimination at scale. Ensuring fairness requires diverse training datasets, rigorous bias audits across demographic subgroups, human-in-the-loop oversight for high-stakes decisions, and clear explanations whenever an automated system negatively affects an individual.",
+"q": "Which of the following is NOT listed as a domain where automated decision systems are increasingly used?",
+"opts": ["Loan approvals", "Hiring screening", "Medical triage", "Deep-sea pearl diving"],
+"ans": 3,
+"tag": "Reading Comprehension"
+},
+{
+"passageTitle": "📖 Passage 12: Algorithmic Bias & Transparency in Automated Decision Systems",
+"passage": "Automated decision systems powered by machine learning increasingly assist institutions in loan approvals, hiring screening, medical triage, and university admissions. While algorithms promise speed and consistency, they are not objective oracles; if trained on historical data reflecting past societal inequalities or underrepresentation, they can automate and amplify discrimination at scale. Ensuring fairness requires diverse training datasets, rigorous bias audits across demographic subgroups, human-in-the-loop oversight for high-stakes decisions, and clear explanations whenever an automated system negatively affects an individual.",
+"q": "What safeguards does the passage recommend to promote fairness in automated systems?",
+"opts": ["Diverse datasets, subgroup bias audits, human-in-the-loop oversight, and clear explanations", "Hiding all error logs from the public", "Removing all human reviewers from medical decisions", "Training exclusively on a single narrow group"],
+"ans": 0,
+"tag": "Reading Comprehension"
+},
+{
+"passageTitle": "📖 Passage 12: Algorithmic Bias & Transparency in Automated Decision Systems",
+"passage": "Automated decision systems powered by machine learning increasingly assist institutions in loan approvals, hiring screening, medical triage, and university admissions. While algorithms promise speed and consistency, they are not objective oracles; if trained on historical data reflecting past societal inequalities or underrepresentation, they can automate and amplify discrimination at scale. Ensuring fairness requires diverse training datasets, rigorous bias audits across demographic subgroups, human-in-the-loop oversight for high-stakes decisions, and clear explanations whenever an automated system negatively affects an individual.",
+"q": "In the passage, the word 'amplify' most closely means:",
+"opts": ["Magnify or intensify", "Erase completely", "Hide beneath a table", "Translate into French"],
+"ans": 0,
+"tag": "Vocabulary in Context"
+},
+{
+"passageTitle": "📖 Passage 12: Algorithmic Bias & Transparency in Automated Decision Systems",
+"passage": "Automated decision systems powered by machine learning increasingly assist institutions in loan approvals, hiring screening, medical triage, and university admissions. While algorithms promise speed and consistency, they are not objective oracles; if trained on historical data reflecting past societal inequalities or underrepresentation, they can automate and amplify discrimination at scale. Ensuring fairness requires diverse training datasets, rigorous bias audits across demographic subgroups, human-in-the-loop oversight for high-stakes decisions, and clear explanations whenever an automated system negatively affects an individual.",
+"q": "What is meant by 'human-in-the-loop oversight' in high-stakes decisions?",
+"opts": ["Qualified humans review and retain accountability over critical automated recommendations rather than blindly deferring to software", "Humans stand inside a server room holding cables", "Software runs without any human rules", "Only robots sign bank loans"],
+"ans": 0,
+"tag": "Inference"
+},
+{
+"passageTitle": "📖 Passage 12: Algorithmic Bias & Transparency in Automated Decision Systems",
+"passage": "Automated decision systems powered by machine learning increasingly assist institutions in loan approvals, hiring screening, medical triage, and university admissions. While algorithms promise speed and consistency, they are not objective oracles; if trained on historical data reflecting past societal inequalities or underrepresentation, they can automate and amplify discrimination at scale. Ensuring fairness requires diverse training datasets, rigorous bias audits across demographic subgroups, human-in-the-loop oversight for high-stakes decisions, and clear explanations whenever an automated system negatively affects an individual.",
+"q": "Why would an applicant denied a loan or job by an automated system benefit from a 'clear explanation'?",
+"opts": ["It supports accountability, allows contestation of errors, and helps individuals understand how the decision was reached", "It guarantees a free vacation ticket", "It changes the applicant's birth year", "It makes internet speeds slower"],
+"ans": 0,
+"tag": "Inference"
+},
+{
+"passageTitle": "📖 Passage 12: Algorithmic Bias & Transparency in Automated Decision Systems",
+"passage": "Automated decision systems powered by machine learning increasingly assist institutions in loan approvals, hiring screening, medical triage, and university admissions. While algorithms promise speed and consistency, they are not objective oracles; if trained on historical data reflecting past societal inequalities or underrepresentation, they can automate and amplify discrimination at scale. Ensuring fairness requires diverse training datasets, rigorous bias audits across demographic subgroups, human-in-the-loop oversight for high-stakes decisions, and clear explanations whenever an automated system negatively affects an individual.",
+"q": "In the context of the passage, 'underrepresentation' refers to:",
+"opts": ["Certain groups or perspectives being insufficiently included in the training data", "Having too many graphs in a report", "Printing books with large margins", "Excessive public voting"],
+"ans": 0,
+"tag": "Vocabulary in Context"
+},
+{
+"passageTitle": "📖 Passage 12: Algorithmic Bias & Transparency in Automated Decision Systems",
+"passage": "Automated decision systems powered by machine learning increasingly assist institutions in loan approvals, hiring screening, medical triage, and university admissions. While algorithms promise speed and consistency, they are not objective oracles; if trained on historical data reflecting past societal inequalities or underrepresentation, they can automate and amplify discrimination at scale. Ensuring fairness requires diverse training datasets, rigorous bias audits across demographic subgroups, human-in-the-loop oversight for high-stakes decisions, and clear explanations whenever an automated system negatively affects an individual.",
+"q": "What can be inferred if an organization deploys a hiring model trained solely on past promotions from a non-diverse department?",
+"opts": ["The model risks penalizing qualified candidates from underrepresented backgrounds who do not match past patterns", "The model will automatically hire every applicant", "Past data has zero effect on predictions", "Hiring bias becomes impossible"],
+"ans": 0,
+"tag": "Inference"
+},
+{
+"passageTitle": "📖 Passage 12: Algorithmic Bias & Transparency in Automated Decision Systems",
+"passage": "Automated decision systems powered by machine learning increasingly assist institutions in loan approvals, hiring screening, medical triage, and university admissions. While algorithms promise speed and consistency, they are not objective oracles; if trained on historical data reflecting past societal inequalities or underrepresentation, they can automate and amplify discrimination at scale. Ensuring fairness requires diverse training datasets, rigorous bias audits across demographic subgroups, human-in-the-loop oversight for high-stakes decisions, and clear explanations whenever an automated system negatively affects an individual.",
+"q": "The author's tone in this passage is best described as:",
+"opts": ["Balanced, analytical, and ethically constructive", "Sensationalist and anti-science", "Humorous and lighthearted", "Indifferent to fairness"],
+"ans": 0,
+"tag": "Tone & Attitude"
+},
+{
+"passageTitle": "📖 Passage 12: Algorithmic Bias & Transparency in Automated Decision Systems",
+"passage": "Automated decision systems powered by machine learning increasingly assist institutions in loan approvals, hiring screening, medical triage, and university admissions. While algorithms promise speed and consistency, they are not objective oracles; if trained on historical data reflecting past societal inequalities or underrepresentation, they can automate and amplify discrimination at scale. Ensuring fairness requires diverse training datasets, rigorous bias audits across demographic subgroups, human-in-the-loop oversight for high-stakes decisions, and clear explanations whenever an automated system negatively affects an individual.",
+"q": "Which title best fits the central message of this passage?",
+"opts": ["Addressing Bias and Ensuring Accountability in Automated Decisions", "How to Write Python Loops in Ten Minutes", "Why Banks Should Close All Branches", "A Guide to University Campus Maps"],
+"ans": 0,
+"tag": "Main Idea"
+}
+],
+"13": [
+{
+"passageTitle": "📖 Passage 13: Soil Health, Microbes & Regenerative Agriculture",
+"passage": "Fertile topsoil is not merely inert mineral dirt; it is a living ecosystem teeming with billions of bacteria, fungi, earthworms, and mycorrhizal networks that cycle nutrients, retain moisture, and lock carbon underground. Decades of intensive monoculture, excessive chemical tillage, and synthetic inputs can deplete soil organic matter, erode top layers during heavy rains, and diminish microbial diversity. Regenerative farming practices—such as cover cropping, no-till or low-till sowing, crop rotation, and organic compost application—rebuild soil structure, enhance water infiltration, and sustain farm productivity over generations.",
+"q": "According to the passage, what makes fertile topsoil more than just inert mineral dirt?",
+"opts": ["It is a living ecosystem containing microbes, earthworms, and fungal networks that cycle nutrients and store carbon", "It consists purely of crushed glass", "It never needs water or organic matter", "It contains zero living organisms"],
+"ans": 0,
+"tag": "Reading Comprehension"
+},
+{
+"passageTitle": "📖 Passage 13: Soil Health, Microbes & Regenerative Agriculture",
+"passage": "Fertile topsoil is not merely inert mineral dirt; it is a living ecosystem teeming with billions of bacteria, fungi, earthworms, and mycorrhizal networks that cycle nutrients, retain moisture, and lock carbon underground. Decades of intensive monoculture, excessive chemical tillage, and synthetic inputs can deplete soil organic matter, erode top layers during heavy rains, and diminish microbial diversity. Regenerative farming practices—such as cover cropping, no-till or low-till sowing, crop rotation, and organic compost application—rebuild soil structure, enhance water infiltration, and sustain farm productivity over generations.",
+"q": "What negative effects can result from decades of intensive monoculture and excessive tillage?",
+"opts": ["Depletion of soil organic matter, erosion of top layers, and reduced microbial diversity", "Instant formation of gold deposits", "Permanent immunity to drought without soil care", "Increased topsoil thickness every year"],
+"ans": 0,
+"tag": "Reading Comprehension"
+},
+{
+"passageTitle": "📖 Passage 13: Soil Health, Microbes & Regenerative Agriculture",
+"passage": "Fertile topsoil is not merely inert mineral dirt; it is a living ecosystem teeming with billions of bacteria, fungi, earthworms, and mycorrhizal networks that cycle nutrients, retain moisture, and lock carbon underground. Decades of intensive monoculture, excessive chemical tillage, and synthetic inputs can deplete soil organic matter, erode top layers during heavy rains, and diminish microbial diversity. Regenerative farming practices—such as cover cropping, no-till or low-till sowing, crop rotation, and organic compost application—rebuild soil structure, enhance water infiltration, and sustain farm productivity over generations.",
+"q": "Which of the following is mentioned as a regenerative farming practice?",
+"opts": ["Cover cropping, no-till or low-till sowing, crop rotation, and organic compost", "Burning all crop residue every week", "Stripping away all topsoil layers", "Paving farmland with concrete"],
+"ans": 0,
+"tag": "Reading Comprehension"
+},
+{
+"passageTitle": "📖 Passage 13: Soil Health, Microbes & Regenerative Agriculture",
+"passage": "Fertile topsoil is not merely inert mineral dirt; it is a living ecosystem teeming with billions of bacteria, fungi, earthworms, and mycorrhizal networks that cycle nutrients, retain moisture, and lock carbon underground. Decades of intensive monoculture, excessive chemical tillage, and synthetic inputs can deplete soil organic matter, erode top layers during heavy rains, and diminish microbial diversity. Regenerative farming practices—such as cover cropping, no-till or low-till sowing, crop rotation, and organic compost application—rebuild soil structure, enhance water infiltration, and sustain farm productivity over generations.",
+"q": "In the first sentence, the word 'inert' most closely means:",
+"opts": ["Chemically or biologically inactive", "Explosively reactive", "Liquid and flowing", "Radiant with heat"],
+"ans": 0,
+"tag": "Vocabulary in Context"
+},
+{
+"passageTitle": "📖 Passage 13: Soil Health, Microbes & Regenerative Agriculture",
+"passage": "Fertile topsoil is not merely inert mineral dirt; it is a living ecosystem teeming with billions of bacteria, fungi, earthworms, and mycorrhizal networks that cycle nutrients, retain moisture, and lock carbon underground. Decades of intensive monoculture, excessive chemical tillage, and synthetic inputs can deplete soil organic matter, erode top layers during heavy rains, and diminish microbial diversity. Regenerative farming practices—such as cover cropping, no-till or low-till sowing, crop rotation, and organic compost application—rebuild soil structure, enhance water infiltration, and sustain farm productivity over generations.",
+"q": "How does healthy soil structure help during both dry spells and heavy rainfall?",
+"opts": ["It retains moisture and improves water infiltration rather than allowing rapid runoff or erosion", "It repels all rainfall completely", "It turns into desert sand overnight", "It blocks plant roots from growing"],
+"ans": 0,
+"tag": "Inference"
+},
+{
+"passageTitle": "📖 Passage 13: Soil Health, Microbes & Regenerative Agriculture",
+"passage": "Fertile topsoil is not merely inert mineral dirt; it is a living ecosystem teeming with billions of bacteria, fungi, earthworms, and mycorrhizal networks that cycle nutrients, retain moisture, and lock carbon underground. Decades of intensive monoculture, excessive chemical tillage, and synthetic inputs can deplete soil organic matter, erode top layers during heavy rains, and diminish microbial diversity. Regenerative farming practices—such as cover cropping, no-till or low-till sowing, crop rotation, and organic compost application—rebuild soil structure, enhance water infiltration, and sustain farm productivity over generations.",
+"q": "What does 'teeming' mean in the first sentence?",
+"opts": ["Abundantly filled or swarming with life", "Completely empty", "Frozen solid", "Hidden in outer space"],
+"ans": 0,
+"tag": "Vocabulary in Context"
+},
+{
+"passageTitle": "📖 Passage 13: Soil Health, Microbes & Regenerative Agriculture",
+"passage": "Fertile topsoil is not merely inert mineral dirt; it is a living ecosystem teeming with billions of bacteria, fungi, earthworms, and mycorrhizal networks that cycle nutrients, retain moisture, and lock carbon underground. Decades of intensive monoculture, excessive chemical tillage, and synthetic inputs can deplete soil organic matter, erode top layers during heavy rains, and diminish microbial diversity. Regenerative farming practices—such as cover cropping, no-till or low-till sowing, crop rotation, and organic compost application—rebuild soil structure, enhance water infiltration, and sustain farm productivity over generations.",
+"q": "What can be inferred about 'monoculture' from the passage?",
+"opts": ["Growing the same single crop repeatedly over long periods without rotation can degrade soil vitality", "Monoculture automatically doubles microbial diversity", "Monoculture prevents all soil erosion", "Monoculture requires no sunlight"],
+"ans": 0,
+"tag": "Inference"
+},
+{
+"passageTitle": "📖 Passage 13: Soil Health, Microbes & Regenerative Agriculture",
+"passage": "Fertile topsoil is not merely inert mineral dirt; it is a living ecosystem teeming with billions of bacteria, fungi, earthworms, and mycorrhizal networks that cycle nutrients, retain moisture, and lock carbon underground. Decades of intensive monoculture, excessive chemical tillage, and synthetic inputs can deplete soil organic matter, erode top layers during heavy rains, and diminish microbial diversity. Regenerative farming practices—such as cover cropping, no-till or low-till sowing, crop rotation, and organic compost application—rebuild soil structure, enhance water infiltration, and sustain farm productivity over generations.",
+"q": "How does healthy soil contribute to climate mitigation according to the passage?",
+"opts": ["It helps lock carbon underground in organic matter", "It releases pure methane every minute", "It destroys all forest trees", "It increases atmospheric soot"],
+"ans": 0,
+"tag": "Reading Comprehension"
+},
+{
+"passageTitle": "📖 Passage 13: Soil Health, Microbes & Regenerative Agriculture",
+"passage": "Fertile topsoil is not merely inert mineral dirt; it is a living ecosystem teeming with billions of bacteria, fungi, earthworms, and mycorrhizal networks that cycle nutrients, retain moisture, and lock carbon underground. Decades of intensive monoculture, excessive chemical tillage, and synthetic inputs can deplete soil organic matter, erode top layers during heavy rains, and diminish microbial diversity. Regenerative farming practices—such as cover cropping, no-till or low-till sowing, crop rotation, and organic compost application—rebuild soil structure, enhance water infiltration, and sustain farm productivity over generations.",
+"q": "What is the author's perspective on regenerative agriculture?",
+"opts": ["It is a vital approach for restoring soil vitality and sustaining long-term agricultural productivity", "It is harmful and outdated compared to ignoring soil", "It applies only to indoor potted flowers", "It has no connection to food security"],
+"ans": 0,
+"tag": "Tone & Attitude"
+},
+{
+"passageTitle": "📖 Passage 13: Soil Health, Microbes & Regenerative Agriculture",
+"passage": "Fertile topsoil is not merely inert mineral dirt; it is a living ecosystem teeming with billions of bacteria, fungi, earthworms, and mycorrhizal networks that cycle nutrients, retain moisture, and lock carbon underground. Decades of intensive monoculture, excessive chemical tillage, and synthetic inputs can deplete soil organic matter, erode top layers during heavy rains, and diminish microbial diversity. Regenerative farming practices—such as cover cropping, no-till or low-till sowing, crop rotation, and organic compost application—rebuild soil structure, enhance water infiltration, and sustain farm productivity over generations.",
+"q": "Which title best summarizes this passage?",
+"opts": ["Living Topsoil and Regenerative Practices for Sustainable Farming", "How to Operate Heavy Mining Excavators", "A History of Glass Manufacturing", "Why Rain Never Falls on Farms"],
+"ans": 0,
+"tag": "Main Idea"
+}
+],
+"14": [
+{
+"passageTitle": "📖 Passage 14: Public Libraries as Hubs of Lifelong Learning & Civic Inclusion",
+"passage": "Public libraries have evolved far beyond quiet warehouses of printed books into vibrant community hubs supporting lifelong learning, digital literacy, exam preparation, and civic inclusion. Especially in towns and rural districts where households may lack high-speed broadband or quiet study spaces, well-equipped public libraries provide free access to reference collections, digital databases, career guidance, and inclusive reading environments. Sustaining their relevance requires modernizing cataloging, curating local-language resources, and integrating community workshops rather than treating libraries as nostalgic relics.",
+"q": "How have public libraries evolved according to the first sentence?",
+"opts": ["From passive book warehouses into active hubs for lifelong learning, digital literacy, and civic inclusion", "Into closed storage rooms with no readers", "Into luxury shopping malls", "Into private sports stadiums"],
+"ans": 0,
+"tag": "Reading Comprehension"
+},
+{
+"passageTitle": "📖 Passage 14: Public Libraries as Hubs of Lifelong Learning & Civic Inclusion",
+"passage": "Public libraries have evolved far beyond quiet warehouses of printed books into vibrant community hubs supporting lifelong learning, digital literacy, exam preparation, and civic inclusion. Especially in towns and rural districts where households may lack high-speed broadband or quiet study spaces, well-equipped public libraries provide free access to reference collections, digital databases, career guidance, and inclusive reading environments. Sustaining their relevance requires modernizing cataloging, curating local-language resources, and integrating community workshops rather than treating libraries as nostalgic relics.",
+"q": "Why are well-equipped public libraries especially valuable in towns and rural districts?",
+"opts": ["Many households may lack high-speed internet or quiet study spaces, so libraries offer free access to resources, guidance, and study space", "Because rural towns have no schools at all", "Because books are only available inside libraries", "Because broadband is banned in villages"],
+"ans": 0,
+"tag": "Reading Comprehension"
+},
+{
+"passageTitle": "📖 Passage 14: Public Libraries as Hubs of Lifelong Learning & Civic Inclusion",
+"passage": "Public libraries have evolved far beyond quiet warehouses of printed books into vibrant community hubs supporting lifelong learning, digital literacy, exam preparation, and civic inclusion. Especially in towns and rural districts where households may lack high-speed broadband or quiet study spaces, well-equipped public libraries provide free access to reference collections, digital databases, career guidance, and inclusive reading environments. Sustaining their relevance requires modernizing cataloging, curating local-language resources, and integrating community workshops rather than treating libraries as nostalgic relics.",
+"q": "What steps does the passage suggest to keep public libraries relevant?",
+"opts": ["Modernizing cataloging, curating local-language materials, and hosting community workshops", "Locking doors every afternoon and removing computers", "Charging high entry fees to low-income students", "Replacing all books with billboards"],
+"ans": 0,
+"tag": "Reading Comprehension"
+},
+{
+"passageTitle": "📖 Passage 14: Public Libraries as Hubs of Lifelong Learning & Civic Inclusion",
+"passage": "Public libraries have evolved far beyond quiet warehouses of printed books into vibrant community hubs supporting lifelong learning, digital literacy, exam preparation, and civic inclusion. Especially in towns and rural districts where households may lack high-speed broadband or quiet study spaces, well-equipped public libraries provide free access to reference collections, digital databases, career guidance, and inclusive reading environments. Sustaining their relevance requires modernizing cataloging, curating local-language resources, and integrating community workshops rather than treating libraries as nostalgic relics.",
+"q": "In the final sentence, 'nostalgic relics' refers to:",
+"opts": ["Things viewed merely as sentimental reminders of the past rather than active, useful institutions today", "Brand-new high-speed fiber cables", "Modern mobile phones", "University exam timetables"],
+"ans": 0,
+"tag": "Vocabulary in Context"
+},
+{
+"passageTitle": "📖 Passage 14: Public Libraries as Hubs of Lifelong Learning & Civic Inclusion",
+"passage": "Public libraries have evolved far beyond quiet warehouses of printed books into vibrant community hubs supporting lifelong learning, digital literacy, exam preparation, and civic inclusion. Especially in towns and rural districts where households may lack high-speed broadband or quiet study spaces, well-equipped public libraries provide free access to reference collections, digital databases, career guidance, and inclusive reading environments. Sustaining their relevance requires modernizing cataloging, curating local-language resources, and integrating community workshops rather than treating libraries as nostalgic relics.",
+"q": "Why is 'curating local-language resources' important in regional public libraries?",
+"opts": ["It makes knowledge, literature, and learning materials accessible and meaningful to local citizens in their mother tongue", "It prevents readers from learning regional culture", "It reduces the number of useful books", "It restricts access to one neighborhood"],
+"ans": 0,
+"tag": "Inference"
+},
+{
+"passageTitle": "📖 Passage 14: Public Libraries as Hubs of Lifelong Learning & Civic Inclusion",
+"passage": "Public libraries have evolved far beyond quiet warehouses of printed books into vibrant community hubs supporting lifelong learning, digital literacy, exam preparation, and civic inclusion. Especially in towns and rural districts where households may lack high-speed broadband or quiet study spaces, well-equipped public libraries provide free access to reference collections, digital databases, career guidance, and inclusive reading environments. Sustaining their relevance requires modernizing cataloging, curating local-language resources, and integrating community workshops rather than treating libraries as nostalgic relics.",
+"q": "In the passage, the word 'curating' most closely means:",
+"opts": ["Carefully selecting, organizing, and maintaining", "Destroying or tearing apart", "Hiding in the dark", "Selling by weight"],
+"ans": 0,
+"tag": "Vocabulary in Context"
+},
+{
+"passageTitle": "📖 Passage 14: Public Libraries as Hubs of Lifelong Learning & Civic Inclusion",
+"passage": "Public libraries have evolved far beyond quiet warehouses of printed books into vibrant community hubs supporting lifelong learning, digital literacy, exam preparation, and civic inclusion. Especially in towns and rural districts where households may lack high-speed broadband or quiet study spaces, well-equipped public libraries provide free access to reference collections, digital databases, career guidance, and inclusive reading environments. Sustaining their relevance requires modernizing cataloging, curating local-language resources, and integrating community workshops rather than treating libraries as nostalgic relics.",
+"q": "What can be inferred about the impact of public libraries on equal educational opportunity?",
+"opts": ["They help level the playing field for learners who cannot afford expensive private study rooms or home internet", "They only benefit wealthy private collectors", "They discourage exam preparation", "They replace all teachers"],
+"ans": 0,
+"tag": "Inference"
+},
+{
+"passageTitle": "📖 Passage 14: Public Libraries as Hubs of Lifelong Learning & Civic Inclusion",
+"passage": "Public libraries have evolved far beyond quiet warehouses of printed books into vibrant community hubs supporting lifelong learning, digital literacy, exam preparation, and civic inclusion. Especially in towns and rural districts where households may lack high-speed broadband or quiet study spaces, well-equipped public libraries provide free access to reference collections, digital databases, career guidance, and inclusive reading environments. Sustaining their relevance requires modernizing cataloging, curating local-language resources, and integrating community workshops rather than treating libraries as nostalgic relics.",
+"q": "Which of the following is NOT mentioned as a service provided by well-equipped public libraries?",
+"opts": ["Reference collections and digital databases", "Career guidance", "Inclusive reading environments", "Commercial airline ticketing"],
+"ans": 3,
+"tag": "Reading Comprehension"
+},
+{
+"passageTitle": "📖 Passage 14: Public Libraries as Hubs of Lifelong Learning & Civic Inclusion",
+"passage": "Public libraries have evolved far beyond quiet warehouses of printed books into vibrant community hubs supporting lifelong learning, digital literacy, exam preparation, and civic inclusion. Especially in towns and rural districts where households may lack high-speed broadband or quiet study spaces, well-equipped public libraries provide free access to reference collections, digital databases, career guidance, and inclusive reading environments. Sustaining their relevance requires modernizing cataloging, curating local-language resources, and integrating community workshops rather than treating libraries as nostalgic relics.",
+"q": "What is the author's tone toward public libraries?",
+"opts": ["Forward-looking, supportive, and practical", "Dismissive and hostile", "Sarcastic", "Indifferent"],
+"ans": 0,
+"tag": "Tone & Attitude"
+},
+{
+"passageTitle": "📖 Passage 14: Public Libraries as Hubs of Lifelong Learning & Civic Inclusion",
+"passage": "Public libraries have evolved far beyond quiet warehouses of printed books into vibrant community hubs supporting lifelong learning, digital literacy, exam preparation, and civic inclusion. Especially in towns and rural districts where households may lack high-speed broadband or quiet study spaces, well-equipped public libraries provide free access to reference collections, digital databases, career guidance, and inclusive reading environments. Sustaining their relevance requires modernizing cataloging, curating local-language resources, and integrating community workshops rather than treating libraries as nostalgic relics.",
+"q": "Which title best captures the central theme of the passage?",
+"opts": ["Public Libraries as Modern Centers for Learning and Inclusion", "Why Printed Books Are Obsolete", "How to Build a Shopping Mall", "Rules of Cricket"],
+"ans": 0,
+"tag": "Main Idea"
+}
+],
+"15": [
+{
+"passageTitle": "📖 Passage 15: Preventive Healthcare & Primary Care Systems",
+"passage": "Health systems that focus almost exclusively on expensive tertiary hospitals after severe illness has already taken hold often face escalating costs and preventable tragedies. Strong primary healthcare—anchored by accessible community clinics, preventive screenings, immunization, maternal care, and health education—detects conditions early, manages chronic illnesses like hypertension and diabetes before complications arise, and keeps families healthier at a fraction of hospital treatment costs. Investing in primary care alongside skilled health workers is therefore both economically prudent and socially equitable.",
+"q": "What limitation does the passage identify in health systems focused almost exclusively on late-stage hospital care?",
+"opts": ["Escalating costs and preventable tragedies when severe illness is addressed only after it advances", "Too many free vaccinations in villages", "Over-abundance of preventive checkups", "Excessively low medical expenses"],
+"ans": 0,
+"tag": "Reading Comprehension"
+},
+{
+"passageTitle": "📖 Passage 15: Preventive Healthcare & Primary Care Systems",
+"passage": "Health systems that focus almost exclusively on expensive tertiary hospitals after severe illness has already taken hold often face escalating costs and preventable tragedies. Strong primary healthcare—anchored by accessible community clinics, preventive screenings, immunization, maternal care, and health education—detects conditions early, manages chronic illnesses like hypertension and diabetes before complications arise, and keeps families healthier at a fraction of hospital treatment costs. Investing in primary care alongside skilled health workers is therefore both economically prudent and socially equitable.",
+"q": "Which components anchor strong primary healthcare according to the passage?",
+"opts": ["Accessible community clinics, preventive screenings, immunization, maternal care, and health education", "Luxury private resorts only", "Expensive emergency surgeries alone", "Ignoring chronic diseases until emergencies occur"],
+"ans": 0,
+"tag": "Reading Comprehension"
+},
+{
+"passageTitle": "📖 Passage 15: Preventive Healthcare & Primary Care Systems",
+"passage": "Health systems that focus almost exclusively on expensive tertiary hospitals after severe illness has already taken hold often face escalating costs and preventable tragedies. Strong primary healthcare—anchored by accessible community clinics, preventive screenings, immunization, maternal care, and health education—detects conditions early, manages chronic illnesses like hypertension and diabetes before complications arise, and keeps families healthier at a fraction of hospital treatment costs. Investing in primary care alongside skilled health workers is therefore both economically prudent and socially equitable.",
+"q": "Which two chronic illnesses are specifically named in the passage?",
+"opts": ["Hypertension and diabetes", "Malaria and dengue", "Asthma and typhoid", "Measles and polio"],
+"ans": 0,
+"tag": "Reading Comprehension"
+},
+{
+"passageTitle": "📖 Passage 15: Preventive Healthcare & Primary Care Systems",
+"passage": "Health systems that focus almost exclusively on expensive tertiary hospitals after severe illness has already taken hold often face escalating costs and preventable tragedies. Strong primary healthcare—anchored by accessible community clinics, preventive screenings, immunization, maternal care, and health education—detects conditions early, manages chronic illnesses like hypertension and diabetes before complications arise, and keeps families healthier at a fraction of hospital treatment costs. Investing in primary care alongside skilled health workers is therefore both economically prudent and socially equitable.",
+"q": "In the final sentence, the word 'prudent' most closely means:",
+"opts": ["Wise, sensible, and well-judged", "Reckless and careless", "Expensive and wasteful", "Temporary and hidden"],
+"ans": 0,
+"tag": "Vocabulary in Context"
+},
+{
+"passageTitle": "📖 Passage 15: Preventive Healthcare & Primary Care Systems",
+"passage": "Health systems that focus almost exclusively on expensive tertiary hospitals after severe illness has already taken hold often face escalating costs and preventable tragedies. Strong primary healthcare—anchored by accessible community clinics, preventive screenings, immunization, maternal care, and health education—detects conditions early, manages chronic illnesses like hypertension and diabetes before complications arise, and keeps families healthier at a fraction of hospital treatment costs. Investing in primary care alongside skilled health workers is therefore both economically prudent and socially equitable.",
+"q": "Why does the author call primary care investment 'socially equitable'?",
+"opts": ["Accessible local care protects ordinary families from catastrophic medical debt and reaches underserved communities", "It restricts healthcare to wealthy city residents", "It charges extra fees to rural patients", "It closes local clinics"],
+"ans": 0,
+"tag": "Inference"
+},
+{
+"passageTitle": "📖 Passage 15: Preventive Healthcare & Primary Care Systems",
+"passage": "Health systems that focus almost exclusively on expensive tertiary hospitals after severe illness has already taken hold often face escalating costs and preventable tragedies. Strong primary healthcare—anchored by accessible community clinics, preventive screenings, immunization, maternal care, and health education—detects conditions early, manages chronic illnesses like hypertension and diabetes before complications arise, and keeps families healthier at a fraction of hospital treatment costs. Investing in primary care alongside skilled health workers is therefore both economically prudent and socially equitable.",
+"q": "What does 'escalating' mean in the first sentence?",
+"opts": ["Rapidly increasing or rising", "Disappearing completely", "Remaining frozen", "Becoming smaller every year"],
+"ans": 0,
+"tag": "Vocabulary in Context"
+},
+{
+"passageTitle": "📖 Passage 15: Preventive Healthcare & Primary Care Systems",
+"passage": "Health systems that focus almost exclusively on expensive tertiary hospitals after severe illness has already taken hold often face escalating costs and preventable tragedies. Strong primary healthcare—anchored by accessible community clinics, preventive screenings, immunization, maternal care, and health education—detects conditions early, manages chronic illnesses like hypertension and diabetes before complications arise, and keeps families healthier at a fraction of hospital treatment costs. Investing in primary care alongside skilled health workers is therefore both economically prudent and socially equitable.",
+"q": "What can be inferred about early screening and ongoing management of hypertension and diabetes?",
+"opts": ["They help prevent severe downstream complications and costly emergency hospital admissions", "They make health education unnecessary", "They replace all healthy habits", "They work only after major organ failure"],
+"ans": 0,
+"tag": "Inference"
+},
+{
+"passageTitle": "📖 Passage 15: Preventive Healthcare & Primary Care Systems",
+"passage": "Health systems that focus almost exclusively on expensive tertiary hospitals after severe illness has already taken hold often face escalating costs and preventable tragedies. Strong primary healthcare—anchored by accessible community clinics, preventive screenings, immunization, maternal care, and health education—detects conditions early, manages chronic illnesses like hypertension and diabetes before complications arise, and keeps families healthier at a fraction of hospital treatment costs. Investing in primary care alongside skilled health workers is therefore both economically prudent and socially equitable.",
+"q": "What does the phrase 'at a fraction of hospital treatment costs' indicate?",
+"opts": ["Primary and preventive care is significantly more cost-effective than late-stage hospital treatment", "Primary care costs ten times more than surgery", "Hospital care is always free of cost", "Preventive screenings never save money"],
+"ans": 0,
+"tag": "Inference"
+},
+{
+"passageTitle": "📖 Passage 15: Preventive Healthcare & Primary Care Systems",
+"passage": "Health systems that focus almost exclusively on expensive tertiary hospitals after severe illness has already taken hold often face escalating costs and preventable tragedies. Strong primary healthcare—anchored by accessible community clinics, preventive screenings, immunization, maternal care, and health education—detects conditions early, manages chronic illnesses like hypertension and diabetes before complications arise, and keeps families healthier at a fraction of hospital treatment costs. Investing in primary care alongside skilled health workers is therefore both economically prudent and socially equitable.",
+"q": "The author's tone in this passage is:",
+"opts": ["Persuasive, clear, and policy-oriented", "Cynical and pessimistic about all health care", "Humorous and playful", "Uncertain and contradictory"],
+"ans": 0,
+"tag": "Tone & Attitude"
+},
+{
+"passageTitle": "📖 Passage 15: Preventive Healthcare & Primary Care Systems",
+"passage": "Health systems that focus almost exclusively on expensive tertiary hospitals after severe illness has already taken hold often face escalating costs and preventable tragedies. Strong primary healthcare—anchored by accessible community clinics, preventive screenings, immunization, maternal care, and health education—detects conditions early, manages chronic illnesses like hypertension and diabetes before complications arise, and keeps families healthier at a fraction of hospital treatment costs. Investing in primary care alongside skilled health workers is therefore both economically prudent and socially equitable.",
+"q": "Which title best expresses the central idea of this passage?",
+"opts": ["The Value of Strong Primary Healthcare in Cost and Equity", "How to Design Hospital Parking Lots", "Why Vaccines Were Invented in Space", "A Guide to Mountain Climbing Gear"],
+"ans": 0,
+"tag": "Main Idea"
+}
+]
+}
+}
