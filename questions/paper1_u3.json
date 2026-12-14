@@ -1,0 +1,432 @@
+{
+"app": "RKS study (UGC/NET/JRF)",
+"paperKey": "paper1",
+"unitNumber": 3,
+"unitTitle": "Unit 3: Comprehension",
+"totalSets": 30,
+"sets": {
+"1": [
+{
+"passageTitle": "📖 Passage 1: Digital Education & Academic Equity in India",
+"passage": "The rapid expansion of digital learning platforms in India has transformed higher education by removing traditional geographical boundaries. Students from rural and semi-urban towns can now access curated lectures, mock tests, and open educational resources that were once limited to metropolitan universities. However, technology alone cannot guarantee equitable outcomes. True academic inclusion requires reliable low-bandwidth access, multilingual study materials in regional languages like Odia, Hindi, and Tamil, and active mentorship that helps learners evaluate information critically. When digital tools are paired with empathetic pedagogy and structured assessment, they empower first-generation learners to compete confidently in national examinations.",
+"q": "According to the passage, what is the primary transformation brought by digital learning platforms in India?",
+"opts": [
+"Complete replacement of all university professors",
+"Removal of traditional geographical boundaries in accessing higher education",
+"Elimination of national competitive examinations",
+"Mandatory use of only English-language textbooks"
+],
+"ans": 1,
+"tag": "Reading Comprehension"
+},
+{
+"passageTitle": "📖 Passage 1: Digital Education & Academic Equity in India",
+"passage": "The rapid expansion of digital learning platforms in India has transformed higher education by removing traditional geographical boundaries. Students from rural and semi-urban towns can now access curated lectures, mock tests, and open educational resources that were once limited to metropolitan universities. However, technology alone cannot guarantee equitable outcomes. True academic inclusion requires reliable low-bandwidth access, multilingual study materials in regional languages like Odia, Hindi, and Tamil, and active mentorship that helps learners evaluate information critically. When digital tools are paired with empathetic pedagogy and structured assessment, they empower first-generation learners to compete confidently in national examinations.",
+"q": "Why does the author state that 'technology alone cannot guarantee equitable outcomes'?",
+"opts": [
+"Because rural students do not want to use smartphones",
+"Because inclusion also needs low-bandwidth access, multilingual content, and mentorship",
+"Because digital platforms are banned in metropolitan universities",
+"Because mock tests have no role in competitive exams"
+],
+"ans": 1,
+"tag": "Reading Comprehension"
+},
+{
+"passageTitle": "📖 Passage 1: Digital Education & Academic Equity in India",
+"passage": "The rapid expansion of digital learning platforms in India has transformed higher education by removing traditional geographical boundaries. Students from rural and semi-urban towns can now access curated lectures, mock tests, and open educational resources that were once limited to metropolitan universities. However, technology alone cannot guarantee equitable outcomes. True academic inclusion requires reliable low-bandwidth access, multilingual study materials in regional languages like Odia, Hindi, and Tamil, and active mentorship that helps learners evaluate information critically. When digital tools are paired with empathetic pedagogy and structured assessment, they empower first-generation learners to compete confidently in national examinations.",
+"q": "Which regional languages are explicitly mentioned in the passage for multilingual study materials?",
+"opts": [
+"French, German, and Spanish",
+"Odia, Hindi, and Tamil",
+"Sanskrit, Pali, and Prakrit",
+"Marathi, Gujarati, and Punjabi"
+],
+"ans": 1,
+"tag": "Reading Comprehension"
+},
+{
+"passageTitle": "📖 Passage 1: Digital Education & Academic Equity in India",
+"passage": "The rapid expansion of digital learning platforms in India has transformed higher education by removing traditional geographical boundaries. Students from rural and semi-urban towns can now access curated lectures, mock tests, and open educational resources that were once limited to metropolitan universities. However, technology alone cannot guarantee equitable outcomes. True academic inclusion requires reliable low-bandwidth access, multilingual study materials in regional languages like Odia, Hindi, and Tamil, and active mentorship that helps learners evaluate information critically. When digital tools are paired with empathetic pedagogy and structured assessment, they empower first-generation learners to compete confidently in national examinations.",
+"q": "What is the role of 'active mentorship' as described in the passage?",
+"opts": [
+"To help learners evaluate information critically",
+"To restrict students from using open educational resources",
+"To increase internet subscription prices",
+"To limit education to metropolitan cities"
+],
+"ans": 0,
+"tag": "Reading Comprehension"
+},
+{
+"passageTitle": "📖 Passage 1: Digital Education & Academic Equity in India",
+"passage": "The rapid expansion of digital learning platforms in India has transformed higher education by removing traditional geographical boundaries. Students from rural and semi-urban towns can now access curated lectures, mock tests, and open educational resources that were once limited to metropolitan universities. However, technology alone cannot guarantee equitable outcomes. True academic inclusion requires reliable low-bandwidth access, multilingual study materials in regional languages like Odia, Hindi, and Tamil, and active mentorship that helps learners evaluate information critically. When digital tools are paired with empathetic pedagogy and structured assessment, they empower first-generation learners to compete confidently in national examinations.",
+"q": "Who benefits greatly when digital tools are combined with empathetic pedagogy and structured assessment?",
+"opts": [
+"Only international researchers",
+"First-generation learners competing in national examinations",
+"Hardware manufacturing companies exclusively",
+"Only students living in capital cities"
+],
+"ans": 1,
+"tag": "Reading Comprehension"
+},
+{
+"passageTitle": "📖 Passage 1: Digital Education & Academic Equity in India",
+"passage": "The rapid expansion of digital learning platforms in India has transformed higher education by removing traditional geographical boundaries. Students from rural and semi-urban towns can now access curated lectures, mock tests, and open educational resources that were once limited to metropolitan universities. However, technology alone cannot guarantee equitable outcomes. True academic inclusion requires reliable low-bandwidth access, multilingual study materials in regional languages like Odia, Hindi, and Tamil, and active mentorship that helps learners evaluate information critically. When digital tools are paired with empathetic pedagogy and structured assessment, they empower first-generation learners to compete confidently in national examinations.",
+"q": "In the context of the passage, the word 'equitable' most closely means:",
+"opts": [
+"Expensive and exclusive",
+"Fair and impartial",
+"Temporary and unstable",
+"Purely theoretical"
+],
+"ans": 1,
+"tag": "Vocabulary in Context"
+},
+{
+"passageTitle": "📖 Passage 1: Digital Education & Academic Equity in India",
+"passage": "The rapid expansion of digital learning platforms in India has transformed higher education by removing traditional geographical boundaries. Students from rural and semi-urban towns can now access curated lectures, mock tests, and open educational resources that were once limited to metropolitan universities. However, technology alone cannot guarantee equitable outcomes. True academic inclusion requires reliable low-bandwidth access, multilingual study materials in regional languages like Odia, Hindi, and Tamil, and active mentorship that helps learners evaluate information critically. When digital tools are paired with empathetic pedagogy and structured assessment, they empower first-generation learners to compete confidently in national examinations.",
+"q": "What does the phrase 'empathetic pedagogy' suggest in the passage?",
+"opts": [
+"Strict punishment-based teaching",
+"Understanding and learner-sensitive teaching methods",
+"Automated grading without human feedback",
+"Memorization of unrelated facts"
+],
+"ans": 1,
+"tag": "Inference"
+},
+{
+"passageTitle": "📖 Passage 1: Digital Education & Academic Equity in India",
+"passage": "The rapid expansion of digital learning platforms in India has transformed higher education by removing traditional geographical boundaries. Students from rural and semi-urban towns can now access curated lectures, mock tests, and open educational resources that were once limited to metropolitan universities. However, technology alone cannot guarantee equitable outcomes. True academic inclusion requires reliable low-bandwidth access, multilingual study materials in regional languages like Odia, Hindi, and Tamil, and active mentorship that helps learners evaluate information critically. When digital tools are paired with empathetic pedagogy and structured assessment, they empower first-generation learners to compete confidently in national examinations.",
+"q": "Which of the following is NOT listed as a requirement for true academic inclusion in the passage?",
+"opts": [
+"Reliable low-bandwidth access",
+"Multilingual study materials",
+"Active mentorship",
+"Mandatory foreign university degrees"
+],
+"ans": 3,
+"tag": "Reading Comprehension"
+},
+{
+"passageTitle": "📖 Passage 1: Digital Education & Academic Equity in India",
+"passage": "The rapid expansion of digital learning platforms in India has transformed higher education by removing traditional geographical boundaries. Students from rural and semi-urban towns can now access curated lectures, mock tests, and open educational resources that were once limited to metropolitan universities. However, technology alone cannot guarantee equitable outcomes. True academic inclusion requires reliable low-bandwidth access, multilingual study materials in regional languages like Odia, Hindi, and Tamil, and active mentorship that helps learners evaluate information critically. When digital tools are paired with empathetic pedagogy and structured assessment, they empower first-generation learners to compete confidently in national examinations.",
+"q": "What is the overall tone of the author in this passage?",
+"opts": [
+"Sarcastic and dismissive",
+"Balanced, analytical, and constructive",
+"Fearful and pessimistic",
+"Indifferent and uninterested"
+],
+"ans": 1,
+"tag": "Tone & Attitude"
+},
+{
+"passageTitle": "📖 Passage 1: Digital Education & Academic Equity in India",
+"passage": "The rapid expansion of digital learning platforms in India has transformed higher education by removing traditional geographical boundaries. Students from rural and semi-urban towns can now access curated lectures, mock tests, and open educational resources that were once limited to metropolitan universities. However, technology alone cannot guarantee equitable outcomes. True academic inclusion requires reliable low-bandwidth access, multilingual study materials in regional languages like Odia, Hindi, and Tamil, and active mentorship that helps learners evaluate information critically. When digital tools are paired with empathetic pedagogy and structured assessment, they empower first-generation learners to compete confidently in national examinations.",
+"q": "Which title best summarizes the central idea of the passage?",
+"opts": [
+"The Failure of Rural Internet Networks",
+"Why Metropolitan Universities Should Close",
+"Bridging Educational Divides Through Inclusive Digital Learning",
+"History of Printed Textbooks in India"
+],
+"ans": 2,
+"tag": "Main Idea"
+}
+],
+"2": [
+{
+"passageTitle": "📖 Passage 2: Climate Resilience & Sustainable Agriculture",
+"passage": "Erratic monsoons, prolonged heatwaves, and coastal cyclones have made climate resilience a central priority for Indian agriculture. Traditional monoculture farming leaves smallholders highly vulnerable when a single crop fails due to unexpected weather. In contrast, climate-smart agriculture promotes crop diversification, drought-tolerant native millets, micro-irrigation, and organic soil restoration. Community seed banks managed by local women's self-help groups have emerged as vital safeguards, preserving indigenous crop varieties adapted to regional microclimates. Combining scientific weather advisories with ancestral ecological wisdom offers a practical path toward both food security and farmer prosperity.",
+"q": "According to the passage, why has climate resilience become a central priority for Indian agriculture?",
+"opts": [
+"Because farmers stopped growing food crops",
+"Due to erratic monsoons, prolonged heatwaves, and coastal cyclones",
+"Because international trade completely ended",
+"Due to excessive rainfall every single month"
+],
+"ans": 1,
+"tag": "Reading Comprehension"
+},
+{
+"passageTitle": "📖 Passage 2: Climate Resilience & Sustainable Agriculture",
+"passage": "Erratic monsoons, prolonged heatwaves, and coastal cyclones have made climate resilience a central priority for Indian agriculture. Traditional monoculture farming leaves smallholders highly vulnerable when a single crop fails due to unexpected weather. In contrast, climate-smart agriculture promotes crop diversification, drought-tolerant native millets, micro-irrigation, and organic soil restoration. Community seed banks managed by local women's self-help groups have emerged as vital safeguards, preserving indigenous crop varieties adapted to regional microclimates. Combining scientific weather advisories with ancestral ecological wisdom offers a practical path toward both food security and farmer prosperity.",
+"q": "What major risk of traditional monoculture farming is highlighted in the passage?",
+"opts": [
+"It requires too many different types of seeds",
+"Smallholders become highly vulnerable if that single crop fails",
+"It improves soil fertility too rapidly",
+"It eliminates the need for irrigation"
+],
+"ans": 1,
+"tag": "Reading Comprehension"
+},
+{
+"passageTitle": "📖 Passage 2: Climate Resilience & Sustainable Agriculture",
+"passage": "Erratic monsoons, prolonged heatwaves, and coastal cyclones have made climate resilience a central priority for Indian agriculture. Traditional monoculture farming leaves smallholders highly vulnerable when a single crop fails due to unexpected weather. In contrast, climate-smart agriculture promotes crop diversification, drought-tolerant native millets, micro-irrigation, and organic soil restoration. Community seed banks managed by local women's self-help groups have emerged as vital safeguards, preserving indigenous crop varieties adapted to regional microclimates. Combining scientific weather advisories with ancestral ecological wisdom offers a practical path toward both food security and farmer prosperity.",
+"q": "Which of the following is promoted under climate-smart agriculture?",
+"opts": [
+"Heavy chemical monoculture",
+"Deforestation of coastal areas",
+"Crop diversification, native millets, micro-irrigation, and organic soil restoration",
+"Abandoning weather advisories completely"
+],
+"ans": 2,
+"tag": "Reading Comprehension"
+},
+{
+"passageTitle": "📖 Passage 2: Climate Resilience & Sustainable Agriculture",
+"passage": "Erratic monsoons, prolonged heatwaves, and coastal cyclones have made climate resilience a central priority for Indian agriculture. Traditional monoculture farming leaves smallholders highly vulnerable when a single crop fails due to unexpected weather. In contrast, climate-smart agriculture promotes crop diversification, drought-tolerant native millets, micro-irrigation, and organic soil restoration. Community seed banks managed by local women's self-help groups have emerged as vital safeguards, preserving indigenous crop varieties adapted to regional microclimates. Combining scientific weather advisories with ancestral ecological wisdom offers a practical path toward both food security and farmer prosperity.",
+"q": "Who manages the community seed banks mentioned in the passage?",
+"opts": [
+"Multinational software corporations",
+"Local women's self-help groups",
+"Urban real-estate developers",
+"Foreign import agencies"
+],
+"ans": 1,
+"tag": "Reading Comprehension"
+},
+{
+"passageTitle": "📖 Passage 2: Climate Resilience & Sustainable Agriculture",
+"passage": "Erratic monsoons, prolonged heatwaves, and coastal cyclones have made climate resilience a central priority for Indian agriculture. Traditional monoculture farming leaves smallholders highly vulnerable when a single crop fails due to unexpected weather. In contrast, climate-smart agriculture promotes crop diversification, drought-tolerant native millets, micro-irrigation, and organic soil restoration. Community seed banks managed by local women's self-help groups have emerged as vital safeguards, preserving indigenous crop varieties adapted to regional microclimates. Combining scientific weather advisories with ancestral ecological wisdom offers a practical path toward both food security and farmer prosperity.",
+"q": "Why are indigenous crop varieties valuable according to the passage?",
+"opts": [
+"They are naturally adapted to regional microclimates",
+"They can only grow inside glass laboratories",
+"They require no sunlight at all",
+"They are imported from polar regions"
+],
+"ans": 0,
+"tag": "Reading Comprehension"
+},
+{
+"passageTitle": "📖 Passage 2: Climate Resilience & Sustainable Agriculture",
+"passage": "Erratic monsoons, prolonged heatwaves, and coastal cyclones have made climate resilience a central priority for Indian agriculture. Traditional monoculture farming leaves smallholders highly vulnerable when a single crop fails due to unexpected weather. In contrast, climate-smart agriculture promotes crop diversification, drought-tolerant native millets, micro-irrigation, and organic soil restoration. Community seed banks managed by local women's self-help groups have emerged as vital safeguards, preserving indigenous crop varieties adapted to regional microclimates. Combining scientific weather advisories with ancestral ecological wisdom offers a practical path toward both food security and farmer prosperity.",
+"q": "In the passage, what does the word 'erratic' mean?",
+"opts": [
+"Completely predictable and regular",
+"Unpredictable and irregular",
+"Extremely cold and dry",
+"Beneficial and steady"
+],
+"ans": 1,
+"tag": "Vocabulary in Context"
+},
+{
+"passageTitle": "📖 Passage 2: Climate Resilience & Sustainable Agriculture",
+"passage": "Erratic monsoons, prolonged heatwaves, and coastal cyclones have made climate resilience a central priority for Indian agriculture. Traditional monoculture farming leaves smallholders highly vulnerable when a single crop fails due to unexpected weather. In contrast, climate-smart agriculture promotes crop diversification, drought-tolerant native millets, micro-irrigation, and organic soil restoration. Community seed banks managed by local women's self-help groups have emerged as vital safeguards, preserving indigenous crop varieties adapted to regional microclimates. Combining scientific weather advisories with ancestral ecological wisdom offers a practical path toward both food security and farmer prosperity.",
+"q": "What two elements does the author recommend combining at the end of the passage?",
+"opts": [
+"Industrial mining and urban construction",
+"Scientific weather advisories and ancestral ecological wisdom",
+"Monoculture farming and synthetic pesticides",
+"High-interest loans and export bans"
+],
+"ans": 1,
+"tag": "Reading Comprehension"
+},
+{
+"passageTitle": "📖 Passage 2: Climate Resilience & Sustainable Agriculture",
+"passage": "Erratic monsoons, prolonged heatwaves, and coastal cyclones have made climate resilience a central priority for Indian agriculture. Traditional monoculture farming leaves smallholders highly vulnerable when a single crop fails due to unexpected weather. In contrast, climate-smart agriculture promotes crop diversification, drought-tolerant native millets, micro-irrigation, and organic soil restoration. Community seed banks managed by local women's self-help groups have emerged as vital safeguards, preserving indigenous crop varieties adapted to regional microclimates. Combining scientific weather advisories with ancestral ecological wisdom offers a practical path toward both food security and farmer prosperity.",
+"q": "What can be inferred about native millets from the passage?",
+"opts": [
+"They are well-suited to withstand dry, low-rainfall conditions",
+"They can only be grown during cyclones",
+"They destroy organic soil nutrients",
+"They are banned by women's self-help groups"
+],
+"ans": 0,
+"tag": "Inference"
+},
+{
+"passageTitle": "📖 Passage 2: Climate Resilience & Sustainable Agriculture",
+"passage": "Erratic monsoons, prolonged heatwaves, and coastal cyclones have made climate resilience a central priority for Indian agriculture. Traditional monoculture farming leaves smallholders highly vulnerable when a single crop fails due to unexpected weather. In contrast, climate-smart agriculture promotes crop diversification, drought-tolerant native millets, micro-irrigation, and organic soil restoration. Community seed banks managed by local women's self-help groups have emerged as vital safeguards, preserving indigenous crop varieties adapted to regional microclimates. Combining scientific weather advisories with ancestral ecological wisdom offers a practical path toward both food security and farmer prosperity.",
+"q": "The word 'vulnerable' in the second sentence is opposite in meaning to:",
+"opts": [
+"Exposed",
+"Resilient",
+"Fragile",
+"Defenseless"
+],
+"ans": 1,
+"tag": "Vocabulary in Context"
+},
+{
+"passageTitle": "📖 Passage 2: Climate Resilience & Sustainable Agriculture",
+"passage": "Erratic monsoons, prolonged heatwaves, and coastal cyclones have made climate resilience a central priority for Indian agriculture. Traditional monoculture farming leaves smallholders highly vulnerable when a single crop fails due to unexpected weather. In contrast, climate-smart agriculture promotes crop diversification, drought-tolerant native millets, micro-irrigation, and organic soil restoration. Community seed banks managed by local women's self-help groups have emerged as vital safeguards, preserving indigenous crop varieties adapted to regional microclimates. Combining scientific weather advisories with ancestral ecological wisdom offers a practical path toward both food security and farmer prosperity.",
+"q": "Which of the following is the most appropriate conclusion supported by the passage?",
+"opts": [
+"Farmers should abandon agriculture due to cyclones",
+"Blending modern science with traditional community practices strengthens sustainable farming",
+"Only single-crop farming can ensure food security",
+"Weather forecasting is irrelevant to rural livelihoods"
+],
+"ans": 1,
+"tag": "Main Idea"
+}
+],
+"3": [
+{
+"passageTitle": "📖 Passage 3: Artificial Intelligence Ethics & Human Creativity",
+"passage": "Generative Artificial Intelligence has rapidly entered classrooms, newsrooms, and research laboratories, automating tasks ranging from summarizing documents to drafting code. While AI accelerates productivity, scholars warn against passive over-reliance that can erode original analytical thinking. Ethical deployment demands transparency about AI-assisted content, strict verification of factual claims to prevent 'hallucinations', and protection of intellectual property. Crucially, machines process statistical patterns in past data, whereas human creativity springs from lived emotion, moral responsibility, and cultural memory. Therefore, the healthiest future is not human versus machine, but human-centered collaboration guided by critical judgment.",
+"q": "According to the passage, what risk do scholars warn about regarding Generative AI?",
+"opts": [
+"AI will run out of electricity within a week",
+"Passive over-reliance on AI can erode original analytical thinking",
+"AI cannot summarize any documents",
+"Scholars believe AI should never be used in laboratories"
+],
+"ans": 1,
+"tag": "Reading Comprehension"
+},
+{
+"passageTitle": "📖 Passage 3: Artificial Intelligence Ethics & Human Creativity",
+"passage": "Generative Artificial Intelligence has rapidly entered classrooms, newsrooms, and research laboratories, automating tasks ranging from summarizing documents to drafting code. While AI accelerates productivity, scholars warn against passive over-reliance that can erode original analytical thinking. Ethical deployment demands transparency about AI-assisted content, strict verification of factual claims to prevent 'hallucinations', and protection of intellectual property. Crucially, machines process statistical patterns in past data, whereas human creativity springs from lived emotion, moral responsibility, and cultural memory. Therefore, the healthiest future is not human versus machine, but human-centered collaboration guided by critical judgment.",
+"q": "Why does the passage emphasize 'strict verification of factual claims'?",
+"opts": [
+"To slow down internet speeds",
+"To prevent AI-generated factual errors known as 'hallucinations'",
+"To remove all human editors from newsrooms",
+"To avoid using statistical data altogether"
+],
+"ans": 1,
+"tag": "Reading Comprehension"
+},
+{
+"passageTitle": "📖 Passage 3: Artificial Intelligence Ethics & Human Creativity",
+"passage": "Generative Artificial Intelligence has rapidly entered classrooms, newsrooms, and research laboratories, automating tasks ranging from summarizing documents to drafting code. While AI accelerates productivity, scholars warn against passive over-reliance that can erode original analytical thinking. Ethical deployment demands transparency about AI-assisted content, strict verification of factual claims to prevent 'hallucinations', and protection of intellectual property. Crucially, machines process statistical patterns in past data, whereas human creativity springs from lived emotion, moral responsibility, and cultural memory. Therefore, the healthiest future is not human versus machine, but human-centered collaboration guided by critical judgment.",
+"q": "How does the passage distinguish machine processing from human creativity?",
+"opts": [
+"Machines rely on statistical patterns in past data, while human creativity comes from lived emotion, moral responsibility, and cultural memory",
+"Machines have deeper cultural memory than humans",
+"Humans only process statistical patterns without emotion",
+"There is no difference between the two"
+],
+"ans": 0,
+"tag": "Reading Comprehension"
+},
+{
+"passageTitle": "📖 Passage 3: Artificial Intelligence Ethics & Human Creativity",
+"passage": "Generative Artificial Intelligence has rapidly entered classrooms, newsrooms, and research laboratories, automating tasks ranging from summarizing documents to drafting code. While AI accelerates productivity, scholars warn against passive over-reliance that can erode original analytical thinking. Ethical deployment demands transparency about AI-assisted content, strict verification of factual claims to prevent 'hallucinations', and protection of intellectual property. Crucially, machines process statistical patterns in past data, whereas human creativity springs from lived emotion, moral responsibility, and cultural memory. Therefore, the healthiest future is not human versus machine, but human-centered collaboration guided by critical judgment.",
+"q": "Which of the following is mentioned as a requirement for ethical deployment of AI?",
+"opts": [
+"Hiding the use of AI from readers",
+"Ignoring copyright and intellectual property",
+"Transparency about AI-assisted content",
+"Replacing moral responsibility with automation"
+],
+"ans": 2,
+"tag": "Reading Comprehension"
+},
+{
+"passageTitle": "📖 Passage 3: Artificial Intelligence Ethics & Human Creativity",
+"passage": "Generative Artificial Intelligence has rapidly entered classrooms, newsrooms, and research laboratories, automating tasks ranging from summarizing documents to drafting code. While AI accelerates productivity, scholars warn against passive over-reliance that can erode original analytical thinking. Ethical deployment demands transparency about AI-assisted content, strict verification of factual claims to prevent 'hallucinations', and protection of intellectual property. Crucially, machines process statistical patterns in past data, whereas human creativity springs from lived emotion, moral responsibility, and cultural memory. Therefore, the healthiest future is not human versus machine, but human-centered collaboration guided by critical judgment.",
+"q": "In the context of the passage, the word 'erode' most closely means:",
+"opts": [
+"Gradually weaken or wear away",
+"Rapidly strengthen",
+"Permanently duplicate",
+"Publicly celebrate"
+],
+"ans": 0,
+"tag": "Vocabulary in Context"
+},
+{
+"passageTitle": "📖 Passage 3: Artificial Intelligence Ethics & Human Creativity",
+"passage": "Generative Artificial Intelligence has rapidly entered classrooms, newsrooms, and research laboratories, automating tasks ranging from summarizing documents to drafting code. While AI accelerates productivity, scholars warn against passive over-reliance that can erode original analytical thinking. Ethical deployment demands transparency about AI-assisted content, strict verification of factual claims to prevent 'hallucinations', and protection of intellectual property. Crucially, machines process statistical patterns in past data, whereas human creativity springs from lived emotion, moral responsibility, and cultural memory. Therefore, the healthiest future is not human versus machine, but human-centered collaboration guided by critical judgment.",
+"q": "Which three environments are explicitly mentioned as places where Generative AI has entered?",
+"opts": [
+"Factories, mines, and airports",
+"Classrooms, newsrooms, and research laboratories",
+"Hospitals, courts, and banks",
+"Stadiums, theaters, and farms"
+],
+"ans": 1,
+"tag": "Reading Comprehension"
+},
+{
+"passageTitle": "📖 Passage 3: Artificial Intelligence Ethics & Human Creativity",
+"passage": "Generative Artificial Intelligence has rapidly entered classrooms, newsrooms, and research laboratories, automating tasks ranging from summarizing documents to drafting code. While AI accelerates productivity, scholars warn against passive over-reliance that can erode original analytical thinking. Ethical deployment demands transparency about AI-assisted content, strict verification of factual claims to prevent 'hallucinations', and protection of intellectual property. Crucially, machines process statistical patterns in past data, whereas human creativity springs from lived emotion, moral responsibility, and cultural memory. Therefore, the healthiest future is not human versus machine, but human-centered collaboration guided by critical judgment.",
+"q": "What does the author envision as the 'healthiest future'?",
+"opts": [
+"A fierce conflict of human versus machine",
+"Total ban on computers in education",
+"Human-centered collaboration guided by critical judgment",
+"Allowing machines to make all moral decisions"
+],
+"ans": 2,
+"tag": "Reading Comprehension"
+},
+{
+"passageTitle": "📖 Passage 3: Artificial Intelligence Ethics & Human Creativity",
+"passage": "Generative Artificial Intelligence has rapidly entered classrooms, newsrooms, and research laboratories, automating tasks ranging from summarizing documents to drafting code. While AI accelerates productivity, scholars warn against passive over-reliance that can erode original analytical thinking. Ethical deployment demands transparency about AI-assisted content, strict verification of factual claims to prevent 'hallucinations', and protection of intellectual property. Crucially, machines process statistical patterns in past data, whereas human creativity springs from lived emotion, moral responsibility, and cultural memory. Therefore, the healthiest future is not human versus machine, but human-centered collaboration guided by critical judgment.",
+"q": "What can be inferred about a student who copies AI-generated essays without verifying or thinking?",
+"opts": [
+"They are practicing ideal human-centered collaboration",
+"They risk weakening their own original analytical thinking",
+"They are protecting intellectual property",
+"They are eliminating AI hallucinations automatically"
+],
+"ans": 1,
+"tag": "Inference"
+},
+{
+"passageTitle": "📖 Passage 3: Artificial Intelligence Ethics & Human Creativity",
+"passage": "Generative Artificial Intelligence has rapidly entered classrooms, newsrooms, and research laboratories, automating tasks ranging from summarizing documents to drafting code. While AI accelerates productivity, scholars warn against passive over-reliance that can erode original analytical thinking. Ethical deployment demands transparency about AI-assisted content, strict verification of factual claims to prevent 'hallucinations', and protection of intellectual property. Crucially, machines process statistical patterns in past data, whereas human creativity springs from lived emotion, moral responsibility, and cultural memory. Therefore, the healthiest future is not human versus machine, but human-centered collaboration guided by critical judgment.",
+"q": "Which word in the passage refers to openly disclosing when AI was used to assist in creating work?",
+"opts": [
+"Hallucinations",
+"Productivity",
+"Transparency",
+"Automation"
+],
+"ans": 2,
+"tag": "Vocabulary in Context"
+},
+{
+"passageTitle": "📖 Passage 3: Artificial Intelligence Ethics & Human Creativity",
+"passage": "Generative Artificial Intelligence has rapidly entered classrooms, newsrooms, and research laboratories, automating tasks ranging from summarizing documents to drafting code. While AI accelerates productivity, scholars warn against passive over-reliance that can erode original analytical thinking. Ethical deployment demands transparency about AI-assisted content, strict verification of factual claims to prevent 'hallucinations', and protection of intellectual property. Crucially, machines process statistical patterns in past data, whereas human creativity springs from lived emotion, moral responsibility, and cultural memory. Therefore, the healthiest future is not human versus machine, but human-centered collaboration guided by critical judgment.",
+"q": "Which best describes the author's perspective on Generative AI?",
+"opts": [
+"Unconditionally optimistic without any caution",
+"Cautiously supportive, advocating ethical and human-guided use",
+"Completely hostile to all digital technology",
+"Unaware of how AI functions"
+],
+"ans": 1,
+"tag": "Tone & Attitude"
+}
+],
+"4": [],
+"5": [],
+"6": [],
+"7": [],
+"8": [],
+"9": [],
+"10": [],
+"11": [],
+"12": [],
+"13": [],
+"14": [],
+"15": [],
+"16": [],
+"17": [],
+"18": [],
+"19": [],
+"20": [],
+"21": [],
+"22": [],
+"23": [],
+"24": [],
+"25": [],
+"26": [],
+"27": [],
+"28": [],
+"29": [],
+"30": []
+}
+}
