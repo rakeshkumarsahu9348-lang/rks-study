@@ -1,308 +1,1101 @@
-{
-"app": "RKS study (UGC/NET/JRF)",
-"paperKey": "paper1",
-"unitNumber": 2,
-"unitTitle": "Unit 2: Research Aptitude",
-"totalSets": 35,
-"sets": {
-"1": [
-{"q": "Which type of research is primarily conducted to solve an immediate, localized classroom or institutional problem through a cyclical process of Plan, Act, Observe, and Reflect?", "opts": ["Fundamental Research", "Historical Research", "Action Research", "Ethnographic Research"], "ans": 2, "tag": "Types of Research"},
-{"q": "Research aimed solely at expanding fundamental knowledge and formulating universal theories without immediate practical application is called:", "opts": ["Fundamental (Basic) Research", "Applied Research", "Action Research", "Evaluative Research"], "ans": 0, "tag": "Types of Research"},
-{"q": "In which research method does the investigator study the effect after the independent variable has already occurred, without direct manipulation?", "opts": ["True Experimental Research", "Ex-post facto Research", "Action Research", "Laboratory Experiment"], "ans": 1, "tag": "Methods of Research"},
-{"q": "The philosophical paradigm of 'Positivism' in research relies primarily on:", "opts": ["Personal intuition and subjective feelings", "Mythological interpretation of events", "Unstructured storytelling without evidence", "Empirical observation, objectivity, and quantitative measurement"], "ans": 3, "tag": "Research Paradigms"},
-{"q": "Which qualitative research design involves an in-depth, immersive study of the culture and shared patterns of a specific social group over an extended period?", "opts": ["Survey Research", "Ethnography", "Correlational Research", "Quasi-experimental Research"], "ans": 1, "tag": "Qualitative Research"},
-{"q": "'Phenomenology' as a qualitative research approach focuses primarily on:", "opts": ["Understanding the lived experiences of individuals regarding a specific phenomenon", "Testing mathematical hypotheses in a lab", "Comparing historical archives from two centuries", "Measuring large-scale census data"], "ans": 0, "tag": "Qualitative Research"},
-{"q": "In 'Grounded Theory' research (developed by Glaser and Strauss), the main objective is to:", "opts": ["Prove an existing theory using only deductive logic", "Summarize newspaper articles chronologically", "Generate or discover a theory inductively from systematically collected data", "Measure the physical properties of soil"], "ans": 2, "tag": "Qualitative Research"},
-{"q": "A study that tracks the same group of participants repeatedly over several years to observe developmental changes is known as:", "opts": ["Cross-sectional Research", "Longitudinal Research", "Exploratory Research", "Diagnostic Research"], "ans": 1, "tag": "Research Designs"},
-{"q": "Which type of research evaluates the past by critically examining primary and secondary documents using external and internal criticism?", "opts": ["Experimental Research", "Descriptive Survey", "Action Research", "Historical Research"], "ans": 3, "tag": "Methods of Research"},
-{"q": "In a 'True Experimental Research' design, which three elements are strictly essential?", "opts": ["Manipulation of independent variable, Control group, and Randomization", "Open-ended interviews, Field notes, and Purposive sampling", "Secondary data, Archival records, and Content analysis", "Snowball sampling, Case study, and Observation"], "ans": 0, "tag": "Experimental Research"}
-],
-"2": [
-{"q": "In an experimental study testing the effect of a new teaching app on students' math scores, the 'new teaching app' is the:", "opts": ["Independent Variable", "Dependent Variable", "Criterion Variable", "Outcome Variable"], "ans": 0, "tag": "Variables"},
-{"q": "An unmeasured outside factor that systematically varies with the independent variable and distorts the observed effect on the dependent variable is called:", "opts": ["Dependent Variable", "Categorical Variable", "Confounding (Extraneous) Variable", "Constant Factor"], "ans": 2, "tag": "Variables"},
-{"q": "Which hypothesis states that there is no statistically significant difference or relationship between the variables being studied?", "opts": ["Directional Hypothesis", "Null Hypothesis (H0)", "Research Hypothesis (H1)", "Complex Hypothesis"], "ans": 1, "tag": "Hypothesis Testing"},
-{"q": "A 'Type I Error' (Alpha error) in hypothesis testing occurs when the researcher:", "opts": ["Rejects a true Null Hypothesis", "Accepts a true Null Hypothesis", "Fails to reject a false Null Hypothesis", "Rejects a false Null Hypothesis"], "ans": 0, "tag": "Hypothesis Testing"},
-{"q": "A 'Type II Error' (Beta error) in hypothesis testing happens when the researcher:", "opts": ["Rejects a true Null Hypothesis", "Uses a sample size that is too large", "Collects data using a questionnaire", "Fails to reject (accepts) a false Null Hypothesis"], "ans": 3, "tag": "Hypothesis Testing"},
-{"q": "Which of the following is a 'Probability Sampling' technique where the population is divided into homogeneous subgroups before random selection?", "opts": ["Convenience Sampling", "Quota Sampling", "Stratified Random Sampling", "Purposive Sampling"], "ans": 2, "tag": "Sampling"},
-{"q": "When a researcher studying a hidden or hard-to-reach population asks initial participants to refer other eligible subjects, the technique is called:", "opts": ["Cluster Sampling", "Snowball Sampling", "Systematic Sampling", "Simple Random Sampling"], "ans": 1, "tag": "Sampling"},
-{"q": "In measurement scales, which scale possesses an 'absolute zero' point, allowing meaningful calculation of ratios (e.g., height, weight, income)?", "opts": ["Nominal Scale", "Ordinal Scale", "Interval Scale", "Ratio Scale"], "ans": 3, "tag": "Measurement Scales"},
-{"q": "When a research instrument accurately measures the specific theoretical construct it is intended to measure, it demonstrates high:", "opts": ["Test-retest Reliability", "Construct Validity", "Split-half Reliability", "Sampling Error"], "ans": 1, "tag": "Validity & Reliability"},
-{"q": "In research methodology, 'Triangulation' refers to:", "opts": ["Drawing triangles to plot statistical graphs", "Selecting exactly three participants for a study", "Using multiple data sources, methods, or investigators to cross-verify findings", "Deleting three outliers from a dataset"], "ans": 2, "tag": "Research Quality"}
-],
-"3": [
-{"q": "Which citation and referencing style is most commonly used in Social Sciences, Education, and Psychology?", "opts": ["APA Style (American Psychological Association)", "IEEE Style", "Vancouver Style", "Bluebook Style"], "ans": 0, "tag": "Thesis & Referencing"},
-{"q": "In academic footnotes and citations, the Latin abbreviation 'Ibid.' (Ibidem) signifies:", "opts": ["See the bibliography at the end", "The author is unknown", "In the exact same source as the immediately preceding citation", "Translated from another language"], "ans": 2, "tag": "Thesis & Referencing"},
-{"q": "The Latin abbreviation 'et al.' used in in-text citations stands for 'et alii', which means:", "opts": ["For example", "And others", "In the place cited", "That is to say"], "ans": 1, "tag": "Thesis & Referencing"},
-{"q": "Which of the following is an open-source reference management software widely used by researchers to organize citations and bibliographies?", "opts": ["Photoshop", "VLC Media Player", "AutoCAD", "Zotero"], "ans": 3, "tag": "ICT in Research"},
-{"q": "'Shodhganga', maintained by INFLIBNET Centre in India, is a national digital repository of:", "opts": ["Indian Electronic Theses and Dissertations (ETDs)", "Primary school textbooks", "Railway timetables and maps", "Weather satellite images"], "ans": 0, "tag": "ICT in Research"},
-{"q": "Which statistical software package is most widely used in social science research for ANOVA, regression, and factor analysis?", "opts": ["MS Paint", "Notepad++", "SPSS", "WinRAR"], "ans": 2, "tag": "ICT in Research"},
-{"q": "According to the UGC (Promotion of Academic Integrity and Prevention of Plagiarism) Regulations, 2018, similarity up to what percentage falls under 'Level 0' (minor similarities, no penalty)?", "opts": ["Up to 10%", "Up to 25%", "Up to 40%", "Up to 50%"], "ans": 0, "tag": "Research Ethics"},
-{"q": "Under the UGC Plagiarism Regulations 2018, 'Level 2' plagiarism corresponds to which range of similarity?", "opts": ["Up to 10%", "Above 10% to 40%", "Above 40% to 60%", "Above 60%"], "ans": 2, "tag": "Research Ethics"},
-{"q": "Which ethical principle in human-subject research requires that participants are fully briefed on the study's purpose, risks, and right to withdraw before participating?", "opts": ["Data Falsification", "Informed Consent", "Salami Slicing", "Double-blind Review"], "ans": 1, "tag": "Research Ethics"},
-{"q": "The unethical practice of inventing fake research data or results and recording or reporting them as genuine is termed:", "opts": ["Peer Review", "Citation", "Replication", "Fabrication"], "ans": 3, "tag": "Research Ethics"}
-],
-"4": [
-{"q": "What is the exact logical sequence of steps in the Scientific Research Process?", "opts": ["Formulating Problem → Literature Review → Hypothesis Formulation → Research Design → Data Collection → Data Analysis → Report Writing", "Data Collection → Report Writing → Hypothesis Formulation → Literature Review → Problem Identification", "Hypothesis Testing → Data Analysis → Problem Formulation → Sampling → Conclusion", "Literature Review → Report Writing → Sampling → Problem Identification → Data Collection"], "ans": 0, "tag": "Steps of Research"},
-{"q": "A 'Post-Positivist' research paradigm differs from strict Positivism because Post-Positivism recognizes that:", "opts": ["Reality can only be known probabilistically and researcher values/biases may subtly influence observation", "Empirical evidence is completely useless", "Only mythological texts hold truth", "Quantitative measurement should be banned"], "ans": 0, "tag": "Research Paradigms"},
-{"q": "Which qualitative research method involves an intensive, holistic investigation of a single bounded system (such as one institution, individual, or unique event) using multiple evidence sources?", "opts": ["Case Study Method", "Cross-Sectional Survey", "Factorial Experiment", "Meta-Analysis"], "ans": 0, "tag": "Qualitative Methods"},
-{"q": "In Kurt Lewin's Action Research model, the four iterative phases proceed in which exact order?", "opts": ["Plan → Act → Observe → Reflect", "Observe → Reflect → Act → Plan", "Act → Plan → Reflect → Observe", "Reflect → Act → Plan → Observe"], "ans": 0, "tag": "Action Research"},
-{"q": "Which type of research combines both quantitative and qualitative data collection and analysis within a single study to gain deeper insight?", "opts": ["Mixed-Methods Research", "Pure Historical Research", "Ex-post Facto Research", "Monographic Research"], "ans": 0, "tag": "Research Approaches"},
-{"q": "In a 'Quasi-Experimental Design', which essential feature of a True Experiment is missing?", "opts": ["Random assignment of participants to experimental and control groups", "A dependent variable", "Data collection", "A research question"], "ans": 0, "tag": "Experimental Design"},
-{"q": "What is 'Exploratory Research' primarily designed to accomplish?", "opts": ["Clarify ambiguous problems, gain preliminary insights, and formulate precise hypotheses for future formal investigation", "Establish final causal proof in a laboratory", "Conduct a mandatory national population census", "Evaluate employee annual appraisals"], "ans": 0, "tag": "Types of Research"},
-{"q": "In Historical Research, 'External Criticism' of a document is conducted to verify its:", "opts": ["Authenticity and genuineness (whether the document is original and not a forgery)", "Literary style and emotional tone", "Accuracy and truthfulness of the statements inside the text", "Current market selling price"], "ans": 0, "tag": "Historical Research"},
-{"q": "In Historical Research, 'Internal Criticism' examines the:", "opts": ["Paper quality and ink age", "Credibility, accuracy, and trustworthiness of the content within the authentic document", "Library shelf number", "Author's handwriting neatness"], "ans": 1, "tag": "Historical Research"},
-{"q": "What is 'Meta-Analysis' in research?", "opts": ["A quantitative statistical technique that synthesizes and combines results from multiple independent studies on the same research question", "An interview with a single participant", "A pilot study on 5 students", "A qualitative diary analysis"], "ans": 0, "tag": "Research Synthesis"}
-],
-"5": [
-{"q": "Which sampling technique selects every k-th element from a numbered sampling frame after a random start?", "opts": ["Systematic Sampling", "Snowball Sampling", "Quota Sampling", "Convenience Sampling"], "ans": 0, "tag": "Probability Sampling"},
-{"q": "When a researcher divides a large geographical area into naturally occurring groups (such as districts or schools) and randomly selects entire groups for study, it is called:", "opts": ["Cluster Sampling", "Stratified Sampling", "Purposive (Judgmental) Sampling", "Accidental Sampling"], "ans": 0, "tag": "Probability Sampling"},
-{"q": "Which of the following is a 'Non-Probability Sampling' method where the researcher deliberately selects information-rich cases based on specific expertise or criteria?", "opts": ["Purposive (Judgmental) Sampling", "Simple Random Sampling", "Stratified Random Sampling", "Multi-stage Random Sampling"], "ans": 0, "tag": "Non-Probability Sampling"},
-{"q": "What happens to 'Sampling Error' as the sample size increases (assuming random selection)?", "opts": ["Sampling error decreases", "Sampling error increases exponentially", "Sampling error remains permanently fixed at 50%", "Sampling error becomes identical to non-sampling error"], "ans": 0, "tag": "Sampling Theory"},
-{"q": "Which measurement scale categorizes data into mutually exclusive labels without any quantitative order or ranking (e.g., Gender, Blood Group, Pin Code)?", "opts": ["Nominal Scale", "Ordinal Scale", "Interval Scale", "Ratio Scale"], "ans": 0, "tag": "Measurement Scales"},
-{"q": "Temperature measured in Celsius or Fahrenheit (where zero is arbitrary rather than an absolute absence of heat) belongs to which scale of measurement?", "opts": ["Interval Scale", "Ratio Scale", "Nominal Scale", "Ordinal Scale"], "ans": 0, "tag": "Measurement Scales"},
-{"q": "Which parametric statistical test is used to compare the means of THREE or more independent groups simultaneously?", "opts": ["One-Way ANOVA (Analysis of Variance)", "Chi-Square Test", "Mann-Whitney U Test", "Spearman Rank Correlation"], "ans": 0, "tag": "Inferential Statistics"},
-{"q": "Which non-parametric test is most appropriate for testing whether there is a significant association between two categorical (nominal) variables?", "opts": ["Chi-Square (χ²) Test", "Student's t-test", "Pearson's r", "Multiple Linear Regression"], "ans": 0, "tag": "Non-Parametric Tests"},
-{"q": "In hypothesis testing, if the obtained p-value is 0.02 and the researcher's significance level (alpha) is set at 0.05, what decision should be made?", "opts": ["Reject the Null Hypothesis (H0) because p < 0.05", "Fail to reject the Null Hypothesis (H0)", "Discard the dataset", "Increase alpha to 0.50"], "ans": 0, "tag": "Hypothesis Testing"},
-{"q": "Which experimental threat to 'Internal Validity' occurs when participants drop out unevenly from the experimental and control groups during a longitudinal study?", "opts": ["Experimental Mortality (Attrition)", "Maturation", "Instrumentation", "Statistical Regression"], "ans": 0, "tag": "Experimental Validity"}
-],
-"6": [
-{"q": "In a standard PhD thesis or research report, which section provides a concise 200–300 word summary of the problem, methodology, major findings, and conclusion?", "opts": ["Abstract", "Appendix", "Bibliography", "Glossary"], "ans": 0, "tag": "Thesis Writing"},
-{"q": "In academic writing, what is the key difference between 'References' and a 'Bibliography'?", "opts": ["References list only sources explicitly cited in the text, whereas a Bibliography may also include background works consulted but not directly cited", "References are written in alphabetical order while a Bibliography is written randomly", "References are only for books while Bibliography is only for websites", "There is zero difference between them"], "ans": 0, "tag": "Thesis & Referencing"},
-{"q": "In MLA (Modern Language Association) 9th edition formatting, which style of in-text citation is standard?", "opts": ["Author-Page format (e.g., (Senapati 45))", "Author-Year-Page format with comma (e.g., (Senapati, 1898, p. 45))", "Numbered superscript footnotes only", "URL-only citations"], "ans": 0, "tag": "Citation Styles"},
-{"q": "What is 'Salami Slicing' in academic publishing ethics?", "opts": ["Improperly splitting data from a single research study into multiple minimal publishable articles to artificially inflate publication count", "Collaborating with international co-authors", "Using statistical software to clean outliers", "Publishing an open-access dataset"], "ans": 0, "tag": "Publication Ethics"},
-{"q": "Under the UGC Plagiarism Regulations (2018), what penalty applies to a student if their thesis shows 'Level 3' plagiarism (similarity above 60%)?", "opts": ["Registration for that program shall be cancelled", "Revised script must be resubmitted within 6 months", "Debarred from submitting revised script for 1 year", "No penalty is imposed"], "ans": 0, "tag": "UGC Plagiarism Rules"},
-{"q": "Under UGC Plagiarism Regulations (2018), 'Level 1' plagiarism (similarity above 10% to 40%) requires a student to:", "opts": ["Submit a revised script within a stipulated time period not exceeding 6 months", "Face immediate degree cancellation", "Pay a ₹50,000 fine", "Wait 3 years before resubmission"], "ans": 0, "tag": "UGC Plagiarism Rules"},
-{"q": "What is 'Self-Plagiarism' (Text Recycling)?", "opts": ["Reusing substantial parts of one's own previously published work as if it were brand-new original research without proper citation or disclosure", "Quoting another author with proper quotation marks", "Writing a summary of one's own thesis in the Abstract", "Citing one's own earlier paper accurately"], "ans": 0, "tag": "Research Ethics"},
-{"q": "What does 'Double-Blind Peer Review' mean in scholarly journals?", "opts": ["Neither the author(s) nor the reviewer(s) know each other's identities during the review process", "Two reviewers reject every manuscript automatically", "The editor publishes papers without reading them", "Only visually impaired scholars review the paper"], "ans": 0, "tag": "Scholarly Publishing"},
-{"q": "What does a journal's 'Impact Factor' (calculated by Clarivate Journal Citation Reports) measure?", "opts": ["The average number of citations received per paper published in that journal during the two preceding years", "The total number of pages printed in a year", "The subscription fee charged to universities", "The number of editors on the board"], "ans": 0, "tag": "Research Metrics"},
-{"q": "A researcher has an 'h-index' of 12. What does this bibliometric indicator signify?", "opts": ["The researcher has published at least 12 papers that have each been cited at least 12 times", "The researcher has published exactly 12 papers in total", "The researcher has 12 co-authors", "The researcher's papers have been cited 12 times in total"], "ans": 0, "tag": "Research Metrics"}
-],
-"7": [
-{"q": "Which research paradigm emphasizes understanding subjective human meanings, social constructions, and cultural contexts rather than universal quantitative laws?", "opts": ["Positivism", "Interpretivism / Constructivism", "Strict Empiricism", "Logical Atomism"], "ans": 1, "tag": "Research Paradigms"},
-{"q": "In research philosophy, 'Ontology' deals primarily with:", "opts": ["The nature of reality and what exists to be known", "Statistical sampling formulas", "Citation formatting rules", "Laboratory safety equipment"], "ans": 0, "tag": "Research Philosophy"},
-{"q": "'Epistemology' in research methodology refers to the study of:", "opts": ["The nature, origin, and limits of valid knowledge and how we know what we know", "Ethical values in clinical trials", "Software programming languages", "Library classification numbers"], "ans": 0, "tag": "Research Philosophy"},
-{"q": "Which philosophical branch of research examines the role of the researcher's personal values and ethical biases in the inquiry process?", "opts": ["Ontology", "Axiology", "Methodology", "Taxonomy"], "ans": 1, "tag": "Research Philosophy"},
-{"q": "A 'Cross-Sectional Research' design collects data:", "opts": ["From a single cohort repeatedly over 20 years", "From different age or demographic groups at a single point in time", "Only from historical manuscripts", "Exclusively in physics laboratories"], "ans": 1, "tag": "Research Designs"},
-{"q": "What is 'Diagnostic Research' primarily aimed at?", "opts": ["Identifying the underlying frequency and root causes of a specific problem or condition", "Formulating abstract metaphysical theories", "Predicting stock market prices", "Translating ancient texts"], "ans": 0, "tag": "Types of Research"},
-{"q": "In 'Descriptive Research', the primary goal of the researcher is to:", "opts": ["Manipulate variables to prove cause-and-effect", "Accurately portray the characteristics, frequencies, or current status of a population or phenomenon as it exists", "Create fictional narratives", "Eliminate all control variables"], "ans": 1, "tag": "Types of Research"},
-{"q": "Which type of research evaluates the merit, worth, or effectiveness of an existing educational program, policy, or social intervention?", "opts": ["Evaluative Research", "Pure Mathematical Research", "Ethnomethodology", "Phenomenology"], "ans": 0, "tag": "Types of Research"},
-{"q": "'Empirical Research' is strictly characterized by reliance on:", "opts": ["Direct observation, measurable experience, and verifiable evidence rather than pure speculation", "Authority and tradition alone", "Unverified personal opinions", "Literary imagination"], "ans": 0, "tag": "Characteristics of Research"},
-{"q": "What does 'Replicability' mean as a hallmark of scientific research?", "opts": ["Copying another researcher's thesis word-for-word", "Another independent researcher can repeat the study using the same procedures and obtain consistent results", "Publishing the same paper in two journals", "Using only one participant"], "ans": 1, "tag": "Characteristics of Research"}
-],
-"8": [
-{"q": "In a research study examining how 'Study Hours' affect 'Exam Scores' depending on 'Sleep Quality', 'Sleep Quality' acts as a:", "opts": ["Moderator Variable", "Dependent Variable", "Criterion Variable", "Constant"], "ans": 0, "tag": "Variables"},
-{"q": "A variable that explains the internal mechanism or pathway through which an independent variable influences a dependent variable (e.g., Teaching Method → Student Motivation → Exam Score) is called a:", "opts": ["Mediating (Intervening) Variable", "Dichotomous Variable", "Control Group", "Nominal Constant"], "ans": 0, "tag": "Variables"},
-{"q": "Which type of hypothesis predicts the specific direction of the relationship or difference (e.g., 'Group A will score significantly higher than Group B')?", "opts": ["Null Hypothesis", "Directional (One-Tailed) Alternative Hypothesis", "Non-Directional (Two-Tailed) Hypothesis", "Statistical Zero Hypothesis"], "ans": 1, "tag": "Hypothesis"},
-{"q": "A 'Non-Directional Hypothesis' states that:", "opts": ["There is no difference between two groups", "A difference or relationship exists between variables, without specifying whether it is positive or negative", "Variable X is always greater than Variable Y", "The study requires no data"], "ans": 1, "tag": "Hypothesis"},
-{"q": "Which of the following is a 'Non-Probability Sampling' technique where the researcher divides the population into subgroups and fills fixed numerical targets conveniently?", "opts": ["Stratified Random Sampling", "Quota Sampling", "Cluster Random Sampling", "Systematic Random Sampling"], "ans": 1, "tag": "Sampling"},
-{"q": "In 'Multi-Stage Random Sampling', how is the final sample obtained?", "opts": ["By selecting only convenient volunteers on the street", "By progressively selecting random units at hierarchical levels (e.g., States → Districts → Blocks → Schools → Students)", "By asking friends to refer other friends", "By studying the entire population"], "ans": 1, "tag": "Probability Sampling"},
-{"q": "What is a 'Sampling Frame' in survey research?", "opts": ["A wooden frame for holding graphs", "A complete, accurate list of all eligible units/members in the target population from which the sample is drawn", "The final chapter of a PhD thesis", "A statistical software menu"], "ans": 1, "tag": "Sampling"},
-{"q": "The difference between a sample statistic (such as sample mean) and the true population parameter is known as:", "opts": ["Plagiarism", "Sampling Error", "Construct Validity", "Data Fabrication"], "ans": 1, "tag": "Sampling Theory"},
-{"q": "Ranking students as 1st, 2nd, and 3rd in a race without knowing the exact time gap between them represents which scale of measurement?", "opts": ["Nominal Scale", "Ordinal Scale", "Interval Scale", "Ratio Scale"], "ans": 1, "tag": "Measurement Scales"},
-{"q": "Which of the following is a 'Likert Scale' commonly used in social science questionnaires?", "opts": ["A 5-point or 7-point summated rating scale ranging from 'Strongly Disagree' to 'Strongly Agree'", "A binary Yes/No switch", "A thermometer measuring temperature", "A weighing balance"], "ans": 0, "tag": "Research Tools"}
-],
-"9": [
-{"q": "In experimental research, 'Internal Validity' refers to:", "opts": ["How well the findings can be generalized to the outside world", "The degree of confidence that observed changes in the dependent variable were caused solely by the independent variable and not extraneous factors", "The physical size of the laboratory", "The number of pages in the questionnaire"], "ans": 1, "tag": "Experimental Validity"},
-{"q": "'External Validity' in research refers to the extent to which study findings can be:", "opts": ["Generalized to other populations, settings, and time periods beyond the immediate study sample", "Kept confidential in a locked cabinet", "Verified by a single participant", "Calculated without computers"], "ans": 0, "tag": "Experimental Validity"},
-{"q": "Which threat to internal validity occurs when natural biological or psychological changes in participants over time (such as growing older or fatigued) affect scores?", "opts": ["Maturation", "History", "Selection Bias", "Hawthorne Effect"], "ans": 0, "tag": "Threats to Validity"},
-{"q": "The 'Hawthorne Effect' in behavioral research occurs when participants:", "opts": ["Drop out of the study early", "Alter or improve their behavior simply because they know they are being observed in a study", "Forget how to read the questionnaire", "Refuse to sign consent forms"], "ans": 1, "tag": "Research Bias"},
-{"q": "In a 'Solomon Four-Group Design', what is the primary advantage over a standard pretest-posttest control group design?", "opts": ["It requires only four participants in total", "It isolates and controls for the sensitizing effect of pre-testing on post-test scores", "It eliminates the need for a control group", "It avoids all statistical analysis"], "ans": 1, "tag": "Experimental Designs"},
-{"q": "Which qualitative data collection technique involves a researcher immersing themselves in a community's daily life while recording detailed field notes?", "opts": ["Participant Observation", "Structured Mailed Questionnaire", "Online Multiple-Choice Poll", "Laboratory Blood Test"], "ans": 0, "tag": "Data Collection"},
-{"q": "In qualitative research, 'Data Saturation' is reached when:", "opts": ["The hard drive runs out of storage space", "Additional interviews or observations yield no new themes, codes, or insights", "Exactly 10 participants have been interviewed", "All participants give identical one-word answers"], "ans": 1, "tag": "Qualitative Research"},
-{"q": "What is 'Member Checking' (Respondent Validation) in qualitative research?", "opts": ["Checking student ID cards at the door", "Returning interview transcripts or preliminary interpretations to participants to verify accuracy and credibility", "Counting the number of words in a thesis", "Paying participants after an experiment"], "ans": 1, "tag": "Qualitative Trustworthiness"},
-{"q": "Which qualitative research method analyzes patterns, themes, and meanings within written texts, speeches, media articles, or interview transcripts systematically?", "opts": ["Content Analysis / Thematic Analysis", "Factorial ANOVA", "Linear Regression", "Chi-Square Goodness of Fit"], "ans": 0, "tag": "Qualitative Analysis"},
-{"q": "In focus group discussions (FGD), what is the ideal group size typically recommended by qualitative researchers?", "opts": ["2 participants", "6 to 10 participants", "50 to 100 participants", "500 participants"], "ans": 1, "tag": "Qualitative Methods"}
-],
-"10": [
-{"q": "Which measure of central tendency is most sensitive to extreme outliers in a skewed dataset?", "opts": ["Arithmetic Mean", "Median", "Mode", "Interquartile Range"], "ans": 0, "tag": "Descriptive Statistics"},
-{"q": "When data are measured on a Nominal scale (such as favorite color or religion), which is the ONLY appropriate measure of central tendency?", "opts": ["Mean", "Median", "Mode", "Geometric Mean"], "ans": 2, "tag": "Descriptive Statistics"},
-{"q": "In a perfectly symmetrical 'Normal Probability Curve (Bell Curve)', which relationship holds true?", "opts": ["Mean = Median = Mode", "Mean > Median > Mode", "Mean < Median < Mode", "Mean is always zero while Mode is 100"], "ans": 0, "tag": "Normal Distribution"},
-{"q": "In a Normal Distribution, approximately what percentage of observations fall within ±1 Standard Deviation (SD) of the Mean?", "opts": ["50%", "68.26%", "95.44%", "99.73%"], "ans": 1, "tag": "Normal Distribution"},
-{"q": "A Pearson correlation coefficient of r = -0.85 indicates:", "opts": ["A weak positive linear relationship", "A strong negative (inverse) linear relationship between two variables", "Zero relationship between variables", "A calculation error because r cannot be negative"], "ans": 1, "tag": "Correlation"},
-{"q": "Which non-parametric test is the direct alternative to the independent-samples Student's t-test when data are ordinal or non-normally distributed?", "opts": ["Mann-Whitney U Test", "One-Way ANOVA", "Pearson's r", "Z-test"], "ans": 0, "tag": "Non-Parametric Tests"},
-{"q": "Which non-parametric test serves as the non-parametric counterpart to One-Way ANOVA for comparing three or more independent groups?", "opts": ["Kruskal-Wallis H Test", "Paired t-test", "McNemar Test", "Simple Regression"], "ans": 0, "tag": "Non-Parametric Tests"},
-{"q": "What is 'Statistical Power' (1 - β) in hypothesis testing?", "opts": ["The probability of rejecting a true null hypothesis", "The probability of correctly rejecting a false null hypothesis (detecting a true effect when it actually exists)", "The speed of a computer processor", "The number of pages in a statistical table"], "ans": 1, "tag": "Hypothesis Testing"},
-{"q": "In regression analysis, what does the 'Coefficient of Determination' (R²) represent?", "opts": ["The proportion of variance in the dependent variable explained by the independent variable(s)", "The sample size divided by two", "The p-value of the constant term", "The number of missing questionnaires"], "ans": 0, "tag": "Regression Analysis"},
-{"q": "In a positively skewed distribution (tail extending toward the right), which order is typically observed?", "opts": ["Mean > Median > Mode", "Mode > Median > Mean", "Mean = Median = Mode", "Median > Mean > Mode"], "ans": 0, "tag": "Skewness"}
-],
-"11": [
-{"q": "In APA 7th edition referencing style, how is an in-text citation formatted for a work with THREE or more authors?", "opts": ["List all authors every single time", "Cite only the first author's surname followed by 'et al.' and the year (e.g., (Mohanty et al., 2024))", "Omit the year completely", "Use only the publisher's name"], "ans": 1, "tag": "APA Referencing"},
-{"q": "In academic citations, what does the Latin abbreviation 'op. cit.' (opere citato) mean?", "opts": ["In the work previously cited by the same author", "And others", "For example", "Unpublished manuscript"], "ans": 0, "tag": "Citation Terminology"},
-{"q": "Which of the following is an open-source, widely used statistical programming environment favored by quantitative researchers?", "opts": ["R (RStudio)", "CorelDRAW", "Adobe Premiere", "VLC"], "ans": 0, "tag": "ICT in Research"},
-{"q": "Which qualitative data analysis software (CAQDAS) is commonly used for coding interviews, audio, and textual themes?", "opts": ["NVivo / ATLAS.ti", "AutoCAD", "Tally Prime", "Photoshop"], "ans": 0, "tag": "ICT in Research"},
-{"q": "What is 'ShodhShuddhi' (PDS — Plagiarism Detection Software), an initiative of the Ministry of Education executed by INFLIBNET?", "opts": ["A national initiative providing web-based plagiarism detection software access to universities across India", "A scholarship scheme for school students", "An online railway booking portal", "A weather forecasting satellite"], "ans": 0, "tag": "ICT & Ethics"},
-{"q": "What is 'ORCID' in scholarly research and publishing?", "opts": ["Open Researcher and Contributor ID — a persistent unique digital identifier distinguishing individual researchers", "Organization for Regional College Infrastructure Development", "Online Registry of Copyrights in India", "Optical Recognition Code for Digital Images"], "ans": 0, "tag": "Scholarly Identity"},
-{"q": "What does 'DOI' stand for in academic journal articles?", "opts": ["Digital Object Identifier", "Department of Information", "Document Order Index", "Data Output Interface"], "ans": 0, "tag": "Scholarly Publishing"},
-{"q": "What are 'Predatory Journals' in academic publishing?", "opts": ["High-impact peer-reviewed journals indexed in Scopus", "Exploitative journals that charge publication fees without providing genuine peer review or editorial quality", "Journals published exclusively by national academies", "Open-access repositories managed by universities"], "ans": 1, "tag": "Publication Ethics"},
-{"q": "Under the UGC Plagiarism Regulations (2018), what penalty is imposed on a student for 'Level 2' plagiarism (similarity above 40% to 60%)?", "opts": ["Student is debarred from submitting a revised script for a period of 1 year", "No penalty is imposed", "Registration is permanently cancelled immediately", "Student receives a gold medal"], "ans": 0, "tag": "UGC Plagiarism Rules"},
-{"q": "What is 'Data Falsification' in research misconduct?", "opts": ["Manipulating research materials, equipment, or processes, or changing/omitting data so that the research is not accurately represented", "Reporting negative results honestly", "Using random sampling", "Citing primary sources"], "ans": 0, "tag": "Research Ethics"}
-],
-"12": [
-{"q": "In a scholarly research paper, the 'IMRaD' structure stands for:", "opts": ["Introduction, Methods, Results, and Discussion", "Index, Methodology, References, and Data", "Inquiry, Measurement, Review, and Design", "Hypothesis, Model, Report, and Defense"], "ans": 0, "tag": "Research Writing"},
-{"q": "What is a 'Literature Review' primarily intended to achieve in a thesis or research proposal?", "opts": ["Copy summaries of 100 books without critical analysis", "Critically synthesize existing scholarship, identify theoretical frameworks, and pinpoint the specific 'research gap'", "List personal opinions without citations", "Replace data collection completely"], "ans": 1, "tag": "Literature Review"},
-{"q": "What is a 'Pilot Study' in empirical research?", "opts": ["A study conducted exclusively on airplane pilots", "A small-scale preliminary trial run conducted to test feasibility, clarity of instruments, and procedures before the main full-scale study", "The final concluding chapter of a dissertation", "A national census survey"], "ans": 1, "tag": "Research Design"},
-{"q": "In research ethics, 'Debriefing' refers to:", "opts": ["Post-study explanation provided to participants clarifying the full nature of the study, especially if minor deception was used", "Forbidding participants from asking questions", "Deleting participant records without backup", "Publishing participants' private phone numbers"], "ans": 0, "tag": "Research Ethics"},
-{"q": "Which ethical principle requires protecting participants' personal identities so that responses cannot be traced back to any individual?", "opts": ["Anonymity and Confidentiality", "Fabrication", "Plagiarism", "Ghost Authorship"], "ans": 0, "tag": "Research Ethics"},
-{"q": "What is 'Ghost Authorship' in academic publishing?", "opts": ["Writing a novel about supernatural ghosts", "Omitting the name of a person who made substantial research/writing contributions from the author list", "Listing all lab technicians in acknowledgments", "Publishing under a university banner"], "ans": 1, "tag": "Publication Ethics"},
-{"q": "What is 'Gift (Honorary) Authorship'?", "opts": ["Including someone as a co-author who made little or no intellectual contribution to the study (e.g., out of deference or seniority)", "Giving a free copy of a book to a library", "Thanking a funding agency in the footnote", "Publishing an open-access paper"], "ans": 0, "tag": "Publication Ethics"},
-{"q": "In academic conferences, what is the key difference between a 'Workshop' and a 'Seminar'?", "opts": ["A workshop emphasizes hands-on practical skill training and active exercises, whereas a seminar focuses on scholarly paper presentation and theoretical discussion", "A workshop lasts 5 years while a seminar lasts 5 minutes", "Seminars are only for engineers", "Workshops forbid participant interaction"], "ans": 0, "tag": "Academic Events"},
-{"q": "Which Google tool allows researchers to search scholarly literature, track citations, and view an author's h-index and i10-index?", "opts": ["Google Scholar", "Google Maps", "Google Photos", "Google Earth"], "ans": 0, "tag": "ICT in Research"},
-{"q": "What does an 'i10-index' of 8 on Google Scholar indicate?", "opts": ["The researcher has 8 publications that have each been cited at least 10 times", "The researcher has published 10 papers with 8 citations total", "The researcher has co-authored 80 papers", "The researcher has worked for 10 years"], "ans": 0, "tag": "Research Metrics"}
-],
-"13": [
-{"q": "Which research design is best suited when a researcher wants to determine whether an increase in daily library reading hours is statistically associated with higher GPA without manipulating variables?", "opts": ["True Experimental Design", "Correlational Research Design", "Historical Archival Design", "Action Research Design"], "ans": 1, "tag": "Research Designs"},
-{"q": "In quantitative research, why does a strong correlation (e.g., r = 0.88) between two variables NOT automatically prove causation?", "opts": ["Because correlation coefficients are always inaccurate", "Because of the 'Third-Variable Problem' (confounding variables) and the 'Directionality Problem'", "Because only qualitative studies can show correlation", "Because sample size is always zero"], "ans": 1, "tag": "Research Logic"},
-{"q": "What is 'Ethnomethodology' in qualitative sociological research (pioneered by Harold Garfinkel)?", "opts": ["Studying ancient tribal pottery", "Examining how ordinary people construct and make sense of everyday social order through taken-for-granted routines and conversations", "Measuring blood pressure in rural clinics", "Analyzing stock market fluctuations"], "ans": 1, "tag": "Qualitative Paradigms"},
-{"q": "Which qualitative approach analyzes life stories, personal journals, oral histories, and biographical accounts to understand how individuals construct meaning over time?", "opts": ["Narrative Inquiry (Narrative Research)", "Factorial ANOVA", "Double-Blind Clinical Trial", "Cross-Tabulation"], "ans": 0, "tag": "Qualitative Designs"},
-{"q": "In Thomas Kuhn's philosophy of science ('The Structure of Scientific Revolutions'), a 'Paradigm Shift' occurs when:", "opts": ["Minor grammatical corrections are made to a textbook", "Accumulated anomalies challenge the dominant scientific framework, leading to a fundamental transformation in core theories and methods", "A university changes its examination timetable", "Researchers use a new font style"], "ans": 1, "tag": "Philosophy of Science"},
-{"q": "Karl Popper argued that the true demarcation criterion distinguishing genuine science from pseudo-science is:", "opts": ["Verification by consensus", "Falsifiability (the ability of a hypothesis or theory to be empirically tested and potentially proven false)", "Popularity on social media", "Use of complex Greek terminology"], "ans": 1, "tag": "Philosophy of Science"},
-{"q": "In research reasoning, 'Abductive Reasoning' (introduced by Charles Sanders Peirce) involves:", "opts": ["Drawing a certain conclusion from universal premises", "Inferring the most plausible explanatory hypothesis from an incomplete set of surprising observations", "Memorizing statistical tables", "Ignoring contradictory evidence"], "ans": 1, "tag": "Research Logic"},
-{"q": "Which type of research is conducted specifically to assess the feasibility, cost-effectiveness, and potential social or environmental consequences before launching a major public project?", "opts": ["Feasibility / Impact Assessment Study", "Pure Literary Criticism", "Autoethnography", "Phenomenological Reduction"], "ans": 0, "tag": "Applied Research"},
-{"q": "In 'Autoethnography', the researcher uses:", "opts": ["Automated robots to interview participants", "Systematic self-reflection and personal lived experience to explore wider cultural, political, and social meanings", "Only government census tables", "Anonymous online polls"], "ans": 1, "tag": "Qualitative Methods"},
-{"q": "What distinguishes 'Cross-Sequential Design' from pure Cross-Sectional and Longitudinal designs?", "opts": ["It combines both cross-sectional and longitudinal approaches by following multiple age cohorts over time to separate age effects from cohort effects", "It uses only one single participant for one day", "It avoids all statistical comparisons", "It studies only historical inscriptions"], "ans": 0, "tag": "Developmental Designs"}
-],
-"14": [
-{"q": "In experimental research, what is the primary purpose of 'Random Assignment' (Randomization)?", "opts": ["To select participants from the general population", "To equate experimental and control groups probabilistically on all known and unknown extraneous variables before treatment", "To let students choose their favorite group", "To eliminate the dependent variable"], "ans": 1, "tag": "Experimental Control"},
-{"q": "How does 'Random Sampling' differ from 'Random Assignment'?", "opts": ["Random sampling enhances External Validity (generalizability to population), whereas Random assignment enhances Internal Validity (causal inference)", "Both terms mean the exact same procedure", "Random sampling is only for lab rats, while random assignment is only for surveys", "Neither uses probability"], "ans": 0, "tag": "Research Validity"},
-{"q": "Which threat to internal validity occurs when an external historical event (such as a sudden natural disaster or policy announcement) happens between pretest and posttest and alters participants' scores?", "opts": ["Maturation", "History", "Statistical Regression", "Testing Effect"], "ans": 1, "tag": "Threats to Validity"},
-{"q": "What is 'Statistical Regression toward the Mean' as a threat to internal validity?", "opts": ["Participants selected because of extremely high or extremely low pretest scores tend to score closer to the group average on retesting due to measurement error", "Researchers forgetting how to calculate mean", "A steady decline in sample size", "An increase in questionnaire length"], "ans": 0, "tag": "Threats to Validity"},
-{"q": "In clinical and behavioral experiments, a 'Double-Blind Procedure' prevents bias by ensuring that:", "opts": ["Neither the participants nor the researchers administering the treatment know who is in the experimental vs. placebo control group", "The lights in the lab are turned off", "Participants cannot read the consent form", "Data analysts delete half the scores"], "ans": 0, "tag": "Experimental Control"},
-{"q": "What is a 'Factorial Experimental Design' (e.g., 2 × 2 Factorial Design)?", "opts": ["An experiment with zero independent variables", "A design that simultaneously examines the main effects and interaction effects of two or more independent variables", "A survey with 22 questions", "A qualitative interview guide"], "ans": 1, "tag": "Experimental Designs"},
-{"q": "In a 'Time-Series Quasi-Experimental Design', how does the researcher strengthen causal inference without a randomized control group?", "opts": ["By taking multiple periodic measurements before and after the intervention to observe any sharp shift in trend", "By interviewing only one person once", "By skipping pretest measurements completely", "By changing the dependent variable every week"], "ans": 0, "tag": "Quasi-Experimental"},
-{"q": "What is 'Ecological Validity' in behavioral and educational research?", "opts": ["Studying only forest trees and wildlife", "The extent to which research findings obtained in an artificial laboratory generalize to natural, real-world everyday settings", "Recycling paper questionnaires", "Measuring air pollution"], "ans": 1, "tag": "External Validity"},
-{"q": "In a 'Latin Square Design', what is the primary advantage?", "opts": ["It translates questionnaires into Latin", "It systematically controls for two sources of extraneous variation (such as order/sequence effects) using fewer experimental conditions", "It eliminates all dependent variables", "It requires 10,000 participants"], "ans": 1, "tag": "Experimental Designs"},
-{"q": "Which threat to construct validity occurs when participants guess the researcher's hypothesis and alter their responses to please or thwart the investigator?", "opts": ["Demand Characteristics", "Instrumentation", "Mortality", "Maturation"], "ans": 0, "tag": "Construct Validity"}
-],
-"15": [
-{"q": "Which type of questionnaire item asks respondents to rank a list of 5 items from 1st (most preferred) to 5th (least preferred), generating ordinal data?", "opts": ["Dichotomous Item", "Rank-Order Item", "Open-Ended Essay Item", "Semantic Differential Item"], "ans": 1, "tag": "Research Instruments"},
-{"q": "The 'Semantic Differential Scale' (developed by Charles Osgood) measures connotative attitudes using:", "opts": ["A 7-point bipolar adjective scale (e.g., Good ——— Bad, Active ——— Passive)", "True/False checkboxes", "Open-ended diaries", "Blood pressure cuffs"], "ans": 0, "tag": "Attitude Scales"},
-{"q": "In Thurstone's 'Equal-Appearing Interval Scale', how are attitude statements calibrated before administration?", "opts": ["By asking a panel of judges to rate each statement's favorableness on an 11-point continuum", "By picking random sentences from newspapers", "By assigning 1 to 5 arbitrarily", "By using only negative statements"], "ans": 0, "tag": "Attitude Scales"},
-{"q": "What is a 'Guttman Scale' (Cumulative Scale)?", "opts": ["A unidimensional scale where statements are arranged hierarchically so agreeing with a stronger item implies agreement with all milder items below it", "A random checklist of hobbies", "A measure of physical weight", "A qualitative interview protocol"], "ans": 0, "tag": "Attitude Scales"},
-{"q": "In survey research, 'Social Desirability Bias' occurs when respondents:", "opts": ["Refuse to answer any demographic questions", "Answer questions in a manner that will be viewed favorably by others rather than reporting their true feelings or behaviors", "Skip every even-numbered question", "Complete the survey too rapidly"], "ans": 1, "tag": "Survey Bias"},
-{"q": "What is 'Acquiescence Bias' (Yea-Saying) in Likert-scale questionnaires?", "opts": ["The tendency of some respondents to agree with statements regardless of their actual content", "Always selecting 'Strongly Disagree'", "Leaving the questionnaire blank", "Writing long essays in the margin"], "ans": 0, "tag": "Response Bias"},
-{"q": "Why should a researcher avoid 'Double-Barreled Questions' in a survey (e.g., 'Do you find online classes engaging and affordable?')?", "opts": ["Because they are too short", "Because they ask about two separate issues at once, making it impossible to know which part the respondent is answering", "Because they use simple words", "Because they require SPSS"], "ans": 1, "tag": "Questionnaire Design"},
-{"q": "What is 'Snowball Sampling' most vulnerable to in terms of sampling bias?", "opts": ["High cost of random number generators", "Selection bias and lack of representativeness because participants refer people within their own tight social network", "Excessively large sample size", "Over-representation of census tracts"], "ans": 1, "tag": "Sampling Limitations"},
-{"q": "In 'Proportionate Stratified Random Sampling', if a population has 70% Undergraduate and 30% Postgraduate students, a sample of 200 should include:", "opts": ["100 UG and 100 PG", "140 UG and 60 PG", "60 UG and 140 PG", "180 UG and 20 PG"], "ans": 1, "tag": "Stratified Sampling"},
-{"q": "What is 'Non-Response Bias' in mailed or online surveys?", "opts": ["Bias introduced when individuals who choose not to respond differ systematically in key characteristics from those who do respond", "When the printer runs out of ink", "When all 100% of participants reply within 5 minutes", "When questions have 5 options"], "ans": 0, "tag": "Survey Errors"}
-],
-"16": [
-{"q": "In hypothesis testing, what is the 'p-value'?", "opts": ["The probability that the Null Hypothesis is 100% true", "The probability of obtaining test results at least as extreme as the observed results, assuming the Null Hypothesis is true", "The percentage of missing data", "The sample size divided by 100"], "ans": 1, "tag": "Inferential Statistics"},
-{"q": "If a researcher lowers the significance level (alpha) from 0.05 to 0.01 to strictly guard against a Type I error, what happens to the risk of a Type II error (β), assuming sample size stays constant?", "opts": ["The probability of a Type II error increases", "The probability of a Type II error drops to zero", "Both Type I and Type II errors disappear", "Alpha and Beta are completely unrelated"], "ans": 0, "tag": "Type I & II Errors"},
-{"q": "Which statistical test is used to compare the means of TWO related (paired) measurements taken from the SAME group of participants (e.g., Pre-test vs. Post-test)?", "opts": ["Independent-Samples t-test", "Paired-Samples (Dependent) t-test", "Chi-Square Goodness of Fit", "Kruskal-Wallis Test"], "ans": 1, "tag": "Parametric Tests"},
-{"q": "What is 'ANCOVA' (Analysis of Covariance) primarily used for in educational research?", "opts": ["To statistically control for the effect of one or more continuous extraneous variables (covariates, such as pre-test IQ) while comparing group means", "To calculate simple percentages", "To transcribe audio interviews", "To format APA references"], "ans": 0, "tag": "Advanced Statistics"},
-{"q": "What does 'MANOVA' (Multivariate Analysis of Variance) allow a researcher to analyze?", "opts": ["Only one dependent variable at a time", "Two or more dependent variables simultaneously across groups", "Nominal frequencies only", "Qualitative field notes"], "ans": 1, "tag": "Advanced Statistics"},
-{"q": "In 'Factor Analysis' (Exploratory or Confirmatory), what is the main statistical goal?", "opts": ["To reduce a large number of observed variables/items into a smaller set of underlying latent factors or dimensions", "To test the difference between two means", "To compute median income", "To detect plagiarism"], "ans": 0, "tag": "Multivariate Analysis"},
-{"q": "What is 'Degrees of Freedom' (df) in a Chi-Square test of independence for a contingency table with 3 rows and 4 columns?", "opts": ["12", "7", "6", "5"], "ans": 2, "tag": "Chi-Square Test"},
-{"q": "Which correlation coefficient is specifically designed for measuring the strength and direction of association between TWO ORDINAL (ranked) variables?", "opts": ["Pearson's r", "Spearman's Rank-Order Correlation (rho / ρ)", "Point-Biserial Correlation", "Phi Coefficient"], "ans": 1, "tag": "Correlation"},
-{"q": "What does 'Standard Error of the Mean' (SEM) measure?", "opts": ["The average age of participants", "The standard deviation of the sampling distribution of sample means, indicating how precisely a sample mean estimates the population mean", "The number of calculation mistakes made by the researcher", "The range between highest and lowest scores"], "ans": 1, "tag": "Sampling Distribution"},
-{"q": "Which of the following is a key assumption required for using Parametric Statistical Tests (like t-test and ANOVA)?", "opts": ["Data are strictly nominal categories", "Data are measured on an interval/ratio scale, approximately normally distributed, with homogeneity of variance", "Sample size must be less than 3", "Outliers must be multiplied by ten"], "ans": 1, "tag": "Parametric Assumptions"}
-],
-"17": [
-{"q": "In Lincoln and Guba's framework for evaluating qualitative research quality, which four criteria correspond to Internal Validity, External Validity, Reliability, and Objectivity?", "opts": ["Credibility, Transferability, Dependability, and Confirmability", "Speed, Cost, Length, and Font", "Mean, Median, Mode, and Range", "Alpha, Beta, Gamma, and Delta"], "ans": 0, "tag": "Qualitative Rigor"},
-{"q": "In qualitative research, 'Thick Description' (a concept popularized by Clifford Geertz) refers to:", "opts": ["Printing a thesis on heavy cardboard paper", "Providing rich, detailed contextual accounts of behavior, setting, and cultural meaning so readers can judge transferability", "Writing a 1,000-page literature review", "Using complicated statistical equations"], "ans": 1, "tag": "Qualitative Writing"},
-{"q": "What is an 'Audit Trail' in qualitative research?", "opts": ["A financial tax inspection", "Transparent, systematic documentation of raw data, field notes, coding decisions, and analytical memos enabling external verification of dependability and confirmability", "A list of library overdue fines", "A computer antivirus scan"], "ans": 1, "tag": "Qualitative Trustworthiness"},
-{"q": "In Grounded Theory (Strauss & Corbin), the three sequential coding stages are:", "opts": ["Open Coding → Axial Coding → Selective Coding", "Selective Coding → Open Coding → Axial Coding", "Binary Coding → Hexadecimal Coding → ASCII Coding", "Pre-Coding → Post-Coding → Final Grading"], "ans": 0, "tag": "Grounded Theory"},
-{"q": "What is 'Theoretical Sampling' in Grounded Theory research?", "opts": ["Selecting participants randomly from a telephone directory", "Iteratively collecting data from new cases/sites guided by emerging theoretical categories until theoretical saturation is achieved", "Sampling only physics professors", "Using convenience volunteers only"], "ans": 1, "tag": "Grounded Theory"},
-{"q": "In 'Critical Discourse Analysis' (CDA), researchers primarily investigate:", "opts": ["How language, texts, and media discourse enact, reproduce, or challenge social power, ideology, and inequality", "How fast people can read aloud", "How dictionaries are printed", "How grammar rules evolved in ancient Latin"], "ans": 0, "tag": "Qualitative Analysis"},
-{"q": "What is 'Reflexivity' in qualitative research?", "opts": ["Physical knee-jerk muscle reflexes", "The researcher's continuous critical self-awareness of how their own background, assumptions, and positionality shape data collection and interpretation", "Memorizing interview questions", "Using automated transcription software"], "ans": 1, "tag": "Qualitative Ethics"},
-{"q": "In 'Participatory Action Research' (PAR), how are community members treated?", "opts": ["As passive subjects kept in the dark", "As active co-researchers collaborating in defining problems, gathering data, and implementing social change", "As paid laboratory technicians", "As external reviewers only"], "ans": 1, "tag": "Participatory Research"},
-{"q": "What is 'Convergent Parallel Design' in Mixed-Methods Research (Creswell)?", "opts": ["Collecting quantitative and qualitative data separately, analyzing them independently, and then merging/comparing results for overall interpretation", "Collecting only quantitative data", "Collecting qualitative data ten years after quantitative data", "Ignoring qualitative findings"], "ans": 0, "tag": "Mixed-Methods Design"},
-{"q": "In an 'Explanatory Sequential Mixed-Methods Design' (QUAN → qual), why does the researcher collect qualitative data in the second phase?", "opts": ["To replace the quantitative results", "To help explain, interpret, and elaborate upon unexpected or significant quantitative findings from the first phase", "Because the quantitative software crashed", "To avoid statistical testing"], "ans": 1, "tag": "Mixed-Methods Design"}
-],
-"18": [
-{"q": "According to the UGC (Promotion of Academic Integrity and Prevention of Plagiarism) Regulations, 2018, which sections of a thesis are EXCLUDED from similarity checks?", "opts": ["Literature review and methodology", "Quoted work with proper attribution, bibliography/references, table of contents, preface, and acknowledgments", "Results and discussion chapters", "Abstract and conclusion"], "ans": 1, "tag": "UGC Plagiarism Rules"},
-{"q": "Under the UGC Plagiarism Regulations (2018), if a faculty member or researcher commits 'Level 3' plagiarism (similarity above 60%) in a published paper, what penalty applies?", "opts": ["Allowed to withdraw manuscript and barred from supervising new M.Phil./Ph.D. scholars for 3 years, plus denial of two annual increments", "No action is taken", "Awarded a research grant", "Given 6 months to add citations"], "ans": 0, "tag": "UGC Plagiarism Rules"},
-{"q": "What is 'COPE' in international academic publishing ethics?", "opts": ["Committee on Publication Ethics", "Council of Postgraduate Educators", "Center for Online Peer Evaluation", "Consortium of Open Publishing Editors"], "ans": 0, "tag": "Publication Ethics"},
-{"q": "What is 'Citation Manipulation' (Coercive Citation) in scholarly journals?", "opts": ["Citing foundational classic papers accurately", "An editor or author artificially inflating citation counts by forcing authors to cite irrelevant articles from the same journal", "Using Zotero to format APA citations", "Listing references alphabetically"], "ans": 1, "tag": "Publication Ethics"},
-{"q": "In APA 7th edition reference list formatting, how are multiple works by the SAME single author arranged?", "opts": ["Alphabetically by title", "Chronologically by year of publication, from earliest to most recent", "By number of pages", "Randomly"], "ans": 1, "tag": "APA Referencing"},
-{"q": "What does the 'Scopus' or 'Web of Science' indexing of an academic journal primarily signify?", "opts": ["That the journal undergoes rigorous peer review and meets established international editorial and citation quality standards", "That the journal publishes within 24 hours without review", "That the journal is only for undergraduate essays", "That the journal is free of any editors"], "ans": 0, "tag": "Scholarly Indexing"},
-{"q": "What is 'Preprint' in modern scholarly communication (e.g., on arXiv, SocArXiv, or PsyArXiv)?", "opts": ["A final bound book sold in bookstores", "A full draft of a research paper shared publicly online by authors prior to formal journal peer review to accelerate knowledge dissemination", "A rejected manuscript deleted forever", "A plagiarized copy of a textbook"], "ans": 1, "tag": "Open Science"},
-{"q": "What is 'Preregistration' in empirical scientific research?", "opts": ["Registering for a college hostel", "Publicly documenting research hypotheses, sampling plan, and analysis protocol in a registry BEFORE collecting data to prevent p-hacking and HARKing", "Paying journal fees before writing the paper", "Applying for a passport"], "ans": 1, "tag": "Open Science Ethics"},
-{"q": "What does the unethical statistical practice 'p-hacking' (Data Dredging) involve?", "opts": ["Protecting participant passwords", "Repeatedly manipulating variables, outliers, or statistical tests until a non-significant result artificially yields p < 0.05", "Reporting exact p-values transparently", "Using random sampling"], "ans": 1, "tag": "Research Integrity"},
-{"q": "What is 'HARKing' in research misconduct?", "opts": ["Hypothesizing After the Results are Known — presenting an unexpected post-hoc finding as if it had been an a priori hypothesis all along", "Helping Assistant Researchers Know guidelines", "Holding Academic Research Conferences", "Highlighting Accurate Reference Keys"], "ans": 0, "tag": "Research Integrity"}
-],
-"19": [
-{"q": "What distinguishes 'Deductive Reasoning' from 'Inductive Reasoning' in scientific research?", "opts": ["Deductive reasoning tests general theory against specific observations (Top-Down), whereas Inductive reasoning builds general theory from specific observations (Bottom-Up)", "Deductive reasoning never uses logic", "Inductive reasoning proves conclusions with 100% mathematical certainty", "Both follow the exact same direction"], "ans": 0, "tag": "Research Logic"},
-{"q": "In operationalizing a variable for quantitative research, what is an 'Operational Definition'?", "opts": ["A dictionary etymology of a word", "Specifying the exact, observable, and measurable procedures or indicators used to measure an abstract concept (e.g., defining 'Academic Stress' by a specific 20-item scale score)", "A surgical operation in a hospital", "A philosophical poem"], "ans": 1, "tag": "Research Design"},
-{"q": "What is a 'Control Variable' in an experimental study?", "opts": ["The variable manipulated by the researcher", "An extraneous variable held constant or neutralized across all groups so it cannot confound the relationship between IV and DV", "The final outcome score", "A variable ignored by the researcher"], "ans": 1, "tag": "Variables"},
-{"q": "Which type of variable can take on only two mutually exclusive categories (such as Pass/Fail, Rural/Urban, Yes/No)?", "opts": ["Continuous Ratio Variable", "Dichotomous (Binary) Variable", "Latent Factor", "Interval Scale"], "ans": 1, "tag": "Variables"},
-{"q": "What is a 'Research Proposal' (Synopsis) submitted before starting a PhD or funded project?", "opts": ["The final published book", "A structured academic blueprint justifying the research problem, literature gap, objectives, hypotheses, methodology, timeline, and budget", "A student's degree certificate", "An invoice for library books"], "ans": 1, "tag": "Research Planning"},
-{"q": "In formulating a good 'Research Problem', what does the 'FINER' criteria stand for?", "opts": ["Feasible, Interesting, Novel, Ethical, Relevant", "Fast, Inexpensive, Numerical, Easy, Random", "Formal, Inductive, Nominal, Empirical, Reliable", "Final, Internal, National, External, Regional"], "ans": 0, "tag": "Problem Formulation"},
-{"q": "What is 'Secondary Data' in social science and economic research?", "opts": ["Data collected firsthand by the researcher through interviews", "Pre-existing data originally collected by other agencies or researchers (such as Census of India, NSSO, RBI reports, or archival records)", "Fake data invented at home", "Data collected on the second day of an experiment"], "ans": 1, "tag": "Data Sources"},
-{"q": "What is a major limitation of relying solely on 'Secondary Data'?", "opts": ["It is always illegal to use", "It may not match the researcher's exact conceptual definitions, time frame, or population boundaries", "It requires interviewing 10,000 people personally", "It has zero statistical numbers"], "ans": 1, "tag": "Data Sources"},
-{"q": "In survey sampling, what is 'Stratification' vs 'Clustering'?", "opts": ["In Stratification we sample FROM every homogeneous stratum; in Clustering we randomly select entire heterogeneous clusters", "Both are identical non-probability methods", "Stratification uses no randomization", "Clustering requires studying 100% of the country"], "ans": 0, "tag": "Sampling Techniques"},
-{"q": "What is 'Sampling Bias' (Selection Bias)?", "opts": ["Random chance fluctuation in a well-drawn random sample", "Systematic distortion occurring when certain members of the target population have a higher or lower probability of being included than intended", "Using a calculator to find mean", "Printing questionnaires on colored paper"], "ans": 1, "tag": "Sampling Errors"}
-],
-"20": [
-{"q": "Which correlation coefficient is appropriate when one variable is continuous (Interval/Ratio) and the other is a true dichotomous variable (e.g., Exam Score vs. Gender)?", "opts": ["Spearman's rho", "Point-Biserial Correlation", "Chi-Square", "Kendall's Tau"], "ans": 1, "tag": "Correlation"},
-{"q": "What is 'Multicollinearity' in multiple regression analysis?", "opts": ["When the dependent variable is missing", "When two or more independent (predictor) variables are highly correlated with each other, inflating standard errors of regression coefficients", "When the sample size is 1,000", "When data are perfectly normal"], "ans": 1, "tag": "Regression Analysis"},
-{"q": "In inferential statistics, a '95% Confidence Interval' for a population mean indicates that:", "opts": ["95% of individual participants fall inside that range", "If we repeated the sampling process 100 times, approximately 95 of the constructed intervals would capture the true population parameter", "There is a 95% chance the null hypothesis is true", "5% of data were deleted"], "ans": 1, "tag": "Inferential Statistics"},
-{"q": "What is 'Effect Size' (such as Cohen's d or Eta-squared) and why do modern journals require reporting it alongside p-values?", "opts": ["It measures the physical weight of the survey", "It quantifies the practical magnitude or strength of a phenomenon/difference, whereas a p-value alone depends heavily on sample size", "It replaces the sample mean", "It detects plagiarism"], "ans": 1, "tag": "Statistical Reporting"},
-{"q": "Which graphical display is best suited for showing the frequency distribution of a continuous quantitative variable grouped into class intervals?", "opts": ["Pie Chart", "Histogram", "Bar Chart with wide gaps", "Venn Diagram"], "ans": 1, "tag": "Data Visualization"},
-{"q": "What does a 'Box-and-Whisker Plot' (Boxplot) display visually?", "opts": ["Only the arithmetic mean", "The five-number summary: Minimum, First Quartile (Q1), Median (Q2), Third Quartile (Q3), Maximum, and potential outliers", "A pie chart of percentages", "A geographical map"], "ans": 1, "tag": "Data Visualization"},
-{"q": "In qualitative research, 'Purposive Sampling' includes 'Maximum Variation Sampling', whose goal is to:", "opts": ["Select only identical participants from one street", "Capture a wide range of diverse perspectives and cases to identify shared core patterns across varied conditions", "Pick the first 5 volunteers", "Use a random number table"], "ans": 1, "tag": "Qualitative Sampling"},
-{"q": "What is 'Deviant Case (Extreme Case) Sampling' in qualitative inquiry?", "opts": ["Studying criminals exclusively", "Deliberately selecting unusual, outlier, or standout cases (e.g., extraordinarily successful rural schools) to illuminate why they diverge from the norm", "Deleting outliers from SPSS", "Random digit dialing"], "ans": 1, "tag": "Qualitative Sampling"},
-{"q": "In phenomenology, what does Edmund Husserl's term 'Epoche' (Bracketing) require the researcher to do?", "opts": ["Put mathematical equations in brackets", "Consciously suspend or set aside their own preconceptions, biases, and prior theoretical assumptions to understand participants' pure lived experience", "Write footnotes in parentheses", "Interview participants in pairs"], "ans": 1, "tag": "Phenomenology"},
-{"q": "What is 'Hermeneutics' in qualitative research methodology?", "opts": ["The theory and methodology of interpreting texts, symbols, and human lived expressions in their historical and cultural context", "A laboratory chemical test", "A random sampling formula", "A citation software"], "ans": 0, "tag": "Qualitative Paradigms"}
-],
-"21": [
-{"q": "In APA 7th edition style, how is a direct quotation of 40 words or more formatted?", "opts": ["Enclosed in double quotation marks inside the regular paragraph", "Formatted as a freestanding indented 'Block Quotation' (0.5 inches from left margin) without quotation marks", "Written entirely in bold capital letters", "Placed in a footnote at the bottom of the page"], "ans": 1, "tag": "APA Style"},
-{"q": "In Chicago Manual of Style (Notes and Bibliography system), commonly used in History and Humanities, citations in the text are indicated by:", "opts": ["Author-Year in parentheses", "Superscript numbers corresponding to Footnotes or Endnotes", "Square bracket numbers like [1] only", "Hyperlinks without author names"], "ans": 1, "tag": "Citation Styles"},
-{"q": "Which referencing style is standard in Engineering, Computer Science, and Electronics (using numbered brackets like [1], [2] in order of appearance)?", "opts": ["APA Style", "MLA Style", "IEEE Style", "Harvard Style"], "ans": 2, "tag": "Citation Styles"},
-{"q": "What does the Latin scholarly abbreviation 'loc. cit.' (loco citato) stand for?", "opts": ["In the place cited (referring to the exact same source and same page number cited earlier)", "Local citation", "List of chapters", "Location of city"], "ans": 0, "tag": "Academic Abbreviations"},
-{"q": "What does 'sic' placed inside square brackets [sic] within a direct quotation indicate?", "opts": ["The quoted passage was translated from Latin", "The spelling or grammatical error appeared exactly like that in the original source", "The researcher agrees strongly", "The sentence was shortened"], "ans": 1, "tag": "Academic Writing"},
-{"q": "In a research thesis, what is the primary purpose of the 'Delimitations' section?", "opts": ["To apologize for researcher laziness", "To explicitly state the intentional boundaries and scope choices set by the researcher (e.g., focusing on specific districts, grades, or time periods)", "To list all typographical errors", "To thank family members"], "ans": 1, "tag": "Thesis Structure"},
-{"q": "How do 'Limitations' differ from 'Delimitations' in a research report?", "opts": ["Limitations are potential methodological weaknesses or constraints outside the researcher's full control, whereas Delimitations are conscious scope boundaries chosen by the researcher", "Both mean the exact same thing", "Limitations appear only in the title", "Delimitations are statistical errors"], "ans": 0, "tag": "Thesis Structure"},
-{"q": "What is 'Creative Commons (CC-BY)' licensing in Open Access research publishing?", "opts": ["A strict ban on sharing the paper", "An open license allowing anyone to share and adapt the research work freely for any purpose, provided proper attribution is given to the author", "A paid subscription firewall", "A government censorship stamp"], "ans": 1, "tag": "Open Access Publishing"},
-{"q": "What is the 'CARE Principles for Indigenous Data Governance' in modern research ethics?", "opts": ["Collective Benefit, Authority to Control, Responsibility, and Ethics", "Cost, Accuracy, Reliability, and Efficiency", "Citation, Abstract, Review, and Editing", "Confidentiality, Anonymity, Replication, and Evaluation"], "ans": 0, "tag": "Research Ethics"},
-{"q": "In human-subject research involving children or cognitively impaired individuals, what is required alongside parental/guardian 'Consent'?", "opts": ["Child's 'Assent' (affirmative agreement appropriate to their level of understanding)", "Nothing at all", "Newspaper advertisement", "University fee receipt"], "ans": 0, "tag": "Research Ethics"}
-],
-"22": [
-{"q": "Assertion (A): Fundamental (Basic) research is essential even if it yields no immediate commercial product.\nReason (R): Fundamental research generates foundational theories and universal principles upon which future applied and technological breakthroughs depend.", "opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"], "ans": 0, "tag": "Assertion-Reason • Types of Research"},
-{"q": "Assertion (A): Ex-post facto research establishes stronger causal certainty than True Experimental research.\nReason (R): In Ex-post facto research, the independent variable has already occurred naturally and cannot be randomly assigned or manipulated by the investigator.", "opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"], "ans": 3, "tag": "Assertion-Reason • Ex-post Facto"},
-{"q": "Assertion (A): Action Research findings are primarily intended for universal generalization across all countries.\nReason (R): Action Research focuses on diagnosing and solving an immediate, localized problem within a specific classroom or institution.", "opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"], "ans": 3, "tag": "Assertion-Reason • Action Research"},
-{"q": "Assertion (A): Positivism and Interpretivism hold identical ontological assumptions about social reality.\nReason (R): Positivism views reality as single, objective, and measurable, whereas Interpretivism views reality as socially constructed and subjective.", "opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"], "ans": 3, "tag": "Assertion-Reason • Research Paradigms"},
-{"q": "Assertion (A): Grounded Theory researchers begin data collection with a rigid, pre-formulated hypothesis to verify.\nReason (R): Grounded Theory systematically generates theoretical categories inductively from empirical field data through constant comparison.", "opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"], "ans": 3, "tag": "Assertion-Reason • Grounded Theory"},
-{"q": "Assertion (A): Longitudinal research designs are more effective than cross-sectional designs for tracking individual developmental change over time.\nReason (R): Longitudinal studies repeatedly observe the same cohort across multiple time points, separating true age change from generational cohort differences.", "opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"], "ans": 0, "tag": "Assertion-Reason • Research Designs"},
-{"q": "Assertion (A): Historical research relies exclusively on laboratory experimentation.\nReason (R): Historical researchers apply external and internal criticism to primary and secondary archival sources to reconstruct past events.", "opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"], "ans": 3, "tag": "Assertion-Reason • Historical Research"},
-{"q": "Assertion (A): Mixed-Methods research offsets the weaknesses of purely quantitative or purely qualitative approaches.\nReason (R): Combining statistical breadth with rich contextual depth provides a more comprehensive understanding of complex research problems.", "opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"], "ans": 0, "tag": "Assertion-Reason • Mixed Methods"},
-{"q": "Assertion (A): A good review of related literature prevents unnecessary duplication of prior studies.\nReason (R): Critically synthesizing existing scholarship helps identify unresolved gaps, methodological pitfalls, and theoretical frameworks.", "opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"], "ans": 0, "tag": "Assertion-Reason • Literature Review"},
-{"q": "Assertion (A): Phenomenology seeks to explain human experiences by reducing them to statistical averages.\nReason (R): Phenomenological inquiry explores the essence of lived human experiences from the first-person perspective of participants.", "opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"], "ans": 3, "tag": "Assertion-Reason • Phenomenology"}
-],
-"23": [
-{"q": "Assertion (A): Stratified Random Sampling generally yields higher precision (lower sampling error) than Simple Random Sampling of the same size.\nReason (R): Dividing a heterogeneous population into homogeneous strata ensures proportional representation of every key subgroup.", "opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"], "ans": 0, "tag": "Assertion-Reason • Sampling"},
-{"q": "Assertion (A): Convenience sampling is a probability sampling method suitable for precise national parameter estimation.\nReason (R): Non-probability samples lack known non-zero selection probabilities, making statistical generalization to the wider population risky.", "opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"], "ans": 3, "tag": "Assertion-Reason • Sampling"},
-{"q": "Assertion (A): A Type I error occurs when a researcher rejects a Null Hypothesis that is actually true.\nReason (R): Setting a smaller significance level (e.g., α = 0.01 instead of 0.05) reduces the probability of committing a Type I error.", "opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"], "ans": 1, "tag": "Assertion-Reason • Hypothesis Testing"},
-{"q": "Assertion (A): Ratio scale is the highest and most informative level of measurement in quantitative research.\nReason (R): Ratio scale possesses equal intervals as well as a true absolute zero point, allowing meaningful ratio statements like 'twice as heavy'.", "opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"], "ans": 0, "tag": "Assertion-Reason • Measurement Scales"},
-{"q": "Assertion (A): Calculating the arithmetic mean of nominal variables such as religion or blood group is statistically meaningful.\nReason (R): Nominal numbers serve merely as qualitative category labels without quantitative magnitude or order.", "opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"], "ans": 3, "tag": "Assertion-Reason • Statistics"},
-{"q": "Assertion (A): Random assignment of participants strengthens the Internal Validity of an experiment.\nReason (R): Randomization distributes known and unknown participant differences evenly across experimental and control groups prior to treatment.", "opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"], "ans": 0, "tag": "Assertion-Reason • Experimental Validity"},
-{"q": "Assertion (A): Non-parametric statistical tests are preferred when sample sizes are small and data violate normal distribution assumptions.\nReason (R): Non-parametric tests (like Mann-Whitney U and Kruskal-Wallis) rely on ranks or frequencies rather than strict distributional parameters.", "opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"], "ans": 0, "tag": "Assertion-Reason • Non-Parametric Tests"},
-{"q": "Assertion (A): Increasing sample size reduces non-sampling errors such as poorly worded survey questions.\nReason (R): Non-sampling errors stem from measurement bias, interviewer errors, or non-response and cannot be fixed merely by adding more respondents.", "opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"], "ans": 3, "tag": "Assertion-Reason • Survey Errors"},
-{"q": "Assertion (A): Triangulation enhances the credibility and trustworthiness of qualitative research findings.\nReason (R): Cross-checking evidence across multiple data sources, methods, or researchers reduces single-source bias.", "opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"], "ans": 0, "tag": "Assertion-Reason • Triangulation"},
-{"q": "Assertion (A): A pilot study is unnecessary if the researcher has already written the questionnaire.\nReason (R): Pilot testing identifies ambiguous items, estimates completion time, and verifies instrument reliability before full-scale data collection.", "opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"], "ans": 3, "tag": "Assertion-Reason • Pilot Study"}
-],
-"24": [
-{"q": "Assertion (A): Plagiarism is a serious violation of academic integrity even when committed unintentionally due to careless citation.\nReason (R): Presenting another scholar's words, data, or ideas without proper acknowledgment misrepresents intellectual ownership.", "opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"], "ans": 0, "tag": "Assertion-Reason • Research Ethics"},
-{"q": "Assertion (A): Under UGC Plagiarism Regulations (2018), similarity up to 10% (Level 0) carries severe penalties including degree cancellation.\nReason (R): Level 0 represents minor acceptable similarities and attracts zero penalty.", "opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"], "ans": 3, "tag": "Assertion-Reason • UGC Plagiarism Rules"},
-{"q": "Assertion (A): Informed consent requires that human participants understand the purpose, procedures, potential risks, and voluntary right to withdraw before joining a study.\nReason (R): Respect for human autonomy and dignity is a foundational pillar of research ethics.", "opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"], "ans": 0, "tag": "Assertion-Reason • Informed Consent"},
-{"q": "Assertion (A): Salami slicing inflates a researcher's publication count ethically and is encouraged by COPE.\nReason (R): Dividing one coherent study into multiple fragmented papers distorts the scientific literature and wastes peer-review resources.", "opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"], "ans": 3, "tag": "Assertion-Reason • Publication Ethics"},
-{"q": "Assertion (A): Reference management tools like Zotero and Mendeley reduce citation formatting errors in theses.\nReason (R): They automatically store bibliographic metadata and generate consistent in-text citations and reference lists in styles like APA, MLA, and Chicago.", "opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"], "ans": 0, "tag": "Assertion-Reason • ICT in Research"},
-{"q": "Assertion (A): Predatory journals conduct rigorous double-blind peer review before accepting manuscripts.\nReason (R): Predatory journals exploit authors by charging publication fees while bypassing genuine editorial scrutiny and quality control.", "opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"], "ans": 3, "tag": "Assertion-Reason • Scholarly Publishing"},
-{"q": "Assertion (A): Preregistering hypotheses and analysis plans before data collection curbs p-hacking and HARKing.\nReason (R): Publicly locking in confirmatory predictions beforehand prevents researchers from selectively reporting only statistically significant post-hoc outcomes.", "opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"], "ans": 0, "tag": "Assertion-Reason • Research Integrity"},
-{"q": "Assertion (A): In APA 7th edition style, 'References' and 'Bibliography' are identical headings used interchangeably.\nReason (R): A Reference list includes only works explicitly cited in the text, whereas a Bibliography also lists background works consulted but not cited.", "opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"], "ans": 3, "tag": "Assertion-Reason • Referencing"},
-{"q": "Assertion (A): Shodhganga promotes open scholarship and reduces duplicate research across Indian universities.\nReason (R): By providing open digital access to full-text Indian PhD theses, researchers can verify prior work before selecting topics.", "opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"], "ans": 0, "tag": "Assertion-Reason • ICT in Research"},
-{"q": "Assertion (A): Anonymity and confidentiality are identical concepts in research ethics.\nReason (R): Anonymity means even the researcher cannot link data to a specific individual, whereas confidentiality means the researcher knows the identity but protects it from public disclosure.", "opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"], "ans": 3, "tag": "Assertion-Reason • Research Ethics"}
-],
-"25": [],
-"26": [],
-"27": [],
-"28": [],
-"29": [],
-"30": [],
-"31": [],
-"32": [],
-"33": [],
-"34": [],
-"35": []
-}
-}
+{ "app": "RKS study (UGC/NET/JRF)", "paperKey": "paper1", "unitNumber": 2, "unitTitle": "Unit 2: Research Aptitude", "totalSets": 35, "sets": { "1": 
+
+$${"q": "Which type of research is primarily conducted to solve an immediate, localized classroom or institutional problem through a cyclical process of Plan, Act, Observe, and Reflect?", "opts": \["Fundamental Research", "Historical Research", "Action Research", "Ethnographic Research"$$
+
+, "ans": 2, "tag": "Types of Research"}, {"q": "Research aimed solely at expanding fundamental knowledge and formulating universal theories without immediate practical application is called:", "opts": 
+
+$$"Fundamental (Basic) Research", "Applied Research", "Action Research", "Evaluative Research"$$
+
+, "ans": 0, "tag": "Types of Research"}, {"q": "In which research method does the investigator study the effect after the independent variable has already occurred, without direct manipulation?", "opts": 
+
+$$"True Experimental Research", "Ex-post facto Research", "Action Research", "Laboratory Experiment"$$
+
+, "ans": 1, "tag": "Methods of Research"}, {"q": "The philosophical paradigm of 'Positivism' in research relies primarily on:", "opts": 
+
+$$"Personal intuition and subjective feelings", "Mythological interpretation of events", "Unstructured storytelling without evidence", "Empirical observation, objectivity, and quantitative measurement"$$
+
+, "ans": 3, "tag": "Research Paradigms"}, {"q": "Which qualitative research design involves an in-depth, immersive study of the culture and shared patterns of a specific social group over an extended period?", "opts": 
+
+$$"Survey Research", "Ethnography", "Correlational Research", "Quasi-experimental Research"$$
+
+, "ans": 1, "tag": "Qualitative Research"}, {"q": "'Phenomenology' as a qualitative research approach focuses primarily on:", "opts": 
+
+$$"Understanding the lived experiences of individuals regarding a specific phenomenon", "Testing mathematical hypotheses in a lab", "Comparing historical archives from two centuries", "Measuring large-scale census data"$$
+
+, "ans": 0, "tag": "Qualitative Research"}, {"q": "In 'Grounded Theory' research (developed by Glaser and Strauss), the main objective is to:", "opts": 
+
+$$"Prove an existing theory using only deductive logic", "Summarize newspaper articles chronologically", "Generate or discover a theory inductively from systematically collected data", "Measure the physical properties of soil"$$
+
+, "ans": 2, "tag": "Qualitative Research"}, {"q": "A study that tracks the same group of participants repeatedly over several years to observe developmental changes is known as:", "opts": 
+
+$$"Cross-sectional Research", "Longitudinal Research", "Exploratory Research", "Diagnostic Research"$$
+
+, "ans": 1, "tag": "Research Designs"}, {"q": "Which type of research evaluates the past by critically examining primary and secondary documents using external and internal criticism?", "opts": 
+
+$$"Experimental Research", "Descriptive Survey", "Action Research", "Historical Research"$$
+
+, "ans": 3, "tag": "Methods of Research"}, {"q": "In a 'True Experimental Research' design, which three elements are strictly essential?", "opts": 
+
+$$"Manipulation of independent variable, Control group, and Randomization", "Open-ended interviews, Field notes, and Purposive sampling", "Secondary data, Archival records, and Content analysis", "Snowball sampling, Case study, and Observation"$$
+
+, "ans": 0, "tag": "Experimental Research"} ], "2": 
+
+$${"q": "In an experimental study testing the effect of a new teaching app on students' math scores, the 'new teaching app' is the:", "opts": \["Independent Variable", "Dependent Variable", "Criterion Variable", "Outcome Variable"$$
+
+, "ans": 0, "tag": "Variables"}, {"q": "An unmeasured outside factor that systematically varies with the independent variable and distorts the observed effect on the dependent variable is called:", "opts": 
+
+$$"Dependent Variable", "Categorical Variable", "Confounding (Extraneous) Variable", "Constant Factor"$$
+
+, "ans": 2, "tag": "Variables"}, {"q": "Which hypothesis states that there is no statistically significant difference or relationship between the variables being studied?", "opts": 
+
+$$"Directional Hypothesis", "Null Hypothesis (H0)", "Research Hypothesis (H1)", "Complex Hypothesis"$$
+
+, "ans": 1, "tag": "Hypothesis Testing"}, {"q": "A 'Type I Error' (Alpha error) in hypothesis testing occurs when the researcher:", "opts": 
+
+$$"Rejects a true Null Hypothesis", "Accepts a true Null Hypothesis", "Fails to reject a false Null Hypothesis", "Rejects a false Null Hypothesis"$$
+
+, "ans": 0, "tag": "Hypothesis Testing"}, {"q": "A 'Type II Error' (Beta error) in hypothesis testing happens when the researcher:", "opts": 
+
+$$"Rejects a true Null Hypothesis", "Uses a sample size that is too large", "Collects data using a questionnaire", "Fails to reject (accepts) a false Null Hypothesis"$$
+
+, "ans": 3, "tag": "Hypothesis Testing"}, {"q": "Which of the following is a 'Probability Sampling' technique where the population is divided into homogeneous subgroups before random selection?", "opts": 
+
+$$"Convenience Sampling", "Quota Sampling", "Stratified Random Sampling", "Purposive Sampling"$$
+
+, "ans": 2, "tag": "Sampling"}, {"q": "When a researcher studying a hidden or hard-to-reach population asks initial participants to refer other eligible subjects, the technique is called:", "opts": 
+
+$$"Cluster Sampling", "Snowball Sampling", "Systematic Sampling", "Simple Random Sampling"$$
+
+, "ans": 1, "tag": "Sampling"}, {"q": "In measurement scales, which scale possesses an 'absolute zero' point, allowing meaningful calculation of ratios (e.g., height, weight, income)?", "opts": 
+
+$$"Nominal Scale", "Ordinal Scale", "Interval Scale", "Ratio Scale"$$
+
+, "ans": 3, "tag": "Measurement Scales"}, {"q": "When a research instrument accurately measures the specific theoretical construct it is intended to measure, it demonstrates high:", "opts": 
+
+$$"Test-retest Reliability", "Construct Validity", "Split-half Reliability", "Sampling Error"$$
+
+, "ans": 1, "tag": "Validity & Reliability"}, {"q": "In research methodology, 'Triangulation' refers to:", "opts": 
+
+$$"Drawing triangles to plot statistical graphs", "Selecting exactly three participants for a study", "Using multiple data sources, methods, or investigators to cross-verify findings", "Deleting three outliers from a dataset"$$
+
+, "ans": 2, "tag": "Research Quality"} ], "3": 
+
+$${"q": "Which citation and referencing style is most commonly used in Social Sciences, Education, and Psychology?", "opts": \["APA Style (American Psychological Association)", "IEEE Style", "Vancouver Style", "Bluebook Style"$$
+
+, "ans": 0, "tag": "Thesis & Referencing"}, {"q": "In academic footnotes and citations, the Latin abbreviation 'Ibid.' (Ibidem) signifies:", "opts": 
+
+$$"See the bibliography at the end", "The author is unknown", "In the exact same source as the immediately preceding citation", "Translated from another language"$$
+
+, "ans": 2, "tag": "Thesis & Referencing"}, {"q": "The Latin abbreviation 'et al.' used in in-text citations stands for 'et alii', which means:", "opts": 
+
+$$"For example", "And others", "In the place cited", "That is to say"$$
+
+, "ans": 1, "tag": "Thesis & Referencing"}, {"q": "Which of the following is an open-source reference management software widely used by researchers to organize citations and bibliographies?", "opts": 
+
+$$"Photoshop", "VLC Media Player", "AutoCAD", "Zotero"$$
+
+, "ans": 3, "tag": "ICT in Research"}, {"q": "'Shodhganga', maintained by INFLIBNET Centre in India, is a national digital repository of:", "opts": 
+
+$$"Indian Electronic Theses and Dissertations (ETDs)", "Primary school textbooks", "Railway timetables and maps", "Weather satellite images"$$
+
+, "ans": 0, "tag": "ICT in Research"}, {"q": "Which statistical software package is most widely used in social science research for ANOVA, regression, and factor analysis?", "opts": 
+
+$$"MS Paint", "Notepad++", "SPSS", "WinRAR"$$
+
+, "ans": 2, "tag": "ICT in Research"}, {"q": "According to the UGC (Promotion of Academic Integrity and Prevention of Plagiarism) Regulations, 2018, similarity up to what percentage falls under 'Level 0' (minor similarities, no penalty)?", "opts": 
+
+$$"Up to 10%", "Up to 25%", "Up to 40%", "Up to 50%"$$
+
+, "ans": 0, "tag": "Research Ethics"}, {"q": "Under the UGC Plagiarism Regulations 2018, 'Level 2' plagiarism corresponds to which range of similarity?", "opts": 
+
+$$"Up to 10%", "Above 10% to 40%", "Above 40% to 60%", "Above 60%"$$
+
+, "ans": 2, "tag": "Research Ethics"}, {"q": "Which ethical principle in human-subject research requires that participants are fully briefed on the study's purpose, risks, and right to withdraw before participating?", "opts": 
+
+$$"Data Falsification", "Informed Consent", "Salami Slicing", "Double-blind Review"$$
+
+, "ans": 1, "tag": "Research Ethics"}, {"q": "The unethical practice of inventing fake research data or results and recording or reporting them as genuine is termed:", "opts": 
+
+$$"Peer Review", "Citation", "Replication", "Fabrication"$$
+
+, "ans": 3, "tag": "Research Ethics"} ], "4": 
+
+$${"q": "What is the exact logical sequence of steps in the Scientific Research Process?", "opts": \["Formulating Problem → Literature Review → Hypothesis Formulation → Research Design → Data Collection → Data Analysis → Report Writing", "Data Collection → Report Writing → Hypothesis Formulation → Literature Review → Problem Identification", "Hypothesis Testing → Data Analysis → Problem Formulation → Sampling → Conclusion", "Literature Review → Report Writing → Sampling → Problem Identification → Data Collection"$$
+
+, "ans": 0, "tag": "Steps of Research"}, {"q": "A 'Post-Positivist' research paradigm differs from strict Positivism because Post-Positivism recognizes that:", "opts": 
+
+$$"Reality can only be known probabilistically and researcher values/biases may subtly influence observation", "Empirical evidence is completely useless", "Only mythological texts hold truth", "Quantitative measurement should be banned"$$
+
+, "ans": 0, "tag": "Research Paradigms"}, {"q": "Which qualitative research method involves an intensive, holistic investigation of a single bounded system (such as one institution, individual, or unique event) using multiple evidence sources?", "opts": 
+
+$$"Case Study Method", "Cross-Sectional Survey", "Factorial Experiment", "Meta-Analysis"$$
+
+, "ans": 0, "tag": "Qualitative Methods"}, {"q": "In Kurt Lewin's Action Research model, the four iterative phases proceed in which exact order?", "opts": 
+
+$$"Plan → Act → Observe → Reflect", "Observe → Reflect → Act → Plan", "Act → Plan → Reflect → Observe", "Reflect → Act → Plan → Observe"$$
+
+, "ans": 0, "tag": "Action Research"}, {"q": "Which type of research combines both quantitative and qualitative data collection and analysis within a single study to gain deeper insight?", "opts": 
+
+$$"Mixed-Methods Research", "Pure Historical Research", "Ex-post Facto Research", "Monographic Research"$$
+
+, "ans": 0, "tag": "Research Approaches"}, {"q": "In a 'Quasi-Experimental Design', which essential feature of a True Experiment is missing?", "opts": 
+
+$$"Random assignment of participants to experimental and control groups", "A dependent variable", "Data collection", "A research question"$$
+
+, "ans": 0, "tag": "Experimental Design"}, {"q": "What is 'Exploratory Research' primarily designed to accomplish?", "opts": 
+
+$$"Clarify ambiguous problems, gain preliminary insights, and formulate precise hypotheses for future formal investigation", "Establish final causal proof in a laboratory", "Conduct a mandatory national population census", "Evaluate employee annual appraisals"$$
+
+, "ans": 0, "tag": "Types of Research"}, {"q": "In Historical Research, 'External Criticism' of a document is conducted to verify its:", "opts": 
+
+$$"Authenticity and genuineness (whether the document is original and not a forgery)", "Literary style and emotional tone", "Accuracy and truthfulness of the statements inside the text", "Current market selling price"$$
+
+, "ans": 0, "tag": "Historical Research"}, {"q": "In Historical Research, 'Internal Criticism' examines the:", "opts": 
+
+$$"Paper quality and ink age", "Credibility, accuracy, and trustworthiness of the content within the authentic document", "Library shelf number", "Author's handwriting neatness"$$
+
+, "ans": 1, "tag": "Historical Research"}, {"q": "What is 'Meta-Analysis' in research?", "opts": 
+
+$$"A quantitative statistical technique that synthesizes and combines results from multiple independent studies on the same research question", "An interview with a single participant", "A pilot study on 5 students", "A qualitative diary analysis"$$
+
+, "ans": 0, "tag": "Research Synthesis"} ], "5": 
+
+$${"q": "Which sampling technique selects every k-th element from a numbered sampling frame after a random start?", "opts": \["Systematic Sampling", "Snowball Sampling", "Quota Sampling", "Convenience Sampling"$$
+
+, "ans": 0, "tag": "Probability Sampling"}, {"q": "When a researcher divides a large geographical area into naturally occurring groups (such as districts or schools) and randomly selects entire groups for study, it is called:", "opts": 
+
+$$"Cluster Sampling", "Stratified Sampling", "Purposive (Judgmental) Sampling", "Accidental Sampling"$$
+
+, "ans": 0, "tag": "Probability Sampling"}, {"q": "Which of the following is a 'Non-Probability Sampling' method where the researcher deliberately selects information-rich cases based on specific expertise or criteria?", "opts": 
+
+$$"Purposive (Judgmental) Sampling", "Simple Random Sampling", "Stratified Random Sampling", "Multi-stage Random Sampling"$$
+
+, "ans": 0, "tag": "Non-Probability Sampling"}, {"q": "What happens to 'Sampling Error' as the sample size increases (assuming random selection)?", "opts": 
+
+$$"Sampling error decreases", "Sampling error increases exponentially", "Sampling error remains permanently fixed at 50%", "Sampling error becomes identical to non-sampling error"$$
+
+, "ans": 0, "tag": "Sampling Theory"}, {"q": "Which measurement scale categorizes data into mutually exclusive labels without any quantitative order or ranking (e.g., Gender, Blood Group, Pin Code)?", "opts": 
+
+$$"Nominal Scale", "Ordinal Scale", "Interval Scale", "Ratio Scale"$$
+
+, "ans": 0, "tag": "Measurement Scales"}, {"q": "Temperature measured in Celsius or Fahrenheit (where zero is arbitrary rather than an absolute absence of heat) belongs to which scale of measurement?", "opts": 
+
+$$"Interval Scale", "Ratio Scale", "Nominal Scale", "Ordinal Scale"$$
+
+, "ans": 0, "tag": "Measurement Scales"}, {"q": "Which parametric statistical test is used to compare the means of THREE or more independent groups simultaneously?", "opts": 
+
+$$"One-Way ANOVA (Analysis of Variance)", "Chi-Square Test", "Mann-Whitney U Test", "Spearman Rank Correlation"$$
+
+, "ans": 0, "tag": "Inferential Statistics"}, {"q": "Which non-parametric test is most appropriate for testing whether there is a significant association between two categorical (nominal) variables?", "opts": 
+
+$$"Chi-Square (χ²) Test", "Student's t-test", "Pearson's r", "Multiple Linear Regression"$$
+
+, "ans": 0, "tag": "Non-Parametric Tests"}, {"q": "In hypothesis testing, if the obtained p-value is 0.02 and the researcher's significance level (alpha) is set at 0.05, what decision should be made?", "opts": 
+
+$$"Reject the Null Hypothesis (H0) because p < 0.05", "Fail to reject the Null Hypothesis (H0)", "Discard the dataset", "Increase alpha to 0.50"$$
+
+, "ans": 0, "tag": "Hypothesis Testing"}, {"q": "Which experimental threat to 'Internal Validity' occurs when participants drop out unevenly from the experimental and control groups during a longitudinal study?", "opts": 
+
+$$"Experimental Mortality (Attrition)", "Maturation", "Instrumentation", "Statistical Regression"$$
+
+, "ans": 0, "tag": "Experimental Validity"} ], "6": 
+
+$${"q": "In a standard PhD thesis or research report, which section provides a concise 200–300 word summary of the problem, methodology, major findings, and conclusion?", "opts": \["Abstract", "Appendix", "Bibliography", "Glossary"$$
+
+, "ans": 0, "tag": "Thesis Writing"}, {"q": "In academic writing, what is the key difference between 'References' and a 'Bibliography'?", "opts": 
+
+$$"References list only sources explicitly cited in the text, whereas a Bibliography may also include background works consulted but not directly cited", "References are written in alphabetical order while a Bibliography is written randomly", "References are only for books while Bibliography is only for websites", "There is zero difference between them"$$
+
+, "ans": 0, "tag": "Thesis & Referencing"}, {"q": "In MLA (Modern Language Association) 9th edition formatting, which style of in-text citation is standard?", "opts": 
+
+$$"Author-Page format (e.g., (Senapati 45))", "Author-Year-Page format with comma (e.g., (Senapati, 1898, p. 45))", "Numbered superscript footnotes only", "URL-only citations"$$
+
+, "ans": 0, "tag": "Citation Styles"}, {"q": "What is 'Salami Slicing' in academic publishing ethics?", "opts": 
+
+$$"Improperly splitting data from a single research study into multiple minimal publishable articles to artificially inflate publication count", "Collaborating with international co-authors", "Using statistical software to clean outliers", "Publishing an open-access dataset"$$
+
+, "ans": 0, "tag": "Publication Ethics"}, {"q": "Under the UGC Plagiarism Regulations (2018), what penalty applies to a student if their thesis shows 'Level 3' plagiarism (similarity above 60%)?", "opts": 
+
+$$"Registration for that program shall be cancelled", "Revised script must be resubmitted within 6 months", "Debarred from submitting revised script for 1 year", "No penalty is imposed"$$
+
+, "ans": 0, "tag": "UGC Plagiarism Rules"}, {"q": "Under UGC Plagiarism Regulations (2018), 'Level 1' plagiarism (similarity above 10% to 40%) requires a student to:", "opts": 
+
+$$"Submit a revised script within a stipulated time period not exceeding 6 months", "Face immediate degree cancellation", "Pay a ₹50,000 fine", "Wait 3 years before resubmission"$$
+
+, "ans": 0, "tag": "UGC Plagiarism Rules"}, {"q": "What is 'Self-Plagiarism' (Text Recycling)?", "opts": 
+
+$$"Reusing substantial parts of one's own previously published work as if it were brand-new original research without proper citation or disclosure", "Quoting another author with proper quotation marks", "Writing a summary of one's own thesis in the Abstract", "Citing one's own earlier paper accurately"$$
+
+, "ans": 0, "tag": "Research Ethics"}, {"q": "What does 'Double-Blind Peer Review' mean in scholarly journals?", "opts": 
+
+$$"Neither the author(s) nor the reviewer(s) know each other's identities during the review process", "Two reviewers reject every manuscript automatically", "The editor publishes papers without reading them", "Only visually impaired scholars review the paper"$$
+
+, "ans": 0, "tag": "Scholarly Publishing"}, {"q": "What does a journal's 'Impact Factor' (calculated by Clarivate Journal Citation Reports) measure?", "opts": 
+
+$$"The average number of citations received per paper published in that journal during the two preceding years", "The total number of pages printed in a year", "The subscription fee charged to universities", "The number of editors on the board"$$
+
+, "ans": 0, "tag": "Research Metrics"}, {"q": "A researcher has an 'h-index' of 12. What does this bibliometric indicator signify?", "opts": 
+
+$$"The researcher has published at least 12 papers that have each been cited at least 12 times", "The researcher has published exactly 12 papers in total", "The researcher has 12 co-authors", "The researcher's papers have been cited 12 times in total"$$
+
+, "ans": 0, "tag": "Research Metrics"} ], "7": 
+
+$${"q": "Which research paradigm emphasizes understanding subjective human meanings, social constructions, and cultural contexts rather than universal quantitative laws?", "opts": \["Positivism", "Interpretivism / Constructivism", "Strict Empiricism", "Logical Atomism"$$
+
+, "ans": 1, "tag": "Research Paradigms"}, {"q": "In research philosophy, 'Ontology' deals primarily with:", "opts": 
+
+$$"The nature of reality and what exists to be known", "Statistical sampling formulas", "Citation formatting rules", "Laboratory safety equipment"$$
+
+, "ans": 0, "tag": "Research Philosophy"}, {"q": "'Epistemology' in research methodology refers to the study of:", "opts": 
+
+$$"The nature, origin, and limits of valid knowledge and how we know what we know", "Ethical values in clinical trials", "Software programming languages", "Library classification numbers"$$
+
+, "ans": 0, "tag": "Research Philosophy"}, {"q": "Which philosophical branch of research examines the role of the researcher's personal values and ethical biases in the inquiry process?", "opts": 
+
+$$"Ontology", "Axiology", "Methodology", "Taxonomy"$$
+
+, "ans": 1, "tag": "Research Philosophy"}, {"q": "A 'Cross-Sectional Research' design collects data:", "opts": 
+
+$$"From a single cohort repeatedly over 20 years", "From different age or demographic groups at a single point in time", "Only from historical manuscripts", "Exclusively in physics laboratories"$$
+
+, "ans": 1, "tag": "Research Designs"}, {"q": "What is 'Diagnostic Research' primarily aimed at?", "opts": 
+
+$$"Identifying the underlying frequency and root causes of a specific problem or condition", "Formulating abstract metaphysical theories", "Predicting stock market prices", "Translating ancient texts"$$
+
+, "ans": 0, "tag": "Types of Research"}, {"q": "In 'Descriptive Research', the primary goal of the researcher is to:", "opts": 
+
+$$"Manipulate variables to prove cause-and-effect", "Accurately portray the characteristics, frequencies, or current status of a population or phenomenon as it exists", "Create fictional narratives", "Eliminate all control variables"$$
+
+, "ans": 1, "tag": "Types of Research"}, {"q": "Which type of research evaluates the merit, worth, or effectiveness of an existing educational program, policy, or social intervention?", "opts": 
+
+$$"Evaluative Research", "Pure Mathematical Research", "Ethnomethodology", "Phenomenology"$$
+
+, "ans": 0, "tag": "Types of Research"}, {"q": "'Empirical Research' is strictly characterized by reliance on:", "opts": 
+
+$$"Direct observation, measurable experience, and verifiable evidence rather than pure speculation", "Authority and tradition alone", "Unverified personal opinions", "Literary imagination"$$
+
+, "ans": 0, "tag": "Characteristics of Research"}, {"q": "What does 'Replicability' mean as a hallmark of scientific research?", "opts": 
+
+$$"Copying another researcher's thesis word-for-word", "Another independent researcher can repeat the study using the same procedures and obtain consistent results", "Publishing the same paper in two journals", "Using only one participant"$$
+
+, "ans": 1, "tag": "Characteristics of Research"} ], "8": 
+
+$${"q": "In a research study examining how 'Study Hours' affect 'Exam Scores' depending on 'Sleep Quality', 'Sleep Quality' acts as a:", "opts": \["Moderator Variable", "Dependent Variable", "Criterion Variable", "Constant"$$
+
+, "ans": 0, "tag": "Variables"}, {"q": "A variable that explains the internal mechanism or pathway through which an independent variable influences a dependent variable (e.g., Teaching Method → Student Motivation → Exam Score) is called a:", "opts": 
+
+$$"Mediating (Intervening) Variable", "Dichotomous Variable", "Control Group", "Nominal Constant"$$
+
+, "ans": 0, "tag": "Variables"}, {"q": "Which type of hypothesis predicts the specific direction of the relationship or difference (e.g., 'Group A will score significantly higher than Group B')?", "opts": 
+
+$$"Null Hypothesis", "Directional (One-Tailed) Alternative Hypothesis", "Non-Directional (Two-Tailed) Hypothesis", "Statistical Zero Hypothesis"$$
+
+, "ans": 1, "tag": "Hypothesis"}, {"q": "A 'Non-Directional Hypothesis' states that:", "opts": 
+
+$$"There is no difference between two groups", "A difference or relationship exists between variables, without specifying whether it is positive or negative", "Variable X is always greater than Variable Y", "The study requires no data"$$
+
+, "ans": 1, "tag": "Hypothesis"}, {"q": "Which of the following is a 'Non-Probability Sampling' technique where the researcher divides the population into subgroups and fills fixed numerical targets conveniently?", "opts": 
+
+$$"Stratified Random Sampling", "Quota Sampling", "Cluster Random Sampling", "Systematic Random Sampling"$$
+
+, "ans": 1, "tag": "Sampling"}, {"q": "In 'Multi-Stage Random Sampling', how is the final sample obtained?", "opts": 
+
+$$"By selecting only convenient volunteers on the street", "By progressively selecting random units at hierarchical levels (e.g., States → Districts → Blocks → Schools → Students)", "By asking friends to refer other friends", "By studying the entire population"$$
+
+, "ans": 1, "tag": "Probability Sampling"}, {"q": "What is a 'Sampling Frame' in survey research?", "opts": 
+
+$$"A wooden frame for holding graphs", "A complete, accurate list of all eligible units/members in the target population from which the sample is drawn", "The final chapter of a PhD thesis", "A statistical software menu"$$
+
+, "ans": 1, "tag": "Sampling"}, {"q": "The difference between a sample statistic (such as sample mean) and the true population parameter is known as:", "opts": 
+
+$$"Plagiarism", "Sampling Error", "Construct Validity", "Data Fabrication"$$
+
+, "ans": 1, "tag": "Sampling Theory"}, {"q": "Ranking students as 1st, 2nd, and 3rd in a race without knowing the exact time gap between them represents which scale of measurement?", "opts": 
+
+$$"Nominal Scale", "Ordinal Scale", "Interval Scale", "Ratio Scale"$$
+
+, "ans": 1, "tag": "Measurement Scales"}, {"q": "Which of the following is a 'Likert Scale' commonly used in social science questionnaires?", "opts": 
+
+$$"A 5-point or 7-point summated rating scale ranging from 'Strongly Disagree' to 'Strongly Agree'", "A binary Yes/No switch", "A thermometer measuring temperature", "A weighing balance"$$
+
+, "ans": 0, "tag": "Research Tools"} ], "9": 
+
+$${"q": "In experimental research, 'Internal Validity' refers to:", "opts": \["How well the findings can be generalized to the outside world", "The degree of confidence that observed changes in the dependent variable were caused solely by the independent variable and not extraneous factors", "The physical size of the laboratory", "The number of pages in the questionnaire"$$
+
+, "ans": 1, "tag": "Experimental Validity"}, {"q": "'External Validity' in research refers to the extent to which study findings can be:", "opts": 
+
+$$"Generalized to other populations, settings, and time periods beyond the immediate study sample", "Kept confidential in a locked cabinet", "Verified by a single participant", "Calculated without computers"$$
+
+, "ans": 0, "tag": "Experimental Validity"}, {"q": "Which threat to internal validity occurs when natural biological or psychological changes in participants over time (such as growing older or fatigued) affect scores?", "opts": 
+
+$$"Maturation", "History", "Selection Bias", "Hawthorne Effect"$$
+
+, "ans": 0, "tag": "Threats to Validity"}, {"q": "The 'Hawthorne Effect' in behavioral research occurs when participants:", "opts": 
+
+$$"Drop out of the study early", "Alter or improve their behavior simply because they know they are being observed in a study", "Forget how to read the questionnaire", "Refuse to sign consent forms"$$
+
+, "ans": 1, "tag": "Research Bias"}, {"q": "In a 'Solomon Four-Group Design', what is the primary advantage over a standard pretest-posttest control group design?", "opts": 
+
+$$"It requires only four participants in total", "It isolates and controls for the sensitizing effect of pre-testing on post-test scores", "It eliminates the need for a control group", "It avoids all statistical analysis"$$
+
+, "ans": 1, "tag": "Experimental Designs"}, {"q": "Which qualitative data collection technique involves a researcher immersing themselves in a community's daily life while recording detailed field notes?", "opts": 
+
+$$"Participant Observation", "Structured Mailed Questionnaire", "Online Multiple-Choice Poll", "Laboratory Blood Test"$$
+
+, "ans": 0, "tag": "Data Collection"}, {"q": "In qualitative research, 'Data Saturation' is reached when:", "opts": 
+
+$$"The hard drive runs out of storage space", "Additional interviews or observations yield no new themes, codes, or insights", "Exactly 10 participants have been interviewed", "All participants give identical one-word answers"$$
+
+, "ans": 1, "tag": "Qualitative Research"}, {"q": "What is 'Member Checking' (Respondent Validation) in qualitative research?", "opts": 
+
+$$"Checking student ID cards at the door", "Returning interview transcripts or preliminary interpretations to participants to verify accuracy and credibility", "Counting the number of words in a thesis", "Paying participants after an experiment"$$
+
+, "ans": 1, "tag": "Qualitative Trustworthiness"}, {"q": "Which qualitative research method analyzes patterns, themes, and meanings within written texts, speeches, media articles, or interview transcripts systematically?", "opts": 
+
+$$"Content Analysis / Thematic Analysis", "Factorial ANOVA", "Linear Regression", "Chi-Square Goodness of Fit"$$
+
+, "ans": 0, "tag": "Qualitative Analysis"}, {"q": "In focus group discussions (FGD), what is the ideal group size typically recommended by qualitative researchers?", "opts": 
+
+$$"2 participants", "6 to 10 participants", "50 to 100 participants", "500 participants"$$
+
+, "ans": 1, "tag": "Qualitative Methods"} ], "10": 
+
+$${"q": "Which measure of central tendency is most sensitive to extreme outliers in a skewed dataset?", "opts": \["Arithmetic Mean", "Median", "Mode", "Interquartile Range"$$
+
+, "ans": 0, "tag": "Descriptive Statistics"}, {"q": "When data are measured on a Nominal scale (such as favorite color or religion), which is the ONLY appropriate measure of central tendency?", "opts": 
+
+$$"Mean", "Median", "Mode", "Geometric Mean"$$
+
+, "ans": 2, "tag": "Descriptive Statistics"}, {"q": "In a perfectly symmetrical 'Normal Probability Curve (Bell Curve)', which relationship holds true?", "opts": 
+
+$$"Mean = Median = Mode", "Mean > Median > Mode", "Mean < Median < Mode", "Mean is always zero while Mode is 100"$$
+
+, "ans": 0, "tag": "Normal Distribution"}, {"q": "In a Normal Distribution, approximately what percentage of observations fall within ±1 Standard Deviation (SD) of the Mean?", "opts": 
+
+$$"50%", "68.26%", "95.44%", "99.73%"$$
+
+, "ans": 1, "tag": "Normal Distribution"}, {"q": "A Pearson correlation coefficient of r = -0.85 indicates:", "opts": 
+
+$$"A weak positive linear relationship", "A strong negative (inverse) linear relationship between two variables", "Zero relationship between variables", "A calculation error because r cannot be negative"$$
+
+, "ans": 1, "tag": "Correlation"}, {"q": "Which non-parametric test is the direct alternative to the independent-samples Student's t-test when data are ordinal or non-normally distributed?", "opts": 
+
+$$"Mann-Whitney U Test", "One-Way ANOVA", "Pearson's r", "Z-test"$$
+
+, "ans": 0, "tag": "Non-Parametric Tests"}, {"q": "Which non-parametric test serves as the non-parametric counterpart to One-Way ANOVA for comparing three or more independent groups?", "opts": 
+
+$$"Kruskal-Wallis H Test", "Paired t-test", "McNemar Test", "Simple Regression"$$
+
+, "ans": 0, "tag": "Non-Parametric Tests"}, {"q": "What is 'Statistical Power' (1 - β) in hypothesis testing?", "opts": 
+
+$$"The probability of rejecting a true null hypothesis", "The probability of correctly rejecting a false null hypothesis (detecting a true effect when it actually exists)", "The speed of a computer processor", "The number of pages in a statistical table"$$
+
+, "ans": 1, "tag": "Hypothesis Testing"}, {"q": "In regression analysis, what does the 'Coefficient of Determination' (R²) represent?", "opts": 
+
+$$"The proportion of variance in the dependent variable explained by the independent variable(s)", "The sample size divided by two", "The p-value of the constant term", "The number of missing questionnaires"$$
+
+, "ans": 0, "tag": "Regression Analysis"}, {"q": "In a positively skewed distribution (tail extending toward the right), which order is typically observed?", "opts": 
+
+$$"Mean > Median > Mode", "Mode > Median > Mean", "Mean = Median = Mode", "Median > Mean > Mode"$$
+
+, "ans": 0, "tag": "Skewness"} ], "11": 
+
+$${"q": "In APA 7th edition referencing style, how is an in-text citation formatted for a work with THREE or more authors?", "opts": \["List all authors every single time", "Cite only the first author's surname followed by 'et al.' and the year (e.g., (Mohanty et al., 2024))", "Omit the year completely", "Use only the publisher's name"$$
+
+, "ans": 1, "tag": "APA Referencing"}, {"q": "In academic citations, what does the Latin abbreviation 'op. cit.' (opere citato) mean?", "opts": 
+
+$$"In the work previously cited by the same author", "And others", "For example", "Unpublished manuscript"$$
+
+, "ans": 0, "tag": "Citation Terminology"}, {"q": "Which of the following is an open-source, widely used statistical programming environment favored by quantitative researchers?", "opts": 
+
+$$"R (RStudio)", "CorelDRAW", "Adobe Premiere", "VLC"$$
+
+, "ans": 0, "tag": "ICT in Research"}, {"q": "Which qualitative data analysis software (CAQDAS) is commonly used for coding interviews, audio, and textual themes?", "opts": 
+
+$$"NVivo / ATLAS.ti", "AutoCAD", "Tally Prime", "Photoshop"$$
+
+, "ans": 0, "tag": "ICT in Research"}, {"q": "What is 'ShodhShuddhi' (PDS — Plagiarism Detection Software), an initiative of the Ministry of Education executed by INFLIBNET?", "opts": 
+
+$$"A national initiative providing web-based plagiarism detection software access to universities across India", "A scholarship scheme for school students", "An online railway booking portal", "A weather forecasting satellite"$$
+
+, "ans": 0, "tag": "ICT & Ethics"}, {"q": "What is 'ORCID' in scholarly research and publishing?", "opts": 
+
+$$"Open Researcher and Contributor ID — a persistent unique digital identifier distinguishing individual researchers", "Organization for Regional College Infrastructure Development", "Online Registry of Copyrights in India", "Optical Recognition Code for Digital Images"$$
+
+, "ans": 0, "tag": "Scholarly Identity"}, {"q": "What does 'DOI' stand for in academic journal articles?", "opts": 
+
+$$"Digital Object Identifier", "Department of Information", "Document Order Index", "Data Output Interface"$$
+
+, "ans": 0, "tag": "Scholarly Publishing"}, {"q": "What are 'Predatory Journals' in academic publishing?", "opts": 
+
+$$"High-impact peer-reviewed journals indexed in Scopus", "Exploitative journals that charge publication fees without providing genuine peer review or editorial quality", "Journals published exclusively by national academies", "Open-access repositories managed by universities"$$
+
+, "ans": 1, "tag": "Publication Ethics"}, {"q": "Under the UGC Plagiarism Regulations (2018), what penalty is imposed on a student for 'Level 2' plagiarism (similarity above 40% to 60%)?", "opts": 
+
+$$"Student is debarred from submitting a revised script for a period of 1 year", "No penalty is imposed", "Registration is permanently cancelled immediately", "Student receives a gold medal"$$
+
+, "ans": 0, "tag": "UGC Plagiarism Rules"}, {"q": "What is 'Data Falsification' in research misconduct?", "opts": 
+
+$$"Manipulating research materials, equipment, or processes, or changing/omitting data so that the research is not accurately represented", "Reporting negative results honestly", "Using random sampling", "Citing primary sources"$$
+
+, "ans": 0, "tag": "Research Ethics"} ], "12": 
+
+$${"q": "In a scholarly research paper, the 'IMRaD' structure stands for:", "opts": \["Introduction, Methods, Results, and Discussion", "Index, Methodology, References, and Data", "Inquiry, Measurement, Review, and Design", "Hypothesis, Model, Report, and Defense"$$
+
+, "ans": 0, "tag": "Research Writing"}, {"q": "What is a 'Literature Review' primarily intended to achieve in a thesis or research proposal?", "opts": 
+
+$$"Copy summaries of 100 books without critical analysis", "Critically synthesize existing scholarship, identify theoretical frameworks, and pinpoint the specific 'research gap'", "List personal opinions without citations", "Replace data collection completely"$$
+
+, "ans": 1, "tag": "Literature Review"}, {"q": "What is a 'Pilot Study' in empirical research?", "opts": 
+
+$$"A study conducted exclusively on airplane pilots", "A small-scale preliminary trial run conducted to test feasibility, clarity of instruments, and procedures before the main full-scale study", "The final concluding chapter of a dissertation", "A national census survey"$$
+
+, "ans": 1, "tag": "Research Design"}, {"q": "In research ethics, 'Debriefing' refers to:", "opts": 
+
+$$"Post-study explanation provided to participants clarifying the full nature of the study, especially if minor deception was used", "Forbidding participants from asking questions", "Deleting participant records without backup", "Publishing participants' private phone numbers"$$
+
+, "ans": 0, "tag": "Research Ethics"}, {"q": "Which ethical principle requires protecting participants' personal identities so that responses cannot be traced back to any individual?", "opts": 
+
+$$"Anonymity and Confidentiality", "Fabrication", "Plagiarism", "Ghost Authorship"$$
+
+, "ans": 0, "tag": "Research Ethics"}, {"q": "What is 'Ghost Authorship' in academic publishing?", "opts": 
+
+$$"Writing a novel about supernatural ghosts", "Omitting the name of a person who made substantial research/writing contributions from the author list", "Listing all lab technicians in acknowledgments", "Publishing under a university banner"$$
+
+, "ans": 1, "tag": "Publication Ethics"}, {"q": "What is 'Gift (Honorary) Authorship'?", "opts": 
+
+$$"Including someone as a co-author who made little or no intellectual contribution to the study (e.g., out of deference or seniority)", "Giving a free copy of a book to a library", "Thanking a funding agency in the footnote", "Publishing an open-access paper"$$
+
+, "ans": 0, "tag": "Publication Ethics"}, {"q": "In academic conferences, what is the key difference between a 'Workshop' and a 'Seminar'?", "opts": 
+
+$$"A workshop emphasizes hands-on practical skill training and active exercises, whereas a seminar focuses on scholarly paper presentation and theoretical discussion", "A workshop lasts 5 years while a seminar lasts 5 minutes", "Seminars are only for engineers", "Workshops forbid participant interaction"$$
+
+, "ans": 0, "tag": "Academic Events"}, {"q": "Which Google tool allows researchers to search scholarly literature, track citations, and view an author's h-index and i10-index?", "opts": 
+
+$$"Google Scholar", "Google Maps", "Google Photos", "Google Earth"$$
+
+, "ans": 0, "tag": "ICT in Research"}, {"q": "What does an 'i10-index' of 8 on Google Scholar indicate?", "opts": 
+
+$$"The researcher has 8 publications that have each been cited at least 10 times", "The researcher has published 10 papers with 8 citations total", "The researcher has co-authored 80 papers", "The researcher has worked for 10 years"$$
+
+, "ans": 0, "tag": "Research Metrics"} ], "13": 
+
+$${"q": "Which research design is best suited when a researcher wants to determine whether an increase in daily library reading hours is statistically associated with higher GPA without manipulating variables?", "opts": \["True Experimental Design", "Correlational Research Design", "Historical Archival Design", "Action Research Design"$$
+
+, "ans": 1, "tag": "Research Designs"}, {"q": "In quantitative research, why does a strong correlation (e.g., r = 0.88) between two variables NOT automatically prove causation?", "opts": 
+
+$$"Because correlation coefficients are always inaccurate", "Because of the 'Third-Variable Problem' (confounding variables) and the 'Directionality Problem'", "Because only qualitative studies can show correlation", "Because sample size is always zero"$$
+
+, "ans": 1, "tag": "Research Logic"}, {"q": "What is 'Ethnomethodology' in qualitative sociological research (pioneered by Harold Garfinkel)?", "opts": 
+
+$$"Studying ancient tribal pottery", "Examining how ordinary people construct and make sense of everyday social order through taken-for-granted routines and conversations", "Measuring blood pressure in rural clinics", "Analyzing stock market fluctuations"$$
+
+, "ans": 1, "tag": "Qualitative Paradigms"}, {"q": "Which qualitative approach analyzes life stories, personal journals, oral histories, and biographical accounts to understand how individuals construct meaning over time?", "opts": 
+
+$$"Narrative Inquiry (Narrative Research)", "Factorial ANOVA", "Double-Blind Clinical Trial", "Cross-Tabulation"$$
+
+, "ans": 0, "tag": "Qualitative Designs"}, {"q": "In Thomas Kuhn's philosophy of science ('The Structure of Scientific Revolutions'), a 'Paradigm Shift' occurs when:", "opts": 
+
+$$"Minor grammatical corrections are made to a textbook", "Accumulated anomalies challenge the dominant scientific framework, leading to a fundamental transformation in core theories and methods", "A university changes its examination timetable", "Researchers use a new font style"$$
+
+, "ans": 1, "tag": "Philosophy of Science"}, {"q": "Karl Popper argued that the true demarcation criterion distinguishing genuine science from pseudo-science is:", "opts": 
+
+$$"Verification by consensus", "Falsifiability (the ability of a hypothesis or theory to be empirically tested and potentially proven false)", "Popularity on social media", "Use of complex Greek terminology"$$
+
+, "ans": 1, "tag": "Philosophy of Science"}, {"q": "In research reasoning, 'Abductive Reasoning' (introduced by Charles Sanders Peirce) involves:", "opts": 
+
+$$"Drawing a certain conclusion from universal premises", "Inferring the most plausible explanatory hypothesis from an incomplete set of surprising observations", "Memorizing statistical tables", "Ignoring contradictory evidence"$$
+
+, "ans": 1, "tag": "Research Logic"}, {"q": "Which type of research is conducted specifically to assess the feasibility, cost-effectiveness, and potential social or environmental consequences before launching a major public project?", "opts": 
+
+$$"Feasibility / Impact Assessment Study", "Pure Literary Criticism", "Autoethnography", "Phenomenological Reduction"$$
+
+, "ans": 0, "tag": "Applied Research"}, {"q": "In 'Autoethnography', the researcher uses:", "opts": 
+
+$$"Automated robots to interview participants", "Systematic self-reflection and personal lived experience to explore wider cultural, political, and social meanings", "Only government census tables", "Anonymous online polls"$$
+
+, "ans": 1, "tag": "Qualitative Methods"}, {"q": "What distinguishes 'Cross-Sequential Design' from pure Cross-Sectional and Longitudinal designs?", "opts": 
+
+$$"It combines both cross-sectional and longitudinal approaches by following multiple age cohorts over time to separate age effects from cohort effects", "It uses only one single participant for one day", "It avoids all statistical comparisons", "It studies only historical inscriptions"$$
+
+, "ans": 0, "tag": "Developmental Designs"} ], "14": 
+
+$${"q": "In experimental research, what is the primary purpose of 'Random Assignment' (Randomization)?", "opts": \["To select participants from the general population", "To equate experimental and control groups probabilistically on all known and unknown extraneous variables before treatment", "To let students choose their favorite group", "To eliminate the dependent variable"$$
+
+, "ans": 1, "tag": "Experimental Control"}, {"q": "How does 'Random Sampling' differ from 'Random Assignment'?", "opts": 
+
+$$"Random sampling enhances External Validity (generalizability to population), whereas Random assignment enhances Internal Validity (causal inference)", "Both terms mean the exact same procedure", "Random sampling is only for lab rats, while random assignment is only for surveys", "Neither uses probability"$$
+
+, "ans": 0, "tag": "Research Validity"}, {"q": "Which threat to internal validity occurs when an external historical event (such as a sudden natural disaster or policy announcement) happens between pretest and posttest and alters participants' scores?", "opts": 
+
+$$"Maturation", "History", "Statistical Regression", "Testing Effect"$$
+
+, "ans": 1, "tag": "Threats to Validity"}, {"q": "What is 'Statistical Regression toward the Mean' as a threat to internal validity?", "opts": 
+
+$$"Participants selected because of extremely high or extremely low pretest scores tend to score closer to the group average on retesting due to measurement error", "Researchers forgetting how to calculate mean", "A steady decline in sample size", "An increase in questionnaire length"$$
+
+, "ans": 0, "tag": "Threats to Validity"}, {"q": "In clinical and behavioral experiments, a 'Double-Blind Procedure' prevents bias by ensuring that:", "opts": 
+
+$$"Neither the participants nor the researchers administering the treatment know who is in the experimental vs. placebo control group", "The lights in the lab are turned off", "Participants cannot read the consent form", "Data analysts delete half the scores"$$
+
+, "ans": 0, "tag": "Experimental Control"}, {"q": "What is a 'Factorial Experimental Design' (e.g., 2 × 2 Factorial Design)?", "opts": 
+
+$$"An experiment with zero independent variables", "A design that simultaneously examines the main effects and interaction effects of two or more independent variables", "A survey with 22 questions", "A qualitative interview guide"$$
+
+, "ans": 1, "tag": "Experimental Designs"}, {"q": "In a 'Time-Series Quasi-Experimental Design', how does the researcher strengthen causal inference without a randomized control group?", "opts": 
+
+$$"By taking multiple periodic measurements before and after the intervention to observe any sharp shift in trend", "By interviewing only one person once", "By skipping pretest measurements completely", "By changing the dependent variable every week"$$
+
+, "ans": 0, "tag": "Quasi-Experimental"}, {"q": "What is 'Ecological Validity' in behavioral and educational research?", "opts": 
+
+$$"Studying only forest trees and wildlife", "The extent to which research findings obtained in an artificial laboratory generalize to natural, real-world everyday settings", "Recycling paper questionnaires", "Measuring air pollution"$$
+
+, "ans": 1, "tag": "External Validity"}, {"q": "In a 'Latin Square Design', what is the primary advantage?", "opts": 
+
+$$"It translates questionnaires into Latin", "It systematically controls for two sources of extraneous variation (such as order/sequence effects) using fewer experimental conditions", "It eliminates all dependent variables", "It requires 10,000 participants"$$
+
+, "ans": 1, "tag": "Experimental Designs"}, {"q": "Which threat to construct validity occurs when participants guess the researcher's hypothesis and alter their responses to please or thwart the investigator?", "opts": 
+
+$$"Demand Characteristics", "Instrumentation", "Mortality", "Maturation"$$
+
+, "ans": 0, "tag": "Construct Validity"} ], "15": 
+
+$${"q": "Which type of questionnaire item asks respondents to rank a list of 5 items from 1st (most preferred) to 5th (least preferred), generating ordinal data?", "opts": \["Dichotomous Item", "Rank-Order Item", "Open-Ended Essay Item", "Semantic Differential Item"$$
+
+, "ans": 1, "tag": "Research Instruments"}, {"q": "The 'Semantic Differential Scale' (developed by Charles Osgood) measures connotative attitudes using:", "opts": 
+
+$$"A 7-point bipolar adjective scale (e.g., Good ——— Bad, Active ——— Passive)", "True/False checkboxes", "Open-ended diaries", "Blood pressure cuffs"$$
+
+, "ans": 0, "tag": "Attitude Scales"}, {"q": "In Thurstone's 'Equal-Appearing Interval Scale', how are attitude statements calibrated before administration?", "opts": 
+
+$$"By asking a panel of judges to rate each statement's favorableness on an 11-point continuum", "By picking random sentences from newspapers", "By assigning 1 to 5 arbitrarily", "By using only negative statements"$$
+
+, "ans": 0, "tag": "Attitude Scales"}, {"q": "What is a 'Guttman Scale' (Cumulative Scale)?", "opts": 
+
+$$"A unidimensional scale where statements are arranged hierarchically so agreeing with a stronger item implies agreement with all milder items below it", "A random checklist of hobbies", "A measure of physical weight", "A qualitative interview protocol"$$
+
+, "ans": 0, "tag": "Attitude Scales"}, {"q": "In survey research, 'Social Desirability Bias' occurs when respondents:", "opts": 
+
+$$"Refuse to answer any demographic questions", "Answer questions in a manner that will be viewed favorably by others rather than reporting their true feelings or behaviors", "Skip every even-numbered question", "Complete the survey too rapidly"$$
+
+, "ans": 1, "tag": "Survey Bias"}, {"q": "What is 'Acquiescence Bias' (Yea-Saying) in Likert-scale questionnaires?", "opts": 
+
+$$"The tendency of some respondents to agree with statements regardless of their actual content", "Always selecting 'Strongly Disagree'", "Leaving the questionnaire blank", "Writing long essays in the margin"$$
+
+, "ans": 0, "tag": "Response Bias"}, {"q": "Why should a researcher avoid 'Double-Barreled Questions' in a survey (e.g., 'Do you find online classes engaging and affordable?')?", "opts": 
+
+$$"Because they are too short", "Because they ask about two separate issues at once, making it impossible to know which part the respondent is answering", "Because they use simple words", "Because they require SPSS"$$
+
+, "ans": 1, "tag": "Questionnaire Design"}, {"q": "What is 'Snowball Sampling' most vulnerable to in terms of sampling bias?", "opts": 
+
+$$"High cost of random number generators", "Selection bias and lack of representativeness because participants refer people within their own tight social network", "Excessively large sample size", "Over-representation of census tracts"$$
+
+, "ans": 1, "tag": "Sampling Limitations"}, {"q": "In 'Proportionate Stratified Random Sampling', if a population has 70% Undergraduate and 30% Postgraduate students, a sample of 200 should include:", "opts": 
+
+$$"100 UG and 100 PG", "140 UG and 60 PG", "60 UG and 140 PG", "180 UG and 20 PG"$$
+
+, "ans": 1, "tag": "Stratified Sampling"}, {"q": "What is 'Non-Response Bias' in mailed or online surveys?", "opts": 
+
+$$"Bias introduced when individuals who choose not to respond differ systematically in key characteristics from those who do respond", "When the printer runs out of ink", "When all 100% of participants reply within 5 minutes", "When questions have 5 options"$$
+
+, "ans": 0, "tag": "Survey Errors"} ], "16": 
+
+$${"q": "In hypothesis testing, what is the 'p-value'?", "opts": \["The probability that the Null Hypothesis is 100% true", "The probability of obtaining test results at least as extreme as the observed results, assuming the Null Hypothesis is true", "The percentage of missing data", "The sample size divided by 100"$$
+
+, "ans": 1, "tag": "Inferential Statistics"}, {"q": "If a researcher lowers the significance level (alpha) from 0.05 to 0.01 to strictly guard against a Type I error, what happens to the risk of a Type II error (β), assuming sample size stays constant?", "opts": 
+
+$$"The probability of a Type II error increases", "The probability of a Type II error drops to zero", "Both Type I and Type II errors disappear", "Alpha and Beta are completely unrelated"$$
+
+, "ans": 0, "tag": "Type I & II Errors"}, {"q": "Which statistical test is used to compare the means of TWO related (paired) measurements taken from the SAME group of participants (e.g., Pre-test vs. Post-test)?", "opts": 
+
+$$"Independent-Samples t-test", "Paired-Samples (Dependent) t-test", "Chi-Square Goodness of Fit", "Kruskal-Wallis Test"$$
+
+, "ans": 1, "tag": "Parametric Tests"}, {"q": "What is 'ANCOVA' (Analysis of Covariance) primarily used for in educational research?", "opts": 
+
+$$"To statistically control for the effect of one or more continuous extraneous variables (covariates, such as pre-test IQ) while comparing group means", "To calculate simple percentages", "To transcribe audio interviews", "To format APA references"$$
+
+, "ans": 0, "tag": "Advanced Statistics"}, {"q": "What does 'MANOVA' (Multivariate Analysis of Variance) allow a researcher to analyze?", "opts": 
+
+$$"Only one dependent variable at a time", "Two or more dependent variables simultaneously across groups", "Nominal frequencies only", "Qualitative field notes"$$
+
+, "ans": 1, "tag": "Advanced Statistics"}, {"q": "In 'Factor Analysis' (Exploratory or Confirmatory), what is the main statistical goal?", "opts": 
+
+$$"To reduce a large number of observed variables/items into a smaller set of underlying latent factors or dimensions", "To test the difference between two means", "To compute median income", "To detect plagiarism"$$
+
+, "ans": 0, "tag": "Multivariate Analysis"}, {"q": "What is 'Degrees of Freedom' (df) in a Chi-Square test of independence for a contingency table with 3 rows and 4 columns?", "opts": 
+
+$$"12", "7", "6", "5"$$
+
+, "ans": 2, "tag": "Chi-Square Test"}, {"q": "Which correlation coefficient is specifically designed for measuring the strength and direction of association between TWO ORDINAL (ranked) variables?", "opts": 
+
+$$"Pearson's r", "Spearman's Rank-Order Correlation (rho / ρ)", "Point-Biserial Correlation", "Phi Coefficient"$$
+
+, "ans": 1, "tag": "Correlation"}, {"q": "What does 'Standard Error of the Mean' (SEM) measure?", "opts": 
+
+$$"The average age of participants", "The standard deviation of the sampling distribution of sample means, indicating how precisely a sample mean estimates the population mean", "The number of calculation mistakes made by the researcher", "The range between highest and lowest scores"$$
+
+, "ans": 1, "tag": "Sampling Distribution"}, {"q": "Which of the following is a key assumption required for using Parametric Statistical Tests (like t-test and ANOVA)?", "opts": 
+
+$$"Data are strictly nominal categories", "Data are measured on an interval/ratio scale, approximately normally distributed, with homogeneity of variance", "Sample size must be less than 3", "Outliers must be multiplied by ten"$$
+
+, "ans": 1, "tag": "Parametric Assumptions"} ], "17": 
+
+$${"q": "In Lincoln and Guba's framework for evaluating qualitative research quality, which four criteria correspond to Internal Validity, External Validity, Reliability, and Objectivity?", "opts": \["Credibility, Transferability, Dependability, and Confirmability", "Speed, Cost, Length, and Font", "Mean, Median, Mode, and Range", "Alpha, Beta, Gamma, and Delta"$$
+
+, "ans": 0, "tag": "Qualitative Rigor"}, {"q": "In qualitative research, 'Thick Description' (a concept popularized by Clifford Geertz) refers to:", "opts": 
+
+$$"Printing a thesis on heavy cardboard paper", "Providing rich, detailed contextual accounts of behavior, setting, and cultural meaning so readers can judge transferability", "Writing a 1,000-page literature review", "Using complicated statistical equations"$$
+
+, "ans": 1, "tag": "Qualitative Writing"}, {"q": "What is an 'Audit Trail' in qualitative research?", "opts": 
+
+$$"A financial tax inspection", "Transparent, systematic documentation of raw data, field notes, coding decisions, and analytical memos enabling external verification of dependability and confirmability", "A list of library overdue fines", "A computer antivirus scan"$$
+
+, "ans": 1, "tag": "Qualitative Trustworthiness"}, {"q": "In Grounded Theory (Strauss & Corbin), the three sequential coding stages are:", "opts": 
+
+$$"Open Coding → Axial Coding → Selective Coding", "Selective Coding → Open Coding → Axial Coding", "Binary Coding → Hexadecimal Coding → ASCII Coding", "Pre-Coding → Post-Coding → Final Grading"$$
+
+, "ans": 0, "tag": "Grounded Theory"}, {"q": "What is 'Theoretical Sampling' in Grounded Theory research?", "opts": 
+
+$$"Selecting participants randomly from a telephone directory", "Iteratively collecting data from new cases/sites guided by emerging theoretical categories until theoretical saturation is achieved", "Sampling only physics professors", "Using convenience volunteers only"$$
+
+, "ans": 1, "tag": "Grounded Theory"}, {"q": "In 'Critical Discourse Analysis' (CDA), researchers primarily investigate:", "opts": 
+
+$$"How language, texts, and media discourse enact, reproduce, or challenge social power, ideology, and inequality", "How fast people can read aloud", "How dictionaries are printed", "How grammar rules evolved in ancient Latin"$$
+
+, "ans": 0, "tag": "Qualitative Analysis"}, {"q": "What is 'Reflexivity' in qualitative research?", "opts": 
+
+$$"Physical knee-jerk muscle reflexes", "The researcher's continuous critical self-awareness of how their own background, assumptions, and positionality shape data collection and interpretation", "Memorizing interview questions", "Using automated transcription software"$$
+
+, "ans": 1, "tag": "Qualitative Ethics"}, {"q": "In 'Participatory Action Research' (PAR), how are community members treated?", "opts": 
+
+$$"As passive subjects kept in the dark", "As active co-researchers collaborating in defining problems, gathering data, and implementing social change", "As paid laboratory technicians", "As external reviewers only"$$
+
+, "ans": 1, "tag": "Participatory Research"}, {"q": "What is 'Convergent Parallel Design' in Mixed-Methods Research (Creswell)?", "opts": 
+
+$$"Collecting quantitative and qualitative data separately, analyzing them independently, and then merging/comparing results for overall interpretation", "Collecting only quantitative data", "Collecting qualitative data ten years after quantitative data", "Ignoring qualitative findings"$$
+
+, "ans": 0, "tag": "Mixed-Methods Design"}, {"q": "In an 'Explanatory Sequential Mixed-Methods Design' (QUAN → qual), why does the researcher collect qualitative data in the second phase?", "opts": 
+
+$$"To replace the quantitative results", "To help explain, interpret, and elaborate upon unexpected or significant quantitative findings from the first phase", "Because the quantitative software crashed", "To avoid statistical testing"$$
+
+, "ans": 1, "tag": "Mixed-Methods Design"} ], "18": 
+
+$${"q": "According to the UGC (Promotion of Academic Integrity and Prevention of Plagiarism) Regulations, 2018, which sections of a thesis are EXCLUDED from similarity checks?", "opts": \["Literature review and methodology", "Quoted work with proper attribution, bibliography/references, table of contents, preface, and acknowledgments", "Results and discussion chapters", "Abstract and conclusion"$$
+
+, "ans": 1, "tag": "UGC Plagiarism Rules"}, {"q": "Under the UGC Plagiarism Regulations (2018), if a faculty member or researcher commits 'Level 3' plagiarism (similarity above 60%) in a published paper, what penalty applies?", "opts": 
+
+$$"Allowed to withdraw manuscript and barred from supervising new M.Phil./Ph.D. scholars for 3 years, plus denial of two annual increments", "No action is taken", "Awarded a research grant", "Given 6 months to add citations"$$
+
+, "ans": 0, "tag": "UGC Plagiarism Rules"}, {"q": "What is 'COPE' in international academic publishing ethics?", "opts": 
+
+$$"Committee on Publication Ethics", "Council of Postgraduate Educators", "Center for Online Peer Evaluation", "Consortium of Open Publishing Editors"$$
+
+, "ans": 0, "tag": "Publication Ethics"}, {"q": "What is 'Citation Manipulation' (Coercive Citation) in scholarly journals?", "opts": 
+
+$$"Citing foundational classic papers accurately", "An editor or author artificially inflating citation counts by forcing authors to cite irrelevant articles from the same journal", "Using Zotero to format APA citations", "Listing references alphabetically"$$
+
+, "ans": 1, "tag": "Publication Ethics"}, {"q": "In APA 7th edition reference list formatting, how are multiple works by the SAME single author arranged?", "opts": 
+
+$$"Alphabetically by title", "Chronologically by year of publication, from earliest to most recent", "By number of pages", "Randomly"$$
+
+, "ans": 1, "tag": "APA Referencing"}, {"q": "What does the 'Scopus' or 'Web of Science' indexing of an academic journal primarily signify?", "opts": 
+
+$$"That the journal undergoes rigorous peer review and meets established international editorial and citation quality standards", "That the journal publishes within 24 hours without review", "That the journal is only for undergraduate essays", "That the journal is free of any editors"$$
+
+, "ans": 0, "tag": "Scholarly Indexing"}, {"q": "What is 'Preprint' in modern scholarly communication (e.g., on arXiv, SocArXiv, or PsyArXiv)?", "opts": 
+
+$$"A final bound book sold in bookstores", "A full draft of a research paper shared publicly online by authors prior to formal journal peer review to accelerate knowledge dissemination", "A rejected manuscript deleted forever", "A plagiarized copy of a textbook"$$
+
+, "ans": 1, "tag": "Open Science"}, {"q": "What is 'Preregistration' in empirical scientific research?", "opts": 
+
+$$"Registering for a college hostel", "Publicly documenting research hypotheses, sampling plan, and analysis protocol in a registry BEFORE collecting data to prevent p-hacking and HARKing", "Paying journal fees before writing the paper", "Applying for a passport"$$
+
+, "ans": 1, "tag": "Open Science Ethics"}, {"q": "What does the unethical statistical practice 'p-hacking' (Data Dredging) involve?", "opts": 
+
+$$"Protecting participant passwords", "Repeatedly manipulating variables, outliers, or statistical tests until a non-significant result artificially yields p < 0.05", "Reporting exact p-values transparently", "Using random sampling"$$
+
+, "ans": 1, "tag": "Research Integrity"}, {"q": "What is 'HARKing' in research misconduct?", "opts": 
+
+$$"Hypothesizing After the Results are Known — presenting an unexpected post-hoc finding as if it had been an a priori hypothesis all along", "Helping Assistant Researchers Know guidelines", "Holding Academic Research Conferences", "Highlighting Accurate Reference Keys"$$
+
+, "ans": 0, "tag": "Research Integrity"} ], "19": 
+
+$${"q": "What distinguishes 'Deductive Reasoning' from 'Inductive Reasoning' in scientific research?", "opts": \["Deductive reasoning tests general theory against specific observations (Top-Down), whereas Inductive reasoning builds general theory from specific observations (Bottom-Up)", "Deductive reasoning never uses logic", "Inductive reasoning proves conclusions with 100% mathematical certainty", "Both follow the exact same direction"$$
+
+, "ans": 0, "tag": "Research Logic"}, {"q": "In operationalizing a variable for quantitative research, what is an 'Operational Definition'?", "opts": 
+
+$$"A dictionary etymology of a word", "Specifying the exact, observable, and measurable procedures or indicators used to measure an abstract concept (e.g., defining 'Academic Stress' by a specific 20-item scale score)", "A surgical operation in a hospital", "A philosophical poem"$$
+
+, "ans": 1, "tag": "Research Design"}, {"q": "What is a 'Control Variable' in an experimental study?", "opts": 
+
+$$"The variable manipulated by the researcher", "An extraneous variable held constant or neutralized across all groups so it cannot confound the relationship between IV and DV", "The final outcome score", "A variable ignored by the researcher"$$
+
+, "ans": 1, "tag": "Variables"}, {"q": "Which type of variable can take on only two mutually exclusive categories (such as Pass/Fail, Rural/Urban, Yes/No)?", "opts": 
+
+$$"Continuous Ratio Variable", "Dichotomous (Binary) Variable", "Latent Factor", "Interval Scale"$$
+
+, "ans": 1, "tag": "Variables"}, {"q": "What is a 'Research Proposal' (Synopsis) submitted before starting a PhD or funded project?", "opts": 
+
+$$"The final published book", "A structured academic blueprint justifying the research problem, literature gap, objectives, hypotheses, methodology, timeline, and budget", "A student's degree certificate", "An invoice for library books"$$
+
+, "ans": 1, "tag": "Research Planning"}, {"q": "In formulating a good 'Research Problem', what does the 'FINER' criteria stand for?", "opts": 
+
+$$"Feasible, Interesting, Novel, Ethical, Relevant", "Fast, Inexpensive, Numerical, Easy, Random", "Formal, Inductive, Nominal, Empirical, Reliable", "Final, Internal, National, External, Regional"$$
+
+, "ans": 0, "tag": "Problem Formulation"}, {"q": "What is 'Secondary Data' in social science and economic research?", "opts": 
+
+$$"Data collected firsthand by the researcher through interviews", "Pre-existing data originally collected by other agencies or researchers (such as Census of India, NSSO, RBI reports, or archival records)", "Fake data invented at home", "Data collected on the second day of an experiment"$$
+
+, "ans": 1, "tag": "Data Sources"}, {"q": "What is a major limitation of relying solely on 'Secondary Data'?", "opts": 
+
+$$"It is always illegal to use", "It may not match the researcher's exact conceptual definitions, time frame, or population boundaries", "It requires interviewing 10,000 people personally", "It has zero statistical numbers"$$
+
+, "ans": 1, "tag": "Data Sources"}, {"q": "In survey sampling, what is 'Stratification' vs 'Clustering'?", "opts": 
+
+$$"In Stratification we sample FROM every homogeneous stratum; in Clustering we randomly select entire heterogeneous clusters", "Both are identical non-probability methods", "Stratification uses no randomization", "Clustering requires studying 100% of the country"$$
+
+, "ans": 0, "tag": "Sampling Techniques"}, {"q": "What is 'Sampling Bias' (Selection Bias)?", "opts": 
+
+$$"Random chance fluctuation in a well-drawn random sample", "Systematic distortion occurring when certain members of the target population have a higher or lower probability of being included than intended", "Using a calculator to find mean", "Printing questionnaires on colored paper"$$
+
+, "ans": 1, "tag": "Sampling Errors"} ], "20": 
+
+$${"q": "Which correlation coefficient is appropriate when one variable is continuous (Interval/Ratio) and the other is a true dichotomous variable (e.g., Exam Score vs. Gender)?", "opts": \["Spearman's rho", "Point-Biserial Correlation", "Chi-Square", "Kendall's Tau"$$
+
+, "ans": 1, "tag": "Correlation"}, {"q": "What is 'Multicollinearity' in multiple regression analysis?", "opts": 
+
+$$"When the dependent variable is missing", "When two or more independent (predictor) variables are highly correlated with each other, inflating standard errors of regression coefficients", "When the sample size is 1,000", "When data are perfectly normal"$$
+
+, "ans": 1, "tag": "Regression Analysis"}, {"q": "In inferential statistics, a '95% Confidence Interval' for a population mean indicates that:", "opts": 
+
+$$"95% of individual participants fall inside that range", "If we repeated the sampling process 100 times, approximately 95 of the constructed intervals would capture the true population parameter", "There is a 95% chance the null hypothesis is true", "5% of data were deleted"$$
+
+, "ans": 1, "tag": "Inferential Statistics"}, {"q": "What is 'Effect Size' (such as Cohen's d or Eta-squared) and why do modern journals require reporting it alongside p-values?", "opts": 
+
+$$"It measures the physical weight of the survey", "It quantifies the practical magnitude or strength of a phenomenon/difference, whereas a p-value alone depends heavily on sample size", "It replaces the sample mean", "It detects plagiarism"$$
+
+, "ans": 1, "tag": "Statistical Reporting"}, {"q": "Which graphical display is best suited for showing the frequency distribution of a continuous quantitative variable grouped into class intervals?", "opts": 
+
+$$"Pie Chart", "Histogram", "Bar Chart with wide gaps", "Venn Diagram"$$
+
+, "ans": 1, "tag": "Data Visualization"}, {"q": "What does a 'Box-and-Whisker Plot' (Boxplot) display visually?", "opts": 
+
+$$"Only the arithmetic mean", "The five-number summary: Minimum, First Quartile (Q1), Median (Q2), Third Quartile (Q3), Maximum, and potential outliers", "A pie chart of percentages", "A geographical map"$$
+
+, "ans": 1, "tag": "Data Visualization"}, {"q": "In qualitative research, 'Purposive Sampling' includes 'Maximum Variation Sampling', whose goal is to:", "opts": 
+
+$$"Select only identical participants from one street", "Capture a wide range of diverse perspectives and cases to identify shared core patterns across varied conditions", "Pick the first 5 volunteers", "Use a random number table"$$
+
+, "ans": 1, "tag": "Qualitative Sampling"}, {"q": "What is 'Deviant Case (Extreme Case) Sampling' in qualitative inquiry?", "opts": 
+
+$$"Studying criminals exclusively", "Deliberately selecting unusual, outlier, or standout cases (e.g., extraordinarily successful rural schools) to illuminate why they diverge from the norm", "Deleting outliers from SPSS", "Random digit dialing"$$
+
+, "ans": 1, "tag": "Qualitative Sampling"}, {"q": "In phenomenology, what does Edmund Husserl's term 'Epoche' (Bracketing) require the researcher to do?", "opts": 
+
+$$"Put mathematical equations in brackets", "Consciously suspend or set aside their own preconceptions, biases, and prior theoretical assumptions to understand participants' pure lived experience", "Write footnotes in parentheses", "Interview participants in pairs"$$
+
+, "ans": 1, "tag": "Phenomenology"}, {"q": "What is 'Hermeneutics' in qualitative research methodology?", "opts": 
+
+$$"The theory and methodology of interpreting texts, symbols, and human lived expressions in their historical and cultural context", "A laboratory chemical test", "A random sampling formula", "A citation software"$$
+
+, "ans": 0, "tag": "Qualitative Paradigms"} ], "21": 
+
+$${"q": "In APA 7th edition style, how is a direct quotation of 40 words or more formatted?", "opts": \["Enclosed in double quotation marks inside the regular paragraph", "Formatted as a freestanding indented 'Block Quotation' (0.5 inches from left margin) without quotation marks", "Written entirely in bold capital letters", "Placed in a footnote at the bottom of the page"$$
+
+, "ans": 1, "tag": "APA Style"}, {"q": "In Chicago Manual of Style (Notes and Bibliography system), commonly used in History and Humanities, citations in the text are indicated by:", "opts": 
+
+$$"Author-Year in parentheses", "Superscript numbers corresponding to Footnotes or Endnotes", "Square bracket numbers like \[1$$
+
+ only", "Hyperlinks without author names"], "ans": 1, "tag": "Citation Styles"}, {"q": "Which referencing style is standard in Engineering, Computer Science, and Electronics (using numbered brackets like 
+
+$$1$$
+
+, 
+
+$$2$$
+
+ in order of appearance)?", "opts": 
+
+$$"APA Style", "MLA Style", "IEEE Style", "Harvard Style"$$
+
+, "ans": 2, "tag": "Citation Styles"}, {"q": "What does the Latin scholarly abbreviation 'loc. cit.' (loco citato) stand for?", "opts": 
+
+$$"In the place cited (referring to the exact same source and same page number cited earlier)", "Local citation", "List of chapters", "Location of city"$$
+
+, "ans": 0, "tag": "Academic Abbreviations"}, {"q": "What does 'sic' placed inside square brackets 
+
+$$sic$$
+
+ within a direct quotation indicate?", "opts": 
+
+$$"The quoted passage was translated from Latin", "The spelling or grammatical error appeared exactly like that in the original source", "The researcher agrees strongly", "The sentence was shortened"$$
+
+, "ans": 1, "tag": "Academic Writing"}, {"q": "In a research thesis, what is the primary purpose of the 'Delimitations' section?", "opts": 
+
+$$"To apologize for researcher laziness", "To explicitly state the intentional boundaries and scope choices set by the researcher (e.g., focusing on specific districts, grades, or time periods)", "To list all typographical errors", "To thank family members"$$
+
+, "ans": 1, "tag": "Thesis Structure"}, {"q": "How do 'Limitations' differ from 'Delimitations' in a research report?", "opts": 
+
+$$"Limitations are potential methodological weaknesses or constraints outside the researcher's full control, whereas Delimitations are conscious scope boundaries chosen by the researcher", "Both mean the exact same thing", "Limitations appear only in the title", "Delimitations are statistical errors"$$
+
+, "ans": 0, "tag": "Thesis Structure"}, {"q": "What is 'Creative Commons (CC-BY)' licensing in Open Access research publishing?", "opts": 
+
+$$"A strict ban on sharing the paper", "An open license allowing anyone to share and adapt the research work freely for any purpose, provided proper attribution is given to the author", "A paid subscription firewall", "A government censorship stamp"$$
+
+, "ans": 1, "tag": "Open Access Publishing"}, {"q": "What is the 'CARE Principles for Indigenous Data Governance' in modern research ethics?", "opts": 
+
+$$"Collective Benefit, Authority to Control, Responsibility, and Ethics", "Cost, Accuracy, Reliability, and Efficiency", "Citation, Abstract, Review, and Editing", "Confidentiality, Anonymity, Replication, and Evaluation"$$
+
+, "ans": 0, "tag": "Research Ethics"}, {"q": "In human-subject research involving children or cognitively impaired individuals, what is required alongside parental/guardian 'Consent'?", "opts": 
+
+$$"Child's 'Assent' (affirmative agreement appropriate to their level of understanding)", "Nothing at all", "Newspaper advertisement", "University fee receipt"$$
+
+, "ans": 0, "tag": "Research Ethics"} ], "22": 
+
+$${"q": "Assertion (A): Fundamental (Basic) research is essential even if it yields no immediate commercial product.\\nReason (R): Fundamental research generates foundational theories and universal principles upon which future applied and technological breakthroughs depend.", "opts": \["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"$$
+
+, "ans": 0, "tag": "Assertion-Reason • Types of Research"}, {"q": "Assertion (A): Ex-post facto research establishes stronger causal certainty than True Experimental research.\nReason (R): In Ex-post facto research, the independent variable has already occurred naturally and cannot be randomly assigned or manipulated by the investigator.", "opts": 
+
+$$"Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"$$
+
+, "ans": 3, "tag": "Assertion-Reason • Ex-post Facto"}, {"q": "Assertion (A): Action Research findings are primarily intended for universal generalization across all countries.\nReason (R): Action Research focuses on diagnosing and solving an immediate, localized problem within a specific classroom or institution.", "opts": 
+
+$$"Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"$$
+
+, "ans": 3, "tag": "Assertion-Reason • Action Research"}, {"q": "Assertion (A): Positivism and Interpretivism hold identical ontological assumptions about social reality.\nReason (R): Positivism views reality as single, objective, and measurable, whereas Interpretivism views reality as socially constructed and subjective.", "opts": 
+
+$$"Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"$$
+
+, "ans": 3, "tag": "Assertion-Reason • Research Paradigms"}, {"q": "Assertion (A): Grounded Theory researchers begin data collection with a rigid, pre-formulated hypothesis to verify.\nReason (R): Grounded Theory systematically generates theoretical categories inductively from empirical field data through constant comparison.", "opts": 
+
+$$"Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"$$
+
+, "ans": 3, "tag": "Assertion-Reason • Grounded Theory"}, {"q": "Assertion (A): Longitudinal research designs are more effective than cross-sectional designs for tracking individual developmental change over time.\nReason (R): Longitudinal studies repeatedly observe the same cohort across multiple time points, separating true age change from generational cohort differences.", "opts": 
+
+$$"Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"$$
+
+, "ans": 0, "tag": "Assertion-Reason • Research Designs"}, {"q": "Assertion (A): Historical research relies exclusively on laboratory experimentation.\nReason (R): Historical researchers apply external and internal criticism to primary and secondary archival sources to reconstruct past events.", "opts": 
+
+$$"Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"$$
+
+, "ans": 3, "tag": "Assertion-Reason • Historical Research"}, {"q": "Assertion (A): Mixed-Methods research offsets the weaknesses of purely quantitative or purely qualitative approaches.\nReason (R): Combining statistical breadth with rich contextual depth provides a more comprehensive understanding of complex research problems.", "opts": 
+
+$$"Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"$$
+
+, "ans": 0, "tag": "Assertion-Reason • Mixed Methods"}, {"q": "Assertion (A): A good review of related literature prevents unnecessary duplication of prior studies.\nReason (R): Critically synthesizing existing scholarship helps identify unresolved gaps, methodological pitfalls, and theoretical frameworks.", "opts": 
+
+$$"Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"$$
+
+, "ans": 0, "tag": "Assertion-Reason • Literature Review"}, {"q": "Assertion (A): Phenomenology seeks to explain human experiences by reducing them to statistical averages.\nReason (R): Phenomenological inquiry explores the essence of lived human experiences from the first-person perspective of participants.", "opts": 
+
+$$"Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"$$
+
+, "ans": 3, "tag": "Assertion-Reason • Phenomenology"} ], "23": 
+
+$${"q": "Assertion (A): Stratified Random Sampling generally yields higher precision (lower sampling error) than Simple Random Sampling of the same size.\\nReason (R): Dividing a heterogeneous population into homogeneous strata ensures proportional representation of every key subgroup.", "opts": \["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"$$
+
+, "ans": 0, "tag": "Assertion-Reason • Sampling"}, {"q": "Assertion (A): Convenience sampling is a probability sampling method suitable for precise national parameter estimation.\nReason (R): Non-probability samples lack known non-zero selection probabilities, making statistical generalization to the wider population risky.", "opts": 
+
+$$"Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"$$
+
+, "ans": 3, "tag": "Assertion-Reason • Sampling"}, {"q": "Assertion (A): A Type I error occurs when a researcher rejects a Null Hypothesis that is actually true.\nReason (R): Setting a smaller significance level (e.g., α = 0.01 instead of 0.05) reduces the probability of committing a Type I error.", "opts": 
+
+$$"Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"$$
+
+, "ans": 1, "tag": "Assertion-Reason • Hypothesis Testing"}, {"q": "Assertion (A): Ratio scale is the highest and most informative level of measurement in quantitative research.\nReason (R): Ratio scale possesses equal intervals as well as a true absolute zero point, allowing meaningful ratio statements like 'twice as heavy'.", "opts": 
+
+$$"Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"$$
+
+, "ans": 0, "tag": "Assertion-Reason • Measurement Scales"}, {"q": "Assertion (A): Calculating the arithmetic mean of nominal variables such as religion or blood group is statistically meaningful.\nReason (R): Nominal numbers serve merely as qualitative category labels without quantitative magnitude or order.", "opts": 
+
+$$"Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"$$
+
+, "ans": 3, "tag": "Assertion-Reason • Statistics"}, {"q": "Assertion (A): Random assignment of participants strengthens the Internal Validity of an experiment.\nReason (R): Randomization distributes known and unknown participant differences evenly across experimental and control groups prior to treatment.", "opts": 
+
+$$"Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"$$
+
+, "ans": 0, "tag": "Assertion-Reason • Experimental Validity"}, {"q": "Assertion (A): Non-parametric statistical tests are preferred when sample sizes are small and data violate normal distribution assumptions.\nReason (R): Non-parametric tests (like Mann-Whitney U and Kruskal-Wallis) rely on ranks or frequencies rather than strict distributional parameters.", "opts": 
+
+$$"Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"$$
+
+, "ans": 0, "tag": "Assertion-Reason • Non-Parametric Tests"}, {"q": "Assertion (A): Increasing sample size reduces non-sampling errors such as poorly worded survey questions.\nReason (R): Non-sampling errors stem from measurement bias, interviewer errors, or non-response and cannot be fixed merely by adding more respondents.", "opts": 
+
+$$"Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"$$
+
+, "ans": 3, "tag": "Assertion-Reason • Survey Errors"}, {"q": "Assertion (A): Triangulation enhances the credibility and trustworthiness of qualitative research findings.\nReason (R): Cross-checking evidence across multiple data sources, methods, or researchers reduces single-source bias.", "opts": 
+
+$$"Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"$$
+
+, "ans": 0, "tag": "Assertion-Reason • Triangulation"}, {"q": "Assertion (A): A pilot study is unnecessary if the researcher has already written the questionnaire.\nReason (R): Pilot testing identifies ambiguous items, estimates completion time, and verifies instrument reliability before full-scale data collection.", "opts": 
+
+$$"Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"$$
+
+, "ans": 3, "tag": "Assertion-Reason • Pilot Study"} ], "24": 
+
+$${"q": "Assertion (A): Plagiarism is a serious violation of academic integrity even when committed unintentionally due to careless citation.\\nReason (R): Presenting another scholar's words, data, or ideas without proper acknowledgment misrepresents intellectual ownership.", "opts": \["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"$$
+
+, "ans": 0, "tag": "Assertion-Reason • Research Ethics"}, {"q": "Assertion (A): Under UGC Plagiarism Regulations (2018), similarity up to 10% (Level 0) carries severe penalties including degree cancellation.\nReason (R): Level 0 represents minor acceptable similarities and attracts zero penalty.", "opts": 
+
+$$"Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"$$
+
+, "ans": 3, "tag": "Assertion-Reason • UGC Plagiarism Rules"}, {"q": "Assertion (A): Informed consent requires that human participants understand the purpose, procedures, potential risks, and voluntary right to withdraw before joining a study.\nReason (R): Respect for human autonomy and dignity is a foundational pillar of research ethics.", "opts": 
+
+$$"Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"$$
+
+, "ans": 0, "tag": "Assertion-Reason • Informed Consent"}, {"q": "Assertion (A): Salami slicing inflates a researcher's publication count ethically and is encouraged by COPE.\nReason (R): Dividing one coherent study into multiple fragmented papers distorts the scientific literature and wastes peer-review resources.", "opts": 
+
+$$"Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"$$
+
+, "ans": 3, "tag": "Assertion-Reason • Publication Ethics"}, {"q": "Assertion (A): Reference management tools like Zotero and Mendeley reduce citation formatting errors in theses.\nReason (R): They automatically store bibliographic metadata and generate consistent in-text citations and reference lists in styles like APA, MLA, and Chicago.", "opts": 
+
+$$"Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"$$
+
+, "ans": 0, "tag": "Assertion-Reason • ICT in Research"}, {"q": "Assertion (A): Predatory journals conduct rigorous double-blind peer review before accepting manuscripts.\nReason (R): Predatory journals exploit authors by charging publication fees while bypassing genuine editorial scrutiny and quality control.", "opts": 
+
+$$"Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"$$
+
+, "ans": 3, "tag": "Assertion-Reason • Scholarly Publishing"}, {"q": "Assertion (A): Preregistering hypotheses and analysis plans before data collection curbs p-hacking and HARKing.\nReason (R): Publicly locking in confirmatory predictions beforehand prevents researchers from selectively reporting only statistically significant post-hoc outcomes.", "opts": 
+
+$$"Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"$$
+
+, "ans": 0, "tag": "Assertion-Reason • Research Integrity"}, {"q": "Assertion (A): In APA 7th edition style, 'References' and 'Bibliography' are identical headings used interchangeably.\nReason (R): A Reference list includes only works explicitly cited in the text, whereas a Bibliography also lists background works consulted but not cited.", "opts": 
+
+$$"Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"$$
+
+, "ans": 3, "tag": "Assertion-Reason • Referencing"}, {"q": "Assertion (A): Shodhganga promotes open scholarship and reduces duplicate research across Indian universities.\nReason (R): By providing open digital access to full-text Indian PhD theses, researchers can verify prior work before selecting topics.", "opts": 
+
+$$"Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"$$
+
+, "ans": 0, "tag": "Assertion-Reason • ICT in Research"}, {"q": "Assertion (A): Anonymity and confidentiality are identical concepts in research ethics.\nReason (R): Anonymity means even the researcher cannot link data to a specific individual, whereas confidentiality means the researcher knows the identity but protects it from public disclosure.", "opts": 
+
+$$"Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"$$
+
+, "ans": 3, "tag": "Assertion-Reason • Research Ethics"} ], "25": 
+
+$${"q": "In scientific inquiry, what does the principle of 'Parsimony' (Occam's Razor) recommend when evaluating competing theoretical explanations?", "opts": \["Always choose the theory with the longest mathematical equations", "Prefer the simplest explanation that accounts for all the empirical facts without unnecessary assumptions", "Reject all quantitative models", "Combine every available hypothesis into one"$$
+
+, "ans": 1, "tag": "Philosophy of Science"}, {"q": "What is 'Empiricism' as an epistemological foundation of modern research?", "opts": 
+
+$$"Belief that knowledge comes solely from innate ideas without sensory observation", "The view that valid knowledge originates primarily from sensory experience, systematic observation, and experimentation", "Reliance on political authority", "Rejection of all measurement instruments"$$
+
+, "ans": 1, "tag": "Epistemology"}, {"q": "Which type of research is specifically designed to answer 'Why' and 'How' a phenomenon occurs by establishing cause-and-effect relationships?", "opts": 
+
+$$"Exploratory Research", "Descriptive Survey", "Explanatory (Causal) Research", "Archival Cataloging"$$
+
+, "ans": 2, "tag": "Types of Research"}, {"q": "In a 'Cohort Study', participants are grouped together based on:", "opts": 
+
+$$"Random lottery numbers", "A shared defining characteristic or life event within a specific period (such as birth year or year of graduation)", "Geographical altitude alone", "Favorite color"$$
+
+, "ans": 1, "tag": "Research Designs"}, {"q": "What is 'Cross-Cultural Research' primarily aimed at investigating?", "opts": 
+
+$$"How chemical reactions differ in cold climates", "Similarities and differences in human behavior, attitudes, and social institutions across distinct cultural or national groups", "Internal accounting audits of one firm", "Local folklore of a single village"$$
+
+, "ans": 1, "tag": "Comparative Research"}, {"q": "In qualitative research, what is 'Purposive Criterion Sampling'?", "opts": 
+
+$$"Selecting cases that meet a predetermined set of important criteria directly relevant to the research question", "Selecting every 10th person walking past a gate", "Drawing names out of a hat", "Surveying the entire national census"$$
+
+, "ans": 0, "tag": "Qualitative Sampling"}, {"q": "What is 'Theoretical Saturation' in Grounded Theory?", "opts": 
+
+$$"When the researcher finishes reading 500 books", "The point at which gathering more data neither sparks new theoretical insights nor reveals new properties of core theoretical categories", "When statistical p-value equals 1.00", "When all participants agree on one opinion"$$
+
+, "ans": 1, "tag": "Grounded Theory"}, {"q": "Which qualitative method studies the structure of consciousness and intentionality as experienced from the subjective first-person point of view?", "opts": 
+
+$$"Transcendental Phenomenology", "Factorial ANOVA", "Econometric Modeling", "Survey Cross-Tabulation"$$
+
+, "ans": 0, "tag": "Qualitative Paradigms"}, {"q": "What is 'Content Validity Ratio (CVR)' (developed by C.H. Lawshe)?", "opts": 
+
+$$"A quantitative index based on expert panel ratings indicating whether each item on a test is 'essential' to measuring the construct", "The ratio of pages to words in a thesis", "A measure of computer screen resolution", "The percentage of missing survey responses"$$
+
+, "ans": 0, "tag": "Validity"}, {"q": "In psychometric testing, 'Face Validity' refers to:", "opts": 
+
+$$"Deep mathematical factor structure", "The superficial appearance of whether a test looks relevant and plausible to test-takers and lay observers on the surface", "Correlation with future job performance", "Internal consistency across odd and even items"$$
+
+, "ans": 1, "tag": "Validity"} ], "26": 
+
+$${"q": "In experimental design, what is 'Counterbalancing' used for in within-subjects (repeated-measures) experiments?", "opts": \["To weigh laboratory chemicals", "To control for order and carryover effects (such as practice or fatigue) by varying the sequence in which conditions are presented", "To eliminate the control group", "To double the sample size"$$
+
+, "ans": 1, "tag": "Experimental Control"}, {"q": "Which threat to internal validity occurs when changes in the measuring instrument, scoring rubric, or observer calibration between pretest and posttest distort results?", "opts": 
+
+$$"History", "Maturation", "Instrumentation", "Selection-Maturation Interaction"$$
+
+, "ans": 2, "tag": "Threats to Validity"}, {"q": "What is 'Testing Effect' (Pretest Sensitization) as a threat to internal validity?", "opts": 
+
+$$"Taking a pretest itself alters participants' subsequent performance on the posttest even without any treatment", "The printer breaking down during an exam", "Students refusing to take the posttest", "Using two different classrooms"$$
+
+, "ans": 0, "tag": "Threats to Validity"}, {"q": "In quasi-experimental research, a 'Non-Equivalent Control Group Design' differs from a True Experiment because:", "opts": 
+
+$$"Intact pre-existing groups (e.g., two separate classrooms) are used without random assignment of individuals", "There is no posttest", "There is no treatment group", "Only qualitative interviews are conducted"$$
+
+, "ans": 0, "tag": "Quasi-Experimental"}, {"q": "What is a 'Placebo Control Group' in medical and psychological experiments?", "opts": 
+
+$$"A group receiving double the active drug dose", "A group receiving an inert/inactive look-alike treatment to control for participants' psychological expectation effects", "A group excluded from data analysis", "The team of researchers analyzing data"$$
+
+, "ans": 1, "tag": "Experimental Control"}, {"q": "In survey sampling, what is 'Cluster Sampling' vs 'Multi-Stage Sampling'?", "opts": 
+
+$$"In single-stage Cluster sampling, ALL members within selected clusters are studied; in Multi-Stage sampling, further sub-sampling occurs inside selected clusters", "Both are non-probability convenience methods", "Cluster sampling requires a complete national list of every individual beforehand", "Multi-stage sampling cannot use random selection"$$
+
+, "ans": 0, "tag": "Probability Sampling"}, {"q": "What is 'Sampling Fraction' (f) in random sampling?", "opts": 
+
+$$"The ratio of sample size (n) to total population size (N), i.e., f = n/N", "The percentage of non-respondents", "The standard deviation divided by mean", "The number of strata"$$
+
+, "ans": 0, "tag": "Sampling Theory"}, {"q": "Which non-probability sampling technique involves selecting participants who are easiest to reach or readily available (e.g., surveying students in one's own college corridor)?", "opts": 
+
+$$"Stratified Random Sampling", "Convenience (Accidental) Sampling", "Systematic Random Sampling", "Cluster Random Sampling"$$
+
+, "ans": 1, "tag": "Non-Probability Sampling"}, {"q": "In questionnaire construction, 'Contingency Questions' (Filter Questions) are designed to:", "opts": 
+
+$$"Confuse respondents with trick logic", "Direct only a specific subgroup of respondents to answer follow-up questions based on their response to an initial filter item", "Measure respondent reaction speed", "Replace demographic sections"$$
+
+, "ans": 1, "tag": "Questionnaire Design"}, {"q": "What is 'Halo Effect' in observational and rating-scale research?", "opts": 
+
+$$"Using bright lighting in interview rooms", "A rater's overall positive or negative impression of a person biasing ratings across unrelated specific traits", "A statistical outlier removal rule", "A random sampling technique"$$
+
+, "ans": 1, "tag": "Measurement Bias"} ], "27": 
+
+$${"q": "Which measure of dispersion (variability) is calculated as the difference between the Third Quartile (Q3) and First Quartile (Q1), making it resistant to extreme outliers?", "opts": \["Range", "Interquartile Range (IQR)", "Variance", "Standard Deviation"$$
+
+, "ans": 1, "tag": "Descriptive Statistics"}, {"q": "What is the 'Standard Deviation' (SD) of a dataset?", "opts": 
+
+$$"The middle value when scores are arranged in order", "The square root of the average squared deviations of individual scores from the arithmetic mean", "The most frequently occurring score", "The difference between highest and lowest values"$$
+
+, "ans": 1, "tag": "Descriptive Statistics"}, {"q": "In a Normal Distribution, approximately what percentage of scores fall within ±2 Standard Deviations of the Mean?", "opts": 
+
+$$"68.26%", "95.44%", "99.73%", "50.00%"$$
+
+, "ans": 1, "tag": "Normal Distribution"}, {"q": "What does 'Kurtosis' measure in a frequency distribution?", "opts": 
+
+$$"The horizontal asymmetry (left or right tail) of the curve", "The peakedness or flatness (tailedness) of a distribution compared to a normal curve", "The sample size", "The correlation between two variables"$$
+
+, "ans": 1, "tag": "Distribution Shape"}, {"q": "A distribution that is flatter with lighter tails than a Normal Distribution is termed:", "opts": 
+
+$$"Leptokurtic", "Mesokurtic", "Platykurtic", "Bimodal"$$
+
+, "ans": 2, "tag": "Kurtosis"}, {"q": "Which statistical test is used to compare observed categorical frequencies against expected theoretical frequencies in a single categorical variable?", "opts": 
+
+$$"Chi-Square Goodness-of-Fit Test", "Paired t-test", "One-Way ANOVA", "Pearson Correlation"$$
+
+, "ans": 0, "tag": "Non-Parametric Tests"}, {"q": "What is the 'Wilcoxon Signed-Rank Test'?", "opts": 
+
+$$"The non-parametric counterpart to the Paired-Samples (Dependent) t-test", "A parametric test for comparing 5 groups", "A qualitative interview coding method", "A bibliometric journal index"$$
+
+, "ans": 0, "tag": "Non-Parametric Tests"}, {"q": "In ANOVA, what does the 'F-ratio' compare?", "opts": 
+
+$$"Between-group variance divided by Within-group (error) variance", "Sample mean divided by sample size", "Alpha error divided by Beta error", "Mode divided by Median"$$
+
+, "ans": 0, "tag": "ANOVA"}, {"q": "When a One-Way ANOVA yields a statistically significant F-value across four groups, what follow-up procedure is used to identify which specific pairs of group means differ significantly?", "opts": 
+
+$$"Post-Hoc Multiple Comparison Tests (e.g., Tukey's HSD, Scheffe, Bonferroni)", "Pilot Study", "Snowball Sampling", "Content Analysis"$$
+
+, "ans": 0, "tag": "ANOVA"}, {"q": "What is 'Type I Error Inflation' (Family-wise Error Rate)?", "opts": 
+
+$$"An increase in the cumulative probability of making at least one false-positive Type I error when conducting multiple separate t-tests on the same dataset", "An increase in sample size", "Inflation in research grant budgets", "A decrease in questionnaire length"$$
+
+, "ans": 0, "tag": "Inferential Statistics"} ], "28": 
+
+$${"q": "In qualitative data analysis, what is 'In Vivo Coding'?", "opts": \["Using software to auto-translate Latin", "Creating code labels using the exact words, phrases, or folk terms spoken by the participants themselves", "Coding data inside a hospital", "Assigning random numbers to pages"$$
+
+, "ans": 1, "tag": "Qualitative Coding"}, {"q": "What is 'Memoing' (Analytical Memos) in Grounded Theory and qualitative research?", "opts": 
+
+$$"Sending office circulars to clerks", "Writing ongoing reflective notes during data collection and coding to capture emerging theoretical connections, hypotheses, and analytical decisions", "Memorizing interview transcripts verbatim", "Printing receipts for participants"$$
+
+, "ans": 1, "tag": "Qualitative Analysis"}, {"q": "In qualitative research trustworthiness, 'Confirmability' ensures that:", "opts": ["The findings are shaped by the participants' data and evidence rather than researcher bias, motivation, or personal interest", "The study is published in a paid journal", "Exactly 100 participants were surveyed", "Statistical p-value is below 0.00
