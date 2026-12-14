@@ -1,0 +1,372 @@
+{
+"app": "RKS study (UGC/NET/JRF)",
+"paperKey": "paper1",
+"unitNumber": 8,
+"unitTitle": "Unit 8: ICT",
+"totalSets": 30,
+"sets": {
+"1": [
+{
+"q": "What is the binary equivalent of the decimal number 25?",
+"opts": [
+"11001",
+"10101",
+"11011",
+"10011"
+],
+"ans": 0,
+"tag": "Number Systems"
+},
+{
+"q": "Which of the following is a 'Volatile Memory' that loses all stored data as soon as power is turned off?",
+"opts": [
+"ROM",
+"RAM",
+"SSD",
+"Hard Disk Drive"
+],
+"ans": 1,
+"tag": "Computer Memory"
+},
+{
+"q": "Among the following computer memory components, which one offers the fastest data access speed to the CPU?",
+"opts": [
+"Hard Disk",
+"RAM",
+"CPU Registers",
+"Optical Disc"
+],
+"ans": 2,
+"tag": "Memory Hierarchy"
+},
+{
+"q": "In the binary measurement system of computer storage, 1 Kilobyte (KB) is equal to:",
+"opts": [
+"512 Bytes",
+"1000 Bits",
+"1024 Bytes",
+"1024 Megabytes"
+],
+"ans": 2,
+"tag": "Storage Units"
+},
+{
+"q": "Which of the following is strictly an Output Device?",
+"opts": [
+"Optical Character Reader (OCR)",
+"Joystick",
+"Flatbed Scanner",
+"Plotter"
+],
+"ans": 3,
+"tag": "Hardware"
+},
+{
+"q": "In computing, what does the acronym 'ROM' stand for?",
+"opts": [
+"Random Output Memory",
+"Read Only Memory",
+"Rapid Operating Module",
+"Remote Optical Memory"
+],
+"ans": 1,
+"tag": "ICT Abbreviations"
+},
+{
+"q": "What is the primary role of an Operating System (OS) in a computer?",
+"opts": [
+"To physically cool the microprocessor",
+"To act as an interface between hardware and the user while managing system resources",
+"To design only web pages",
+"To replace all application software permanently"
+],
+"ans": 1,
+"tag": "System Software"
+},
+{
+"q": "Which of the following is an Open-Source Operating System?",
+"opts": [
+"Microsoft Windows 11",
+"Apple macOS",
+"Linux",
+"Apple iOS"
+],
+"ans": 2,
+"tag": "Open Source"
+},
+{
+"q": "What does the standard character encoding acronym 'ASCII' stand for?",
+"opts": [
+"American Standard Code for Information Interchange",
+"Automated System for Computer Internet Integration",
+"Advanced Software Coding for International Input",
+"All-Purpose Standard Code for Internal Indexing"
+],
+"ans": 0,
+"tag": "ICT Abbreviations"
+},
+{
+"q": "What is the base (radix) of the Hexadecimal number system?",
+"opts": [
+"2",
+"8",
+"10",
+"16"
+],
+"ans": 3,
+"tag": "Number Systems"
+}
+],
+"2": [
+{
+"q": "What does the web protocol acronym 'HTTP' stand for?",
+"opts": [
+"HyperText Transmission Program",
+"HyperText Transfer Protocol",
+"High-Speed Text Tracking Process",
+"Hybrid Terminal Transfer Protocol"
+],
+"ans": 1,
+"tag": "Internet Protocols"
+},
+{
+"q": "Which network protocol is specifically used for sending outgoing emails from a client to a mail server?",
+"opts": [
+"FTP",
+"SMTP",
+"SNMP",
+"DHCP"
+],
+"ans": 1,
+"tag": "Email Protocols"
+},
+{
+"q": "What does the 'S' in 'HTTPS' signify when browsing a website?",
+"opts": [
+"Static",
+"Server",
+"Secure (encrypted via SSL/TLS)",
+"Standard"
+],
+"ans": 2,
+"tag": "Web Security"
+},
+{
+"q": "What is the primary function of the Domain Name System (DNS) on the Internet?",
+"opts": [
+"To encrypt email attachments",
+"To translate human-readable domain names into numerical IP addresses",
+"To increase monitor resolution",
+"To block pop-up advertisements"
+],
+"ans": 1,
+"tag": "Networking"
+},
+{
+"q": "An IPv4 (Internet Protocol version 4) address consists of how many bits?",
+"opts": [
+"16 bits",
+"32 bits",
+"64 bits",
+"128 bits"
+],
+"ans": 1,
+"tag": "Networking"
+},
+{
+"q": "A cyberattack in which attackers send deceptive emails pretending to be trusted institutions to steal passwords or banking details is called:",
+"opts": [
+"Phishing",
+"Defragmentation",
+"Buffering",
+"Overclocking"
+],
+"ans": 0,
+"tag": "Cybersecurity"
+},
+{
+"q": "Which type of malicious software encrypts a victim's files and demands a financial payment to restore access?",
+"opts": [
+"Adware",
+"Ransomware",
+"Firmware",
+"Shareware"
+],
+"ans": 1,
+"tag": "Cybersecurity"
+},
+{
+"q": "What is the primary purpose of a 'Firewall' in computer networking?",
+"opts": [
+"To increase CPU clock speed",
+"To monitor and filter incoming and outgoing network traffic based on security rules",
+"To compress video files",
+"To format hard drives automatically"
+],
+"ans": 1,
+"tag": "Cybersecurity"
+},
+{
+"q": "A computer network that connects devices within a limited geographical area such as a single school, office, or building is known as:",
+"opts": [
+"WAN",
+"MAN",
+"LAN",
+"VPN"
+],
+"ans": 2,
+"tag": "Network Types"
+},
+{
+"q": "In email communication, what does 'BCC' stand for when sending a message to multiple recipients?",
+"opts": [
+"Basic Carbon Copy",
+"Blind Carbon Copy",
+"Binary Control Code",
+"Broadcast Communication Channel"
+],
+"ans": 1,
+"tag": "Email Basics"
+}
+],
+"3": [
+{
+"q": "What does the Indian Higher Education initiative 'NMEICT' stand for?",
+"opts": [
+"National Mission on Education through Information and Communication Technology",
+"National Module for Engineering and Industrial Computer Training",
+"New Method of E-Learning in Indian Colleges and Technology",
+"National Management of Electronic Information and Cyber Tools"
+],
+"ans": 0,
+"tag": "Digital Initiatives"
+},
+{
+"q": "The National Digital Library of India (NDLI), a single-window virtual repository of learning resources, has been developed by:",
+"opts": [
+"IIT Delhi",
+"IIT Kharagpur",
+"IISc Bengaluru",
+"IIM Ahmedabad"
+],
+"ans": 1,
+"tag": "Digital Initiatives"
+},
+{
+"q": "'e-PG Pathshala', which provides high-quality interactive e-content across postgraduate subjects, is an initiative of the Ministry of Education executed by:",
+"opts": [
+"AICTE",
+"UGC (with INFLIBNET)",
+"NCERT",
+"CBSE"
+],
+"ans": 1,
+"tag": "Digital Initiatives"
+},
+{
+"q": "The 'FOSSEE' project (Free/Libre and Open Source Software for Education) under NMEICT is based at:",
+"opts": [
+"IIT Madras",
+"IIT Bombay",
+"IIT Kanpur",
+"IIT Roorkee"
+],
+"ans": 1,
+"tag": "Digital Initiatives"
+},
+{
+"q": "'VIDWAN', the premier database of profiles of scientists, researchers, and faculty members in India, is developed and maintained by:",
+"opts": [
+"ISRO",
+"DRDO",
+"INFLIBNET Centre",
+"NITI Aayog"
+],
+"ans": 2,
+"tag": "Digital Initiatives"
+},
+{
+"q": "What is the primary objective of the 'National Academic Depository' (NAD) in India?",
+"opts": [
+"To conduct offline university entrance exams",
+"To serve as an online storehouse for verified academic awards like degrees, diplomas, and mark sheets",
+"To provide hostel accommodation to students",
+"To distribute printed newspapers to colleges"
+],
+"ans": 1,
+"tag": "Digital Governance"
+},
+{
+"q": "'DigiLocker', a cloud-based platform for issuance and verification of authentic digital documents, is a flagship initiative under:",
+"opts": [
+"Smart Cities Mission",
+"Digital India Programme (MeitY)",
+"Make in India",
+"Skill India"
+],
+"ans": 1,
+"tag": "Digital Governance"
+},
+{
+"q": "The 'Spoken Tutorial' initiative, offering audio-video tutorials for self-paced learning of open-source software in multiple Indian languages, was developed at:",
+"opts": [
+"IIT Bombay",
+"IIT Guwahati",
+"JNU New Delhi",
+"BHU Varanasi"
+],
+"ans": 0,
+"tag": "Digital Initiatives"
+},
+{
+"q": "'e-Yantra', an NMEICT initiative aimed at spreading education in embedded systems and robotics across Indian colleges, is led by:",
+"opts": [
+"IIT Hyderabad",
+"IIT Bombay",
+"NIT Rourkela",
+"IIIT Allahabad"
+],
+"ans": 1,
+"tag": "Digital Initiatives"
+},
+{
+"q": "Which of the following is an example of 'Synchronous' digital communication in online education?",
+"opts": [
+"Sending an Email",
+"Posting on a Blog",
+"Live Video Conferencing (e.g., Zoom / Google Meet)",
+"Reading a pre-recorded PDF note"
+],
+"ans": 2,
+"tag": "E-Learning"
+}
+],
+"4": [],
+"5": [],
+"6": [],
+"7": [],
+"8": [],
+"9": [],
+"10": [],
+"11": [],
+"12": [],
+"13": [],
+"14": [],
+"15": [],
+"16": [],
+"17": [],
+"18": [],
+"19": [],
+"20": [],
+"21": [],
+"22": [],
+"23": [],
+"24": [],
+"25": [],
+"26": [],
+"27": [],
+"28": [],
+"29": [],
+"30": []
+}
+}
