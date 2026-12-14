@@ -2,9 +2,71 @@
 "app": "RKS study (UGC/NET/JRF)",
 "paperKey": "paper1",
 "unitNumber": 4,
-"unitTitle": "Unit 4: Communication (Part 6: Sets 31-35 Assertion-Reason)",
+"unitTitle": "Unit 4: Communication (Part 7: Sets 31-35 Assertion-Reason)",
 "sets": {
 "31": [
+{
+"q": "Assertion (A): Communication competence requires balancing both effectiveness and appropriateness.\nReason (R): Achieving one's personal speaking goal while violating cultural or ethical norms damages long-term trust and relationships.",
+"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"ans": 0,
+"tag": "Assertion-Reason • Communication Competence"
+},
+{
+"q": "Assertion (A): Non-verbal leakage often reveals a speaker's true emotional state even when their words claim otherwise.\nReason (R): Micro-expressions, vocal tension, and subtle posture shifts are largely governed by autonomic nervous responses harder to suppress consciously.",
+"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"ans": 0,
+"tag": "Assertion-Reason • Non-Verbal Leakage"
+},
+{
+"q": "Assertion (A): Vertical integration in media ownership increases diversity of independent journalistic voices.\nReason (R): Controlling production, distribution, and exhibition under one corporate conglomerate often concentrates market power and narrows editorial viewpoints.",
+"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"ans": 3,
+"tag": "Assertion-Reason • Media Ownership"
+},
+{
+"q": "Assertion (A): Asynchronous recorded micro-lectures support inclusive learning for diverse students.\nReason (R): Learners can pause, replay difficult segments, enable captions, and study at their own cognitive pace.",
+"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"ans": 0,
+"tag": "Assertion-Reason • Digital Pedagogy"
+},
+{
+"q": "Assertion (A): Narrowcasting targets broad, undifferentiated mass audiences with generic programming.\nReason (R): Narrowcasting delivers specialized content tailored to specific demographic, academic, or niche interest groups.",
+"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"ans": 3,
+"tag": "Assertion-Reason • Media Concepts"
+},
+{
+"q": "Assertion (A): Conducting audience analysis before a seminar improves message relevance and engagement.\nReason (R): Tailoring examples, vocabulary, and depth to listeners' prior knowledge bridges the sender-receiver gap.",
+"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"ans": 0,
+"tag": "Assertion-Reason • Public Speaking"
+},
+{
+"q": "Assertion (A): Selective exposure and selective retention reinforce preexisting attitudes among media consumers.\nReason (R): Audiences naturally gravitate toward confirming viewpoints and remember supportive arguments more readily than contradictory ones.",
+"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"ans": 0,
+"tag": "Assertion-Reason • Audience Psychology"
+},
+{
+"q": "Assertion (A): Fear appeals in public health campaigns work best when paired with actionable self-efficacy steps.\nReason (R): Highlighting a threat without showing realistic preventive actions often triggers denial or helplessness rather than behavior change.",
+"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"ans": 0,
+"tag": "Assertion-Reason • Health Communication"
+},
+{
+"q": "Assertion (A): Algorithmic recommendation systems are completely free from social or selection bias.\nReason (R): Algorithms trained on historical user clicks can amplify sensationalism, filter bubbles, and existing societal biases.",
+"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"ans": 3,
+"tag": "Assertion-Reason • Digital Ethics"
+},
+{
+"q": "Assertion (A): Framing identical statistics as either a 'gain' or a 'loss' can significantly alter audience choices.\nReason (R): Human decision-making is sensitive to emotional framing and loss aversion rather than purely cold mathematical calculation.",
+"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"ans": 0,
+"tag": "Assertion-Reason • Framing Effect"
+}
+],
+"32": [
 {
 "q": "Assertion (A): Communication is complete only when the receiver decodes the message and provides feedback to the sender.\nReason (R): Without feedback, the sender cannot verify whether the intended meaning was accurately understood or distorted by noise.",
 "opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
@@ -66,7 +128,7 @@
 "tag": "Assertion-Reason • 7 Cs of Communication"
 }
 ],
-"32": [
+"33": [
 {
 "q": "Assertion (A): When verbal words contradict non-verbal body language, listeners generally trust the non-verbal cues.\nReason (R): Facial expressions, posture, and vocal tone are largely spontaneous and harder to consciously manipulate than spoken words.",
 "opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
@@ -128,7 +190,7 @@
 "tag": "Assertion-Reason • Environmental Cues"
 }
 ],
-"33": [
+"34": [
 {
 "q": "Assertion (A): Semantic barriers occur even when both sender and receiver speak the exact same national language.\nReason (R): Ambiguous words, specialized jargon, and differing connotative associations can cause two speakers to attach different meanings to the same word.",
 "opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
@@ -188,68 +250,6 @@
 "opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
 "ans": 0,
 "tag": "Assertion-Reason • Communication Networks"
-}
-],
-"34": [
-{
-"q": "Assertion (A): Agenda-Setting Theory asserts that news media dictate exact opinions to passive audiences.\nReason (R): By selecting which stories receive prominent coverage, media shape the public's perception of which issues are most important to think about.",
-"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
-"ans": 3,
-"tag": "Assertion-Reason • Agenda-Setting"
-},
-{
-"q": "Assertion (A): Uses and Gratifications Theory views media audiences as active decision-makers rather than passive victims.\nReason (R): Individuals purposefully select specific media platforms and content to satisfy cognitive, emotional, social, or entertainment needs.",
-"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
-"ans": 0,
-"tag": "Assertion-Reason • Uses & Gratifications"
-},
-{
-"q": "Assertion (A): George Gerbner's Cultivation Theory links heavy long-term television violence exposure to 'Mean World Syndrome'.\nReason (R): Repeated consumption of dramatized crime cultivates an exaggerated belief that the real world is far more dangerous than actual statistics show.",
-"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
-"ans": 0,
-"tag": "Assertion-Reason • Cultivation Theory"
-},
-{
-"q": "Assertion (A): Elisabeth Noelle-Neumann's Spiral of Silence explains why minority viewpoints often disappear from public debate.\nReason (R): Fear of social isolation leads individuals who perceive their views as unpopular to self-censor rather than speak out.",
-"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
-"ans": 0,
-"tag": "Assertion-Reason • Spiral of Silence"
-},
-{
-"q": "Assertion (A): Traditional folk media (like Pala, Daskathia, and Nukkad Natak) remain vital for rural development communication.\nReason (R): Folk media use familiar local dialects, cultural symbols, and live participatory performance that resonate deeply with grassroots audiences.",
-"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
-"ans": 0,
-"tag": "Assertion-Reason • Folk Media"
-},
-{
-"q": "Assertion (A): Social media echo chambers strengthen democratic consensus by exposing users equally to all opposing viewpoints.\nReason (R): Algorithmic personalization and selective following often insulate users inside ideological bubbles that reinforce confirmation bias.",
-"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
-"ans": 3,
-"tag": "Assertion-Reason • Digital Media"
-},
-{
-"q": "Assertion (A): In Stuart Hall's Reception Theory, audiences always accept the dominant ideological message encoded by media producers.\nReason (R): Audiences actively decode media texts through dominant, negotiated, or oppositional readings shaped by their own social backgrounds.",
-"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
-"ans": 3,
-"tag": "Assertion-Reason • Reception Theory"
-},
-{
-"q": "Assertion (A): Paid news undermines journalistic credibility and democratic accountability.\nReason (R): Disguising paid political or corporate promotion as independent editorial reporting deceives readers and erodes public trust.",
-"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
-"ans": 0,
-"tag": "Assertion-Reason • Media Ethics"
-},
-{
-"q": "Assertion (A): Media convergence has dissolved rigid boundaries between print, broadcast, and digital communication.\nReason (R): Single digital platforms now integrate text, audio, live video, and interactive user feedback simultaneously.",
-"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
-"ans": 0,
-"tag": "Assertion-Reason • Media Convergence"
-},
-{
-"q": "Assertion (A): Knowledge Gap Hypothesis suggests that mass media campaigns automatically eliminate inequality between educated and less-educated groups.\nReason (R): Higher socioeconomic and educated segments often acquire and process mediated information faster, potentially widening the knowledge gap.",
-"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
-"ans": 3,
-"tag": "Assertion-Reason • Knowledge Gap"
 }
 ],
 "35": [
