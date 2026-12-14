@@ -1,0 +1,194 @@
+{
+"app": "RKS study (UGC/NET/JRF)",
+"paperKey": "paper1",
+"unitNumber": 4,
+"unitTitle": "Unit 4: Communication (Part 2: 30 Unique MCQs)",
+"sets": {
+"1": [
+{
+"q": "In the communication process, the act of converting thoughts or ideas into symbolic words, gestures, or signs by the sender is known as:",
+"opts": ["Decoding", "Encoding", "Feedback", "Noise"],
+"ans": 1,
+"tag": "Communication Process"
+},
+{
+"q": "Which model of communication is strictly linear (one-way) and includes the five elements: Who, Says What, In Which Channel, To Whom, With What Effect?",
+"opts": ["Schramm's Interactive Model", "Lasswell's Model (1948)", "Barnlund's Transactional Model", "Helical Model of Dance"],
+"ans": 1,
+"tag": "Models of Communication"
+},
+{
+"q": "The Shannon-Weaver Mathematical Model of Communication (1949) introduced which crucial concept that interferes with the accurate transmission of a signal?",
+"opts": ["Empathy", "Noise", "Cultural Context", "Self-Actualization"],
+"ans": 1,
+"tag": "Models of Communication"
+},
+{
+"q": "In David Berlo's SMCR Model of Communication, what do the four letters S-M-C-R stand for?",
+"opts": ["System, Media, Code, Response", "Source, Message, Channel, Receiver", "Sender, Meaning, Context, Reaction", "Signal, Mode, Content, Result"],
+"ans": 1,
+"tag": "Models of Communication"
+},
+{
+"q": "Which communication model depicts human communication as dynamic, continuous, and evolving upward and outward like a spiral?",
+"opts": ["Aristotle's Rhetoric Model", "Frank Dance's Helical Model (1967)", "Gerbner's General Model", "Westley and MacLean's Model"],
+"ans": 1,
+"tag": "Models of Communication"
+},
+{
+"q": "In Wilbur Schramm's model of communication, effective understanding between sender and receiver depends heavily on overlapping:",
+"opts": ["Financial budgets", "Fields of Experience", "Geographical distances", "Hardware frequencies"],
+"ans": 1,
+"tag": "Models of Communication"
+},
+{
+"q": "Which element completes the two-way communication loop by allowing the sender to verify whether the message was understood as intended?",
+"opts": ["Channel", "Encoding", "Feedback", "Redundancy"],
+"ans": 2,
+"tag": "Communication Process"
+},
+{
+"q": "Communication that takes place within an individual's own mind, such as self-reflection, silent thinking, or internal monologue, is called:",
+"opts": ["Interpersonal Communication", "Intrapersonal Communication", "Group Communication", "Mass Communication"],
+"ans": 1,
+"tag": "Types of Communication"
+},
+{
+"q": "In the '7 Cs of Effective Communication', which principle emphasizes using exact facts, figures, and specific details instead of vague statements?",
+"opts": ["Courtesy", "Concreteness", "Conciseness", "Completeness"],
+"ans": 1,
+"tag": "Effective Communication"
+},
+{
+"q": "Which of the following is an example of 'Grapevine Communication' in an organization?",
+"opts": ["An official circular issued by the Principal", "An informal, unofficial network of rumors and peer conversations among staff", "An annual statutory audit report", "A formal boardroom agenda"],
+"ans": 1,
+"tag": "Organizational Communication"
+}
+],
+"2": [
+{
+"q": "In non-verbal communication, the study of body movements, facial expressions, posture, and gestures is known as:",
+"opts": ["Proxemics", "Kinesics", "Chronemics", "Haptics"],
+"ans": 1,
+"tag": "Non-Verbal Communication"
+},
+{
+"q": "Edward T. Hall coined the term 'Proxemics' to describe the communicative use of:",
+"opts": ["Time and punctuality", "Personal space and physical distance", "Vocal pitch and tone", "Touch and handshakes"],
+"ans": 1,
+"tag": "Non-Verbal Communication"
+},
+{
+"q": "Vocal cues that accompany spoken words—such as tone, pitch, volume, tempo, and pauses—are collectively studied under:",
+"opts": ["Paralanguage (Vocalics)", "Oculesics", "Artifactics", "Olfactics"],
+"ans": 0,
+"tag": "Non-Verbal Communication"
+},
+{
+"q": "The study of how time is perceived, structured, and used in communication (e.g., punctuality or waiting time) is called:",
+"opts": ["Haptics", "Chronemics", "Kinesics", "Semantics"],
+"ans": 1,
+"tag": "Non-Verbal Communication"
+},
+{
+"q": "Which branch of non-verbal communication focuses specifically on eye contact, gaze patterns, and pupil dilation?",
+"opts": ["Oculesics", "Proxemics", "Chronemics", "Syntactics"],
+"ans": 0,
+"tag": "Non-Verbal Communication"
+},
+{
+"q": "In classroom communication, 'Semantic Barriers' arise primarily due to:",
+"opts": ["Loud traffic noise outside the window", "Ambiguous words, technical jargon, or different interpretations of symbols", "Faulty microphone wiring", "Poor classroom lighting"],
+"ans": 1,
+"tag": "Barriers to Communication"
+},
+{
+"q": "When a student's preconceived prejudice, anxiety, or lack of interest prevents them from understanding a teacher's lecture, it is classified as a:",
+"opts": ["Physical Barrier", "Psychological Barrier", "Mechanical Barrier", "Physiological Barrier"],
+"ans": 1,
+"tag": "Barriers to Communication"
+},
+{
+"q": "In classroom communication, 'Teacher Immediacy' refers to verbal and non-verbal behaviors that:",
+"opts": ["Increase psychological and physical closeness between teacher and students", "Punish students immediately for asking doubts", "Eliminate all student participation", "Focus strictly on rapid dictation"],
+"ans": 0,
+"tag": "Classroom Communication"
+},
+{
+"q": "According to Edward T. Hall's classification of cultures, 'High-Context Cultures' rely heavily on:",
+"opts": ["Explicit, literal written contracts alone", "Implicit shared context, non-verbal cues, and interpersonal relationships", "Computerized automated messages only", "Zero non-verbal gestures"],
+"ans": 1,
+"tag": "Intercultural Communication"
+},
+{
+"q": "Which listening type involves paying full attention to the speaker, withholding premature judgment, and paraphrasing to confirm understanding?",
+"opts": ["Passive Hearing", "Active / Empathetic Listening", "Selective Pretending", "Defensive Listening"],
+"ans": 1,
+"tag": "Classroom Communication"
+}
+],
+"3": [
+{
+"q": "According to Marshall McLuhan, the famous aphorism 'The medium is the message' implies that:",
+"opts": ["The content of a TV show is more important than the medium itself", "The nature and form of a communication medium itself shapes human perception and society", "Newspapers and television have identical psychological effects", "Media technologies have zero influence on culture"],
+"ans": 1,
+"tag": "Mass Media Theories"
+},
+{
+"q": "The 'Agenda-Setting Theory' of mass communication (developed by McCombs and Shaw) states that news media:",
+"opts": ["Tell people exactly what to think on every issue", "May not tell people what to think, but are remarkably successful in telling people what to think ABOUT", "Have zero influence on public priorities", "Only broadcast entertainment programs"],
+"ans": 1,
+"tag": "Mass Media Theories"
+},
+{
+"q": "In George Gerbner's 'Cultivation Theory', heavy long-term exposure to television violence leads viewers to perceive the real world as:",
+"opts": ["Completely peaceful and crime-free", "More dangerous and hostile than it statistically is ('Mean World Syndrome')", "Entirely fictional without any real risks", "Unconnected to social behavior"],
+"ans": 1,
+"tag": "Mass Media Theories"
+},
+{
+"q": "The 'Two-Step Flow Theory of Communication' (Lazarsfeld and Katz) proposes that mass media messages first reach:",
+"opts": ["The entire rural population simultaneously", "'Opinion Leaders', who then interpret and pass the information to less active peers", "Only government bureaucrats", "International satellites before local audiences"],
+"ans": 1,
+"tag": "Mass Media Theories"
+},
+{
+"q": "Elisabeth Noelle-Neumann's 'Spiral of Silence' theory explains why individuals:",
+"opts": ["Speak louder when they are in the minority", "Remain silent about their opinions when they perceive themselves to be in the minority, fearing social isolation", "Always agree with every newspaper editorial", "Prefer radio over television"],
+"ans": 1,
+"tag": "Mass Media Theories"
+},
+{
+"q": "The 'Uses and Gratifications Theory' shifts focus from 'what media do to people' to:",
+"opts": ["How governments censor television channels", "What active audiences do with media to satisfy specific cognitive, emotional, or social needs", "How printing presses are manufactured", "Why radio waves travel in straight lines"],
+"ans": 1,
+"tag": "Mass Media Theories"
+},
+{
+"q": "In journalism and mass media, a 'Gatekeeper' (concept introduced by Kurt Lewin) is an editor or media professional who:",
+"opts": ["Guards the physical entrance of a TV studio", "Filters, selects, or rejects which news stories reach the public audience", "Repairs printing machinery", "Designs newspaper fonts"],
+"ans": 1,
+"tag": "Mass Media"
+},
+{
+"q": "Which of the following is a classic example of 'Traditional Folk Media' in India used for social awareness and rural communication?",
+"opts": ["Podcasting", "Nukkad Natak (Street Theatre), Pala, and Puppetry (Kathputli)", "Satellite DTH", "Cloud Webinar"],
+"ans": 1,
+"tag": "Folk Media"
+},
+{
+"q": "The 'SITE' (Satellite Instructional Television Experiment) conducted in India during 1975–76 in collaboration with NASA was a milestone in:",
+"opts": ["Commercial cinema production", "Using satellite television for rural education, agriculture, and health awareness", "Private mobile banking", "Military radar defense"],
+"ans": 1,
+"tag": "Indian Media History"
+},
+{
+"q": "In digital and mass communication, 'Media Convergence' refers to:",
+"opts": ["The closure of all print newspapers", "The merging of traditional mass media (print, radio, TV) with digital internet and mobile platforms", "A ban on social media networks", "Separating audio and video signals permanently"],
+"ans": 1,
+"tag": "New Media"
+}
+]
+}
+}
