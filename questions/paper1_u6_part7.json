@@ -1,0 +1,938 @@
+{
+"app": "RKS study (UGC/NET/JRF)",
+"paperKey": "paper1",
+"unitNumber": 6,
+"unitTitle": "Unit 6: Logical Reasoning (Part 2: Sets 21-35 = 150 Unique MCQs)",
+"sets": {
+"21": [
+{
+"q": "In classical Aristotelian logic, what is the 'Obverse' of the universal negative proposition 'No stars are planets' (E)?",
+"opts": ["All stars are non-planets", "No stars are non-planets", "Some stars are planets", "All non-planets are non-stars"],
+"ans": 0,
+"tag": "Obversion"
+},
+{
+"q": "What is the valid 'Obverse' of the particular affirmative proposition 'Some politicians are truthful' (I)?",
+"opts": ["Some politicians are not non-truthful", "All politicians are truthful", "No politicians are truthful", "Some non-truthful people are politicians"],
+"ans": 0,
+"tag": "Obversion"
+},
+{
+"q": "What is the valid 'Obverse' of the particular negative proposition 'Some books are not textbooks' (O)?",
+"opts": ["Some books are non-textbooks", "All books are textbooks", "No books are non-textbooks", "All textbooks are books"],
+"ans": 0,
+"tag": "Obversion"
+},
+{
+"q": "By 'Conversion per accidens' (Conversion by limitation) of 'All apples are fruits' (A), what valid particular proposition follows?",
+"opts": ["Some fruits are apples", "All fruits are apples", "No fruits are apples", "Some apples are not fruits"],
+"ans": 0,
+"tag": "Immediate Inference"
+},
+{
+"q": "In the Traditional Square of Opposition, if 'All S are P' (A) is TRUE, which of the following is definitely FALSE?",
+"opts": ["'No S are P' (E) and 'Some S are not P' (O)", "'Some S are P' (I)", "Both E and I", "None of these"],
+"ans": 0,
+"tag": "Square of Opposition"
+},
+{
+"q": "If 'No S are P' (E) is TRUE in Aristotelian logic, what is the truth value of 'Some S are P' (I)?",
+"opts": ["False", "True", "Undetermined", "Contingent"],
+"ans": 0,
+"tag": "Square of Opposition"
+},
+{
+"q": "If 'Some S are P' (I) is TRUE, what is the truth value of its Contradictory 'No S are P' (E)?",
+"opts": ["False", "True", "Undetermined", "Always Doubtful"],
+"ans": 0,
+"tag": "Square of Opposition"
+},
+{
+"q": "If 'Some S are not P' (O) is TRUE, what is the truth value of its Contradictory 'All S are P' (A)?",
+"opts": ["False", "True", "Undetermined", "Tautological"],
+"ans": 0,
+"tag": "Square of Opposition"
+},
+{
+"q": "In a standard-form categorical syllogism, what is 'Figure 4' (Galenian Figure) defined by?",
+"opts": ["Middle term (M) is the predicate of the major premise and the subject of the minor premise", "Middle term (M) is the subject of both premises", "Middle term (M) is the predicate of both premises", "Middle term (M) appears in the conclusion"],
+"ans": 0,
+"tag": "Syllogistic Figures"
+},
+{
+"q": "Which valid syllogistic mood in Figure 1 is traditionally known as 'CELARENT'?",
+"opts": ["EAE in Figure 1 (No M are P; All S are M; therefore No S are P)", "AAA in Figure 1", "I AI in Figure 3", "OAO in Figure 3"],
+"ans": 0,
+"tag": "Syllogistic Moods"
+}
+],
+"22": [
+{
+"q": "In Nyaya philosophy, what does the Sanskrit word 'Pramana' literally mean?",
+"opts": ["Instrument or valid source of knowledge", "A type of memory illusion", "A grammatical suffix", "A physical substance"],
+"ans": 0,
+"tag": "Nyaya Epistemology"
+},
+{
+"q": "In Nyaya perception ('Pratyaksha'), 'Laukika' (ordinary) perception occurs through:",
+"opts": ["Direct six-fold contact (Sannikarsha) of external/internal sense organs with present objects", "Extraordinary yogic intuition alone", "Reading ancient books", "Solving algebra"],
+"ans": 0,
+"tag": "Pratyaksha"
+},
+{
+"q": "In Nyaya philosophy, 'Alaukika' (extraordinary) perception includes which three forms?",
+"opts": ["Samanyalakshana, Jnanalakshana, and Yogaja", "Pratijna, Hetu, and Udaharana", "Anvaya, Vyatireka, and Kevala", "Sadhya, Paksha, and Vipaksha"],
+"ans": 0,
+"tag": "Alaukika Pratyaksha"
+},
+{
+"q": "In Nyaya logic, which subtype of 'Asiddha' (unproved Hetu) occurs when the Vyapti (universal relation) between Hetu and Sadhya is lacking or doubtful in the given case?",
+"opts": ["Anyathasiddha / Vyapyatvasiddha", "Ashrayasiddha", "Svarupasiddha", "Upamana"],
+"ans": 0,
+"tag": "Hetvabhasa"
+},
+{
+"q": "In Nyaya inference, 'Savyabhichara' (also called 'Anaikantika') has how many sub-varieties in classical texts?",
+"opts": ["Three: Sadharana (too common), Asadharana (too uncommon), and Anupasamhari (non-exclusive)", "Two only", "Six varieties", "Ten varieties"],
+"ans": 0,
+"tag": "Hetvabhasa"
+},
+{
+"q": "Which subtype of 'Savyabhichara' occurs when the Hetu is present in BOTH Sapaksa and Vipaksha (e.g., 'The hill is fiery because it is knowable')?",
+"opts": ["Sadharana Savyabhichara (Too-wide / Common reason)", "Asadharana", "Anupasamhari", "Badhita"],
+"ans": 0,
+"tag": "Sadharana Fallacy"
+},
+{
+"q": "Which subtype of 'Savyabhichara' occurs when the Hetu is exclusive to Paksha alone and absent in both Sapaksa and Vipaksha (e.g., 'Sound is eternal because of soundness')?",
+"opts": ["Asadharana Savyabhichara (Uncommon / Too-narrow reason)", "Sadharana", "Badhita", "Viruddha"],
+"ans": 0,
+"tag": "Asadharana Fallacy"
+},
+{
+"q": "Which subtype of 'Savyabhichara' occurs when the Paksha encompasses everything so there is no separate Sapaksa or Vipaksha outside it (e.g., 'All things are non-eternal because they are knowable')?",
+"opts": ["Anupasamhari Savyabhichara (Non-exclusive reason)", "Satpratipaksha", "Ashrayasiddha", "Upamana"],
+"ans": 0,
+"tag": "Anupasamhari Fallacy"
+},
+{
+"q": "In Indian philosophy, 'Arthapatti' (Postulation) is divided into two main types in Advaita/Mimamsa:",
+"opts": ["Drishtartha (postulating from a perceived fact) and Shrutārtha (postulating from a heard/verbal statement)", "Purvavat and Sheshavat", "Svartha and Parartha", "Anvayi and Vyatireki"],
+"ans": 0,
+"tag": "Arthapatti Types"
+},
+{
+"q": "In Mimamsa and Advaita Vedanta, 'Khyativada' regarding perceptual error is known respectively as:",
+"opts": ["Viparitakhyati / Anyathakhyati (Nyaya) and Akhyativada (Prabhakara Mimamsa)", "Shunyavada only", "Charvakavada", "Samkhyavada"],
+"ans": 0,
+"tag": "Indian Epistemology"
+}
+],
+"23": [
+{
+"q": "Which informal fallacy occurs when someone dismisses an argument by claiming the speaker has a vested financial or personal interest ('Poisoning the Well' / Circumstantial Ad Hominem)?",
+"opts": ["Circumstantial Ad Hominem / Bias Dismissal", "Equivocation", "Composition", "Amphiboly"],
+"ans": 0,
+"tag": "Informal Fallacies"
+},
+{
+"q": "What is the fallacy of 'Suppressed Evidence' (Incomplete Evidence / Card Stacking)?",
+"opts": ["Presenting only data and examples that support one's claim while deliberately omitting unfavorable evidence that points the other way", "Using footnotes", "Citing two authors", "Testing a hypothesis"],
+"ans": 0,
+"tag": "Informal Fallacies"
+},
+{
+"q": "Saying 'Every member of that committee is a retired bureaucrat; therefore, the committee's average age is 65' is a:",
+"opts": ["Plausible statistical inference rather than a formal fallacy (since all members share the defining property)", "Fallacy of Equivocation", "Appeal to Force", "Circular Reasoning"],
+"ans": 0,
+"tag": "Critical Evaluation"
+},
+{
+"q": "When someone argues 'We must keep using coal because banning it would hurt coal miners, even though the question is whether coal increases carbon emissions', what fallacy occurs?",
+"opts": ["Ignoratio Elenchi (Irrelevant Conclusion / Red Herring)", "Modus Tollens", "Conversion", "Upamana"],
+"ans": 0,
+"tag": "Informal Fallacies"
+},
+{
+"q": "What is 'Complex Question' vs 'Leading Question' in informal logic?",
+"opts": ["A Complex Question bundles a presupposition into a single question ('Have you stopped wasting time?'), whereas a Leading Question nudges a specific answer ('You agree the policy failed, don't you?')", "Both mean false cause", "Leading questions are only in math", "Complex questions have no verbs"],
+"ans": 0,
+"tag": "Question Fallacies"
+},
+{
+"q": "Arguing 'Either you accept our entire budget without a single edit, or the college library will shut down tomorrow' is an example of:",
+"opts": ["False Dilemma (Black-or-White Fallacy)", "Valid Syllogism", "Obversion", "Contraposition"],
+"ans": 0,
+"tag": "Informal Fallacies"
+},
+{
+"q": "What is 'Appeal to Emotion' (Argumentum ad Passiones)?",
+"opts": ["Using fear, anger, pride, or pity to sway an audience in place of relevant evidence and sound reasoning", "Using clear graphs", "Checking facts", "Stating premises clearly"],
+"ans": 0,
+"tag": "Informal Fallacies"
+},
+{
+"q": "When a speaker says 'I am right because I am the senior-most person in this room and you had better not disagree', which fallacy is committed?",
+"opts": ["Appeal to Force / Intimidation (Ad Baculum)", "Upamana", "Deduction", "Tautology"],
+"ans": 0,
+"tag": "Informal Fallacies"
+},
+{
+"q": "What is 'Fallacy of Accent' (Emphasis)?",
+"opts": ["Shifting the meaning of a sentence by placing stress or emphasis on different words (e.g., 'We should NOT speak ill of our friends' vs. 'We should not speak ILL of our friends')", "Misspelling a word", "Using bold font for headings", "Speaking slowly"],
+"ans": 0,
+"tag": "Fallacies of Ambiguity"
+},
+{
+"q": "Why is recognizing 'Fallacy of Equivocation' crucial in legal and philosophical arguments?",
+"opts": ["Because a key term changing meaning mid-argument creates an illusion of logical connection where none actually exists", "Because dictionaries are illegal", "Because synonyms never exist", "Because logic needs no definitions"],
+"ans": 0,
+"tag": "Critical Reasoning"
+}
+],
+"24": [
+{
+"q": "In propositional logic, what is a 'Contradiction' (Self-Contradictory Statement)?",
+"opts": ["A statement that is FALSE under every possible truth-value assignment (such as 'P and not-P')", "A statement that is always true", "A statement whose truth depends on facts", "A valid syllogism"],
+"ans": 0,
+"tag": "Propositional Logic"
+},
+{
+"q": "What is a 'Contingent Statement' in logic?",
+"opts": ["A statement that is true under some truth-value assignments and false under others (neither a tautology nor a contradiction)", "A statement that is always false", "A statement that is always true", "A fallacy of division"],
+"ans": 0,
+"tag": "Propositional Logic"
+},
+{
+"q": "In truth-functional logic, when is a disjunction 'P OR Q' (inclusive) FALSE?",
+"opts": ["Only when BOTH P and Q are false", "Whenever P is true", "Whenever Q is true", "When both P and Q are true"],
+"ans": 0,
+"tag": "Truth Tables"
+},
+{
+"q": "In an 'Exclusive Disjunction' ('Either P or Q, but not both'), what happens if BOTH P and Q are true?",
+"opts": ["The exclusive disjunction is FALSE", "The exclusive disjunction is TRUE", "It becomes a tautology", "It becomes a syllogism"],
+"ans": 0,
+"tag": "Disjunctive Logic"
+},
+{
+"q": "By 'De Morgan's Law' in logic, 'Not (P and Q)' is logically equivalent to:",
+"opts": ["'(Not-P) OR (Not-Q)'", "'(Not-P) AND (Not-Q)'", "'P and Q'", "'If P then Q'"],
+"ans": 0,
+"tag": "Logical Equivalences"
+},
+{
+"q": "By 'De Morgan's Law' in logic, 'Not (P or Q)' is logically equivalent to:",
+"opts": ["'(Not-P) AND (Not-Q)'", "'(Not-P) OR (Not-Q)'", "'P or Q'", "'Not-P only'"],
+"ans": 0,
+"tag": "Logical Equivalences"
+},
+{
+"q": "If the conditional 'If it rains, the ground gets wet' is TRUE, and we observe 'The ground is wet', can we validly conclude 'It rained'?",
+"opts": ["No; this commits the Fallacy of Affirming the Consequent (sprinklers or spilled water could also wet the ground)", "Yes, always by Modus Ponens", "Yes, by Modus Tollens", "Yes, by Obversion"],
+"ans": 0,
+"tag": "Conditional Fallacies"
+},
+{
+"q": "If 'If a candidate clears NET, they are eligible for Assistant Professor' is TRUE, and Rakesh 'did NOT clear NET', can we validly conclude Rakesh is NOT eligible?",
+"opts": ["No; this commits the Fallacy of Denying the Antecedent (other qualifications or rules might apply)", "Yes, by Modus Tollens", "Yes, by Conversion", "Yes, by Tautology"],
+"ans": 0,
+"tag": "Conditional Fallacies"
+},
+{
+"q": "What is 'Material Implication' ('If P then Q') true about when the antecedent P is FALSE?",
+"opts": ["In standard truth-functional logic, 'If P then Q' is TRUE whenever P is false, regardless of whether Q is true or false", "It is always false when P is false", "It is undefined when P is false", "It requires Q to be false"],
+"ans": 0,
+"tag": "Conditional Truth Table"
+},
+{
+"q": "Which deductive argument form moves as: 'Either P or Q. Not-Q. Therefore, P'?",
+"opts": ["Disjunctive Syllogism (Valid)", "Affirming the Consequent (Invalid)", "Denying the Antecedent (Invalid)", "Undistributed Middle"],
+"ans": 0,
+"tag": "Deductive Inference"
+}
+],
+"25": [
+{
+"q": "In Indian logic, which six Pramanas are accepted in Advaita Vedanta and Bhatta Mimamsa?",
+"opts": ["Pratyaksha, Anumana, Upamana, Shabda, Arthapatti, and Anupalabdhi", "Pratyaksha and Anumana only", "Pratyaksha, Anumana, and Shabda only", "Pratyaksha, Anumana, Upamana, and Shabda only"],
+"ans": 0,
+"tag": "Indian Pramanas"
+},
+{
+"q": "In Nyaya philosophy, which Pramana operates specifically by establishing the relation between a word/name ('Samjna') and its object ('Samjn') through similarity?",
+"opts": ["Upamana (Comparison)", "Anupalabdhi", "Pratyaksha", "Hetvabhasa"],
+"ans": 0,
+"tag": "Upamana"
+},
+{
+"q": "In Nyaya syllogism ('Panchavayava'), which step gives the concrete example illustrating the universal rule (Vyapti)?",
+"opts": ["Udaharana (Example with universal concomitance)", "Pratijna", "Upanaya", "Nigamana"],
+"ans": 0,
+"tag": "Panchavayava"
+},
+{
+"q": "In Nyaya inference, 'Svarthanumana' becomes 'Pararthanumana' when:",
+"opts": ["The inference is articulated systematically in a structured proof to convince another person", "The person forgets the conclusion", "The smoke disappears", "No middle term is used"],
+"ans": 0,
+"tag": "Nyaya Inference"
+},
+{
+"q": "In Nyaya logic, which Hetvabhasa occurs when the reason is equally balanced by a counter-reason proving the opposite?",
+"opts": ["Satpratipaksha", "Badhita", "Asiddha", "Anvayi"],
+"ans": 0,
+"tag": "Hetvabhasa"
+},
+{
+"q": "Which Hetvabhasa occurs when the Sadhya (major term to be proved) is already known to be absent in the Paksha by direct perception or stronger proof?",
+"opts": ["Badhita (Sublated / Contradicted)", "Upamana", "Nigamana", "Pratijna"],
+"ans": 0,
+"tag": "Hetvabhasa"
+},
+{
+"q": "In Jain philosophy, 'Syadvada' asserts that every proposition about reality is true:",
+"opts": ["From a particular perspective/condition ('Syat'), because reality is multifaceted ('Anekanta')", "Unconditionally in every single respect at all times", "Only when negative", "Only when spoken in Sanskrit"],
+"ans": 0,
+"tag": "Jain Logic"
+},
+{
+"q": "In Jain 'Saptabhanginaya', the first mode ('Syad asti') asserts that in a certain sense a thing:",
+"opts": ["Is / exists", "Is not", "Both is and is not", "Is indescribable"],
+"ans": 0,
+"tag": "Saptabhanginaya"
+},
+{
+"q": "In Nyaya epistemology, 'Anyathakhyati' explains illusion (like seeing a snake in a coiled rope) as:",
+"opts": ["Apprehending a real object (a snake perceived elsewhere) erroneously projected onto another real object (a rope seen in dim light)", "Complete nothingness", "A mathematical formula", "A dream without objects"],
+"ans": 0,
+"tag": "Anyathakhyati"
+},
+{
+"q": "Why does Nyaya consider 'Tarka' (suppositional/reductio reasoning) an auxiliary aid rather than an independent Pramana?",
+"opts": ["Because Tarka supports or removes doubt about a hypothesis by showing absurd consequences of its denial, but does not by itself establish fresh knowledge independently of Pramanas", "Because Tarka is always false", "Because Tarka is a physical instrument", "Because Nyaya rejects reasoning"],
+"ans": 0,
+"tag": "Tarka in Nyaya"
+}
+],
+"26": [
+{
+"q": "In the Traditional Square of Opposition, if 'All S are P' (A) is FALSE, what is the truth value of 'No S are P' (E)?",
+"opts": ["Undetermined (may be True or False)", "Must be True", "Must be False", "Always Contradictory"],
+"ans": 0,
+"tag": "Square of Opposition"
+},
+{
+"q": "If 'No S are P' (E) is FALSE, what is the truth value of 'All S are P' (A)?",
+"opts": ["Undetermined (may be True or False)", "Must be True", "Must be False", "Always True"],
+"ans": 0,
+"tag": "Square of Opposition"
+},
+{
+"q": "If 'Some S are P' (I) is TRUE, what is the truth value of 'Some S are not P' (O)?",
+"opts": ["Undetermined (may be True or False)", "Must be False", "Must be True", "Impossible"],
+"ans": 0,
+"tag": "Sub-contraries"
+},
+{
+"q": "If 'Some S are not P' (O) is FALSE, what is the truth value of 'Some S are P' (I)?",
+"opts": ["Must be True (since Sub-contraries cannot both be false)", "Must be False", "Undetermined", "Impossible"],
+"ans": 0,
+"tag": "Sub-contraries"
+},
+{
+"q": "In a standard-form categorical syllogism, the 'Major Term' is:",
+"opts": ["The predicate term of the conclusion", "The subject term of the conclusion", "The middle term", "The minor premise"],
+"ans": 0,
+"tag": "Categorical Syllogism"
+},
+{
+"q": "In a standard-form categorical syllogism, the 'Minor Term' is:",
+"opts": ["The subject term of the conclusion", "The predicate term of the conclusion", "The major premise", "The middle term"],
+"ans": 0,
+"tag": "Categorical Syllogism"
+},
+{
+"q": "Which syllogistic fallacy occurs when the Major Term is distributed in the conclusion without being distributed in the major premise?",
+"opts": ["Illicit Major", "Illicit Minor", "Undistributed Middle", "Equivocation"],
+"ans": 0,
+"tag": "Formal Fallacies"
+},
+{
+"q": "Which syllogistic fallacy occurs when the Minor Term is distributed in the conclusion without being distributed in the minor premise?",
+"opts": ["Illicit Minor", "Illicit Major", "Undistributed Middle", "Straw Man"],
+"ans": 0,
+"tag": "Formal Fallacies"
+},
+{
+"q": "What is the valid 'Contrapositive' of 'No S are P' (E)?",
+"opts": ["Some non-P are not non-S (in traditional obversion+conversion+obversion)", "All S are P", "No non-P are non-S", "Some S are P"],
+"ans": 0,
+"tag": "Contraposition"
+},
+{
+"q": "In 'Conversion' of a standard categorical proposition, what changes?",
+"opts": ["Subject and Predicate terms are interchanged while keeping the same quality (affirmative/negative)", "Quality changes from affirmative to negative", "A new complement term is added", "The conclusion is reversed"],
+"ans": 0,
+"tag": "Conversion"
+}
+],
+"27": [
+{
+"q": "Which informal fallacy occurs when someone assumes that a complex social or economic problem has a single simple cause when multiple factors are involved?",
+"opts": ["Oversimplified Cause / Reductionist Cause Fallacy", "Equivocation", "Amphiboly", "Division"],
+"ans": 0,
+"tag": "Causal Fallacies"
+},
+{
+"q": "What is 'Fallacy of Division' in the following argument: 'The Indian cricket squad won the tournament; therefore, every single player in the squad scored a century'?",
+"opts": ["Inferring that a property of a collective whole automatically applies to every individual part", "Inferring a whole from its parts", "Appeal to Ignorance", "Straw Man"],
+"ans": 0,
+"tag": "Fallacy of Division"
+},
+{
+"q": "What is 'Fallacy of Composition' in the following argument: 'Each individual thread in this rope is thin and weak; therefore, the entire thick rope is thin and weak'?",
+"opts": ["Inferring that a property of individual parts automatically applies to the whole composite entity", "Inferring parts from a whole", "Red Herring", "Ad Hominem"],
+"ans": 0,
+"tag": "Fallacy of Composition"
+},
+{
+"q": "When a speaker responds to an accusation of breaking a rule by saying 'Well, you broke the same rule last month!', which fallacy is committed?",
+"opts": ["Tu Quoque (Appeal to Hypocrisy)", "Modus Ponens", "Obversion", "Upamana"],
+"ans": 0,
+"tag": "Informal Fallacies"
+},
+{
+"q": "What is 'Appeal to Popularity' (Ad Populum)?",
+"opts": ["Claiming a proposition must be true or right because a large crowd or popular culture favors it", "Testing claims with experiments", "Citing peer-reviewed journals", "Checking logical form"],
+"ans": 0,
+"tag": "Informal Fallacies"
+},
+{
+"q": "When someone argues 'This medicine must work because a famous actor promotes it in a television commercial', which fallacy occurs?",
+"opts": ["Illegitimate / Irrelevant Authority", "Modus Tollens", "Conversion", "Anupalabdhi"],
+"ans": 0,
+"tag": "Informal Fallacies"
+},
+{
+"q": "What is 'Amphiboly'?",
+"opts": ["Grammatical or syntactical ambiguity in a sentence allowing two distinct interpretations (e.g., 'Save soap and waste paper')", "Attacking a person's character", "Threatening someone", "Using two negative premises"],
+"ans": 0,
+"tag": "Fallacies of Ambiguity"
+},
+{
+"q": "What is 'Circular Reasoning' (Petitio Principii)?",
+"opts": ["Using the conclusion itself as a premise to prove the conclusion without independent evidence", "Drawing a circle on a chalkboard", "Arguing in sequence", "Using Venn diagrams"],
+"ans": 0,
+"tag": "Informal Fallacies"
+},
+{
+"q": "When someone claims 'We should not reform the outdated exam system because it has been run this way for 40 years', which fallacy is committed?",
+"opts": ["Appeal to Tradition (Argumentum ad Antiquitatem)", "Appeal to Novelty", "Straw Man", "Composition"],
+"ans": 0,
+"tag": "Informal Fallacies"
+},
+{
+"q": "Why does 'Hasty Generalization' weaken an inductive argument?",
+"opts": ["Because drawing a universal or broad conclusion from too few or unrepresentative cases makes the inductive leap poorly supported", "Because deductive arguments never use examples", "Because samples must always equal 100%", "Because induction is always invalid"],
+"ans": 0,
+"tag": "Inductive Fallacies"
+}
+],
+"28": [
+{
+"q": "In Nyaya inference, what does 'Vyapti' mean in plain English?",
+"opts": ["Invariable, unconditional co-presence/concomitance between Hetu and Sadhya", "Direct sensory seeing", "A poetic meter", "A logical contradiction"],
+"ans": 0,
+"tag": "Vyapti"
+},
+{
+"q": "In Nyaya logic, why is 'Vyapti' indispensable for Anumana (inference)?",
+"opts": ["Because without a universal invariable relation between the mark (smoke) and the inferred property (fire), observing smoke would not justify inferring fire", "Because Vyapti replaces perception", "Because Vyapti is a fallacy", "Because inference needs no rule"],
+"ans": 0,
+"tag": "Nyaya Inference"
+},
+{
+"q": "In the Panchavayava syllogism, what is the third step ('Udaharana')?",
+"opts": ["Stating the universal vyapti accompanied by a familiar example (e.g., 'Whatever has smoke has fire, like a hearth')", "Stating the thesis to be proved", "Re-stating the final conclusion", "Applying the rule to the hill"],
+"ans": 0,
+"tag": "Panchavayava"
+},
+{
+"q": "In the Panchavayava syllogism, what is the fourth step ('Upanaya')?",
+"opts": ["Applying the universal rule to the present case ('This hill has smoke which is invariably pervaded by fire')", "Stating the initial proposition", "Stating the final conclusion", "Giving a dictionary definition"],
+"ans": 0,
+"tag": "Panchavayava"
+},
+{
+"q": "In the Panchavayava syllogism, what is the fifth and final step ('Nigamana')?",
+"opts": ["Drawing and stating the established conclusion ('Therefore, this hill has fire')", "Stating the middle term alone", "Giving an example", "Asking a question"],
+"ans": 0,
+"tag": "Panchavayava"
+},
+{
+"q": "In Nyaya logic, what is 'Sapaksa'?",
+"opts": ["An instance other than Paksha where Sadhya is definitely known to exist", "An instance where Sadhya is absent", "A fallacy of contradiction", "A negative conclusion"],
+"ans": 0,
+"tag": "Nyaya Terminology"
+},
+{
+"q": "In Nyaya logic, what is 'Vipaksa'?",
+"opts": ["An instance known with certainty to be devoid of Sadhya", "An instance possessing Sadhya", "The middle term", "The final step"],
+"ans": 0,
+"tag": "Nyaya Terminology"
+},
+{
+"q": "Which Hetvabhasa occurs when the Hetu points to the opposite of Sadhya rather than Sadhya itself?",
+"opts": ["Viruddha", "Upamana", "Nigamana", "Pratijna"],
+"ans": 0,
+"tag": "Hetvabhasa"
+},
+{
+"q": "Which Hetvabhasa occurs when the Hetu is contradicted by a stronger counter-Hetu of equal weight?",
+"opts": ["Satpratipaksha", "Asiddha", "Badhita", "Anvayi"],
+"ans": 0,
+"tag": "Hetvabhasa"
+},
+{
+"q": "Which Hetvabhasa occurs when Sadhya is falsified by direct perception or stronger established evidence?",
+"opts": ["Badhita", "Satpratipaksha", "Upamana", "Nigamana"],
+"ans": 0,
+"tag": "Hetvabhasa"
+}
+],
+"29": [
+{
+"q": "Consider the statements: 'All universities are centers of inquiry.' and 'Some centers of inquiry are funded publicly.' Which follows from the statements alone?",
+"opts": ["Some centers of inquiry are funded publicly (given statement)", "All publicly funded institutions are universities", "No universities are funded publicly", "All centers of inquiry are universities"],
+"ans": 0,
+"tag": "Deductive Logic"
+},
+{
+"q": "Consider: 'No mammals lay eggs.' and 'All platypuses lay eggs.' What necessarily follows?",
+"opts": ["No platypuses are mammals", "All mammals are platypuses", "Some platypuses are mammals", "All egg-laying creatures are mammals"],
+"ans": 0,
+"tag": "Syllogistic Deduction"
+},
+{
+"q": "If 'All teachers are mentors' is TRUE, what is the Contrapositive of this statement?",
+"opts": ["All non-mentors are non-teachers", "All mentors are teachers", "No teachers are mentors", "Some teachers are not mentors"],
+"ans": 0,
+"tag": "Contraposition"
+},
+{
+"q": "If 'If a student practices daily, their accuracy improves' is TRUE, and 'Riya's accuracy did NOT improve', what validly follows by Modus Tollens?",
+"opts": ["Riya did NOT practice daily", "Riya practiced daily", "Riya skipped the exam", "Riya passed with 100%"],
+"ans": 0,
+"tag": "Modus Tollens"
+},
+{
+"q": "Which of the following is a valid 'Hypothetical Syllogism'?",
+"opts": ["If P then Q; If Q then R; Therefore, if P then R", "If P then Q; Q; Therefore, P", "If P then Q; Not-P; Therefore, Not-Q", "P or Q; P; Therefore, Not-Q"],
+"ans": 0,
+"tag": "Hypothetical Syllogism"
+},
+{
+"q": "What is the logical negation of 'Some students are left-handed'?",
+"opts": ["No students are left-handed", "All students are left-handed", "Some students are not left-handed", "All left-handed people are students"],
+"ans": 0,
+"tag": "Negation"
+},
+{
+"q": "What is the logical negation of 'Some birds cannot swim' (O proposition)?",
+"opts": ["All birds can swim (A proposition)", "No birds can swim", "Some birds can swim", "All swimmers are birds"],
+"ans": 0,
+"tag": "Negation"
+},
+{
+"q": "In analogical reasoning, an argument by analogy is stronger when:",
+"opts": ["The points of similarity between the two cases are directly relevant to the inferred property and there are no decisive points of dissimilarity", "The two cases share only trivial or irrelevant coincidences", "Important dissimilarities are ignored", "Only one similarity exists"],
+"ans": 0,
+"tag": "Analogical Reasoning"
+},
+{
+"q": "What is 'Reductio ad Absurdum' (Indirect Proof)?",
+"opts": ["Refuting a proposition by assuming it is true and deriving a logical contradiction or absurd consequence from it", "Reducing numbers by subtraction", "Repeating an assertion loudly", "Appealing to authority"],
+"ans": 0,
+"tag": "Indirect Proof"
+},
+{
+"q": "In logic, what is the difference between 'Validity' and 'Soundness' of a deductive argument?",
+"opts": ["Validity is a structural property (if premises are true, conclusion must be true), whereas Soundness requires BOTH validity AND actually true premises", "Soundness means loud voice, while Validity means quiet voice", "Both terms mean the exact same thing", "Only inductive arguments can be sound"],
+"ans": 0,
+"tag": "Validity & Soundness"
+}
+],
+"30": [
+{
+"q": "In Indian philosophy, 'Arthapatti' (Postulation) is needed because:",
+"opts": ["An observed fact would otherwise remain inexplicable or contradictory without presuming an unseen fact", "Direct perception is impossible", "Words have no meaning", "Inference is always invalid"],
+"ans": 0,
+"tag": "Arthapatti"
+},
+{
+"q": "In Advaita Vedanta and Mimamsa, 'Anupalabdhi' (Non-apprehension) is accepted as a separate Pramana because:",
+"opts": ["Absence/non-existence of a perceptible object in a place is cognized through the non-apprehension of an otherwise perceivable object", "It measures weight", "It explains dreams", "It replaces testimony"],
+"ans": 0,
+"tag": "Anupalabdhi"
+},
+{
+"q": "Which school of Indian philosophy accepts ONLY Pratyaksha (Perception) as a valid Pramana?",
+"opts": ["Charvaka", "Nyaya", "Samkhya", "Advaita"],
+"ans": 0,
+"tag": "Pramanas"
+},
+{
+"q": "How many Pramanas are accepted by the Samkhya and Yoga schools?",
+"opts": ["Three: Pratyaksha, Anumana, and Shabda", "One", "Four", "Six"],
+"ans": 0,
+"tag": "Pramanas"
+},
+{
+"q": "In Nyaya logic, what is 'Lingaparamarsha'?",
+"opts": ["The synthetic cognition that the mark/reason (Hetu) pervaded by Sadhya exists in the Paksha", "Writing a thesis conclusion", "Counting syllables", "Measuring distance"],
+"ans": 0,
+"tag": "Lingaparamarsha"
+},
+{
+"q": "In Nyaya logic, 'Anumiti' means:",
+"opts": ["Valid inferential cognition resulting from inference", "A poetic meter", "A fallacy of middle term", "A physical object"],
+"ans": 0,
+"tag": "Anumiti"
+},
+{
+"q": "In Jain logic, 'Anekantavada' means:",
+"opts": ["Non-one-sidedness / manifold nature of reality viewed from multiple standpoints", "Single absolute dogma", "Complete skepticism", "Rejection of logic"],
+"ans": 0,
+"tag": "Anekantavada"
+},
+{
+"q": "In Jain 'Saptabhanginaya', how many conditional predications ('Bhangas') are formulated?",
+"opts": ["Seven", "Three", "Five", "Eight"],
+"ans": 0,
+"tag": "Saptabhanginaya"
+},
+{
+"q": "In Nyaya epistemology, 'Smriti' (memory) is not counted as an independent Pramana because:",
+"opts": ["It merely reproduces previously known cognition rather than generating fresh valid knowledge", "Memory is always false", "Humans have no memory", "It uses inference"],
+"ans": 0,
+"tag": "Nyaya Epistemology"
+},
+{
+"q": "Why does studying both Western and Indian Logic help UGC NET aspirants?",
+"opts": ["Because UGC NET Unit 6 explicitly tests both classical/propositional logic & fallacies and Nyaya/Indian epistemology & Hetvabhasas", "Because only one is ever tested", "Because they have zero overlap", "Because logic is optional"],
+"ans": 0,
+"tag": "Unit 6 Mastery"
+}
+],
+"31": [
+{
+"q": "Assertion (A): In the Square of Opposition, 'All S are P' (A) and 'No S are P' (E) are Contradictory propositions.\nReason (R): A and E are Contraries—they cannot both be true together, though both can be false together.",
+"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"ans": 3,
+"tag": "Assertion-Reason • Square of Opposition"
+},
+{
+"q": "Assertion (A): Sub-contrary propositions ('Some S are P' and 'Some S are not P') cannot both be false.\nReason (R): If 'Some S are not P' is false, then 'All S are P' must be true, which in turn makes 'Some S are P' true.",
+"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"ans": 0,
+"tag": "Assertion-Reason • Sub-contraries"
+},
+{
+"q": "Assertion (A): Simple conversion is valid for 'E' ('No S are P') and 'I' ('Some S are P') propositions.\nReason (R): Converting 'E' gives 'No P are S' and converting 'I' gives 'Some P are S' without violating term distribution rules.",
+"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"ans": 0,
+"tag": "Assertion-Reason • Conversion"
+},
+{
+"q": "Assertion (A): Obversion is valid for all four standard categorical propositions (A, E, I, and O).\nReason (R): Obversion changes the quality of the proposition and replaces the predicate with its contradictory term-complement without altering truth value.",
+"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"ans": 0,
+"tag": "Assertion-Reason • Obversion"
+},
+{
+"q": "Assertion (A): Undistributed Middle is a valid syllogistic form in Figure 2.\nReason (R): In a categorical syllogism, the Middle Term must be distributed in at least one premise to connect the major and minor terms reliably.",
+"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"ans": 3,
+"tag": "Assertion-Reason • Undistributed Middle"
+},
+{
+"q": "Assertion (A): A deductive argument can be valid even if its premises are factually false.\nReason (R): Validity concerns the logical relationship between premises and conclusion—whether the conclusion necessarily follows if the premises were true.",
+"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"ans": 0,
+"tag": "Assertion-Reason • Deductive Validity"
+},
+{
+"q": "Assertion (A): A sound deductive argument must be both valid and have all true premises.\nReason (R): When a valid argument has true premises, its conclusion is guaranteed to be true.",
+"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"ans": 0,
+"tag": "Assertion-Reason • Soundness"
+},
+{
+"q": "Assertion (A): Denying the Antecedent ('If P then Q; Not-P; therefore Not-Q') is a valid deductive form.\nReason (R): Q can still be true even when P is false, so denying P does not guarantee denying Q.",
+"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"ans": 3,
+"tag": "Assertion-Reason • Denying Antecedent"
+},
+{
+"q": "Assertion (A): The contrapositive of 'If A then B' is 'If not-B then not-A'.\nReason (R): A conditional statement and its contrapositive are always logically equivalent in truth value.",
+"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"ans": 0,
+"tag": "Assertion-Reason • Contrapositive"
+},
+{
+"q": "Assertion (A): Two particular premises ('Some A are B' and 'Some B are C') yield a valid categorical conclusion.\nReason (R): Standard syllogistic rules prohibit drawing a valid conclusion from two particular premises.",
+"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"ans": 3,
+"tag": "Assertion-Reason • Particular Premises"
+}
+],
+"32": [
+{
+"q": "Assertion (A): In Nyaya philosophy, Vyapti is the unconditional invariable concomitance between Hetu and Sadhya.\nReason (R): Grasping Vyapti enables the mind to infer Sadhya in Paksha upon perceiving Hetu.",
+"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"ans": 0,
+"tag": "Assertion-Reason • Vyapti"
+},
+{
+"q": "Assertion (A): The Panchavayava syllogism in Nyaya logic consists of five steps: Pratijna, Hetu, Udaharana, Upanaya, and Nigamana.\nReason (R): This five-member structure combines deductive and inductive elements in a persuasive public proof (Pararthanumana).",
+"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"ans": 0,
+"tag": "Assertion-Reason • Panchavayava"
+},
+{
+"q": "Assertion (A): Charvaka philosophy accepts Anumana (inference) and Shabda (testimony) as unconditionally valid Pramanas.\nReason (R): Charvakas hold that universal Vyapti cannot be known with absolute certainty beyond perception.",
+"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"ans": 3,
+"tag": "Assertion-Reason • Charvaka"
+},
+{
+"q": "Assertion (A): In Nyaya inference, 'Asiddha' occurs when the Hetu is unproved or unestablished.\nReason (R): A defective or non-existent reason cannot validly establish Sadhya in the Paksha.",
+"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"ans": 0,
+"tag": "Assertion-Reason • Asiddha"
+},
+{
+"q": "Assertion (A): 'Viruddha' Hetvabhasa occurs when the reason supports the exact opposite of the intended conclusion.\nReason (R): Instead of establishing Sadhya, a viruddha reason establishes its negation or contradictory.",
+"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"ans": 0,
+"tag": "Assertion-Reason • Viruddha"
+},
+{
+"q": "Assertion (A): 'Satpratipaksha' occurs when there is no counter-reason anywhere in the debate.\nReason (R): Satpratipaksha arises when a Hetu is counteracted by another Hetu of equal strength proving the opposite conclusion.",
+"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"ans": 3,
+"tag": "Assertion-Reason • Satpratipaksha"
+},
+{
+"q": "Assertion (A): 'Badhita' Hetvabhasa arises when the existence of Sadhya is disproved by stronger evidence or perception.\nReason (R): An inference cannot validly prove a conclusion already contradicted by direct perception or stronger proof.",
+"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"ans": 0,
+"tag": "Assertion-Reason • Badhita"
+},
+{
+"q": "Assertion (A): Advaita Vedanta and Bhatta Mimamsa recognize six Pramanas.\nReason (R): Alongside Pratyaksha, Anumana, Upamana, and Shabda, they accept Arthapatti and Anupalabdhi as distinct sources of knowledge.",
+"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"ans": 0,
+"tag": "Assertion-Reason • Six Pramanas"
+},
+{
+"q": "Assertion (A): 'Upamana' in Nyaya logic relies solely on mathematical equations.\nReason (R): Upamana establishes knowledge of word-object correspondence through recognizing similarity with a prior description.",
+"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"ans": 3,
+"tag": "Assertion-Reason • Upamana"
+},
+{
+"q": "Assertion (A): 'Arthapatti' (Postulation) explains an observed situation by presuming an unseen fact.\nReason (R): Without presuming that unseen fact, the observed situation would remain inexplicable or contradictory.",
+"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"ans": 0,
+"tag": "Assertion-Reason • Arthapatti"
+}
+],
+"33": [
+{
+"q": "Assertion (A): Ad Hominem fallacy attacks a person's character or background instead of addressing the argument itself.\nReason (R): Personal traits of an arguer do not by themselves make a logically valid argument invalid or a false claim true.",
+"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"ans": 0,
+"tag": "Assertion-Reason • Ad Hominem"
+},
+{
+"q": "Assertion (A): Straw Man fallacy accurately represents the opponent's strongest argument.\nReason (R): A Straw Man distorts or exaggerates an opponent's claim into a weaker version to knock it down easily.",
+"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"ans": 3,
+"tag": "Assertion-Reason • Straw Man"
+},
+{
+"q": "Assertion (A): Equivocation occurs when a key word shifts meaning mid-argument.\nReason (R): Shifting word meanings breaks semantic consistency and makes an apparently logical inference invalid.",
+"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"ans": 0,
+"tag": "Assertion-Reason • Equivocation"
+},
+{
+"q": "Assertion (A): Post Hoc Ergo Propter Hoc concludes causation merely from chronological sequence ('after this, therefore because of this').\nReason (R): Event A occurring before Event B does not by itself prove that A caused B without ruling out coincidence or common causes.",
+"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"ans": 0,
+"tag": "Assertion-Reason • False Cause"
+},
+{
+"q": "Assertion (A): False Dilemma presents only two extreme options when viable middle alternatives exist.\nReason (R): Forcing an artificial binary choice narrows policy and critical thinking unfairly.",
+"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"ans": 0,
+"tag": "Assertion-Reason • False Dilemma"
+},
+{
+"q": "Assertion (A): Begging the Question (Petitio Principii) provides strong independent evidence for its conclusion.\nReason (R): Circular reasoning smuggles the conclusion into its own premises rather than proving it from independent grounds.",
+"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"ans": 3,
+"tag": "Assertion-Reason • Circular Reasoning"
+},
+{
+"q": "Assertion (A): Red Herring diverts attention away from the main issue toward an irrelevant topic.\nReason (R): Shifting focus to an unrelated point avoids answering the actual argument at hand.",
+"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"ans": 0,
+"tag": "Assertion-Reason • Red Herring"
+},
+{
+"q": "Assertion (A): Fallacy of Composition infers a property of a whole from properties of its individual parts.\nReason (R): A property possessed by individual parts does not automatically belong to the whole system formed by combining them.",
+"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"ans": 0,
+"tag": "Assertion-Reason • Composition"
+},
+{
+"q": "Assertion (A): Amphiboly arises from ambiguous sentence grammar or syntax.\nReason (R): Unclear grammatical structure allows a single sentence to be read with two different meanings.",
+"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"ans": 0,
+"tag": "Assertion-Reason • Amphiboly"
+},
+{
+"q": "Assertion (A): Appeal to Ignorance proves a claim is true merely because it has not been disproved.\nReason (R): Absence of proof against a claim does not constitute positive proof that the claim is true.",
+"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"ans": 0,
+"tag": "Assertion-Reason • Ad Ignorantiam"
+}
+],
+"34": [
+{
+"q": "Assertion (A): In Jain philosophy, Syadvada teaches conditional assertion from a specific standpoint ('Syat').\nReason (R): Because reality has multiple aspects (Anekantavada), a statement is true relative to a particular context or standpoint.",
+"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"ans": 0,
+"tag": "Assertion-Reason • Syadvada"
+},
+{
+"q": "Assertion (A): In Nyaya logic, 'Purvavat' and 'Sheshavat' are classical classifications of Anumana.\nReason (R): They distinguish inferential reasoning based on causal/uniformity relationships in Indian epistemology.",
+"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"ans": 0,
+"tag": "Assertion-Reason • Anumana"
+},
+{
+"q": "Assertion (A): Smriti (memory) is accepted as a source of fresh original knowledge (Pramana) in Nyaya.\nReason (R): Nyaya restricts Pramanas to sources producing new valid cognition rather than mere recall of past cognition.",
+"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"ans": 3,
+"tag": "Assertion-Reason • Smriti vs Prama"
+},
+{
+"q": "Assertion (A): Tarka (hypothetical reasoning) helps establish a hypothesis by showing absurd consequences of denying it.\nReason (R): Demonstrating that rejecting a hypothesis leads to an untenable consequence supports its plausibility.",
+"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"ans": 0,
+"tag": "Assertion-Reason • Tarka"
+},
+{
+"q": "Assertion (A): In a valid categorical syllogism with two affirmative premises, the conclusion must also be affirmative.\nReason (R): A negative conclusion requires at least one negative premise in a valid standard-form syllogism.",
+"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"ans": 0,
+"tag": "Assertion-Reason • Syllogistic Quality"
+},
+{
+"q": "Assertion (A): If one premise of a valid categorical syllogism is negative, the conclusion must be negative.\nReason (R): An affirmative conclusion cannot validly follow when one premise denies a class relation.",
+"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"ans": 0,
+"tag": "Assertion-Reason • Syllogistic Quality"
+},
+{
+"q": "Assertion (A): Slippery Slope fallacy assumes that one small step will inevitably trigger a chain of extreme negative events without evidence.\nReason (R): Treating a speculative chain reaction as inevitable substitutes fear for sound causal proof.",
+"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"ans": 0,
+"tag": "Assertion-Reason • Slippery Slope"
+},
+{
+"q": "Assertion (A): Tu Quoque refutes an argument by proving its logical premises are false.\nReason (R): Tu Quoque points out alleged hypocrisy in the speaker rather than evaluating the logic or evidence of the claim.",
+"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"ans": 3,
+"tag": "Assertion-Reason • Tu Quoque"
+},
+{
+"q": "Assertion (A): Distinguishing between 'necessary' and 'sufficient' conditions prevents common reasoning errors.\nReason (R): A necessary condition must be present for an outcome, but its presence alone does not always guarantee the outcome.",
+"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"ans": 0,
+"tag": "Assertion-Reason • Necessary & Sufficient"
+},
+{
+"q": "Assertion (A): Analogical arguments prove conclusions with 100% deductive certainty.\nReason (R): Analogies argue by similarity between cases and therefore yield probabilistic plausibility rather than deductive necessity.",
+"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"ans": 3,
+"tag": "Assertion-Reason • Analogical Logic"
+}
+],
+"35": [
+{
+"q": "Assertion (A): A Tautology is logically true under every possible truth-value assignment.\nReason (R): Statements like 'Either it is raining or it is not raining' remain true regardless of actual weather conditions.",
+"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"ans": 0,
+"tag": "Assertion-Reason • Tautology"
+},
+{
+"q": "Assertion (A): A Contradiction is true whenever at least one of its component statements is true.\nReason (R): A contradiction is false under every possible truth-value assignment.",
+"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"ans": 3,
+"tag": "Assertion-Reason • Contradiction"
+},
+{
+"q": "Assertion (A): In truth-functional logic, a conjunction 'P and Q' is true only when both P and Q are true.\nReason (R): If either P or Q is false, the combined conjunctive statement 'P and Q' is false.",
+"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"ans": 0,
+"tag": "Assertion-Reason • Conjunction"
+},
+{
+"q": "Assertion (A): A conditional statement 'If P then Q' is false only when P is true and Q is false.\nReason (R): Promising 'If P then Q' is broken when P actually occurs yet Q fails to follow.",
+"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"ans": 0,
+"tag": "Assertion-Reason • Conditional Logic"
+},
+{
+"q": "Assertion (A): Venn diagrams help visualize class inclusion and exclusion in categorical syllogisms.\nReason (R): Shading or marking regions in overlapping circles makes valid and invalid syllogistic forms transparent.",
+"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"ans": 0,
+"tag": "Assertion-Reason • Venn Diagrams"
+},
+{
+"q": "Assertion (A): Modern Boolean logic treats universal propositions ('All S are P') as unconditionally asserting the physical existence of S.\nReason (R): Boolean logic interprets universal propositions conditionally/hypothetically rather than assuming existential import by default.",
+"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"ans": 3,
+"tag": "Assertion-Reason • Boolean Logic"
+},
+{
+"q": "Assertion (A): Practicing fallacy detection improves both critical reading and academic argument construction.\nReason (R): Spotting hidden leaps, ambiguity, and irrelevant appeals protects scholars from flawed conclusions and helps them build clearer arguments.",
+"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"ans": 0,
+"tag": "Assertion-Reason • Critical Thinking"
+},
+{
+"q": "Assertion (A): In Nyaya philosophy, 'Paksha' is the subject in which 'Sadhya' is to be proved.\nReason (R): In the fire-smoke example, the hill ('Parvata') is the Paksha where fire ('Sadhya') is inferred from smoke ('Hetu').",
+"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"ans": 0,
+"tag": "Assertion-Reason • Paksha & Sadhya"
+},
+{
+"q": "Assertion (A): 'Svarthanumana' requires a formal five-step public proof before a person can infer fire from smoke for themselves.\nReason (R): Svarthanumana is a person's own internal reasoning process, whereas Pararthanumana is articulated in five steps to convince others.",
+"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"ans": 3,
+"tag": "Assertion-Reason • Svartha vs Parartha"
+},
+{
+"q": "Assertion (A): Systematic practice across Western deductive/inductive/informal logic and Nyaya epistemology builds strong mastery of Unit 6.\nReason (R): Combining structural validity checks with classical Indian Pramana and Hetvabhasa concepts prepares aspirants for all UGC NET Logical Reasoning question formats.",
+"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"ans": 0,
+"tag": "Assertion-Reason • Final Mastery"
+}
+]
+}
+}
