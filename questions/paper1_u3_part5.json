@@ -1,0 +1,418 @@
+{
+"app": "RKS study (UGC/NET/JRF)",
+"paperKey": "paper1",
+"unitNumber": 3,
+"unitTitle": "Unit 3: Comprehension (Part 5: Sets 21-25)",
+"sets": {
+"21": [
+{
+"passageTitle": "📖 Passage 21: Space Debris & Orbital Sustainability",
+"passage": "Since the launch of Sputnik 1 in 1957, thousands of satellites have transformed global navigation, weather forecasting, and telecommunications. However, defunct spacecraft, spent rocket stages, and millions of tiny paint or metal fragments now orbit Earth at speeds exceeding 28,000 kilometers per hour. At such hypervelocities, even a millimeter-sized bolt carries enough kinetic energy to puncture a pressurized space station module or disable an active weather satellite. Space agencies are therefore developing active debris-removal satellites, drag sails, and strict de-orbiting rules so low-Earth orbit remains usable for future generations.",
+"q": "Why are tiny fragments of space debris dangerous to active satellites?",
+"opts": ["Because they emit toxic radiation", "Because at speeds exceeding 28,000 km/h, even tiny fragments possess immense kinetic energy capable of puncturing spacecraft", "Because they block sunlight from reaching Earth", "Because they attract lightning storms"],
+"ans": 1,
+"tag": "Reading Comprehension"
+},
+{
+"passageTitle": "📖 Passage 21: Space Debris & Orbital Sustainability",
+"passage": "Since the launch of Sputnik 1 in 1957, thousands of satellites have transformed global navigation, weather forecasting, and telecommunications. However, defunct spacecraft, spent rocket stages, and millions of tiny paint or metal fragments now orbit Earth at speeds exceeding 28,000 kilometers per hour. At such hypervelocities, even a millimeter-sized bolt carries enough kinetic energy to puncture a pressurized space station module or disable an active weather satellite. Space agencies are therefore developing active debris-removal satellites, drag sails, and strict de-orbiting rules so low-Earth orbit remains usable for future generations.",
+"q": "What types of objects constitute space debris according to the passage?",
+"opts": ["Natural asteroids only", "Defunct spacecraft, spent rocket stages, and millions of paint or metal fragments", "Commercial airplanes", "Weather balloons"],
+"ans": 1,
+"tag": "Reading Comprehension"
+},
+{
+"passageTitle": "📖 Passage 21: Space Debris & Orbital Sustainability",
+"passage": "Since the launch of Sputnik 1 in 1957, thousands of satellites have transformed global navigation, weather forecasting, and telecommunications. However, defunct spacecraft, spent rocket stages, and millions of tiny paint or metal fragments now orbit Earth at speeds exceeding 28,000 kilometers per hour. At such hypervelocities, even a millimeter-sized bolt carries enough kinetic energy to puncture a pressurized space station module or disable an active weather satellite. Space agencies are therefore developing active debris-removal satellites, drag sails, and strict de-orbiting rules so low-Earth orbit remains usable for future generations.",
+"q": "Which solutions are space agencies developing to keep low-Earth orbit sustainable?",
+"opts": ["Launching more nuclear weapons into space", "Active debris-removal satellites, drag sails, and strict de-orbiting regulations", "Abandoning weather satellites permanently", "Building concrete walls around Earth"],
+"ans": 1,
+"tag": "Reading Comprehension"
+},
+{
+"passageTitle": "📖 Passage 21: Space Debris & Orbital Sustainability",
+"passage": "Since the launch of Sputnik 1 in 1957, thousands of satellites have transformed global navigation, weather forecasting, and telecommunications. However, defunct spacecraft, spent rocket stages, and millions of tiny paint or metal fragments now orbit Earth at speeds exceeding 28,000 kilometers per hour. At such hypervelocities, even a millimeter-sized bolt carries enough kinetic energy to puncture a pressurized space station module or disable an active weather satellite. Space agencies are therefore developing active debris-removal satellites, drag sails, and strict de-orbiting rules so low-Earth orbit remains usable for future generations.",
+"q": "In the second sentence, the word 'defunct' most closely means:",
+"opts": ["Newly launched", "No longer functioning or operational", "Solar-powered", "Manned by astronauts"],
+"ans": 1,
+"tag": "Vocabulary in Context"
+},
+{
+"passageTitle": "📖 Passage 21: Space Debris & Orbital Sustainability",
+"passage": "Since the launch of Sputnik 1 in 1957, thousands of satellites have transformed global navigation, weather forecasting, and telecommunications. However, defunct spacecraft, spent rocket stages, and millions of tiny paint or metal fragments now orbit Earth at speeds exceeding 28,000 kilometers per hour. At such hypervelocities, even a millimeter-sized bolt carries enough kinetic energy to puncture a pressurized space station module or disable an active weather satellite. Space agencies are therefore developing active debris-removal satellites, drag sails, and strict de-orbiting rules so low-Earth orbit remains usable for future generations.",
+"q": "How does a 'drag sail' help reduce orbital debris at the end of a satellite's life?",
+"opts": ["It pushes the satellite toward Mars", "It increases atmospheric drag so the dead satellite slows down and burns up safely in Earth's upper atmosphere", "It paints the satellite bright white", "It turns debris into fuel"],
+"ans": 1,
+"tag": "Inference"
+},
+{
+"passageTitle": "📖 Passage 21: Space Debris & Orbital Sustainability",
+"passage": "Since the launch of Sputnik 1 in 1957, thousands of satellites have transformed global navigation, weather forecasting, and telecommunications. However, defunct spacecraft, spent rocket stages, and millions of tiny paint or metal fragments now orbit Earth at speeds exceeding 28,000 kilometers per hour. At such hypervelocities, even a millimeter-sized bolt carries enough kinetic energy to puncture a pressurized space station module or disable an active weather satellite. Space agencies are therefore developing active debris-removal satellites, drag sails, and strict de-orbiting rules so low-Earth orbit remains usable for future generations.",
+"q": "Which historical milestone is cited at the start of the passage?",
+"opts": ["Apollo 11 moon landing", "The launch of Sputnik 1 in 1957", "The launch of Chandrayaan-3", "The invention of the telescope"],
+"ans": 1,
+"tag": "Reading Comprehension"
+},
+{
+"passageTitle": "📖 Passage 21: Space Debris & Orbital Sustainability",
+"passage": "Since the launch of Sputnik 1 in 1957, thousands of satellites have transformed global navigation, weather forecasting, and telecommunications. However, defunct spacecraft, spent rocket stages, and millions of tiny paint or metal fragments now orbit Earth at speeds exceeding 28,000 kilometers per hour. At such hypervelocities, even a millimeter-sized bolt carries enough kinetic energy to puncture a pressurized space station module or disable an active weather satellite. Space agencies are therefore developing active debris-removal satellites, drag sails, and strict de-orbiting rules so low-Earth orbit remains usable for future generations.",
+"q": "What can be inferred about everyday life on Earth if low-Earth orbit becomes unusable due to collisions?",
+"opts": ["Daily life on Earth would be completely unaffected", "Critical services like GPS navigation, cyclone warnings, and global telecommunications would suffer severe disruption", "Ocean tides would stop", "Internet speeds would double"],
+"ans": 1,
+"tag": "Inference"
+},
+{
+"passageTitle": "📖 Passage 21: Space Debris & Orbital Sustainability",
+"passage": "Since the launch of Sputnik 1 in 1957, thousands of satellites have transformed global navigation, weather forecasting, and telecommunications. However, defunct spacecraft, spent rocket stages, and millions of tiny paint or metal fragments now orbit Earth at speeds exceeding 28,000 kilometers per hour. At such hypervelocities, even a millimeter-sized bolt carries enough kinetic energy to puncture a pressurized space station module or disable an active weather satellite. Space agencies are therefore developing active debris-removal satellites, drag sails, and strict de-orbiting rules so low-Earth orbit remains usable for future generations.",
+"q": "In the third sentence, 'hypervelocities' refers to:",
+"opts": ["Stationary floating", "Extremely high speeds", "Backward motion", "Underwater currents"],
+"ans": 1,
+"tag": "Vocabulary in Context"
+},
+{
+"passageTitle": "📖 Passage 21: Space Debris & Orbital Sustainability",
+"passage": "Since the launch of Sputnik 1 in 1957, thousands of satellites have transformed global navigation, weather forecasting, and telecommunications. However, defunct spacecraft, spent rocket stages, and millions of tiny paint or metal fragments now orbit Earth at speeds exceeding 28,000 kilometers per hour. At such hypervelocities, even a millimeter-sized bolt carries enough kinetic energy to puncture a pressurized space station module or disable an active weather satellite. Space agencies are therefore developing active debris-removal satellites, drag sails, and strict de-orbiting rules so low-Earth orbit remains usable for future generations.",
+"q": "The tone of the passage is:",
+"opts": ["Informative, cautionary, and solution-oriented", "Humorous and playful", "Dismissive of science", "Angry"],
+"ans": 0,
+"tag": "Tone & Attitude"
+},
+{
+"passageTitle": "📖 Passage 21: Space Debris & Orbital Sustainability",
+"passage": "Since the launch of Sputnik 1 in 1957, thousands of satellites have transformed global navigation, weather forecasting, and telecommunications. However, defunct spacecraft, spent rocket stages, and millions of tiny paint or metal fragments now orbit Earth at speeds exceeding 28,000 kilometers per hour. At such hypervelocities, even a millimeter-sized bolt carries enough kinetic energy to puncture a pressurized space station module or disable an active weather satellite. Space agencies are therefore developing active debris-removal satellites, drag sails, and strict de-orbiting rules so low-Earth orbit remains usable for future generations.",
+"q": "Which title best summarizes the passage?",
+"opts": ["Cleaning Up Orbit: Managing Space Debris for Future Generations", "History of Sputnik 1 Radio Signals", "Why Rockets Should Never Leave Earth", "How Weather Balloons Forecast Rain"],
+"ans": 0,
+"tag": "Main Idea"
+}
+],
+"22": [
+{
+"passageTitle": "📖 Passage 22: Indigenous Millet Crops & Climate-Resilient Nutrition",
+"passage": "For centuries, hardy indigenous millets—such as finger millet (ragi/mandia), pearl millet (bajra), and sorghum (jowar)—formed the dietary backbone of semi-arid farming communities across India. Unlike water-intensive hybrid cereals that demand heavy chemical fertilizers and assured irrigation, millets thrive on poor soils with minimal rainfall while resisting pests and heatwaves. Rich in dietary fiber, iron, calcium, and slow-digesting complex carbohydrates, millets combat both rural malnutrition and urban lifestyle disorders like diabetes. Reviving millet procurement and school meal integration supports small farmers alongside public health.",
+"q": "How do indigenous millets compare with water-intensive hybrid cereals in terms of cultivation?",
+"opts": ["Millets require flooded paddy fields all year", "Millets thrive in poor soils with minimal rainfall and resist heatwaves and pests without heavy chemical inputs", "Millets grow only in snow-covered mountains", "Millets require triple the chemical fertilizers"],
+"ans": 1,
+"tag": "Reading Comprehension"
+},
+{
+"passageTitle": "📖 Passage 22: Indigenous Millet Crops & Climate-Resilient Nutrition",
+"passage": "For centuries, hardy indigenous millets—such as finger millet (ragi/mandia), pearl millet (bajra), and sorghum (jowar)—formed the dietary backbone of semi-arid farming communities across India. Unlike water-intensive hybrid cereals that demand heavy chemical fertilizers and assured irrigation, millets thrive on poor soils with minimal rainfall while resisting pests and heatwaves. Rich in dietary fiber, iron, calcium, and slow-digesting complex carbohydrates, millets combat both rural malnutrition and urban lifestyle disorders like diabetes. Reviving millet procurement and school meal integration supports small farmers alongside public health.",
+"q": "Which nutritional components make millets effective against malnutrition and diabetes?",
+"opts": ["Refined white sugar and trans fats", "Dietary fiber, iron, calcium, and slow-digesting complex carbohydrates", "Artificial food dyes", "Excessive sodium"],
+"ans": 1,
+"tag": "Reading Comprehension"
+},
+{
+"passageTitle": "📖 Passage 22: Indigenous Millet Crops & Climate-Resilient Nutrition",
+"passage": "For centuries, hardy indigenous millets—such as finger millet (ragi/mandia), pearl millet (bajra), and sorghum (jowar)—formed the dietary backbone of semi-arid farming communities across India. Unlike water-intensive hybrid cereals that demand heavy chemical fertilizers and assured irrigation, millets thrive on poor soils with minimal rainfall while resisting pests and heatwaves. Rich in dietary fiber, iron, calcium, and slow-digesting complex carbohydrates, millets combat both rural malnutrition and urban lifestyle disorders like diabetes. Reviving millet procurement and school meal integration supports small farmers alongside public health.",
+"q": "Which three millets are explicitly named in the passage?",
+"opts": ["Wheat, barley, and oats", "Finger millet (ragi/mandia), pearl millet (bajra), and sorghum (jowar)", "Basmati rice, maize, and quinoa", "Soybean, mustard, and groundnut"],
+"ans": 1,
+"tag": "Reading Comprehension"
+},
+{
+"passageTitle": "📖 Passage 22: Indigenous Millet Crops & Climate-Resilient Nutrition",
+"passage": "For centuries, hardy indigenous millets—such as finger millet (ragi/mandia), pearl millet (bajra), and sorghum (jowar)—formed the dietary backbone of semi-arid farming communities across India. Unlike water-intensive hybrid cereals that demand heavy chemical fertilizers and assured irrigation, millets thrive on poor soils with minimal rainfall while resisting pests and heatwaves. Rich in dietary fiber, iron, calcium, and slow-digesting complex carbohydrates, millets combat both rural malnutrition and urban lifestyle disorders like diabetes. Reviving millet procurement and school meal integration supports small farmers alongside public health.",
+"q": "How do 'slow-digesting complex carbohydrates' benefit individuals managing diabetes?",
+"opts": ["They cause sudden spikes in blood sugar", "They release glucose gradually into the bloodstream, preventing sharp blood-sugar surges", "They eliminate the need for drinking water", "They contain zero calories"],
+"ans": 1,
+"tag": "Inference"
+},
+{
+"passageTitle": "📖 Passage 22: Indigenous Millet Crops & Climate-Resilient Nutrition",
+"passage": "For centuries, hardy indigenous millets—such as finger millet (ragi/mandia), pearl millet (bajra), and sorghum (jowar)—formed the dietary backbone of semi-arid farming communities across India. Unlike water-intensive hybrid cereals that demand heavy chemical fertilizers and assured irrigation, millets thrive on poor soils with minimal rainfall while resisting pests and heatwaves. Rich in dietary fiber, iron, calcium, and slow-digesting complex carbohydrates, millets combat both rural malnutrition and urban lifestyle disorders like diabetes. Reviving millet procurement and school meal integration supports small farmers alongside public health.",
+"q": "In the first sentence, the word 'hardy' most closely means:",
+"opts": ["Fragile and delicate", "Robust, resilient, and capable of surviving harsh conditions", "Difficult to cook", "Imported from abroad"],
+"ans": 1,
+"tag": "Vocabulary in Context"
+},
+{
+"passageTitle": "📖 Passage 22: Indigenous Millet Crops & Climate-Resilient Nutrition",
+"passage": "For centuries, hardy indigenous millets—such as finger millet (ragi/mandia), pearl millet (bajra), and sorghum (jowar)—formed the dietary backbone of semi-arid farming communities across India. Unlike water-intensive hybrid cereals that demand heavy chemical fertilizers and assured irrigation, millets thrive on poor soils with minimal rainfall while resisting pests and heatwaves. Rich in dietary fiber, iron, calcium, and slow-digesting complex carbohydrates, millets combat both rural malnutrition and urban lifestyle disorders like diabetes. Reviving millet procurement and school meal integration supports small farmers alongside public health.",
+"q": "Which dual policy measures are recommended in the final sentence?",
+"opts": ["Exporting all millets and banning school lunches", "Reviving government millet procurement and integrating millets into school meal programs", "Replacing millets with imported wheat", "Taxing small rainfed farmers"],
+"ans": 1,
+"tag": "Reading Comprehension"
+},
+{
+"passageTitle": "📖 Passage 22: Indigenous Millet Crops & Climate-Resilient Nutrition",
+"passage": "For centuries, hardy indigenous millets—such as finger millet (ragi/mandia), pearl millet (bajra), and sorghum (jowar)—formed the dietary backbone of semi-arid farming communities across India. Unlike water-intensive hybrid cereals that demand heavy chemical fertilizers and assured irrigation, millets thrive on poor soils with minimal rainfall while resisting pests and heatwaves. Rich in dietary fiber, iron, calcium, and slow-digesting complex carbohydrates, millets combat both rural malnutrition and urban lifestyle disorders like diabetes. Reviving millet procurement and school meal integration supports small farmers alongside public health.",
+"q": "Why are millets particularly relevant in an era of unpredictable monsoons and rising temperatures?",
+"opts": ["Because they require artificial air-conditioned greenhouses", "Because their low water requirement and heat tolerance make them naturally climate-resilient crops", "Because they grow underwater during floods", "Because they need no sunlight"],
+"ans": 1,
+"tag": "Inference"
+},
+{
+"passageTitle": "📖 Passage 22: Indigenous Millet Crops & Climate-Resilient Nutrition",
+"passage": "For centuries, hardy indigenous millets—such as finger millet (ragi/mandia), pearl millet (bajra), and sorghum (jowar)—formed the dietary backbone of semi-arid farming communities across India. Unlike water-intensive hybrid cereals that demand heavy chemical fertilizers and assured irrigation, millets thrive on poor soils with minimal rainfall while resisting pests and heatwaves. Rich in dietary fiber, iron, calcium, and slow-digesting complex carbohydrates, millets combat both rural malnutrition and urban lifestyle disorders like diabetes. Reviving millet procurement and school meal integration supports small farmers alongside public health.",
+"q": "What does 'procurement' mean in the final sentence?",
+"opts": ["Destroying surplus crops", "Official purchasing of crops from farmers by public agencies", "Exporting seeds illegally", "Plowing fields"],
+"ans": 1,
+"tag": "Vocabulary in Context"
+},
+{
+"passageTitle": "📖 Passage 22: Indigenous Millet Crops & Climate-Resilient Nutrition",
+"passage": "For centuries, hardy indigenous millets—such as finger millet (ragi/mandia), pearl millet (bajra), and sorghum (jowar)—formed the dietary backbone of semi-arid farming communities across India. Unlike water-intensive hybrid cereals that demand heavy chemical fertilizers and assured irrigation, millets thrive on poor soils with minimal rainfall while resisting pests and heatwaves. Rich in dietary fiber, iron, calcium, and slow-digesting complex carbohydrates, millets combat both rural malnutrition and urban lifestyle disorders like diabetes. Reviving millet procurement and school meal integration supports small farmers alongside public health.",
+"q": "The author's tone is:",
+"opts": ["Supportive, informative, and policy-focused", "Critical of traditional grains", "Sarcastic", "Indifferent"],
+"ans": 0,
+"tag": "Tone & Attitude"
+},
+{
+"passageTitle": "📖 Passage 22: Indigenous Millet Crops & Climate-Resilient Nutrition",
+"passage": "For centuries, hardy indigenous millets—such as finger millet (ragi/mandia), pearl millet (bajra), and sorghum (jowar)—formed the dietary backbone of semi-arid farming communities across India. Unlike water-intensive hybrid cereals that demand heavy chemical fertilizers and assured irrigation, millets thrive on poor soils with minimal rainfall while resisting pests and heatwaves. Rich in dietary fiber, iron, calcium, and slow-digesting complex carbohydrates, millets combat both rural malnutrition and urban lifestyle disorders like diabetes. Reviving millet procurement and school meal integration supports small farmers alongside public health.",
+"q": "Which title best captures the central theme of the passage?",
+"opts": ["Millets: Climate-Resilient Supergrains for Farmers and Public Health", "Why Chemical Fertilizers Are Essential for All Crops", "History of European Bakeries", "How to Build Irrigation Dams"],
+"ans": 0,
+"tag": "Main Idea"
+}
+],
+"23": [
+{
+"passageTitle": "📖 Passage 23: Digital Archiving of Endangered Languages",
+"passage": "Linguists estimate that nearly half of the world's seven thousand spoken languages face extinction within this century as younger generations shift toward dominant global and national tongues for education and employment. When an indigenous or tribal language vanishes, humanity loses not merely a vocabulary, but irreplaceable botanical knowledge, oral histories, and unique ways of conceptualizing time and kinship. Community-driven digital archiving—recording native elders' stories, compiling bilingual talking dictionaries, and creating mother-tongue primers—helps keep endangered voices alive for future learners.",
+"q": "Why are nearly half of the world's languages threatened with extinction this century?",
+"opts": ["Because human vocal cords are changing", "Because younger generations increasingly shift toward dominant languages for schooling and jobs", "Because dictionaries are banned", "Because writing systems have disappeared"],
+"ans": 1,
+"tag": "Reading Comprehension"
+},
+{
+"passageTitle": "📖 Passage 23: Digital Archiving of Endangered Languages",
+"passage": "Linguists estimate that nearly half of the world's seven thousand spoken languages face extinction within this century as younger generations shift toward dominant global and national tongues for education and employment. When an indigenous or tribal language vanishes, humanity loses not merely a vocabulary, but irreplaceable botanical knowledge, oral histories, and unique ways of conceptualizing time and kinship. Community-driven digital archiving—recording native elders' stories, compiling bilingual talking dictionaries, and creating mother-tongue primers—helps keep endangered voices alive for future learners.",
+"q": "What deeper cultural treasures are lost when an indigenous language disappears?",
+"opts": ["Only spelling rules", "Irreplaceable botanical knowledge, oral histories, and unique concepts of time and kinship", "Modern computer software", "National currency"],
+"ans": 1,
+"tag": "Reading Comprehension"
+},
+{
+"passageTitle": "📖 Passage 23: Digital Archiving of Endangered Languages",
+"passage": "Linguists estimate that nearly half of the world's seven thousand spoken languages face extinction within this century as younger generations shift toward dominant global and national tongues for education and employment. When an indigenous or tribal language vanishes, humanity loses not merely a vocabulary, but irreplaceable botanical knowledge, oral histories, and unique ways of conceptualizing time and kinship. Community-driven digital archiving—recording native elders' stories, compiling bilingual talking dictionaries, and creating mother-tongue primers—helps keep endangered voices alive for future learners.",
+"q": "Which three digital preservation methods are mentioned in the final sentence?",
+"opts": ["Banning smartphones, burning old notebooks, and closing schools", "Recording native elders' stories, compiling bilingual talking dictionaries, and creating mother-tongue primers", "Translating everything into Latin only", "Deleting audio recordings"],
+"ans": 1,
+"tag": "Reading Comprehension"
+},
+{
+"passageTitle": "📖 Passage 23: Digital Archiving of Endangered Languages",
+"passage": "Linguists estimate that nearly half of the world's seven thousand spoken languages face extinction within this century as younger generations shift toward dominant global and national tongues for education and employment. When an indigenous or tribal language vanishes, humanity loses not merely a vocabulary, but irreplaceable botanical knowledge, oral histories, and unique ways of conceptualizing time and kinship. Community-driven digital archiving—recording native elders' stories, compiling bilingual talking dictionaries, and creating mother-tongue primers—helps keep endangered voices alive for future learners.",
+"q": "Why is 'bilingual talking dictionaries' particularly effective for endangered oral languages?",
+"opts": ["Because many endangered languages have rich oral traditions where hearing accurate pronunciation from native speakers is essential", "Because printed books cannot hold words", "Because talking dictionaries require no electricity", "Because silent reading is impossible"],
+"ans": 0,
+"tag": "Inference"
+},
+{
+"passageTitle": "📖 Passage 23: Digital Archiving of Endangered Languages",
+"passage": "Linguists estimate that nearly half of the world's seven thousand spoken languages face extinction within this century as younger generations shift toward dominant global and national tongues for education and employment. When an indigenous or tribal language vanishes, humanity loses not merely a vocabulary, but irreplaceable botanical knowledge, oral histories, and unique ways of conceptualizing time and kinship. Community-driven digital archiving—recording native elders' stories, compiling bilingual talking dictionaries, and creating mother-tongue primers—helps keep endangered voices alive for future learners.",
+"q": "In the second sentence, the word 'irreplaceable' most closely means:",
+"opts": ["Easily copied", "Impossible to restore or substitute once lost", "Expensive to print", "Temporary"],
+"ans": 1,
+"tag": "Vocabulary in Context"
+},
+{
+"passageTitle": "📖 Passage 23: Digital Archiving of Endangered Languages",
+"passage": "Linguists estimate that nearly half of the world's seven thousand spoken languages face extinction within this century as younger generations shift toward dominant global and national tongues for education and employment. When an indigenous or tribal language vanishes, humanity loses not merely a vocabulary, but irreplaceable botanical knowledge, oral histories, and unique ways of conceptualizing time and kinship. Community-driven digital archiving—recording native elders' stories, compiling bilingual talking dictionaries, and creating mother-tongue primers—helps keep endangered voices alive for future learners.",
+"q": "What does 'primers' refer to in the final sentence?",
+"opts": ["Wall paint", "Introductory elementary reading books for beginners", "Chemical explosives", "Advanced doctoral theses"],
+"ans": 1,
+"tag": "Vocabulary in Context"
+},
+{
+"passageTitle": "📖 Passage 23: Digital Archiving of Endangered Languages",
+"passage": "Linguists estimate that nearly half of the world's seven thousand spoken languages face extinction within this century as younger generations shift toward dominant global and national tongues for education and employment. When an indigenous or tribal language vanishes, humanity loses not merely a vocabulary, but irreplaceable botanical knowledge, oral histories, and unique ways of conceptualizing time and kinship. Community-driven digital archiving—recording native elders' stories, compiling bilingual talking dictionaries, and creating mother-tongue primers—helps keep endangered voices alive for future learners.",
+"q": "Why does the author emphasize 'community-driven' archiving rather than purely external research?",
+"opts": ["Because native speakers are the true custodians of their linguistic heritage and must actively shape how it is passed on", "Because linguists cannot use computers", "Because universities forbid language research", "Because elders refuse to speak"],
+"ans": 0,
+"tag": "Inference"
+},
+{
+"passageTitle": "📖 Passage 23: Digital Archiving of Endangered Languages",
+"passage": "Linguists estimate that nearly half of the world's seven thousand spoken languages face extinction within this century as younger generations shift toward dominant global and national tongues for education and employment. When an indigenous or tribal language vanishes, humanity loses not merely a vocabulary, but irreplaceable botanical knowledge, oral histories, and unique ways of conceptualizing time and kinship. Community-driven digital archiving—recording native elders' stories, compiling bilingual talking dictionaries, and creating mother-tongue primers—helps keep endangered voices alive for future learners.",
+"q": "Approximately how many spoken languages exist in the world today according to the passage?",
+"opts": ["Seven hundred", "Seven thousand", "Seventy thousand", "Seven million"],
+"ans": 1,
+"tag": "Reading Comprehension"
+},
+{
+"passageTitle": "📖 Passage 23: Digital Archiving of Endangered Languages",
+"passage": "Linguists estimate that nearly half of the world's seven thousand spoken languages face extinction within this century as younger generations shift toward dominant global and national tongues for education and employment. When an indigenous or tribal language vanishes, humanity loses not merely a vocabulary, but irreplaceable botanical knowledge, oral histories, and unique ways of conceptualizing time and kinship. Community-driven digital archiving—recording native elders' stories, compiling bilingual talking dictionaries, and creating mother-tongue primers—helps keep endangered voices alive for future learners.",
+"q": "The tone of the passage is:",
+"opts": ["Empathetic, urgent, and constructive", "Indifferent to cultural loss", "Sarcastic", "Hostile"],
+"ans": 0,
+"tag": "Tone & Attitude"
+},
+{
+"passageTitle": "📖 Passage 23: Digital Archiving of Endangered Languages",
+"passage": "Linguists estimate that nearly half of the world's seven thousand spoken languages face extinction within this century as younger generations shift toward dominant global and national tongues for education and employment. When an indigenous or tribal language vanishes, humanity loses not merely a vocabulary, but irreplaceable botanical knowledge, oral histories, and unique ways of conceptualizing time and kinship. Community-driven digital archiving—recording native elders' stories, compiling bilingual talking dictionaries, and creating mother-tongue primers—helps keep endangered voices alive for future learners.",
+"q": "Which title best expresses the central idea of the passage?",
+"opts": ["Safeguarding Endangered Languages Through Community Digital Archiving", "Why the World Needs Only One Language", "How to Manufacture Audio Microphones", "History of Alphabet Fonts"],
+"ans": 0,
+"tag": "Main Idea"
+}
+],
+"24": [
+{
+"passageTitle": "📖 Passage 24: Placebos, Nocebos & the Mind-Body Connection in Medicine",
+"passage": "In clinical medicine, the 'placebo effect' occurs when a patient experiences genuine physiological relief—such as reduced pain or lower blood pressure—after receiving an inert sugar pill or saline injection simply because they trust the treatment and caregiver. Remarkably, brain-imaging studies confirm that positive expectation triggers the release of natural endorphins and dopamine. Conversely, the 'nocebo effect' arises when pessimistic warnings or anxiety cause patients to experience real side effects from an inactive substance. Understanding these mind-body mechanisms underscores why compassionate, clear doctor-patient communication is itself a potent therapeutic tool.",
+"q": "What is the 'placebo effect' as defined in the passage?",
+"opts": ["A toxic allergic reaction to antibiotics", "Genuine physiological improvement following an inert treatment driven by patient trust and positive expectation", "A surgical error", "A type of diagnostic X-ray"],
+"ans": 1,
+"tag": "Reading Comprehension"
+},
+{
+"passageTitle": "📖 Passage 24: Placebos, Nocebos & the Mind-Body Connection in Medicine",
+"passage": "In clinical medicine, the 'placebo effect' occurs when a patient experiences genuine physiological relief—such as reduced pain or lower blood pressure—after receiving an inert sugar pill or saline injection simply because they trust the treatment and caregiver. Remarkably, brain-imaging studies confirm that positive expectation triggers the release of natural endorphins and dopamine. Conversely, the 'nocebo effect' arises when pessimistic warnings or anxiety cause patients to experience real side effects from an inactive substance. Understanding these mind-body mechanisms underscores why compassionate, clear doctor-patient communication is itself a potent therapeutic tool.",
+"q": "What neurochemical evidence proves that the placebo effect is biologically real rather than imaginary?",
+"opts": ["Blood turns blue", "Brain-imaging studies confirm positive expectation releases natural endorphins and dopamine", "Bones grow longer overnight", "Heart rate drops to zero"],
+"ans": 1,
+"tag": "Reading Comprehension"
+},
+{
+"passageTitle": "📖 Passage 24: Placebos, Nocebos & the Mind-Body Connection in Medicine",
+"passage": "In clinical medicine, the 'placebo effect' occurs when a patient experiences genuine physiological relief—such as reduced pain or lower blood pressure—after receiving an inert sugar pill or saline injection simply because they trust the treatment and caregiver. Remarkably, brain-imaging studies confirm that positive expectation triggers the release of natural endorphins and dopamine. Conversely, the 'nocebo effect' arises when pessimistic warnings or anxiety cause patients to experience real side effects from an inactive substance. Understanding these mind-body mechanisms underscores why compassionate, clear doctor-patient communication is itself a potent therapeutic tool.",
+"q": "How does the 'nocebo effect' differ from the 'placebo effect'?",
+"opts": ["Nocebo occurs only in animals", "Nocebo causes patients to experience real negative symptoms or side effects from an inactive substance due to anxiety or pessimistic expectations", "Nocebo is an expensive imported drug", "There is no difference"],
+"ans": 1,
+"tag": "Reading Comprehension"
+},
+{
+"passageTitle": "📖 Passage 24: Placebos, Nocebos & the Mind-Body Connection in Medicine",
+"passage": "In clinical medicine, the 'placebo effect' occurs when a patient experiences genuine physiological relief—such as reduced pain or lower blood pressure—after receiving an inert sugar pill or saline injection simply because they trust the treatment and caregiver. Remarkably, brain-imaging studies confirm that positive expectation triggers the release of natural endorphins and dopamine. Conversely, the 'nocebo effect' arises when pessimistic warnings or anxiety cause patients to experience real side effects from an inactive substance. Understanding these mind-body mechanisms underscores why compassionate, clear doctor-patient communication is itself a potent therapeutic tool.",
+"q": "In the first sentence, the word 'inert' most closely means:",
+"opts": ["Chemically or pharmacologically inactive", "Highly explosive", "Extremely bitter", "Radioactive"],
+"ans": 0,
+"tag": "Vocabulary in Context"
+},
+{
+"passageTitle": "📖 Passage 24: Placebos, Nocebos & the Mind-Body Connection in Medicine",
+"passage": "In clinical medicine, the 'placebo effect' occurs when a patient experiences genuine physiological relief—such as reduced pain or lower blood pressure—after receiving an inert sugar pill or saline injection simply because they trust the treatment and caregiver. Remarkably, brain-imaging studies confirm that positive expectation triggers the release of natural endorphins and dopamine. Conversely, the 'nocebo effect' arises when pessimistic warnings or anxiety cause patients to experience real side effects from an inactive substance. Understanding these mind-body mechanisms underscores why compassionate, clear doctor-patient communication is itself a potent therapeutic tool.",
+"q": "What practical clinical lesson does the author draw in the final sentence?",
+"opts": ["Doctors should never speak to patients", "Compassionate, clear doctor-patient communication is itself a powerful therapeutic tool", "All real medicines should be replaced with sugar pills", "Patients should never ask questions"],
+"ans": 1,
+"tag": "Reading Comprehension"
+},
+{
+"passageTitle": "📖 Passage 24: Placebos, Nocebos & the Mind-Body Connection in Medicine",
+"passage": "In clinical medicine, the 'placebo effect' occurs when a patient experiences genuine physiological relief—such as reduced pain or lower blood pressure—after receiving an inert sugar pill or saline injection simply because they trust the treatment and caregiver. Remarkably, brain-imaging studies confirm that positive expectation triggers the release of natural endorphins and dopamine. Conversely, the 'nocebo effect' arises when pessimistic warnings or anxiety cause patients to experience real side effects from an inactive substance. Understanding these mind-body mechanisms underscores why compassionate, clear doctor-patient communication is itself a potent therapeutic tool.",
+"q": "In the final sentence, 'therapeutic' means:",
+"opts": ["Harmful or toxic", "Having a healing or beneficial effect on health", "Expensive", "Statistical"],
+"ans": 1,
+"tag": "Vocabulary in Context"
+},
+{
+"passageTitle": "📖 Passage 24: Placebos, Nocebos & the Mind-Body Connection in Medicine",
+"passage": "In clinical medicine, the 'placebo effect' occurs when a patient experiences genuine physiological relief—such as reduced pain or lower blood pressure—after receiving an inert sugar pill or saline injection simply because they trust the treatment and caregiver. Remarkably, brain-imaging studies confirm that positive expectation triggers the release of natural endorphins and dopamine. Conversely, the 'nocebo effect' arises when pessimistic warnings or anxiety cause patients to experience real side effects from an inactive substance. Understanding these mind-body mechanisms underscores why compassionate, clear doctor-patient communication is itself a potent therapeutic tool.",
+"q": "Why must clinical drug trials compare a new medication against a placebo control group?",
+"opts": ["To separate the drug's specific biochemical action from the psychological healing triggered by expectation alone", "To save money on hospital beds", "Because placebos cure all bacterial infections", "To confuse patients"],
+"ans": 0,
+"tag": "Inference"
+},
+{
+"passageTitle": "📖 Passage 24: Placebos, Nocebos & the Mind-Body Connection in Medicine",
+"passage": "In clinical medicine, the 'placebo effect' occurs when a patient experiences genuine physiological relief—such as reduced pain or lower blood pressure—after receiving an inert sugar pill or saline injection simply because they trust the treatment and caregiver. Remarkably, brain-imaging studies confirm that positive expectation triggers the release of natural endorphins and dopamine. Conversely, the 'nocebo effect' arises when pessimistic warnings or anxiety cause patients to experience real side effects from an inactive substance. Understanding these mind-body mechanisms underscores why compassionate, clear doctor-patient communication is itself a potent therapeutic tool.",
+"q": "What can be inferred if a physician delivers a diagnosis in a cold, overly alarmist manner?",
+"opts": ["It may inadvertently trigger a nocebo response and worsen the patient's symptoms", "It always speeds up recovery", "It boosts endorphin levels", "It has zero effect on the patient"],
+"ans": 0,
+"tag": "Inference"
+},
+{
+"passageTitle": "📖 Passage 24: Placebos, Nocebos & the Mind-Body Connection in Medicine",
+"passage": "In clinical medicine, the 'placebo effect' occurs when a patient experiences genuine physiological relief—such as reduced pain or lower blood pressure—after receiving an inert sugar pill or saline injection simply because they trust the treatment and caregiver. Remarkably, brain-imaging studies confirm that positive expectation triggers the release of natural endorphins and dopamine. Conversely, the 'nocebo effect' arises when pessimistic warnings or anxiety cause patients to experience real side effects from an inactive substance. Understanding these mind-body mechanisms underscores why compassionate, clear doctor-patient communication is itself a potent therapeutic tool.",
+"q": "The author's tone is:",
+"opts": ["Objective, insightful, and empathetic", "Dismissive of psychology", "Sarcastic", "Angry"],
+"ans": 0,
+"tag": "Tone & Attitude"
+},
+{
+"passageTitle": "📖 Passage 24: Placebos, Nocebos & the Mind-Body Connection in Medicine",
+"passage": "In clinical medicine, the 'placebo effect' occurs when a patient experiences genuine physiological relief—such as reduced pain or lower blood pressure—after receiving an inert sugar pill or saline injection simply because they trust the treatment and caregiver. Remarkably, brain-imaging studies confirm that positive expectation triggers the release of natural endorphins and dopamine. Conversely, the 'nocebo effect' arises when pessimistic warnings or anxiety cause patients to experience real side effects from an inactive substance. Understanding these mind-body mechanisms underscores why compassionate, clear doctor-patient communication is itself a potent therapeutic tool.",
+"q": "Which title best summarizes the passage?",
+"opts": ["Placebo and Nocebo Effects: The Healing Power of Trust and Communication", "Why Sugar Pills Cure All Diseases", "History of Saline Injections", "How Brain Scanners Are Built"],
+"ans": 0,
+"tag": "Main Idea"
+}
+],
+"25": [
+{
+"passageTitle": "📖 Passage 25: Maritime Heritage of Ancient Kalinga & Monsoon Navigation",
+"passage": "Centuries before modern compasses or satellite navigation, mariners of ancient Kalinga (present-day Odisha) mastered the seasonal rhythm of the Indian Ocean monsoon winds to sail across the Bay of Bengal to Sri Lanka, Java, Sumatra, and Bali. Setting sail around Kartika Purnima when northeast winds favored southward voyages and returning with southwest summer breezes, Kalingan 'Sadhabas' traded fine textiles, ivory, and ironwork while carrying Indian scripts, architectural motifs, and Buddhist-Hindu philosophical traditions across Southeast Asia—a living cultural bond still celebrated today in Odisha's Bali Jatra festival.",
+"q": "How did ancient Kalingan mariners navigate long voyages across the Bay of Bengal without modern instruments?",
+"opts": ["By rowing manually all year without sails", "By mastering the seasonal rhythm of northeast and southwest monsoon winds", "By following underwater cables", "By sailing only during cyclones"],
+"ans": 1,
+"tag": "Reading Comprehension"
+},
+{
+"passageTitle": "📖 Passage 25: Maritime Heritage of Ancient Kalinga & Monsoon Navigation",
+"passage": "Centuries before modern compasses or satellite navigation, mariners of ancient Kalinga (present-day Odisha) mastered the seasonal rhythm of the Indian Ocean monsoon winds to sail across the Bay of Bengal to Sri Lanka, Java, Sumatra, and Bali. Setting sail around Kartika Purnima when northeast winds favored southward voyages and returning with southwest summer breezes, Kalingan 'Sadhabas' traded fine textiles, ivory, and ironwork while carrying Indian scripts, architectural motifs, and Buddhist-Hindu philosophical traditions across Southeast Asia—a living cultural bond still celebrated today in Odisha's Bali Jatra festival.",
+"q": "Which destinations did Kalingan 'Sadhabas' visit according to the passage?",
+"opts": ["Alaska and Greenland", "Sri Lanka, Java, Sumatra, and Bali", "Antarctica and Iceland", "Brazil and Peru"],
+"ans": 1,
+"tag": "Reading Comprehension"
+},
+{
+"passageTitle": "📖 Passage 25: Maritime Heritage of Ancient Kalinga & Monsoon Navigation",
+"passage": "Centuries before modern compasses or satellite navigation, mariners of ancient Kalinga (present-day Odisha) mastered the seasonal rhythm of the Indian Ocean monsoon winds to sail across the Bay of Bengal to Sri Lanka, Java, Sumatra, and Bali. Setting sail around Kartika Purnima when northeast winds favored southward voyages and returning with southwest summer breezes, Kalingan 'Sadhabas' traded fine textiles, ivory, and ironwork while carrying Indian scripts, architectural motifs, and Buddhist-Hindu philosophical traditions across Southeast Asia—a living cultural bond still celebrated today in Odisha's Bali Jatra festival.",
+"q": "Which goods and cultural elements did Kalingan merchants carry across Southeast Asia?",
+"opts": ["Petroleum and microchips", "Fine textiles, ivory, ironwork, Indian scripts, architectural motifs, and Buddhist-Hindu traditions", "Automobiles and aircraft", "Wheat and potatoes"],
+"ans": 1,
+"tag": "Reading Comprehension"
+},
+{
+"passageTitle": "📖 Passage 25: Maritime Heritage of Ancient Kalinga & Monsoon Navigation",
+"passage": "Centuries before modern compasses or satellite navigation, mariners of ancient Kalinga (present-day Odisha) mastered the seasonal rhythm of the Indian Ocean monsoon winds to sail across the Bay of Bengal to Sri Lanka, Java, Sumatra, and Bali. Setting sail around Kartika Purnima when northeast winds favored southward voyages and returning with southwest summer breezes, Kalingan 'Sadhabas' traded fine textiles, ivory, and ironwork while carrying Indian scripts, architectural motifs, and Buddhist-Hindu philosophical traditions across Southeast Asia—a living cultural bond still celebrated today in Odisha's Bali Jatra festival.",
+"q": "Which annual festival in Odisha commemorates this ancient maritime heritage?",
+"opts": ["Hornbill Festival", "Bali Jatra", "Pushkar Fair", "Onam"],
+"ans": 1,
+"tag": "Reading Comprehension"
+},
+{
+"passageTitle": "📖 Passage 25: Maritime Heritage of Ancient Kalinga & Monsoon Navigation",
+"passage": "Centuries before modern compasses or satellite navigation, mariners of ancient Kalinga (present-day Odisha) mastered the seasonal rhythm of the Indian Ocean monsoon winds to sail across the Bay of Bengal to Sri Lanka, Java, Sumatra, and Bali. Setting sail around Kartika Purnima when northeast winds favored southward voyages and returning with southwest summer breezes, Kalingan 'Sadhabas' traded fine textiles, ivory, and ironwork while carrying Indian scripts, architectural motifs, and Buddhist-Hindu philosophical traditions across Southeast Asia—a living cultural bond still celebrated today in Odisha's Bali Jatra festival.",
+"q": "In the second sentence, the word 'motifs' most closely means:",
+"opts": ["Military weapons", "Distinctive recurring decorative designs or artistic patterns", "Financial taxes", "Wooden anchors"],
+"ans": 1,
+"tag": "Vocabulary in Context"
+},
+{
+"passageTitle": "📖 Passage 25: Maritime Heritage of Ancient Kalinga & Monsoon Navigation",
+"passage": "Centuries before modern compasses or satellite navigation, mariners of ancient Kalinga (present-day Odisha) mastered the seasonal rhythm of the Indian Ocean monsoon winds to sail across the Bay of Bengal to Sri Lanka, Java, Sumatra, and Bali. Setting sail around Kartika Purnima when northeast winds favored southward voyages and returning with southwest summer breezes, Kalingan 'Sadhabas' traded fine textiles, ivory, and ironwork while carrying Indian scripts, architectural motifs, and Buddhist-Hindu philosophical traditions across Southeast Asia—a living cultural bond still celebrated today in Odisha's Bali Jatra festival.",
+"q": "Why did Sadhabas time their departure around Kartika Purnima?",
+"opts": ["Because the ocean froze in winter", "Because favorable northeast monsoon winds aided southward voyages across the Bay of Bengal", "Because ships could not float in summer", "Because ports were closed all other months"],
+"ans": 1,
+"tag": "Inference"
+},
+{
+"passageTitle": "📖 Passage 25: Maritime Heritage of Ancient Kalinga & Monsoon Navigation",
+"passage": "Centuries before modern compasses or satellite navigation, mariners of ancient Kalinga (present-day Odisha) mastered the seasonal rhythm of the Indian Ocean monsoon winds to sail across the Bay of Bengal to Sri Lanka, Java, Sumatra, and Bali. Setting sail around Kartika Purnima when northeast winds favored southward voyages and returning with southwest summer breezes, Kalingan 'Sadhabas' traded fine textiles, ivory, and ironwork while carrying Indian scripts, architectural motifs, and Buddhist-Hindu philosophical traditions across Southeast Asia—a living cultural bond still celebrated today in Odisha's Bali Jatra festival.",
+"q": "What does the passage suggest about ancient maritime trade routes in the Indian Ocean?",
+"opts": ["They were purely military invasions", "They served as peaceful conduits for both commercial exchange and enduring cross-cultural dialogue", "They lasted only ten years", "They involved no cultural exchange"],
+"ans": 1,
+"tag": "Inference"
+},
+{
+"passageTitle": "📖 Passage 25: Maritime Heritage of Ancient Kalinga & Monsoon Navigation",
+"passage": "Centuries before modern compasses or satellite navigation, mariners of ancient Kalinga (present-day Odisha) mastered the seasonal rhythm of the Indian Ocean monsoon winds to sail across the Bay of Bengal to Sri Lanka, Java, Sumatra, and Bali. Setting sail around Kartika Purnima when northeast winds favored southward voyages and returning with southwest summer breezes, Kalingan 'Sadhabas' traded fine textiles, ivory, and ironwork while carrying Indian scripts, architectural motifs, and Buddhist-Hindu philosophical traditions across Southeast Asia—a living cultural bond still celebrated today in Odisha's Bali Jatra festival.",
+"q": "What does 'commemorates' (or 'celebrated') signify regarding Bali Jatra?",
+"opts": ["Forgets", "Honors and keeps alive the memory of historic voyages", "Prohibits", "Replaces"],
+"ans": 1,
+"tag": "Vocabulary in Context"
+},
+{
+"passageTitle": "📖 Passage 25: Maritime Heritage of Ancient Kalinga & Monsoon Navigation",
+"passage": "Centuries before modern compasses or satellite navigation, mariners of ancient Kalinga (present-day Odisha) mastered the seasonal rhythm of the Indian Ocean monsoon winds to sail across the Bay of Bengal to Sri Lanka, Java, Sumatra, and Bali. Setting sail around Kartika Purnima when northeast winds favored southward voyages and returning with southwest summer breezes, Kalingan 'Sadhabas' traded fine textiles, ivory, and ironwork while carrying Indian scripts, architectural motifs, and Buddhist-Hindu philosophical traditions across Southeast Asia—a living cultural bond still celebrated today in Odisha's Bali Jatra festival.",
+"q": "The author's tone is:",
+"opts": ["Appreciative, historically informative, and culturally proud", "Critical and dismissive", "Sarcastic", "Melancholic"],
+"ans": 0,
+"tag": "Tone & Attitude"
+},
+{
+"passageTitle": "📖 Passage 25: Maritime Heritage of Ancient Kalinga & Monsoon Navigation",
+"passage": "Centuries before modern compasses or satellite navigation, mariners of ancient Kalinga (present-day Odisha) mastered the seasonal rhythm of the Indian Ocean monsoon winds to sail across the Bay of Bengal to Sri Lanka, Java, Sumatra, and Bali. Setting sail around Kartika Purnima when northeast winds favored southward voyages and returning with southwest summer breezes, Kalingan 'Sadhabas' traded fine textiles, ivory, and ironwork while carrying Indian scripts, architectural motifs, and Buddhist-Hindu philosophical traditions across Southeast Asia—a living cultural bond still celebrated today in Odisha's Bali Jatra festival.",
+"q": "Which title best summarizes the passage?",
+"opts": ["Ancient Kalinga's Maritime Voyages and Cultural Ties with Southeast Asia", "How to Build Modern GPS Satellites", "Why Monsoon Winds Are Dangerous", "History of Iron Mining"],
+"ans": 0,
+"tag": "Main Idea"
+}
+]
+}
+}
