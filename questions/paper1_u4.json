@@ -7,223 +7,223 @@
 "sets": {
 "1": [
 {
-"q": "The English word 'Communication' is derived from the Latin word 'communis' (or 'communicare'), which literally means:",
+"q": "In the communication process, the act of converting thoughts or ideas into symbolic words, gestures, or signs by the sender is known as:",
 "opts": [
-"To command or instruct",
-"To share or make common",
-"To broadcast via radio",
-"To debate aggressively"
+"Decoding",
+"Encoding",
+"Feedback",
+"Noise"
 ],
 "ans": 1,
-"tag": "Concept of Communication"
+"tag": "Communication Process"
 },
 {
-"q": "Internal dialogue, self-reflection, and thinking within one's own mind represent which type of communication?",
+"q": "Which model of communication is strictly linear (one-way) and includes the five elements: Who, Says What, In Which Channel, To Whom, With What Effect?",
 "opts": [
-"Interpersonal Communication",
-"Group Communication",
-"Intrapersonal Communication",
-"Mass Communication"
+"Schramm's Interactive Model",
+"Lasswell's Model (1948)",
+"Barnlund's Transactional Model",
+"Helical Model of Dance"
+],
+"ans": 1,
+"tag": "Models of Communication"
+},
+{
+"q": "The Shannon-Weaver Mathematical Model of Communication (1949) introduced which crucial concept that interferes with the accurate transmission of a signal?",
+"opts": [
+"Empathy",
+"Noise",
+"Cultural Context",
+"Self-Actualization"
+],
+"ans": 1,
+"tag": "Models of Communication"
+},
+{
+"q": "In David Berlo's SMCR Model of Communication, what do the four letters S-M-C-R stand for?",
+"opts": [
+"System, Media, Code, Response",
+"Source, Message, Channel, Receiver",
+"Sender, Meaning, Context, Reaction",
+"Signal, Mode, Content, Result"
+],
+"ans": 1,
+"tag": "Models of Communication"
+},
+{
+"q": "Which communication model depicts human communication as dynamic, continuous, and evolving upward and outward like a spiral?",
+"opts": [
+"Aristotle's Rhetoric Model",
+"Frank Dance's Helical Model (1967)",
+"Gerbner's General Model",
+"Westley and MacLean's Model"
+],
+"ans": 1,
+"tag": "Models of Communication"
+},
+{
+"q": "In Wilbur Schramm's model of communication, effective understanding between sender and receiver depends heavily on overlapping:",
+"opts": [
+"Financial budgets",
+"Fields of Experience",
+"Geographical distances",
+"Hardware frequencies"
+],
+"ans": 1,
+"tag": "Models of Communication"
+},
+{
+"q": "Which element completes the two-way communication loop by allowing the sender to verify whether the message was understood as intended?",
+"opts": [
+"Channel",
+"Encoding",
+"Feedback",
+"Redundancy"
 ],
 "ans": 2,
+"tag": "Communication Process"
+},
+{
+"q": "Communication that takes place within an individual's own mind, such as self-reflection, silent thinking, or internal monologue, is called:",
+"opts": [
+"Interpersonal Communication",
+"Intrapersonal Communication",
+"Group Communication",
+"Mass Communication"
+],
+"ans": 1,
 "tag": "Types of Communication"
 },
 {
-"q": "In non-verbal communication, the study of body movements, gestures, posture, and facial expressions is termed:",
+"q": "In the '7 Cs of Effective Communication', which principle emphasizes using exact facts, figures, and specific details instead of vague statements?",
 "opts": [
-"Kinesics",
+"Courtesy",
+"Concreteness",
+"Conciseness",
+"Completeness"
+],
+"ans": 1,
+"tag": "Effective Communication"
+},
+{
+"q": "Which of the following is an example of 'Grapevine Communication' in an organization?",
+"opts": [
+"An official circular issued by the Principal",
+"An informal, unofficial network of rumors and peer conversations among staff",
+"An annual statutory audit report",
+"A formal boardroom agenda"
+],
+"ans": 1,
+"tag": "Organizational Communication"
+}
+],
+"2": [
+{
+"q": "In non-verbal communication, the study of body movements, facial expressions, posture, and gestures is known as:",
+"opts": [
 "Proxemics",
+"Kinesics",
 "Chronemics",
 "Haptics"
 ],
-"ans": 0,
+"ans": 1,
 "tag": "Non-Verbal Communication"
 },
 {
-"q": "Coined by anthropologist Edward T. Hall, 'Proxemics' refers to the study of:",
+"q": "Edward T. Hall coined the term 'Proxemics' to describe the communicative use of:",
 "opts": [
-"Tone and pitch of the human voice",
-"Use of personal space and physical distance in communication",
-"Punctuality and time management",
-"Written grammar and syntax"
+"Time and punctuality",
+"Personal space and physical distance",
+"Vocal pitch and tone",
+"Touch and handshakes"
 ],
 "ans": 1,
 "tag": "Non-Verbal Communication"
 },
 {
-"q": "Vocal cues such as pitch, volume, speaking rate, pauses, and tone of voice that accompany spoken words are collectively called:",
+"q": "Vocal cues that accompany spoken words—such as tone, pitch, volume, tempo, and pauses—are collectively studied under:",
 "opts": [
-"Artifacts",
 "Paralanguage (Vocalics)",
 "Oculesics",
-"Semiotics"
-],
-"ans": 1,
-"tag": "Non-Verbal Communication"
-},
-{
-"q": "The study of how time is perceived, structured, and used to communicate messages (such as punctuality or waiting time) is known as:",
-"opts": [
-"Chronemics",
-"Kinesics",
-"Haptics",
+"Artifactics",
 "Olfactics"
 ],
 "ans": 0,
 "tag": "Non-Verbal Communication"
 },
 {
-"q": "In organizational communication, the informal, unofficial network through which rumors and casual information spread rapidly is called:",
+"q": "The study of how time is perceived, structured, and used in communication (e.g., punctuality or waiting time) is called:",
 "opts": [
-"Vertical Chain",
-"Formal Circular",
-"Grapevine Communication",
-"Statutory Notice"
-],
-"ans": 2,
-"tag": "Organizational Communication"
-},
-{
-"q": "Which of the following is an example of 'Asynchronous Communication'?",
-"opts": [
-"Live face-to-face classroom discussion",
-"Real-time telephone conversation",
-"Live video conferencing webinar",
-"Email and online discussion forum posts"
-],
-"ans": 3,
-"tag": "Modes of Communication"
-},
-{
-"q": "Direct, face-to-face interaction between exactly two individuals (such as a teacher counseling one student) is specifically called:",
-"opts": [
-"Dyadic Communication",
-"Mass Communication",
-"Public Speaking",
-"Intrapersonal Communication"
-],
-"ans": 0,
-"tag": "Types of Communication"
-},
-{
-"q": "When two department heads of equal rank in a university exchange information to coordinate exam schedules, it is an example of:",
-"opts": [
-"Downward Communication",
-"Upward Communication",
-"Horizontal (Lateral) Communication",
-"Mass Communication"
-],
-"ans": 2,
-"tag": "Organizational Communication"
-}
-],
-"2": [
-{
-"q": "Which famous linear communication model (1949), often called the 'Mother of all Models', first introduced the technical concept of 'Noise'?",
-"opts": [
-"Aristotle's Model",
-"Shannon-Weaver Model",
-"Barnlund's Transactional Model",
-"Helical Model of Dance"
+"Haptics",
+"Chronemics",
+"Kinesics",
+"Semantics"
 ],
 "ans": 1,
-"tag": "Communication Models"
+"tag": "Non-Verbal Communication"
 },
 {
-"q": "In David Berlo's SMCR Model of Communication, what do the letters S, M, C, and R stand for?",
+"q": "Which branch of non-verbal communication focuses specifically on eye contact, gaze patterns, and pupil dilation?",
 "opts": [
-"System, Media, Code, Response",
-"Speaker, Microphone, Cable, Radio",
-"Source, Message, Channel, Receiver",
-"Signal, Mode, Context, Reaction"
-],
-"ans": 2,
-"tag": "Communication Models"
-},
-{
-"q": "Wilbur Schramm's Interactive Model of Communication emphasizes that effective understanding occurs only when sender and receiver share an overlapping:",
-"opts": [
-"Field of Experience",
-"Internet Bandwidth",
-"Physical Building",
-"Financial Budget"
+"Oculesics",
+"Proxemics",
+"Chronemics",
+"Syntactics"
 ],
 "ans": 0,
-"tag": "Communication Models"
+"tag": "Non-Verbal Communication"
 },
 {
-"q": "In Aristotle's classical model of persuasive communication, the three modes of persuasion—Ethos, Pathos, and Logos—refer respectively to:",
+"q": "In classroom communication, 'Semantic Barriers' arise primarily due to:",
 "opts": [
-"Speed, Volume, and Clarity",
-"Credibility, Emotion, and Logic",
-"Writing, Reading, and Listening",
-"Sender, Channel, and Noise"
+"Loud traffic noise outside the window",
+"Ambiguous words, technical jargon, or different interpretations of symbols",
+"Faulty microphone wiring",
+"Poor classroom lighting"
 ],
 "ans": 1,
-"tag": "Communication Models"
+"tag": "Barriers to Communication"
 },
 {
-"q": "When a teacher uses overly complex technical jargon or words with multiple ambiguous meanings that confuse students, it creates a:",
+"q": "When a student's preconceived prejudice, anxiety, or lack of interest prevents them from understanding a teacher's lecture, it is classified as a:",
 "opts": [
 "Physical Barrier",
-"Semantic Barrier",
+"Psychological Barrier",
 "Mechanical Barrier",
-"Geographical Barrier"
+"Physiological Barrier"
 ],
 "ans": 1,
 "tag": "Barriers to Communication"
 },
 {
-"q": "Prejudice, closed-mindedness, anger, and selective perception during a lecture are classic examples of:",
+"q": "In classroom communication, 'Teacher Immediacy' refers to verbal and non-verbal behaviors that:",
 "opts": [
-"Psychological Barriers",
-"Physiological Barriers",
-"Technological Barriers",
-"Architectural Barriers"
+"Increase psychological and physical closeness between teacher and students",
+"Punish students immediately for asking doubts",
+"Eliminate all student participation",
+"Focus strictly on rapid dictation"
 ],
 "ans": 0,
-"tag": "Barriers to Communication"
+"tag": "Classroom Communication"
 },
 {
-"q": "Loud construction noise outside a classroom, poor ventilation, or a malfunctioning microphone are categorized under:",
+"q": "According to Edward T. Hall's classification of cultures, 'High-Context Cultures' rely heavily on:",
 "opts": [
-"Semantic Barriers",
-"Cultural Barriers",
-"Physical (Environmental) Barriers",
-"Linguistic Barriers"
-],
-"ans": 2,
-"tag": "Barriers to Communication"
-},
-{
-"q": "Judging another culture's communication customs solely by the standards of one's own culture—a major intercultural barrier—is called:",
-"opts": [
-"Empathy",
-"Ethnocentrism",
-"Cosmopolitanism",
-"Active Listening"
+"Explicit, literal written contracts alone",
+"Implicit shared context, non-verbal cues, and interpersonal relationships",
+"Computerized automated messages only",
+"Zero non-verbal gestures"
 ],
 "ans": 1,
 "tag": "Intercultural Communication"
 },
 {
-"q": "Which element converts one-way information transmission into a true two-way interactive classroom communication process?",
+"q": "Which listening type involves paying full attention to the speaker, withholding premature judgment, and paraphrasing to confirm understanding?",
 "opts": [
-"Noise",
-"Encoding",
-"Feedback",
-"Redundancy"
-],
-"ans": 2,
-"tag": "Classroom Communication"
-},
-{
-"q": "In effective classroom communication, 'Empathy' on the part of the teacher means:",
-"opts": [
-"Ignoring students' doubts to finish the syllabus fast",
-"Understanding the message and learning difficulties from the student's perspective",
-"Speaking continuously without pausing",
-"Using only written notices instead of talking"
+"Passive Hearing",
+"Active / Empathetic Listening",
+"Selective Pretending",
+"Defensive Listening"
 ],
 "ans": 1,
 "tag": "Classroom Communication"
@@ -231,114 +231,114 @@
 ],
 "3": [
 {
-"q": "Who coined the famous media theory phrases 'The medium is the message' and 'Global Village'?",
+"q": "According to Marshall McLuhan, the famous aphorism 'The medium is the message' implies that:",
 "opts": [
-"Marshall McLuhan",
-"Noam Chomsky",
-"Harold Lasswell",
-"George Gerbner"
-],
-"ans": 0,
-"tag": "Mass Media Theories"
-},
-{
-"q": "According to the 'Agenda-Setting Theory' (proposed by McCombs and Shaw), mass media is most powerful in:",
-"opts": [
-"Forcing citizens to buy specific products",
-"Telling the public what issues to think about by highlighting certain topics",
-"Eliminating all interpersonal conversations",
-"Replacing formal university degrees"
+"The content of a TV show is more important than the medium itself",
+"The nature and form of a communication medium itself shapes human perception and society",
+"Newspapers and television have identical psychological effects",
+"Media technologies have zero influence on culture"
 ],
 "ans": 1,
 "tag": "Mass Media Theories"
 },
 {
-"q": "In mass media studies, the process by which editors and news organizations filter, select, and decide which news stories reach the public is known as:",
+"q": "The 'Agenda-Setting Theory' of mass communication (developed by McCombs and Shaw) states that news media:",
 "opts": [
-"Gatekeeping",
-"Encoding",
-"Brainstorming",
-"Crowdsourcing"
-],
-"ans": 0,
-"tag": "Mass Media & Society"
-},
-{
-"q": "In a democratic society, the term 'Fourth Estate' traditionally refers to:",
-"opts": [
-"The Judiciary",
-"The Executive Branch",
-"The Press and News Media",
-"The Armed Forces"
-],
-"ans": 2,
-"tag": "Mass Media & Society"
-},
-{
-"q": "India's historic Satellite Instructional Television Experiment (SITE) in 1975–76 for rural education was conducted jointly by ISRO and:",
-"opts": [
-"UNESCO",
-"NASA",
-"WHO",
-"UNICEF"
+"Tell people exactly what to think on every issue",
+"May not tell people what to think, but are remarkably successful in telling people what to think ABOUT",
+"Have zero influence on public priorities",
+"Only broadcast entertainment programs"
 ],
 "ans": 1,
-"tag": "Indian Educational Media"
+"tag": "Mass Media Theories"
 },
 {
-"q": "'Gyan Vani', an educational FM radio network dedicated to higher, adult, and school education in India, is operated by:",
+"q": "In George Gerbner's 'Cultivation Theory', heavy long-term exposure to television violence leads viewers to perceive the real world as:",
 "opts": [
-"AICTE",
-"NCERT",
-"IGNOU",
-"CSIR"
-],
-"ans": 2,
-"tag": "Indian Educational Media"
-},
-{
-"q": "'Gyan Darshan' is an exclusive 24-hour Indian educational television channel launched collaboratively by MHRD, Prasar Bharati, and:",
-"opts": [
-"IGNOU",
-"RBI",
-"NITI Aayog",
-"SEBI"
-],
-"ans": 0,
-"tag": "Indian Educational Media"
-},
-{
-"q": "'Prasar Bharati', India's statutory autonomous public service broadcaster, comprises which two major broadcast wings?",
-"opts": [
-"PTI and UNI",
-"Doordarshan and All India Radio (Akashvani)",
-"NPTEL and SWAYAM",
-"NFDC and CBFC"
+"Completely peaceful and crime-free",
+"More dangerous and hostile than it statistically is ('Mean World Syndrome')",
+"Entirely fictional without any real risks",
+"Unconnected to social behavior"
 ],
 "ans": 1,
-"tag": "Indian Media Institutions"
+"tag": "Mass Media Theories"
 },
 {
-"q": "The 'Press Council of India' (PCI) is a statutory, quasi-judicial body established primarily to:",
+"q": "The 'Two-Step Flow Theory of Communication' (Lazarsfeld and Katz) proposes that mass media messages first reach:",
 "opts": [
-"Censor all private text messages",
-"Preserve the freedom of the press and maintain high standards of journalism",
-"Manufacture printing paper for newspapers",
-"Conduct university entrance examinations"
+"The entire rural population simultaneously",
+"'Opinion Leaders', who then interpret and pass the information to less active peers",
+"Only government bureaucrats",
+"International satellites before local audiences"
 ],
 "ans": 1,
-"tag": "Indian Media Institutions"
+"tag": "Mass Media Theories"
 },
 {
-"q": "The term 'Yellow Journalism' in mass communication refers to:",
+"q": "Elisabeth Noelle-Neumann's 'Spiral of Silence' theory explains why individuals:",
 "opts": [
-"Scientific peer-reviewed journal publishing",
-"Sensationalized, exaggerated, or poorly verified news reporting aimed at boosting circulation or clicks",
-"Agricultural weather bulletins for farmers",
-"Official government gazette notifications"
+"Speak louder when they are in the minority",
+"Remain silent about their opinions when they perceive themselves to be in the minority, fearing social isolation",
+"Always agree with every newspaper editorial",
+"Prefer radio over television"
 ],
 "ans": 1,
-"tag": "Mass Media Ethics"
+"tag": "Mass Media Theories"
+},
+{
+"q": "The 'Uses and Gratifications Theory' shifts focus from 'what media do to people' to:",
+"opts": [
+"How governments censor television channels",
+"What active audiences do with media to satisfy specific cognitive, emotional, or social needs",
+"How printing presses are manufactured",
+"Why radio waves travel in straight lines"
+],
+"ans": 1,
+"tag": "Mass Media Theories"
+},
+{
+"q": "In journalism and mass media, a 'Gatekeeper' (concept introduced by Kurt Lewin) is an editor or media professional who:",
+"opts": [
+"Guards the physical entrance of a TV studio",
+"Filters, selects, or rejects which news stories reach the public audience",
+"Repairs printing machinery",
+"Designs newspaper fonts"
+],
+"ans": 1,
+"tag": "Mass Media"
+},
+{
+"q": "Which of the following is a classic example of 'Traditional Folk Media' in India used for social awareness and rural communication?",
+"opts": [
+"Podcasting",
+"Nukkad Natak (Street Theatre), Pala, and Puppetry (Kathputli)",
+"Satellite DTH",
+"Cloud Webinar"
+],
+"ans": 1,
+"tag": "Folk Media"
+},
+{
+"q": "The 'SITE' (Satellite Instructional Television Experiment) conducted in India during 1975–76 in collaboration with NASA was a milestone in:",
+"opts": [
+"Commercial cinema production",
+"Using satellite television for rural education, agriculture, and health awareness",
+"Private mobile banking",
+"Military radar defense"
+],
+"ans": 1,
+"tag": "Indian Media History"
+},
+{
+"q": "In digital and mass communication, 'Media Convergence' refers to:",
+"opts": [
+"The closure of all print newspapers",
+"The merging of traditional mass media (print, radio, TV) with digital internet and mobile platforms",
+"A ban on social media networks",
+"Separating audio and video signals permanently"
+],
+"ans": 1,
+"tag": "New Media"
 }
 ],
 "4": [],
