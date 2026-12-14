@@ -1,0 +1,628 @@
+{
+"app": "RKS study (UGC/NET/JRF)",
+"paperKey": "paper1",
+"unitNumber": 4,
+"unitTitle": "Unit 4: Communication (Part 3: Sets 11-20 = 100 Unique MCQs)",
+"sets": {
+"11": [
+{
+"q": "In Aristotle's classical model of rhetoric, which three modes of persuasion must a speaker balance to convince an audience?",
+"opts": ["Ethos (Credibility), Pathos (Emotion), and Logos (Logic)", "Sender, Message, and Receiver", "Encoding, Decoding, and Noise", "Oral, Written, and Digital"],
+"ans": 0,
+"tag": "Models of Communication"
+},
+{
+"q": "Which model of communication (developed by Dean Barnlund in 1970) views both participants as simultaneous senders and receivers negotiating shared meaning?",
+"opts": ["Linear Transmission Model", "Transactional Model of Communication", "Hypodermic Needle Model", "One-Way Broadcast Model"],
+"ans": 1,
+"tag": "Models of Communication"
+},
+{
+"q": "In the Shannon-Weaver Model, what is the primary role of 'Redundancy' in a message?",
+"opts": ["To waste bandwidth intentionally", "To counteract channel noise and ensure the message is accurately decoded despite interference", "To hide secrets from the receiver", "To eliminate feedback"],
+"ans": 1,
+"tag": "Communication Theory"
+},
+{
+"q": "What is 'Entropy' in information theory and communication systems?",
+"opts": ["Complete predictability and repetition", "The degree of uncertainty, randomness, or unpredictability in a message", "A type of printing ink", "Loud background music"],
+"ans": 1,
+"tag": "Communication Theory"
+},
+{
+"q": "In Newcomb's ABX Model of Communication (1953), communication functions primarily to maintain:",
+"opts": ["Financial profit", "Social equilibrium and psychological balance among two individuals (A and B) regarding an object/topic (X)", "Strict military hierarchy", "Satellite signal strength"],
+"ans": 1,
+"tag": "Models of Communication"
+},
+{
+"q": "Which communication model introduced 'Conceptual Filters' and 'Gatekeepers' in mass media news selection (1957)?",
+"opts": ["Westley and MacLean's Model", "Aristotle's Model", "Berlo's SMCR Model", "Lasswell's Formula"],
+"ans": 0,
+"tag": "Models of Communication"
+},
+{
+"q": "In George Gerbner's General Model of Communication (1956), communication begins when someone perceives an event (E) and reacts in a situation through some:",
+"opts": ["Means (Channels/Controls) to make available materials in some form and context", "Financial loan", "Random guess", "Silent meditation"],
+"ans": 0,
+"tag": "Models of Communication"
+},
+{
+"q": "Which type of communication occurs when a single source transmits a message simultaneously to a large, heterogeneous, and anonymous audience via television, radio, or newspapers?",
+"opts": ["Intrapersonal Communication", "Dyadic Communication", "Mass Communication", "Group Discussion"],
+"ans": 2,
+"tag": "Types of Communication"
+},
+{
+"q": "'Dyadic Communication' specifically refers to direct face-to-face or mediated interaction between:",
+"opts": ["One person talking to themselves", "Two individuals", "A speaker and a stadium of 50,000 people", "A satellite and a ground station"],
+"ans": 1,
+"tag": "Types of Communication"
+},
+{
+"q": "In the '7 Cs of Effective Communication', what does 'Conciseness' require?",
+"opts": ["Using long, flowery paragraphs to impress readers", "Conveying the complete message in the fewest possible clear words without unnecessary repetition", "Omitting vital facts", "Speaking very softly"],
+"ans": 1,
+"tag": "Effective Communication"
+}
+],
+"12": [
+{
+"q": "In Edward T. Hall's Proxemics, what is the typical distance range for 'Intimate Space'?",
+"opts": ["0 to 1.5 feet (0 to 45 cm)", "4 to 12 feet", "12 to 25 feet", "Over 50 feet"],
+"ans": 0,
+"tag": "Proxemics"
+},
+{
+"q": "In Proxemics, classroom lecturing and formal business presentations usually take place within which spatial zone?",
+"opts": ["Intimate Distance (0–1.5 ft)", "Personal Distance (1.5–4 ft)", "Public Distance (12 feet and beyond)", "Sub-zero Distance"],
+"ans": 2,
+"tag": "Proxemics"
+},
+{
+"q": "Which branch of non-verbal communication studies the communicative meaning of physical touch, such as a reassuring pat on the back or a firm handshake?",
+"opts": ["Oculesics", "Haptics", "Chronemics", "Olfactics"],
+"ans": 1,
+"tag": "Non-Verbal Communication"
+},
+{
+"q": "In Kinesics (Ray Birdwhistell), gestures that have a direct, culturally understood verbal translation—such as a 'thumbs up' or nodding the head for 'yes'—are called:",
+"opts": ["Adaptors", "Emblems", "Regulators", "Illustrators"],
+"ans": 1,
+"tag": "Kinesics"
+},
+{
+"q": "Unconscious self-touching behaviors caused by nervousness or anxiety—such as tapping a pen, twisting hair, or biting nails during a presentation—are classified in Kinesics as:",
+"opts": ["Emblems", "Self-Adaptors", "Illustrators", "Affect Displays"],
+"ans": 1,
+"tag": "Kinesics"
+},
+{
+"q": "Hand movements that accompany and visually reinforce spoken words—such as spreading hands apart while saying 'it was a huge lake'—are known as:",
+"opts": ["Illustrators", "Emblems", "Chronemics", "Artifacts"],
+"ans": 0,
+"tag": "Kinesics"
+},
+{
+"q": "In Chronemics, 'Monochronic Time' cultures (like Germany or Switzerland) view time as:",
+"opts": ["Fluid, flexible, and secondary to personal relationships", "Linear, segmented, scarce, and governed by strict schedules and punctuality", "Circular and infinite", "Completely irrelevant"],
+"ans": 1,
+"tag": "Intercultural Communication"
+},
+{
+"q": "'Polychronic Time' cultures emphasize:",
+"opts": ["Doing strictly one task at a time by the clock", "Handling multiple activities simultaneously and prioritizing human relationships over rigid schedules", "Never meeting anyone in person", "Eliminating clocks completely"],
+"ans": 1,
+"tag": "Intercultural Communication"
+},
+{
+"q": "What does 'Artifactics' (Objectics) study in non-verbal communication?",
+"opts": ["Ancient stone fossils only", "How personal appearance, clothing, badges, room decor, and physical objects communicate status and identity", "Vocal pitch variations", "Eye blinking rates"],
+"ans": 1,
+"tag": "Non-Verbal Communication"
+},
+{
+"q": "When a speaker says 'I am totally fine' in a trembling, sad voice while looking down, listeners usually believe the non-verbal cues over the spoken words because non-verbal communication is:",
+"opts": ["Always written down", "Largely spontaneous, continuous, and harder to fake consciously than verbal statements", "Illegal in classrooms", "Only understood by linguists"],
+"ans": 1,
+"tag": "Non-Verbal Communication"
+}
+],
+"13": [
+{
+"q": "In organizational communication, messages flowing from a University Vice-Chancellor to Deans, Heads of Departments, and Faculty represent:",
+"opts": ["Upward Communication", "Downward Communication", "Horizontal Communication", "Diagonal Communication"],
+"ans": 1,
+"tag": "Organizational Communication"
+},
+{
+"q": "Employee suggestion boxes, grievance redressal portals, and student feedback forms are instruments of:",
+"opts": ["Downward Communication", "Upward Communication", "Mass Broadcast", "Intrapersonal Monologue"],
+"ans": 1,
+"tag": "Organizational Communication"
+},
+{
+"q": "Communication between two Heads of Departments (e.g., Head of Odia and Head of History) at the same hierarchical level is termed:",
+"opts": ["Vertical Communication", "Horizontal (Lateral) Communication", "External Mass Media", "Downward Directive"],
+"ans": 1,
+"tag": "Organizational Communication"
+},
+{
+"q": "When a software technician in the IT Cell communicates directly with a Professor in the Education Department across different levels and units to fix a smart-board issue, it is called:",
+"opts": ["Diagonal (Cross-wise) Communication", "Chain Network", "Intrapersonal Reflection", "One-Way Broadcast"],
+"ans": 0,
+"tag": "Organizational Communication"
+},
+{
+"q": "In Keith Davis's classification of Grapevine (informal) communication networks, the 'Cluster Chain' operates when:",
+"opts": ["One person tells everyone in the entire city individually", "One person shares information with a few selected trusted colleagues, some of whom pass it on to another selected group", "Nobody speaks to anyone", "Messages are posted only on official notice boards"],
+"ans": 1,
+"tag": "Grapevine Networks"
+},
+{
+"q": "In small-group communication networks (Leavitt's experiments), which network is the most centralized where all members communicate solely through one central leader?",
+"opts": ["Circle Network", "All-Channel (Star) Network", "Wheel Network", "Chain Network"],
+"ans": 2,
+"tag": "Communication Networks"
+},
+{
+"q": "Which small-group communication network encourages the highest member satisfaction and creative problem-solving for complex tasks?",
+"opts": ["Wheel Network", "All-Channel (Decentralized) Network", "Y-Network", "Strict Chain Network"],
+"ans": 1,
+"tag": "Communication Networks"
+},
+{
+"q": "What is 'Information Overload' as an organizational communication barrier?",
+"opts": ["Having zero access to books or internet", "Receiving more data, emails, and messages than a receiver can effectively process, leading to errors and fatigue", "Speaking in a foreign language", "A broken microphone"],
+"ans": 1,
+"tag": "Communication Barriers"
+},
+{
+"q": "'Filtering' in upward organizational communication occurs when subordinates:",
+"opts": ["Purify drinking water in the office", "Deliberately manipulate or soften bad news so it sounds more favorable to superiors", "Send every raw file without editing", "Speak loudly in meetings"],
+"ans": 1,
+"tag": "Organizational Barriers"
+},
+{
+"q": "What is 'Selective Perception' in communication?",
+"opts": ["Reading every single word carefully", "Receivers interpreting messages through the lens of their own needs, biases, background, and expectations", "Using high-definition projectors", "Listening with closed eyes"],
+"ans": 1,
+"tag": "Psychological Barriers"
+}
+],
+"14": [
+{
+"q": "In classroom communication, what is 'Empathy' on the part of a teacher?",
+"opts": ["Feeling superior to struggling students", "The ability to understand and share the feelings, cognitive perspective, and learning difficulties of students", "Giving everyone 100% marks without checking", "Ignoring student doubts"],
+"ans": 1,
+"tag": "Classroom Communication"
+},
+{
+"q": "Which classroom communication barrier is caused by a student's severe headache, hearing impairment, or extreme fatigue?",
+"opts": ["Semantic Barrier", "Physiological Barrier", "Cultural Barrier", "Organizational Barrier"],
+"ans": 1,
+"tag": "Barriers to Communication"
+},
+{
+"q": "When a lecturer uses overly abstract, pompous, or unfamiliar technical terms with first-year undergraduate beginners, it creates a:",
+"opts": ["Physical Barrier", "Semantic / Jargon Barrier", "Mechanical Barrier", "Geographical Barrier"],
+"ans": 1,
+"tag": "Barriers to Communication"
+},
+{
+"q": "What is 'Denotative Meaning' vs 'Connotative Meaning' of a word?",
+"opts": ["Denotative is the literal dictionary definition, whereas Connotative is the emotional, cultural, or associative meaning attached to the word", "Denotative is emotional while Connotative is literal", "Both are identical in every language", "Neither applies to spoken words"],
+"ans": 0,
+"tag": "Semantics & Language"
+},
+{
+"q": "In listening skills, 'Empathetic Listening' goes beyond 'Active Listening' by focusing on:",
+"opts": ["Correcting the speaker's grammar immediately", "Entering the speaker's emotional frame of reference without judgment before offering advice", "Preparing one's own counter-argument while the other person speaks", "Checking one's watch repeatedly"],
+"ans": 1,
+"tag": "Listening Skills"
+},
+{
+"q": "What is 'Pseudolistening' (Fake Listening) in a classroom?",
+"opts": ["Taking detailed Cornell notes", "Nodding, smiling, and maintaining eye contact to appear attentive while actually daydreaming about something else", "Asking insightful questions", "Paraphrasing the teacher's summary"],
+"ans": 1,
+"tag": "Listening Barriers"
+},
+{
+"q": "'Defensive Communication' in a classroom (described by Jack Gibb) is triggered when a teacher uses:",
+"opts": ["Empathy, equality, and provisionalism", "Evaluation/judgment, superiority, control, and dogmatic certainty", "Active listening and open questions", "Warm humor and encouragement"],
+"ans": 1,
+"tag": "Classroom Climate"
+},
+{
+"q": "According to Jack Gibb, which communication behavior fosters a 'Supportive Classroom Climate'?",
+"opts": ["Neutrality and superiority", "Description (non-judgmental), problem orientation, spontaneity, empathy, and equality", "Punitive threats", "Rigid unilateral control"],
+"ans": 1,
+"tag": "Classroom Climate"
+},
+{
+"q": "What is 'Communication Apprehension' (coined by James McCroskey)?",
+"opts": ["Joy in public speaking", "An individual's level of fear or anxiety associated with either real or anticipated communication with others", "A software app for chatting", "Fast typing speed"],
+"ans": 1,
+"tag": "Psychological Factors"
+},
+{
+"q": "How can a teacher reduce 'Communication Apprehension' among shy rural or first-generation college students?",
+"opts": ["Force them to deliver an unscripted 20-minute speech on day one and mock mistakes", "Start with low-stakes pair/small-group discussions, validate bilingual expressions, and offer warm constructive feedback", "Ignore them throughout the semester", "Deduct marks for asking doubts"],
+"ans": 1,
+"tag": "Inclusive Communication"
+}
+],
+"15": [
+{
+"q": "Which early mass communication theory—also called the 'Magic Bullet Theory'—assumed that media messages inject uniform, immediate reactions into a passive audience?",
+"opts": ["Uses and Gratifications Theory", "Hypodermic Needle Theory", "Two-Step Flow Theory", "Diffusion of Innovations"],
+"ans": 1,
+"tag": "Mass Media Theories"
+},
+{
+"q": "Everett Rogers' 'Diffusion of Innovations' theory categorizes adopters of a new idea or technology into which five groups in sequence?",
+"opts": ["Innovators → Early Adopters → Early Majority → Late Majority → Laggards", "Laggards → Early Majority → Innovators → Late Majority → Early Adopters", "Leaders → Followers → Critics → Neutrals → Rebels", "Producers → Sellers → Buyers → Users → Recyclers"],
+"ans": 0,
+"tag": "Diffusion of Innovations"
+},
+{
+"q": "In Marshall McLuhan's classification of media, 'Hot Media' (such as radio, print, and cinema) are characterized by:",
+"opts": ["Low definition requiring high audience participation to fill in gaps", "High definition packed with rich sensory data requiring relatively low audience completion", "Overheating computer processors", "Live two-way telephone calls"],
+"ans": 1,
+"tag": "Marshall McLuhan"
+},
+{
+"q": "According to Marshall McLuhan, television and the telephone are examples of 'Cool Media' because they:",
+"opts": ["Are used only in winter", "Provide lower sensory density and require high active participation from the audience", "Have zero visual images", "Are completely obsolete"],
+"ans": 1,
+"tag": "Marshall McLuhan"
+},
+{
+"q": "Who coined the famous phrase 'Global Village' to describe how electronic media connect the world into a single interconnected community?",
+"opts": ["Wilbur Schramm", "Marshall McLuhan", "Harold Lasswell", "Walter Lippmann"],
+"ans": 1,
+"tag": "Mass Media Thinkers"
+},
+{
+"q": "Walter Lippmann's classic 1922 book 'Public Opinion' introduced which foundational concept explaining how news media shape 'the pictures in our heads'?",
+"opts": ["Stereotypes and Pseudo-environment", "Spiral of Silence", "Cultivation Analysis", "Social Penetration"],
+"ans": 0,
+"tag": "Mass Media History"
+},
+{
+"q": "In Framing Theory of mass communication (Entman, Goffman), 'Media Framing' refers to:",
+"opts": ["Hanging photographs on studio walls", "Selecting certain aspects of a perceived reality and making them more salient in a news story to promote a particular interpretation", "Repairing television screens", "Censoring all advertisements"],
+"ans": 1,
+"tag": "Media Framing"
+},
+{
+"q": "What is 'Yellow Journalism'?",
+"opts": ["Environmental reporting about sunflowers", "Sensationalized, exaggerated, and poorly researched news reporting aimed at boosting circulation and clicks", "Academic peer-reviewed publishing", "Government gazette notifications"],
+"ans": 1,
+"tag": "Journalism Ethics"
+},
+{
+"q": "What is 'Citizen Journalism'?",
+"opts": ["Only accredited newspaper editors writing articles", "Ordinary members of the public collecting, reporting, analyzing, and disseminating news and eyewitness footage via digital platforms", "Government press releases", "Commercial TV advertising"],
+"ans": 1,
+"tag": "New Media"
+},
+{
+"q": "What does 'Media Literacy' empower students and citizens to do?",
+"opts": ["Memorize television channel numbers", "Critically access, analyze, evaluate, and create media messages while spotting bias, deepfakes, and misinformation", "Repair radio transmitters", "Watch TV 12 hours a day"],
+"ans": 1,
+"tag": "Media Literacy"
+}
+],
+"16": [
+{
+"q": "In semiotics (the study of signs and symbols), Ferdinand de Saussure divided a linguistic sign into which two components?",
+"opts": ["Signifier (sound/written form) and Signified (mental concept)", "Sender and Receiver", "Input and Output", "Noise and Feedback"],
+"ans": 0,
+"tag": "Semiotics"
+},
+{
+"q": "Charles Sanders Peirce classified signs into which three fundamental categories?",
+"opts": ["Icon, Index, and Symbol", "Noun, Verb, and Adjective", "Audio, Video, and Text", "Fact, Opinion, and Rumor"],
+"ans": 0,
+"tag": "Semiotics"
+},
+{
+"q": "In Peirce's semiotics, smoke rising from a hill acting as a natural physical clue of fire is an example of an:",
+"opts": ["Icon", "Index", "Arbitrary Symbol", "Metaphor"],
+"ans": 1,
+"tag": "Semiotics"
+},
+{
+"q": "A photograph or portrait that visually resembles the person it represents is classified by Peirce as an:",
+"opts": ["Icon", "Index", "Symbol", "Code"],
+"ans": 0,
+"tag": "Semiotics"
+},
+{
+"q": "What is 'Phatic Communication' (a term coined by anthropologist Bronisław Malinowski)?",
+"opts": ["Technical scientific lecturing", "Small talk and social pleasantries (like 'Good morning, how are you?') used to establish rapport and keep social channels open rather than convey deep facts", "Emergency fire alarms", "Written legal contracts"],
+"ans": 1,
+"tag": "Functions of Communication"
+},
+{
+"q": "In Roman Jakobson's six functions of language, the 'Metalingual Function' occurs when communication is used to:",
+"opts": ["Express pure anger", "Discuss, clarify, or define the language/code itself (e.g., 'What does the word epistemology mean?')", "Command someone to close the door", "Write romantic poetry"],
+"ans": 1,
+"tag": "Language Functions"
+},
+{
+"q": "What is 'Code-Switching' in multilingual classroom communication?",
+"opts": ["Changing computer passwords daily", "Alternating smoothly between two or more languages or dialects (e.g., English and Odia/Hindi) within a conversation to clarify meaning and build rapport", "Speaking in secret encrypted ciphers", "Forgetting how to speak"],
+"ans": 1,
+"tag": "Classroom Linguistics"
+},
+{
+"q": "In interpersonal communication, Altman and Taylor's 'Social Penetration Theory' (Onion Model) explains how relationships deepen through:",
+"opts": ["Strict silence", "Gradual, reciprocal self-disclosure moving from superficial public layers to deeper intimate core beliefs", "Financial transactions", "Avoiding all eye contact"],
+"ans": 1,
+"tag": "Interpersonal Theories"
+},
+{
+"q": "In the 'Johari Window' model (Luft and Ingham) of interpersonal awareness, the 'Blind Spot' (Blind Area) contains information:",
+"opts": ["Known to both self and others", "Unknown to self, but known and observable by others", "Known to self, but hidden from others", "Unknown to both self and others"],
+"ans": 1,
+"tag": "Johari Window"
+},
+{
+"q": "According to the Johari Window, how can a teacher or leader expand their 'Open Arena' and shrink their 'Blind Spot'?",
+"opts": ["By refusing all feedback", "By actively soliciting constructive feedback from peers/students and practicing authentic self-disclosure", "By isolating themselves in an office", "By ignoring student evaluations"],
+"ans": 1,
+"tag": "Johari Window"
+}
+],
+"17": [
+{
+"q": "Which of the following is an example of 'Asynchronous' digital communication?",
+"opts": ["Live telephone conversation", "Email and discussion forum threads", "Live classroom debate", "Real-time video conference"],
+"ans": 1,
+"tag": "Digital Communication"
+},
+{
+"q": "What is an 'Echo Chamber' on social media platforms?",
+"opts": ["An acoustic recording studio", "An online environment where algorithms and selective following expose users primarily to opinions reinforcing their existing beliefs while insulating them from opposing views", "A high-speed fiber router", "A video conferencing microphone setting"],
+"ans": 1,
+"tag": "New Media & Society"
+},
+{
+"q": "Eli Pariser coined the term 'Filter Bubble' to describe:",
+"opts": ["Soap bubbles in a science lab", "Personalized algorithmic curation that selectively guesses what information a user wants to see, narrowing exposure to diverse viewpoints", "Spam email folders", "Water purification filters"],
+"ans": 1,
+"tag": "New Media & Society"
+},
+{
+"q": "What is 'Deepfake' media?",
+"opts": ["Deep-sea underwater photography", "Synthetic audio, image, or video generated using deep-learning AI to convincingly mimic a real person's likeness or voice", "Hand-painted oil portraits", "Encrypted satellite telemetry"],
+"ans": 1,
+"tag": "Digital Literacy"
+},
+{
+"q": "In India, which statutory body regulates print media standards and journalistic ethics?",
+"opts": ["Press Council of India (PCI)", "AICTE", "NCTE", "TRAI"],
+"ans": 0,
+"tag": "Indian Media Regulation"
+},
+{
+"q": "What is 'Prasar Bharati' in India?",
+"opts": ["A private commercial film studio", "India's statutory autonomous public service broadcaster comprising Doordarshan and All India Radio (Akashvani)", "A telecom mobile network", "A newspaper printing union"],
+"ans": 1,
+"tag": "Indian Media Institutions"
+},
+{
+"q": "What is 'Community Radio' in India?",
+"opts": ["International shortwave broadcasts from London", "Low-power, non-profit local radio stations owned and operated by local communities/universities focusing on grassroots development, health, agriculture, and local culture", "Commercial FM stations playing only film songs", "Police wireless walkie-talkies"],
+"ans": 1,
+"tag": "Development Communication"
+},
+{
+"q": "Which Indian educational FM radio network was launched by IGNOU to broadcast educational programs across cities?",
+"opts": ["Gyan Vani", "Vividh Bharati", "Radio Mirchi", "Red FM"],
+"ans": 0,
+"tag": "Educational Media"
+},
+{
+"q": "'Development Communication' (a concept pioneered by Nora Quebral) is primarily concerned with:",
+"opts": ["Promoting luxury consumer brands", "Purposive, participatory communication aimed at advancing human development, poverty alleviation, health, literacy, and social equity", "Celebrity gossip journalism", "Stock market speculation"],
+"ans": 1,
+"tag": "Development Communication"
+},
+{
+"q": "What is 'Crisis Communication' in organizational management?",
+"opts": ["Spreading panic during an emergency", "Timely, transparent, accurate, and empathetic communication by an institution to protect stakeholders and maintain public trust during an unexpected emergency", "Deleting all social media accounts during a problem", "Blaming customers publicly"],
+"ans": 1,
+"tag": "Organizational Communication"
+}
+],
+"18": [
+{
+"q": "In cross-cultural communication, 'Ethnocentrism' acts as a major barrier because it involves:",
+"opts": ["Respecting all cultural traditions equally", "Judging other cultures solely by the standards of one's own culture and assuming one's own group is inherently superior", "Learning multiple foreign languages", "Studying world geography"],
+"ans": 1,
+"tag": "Intercultural Communication"
+},
+{
+"q": "What is 'Cultural Relativism' in intercultural communication?",
+"opts": ["Believing all cultures are identical", "Understanding and evaluating a culture's communication practices and values within its own cultural context rather than imposing external judgments", "Refusing to interact with foreigners", "Eliminating local dialects"],
+"ans": 1,
+"tag": "Intercultural Communication"
+},
+{
+"q": "Geert Hofstede's cultural dimensions theory includes 'Individualism vs. Collectivism'. In a 'Collectivist' culture, communication tends to prioritize:",
+"opts": ["Direct confrontation and individual self-promotion", "Group harmony, face-saving, indirect politeness, and communal relationships", "Zero non-verbal cues", "Written legal notices for every family dinner"],
+"ans": 1,
+"tag": "Intercultural Theories"
+},
+{
+"q": "What is 'Paraphrasing' in active interpersonal communication?",
+"opts": ["Repeating the speaker's exact words like a parrot", "Restating the speaker's core message in one's own words to verify accurate comprehension", "Interrupting to change the topic", "Writing a bibliography"],
+"ans": 1,
+"tag": "Active Listening"
+},
+{
+"q": "Which type of questioning in an interview or classroom invites detailed, descriptive explanations rather than a single-word 'Yes' or 'No'?",
+"opts": ["Closed-Ended Questions", "Open-Ended Questions", "Leading Questions", "Rhetorical Questions"],
+"ans": 1,
+"tag": "Questioning Techniques"
+},
+{
+"q": "In public speaking and classroom delivery, 'Vocal Variety' (modulating pitch, pace, volume, and strategic pauses) helps prevent:",
+"opts": ["Audience comprehension", "Monotony and listener fatigue", "Clear articulation", "Eye contact"],
+"ans": 1,
+"tag": "Verbal Delivery"
+},
+{
+"q": "What is 'Red Herring' vs 'Straw Man' in persuasive public communication?",
+"opts": ["Red Herring diverts attention to an irrelevant issue, whereas Straw Man distorts an opponent's actual argument to attack a weaker caricature", "Both are identical statistical formulas", "Both are non-verbal gestures", "Neither occurs in debates"],
+"ans": 0,
+"tag": "Rhetoric & Persuasion"
+},
+{
+"q": "In persuasive communication, 'Two-Sided Messages' (presenting both arguments for your position and briefly addressing counterarguments) are generally more effective than one-sided messages when:",
+"opts": ["The audience is well-educated or initially skeptical", "The audience is asleep", "The topic has zero complexity", "There is no time limit"],
+"ans": 0,
+"tag": "Persuasion Theory"
+},
+{
+"q": "What is 'Boomerang Effect' in persuasive mass communication?",
+"opts": ["A message achieves 100% instant compliance", "An overly aggressive or poorly framed persuasive message backfires, causing the audience to adopt the exact opposite attitude intended", "A wooden toy returning to the thrower", "A radio echo"],
+"ans": 1,
+"tag": "Media Effects"
+},
+{
+"q": "In classroom communication, 'Feedforward' (coined by I.A. Richards) refers to:",
+"opts": ["Grading final exam papers", "Previewing upcoming expectations, context, and structural signposts before delivering the main message so listeners are mentally prepared", "Looking backward at past mistakes", "Turning off the projector"],
+"ans": 1,
+"tag": "Communication Process"
+}
+],
+"19": [
+{
+"q": "Which model of communication introduced the concept of 'Field of Experience' as two overlapping circles between Source and Receiver?",
+"opts": ["Wilbur Schramm's Interactive Model (1954)", "Shannon-Weaver Linear Model", "Aristotle's Rhetoric Model", "Lasswell's 5W Model"],
+"ans": 0,
+"tag": "Models of Communication"
+},
+{
+"q": "Why does communication frequently break down when two people have zero overlap in their 'Fields of Experience'?",
+"opts": ["Because their vocal cords fail", "Because they lack shared language, cultural symbols, or background knowledge needed to decode each other's messages accurately", "Because the room is too bright", "Because written notes are too neat"],
+"ans": 1,
+"tag": "Communication Theory"
+},
+{
+"q": "In David Berlo's SMCR model, which four attributes of both the Source and the Receiver determine communication fidelity?",
+"opts": ["Communication Skills, Attitudes, Knowledge, and Social System/Culture", "Height, Weight, Age, and Income", "Hardware, Software, RAM, and CPU", "Paper, Ink, Font, and Margin"],
+"ans": 0,
+"tag": "Berlo's SMCR Model"
+},
+{
+"q": "What is 'Channel Richness' (Media Richness Theory by Daft and Lengel)?",
+"opts": ["The financial cost of buying a television", "The capacity of a communication medium to transmit multiple cues (verbal + non-verbal), provide immediate feedback, and handle ambiguous messages", "The number of TV channels on DTH", "High internet download speed"],
+"ans": 1,
+"tag": "Media Richness Theory"
+},
+{
+"q": "According to Media Richness Theory, which medium possesses the HIGHEST channel richness for resolving sensitive, complex interpersonal conflicts?",
+"opts": ["Face-to-Face conversation", "Bulk printed circular", "Automated SMS text", "Static notice board"],
+"ans": 0,
+"tag": "Media Richness Theory"
+},
+{
+"q": "What is 'Phatic Communion' in everyday classroom beginnings (e.g., a teacher greeting students warmly and asking about their well-being before starting the topic)?",
+"opts": ["Wasting instructional time", "Building psychological warmth, trust, and communicative readiness before cognitive content delivery", "Conducting a pop quiz", "Checking uniform buttons"],
+"ans": 1,
+"tag": "Classroom Rapport"
+},
+{
+"q": "In non-verbal communication, 'Olfactics' studies the communicative role of:",
+"opts": ["Eye movements", "Smell, scent, and fragrance", "Body posture", "Punctuality"],
+"ans": 1,
+"tag": "Non-Verbal Communication"
+},
+{
+"q": "What is 'Kinesic Mirroring' (Chameleon Effect) in interpersonal communication?",
+"opts": ["Looking into a pocket mirror while talking", "Subconsciously matching another person's posture, gestures, or speaking pace, which often signals and builds interpersonal rapport", "Mocking a speaker's accent", "Standing back-to-back"],
+"ans": 1,
+"tag": "Interpersonal Psychology"
+},
+{
+"q": "In organizational communication, what is an 'Ombudsman'?",
+"opts": ["A marketing advertisement designer", "An impartial, confidential official designated to investigate complaints, resolve disputes, and ensure fair communication within an institution", "A security guard", "A printing press operator"],
+"ans": 1,
+"tag": "Institutional Communication"
+},
+{
+"q": "Which of the following best describes 'Transactional' vs 'Interactional' models of communication?",
+"opts": ["Interactional views sender and receiver alternating turns, whereas Transactional recognizes simultaneous sending/receiving and mutual co-creation of meaning", "Transactional is strictly one-way without feedback", "Interactional uses only computers", "Both are identical to Aristotle's model"],
+"ans": 0,
+"tag": "Models of Communication"
+}
+],
+"20": [
+{
+"q": "In mass media studies, 'Third-Person Effect' (coined by W. Phillips Davison) refers to people's tendency to believe that:",
+"opts": ["Mass media messages have a much stronger persuasive or harmful effect on OTHER people than on themselves", "Only three people watch television", "Newspapers are written in the third person", "Radio is superior to TV"],
+"ans": 0,
+"tag": "Media Psychology"
+},
+{
+"q": "What is 'Agenda-Melding' in contemporary digital media research?",
+"opts": ["Melting old cassette tapes", "How audiences actively combine agendas from traditional media, social networks, and personal communities to match their own values", "Banning news channels", "Merging two printing presses"],
+"ans": 1,
+"tag": "New Media Theories"
+},
+{
+"q": "In journalism, what is the 'Inverted Pyramid' style of news writing?",
+"opts": ["Hiding the main news story in the very last sentence", "Placing the most crucial facts (Who, What, When, Where, Why) in the opening lead paragraph, followed by supporting details in descending order of importance", "Writing news stories in the shape of a triangle", "Using only poetry in newspapers"],
+"ans": 1,
+"tag": "Journalism Writing"
+},
+{
+"q": "What is 'Public Service Broadcasting' primarily mandated to prioritize?",
+"opts": ["Maximizing commercial soap-opera ratings", "Education, public information, cultural preservation, national integration, and serving underserved communities", "Political party campaigning", "Paid celebrity endorsements"],
+"ans": 1,
+"tag": "Mass Media"
+},
+{
+"q": "In classroom communication, 'Signposting' (using phrases like 'First, let us examine...', 'In contrast...', 'To summarize...') helps students by:",
+"opts": ["Confusing their note-taking", "Providing clear structural roadmaps that organize cognitive processing and retention", "Making the lecture longer", "Replacing visual diagrams"],
+"ans": 1,
+"tag": "Lecture Delivery"
+},
+{
+"q": "What is 'Communication Audit' in an educational institution or organization?",
+"opts": ["Checking financial tax receipts", "A systematic evaluation of an organization's internal and external communication channels, message clarity, bottlenecks, and stakeholder feedback", "Counting library books", "Testing classroom microphones"],
+"ans": 1,
+"tag": "Organizational Communication"
+},
+{
+"q": "Which barrier occurs when a student dismisses a guest speaker's valid ideas solely because of the speaker's regional accent or attire?",
+"opts": ["Mechanical Barrier", "Prejudice / Stereotyping Barrier", "Physical Distance Barrier", "Channel Noise"],
+"ans": 1,
+"tag": "Communication Barriers"
+},
+{
+"q": "In digital communication, what is 'Net Neutrality'?",
+"opts": ["Using neutral colors on websites", "The principle that Internet Service Providers (ISPs) must treat all internet data equally without blocking, throttling, or charging extra for specific websites or apps", "Turning off Wi-Fi at night", "Banning social media"],
+"ans": 1,
+"tag": "New Media Policy"
+},
+{
+"q": "What is 'Infodemic' (a term highlighted by WHO during global health emergencies)?",
+"opts": ["A shortage of medical textbooks", "An overabundance of information—both accurate and dangerously false—spreading rapidly online and making it hard for people to find trustworthy guidance", "A virus affecting computers only", "A new hospital software"],
+"ans": 1,
+"tag": "Digital & Health Communication"
+},
+{
+"q": "Which principle best summarizes ethical, effective communication in teaching and research?",
+"opts": ["Clarity, truthfulness, empathy, active listening, cultural respect, and openness to constructive feedback", "Persuading at any cost using half-truths", "One-way monologue without student questions", "Using complex jargon to intimidate beginners"],
+"ans": 0,
+"tag": "Communication Ethics"
+}
+]
+}
+}
