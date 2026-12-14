@@ -677,9 +677,342 @@
 "tag": "Classroom Dynamics"
 }
 ],
-"7": [],
-"8": [],
-"9": [],
+"7": [
+{
+"q": "According to Robert Gagne's 'Conditions of Learning' (Hierarchy of Learning), what is the simplest, foundational type of learning at the bottom of the 8-level hierarchy?",
+"opts": [
+"Problem Solving",
+"Signal Learning (Classical Conditioning)",
+"Concept Learning",
+"Rule Learning"
+],
+"ans": 1,
+"tag": "Gagne's Hierarchy"
+},
+{
+"q": "In Robert Gagne's 'Nine Events of Instruction', which event comes immediately FIRST at the start of a lesson?",
+"opts": [
+"Assessing performance",
+"Gaining attention of the learners",
+"Enhancing retention and transfer",
+"Providing learner guidance"
+],
+"ans": 1,
+"tag": "Instructional Design"
+},
+{
+"q": "In 'Problem-Based Learning' (PBL), the learning process begins with:",
+"opts": [
+"Memorizing a 20-page theoretical lecture first",
+"Presenting learners with an authentic, ill-structured real-world problem before formal instruction",
+"Taking a final multiple-choice exam",
+"Copying notes from the blackboard"
+],
+"ans": 1,
+"tag": "Teaching Methods"
+},
+{
+"q": "In 'Heuristic Method' of teaching (propounded by H. E. Armstrong), the student is placed in the position of a:",
+"opts": [
+"Passive note-taker",
+"Discoverer and independent investigator",
+"Silent listener",
+"Strict examiner"
+],
+"ans": 1,
+"tag": "Teaching Methods"
+},
+{
+"q": "Which teaching maxim recommends moving from 'concrete, tangible examples' to 'abstract concepts and rules'?",
+"opts": [
+"From Unknown to Known",
+"From Concrete to Abstract",
+"From Complex to Simple",
+"From Whole to Analysis"
+],
+"ans": 1,
+"tag": "Maxims of Teaching"
+},
+{
+"q": "In the 'ADDIE Model' of Instructional Systems Design, what do the five letters stand for?",
+"opts": [
+"Analyze, Design, Develop, Implement, Evaluate",
+"Assess, Direct, Deliver, Integrate, Examine",
+"Arrange, Draft, Discuss, Instruct, Educate",
+"Apply, Demonstrate, Define, Inspect, Explain"
+],
+"ans": 0,
+"tag": "Instructional Design"
+},
+{
+"q": "In 'Blended Learning', instruction combines:",
+"opts": [
+"Only printed textbooks and chalkboards",
+"Face-to-face classroom interaction with online digital learning activities",
+"Two different languages in every sentence",
+"Sports and music without academics"
+],
+"ans": 1,
+"tag": "Modern Pedagogy"
+},
+{
+"q": "'Scaffolding' in constructivist teaching refers to:",
+"opts": [
+"Permanent dependence on teacher-written answers",
+"Temporary, tailored support provided by a teacher or peer that is gradually withdrawn as the learner gains competence",
+"Building physical shelves in a library",
+"Giving extra homework as punishment"
+],
+"ans": 1,
+"tag": "Constructivism"
+},
+{
+"q": "Which learning style in Neil Fleming's 'VARK Model' describes learners who learn best through charts, diagrams, maps, and color-coded notes?",
+"opts": [
+"Auditory Learners",
+"Visual Learners",
+"Kinesthetic Learners",
+"Tactile-Only Learners"
+],
+"ans": 1,
+"tag": "Learner Characteristics"
+},
+{
+"q": "Which cognitive bias or barrier occurs when a learner struggles to solve a problem because they can only view an object in its traditional, customary use?",
+"opts": [
+"Metacognition",
+"Functional Fixedness",
+"Divergent Thinking",
+"Positive Transfer"
+],
+"ans": 1,
+"tag": "Learning Psychology"
+}
+],
+"8": [
+{
+"q": "The 'TPACK' framework (Mishra & Koehler) for effective technology integration in teaching combines which three core knowledge domains?",
+"opts": [
+"Technical, Practical, and Administrative Knowledge",
+"Technological, Pedagogical, and Content Knowledge",
+"Theoretical, Philosophical, and Cultural Knowledge",
+"Testing, Planning, and Assessment Knowledge"
+],
+"ans": 1,
+"tag": "ICT in Teaching"
+},
+{
+"q": "In Ruben Puentedura's 'SAMR Model' of educational technology integration, which level represents the highest transformation where technology allows for creation of previously inconceivable tasks?",
+"opts": [
+"Substitution",
+"Augmentation",
+"Modification",
+"Redefinition"
+],
+"ans": 3,
+"tag": "ICT in Teaching"
+},
+{
+"q": "What are 'Open Educational Resources' (OER)?",
+"opts": [
+"Paid copyrighted textbooks restricted to one university",
+"Freely accessible, openly licensed teaching, learning, and research materials that can be retained, reused, revised, remixed, and redistributed",
+"Confidential examination papers",
+"Password-protected private corporate software"
+],
+"ans": 1,
+"tag": "Digital Learning"
+},
+{
+"q": "Which Creative Commons license condition requires users to give appropriate credit to the original creator of an educational resource?",
+"opts": [
+"NC (Non-Commercial)",
+"BY (Attribution)",
+"ND (No Derivatives)",
+"SA (Share Alike)"
+],
+"ans": 1,
+"tag": "Open Education"
+},
+{
+"q": "In 'Gamification' of learning, teachers improve student engagement by incorporating:",
+"opts": [
+"Game-design elements like points, badges, levels, and leaderboards into non-game learning contexts",
+"Only commercial video games unrelated to the syllabus",
+"Removal of all learning objectives",
+"Strict silence throughout the semester"
+],
+"ans": 0,
+"tag": "Modern Pedagogy"
+},
+{
+"q": "According to the 'Zone of Emotional / Psychological Safety' in classroom management, students participate most actively when:",
+"opts": [
+"Mistakes are mocked in front of peers",
+"The teacher fosters mutual respect, constructive feedback, and openness to questions",
+"Only top-ranking students are allowed to speak",
+"Grades are announced publicly as punishment"
+],
+"ans": 1,
+"tag": "Classroom Management"
+},
+{
+"q": "What is 'Metacognition' in the context of effective student learning?",
+"opts": [
+"Memorizing dictionary definitions",
+"Thinking about one's own thinking—planning, monitoring, and evaluating one's own learning strategies",
+"Copying peer assignments",
+"Learning only through physical exercise"
+],
+"ans": 1,
+"tag": "Cognitive Psychology"
+},
+{
+"q": "According to Erik Erikson's stages of psychosocial development, college-aged young adults (18–25 years) primarily navigate the conflict of:",
+"opts": [
+"Trust vs. Mistrust",
+"Industry vs. Inferiority",
+"Intimacy vs. Isolation",
+"Integrity vs. Despair"
+],
+"ans": 2,
+"tag": "Learner Characteristics"
+},
+{
+"q": "In Benjamin Bloom's 'Psychomotor Domain' (as elaborated by Simpson/Dave), which level represents smooth, automatic, and effortless execution of a physical skill?",
+"opts": [
+"Imitation",
+"Manipulation",
+"Naturalization / Origination",
+"Perception"
+],
+"ans": 2,
+"tag": "Bloom's Taxonomy"
+},
+{
+"q": "'Peer Tutoring' as a classroom support strategy benefits learners primarily because:",
+"opts": [
+"The teacher never has to prepare lessons",
+"Both the tutor (through reinforcing mastery by explaining) and the tutee (through relatable, individualized help) gain deeper understanding",
+"It eliminates the need for textbooks",
+"It works only for postgraduate Ph.D. scholars"
+],
+"ans": 1,
+"tag": "Collaborative Learning"
+}
+],
+"9": [
+{
+"q": "In Item Analysis of an objective test, the 'Item Difficulty Index (p-value)' of 0.85 indicates that:",
+"opts": [
+"The item is extremely difficult and only 15% answered it correctly",
+"The item is relatively easy because 85% of test-takers answered it correctly",
+"The item has a negative discrimination index",
+"The item has 85 distractors"
+],
+"ans": 1,
+"tag": "Item Analysis"
+},
+{
+"q": "What does a positive 'Item Discrimination Index' (D) signify in test construction?",
+"opts": [
+"Low-scoring students answered the item correctly more often than high-scoring students",
+"High-scoring students answered the item correctly significantly more often than low-scoring students",
+"Every student guessed the answer randomly",
+"The question contains grammatical errors"
+],
+"ans": 1,
+"tag": "Item Analysis"
+},
+{
+"q": "In '360-Degree Feedback' in higher education institutions, a teacher's performance is evaluated by:",
+"opts": [
+"Only the university Vice-Chancellor",
+"Multiple stakeholders including students, peers, department heads, and self-appraisal",
+"External parents alone",
+"Automated attendance machines only"
+],
+"ans": 1,
+"tag": "Teacher Evaluation"
+},
+{
+"q": "'Prognostic Evaluation' is primarily designed to:",
+"opts": [
+"Diagnose past medical illnesses",
+"Predict a learner's future academic success or readiness for a specific course or career",
+"Grade final semester lab notebooks",
+"Calculate library late fees"
+],
+"ans": 1,
+"tag": "Evaluation Systems"
+},
+{
+"q": "In 'Authentic Assessment', learners are asked to:",
+"opts": [
+"Fill in OMR bubbles for isolated facts only",
+"Perform meaningful real-world tasks that demonstrate practical application of knowledge and skills",
+"Recite definitions verbatim from memory",
+"Complete speed-typing drills"
+],
+"ans": 1,
+"tag": "Assessment Innovations"
+},
+{
+"q": "Which evaluation bias occurs when a grader tends to assign average scores to almost all students, avoiding both very high and very low marks?",
+"opts": [
+"Generosity Error",
+"Severity Error",
+"Error of Central Tendency",
+"Contrast Effect"
+],
+"ans": 2,
+"tag": "Evaluation Biases"
+},
+{
+"q": "In 'Absolute Grading' vs. 'Relative Grading', how are grades assigned in Relative Grading?",
+"opts": [
+"Based on fixed pre-determined percentage cutoffs (e.g., 90% = A+)",
+"Based on a student's percentile rank or standing relative to the class distribution (grading on a curve)",
+"Based on alphabetical order of student names",
+"Based solely on class attendance"
+],
+"ans": 1,
+"tag": "Grading Systems"
+},
+{
+"q": "What is the main goal of 'Outcome-Based Education' (OBE)?",
+"opts": [
+"Focusing strictly on the number of lecture hours delivered by faculty",
+"Clearly defining measurable Program Outcomes (POs) and Course Outcomes (COs) that students must demonstrate upon completion",
+"Eliminating all practical laboratory work",
+"Standardizing identical timetables across all countries"
+],
+"ans": 1,
+"tag": "Higher Ed Curriculum"
+},
+{
+"q": "'Double-Blind Grading' of examination scripts helps ensure:",
+"opts": [
+"Faster printing of question papers",
+"High objectivity by concealing both the student's identity from the evaluator and the evaluator's identity from the student",
+"Higher pass percentages for all candidates",
+"Elimination of syllabus revisions"
+],
+"ans": 1,
+"tag": "Assessment Quality"
+},
+{
+"q": "In 'Self-Assessment' and 'Peer-Assessment', students develop critical evaluative judgment primarily by:",
+"opts": [
+"Awarding themselves 100% marks automatically",
+"Applying clear rubric criteria to review their own and classmates' work constructively",
+"Ignoring teacher feedback completely",
+"Skipping summative examinations"
+],
+"ans": 1,
+"tag": "Assessment Innovations"
+}
+],
 "10": [],
 "11": [],
 "12": [],
