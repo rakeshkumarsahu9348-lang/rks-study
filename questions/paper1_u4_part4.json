@@ -1,0 +1,636 @@
+{
+"app": "RKS study (UGC/NET/JRF)",
+"paperKey": "paper1",
+"unitNumber": 4,
+"unitTitle": "Unit 4: Communication (Part 4: Sets 21-30 = 100 Unique MCQs)",
+"sets": {
+"21": [
+{
+"q": "In Wilbur Schramm's Interactive Model of Communication, what term describes the process of interpreting and attaching personal meaning to a received message?",
+"opts": ["Encoding", "Decoding", "Channeling", "Gatekeeping"],
+"ans": 1,
+"tag": "Models of Communication"
+},
+{
+"q": "Which communication theorist proposed the 'Mathematical Theory of Communication' alongside Warren Weaver while working at Bell Telephone Laboratories?",
+"opts": ["Claude Shannon", "Marshall McLuhan", "Harold Lasswell", "George Gerbner"],
+"ans": 0,
+"tag": "Communication Theorists"
+},
+{
+"q": "In Charles Osgood and Wilbur Schramm's Circular Model of Communication, both participants act equally as:",
+"opts": ["Passive listeners only", "Encoder, Interpreter, and Decoder in a continuous loop", "One-way broadcasters", "Hardware transmitters"],
+"ans": 1,
+"tag": "Models of Communication"
+},
+{
+"q": "Which model of communication specifically highlights 'Noise' as semantic, physical, physiological, and psychological interference occurring simultaneously throughout an interaction?",
+"opts": ["Aristotle's Model", "Barnlund's Transactional Model", "Lasswell's Linear Formula", "Plato's Cave Allegory"],
+"ans": 1,
+"tag": "Models of Communication"
+},
+{
+"q": "When a university Vice-Chancellor addresses all 2,000 students at a convocation ceremony using a podium microphone, the communication setting is primarily:",
+"opts": ["Intrapersonal", "Dyadic", "Public Communication", "Small-Group Brainstorming"],
+"ans": 2,
+"tag": "Levels of Communication"
+},
+{
+"q": "In the '7 Cs of Effective Communication', 'Courtesy' primarily requires the sender to:",
+"opts": ["Use aggressive, commanding language", "Be polite, respectful, empathetic, and considerate of the receiver's perspective and feelings", "Omit salutations completely", "Use complicated legal jargon"],
+"ans": 1,
+"tag": "Effective Communication"
+},
+{
+"q": "What does 'Completeness' in the 7 Cs of Communication ensure?",
+"opts": ["Writing at least 50 pages for every email", "Providing all necessary facts, context, and call-to-action details so the receiver can respond without confusion", "Using only one-word replies", "Hiding key deadlines"],
+"ans": 1,
+"tag": "Effective Communication"
+},
+{
+"q": "Which type of communication occurs when an individual talks to themselves silently to rehearse an upcoming interview or solve a moral dilemma?",
+"opts": ["Mass Communication", "Intrapersonal Communication", "Intercultural Broadcast", "Organizational Upward Flow"],
+"ans": 1,
+"tag": "Types of Communication"
+},
+{
+"q": "In Roman Jakobson's model of communication, which element corresponds to the 'Phatic Function' (e.g., saying 'Hello, can you hear me clearly?')?",
+"opts": ["Context", "Contact (Physical and psychological channel connection)", "Code", "Addresser"],
+"ans": 1,
+"tag": "Communication Functions"
+},
+{
+"q": "Which of the following best defines 'Communication Fidelity'?",
+"opts": ["Loudness of a loudspeaker", "The degree of accuracy with which the receiver decodes the exact meaning intended by the sender", "Speed of internet download", "Number of words spoken per minute"],
+"ans": 1,
+"tag": "Communication Concepts"
+}
+],
+"22": [
+{
+"q": "In non-verbal communication, facial expressions of universal emotions (happiness, sadness, anger, fear, surprise, disgust) were cross-culturally researched by:",
+"opts": ["Paul Ekman", "Edward T. Hall", "Marshall McLuhan", "Noam Chomsky"],
+"ans": 0,
+"tag": "Non-Verbal Communication"
+},
+{
+"q": "'Micro-expressions' in non-verbal communication are:",
+"opts": ["Microscopic handwriting styles", "Brief, involuntary facial expressions lasting a fraction of a second that reveal concealed emotions", "Prepared stage smiles", "Hand gestures used in sign language"],
+"ans": 1,
+"tag": "Kinesics"
+},
+{
+"q": "In Kinesics, gestures used to control the flow of conversation—such as raising a hand to take a turn speaking or nodding to encourage someone to continue—are called:",
+"opts": ["Emblems", "Regulators", "Adaptors", "Illustrators"],
+"ans": 1,
+"tag": "Kinesics"
+},
+{
+"q": "According to Edward T. Hall's Proxemics, 'Social Distance' (4 to 12 feet) is typically maintained during:",
+"opts": ["Whispering secrets to a close family member", "Impersonal business interactions, workplace meetings, and casual acquaintances", "Delivering a stadium speech", "Hugging a lifelong friend"],
+"ans": 1,
+"tag": "Proxemics"
+},
+{
+"q": "Which paralinguistic feature refers to the clarity and distinctness with which a speaker pronounces consonants and vowels?",
+"opts": ["Pitch", "Articulation / Enunciation", "Tempo", "Volume"],
+"ans": 1,
+"tag": "Paralanguage"
+},
+{
+"q": "In classroom communication, a teacher's deliberate 3-second 'Strategic Pause' immediately after asking a thought-provoking question serves to:",
+"opts": ["Show the teacher forgot the lecture", "Signal importance, allow cognitive processing time, and invite deeper student responses", "Punish the class with awkward silence", "End the class early"],
+"ans": 1,
+"tag": "Paralanguage & Classroom"
+},
+{
+"q": "In non-verbal communication, 'Territoriality' refers to:",
+"opts": ["International border wars only", "How individuals claim, mark, and defend personal spaces such as a favorite library desk or classroom seat", "Vocal volume levels", "Time management"],
+"ans": 1,
+"tag": "Proxemics"
+},
+{
+"q": "Which of the following is an example of 'Environmental / Physical Factor' in non-verbal communication?",
+"opts": ["Classroom seating layout, lighting, temperature, and acoustic design affecting interaction comfort", "Dictionary definitions of verbs", "Grammar tenses", "Silent reading"],
+"ans": 0,
+"tag": "Non-Verbal Context"
+},
+{
+"q": "When non-verbal cues contradict verbal words (for example, a teacher says 'I welcome your questions' while crossing arms tightly and frowning), students experience:",
+"opts": ["Message Congruence", "Mixed / Double-Bind Messages, typically trusting the non-verbal cue", "Semantic Clarity", "Acoustic Resonance"],
+"ans": 1,
+"tag": "Non-Verbal Dynamics"
+},
+{
+"q": "In Indian classical aesthetics ('Natyashastra' by Bharata Muni), expressive physical gestures and facial expressions used to communicate emotion are termed:",
+"opts": ["Angika and Sattvika Abhinaya", "Shabda Pramana", "Nyaya Syllogism", "Upamana"],
+"ans": 0,
+"tag": "Indian Communication Heritage"
+}
+],
+"23": [
+{
+"q": "In Keith Davis's classification of organizational grapevine chains, the 'Single-Strand Chain' operates when:",
+"opts": ["Person A tells B, who tells C, who tells D in a linear sequence", "One person broadcasts news to 100 people at once", "Only the Principal sends official emails", "Nobody shares any information"],
+"ans": 0,
+"tag": "Grapevine Networks"
+},
+{
+"q": "In organizational grapevine networks, the 'Gossip Chain' occurs when:",
+"opts": ["One central individual actively seeks out and spreads interesting news to everyone they encounter", "Information travels strictly down a military hierarchy", "Messages are encrypted", "Only written memos are allowed"],
+"ans": 0,
+"tag": "Grapevine Networks"
+},
+{
+"q": "Which small-group communication network (Leavitt's model) allows each member to communicate only with the two people sitting immediately next to them?",
+"opts": ["Wheel Network", "Circle Network", "All-Channel Network", "Y-Network"],
+"ans": 1,
+"tag": "Communication Networks"
+},
+{
+"q": "What is 'Status / Hierarchical Barrier' in organizational communication?",
+"opts": ["A broken internet router", "Subordinates hesitating to share honest feedback or problems upward due to fear of authority or status differences", "Loud construction noise", "Poor eyesight"],
+"ans": 1,
+"tag": "Organizational Barriers"
+},
+{
+"q": "'Bypassing' as a semantic barrier in communication happens when:",
+"opts": ["Two people use the exact same word but attach completely different meanings to it (or different words for the same meaning)", "A highway bypass is constructed", "Emails go to spam", "A speaker talks too softly"],
+"ans": 0,
+"tag": "Semantic Barriers"
+},
+{
+"q": "What is 'Polarization' (All-or-Nothing Thinking) as a language barrier in communication?",
+"opts": ["Using balanced nuanced language", "Describing complex realities in extreme black-and-white terms (e.g., 'either total success or total failure') ignoring middle ground", "Studying Earth's North and South Poles", "Using polaroid cameras"],
+"ans": 1,
+"tag": "Language Barriers"
+},
+{
+"q": "In organizational communication, 'Boundary Spanners' are individuals who:",
+"opts": ["Build brick walls around offices", "Link an organization with its external environment, stakeholders, and partner institutions through active information exchange", "Block incoming phone calls", "Audit electricity bills"],
+"ans": 1,
+"tag": "Organizational Communication"
+},
+{
+"q": "What is 'Upward Distortion' in institutional reporting?",
+"opts": ["Loudspeakers pointing at the ceiling", "Exaggerating successes and hiding operational failures as reports move up the administrative ladder", "Accurate financial auditing", "Downward policy memos"],
+"ans": 1,
+"tag": "Organizational Barriers"
+},
+{
+"q": "Which strategy best reduces rumor-mongering in a college or university during exam schedule changes?",
+"opts": ["Remaining completely silent for two weeks", "Issuing prompt, transparent, official notices across verified student channels and holding brief Q&A updates", "Punishing students for asking questions", "Deleting the college website"],
+"ans": 1,
+"tag": "Institutional Communication"
+},
+{
+"q": "What is 'Cross-Functional Communication' in an educational institution?",
+"opts": ["Collaborative communication across different departments (e.g., Library, Examination Cell, IT, and Teaching Faculty) to achieve shared student outcomes", "Arguing in staff rooms", "One-way lecture dictation", "Intrapersonal journaling"],
+"ans": 0,
+"tag": "Organizational Communication"
+}
+],
+"24": [
+{
+"q": "In classroom communication, 'Active Listening' follows which effective sequence of stages (HURIER model by Judi Brownell)?",
+"opts": ["Hearing → Understanding → Remembering → Interpreting → Evaluating → Responding", "Responding → Hearing → Forgetting → Judging → Sleeping → Exiting", "Evaluating → Hearing → Interrupting → Arguing → Leaving", "Memorizing → Copying → Grading → Submitting"],
+"ans": 0,
+"tag": "Listening Process"
+},
+{
+"q": "What is 'Selective Listening' in a classroom?",
+"opts": ["Listening intently to the entire lecture", "Paying attention only to parts of a message that match one's immediate interest or exam tips while tuning out the rest", "Taking verbatim shorthand notes", "Listening with headphones"],
+"ans": 1,
+"tag": "Listening Barriers"
+},
+{
+"q": "'Defensive Listening' occurs when a listener:",
+"opts": ["Asks clarifying questions politely", "Interprets innocent comments or constructive feedback as personal attacks and reacts with hostility or excuses", "Summarizes the teacher's main point", "Maintains attentive eye contact"],
+"ans": 1,
+"tag": "Listening Barriers"
+},
+{
+"q": "What is 'Ambushing' as a poor listening habit?",
+"opts": ["Listening carefully solely to collect ammunition to attack or criticize the speaker rather than understand their message", "Taking notes in a notebook", "Sitting in the front row", "Asking for examples"],
+"ans": 0,
+"tag": "Listening Barriers"
+},
+{
+"q": "In classroom communication, 'Scaffolding Dialogue' involves a teacher:",
+"opts": ["Giving students the final answer immediately without letting them think", "Asking guiding prompts and hints that help learners build answers step-by-step from their existing knowledge", "Lecturing nonstop for 60 minutes", "Ignoring wrong answers completely"],
+"ans": 1,
+"tag": "Classroom Pedagogy"
+},
+{
+"q": "Why is 'Constructive Feedback' in a classroom described as 'behavior-focused rather than person-focused'?",
+"opts": ["It labels the student as 'lazy' or 'weak'", "It addresses specific aspects of the student's work/answer and how to improve it, preserving the student's self-worth", "It gives everyone 10/10 marks", "It avoids pointing out any mistakes"],
+"ans": 1,
+"tag": "Classroom Feedback"
+},
+{
+"q": "What is 'Classroom Hegemony' in critical communication pedagogy?",
+"opts": ["Equal democratic dialogue among all students", "Domination of classroom discourse by a single authoritative voice or elite dialect that silences marginalized student perspectives", "Using smart projectors", "Group project teamwork"],
+"ans": 1,
+"tag": "Critical Pedagogy"
+},
+{
+"q": "'Dialogic Teaching' (pioneered by Robin Alexander) emphasizes:",
+"opts": ["Rote chanting of answers in unison", "Collective, reciprocal, supportive, cumulative, and purposeful classroom talk that co-constructs understanding", "Silent individual worksheet completion", "Strict one-way teacher monologue"],
+"ans": 1,
+"tag": "Classroom Communication"
+},
+{
+"q": "In virtual online classrooms (Zoom/Google Meet), 'Zoom Fatigue' is largely caused by:",
+"opts": ["Excessive physical running", "Intense sustained close-up eye gaze, reduced natural non-verbal cues, cognitive overload, and self-view distraction", "Lack of internet cables", "Too much outdoor sunlight"],
+"ans": 1,
+"tag": "Digital Classroom Communication"
+},
+{
+"q": "How can an educator minimize 'Cognitive Overload' during a live online lecture?",
+"opts": ["Speak rapidly for two hours without breaks or visuals", "Chunk content into 12–15 minute segments interspersed with interactive polls, clear visuals, and Q&A pauses", "Display dense 200-word paragraphs on every slide", "Keep all student microphones unmuted simultaneously"],
+"ans": 1,
+"tag": "Online Pedagogy"
+}
+],
+"25": [
+{
+"q": "In Mass Communication theory, 'Knowledge Gap Hypothesis' (Tichenor, Donohue, and Olien, 1970) states that as mass media infuse more information into society:",
+"opts": ["Everyone learns at the exact same speed", "Segments with higher socioeconomic status and education acquire information faster than lower-status segments, widening the knowledge gap", "Illiteracy disappears overnight", "Newspapers stop printing news"],
+"ans": 1,
+"tag": "Mass Media Theories"
+},
+{
+"q": "What does 'Priming' in mass media psychology refer to?",
+"opts": ["Painting television studio walls", "How media coverage of specific issues activates related thoughts in audiences' minds, influencing the criteria by which they judge political leaders", "Charging camera batteries", "Printing front-page headlines in red ink"],
+"ans": 1,
+"tag": "Media Effects"
+},
+{
+"q": "In Stuart Hall's 'Encoding/Decoding' model of media reception, an audience member who understands the media message's intended meaning but rejects or reinterprets it from an alternative social viewpoint is practicing:",
+"opts": ["Dominant-Hegemonic Reading", "Oppositional Reading", "Passive Absorption", "Technical Encoding"],
+"ans": 1,
+"tag": "Cultural Studies & Media"
+},
+{
+"q": "According to Stuart Hall, 'Negotiated Reading' occurs when an audience:",
+"opts": ["Blindly accepts every media claim", "Acknowledges the dominant media message generally while adapting or questioning parts of it based on local lived experience", "Refuses to watch television", "Writes news scripts"],
+"ans": 1,
+"tag": "Cultural Studies & Media"
+},
+{
+"q": "What is 'Media Imperialism' (Cultural Imperialism)?",
+"opts": ["Local folk artists performing in villages", "The dominance of global media flows, entertainment, and cultural values by a few powerful nations over developing societies", "Public library book exchanges", "Community radio broadcasting"],
+"ans": 1,
+"tag": "Global Communication"
+},
+{
+"q": "The 'MacBride Commission Report' (1980), published by UNESCO under the title 'Many Voices, One World', advocated for:",
+"opts": ["Monopolizing global news agencies", "A New World Information and Communication Order (NWICO) promoting balanced, democratic, and pluralistic global communication", "Banning regional languages", "Privatizing all public radio"],
+"ans": 1,
+"tag": "International Communication"
+},
+{
+"q": "What is 'Sensationalism' in broadcast journalism?",
+"opts": ["In-depth investigative documentary reporting", "Exaggerating drama, shock, and emotional conflict in news presentation to attract higher TRPs and clicks at the expense of accuracy", "Calm weather forecasting", "Publishing peer-reviewed journals"],
+"ans": 1,
+"tag": "Media Ethics"
+},
+{
+"q": "What is 'Paid News' in media ethics?",
+"opts": ["Buying a daily newspaper at a newsstand", "Advertisements or political/corporate propaganda disguised as objective editorial news in exchange for money", "Paying salaries to journalists", "Subscribing to an academic database"],
+"ans": 1,
+"tag": "Media Ethics"
+},
+{
+"q": "In Indian broadcasting, what does 'TRP' stand for?",
+"opts": ["Television Rating Point", "Technical Radio Protocol", "Telecom Regulatory Policy", "Transmission Relay Power"],
+"ans": 0,
+"tag": "Broadcast Media"
+},
+{
+"q": "Which independent agency measures Television Rating Points (TRP) in India?",
+"opts": ["BARC (Broadcast Audience Research Council)", "ISRO", "UGC", "NAAC"],
+"ans": 0,
+"tag": "Indian Media Institutions"
+}
+],
+"26": [
+{
+"q": "In intercultural communication, 'Low-Context Cultures' (such as the USA, Germany, and Scandinavia) rely primarily on:",
+"opts": ["Unspoken hints and shared family history", "Explicit, direct, literal, and detailed verbal/written expression where meaning resides in the words themselves", "Purely silent gestures", "Mythological riddles"],
+"ans": 1,
+"tag": "Intercultural Communication"
+},
+{
+"q": "Geert Hofstede's cultural dimension 'Power Distance' measures:",
+"opts": ["The voltage of office power lines", "The extent to which less powerful members of institutions and organizations accept and expect that power is distributed unequally", "The distance between two cities", "Internet signal range"],
+"ans": 1,
+"tag": "Cultural Dimensions"
+},
+{
+"q": "In a 'High Power Distance' classroom culture, students typically:",
+"opts": ["Address professors by first names and debate openly as equals", "Show formal deference to teachers, rarely contradict authority publicly, and wait to be invited to speak", "Grade their own final exams", "Ignore all classroom rules"],
+"ans": 1,
+"tag": "Intercultural Classroom"
+},
+{
+"q": "What is 'Culture Shock' when a student or scholar moves to an unfamiliar cultural environment?",
+"opts": ["An electric shock from lab equipment", "Disorientation, anxiety, and frustration caused by encountering unfamiliar social norms, language cues, and daily expectations", "Instant mastery of a foreign language", "Joyful excitement without any adjustment stress"],
+"ans": 1,
+"tag": "Intercultural Adaptation"
+},
+{
+"q": "What is 'Code-Mixing' as distinct from 'Code-Switching' in sociolinguistics?",
+"opts": ["Code-mixing embeds words or phrases from one language inside a sentence of another language, whereas code-switching alternates between languages across sentences or clauses", "Both refer to computer encryption", "Code-mixing is illegal in schools", "Neither occurs in India"],
+"ans": 0,
+"tag": "Sociolinguistics"
+},
+{
+"q": "In communication theory, 'Uncertainty Reduction Theory' (developed by Charles Berger) proposes that when strangers first meet, their primary communication goal is to:",
+"opts": ["Hide all information forever", "Gather information to reduce uncertainty and predict the other person's behavior and attitudes", "Start an immediate argument", "Avoid eye contact completely"],
+"ans": 1,
+"tag": "Interpersonal Theories"
+},
+{
+"q": "What is 'Communication Accommodation Theory' (developed by Howard Giles)?",
+"opts": ["Booking hotel rooms for conference speakers", "How people adjust ('converge' or 'diverge') their speech rate, accent, vocabulary, and non-verbal behavior to align with or distance themselves from conversation partners", "Building larger classrooms", "Translating textbooks into Braille"],
+"ans": 1,
+"tag": "Interpersonal Theories"
+},
+{
+"q": "In Communication Accommodation Theory, 'Convergence' occurs when a teacher:",
+"opts": ["Uses overly complex academic jargon to show superiority", "Adapts their vocabulary, pace, and examples to match students' comprehension level to build rapport", "Speaks in a foreign language students do not know", "Ignores student questions"],
+"ans": 1,
+"tag": "Classroom Accommodation"
+},
+{
+"q": "What is 'Stereotyping' in intercultural and interpersonal communication?",
+"opts": ["Using stereo speakers in an auditorium", "Overgeneralizing rigid, simplified beliefs about an entire group of people and applying them blindly to every individual member", "Celebrating cultural diversity", "Conducting statistical surveys"],
+"ans": 1,
+"tag": "Communication Barriers"
+},
+{
+"q": "Which communication skill is most vital for resolving interpersonal conflict constructively ('Win-Win Collaboration')?",
+"opts": ["Personal insults and blaming ('You always...')", "Using non-defensive 'I-statements', active empathetic listening, and focusing on shared interests rather than rigid positions", "Walking out and slamming doors", "Refusing to listen"],
+"ans": 1,
+"tag": "Conflict Resolution"
+}
+],
+"27": [
+{
+"q": "In persuasive communication, Aristotle's 'Ethos' is strengthened when a speaker demonstrates:",
+"opts": ["Loud shouting and emotional anger", "Phronesis (practical wisdom), Arete (moral virtue/integrity), and Eunoia (goodwill toward the audience)", "Complex mathematical equations only", "Expensive designer clothing"],
+"ans": 1,
+"tag": "Rhetoric & Persuasion"
+},
+{
+"q": "According to Petty and Cacioppo's 'Elaboration Likelihood Model' (ELM) of persuasion, the 'Central Route' to persuasion occurs when the audience:",
+"opts": ["Is distracted and persuaded merely by celebrity attractiveness or catchy music", "Carefully scrutinizes the logical quality, evidence, and merits of the arguments, leading to durable attitude change", "Flips a coin to decide", "Ignores the message completely"],
+"ans": 1,
+"tag": "Persuasion Theory"
+},
+{
+"q": "In the Elaboration Likelihood Model (ELM), persuasion via the 'Peripheral Route' relies on:",
+"opts": ["Deep statistical analysis", "Superficial cues such as speaker attractiveness, catchy slogans, or source fame when motivation or ability to process is low", "Peer-reviewed research papers", "Formal syllogisms"],
+"ans": 1,
+"tag": "Persuasion Theory"
+},
+{
+"q": "What is 'Inoculation Theory' in persuasion (developed by William McGuire)?",
+"opts": ["Giving medical vaccines in hospitals", "Exposing an audience to weakened counterarguments along with refutations beforehand so they build resistance against stronger future persuasion", "Banning all opposing viewpoints", "Repeating a slogan 1,000 times"],
+"ans": 1,
+"tag": "Persuasion Theory"
+},
+{
+"q": "In public communication, 'Cognitive Dissonance' (Leon Festinger) occurs when:",
+"opts": ["Two microphones produce acoustic feedback", "A person experiences psychological discomfort from holding two conflicting beliefs or behaving inconsistently with their attitudes", "A speaker speaks two languages fluently", "An audience applauds loudly"],
+"ans": 1,
+"tag": "Communication Psychology"
+},
+{
+"q": "What is 'Confirmation Bias' in media consumption?",
+"opts": ["Fact-checking every news claim against multiple independent sources", "Seeking out, interpreting, and remembering information that confirms one's preexisting beliefs while ignoring contradictory evidence", "Confirming train ticket bookings", "Editing academic journals"],
+"ans": 1,
+"tag": "Media Psychology"
+},
+{
+"q": "In digital journalism and social media, what is 'Clickbait'?",
+"opts": ["A fishing hook", "Sensationalized, misleading, or curiosity-gap headlines designed primarily to attract clicks and ad revenue rather than inform accurately", "An antivirus software tool", "A peer-reviewed abstract"],
+"ans": 1,
+"tag": "New Media Literacy"
+},
+{
+"q": "What is 'Astroturfing' in modern digital public relations and political communication?",
+"opts": ["Laying artificial grass on sports fields", "Disguising coordinated, sponsored corporate or political campaigns to look like spontaneous grassroots citizen support", "Gardening tutorials on YouTube", "Satellite weather mapping"],
+"ans": 1,
+"tag": "Digital Propaganda"
+},
+{
+"q": "What is 'Fact-Checking' in contemporary journalism?",
+"opts": ["Inventing dramatic rumors", "Systematically verifying public claims, viral images, and statistics against primary evidence and reliable sources before or after publication", "Checking spelling errors only", "Counting newspaper pages"],
+"ans": 1,
+"tag": "Journalism Standards"
+},
+{
+"q": "Which Indian government initiative operates a dedicated Fact Check Unit to counter viral misinformation about government policies?",
+"opts": ["PIB (Press Information Bureau) Fact Check", "IRCTC", "AICTE", "NCTE"],
+"ans": 0,
+"tag": "Indian Media Institutions"
+}
+],
+"28": [
+{
+"q": "In organizational and educational communication, what is a 'Standard Operating Procedure' (SOP)?",
+"opts": ["An informal rumor", "A clear, step-by-step written instruction document ensuring uniform, accurate execution of routine institutional processes", "A creative poem", "A personal diary"],
+"ans": 1,
+"tag": "Written Communication"
+},
+{
+"q": "What is the key difference between 'Minutes of a Meeting' and an 'Agenda'?",
+"opts": ["An Agenda is circulated BEFORE the meeting listing topics to be discussed, whereas Minutes are recorded AFTER the meeting documenting decisions and action items", "Both are identical", "Minutes are written before the meeting starts", "An Agenda lists only attendance signatures"],
+"ans": 0,
+"tag": "Business & Academic Writing"
+},
+{
+"q": "In formal email communication, why is a clear, specific 'Subject Line' essential?",
+"opts": ["It makes the email file heavier", "It immediately communicates the email's purpose, helps the recipient prioritize, and makes future searching easy", "It replaces the email body completely", "It hides the sender's address"],
+"ans": 1,
+"tag": "Digital Etiquette"
+},
+{
+"q": "What is 'Redundancy' vs 'Noise' in Shannon and Weaver's information theory?",
+"opts": ["Noise adds unwanted uncertainty/distortion, whereas planned Redundancy repeats key elements to combat noise and ensure accurate reception", "Both destroy communication", "Redundancy is illegal in teaching", "Noise improves message clarity"],
+"ans": 0,
+"tag": "Information Theory"
+},
+{
+"q": "In classroom communication, 'Multimodal Communication' refers to:",
+"opts": ["Using only chalk and talk", "Combining multiple semiotic modes—spoken words, written text, diagrams, gestures, audio, and interactive visuals—to enhance comprehension", "Teaching five different subjects simultaneously", "Speaking in a monotone voice"],
+"ans": 1,
+"tag": "Multimodal Pedagogy"
+},
+{
+"q": "What is 'Visual Literacy' in modern education?",
+"opts": ["Having 20/20 eyesight", "The ability to critically read, interpret, evaluate, and create meaning from charts, infographics, photographs, and videos", "Memorizing eye charts", "Printing black-and-white books"],
+"ans": 1,
+"tag": "Media & Visual Literacy"
+},
+{
+"q": "In public speaking, what is 'Extemporaneous Delivery'?",
+"opts": ["Reading every word stiffly from a manuscript without looking up", "Speaking conversationally from carefully prepared key-point notes/outline rather than memorizing or reading verbatim", "Speaking with zero preparation on an unknown topic", "Reciting a memorized poem"],
+"ans": 1,
+"tag": "Public Speaking"
+},
+{
+"q": "What is 'Manuscript Delivery' best suited for in formal communication?",
+"opts": ["Casual cafeteria chats", "High-stakes diplomatic addresses, legal statements, or televised broadcasts where exact wording and timing are critical", "Improvised comedy", "Kindergarten storytelling"],
+"ans": 1,
+"tag": "Public Speaking"
+},
+{
+"q": "In group communication, what is 'Groupthink' (coined by Irving Janis)?",
+"opts": ["Creative brainstorming that welcomes dissent", "A psychological phenomenon where desire for harmony and conformity in a cohesive group overrides realistic appraisal of alternatives, leading to flawed decisions", "Individual silent study", "Democratic voting"],
+"ans": 1,
+"tag": "Group Dynamics"
+},
+{
+"q": "How can a chairperson or teacher prevent 'Groupthink' during academic committee discussions?",
+"opts": ["Punish anyone who disagrees with the leader", "Appoint a 'Devil's Advocate', invite anonymous feedback, and encourage critical evaluation of alternative viewpoints before consensus", "End meetings in 2 minutes without discussion", "Exclude junior faculty from speaking"],
+"ans": 1,
+"tag": "Group Communication"
+}
+],
+"29": [
+{
+"q": "In Indian communication history, which was the very first newspaper published in India (1780, in Calcutta)?",
+"opts": ["Samachar Darpan", "Hicky's Bengal Gazette", "Utkal Deepika", "The Hindu"],
+"ans": 1,
+"tag": "Indian Media History"
+},
+{
+"q": "Which was the first Odia newspaper, launched in August 1866 under the editorship of Karmaveer Gourishankar Ray?",
+"opts": ["Utkal Sahitya", "Utkal Deepika", "Sambalpur Hiteishini", "Samaja"],
+"ans": 1,
+"tag": "Odisha Media History"
+},
+{
+"q": "What is 'All India Radio' (AIR) officially known as since 1956?",
+"opts": ["Doordarshan", "Akashvani", "Gyan Vani", "Prasar Bharati"],
+"ans": 1,
+"tag": "Indian Broadcasting"
+},
+{
+"q": "In India, television broadcasting began experimentally in New Delhi in September 1959 primarily with the objective of:",
+"opts": ["Commercial soap operas", "Social education, rural development, and community awareness", "24-hour sports telecasts", "International stock market tickers"],
+"ans": 1,
+"tag": "Indian Broadcasting"
+},
+{
+"q": "What is 'Participatory Communication' in rural and social development?",
+"opts": ["Top-down government orders broadcasted without local consultation", "Two-way horizontal dialogue empowering local communities to define their own development priorities and co-create media messages", "Commercial billboard advertising", "One-way radio lectures"],
+"ans": 1,
+"tag": "Development Communication"
+},
+{
+"q": "In health communication, what is 'Edutainment' (Entertainment-Education)?",
+"opts": ["Purely violent action movies", "Purposefully embedding educational and social-health messages (such as immunization, hygiene, or literacy) into engaging radio dramas, TV serials, or folk theatre", "Banning all entertainment", "Textbook rote memorization"],
+"ans": 1,
+"tag": "Development Communication"
+},
+{
+"q": "What is 'Digital Footprint' in online communication?",
+"opts": ["A shoe print on a laptop", "The permanent trail of data, posts, searches, comments, and interactions a user leaves behind while using the internet", "Computer screen brightness", "Wi-Fi router weight"],
+"ans": 1,
+"tag": "Digital Literacy"
+},
+{
+"q": "What is 'Cyberbullying'?",
+"opts": ["Repairing broken computers", "Using digital platforms, social media, or messaging apps to repeatedly harass, intimidate, humiliate, or threaten an individual", "Playing educational quiz games", "Sending academic citations"],
+"ans": 1,
+"tag": "Digital Ethics"
+},
+{
+"q": "In digital media regulation in India, which body oversees telecommunications and broadcasting tariff/quality standards?",
+"opts": ["TRAI (Telecom Regulatory Authority of India)", "PCI (Press Council of India)", "UGC", "NCERT"],
+"ans": 0,
+"tag": "Media Regulation"
+},
+{
+"q": "What is 'Open Access Journalism' / 'Non-Profit Investigative Journalism' primarily funded by?",
+"opts": ["Secret corporate bribes", "Reader donations, philanthropic grants, and public-interest foundations to preserve editorial independence", "Paid political advertisements", "Fake clickbait farms"],
+"ans": 1,
+"tag": "Journalism Models"
+}
+],
+"30": [
+{
+"q": "Which element of communication is most directly responsible for 'Interactivity' in New Media compared to traditional print newspapers?",
+"opts": ["Paper thickness", "Real-time two-way user feedback, commenting, hyperlinking, and user-generated content", "Black-and-white ink", "Fixed morning delivery time"],
+"ans": 1,
+"tag": "New Media Characteristics"
+},
+{
+"q": "What is 'Hypertextuality' in digital media communication?",
+"opts": ["Writing in giant capital letters", "Non-linear linking of digital texts, audio, and video nodes via clickable hyperlinks allowing readers to navigate information dynamically", "Printing books faster", "Shouting into a microphone"],
+"ans": 1,
+"tag": "New Media"
+},
+{
+"q": "In classroom communication, 'Metacommunication' refers to:",
+"opts": ["Communication about communication itself (e.g., 'When I say let us pause here, I mean reflect on the logic, not take a break')", "Talking about metallurgy", "Silent meditation", "Sending bulk SMS"],
+"ans": 0,
+"tag": "Communication Concepts"
+},
+{
+"q": "Which barrier occurs when a receiver's emotional state (such as intense anger, grief, or anxiety) distorts how they interpret a neutral message?",
+"opts": ["Mechanical Barrier", "Emotional / Psychological Barrier", "Physical Distance Barrier", "Chronemic Barrier"],
+"ans": 1,
+"tag": "Barriers to Communication"
+},
+{
+"q": "What is 'Active Constructive Responding' in interpersonal communication?",
+"opts": ["Ignoring a friend's good news", "Responding with genuine enthusiasm, eye contact, and follow-up questions when someone shares positive news", "Changing the topic immediately", "Pointing out negative risks immediately"],
+"ans": 1,
+"tag": "Interpersonal Communication"
+},
+{
+"q": "In academic presentations, the 'Rule of 10-20-30' (popularized by Guy Kawasaki) suggests:",
+"opts": ["10 slides, 20 minutes maximum, and minimum 30-point font size for clarity", "100 slides in 10 minutes", "30 pages of tiny 8-point text", "20 hours of lecturing"],
+"ans": 0,
+"tag": "Presentation Skills"
+},
+{
+"q": "What is 'Information Literacy' according to UNESCO's Media and Information Literacy (MIL) framework?",
+"opts": ["Memorizing encyclopedia volumes", "The ability to recognize when information is needed, and to locate, evaluate, verify, and ethically use information", "Owning the latest smartphone", "Typing 100 words per minute"],
+"ans": 1,
+"tag": "UNESCO MIL"
+},
+{
+"q": "In non-verbal communication, 'Vocal Fry' and 'Uptalk' (ending declarative statements with a rising question-like pitch) belong to:",
+"opts": ["Proxemics", "Paralanguage (Vocalics)", "Haptics", "Oculesics"],
+"ans": 1,
+"tag": "Paralanguage"
+},
+{
+"q": "Why is 'Feedback' considered the true test of communication effectiveness rather than mere message transmission?",
+"opts": ["Because speaking loudly guarantees understanding", "Because communication succeeds only when the intended meaning is accurately understood and verified through the receiver's response", "Because feedback eliminates the need for encoding", "Because channels never have noise"],
+"ans": 1,
+"tag": "Communication Fundamentals"
+},
+{
+"q": "Which core principle unites effective teaching, scholarly research, and democratic citizenship in communication?",
+"opts": ["Truthfulness, clarity, empathetic listening, critical verification, and mutual respect", "Manipulation through half-truths", "One-way authoritarian monologue", "Exclusion of diverse voices"],
+"ans": 0,
+"tag": "Communication Synthesis"
+}
+]
+}
+}
+
+
+### ✅ Done Rakesh Bhai!
+* **Exact File Name:** `questions/paper1_u4_part4.json`
+* **Kaise Upload Karein:** GitHub par **`questions`** folder kholein $\rightarrow$ **`Add file`** $\rightarrow$ **`Create new file`** $\rightarrow$ file ka naam **`paper1_u4_part4.json`** likhein, upar wala code paste karein aur **`Commit changes`** daba dein!
+* Ab aapke **Unit 4 (Communication) mein Sets 1 se 30 (poore 300 Unique MCQs)** ek saath bina kisi purane set ko chhue live ho jayenge!
+
+Bataiye bhai, ab aakhri part **`questions/paper1_u4_part5.json` (Sets 31 se 35 = 50 Assertion & Reason MCQs)** banayein taaki Unit 4 bhi poora 35/35 Sets (350 Qs) complete ho jaye? 🚀
