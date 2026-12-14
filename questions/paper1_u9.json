@@ -1,0 +1,372 @@
+{
+"app": "RKS study (UGC/NET/JRF)",
+"paperKey": "paper1",
+"unitNumber": 9,
+"unitTitle": "Unit 9: People, Dev. & Environment",
+"totalSets": 30,
+"sets": {
+"1": [
+{
+"q": "How many Sustainable Development Goals (SDGs) were adopted by the United Nations in 2015 under the 2030 Agenda?",
+"opts": [
+"8 Goals",
+"12 Goals",
+"17 Goals",
+"21 Goals"
+],
+"ans": 2,
+"tag": "SDGs"
+},
+{
+"q": "How many Millennium Development Goals (MDGs) were set by the United Nations for the target period 2000–2015?",
+"opts": [
+"6 Goals",
+"8 Goals",
+"10 Goals",
+"15 Goals"
+],
+"ans": 1,
+"tag": "MDGs"
+},
+{
+"q": "Which Sustainable Development Goal (SDG) specifically focuses on 'Quality Education' for all?",
+"opts": [
+"SDG 2",
+"SDG 4",
+"SDG 7",
+"SDG 13"
+],
+"ans": 1,
+"tag": "SDGs"
+},
+{
+"q": "SDG 13 of the United Nations 2030 Agenda is directly dedicated to:",
+"opts": [
+"Zero Hunger",
+"Gender Equality",
+"Climate Action",
+"Clean Water and Sanitation"
+],
+"ans": 2,
+"tag": "SDGs"
+},
+{
+"q": "Which of the following is classified as a 'Non-Renewable' source of energy?",
+"opts": [
+"Solar Energy",
+"Wind Energy",
+"Geothermal Energy",
+"Coal"
+],
+"ans": 3,
+"tag": "Energy Resources"
+},
+{
+"q": "Which renewable energy source generates electricity by harnessing the natural heat stored beneath the Earth's crust?",
+"opts": [
+"Biomass Energy",
+"Tidal Energy",
+"Geothermal Energy",
+"Hydroelectric Energy"
+],
+"ans": 2,
+"tag": "Energy Resources"
+},
+{
+"q": "The landmark 1987 Brundtland Commission Report ('Our Common Future') popularized the globally accepted definition of:",
+"opts": [
+"Industrial Revolution",
+"Sustainable Development",
+"Green Revolution",
+"Urbanization"
+],
+"ans": 1,
+"tag": "Sustainable Development"
+},
+{
+"q": "In an ecosystem, what is the primary role of 'Decomposers' such as bacteria and fungi?",
+"opts": [
+"To produce oxygen through photosynthesis",
+"To break down dead organic matter and recycle nutrients back into the soil",
+"To hunt primary consumers",
+"To block solar radiation from reaching plants"
+],
+"ans": 1,
+"tag": "Ecology"
+},
+{
+"q": "Which term describes the gradual increase in the concentration of toxic chemicals (like DDT or mercury) at successively higher trophic levels in a food chain?",
+"opts": [
+"Eutrophication",
+"Biomagnification",
+"Photosynthesis",
+"Composting"
+],
+"ans": 1,
+"tag": "Ecology"
+},
+{
+"q": "The International Solar Alliance (ISA), jointly launched by India and France in 2015, has its permanent headquarters in:",
+"opts": [
+"Paris, France",
+"Geneva, Switzerland",
+"Gurugram, India",
+"Nairobi, Kenya"
+],
+"ans": 2,
+"tag": "Renewable Energy"
+}
+],
+"2": [
+{
+"q": "Which gas is the primary contributor to anthropogenic (human-induced) global warming due to burning of fossil fuels?",
+"opts": [
+"Nitrogen (N2)",
+"Oxygen (O2)",
+"Carbon Dioxide (CO2)",
+"Argon (Ar)"
+],
+"ans": 2,
+"tag": "Climate Change"
+},
+{
+"q": "Acid rain is caused primarily by the atmospheric reaction of rainwater with emissions of:",
+"opts": [
+"Helium and Neon",
+"Sulphur Dioxide (SO2) and Nitrogen Oxides (NOx)",
+"Oxygen and Hydrogen",
+"Argon and Methane"
+],
+"ans": 1,
+"tag": "Air Pollution"
+},
+{
+"q": "Which pair of pollutants is specifically measured as ultra-fine particulate matter in India's National Air Quality Index (AQI)?",
+"opts": [
+"PM 2.5 and PM 10",
+"CO2 and O2",
+"N2 and H2",
+"CFC and Argon"
+],
+"ans": 0,
+"tag": "Air Pollution"
+},
+{
+"q": "Excessive nutrient enrichment (nitrates and phosphates) in lakes and ponds that triggers dense algal blooms and depletes dissolved oxygen is called:",
+"opts": [
+"Desertification",
+"Eutrophication",
+"Afforestation",
+"Salinization"
+],
+"ans": 1,
+"tag": "Water Pollution"
+},
+{
+"q": "In water quality assessment, what does 'BOD' stand for?",
+"opts": [
+"Basic Oxygen Density",
+"Biochemical Oxygen Demand",
+"Biological Ozone Depletion",
+"Balanced Organic Decomposition"
+],
+"ans": 1,
+"tag": "Water Pollution"
+},
+{
+"q": "Minamata Disease, a severe neurological disorder, was caused by industrial water contamination with which heavy metal?",
+"opts": [
+"Iron",
+"Calcium",
+"Mercury (Methylmercury)",
+"Sodium"
+],
+"ans": 2,
+"tag": "Environmental Health"
+},
+{
+"q": "Itai-Itai disease, characterized by severe bone and joint pain, is caused by chronic poisoning from which metal?",
+"opts": [
+"Cadmium",
+"Copper",
+"Zinc",
+"Magnesium"
+],
+"ans": 0,
+"tag": "Environmental Health"
+},
+{
+"q": "Noise intensity is standardly measured using which logarithmic unit?",
+"opts": [
+"Hertz (Hz)",
+"Decibel (dB)",
+"Watt (W)",
+"Pascal (Pa)"
+],
+"ans": 1,
+"tag": "Noise Pollution"
+},
+{
+"q": "Which atmospheric layer contains the protective 'Ozone Layer' that absorbs harmful ultraviolet (UV-B) radiation from the Sun?",
+"opts": [
+"Troposphere",
+"Stratosphere",
+"Mesosphere",
+"Thermosphere"
+],
+"ans": 1,
+"tag": "Atmosphere"
+},
+{
+"q": "The 'Bhopal Gas Tragedy' of December 1984 was caused by the accidental leakage of which toxic industrial gas?",
+"opts": [
+"Carbon Monoxide",
+"Methyl Isocyanate (MIC)",
+"Ammonia",
+"Chlorine"
+],
+"ans": 1,
+"tag": "Environmental Disasters"
+}
+],
+"3": [
+{
+"q": "The 'Montreal Protocol' (signed in 1987) is an international environmental treaty specifically designed to phase out:",
+"opts": [
+"Plastic bags in oceans",
+"Ozone-depleting substances such as CFCs and Halons",
+"Nuclear weapons testing",
+"Coal mining in polar regions"
+],
+"ans": 1,
+"tag": "International Protocols"
+},
+{
+"q": "Which international agreement, adopted in 1997 under the UNFCCC, set legally binding Greenhouse Gas (GHG) emission reduction targets for developed nations?",
+"opts": [
+"Ramsar Convention",
+"Kyoto Protocol",
+"Basel Convention",
+"Stockholm Convention"
+],
+"ans": 1,
+"tag": "International Protocols"
+},
+{
+"q": "The 'Paris Agreement' on Climate Change (COP21, 2015) aims to limit global average temperature rise well below:",
+"opts": [
+"4.0°C above pre-industrial levels",
+"2.0°C above pre-industrial levels (pursuing efforts to limit it to 1.5°C)",
+"5.0°C above pre-industrial levels",
+"0.1°C above pre-industrial levels"
+],
+"ans": 1,
+"tag": "International Protocols"
+},
+{
+"q": "The 'Rio Earth Summit' (UNCED), which produced Agenda 21 and the Convention on Biological Diversity (CBD), was held in which year?",
+"opts": [
+"1972",
+"1982",
+"1992",
+"2002"
+],
+"ans": 2,
+"tag": "International Summits"
+},
+{
+"q": "The 'Ramsar Convention' (1971) is an intergovernmental treaty dedicated to the conservation and wise use of:",
+"opts": [
+"Deserts",
+"Wetlands",
+"Glaciers",
+"Volcanoes"
+],
+"ans": 1,
+"tag": "International Conventions"
+},
+{
+"q": "In India, the umbrella legislation 'Environment (Protection) Act' was enacted in which year?",
+"opts": [
+"1972",
+"1981",
+"1986",
+"2002"
+],
+"ans": 2,
+"tag": "Indian Environmental Acts"
+},
+{
+"q": "How many core National Missions are included under India's National Action Plan on Climate Change (NAPCC), launched in 2008?",
+"opts": [
+"5 Missions",
+"8 Missions",
+"12 Missions",
+"15 Missions"
+],
+"ans": 1,
+"tag": "NAPCC"
+},
+{
+"q": "Which international treaty controls the transboundary movement of hazardous wastes and their safe disposal?",
+"opts": [
+"Basel Convention",
+"CITES",
+"Nagoya Protocol",
+"Kyoto Protocol"
+],
+"ans": 0,
+"tag": "International Conventions"
+},
+{
+"q": "The 'Kigali Amendment' (2016) to the Montreal Protocol specifically targets the global phase-down of which potent greenhouse gases?",
+"opts": [
+"Sulphur Hexafluoride",
+"Hydrofluorocarbons (HFCs)",
+"Carbon Monoxide",
+"Nitrous Oxide"
+],
+"ans": 1,
+"tag": "International Protocols"
+},
+{
+"q": "The 'Chipko Movement' (1973) in Uttarakhand was a landmark grassroots environmental movement focused on:",
+"opts": [
+"Stopping commercial deforestation by hugging trees",
+"Building large hydroelectric dams",
+"Promoting chemical fertilizers",
+"Expanding highway networks through forests"
+],
+"ans": 0,
+"tag": "Environmental Movements"
+}
+],
+"4": [],
+"5": [],
+"6": [],
+"7": [],
+"8": [],
+"9": [],
+"10": [],
+"11": [],
+"12": [],
+"13": [],
+"14": [],
+"15": [],
+"16": [],
+"17": [],
+"18": [],
+"19": [],
+"20": [],
+"21": [],
+"22": [],
+"23": [],
+"24": [],
+"25": [],
+"26": [],
+"27": [],
+"28": [],
+"29": [],
+"30": []
+}
+}
