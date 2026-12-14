@@ -1,0 +1,1648 @@
+{
+"app": "RKS study (UGC/NET/JRF)",
+"paperKey": "paper1",
+"unitNumber": 7,
+"unitTitle": "Unit 7: Data Interpretation (Part 1: Sets 1-20 = 200 Unique MCQs with Data Tables)",
+"sets": {
+"1": [
+{
+"passageTitle": "📊 Data Table 1: University Student Intake Across 4 Faculties (2021–2024)",
+"passage": "Year | Arts | Science | Commerce | Management | Total\n2021 | 320  | 240     | 180      | 160        | 900\n2022 | 360  | 280     | 200      | 160        | 1000\n2023 | 400  | 300     | 220      | 180        | 1100\n2024 | 440  | 360     | 240      | 260        | 1300",
+"q": "Based on Data Table 1, what is the average annual intake in the Science faculty from 2021 to 2024?",
+"opts": ["285", "290", "295", "300"],
+"ans": 2,
+"tag": "Table DI • Average"
+},
+{
+"passageTitle": "📊 Data Table 1: University Student Intake Across 4 Faculties (2021–2024)",
+"passage": "Year | Arts | Science | Commerce | Management | Total\n2021 | 320  | 240     | 180      | 160        | 900\n2022 | 360  | 280     | 200      | 160        | 1000\n2023 | 400  | 300     | 220      | 180        | 1100\n2024 | 440  | 360     | 240      | 260        | 1300",
+"q": "What is the percentage increase in total university intake in 2024 compared to 2021?",
+"opts": ["40%", "44.44%", "45%", "50%"],
+"ans": 1,
+"tag": "Table DI • Percentage Growth"
+},
+{
+"passageTitle": "📊 Data Table 1: University Student Intake Across 4 Faculties (2021–2024)",
+"passage": "Year | Arts | Science | Commerce | Management | Total\n2021 | 320  | 240     | 180      | 160        | 900\n2022 | 360  | 280     | 200      | 160        | 1000\n2023 | 400  | 300     | 220      | 180        | 1100\n2024 | 440  | 360     | 240      | 260        | 1300",
+"q": "In 2023, what percentage of the total student intake was enrolled in the Arts faculty?",
+"opts": ["33.33%", "36.36%", "38.18%", "40.00%"],
+"ans": 1,
+"tag": "Table DI • Percentage Share"
+},
+{
+"passageTitle": "📊 Data Table 1: University Student Intake Across 4 Faculties (2021–2024)",
+"passage": "Year | Arts | Science | Commerce | Management | Total\n2021 | 320  | 240     | 180      | 160        | 900\n2022 | 360  | 280     | 200      | 160        | 1000\n2023 | 400  | 300     | 220      | 180        | 1100\n2024 | 440  | 360     | 240      | 260        | 1300",
+"q": "What is the ratio of total 4-year intake in Commerce to total 4-year intake in Management?",
+"opts": ["21 : 19", "19 : 21", "7 : 6", "6 : 7"],
+"ans": 0,
+"tag": "Table DI • Ratio"
+},
+{
+"passageTitle": "📊 Data Table 1: University Student Intake Across 4 Faculties (2021–2024)",
+"passage": "Year | Arts | Science | Commerce | Management | Total\n2021 | 320  | 240     | 180      | 160        | 900\n2022 | 360  | 280     | 200      | 160        | 1000\n2023 | 400  | 300     | 220      | 180        | 1100\n2024 | 440  | 360     | 240      | 260        | 1300",
+"q": "Which faculty recorded the highest absolute increase in student intake between 2021 and 2024?",
+"opts": ["Arts", "Science", "Commerce", "Management"],
+"ans": 0,
+"tag": "Table DI • Trend Comparison"
+},
+{
+"passageTitle": "📊 Data Table 1: University Student Intake Across 4 Faculties (2021–2024)",
+"passage": "Year | Arts | Science | Commerce | Management | Total\n2021 | 320  | 240     | 180      | 160        | 900\n2022 | 360  | 280     | 200      | 160        | 1000\n2023 | 400  | 300     | 220      | 180        | 1100\n2024 | 440  | 360     | 240      | 260        | 1300",
+"q": "In which year was the Management intake equal to exactly 16% of the total intake of that year?",
+"opts": ["2021", "2022", "2023", "2024"],
+"ans": 1,
+"tag": "Table DI • Percentage Check"
+},
+{
+"passageTitle": "📊 Data Table 1: University Student Intake Across 4 Faculties (2021–2024)",
+"passage": "Year | Arts | Science | Commerce | Management | Total\n2021 | 320  | 240     | 180      | 160        | 900\n2022 | 360  | 280     | 200      | 160        | 1000\n2023 | 400  | 300     | 220      | 180        | 1100\n2024 | 440  | 360     | 240      | 260        | 1300",
+"q": "What is the difference between the combined Arts + Science intake in 2024 and the combined Commerce + Management intake in 2024?",
+"opts": ["250", "280", "300", "320"],
+"ans": 2,
+"tag": "Table DI • Difference"
+},
+{
+"passageTitle": "📊 Data Table 1: University Student Intake Across 4 Faculties (2021–2024)",
+"passage": "Year | Arts | Science | Commerce | Management | Total\n2021 | 320  | 240     | 180      | 160        | 900\n2022 | 360  | 280     | 200      | 160        | 1000\n2023 | 400  | 300     | 220      | 180        | 1100\n2024 | 440  | 360     | 240      | 260        | 1300",
+"q": "What is the percentage increase in Management intake from 2023 to 2024?",
+"opts": ["40%", "44.44%", "45%", "50%"],
+"ans": 1,
+"tag": "Table DI • Year-on-Year Growth"
+},
+{
+"passageTitle": "📊 Data Table 1: University Student Intake Across 4 Faculties (2021–2024)",
+"passage": "Year | Arts | Science | Commerce | Management | Total\n2021 | 320  | 240     | 180      | 160        | 900\n2022 | 360  | 280     | 200      | 160        | 1000\n2023 | 400  | 300     | 220      | 180        | 1100\n2024 | 440  | 360     | 240      | 260        | 1300",
+"q": "What is the average total annual student intake across all four years (2021–2024)?",
+"opts": ["1050", "1075", "1100", "1125"],
+"ans": 1,
+"tag": "Table DI • Average"
+},
+{
+"passageTitle": "📊 Data Table 1: University Student Intake Across 4 Faculties (2021–2024)",
+"passage": "Year | Arts | Science | Commerce | Management | Total\n2021 | 320  | 240     | 180      | 160        | 900\n2022 | 360  | 280     | 200      | 160        | 1000\n2023 | 400  | 300     | 220      | 180        | 1100\n2024 | 440  | 360     | 240      | 260        | 1300",
+"q": "In 2022, Science intake was what percentage higher than Commerce intake in the same year?",
+"opts": ["30%", "35%", "40%", "45%"],
+"ans": 2,
+"tag": "Table DI • Percentage More"
+}
+],
+"2": [
+{
+"passageTitle": "📊 Data Table 2: Renewable Power Generation (in GW) Across 5 States",
+"passage": "State      | Solar | Wind | Hydro | Biomass | Total\nRajasthan  | 18    | 6    | 2     | 2       | 28\nGujarat    | 14    | 11   | 2     | 3       | 30\nMaharashtra| 8     | 7    | 5     | 4       | 24\nTamil Nadu | 9     | 12   | 3     | 2       | 26\nOdisha     | 6     | 2    | 8     | 2       | 18",
+"q": "Based on Data Table 2, what is the total renewable power capacity across all five states combined?",
+"opts": ["124 GW", "126 GW", "128 GW", "130 GW"],
+"ans": 2,
+"tag": "Table DI • Total Sum"
+},
+{
+"passageTitle": "📊 Data Table 2: Renewable Power Generation (in GW) Across 5 States",
+"passage": "State      | Solar | Wind | Hydro | Biomass | Total\nRajasthan  | 18    | 6    | 2     | 2       | 28\nGujarat    | 14    | 11   | 2     | 3       | 30\nMaharashtra| 8     | 7    | 5     | 4       | 24\nTamil Nadu | 9     | 12   | 3     | 2       | 26\nOdisha     | 6     | 2    | 8     | 2       | 18",
+"q": "What is the average Solar power capacity across the five states?",
+"opts": ["10 GW", "11 GW", "12 GW", "13 GW"],
+"ans": 1,
+"tag": "Table DI • Average"
+},
+{
+"passageTitle": "📊 Data Table 2: Renewable Power Generation (in GW) Across 5 States",
+"passage": "State      | Solar | Wind | Hydro | Biomass | Total\nRajasthan  | 18    | 6    | 2     | 2       | 28\nGujarat    | 14    | 11   | 2     | 3       | 30\nMaharashtra| 8     | 7    | 5     | 4       | 24\nTamil Nadu | 9     | 12   | 3     | 2       | 26\nOdisha     | 6     | 2    | 8     | 2       | 18",
+"q": "In Odisha, what percentage of the state's total renewable capacity comes from Hydro power?",
+"opts": ["40%", "44.44%", "45%", "50%"],
+"ans": 1,
+"tag": "Table DI • Percentage Share"
+},
+{
+"passageTitle": "📊 Data Table 2: Renewable Power Generation (in GW) Across 5 States",
+"passage": "State      | Solar | Wind | Hydro | Biomass | Total\nRajasthan  | 18    | 6    | 2     | 2       | 28\nGujarat    | 14    | 11   | 2     | 3       | 30\nMaharashtra| 8     | 7    | 5     | 4       | 24\nTamil Nadu | 9     | 12   | 3     | 2       | 26\nOdisha     | 6     | 2    | 8     | 2       | 18",
+"q": "What is the ratio of Wind power in Tamil Nadu to Solar power in Rajasthan?",
+"opts": ["2 : 3", "3 : 2", "4 : 3", "3 : 4"],
+"ans": 0,
+"tag": "Table DI • Ratio"
+},
+{
+"passageTitle": "📊 Data Table 2: Renewable Power Generation (in GW) Across 5 States",
+"passage": "State      | Solar | Wind | Hydro | Biomass | Total\nRajasthan  | 18    | 6    | 2     | 2       | 28\nGujarat    | 14    | 11   | 2     | 3       | 30\nMaharashtra| 8     | 7    | 5     | 4       | 24\nTamil Nadu | 9     | 12   | 3     | 2       | 26\nOdisha     | 6     | 2    | 8     | 2       | 18",
+"q": "Which state contributes the highest share to the combined Wind power total of these five states?",
+"opts": ["Rajasthan", "Gujarat", "Maharashtra", "Tamil Nadu"],
+"ans": 3,
+"tag": "Table DI • Ranking"
+},
+{
+"passageTitle": "📊 Data Table 2: Renewable Power Generation (in GW) Across 5 States",
+"passage": "State      | Solar | Wind | Hydro | Biomass | Total\nRajasthan  | 18    | 6    | 2     | 2       | 28\nGujarat    | 14    | 11   | 2     | 3       | 30\nMaharashtra| 8     | 7    | 5     | 4       | 24\nTamil Nadu | 9     | 12   | 3     | 2       | 26\nOdisha     | 6     | 2    | 8     | 2       | 18",
+"q": "Solar power in Rajasthan is what percentage more than Solar power in Gujarat?",
+"opts": ["25%", "28.57%", "30%", "33.33%"],
+"ans": 1,
+"tag": "Table DI • Percentage Comparison"
+},
+{
+"passageTitle": "📊 Data Table 2: Renewable Power Generation (in GW) Across 5 States",
+"passage": "State      | Solar | Wind | Hydro | Biomass | Total\nRajasthan  | 18    | 6    | 2     | 2       | 28\nGujarat    | 14    | 11   | 2     | 3       | 30\nMaharashtra| 8     | 7    | 5     | 4       | 24\nTamil Nadu | 9     | 12   | 3     | 2       | 26\nOdisha     | 6     | 2    | 8     | 2       | 18",
+"q": "What is the total Biomass power capacity across all five states?",
+"opts": ["11 GW", "12 GW", "13 GW", "14 GW"],
+"ans": 2,
+"tag": "Table DI • Sum"
+},
+{
+"passageTitle": "📊 Data Table 2: Renewable Power Generation (in GW) Across 5 States",
+"passage": "State      | Solar | Wind | Hydro | Biomass | Total\nRajasthan  | 18    | 6    | 2     | 2       | 28\nGujarat    | 14    | 11   | 2     | 3       | 30\nMaharashtra| 8     | 7    | 5     | 4       | 24\nTamil Nadu | 9     | 12   | 3     | 2       | 26\nOdisha     | 6     | 2    | 8     | 2       | 18",
+"q": "What is the difference between Gujarat's total renewable capacity and Odisha's total renewable capacity?",
+"opts": ["10 GW", "12 GW", "14 GW", "16 GW"],
+"ans": 1,
+"tag": "Table DI • Difference"
+},
+{
+"passageTitle": "📊 Data Table 2: Renewable Power Generation (in GW) Across 5 States",
+"passage": "State      | Solar | Wind | Hydro | Biomass | Total\nRajasthan  | 18    | 6    | 2     | 2       | 28\nGujarat    | 14    | 11   | 2     | 3       | 30\nMaharashtra| 8     | 7    | 5     | 4       | 24\nTamil Nadu | 9     | 12   | 3     | 2       | 26\nOdisha     | 6     | 2    | 8     | 2       | 18",
+"q": "What percentage of the 5-state combined Solar power (55 GW) is contributed by Rajasthan alone?",
+"opts": ["30.00%", "32.73%", "35.00%", "36.36%"],
+"ans": 1,
+"tag": "Table DI • Percentage Share"
+},
+{
+"passageTitle": "📊 Data Table 2: Renewable Power Generation (in GW) Across 5 States",
+"passage": "State      | Solar | Wind | Hydro | Biomass | Total\nRajasthan  | 18    | 6    | 2     | 2       | 28\nGujarat    | 14    | 11   | 2     | 3       | 30\nMaharashtra| 8     | 7    | 5     | 4       | 24\nTamil Nadu | 9     | 12   | 3     | 2       | 26\nOdisha     | 6     | 2    | 8     | 2       | 18",
+"q": "What is the average renewable capacity per state across the five states?",
+"opts": ["24.8 GW", "25.2 GW", "25.6 GW", "26.0 GW"],
+"ans": 2,
+"tag": "Table DI • Average"
+}
+],
+"3": [
+{
+"passageTitle": "📊 Data Table 3: Quarterly Book Sales (in Thousand Copies) Across 4 Subjects",
+"passage": "Quarter | Paper 1 | Odia Lit. | Pol. Science | History | Total\nQ1      | 25      | 15        | 12           | 8       | 60\nQ2      | 30      | 20        | 15           | 10      | 75\nQ3      | 35      | 25        | 18           | 12      | 90\nQ4      | 50      | 40        | 25           | 20      | 135",
+"q": "Based on Data Table 3, what is the total annual sale of Paper 1 books across all four quarters?",
+"opts": ["130k", "135k", "140k", "145k"],
+"ans": 2,
+"tag": "Table DI • Annual Total"
+},
+{
+"passageTitle": "📊 Data Table 3: Quarterly Book Sales (in Thousand Copies) Across 4 Subjects",
+"passage": "Quarter | Paper 1 | Odia Lit. | Pol. Science | History | Total\nQ1      | 25      | 15        | 12           | 8       | 60\nQ2      | 30      | 20        | 15           | 10      | 75\nQ3      | 35      | 25        | 18           | 12      | 90\nQ4      | 50      | 40        | 25           | 20      | 135",
+"q": "What is the percentage increase in total quarterly sales from Q1 to Q4?",
+"opts": ["100%", "115%", "125%", "150%"],
+"ans": 2,
+"tag": "Table DI • Percentage Growth"
+},
+{
+"passageTitle": "📊 Data Table 3: Quarterly Book Sales (in Thousand Copies) Across 4 Subjects",
+"passage": "Quarter | Paper 1 | Odia Lit. | Pol. Science | History | Total\nQ1      | 25      | 15        | 12           | 8       | 60\nQ2      | 30      | 20        | 15           | 10      | 75\nQ3      | 35      | 25        | 18           | 12      | 90\nQ4      | 50      | 40        | 25           | 20      | 135",
+"q": "What is the average quarterly sale of Odia Literature books across Q1 to Q4?",
+"opts": ["22.5k", "24.0k", "25.0k", "26.5k"],
+"ans": 2,
+"tag": "Table DI • Average"
+},
+{
+"passageTitle": "📊 Data Table 3: Quarterly Book Sales (in Thousand Copies) Across 4 Subjects",
+"passage": "Quarter | Paper 1 | Odia Lit. | Pol. Science | History | Total\nQ1      | 25      | 15        | 12           | 8       | 60\nQ2      | 30      | 20        | 15           | 10      | 75\nQ3      | 35      | 25        | 18           | 12      | 90\nQ4      | 50      | 40        | 25           | 20      | 135",
+"q": "In Q4, what percentage of total sales came from Odia Literature?",
+"opts": ["25.00%", "29.63%", "30.00%", "33.33%"],
+"ans": 1,
+"tag": "Table DI • Percentage Share"
+},
+{
+"passageTitle": "📊 Data Table 3: Quarterly Book Sales (in Thousand Copies) Across 4 Subjects",
+"passage": "Quarter | Paper 1 | Odia Lit. | Pol. Science | History | Total\nQ1      | 25      | 15        | 12           | 8       | 60\nQ2      | 30      | 20        | 15           | 10      | 75\nQ3      | 35      | 25        | 18           | 12      | 90\nQ4      | 50      | 40        | 25           | 20      | 135",
+"q": "What is the ratio of total annual History book sales to total annual Political Science book sales?",
+"opts": ["5 : 7", "7 : 5", "4 : 5", "5 : 6"],
+"ans": 0,
+"tag": "Table DI • Ratio"
+},
+{
+"passageTitle": "📊 Data Table 3: Quarterly Book Sales (in Thousand Copies) Across 4 Subjects",
+"passage": "Quarter | Paper 1 | Odia Lit. | Pol. Science | History | Total\nQ1      | 25      | 15        | 12           | 8       | 60\nQ2      | 30      | 20        | 15           | 10      | 75\nQ3      | 35      | 25        | 18           | 12      | 90\nQ4      | 50      | 40        | 25           | 20      | 135",
+"q": "From Q2 to Q3, total book sales increased by what percentage?",
+"opts": ["15%", "20%", "25%", "30%"],
+"ans": 1,
+"tag": "Table DI • Percentage Growth"
+},
+{
+"passageTitle": "📊 Data Table 3: Quarterly Book Sales (in Thousand Copies) Across 4 Subjects",
+"passage": "Quarter | Paper 1 | Odia Lit. | Pol. Science | History | Total\nQ1      | 25      | 15        | 12           | 8       | 60\nQ2      | 30      | 20        | 15           | 10      | 75\nQ3      | 35      | 25        | 18           | 12      | 90\nQ4      | 50      | 40        | 25           | 20      | 135",
+"q": "What is the grand total of all books sold across all four quarters and all four subjects?",
+"opts": ["340k", "350k", "360k", "375k"],
+"ans": 2,
+"tag": "Table DI • Grand Total"
+},
+{
+"passageTitle": "📊 Data Table 3: Quarterly Book Sales (in Thousand Copies) Across 4 Subjects",
+"passage": "Quarter | Paper 1 | Odia Lit. | Pol. Science | History | Total\nQ1      | 25      | 15        | 12           | 8       | 60\nQ2      | 30      | 20        | 15           | 10      | 75\nQ3      | 35      | 25        | 18           | 12      | 90\nQ4      | 50      | 40        | 25           | 20      | 135",
+"q": "In Q3, Paper 1 sales were how many thousand copies more than Political Science sales in Q3?",
+"opts": ["15k", "17k", "18k", "20k"],
+"ans": 1,
+"tag": "Table DI • Difference"
+},
+{
+"passageTitle": "📊 Data Table 3: Quarterly Book Sales (in Thousand Copies) Across 4 Subjects",
+"passage": "Quarter | Paper 1 | Odia Lit. | Pol. Science | History | Total\nQ1      | 25      | 15        | 12           | 8       | 60\nQ2      | 30      | 20        | 15           | 10      | 75\nQ3      | 35      | 25        | 18           | 12      | 90\nQ4      | 50      | 40        | 25           | 20      | 135",
+"q": "What is the average total sale per quarter across all four quarters?",
+"opts": ["85k", "88k", "90k", "92k"],
+"ans": 2,
+"tag": "Table DI • Average"
+},
+{
+"passageTitle": "📊 Data Table 3: Quarterly Book Sales (in Thousand Copies) Across 4 Subjects",
+"passage": "Quarter | Paper 1 | Odia Lit. | Pol. Science | History | Total\nQ1      | 25      | 15        | 12           | 8       | 60\nQ2      | 30      | 20        | 15           | 10      | 75\nQ3      | 35      | 25        | 18           | 12      | 90\nQ4      | 50      | 40        | 25           | 20      | 135",
+"q": "In Q1, History sales were what percentage of total Q1 sales?",
+"opts": ["10.00%", "12.50%", "13.33%", "15.00%"],
+"ans": 2,
+"tag": "Table DI • Percentage Share"
+}
+],
+"4": [
+{
+"passageTitle": "📊 Data Table 4: Household Monthly Expenditure (in ₹) Across 4 Families",
+"passage": "Family    | Food  | Rent  | Education | Health | Total\nSharma    | 8000  | 6000  | 4000      | 2000   | 20000\nMohanty   | 9000  | 7000  | 5000      | 3000   | 24000\nPatel     | 10000 | 8000  | 6000      | 4000   | 28000\nDas       | 7000  | 5000  | 4000      | 2000   | 18000",
+"q": "Based on Data Table 4, what is the average monthly expenditure on Food across all four families?",
+"opts": ["₹8,000", "₹8,250", "₹8,500", "₹9,000"],
+"ans": 2,
+"tag": "Table DI • Average"
+},
+{
+"passageTitle": "📊 Data Table 4: Household Monthly Expenditure (in ₹) Across 4 Families",
+"passage": "Family    | Food  | Rent  | Education | Health | Total\nSharma    | 8000  | 6000  | 4000      | 2000   | 20000\nMohanty   | 9000  | 7000  | 5000      | 3000   | 24000\nPatel     | 10000 | 8000  | 6000      | 4000   | 28000\nDas       | 7000  | 5000  | 4000      | 2000   | 18000",
+"q": "In the Patel family, what percentage of total monthly expenditure goes toward Education?",
+"opts": ["18.57%", "20.00%", "21.43%", "25.00%"],
+"ans": 2,
+"tag": "Table DI • Percentage Share"
+},
+{
+"passageTitle": "📊 Data Table 4: Household Monthly Expenditure (in ₹) Across 4 Families",
+"passage": "Family    | Food  | Rent  | Education | Health | Total\nSharma    | 8000  | 6000  | 4000      | 2000   | 20000\nMohanty   | 9000  | 7000  | 5000      | 3000   | 24000\nPatel     | 10000 | 8000  | 6000      | 4000   | 28000\nDas       | 7000  | 5000  | 4000      | 2000   | 18000",
+"q": "What is the ratio of total Rent paid by Sharma and Mohanty combined to total Rent paid by Patel and Das combined?",
+"opts": ["1 : 1", "13 : 13", "12 : 13", "14 : 13"],
+"ans": 0,
+"tag": "Table DI • Ratio"
+},
+{
+"passageTitle": "📊 Data Table 4: Household Monthly Expenditure (in ₹) Across 4 Families",
+"passage": "Family    | Food  | Rent  | Education | Health | Total\nSharma    | 8000  | 6000  | 4000      | 2000   | 20000\nMohanty   | 9000  | 7000  | 5000      | 3000   | 24000\nPatel     | 10000 | 8000  | 6000      | 4000   | 28000\nDas       | 7000  | 5000  | 4000      | 2000   | 18000",
+"q": "What is the total monthly expenditure of all four families combined?",
+"opts": ["₹88,000", "₹90,000", "₹92,000", "₹95,000"],
+"ans": 1,
+"tag": "Table DI • Total Sum"
+},
+{
+"passageTitle": "📊 Data Table 4: Household Monthly Expenditure (in ₹) Across 4 Families",
+"passage": "Family    | Food  | Rent  | Education | Health | Total\nSharma    | 8000  | 6000  | 4000      | 2000   | 20000\nMohanty   | 9000  | 7000  | 5000      | 3000   | 24000\nPatel     | 10000 | 8000  | 6000      | 4000   | 28000\nDas       | 7000  | 5000  | 4000      | 2000   | 18000",
+"q": "Patel family's Food expenditure is what percentage more than Das family's Food expenditure?",
+"opts": ["35.71%", "40.00%", "42.86%", "50.00%"],
+"ans": 2,
+"tag": "Table DI • Percentage More"
+},
+{
+"passageTitle": "📊 Data Table 4: Household Monthly Expenditure (in ₹) Across 4 Families",
+"passage": "Family    | Food  | Rent  | Education | Health | Total\nSharma    | 8000  | 6000  | 4000      | 2000   | 20000\nMohanty   | 9000  | 7000  | 5000      | 3000   | 24000\nPatel     | 10000 | 8000  | 6000      | 4000   | 28000\nDas       | 7000  | 5000  | 4000      | 2000   | 18000",
+"q": "What is the total Health expenditure across all four families?",
+"opts": ["₹10,000", "₹11,000", "₹12,000", "₹14,000"],
+"ans": 2,
+"tag": "Table DI • Sum"
+},
+{
+"passageTitle": "📊 Data Table 4: Household Monthly Expenditure (in ₹) Across 4 Families",
+"passage": "Family    | Food  | Rent  | Education | Health | Total\nSharma    | 8000  | 6000  | 4000      | 2000   | 20000\nMohanty   | 9000  | 7000  | 5000      | 3000   | 24000\nPatel     | 10000 | 8000  | 6000      | 4000   | 28000\nDas       | 7000  | 5000  | 4000      | 2000   | 18000",
+"q": "In the Sharma family, Food expenditure is what percentage of total monthly expenditure?",
+"opts": ["35%", "40%", "42%", "45%"],
+"ans": 1,
+"tag": "Table DI • Percentage"
+},
+{
+"passageTitle": "📊 Data Table 4: Household Monthly Expenditure (in ₹) Across 4 Families",
+"passage": "Family    | Food  | Rent  | Education | Health | Total\nSharma    | 8000  | 6000  | 4000      | 2000   | 20000\nMohanty   | 9000  | 7000  | 5000      | 3000   | 24000\nPatel     | 10000 | 8000  | 6000      | 4000   | 28000\nDas       | 7000  | 5000  | 4000      | 2000   | 18000",
+"q": "What is the difference between the highest total family expenditure and the lowest total family expenditure?",
+"opts": ["₹8,000", "₹10,000", "₹12,000", "₹14,000"],
+"ans": 1,
+"tag": "Table DI • Range"
+},
+{
+"passageTitle": "📊 Data Table 4: Household Monthly Expenditure (in ₹) Across 4 Families",
+"passage": "Family    | Food  | Rent  | Education | Health | Total\nSharma    | 8000  | 6000  | 4000      | 2000   | 20000\nMohanty   | 9000  | 7000  | 5000      | 3000   | 24000\nPatel     | 10000 | 8000  | 6000      | 4000   | 28000\nDas       | 7000  | 5000  | 4000      | 2000   | 18000",
+"q": "What is the average total monthly expenditure per family across the four families?",
+"opts": ["₹21,500", "₹22,000", "₹22,500", "₹23,000"],
+"ans": 2,
+"tag": "Table DI • Average"
+},
+{
+"passageTitle": "📊 Data Table 4: Household Monthly Expenditure (in ₹) Across 4 Families",
+"passage": "Family    | Food  | Rent  | Education | Health | Total\nSharma    | 8000  | 6000  | 4000      | 2000   | 20000\nMohanty   | 9000  | 7000  | 5000      | 3000   | 24000\nPatel     | 10000 | 8000  | 6000      | 4000   | 28000\nDas       | 7000  | 5000  | 4000      | 2000   | 18000",
+"q": "What is the combined Education expenditure of all four families?",
+"opts": ["₹17,000", "₹18,000", "₹19,000", "₹20,000"],
+"ans": 2,
+"tag": "Table DI • Sum"
+}
+],
+"5": [
+{
+"passageTitle": "📊 Data Table 5: Crop Production (in Lakh Tonnes) Across 4 Years",
+"passage": "Year | Rice | Wheat | Pulses | Millets | Total\n2021 | 120  | 100   | 30     | 20      | 270\n2022 | 125  | 110   | 35     | 25      | 295\n2023 | 130  | 115   | 35     | 30      | 310\n2024 | 145  | 125   | 40     | 40      | 350",
+"q": "Based on Data Table 5, what is the total Rice production across all four years (2021–2024)?",
+"opts": ["500 LT", "510 LT", "520 LT", "530 LT"],
+"ans": 2,
+"tag": "Table DI • Total Sum"
+},
+{
+"passageTitle": "📊 Data Table 5: Crop Production (in Lakh Tonnes) Across 4 Years",
+"passage": "Year | Rice | Wheat | Pulses | Millets | Total\n2021 | 120  | 100   | 30     | 20      | 270\n2022 | 125  | 110   | 35     | 25      | 295\n2023 | 130  | 115   | 35     | 30      | 310\n2024 | 145  | 125   | 40     | 40      | 350",
+"q": "By what percentage did Millet production double from 2021 to 2024?",
+"opts": ["50%", "75%", "100%", "125%"],
+"ans": 2,
+"tag": "Table DI • Percentage Growth"
+},
+{
+"passageTitle": "📊 Data Table 5: Crop Production (in Lakh Tonnes) Across 4 Years",
+"passage": "Year | Rice | Wheat | Pulses | Millets | Total\n2021 | 120  | 100   | 30     | 20      | 270\n2022 | 125  | 110   | 35     | 25      | 295\n2023 | 130  | 115   | 35     | 30      | 310\n2024 | 145  | 125   | 40     | 40      | 350",
+"q": "What is the average annual Wheat production over the four-year period?",
+"opts": ["110 LT", "112.5 LT", "115 LT", "117.5 LT"],
+"ans": 1,
+"tag": "Table DI • Average"
+},
+{
+"passageTitle": "📊 Data Table 5: Crop Production (in Lakh Tonnes) Across 4 Years",
+"passage": "Year | Rice | Wheat | Pulses | Millets | Total\n2021 | 120  | 100   | 30     | 20      | 270\n2022 | 125  | 110   | 35     | 25      | 295\n2023 | 130  | 115   | 35     | 30      | 310\n2024 | 145  | 125   | 40     | 40      | 350",
+"q": "In 2024, what percentage of total crop production was contributed by Rice?",
+"opts": ["40.00%", "41.43%", "42.50%", "45.00%"],
+"ans": 1,
+"tag": "Table DI • Percentage Share"
+},
+{
+"passageTitle": "📊 Data Table 5: Crop Production (in Lakh Tonnes) Across 4 Years",
+"passage": "Year | Rice | Wheat | Pulses | Millets | Total\n2021 | 120  | 100   | 30     | 20      | 270\n2022 | 125  | 110   | 35     | 25      | 295\n2023 | 130  | 115   | 35     | 30      | 310\n2024 | 145  | 125   | 40     | 40      | 350",
+"q": "What is the ratio of total Pulses production to total Millets production across all four years?",
+"opts": ["28 : 23", "23 : 28", "14 : 11", "15 : 12"],
+"ans": 0,
+"tag": "Table DI • Ratio"
+},
+{
+"passageTitle": "📊 Data Table 5: Crop Production (in Lakh Tonnes) Across 4 Years",
+"passage": "Year | Rice | Wheat | Pulses | Millets | Total\n2021 | 120  | 100   | 30     | 20      | 270\n2022 | 125  | 110   | 35     | 25      | 295\n2023 | 130  | 115   | 35     | 30      | 310\n2024 | 145  | 125   | 40     | 40      | 350",
+"q": "In which year was the percentage increase in total production over the previous year the highest?",
+"opts": ["2022", "2023", "2024", "All years equal"],
+"ans": 2,
+"tag": "Table DI • Peak Growth"
+},
+{
+"passageTitle": "📊 Data Table 5: Crop Production (in Lakh Tonnes) Across 4 Years",
+"passage": "Year | Rice | Wheat | Pulses | Millets | Total\n2021 | 120  | 100   | 30     | 20      | 270\n2022 | 125  | 110   | 35     | 25      | 295\n2023 | 130  | 115   | 35     | 30      | 310\n2024 | 145  | 125   | 40     | 40      | 350",
+"q": "What is the difference between Wheat production in 2024 and Wheat production in 2021?",
+"opts": ["20 LT", "25 LT", "30 LT", "35 LT"],
+"ans": 1,
+"tag": "Table DI • Difference"
+},
+{
+"passageTitle": "📊 Data Table 5: Crop Production (in Lakh Tonnes) Across 4 Years",
+"passage": "Year | Rice | Wheat | Pulses | Millets | Total\n2021 | 120  | 100   | 30     | 20      | 270\n2022 | 125  | 110   | 35     | 25      | 295\n2023 | 130  | 115   | 35     | 30      | 310\n2024 | 145  | 125   | 40     | 40      | 350",
+"q": "In 2022, Pulses + Millets together accounted for what percentage of 2022 total production?",
+"opts": ["18.50%", "20.34%", "21.00%", "22.50%"],
+"ans": 1,
+"tag": "Table DI • Combined Share"
+},
+{
+"passageTitle": "📊 Data Table 5: Crop Production (in Lakh Tonnes) Across 4 Years",
+"passage": "Year | Rice | Wheat | Pulses | Millets | Total\n2021 | 120  | 100   | 30     | 20      | 270\n2022 | 125  | 110   | 35     | 25      | 295\n2023 | 130  | 115   | 35     | 30      | 310\n2024 | 145  | 125   | 40     | 40      | 350",
+"q": "What is the average total annual production across all four years?",
+"opts": ["300.00 LT", "306.25 LT", "310.00 LT", "312.50 LT"],
+"ans": 1,
+"tag": "Table DI • Average"
+},
+{
+"passageTitle": "📊 Data Table 5: Crop Production (in Lakh Tonnes) Across 4 Years",
+"passage": "Year | Rice | Wheat | Pulses | Millets | Total\n2021 | 120  | 100   | 30     | 20      | 270\n2022 | 125  | 110   | 35     | 25      | 295\n2023 | 130  | 115   | 35     | 30      | 310\n2024 | 145  | 125   | 40     | 40      | 350",
+"q": "In 2023, Rice production was what percentage higher than Wheat production in the same year?",
+"opts": ["10.00%", "13.04%", "15.00%", "16.67%"],
+"ans": 1,
+"tag": "Table DI • Percentage Comparison"
+}
+],
+"6": [
+{
+"passageTitle": "📊 Data Table 6: Monthly Internet Users (in Millions) Across 4 Regions",
+"passage": "Region | Jan | Feb | Mar | Apr | Average\nNorth  | 40  | 45  | 50  | 65  | 50.0\nSouth  | 50  | 55  | 60  | 75  | 60.0\nEast   | 30  | 35  | 45  | 50  | 40.0\nWest   | 40  | 45  | 55  | 60  | 50.0",
+"q": "Based on Data Table 6, which region recorded the highest total user count across January to April?",
+"opts": ["North", "South", "East", "West"],
+"ans": 1,
+"tag": "Table DI • Ranking"
+},
+{
+"passageTitle": "📊 Data Table 6: Monthly Internet Users (in Millions) Across 4 Regions",
+"passage": "Region | Jan | Feb | Mar | Apr | Average\nNorth  | 40  | 45  | 50  | 65  | 50.0\nSouth  | 50  | 55  | 60  | 75  | 60.0\nEast   | 30  | 35  | 45  | 50  | 40.0\nWest   | 40  | 45  | 55  | 60  | 50.0",
+"q": "What is the percentage increase in East region users from January to April?",
+"opts": ["50.00%", "60.00%", "66.67%", "75.00%"],
+"ans": 2,
+"tag": "Table DI • Percentage Growth"
+},
+{
+"passageTitle": "📊 Data Table 6: Monthly Internet Users (in Millions) Across 4 Regions",
+"passage": "Region | Jan | Feb | Mar | Apr | Average\nNorth  | 40  | 45  | 50  | 65  | 50.0\nSouth  | 50  | 55  | 60  | 75  | 60.0\nEast   | 30  | 35  | 45  | 50  | 40.0\nWest   | 40  | 45  | 55  | 60  | 50.0",
+"q": "What is the total number of users across all four regions in March?",
+"opts": ["190 M", "200 M", "210 M", "220 M"],
+"ans": 2,
+"tag": "Table DI • Monthly Total"
+},
+{
+"passageTitle": "📊 Data Table 6: Monthly Internet Users (in Millions) Across 4 Regions",
+"passage": "Region | Jan | Feb | Mar | Apr | Average\nNorth  | 40  | 45  | 50  | 65  | 50.0\nSouth  | 50  | 55  | 60  | 75  | 60.0\nEast   | 30  | 35  | 45  | 50  | 40.0\nWest   | 40  | 45  | 55  | 60  | 50.0",
+"q": "What is the ratio of total users in North to total users in East across all four months?",
+"opts": ["5 : 4", "4 : 5", "6 : 5", "3 : 2"],
+"ans": 0,
+"tag": "Table DI • Ratio"
+},
+{
+"passageTitle": "📊 Data Table 6: Monthly Internet Users (in Millions) Across 4 Regions",
+"passage": "Region | Jan | Feb | Mar | Apr | Average\nNorth  | 40  | 45  | 50  | 65  | 50.0\nSouth  | 50  | 55  | 60  | 75  | 60.0\nEast   | 30  | 35  | 45  | 50  | 40.0\nWest   | 40  | 45  | 55  | 60  | 50.0",
+"q": "In April, South region users were what percentage of the total April users (250 M) across all regions?",
+"opts": ["25%", "28%", "30%", "32%"],
+"ans": 2,
+"tag": "Table DI • Percentage Share"
+},
+{
+"passageTitle": "📊 Data Table 6: Monthly Internet Users (in Millions) Across 4 Regions",
+"passage": "Region | Jan | Feb | Mar | Apr | Average\nNorth  | 40  | 45  | 50  | 65  | 50.0\nSouth  | 50  | 55  | 60  | 75  | 60.0\nEast   | 30  | 35  | 45  | 50  | 40.0\nWest   | 40  | 45  | 55  | 60  | 50.0",
+"q": "What is the average number of users per region in February?",
+"opts": ["42.5 M", "45.0 M", "47.5 M", "50.0 M"],
+"ans": 1,
+"tag": "Table DI • Average"
+},
+{
+"passageTitle": "📊 Data Table 6: Monthly Internet Users (in Millions) Across 4 Regions",
+"passage": "Region | Jan | Feb | Mar | Apr | Average\nNorth  | 40  | 45  | 50  | 65  | 50.0\nSouth  | 50  | 55  | 60  | 75  | 60.0\nEast   | 30  | 35  | 45  | 50  | 40.0\nWest   | 40  | 45  | 55  | 60  | 50.0",
+"q": "What is the difference between South's total 4-month user base and East's total 4-month user base?",
+"opts": ["60 M", "70 M", "80 M", "90 M"],
+"ans": 2,
+"tag": "Table DI • Difference"
+},
+{
+"passageTitle": "📊 Data Table 6: Monthly Internet Users (in Millions) Across 4 Regions",
+"passage": "Region | Jan | Feb | Mar | Apr | Average\nNorth  | 40  | 45  | 50  | 65  | 50.0\nSouth  | 50  | 55  | 60  | 75  | 60.0\nEast   | 30  | 35  | 45  | 50  | 40.0\nWest   | 40  | 45  | 55  | 60  | 50.0",
+"q": "Between March and April, which region experienced the largest absolute jump in users?",
+"opts": ["North (+15 M)", "South (+15 M)", "East (+5 M)", "West (+5 M)"],
+"ans": 0,
+"tag": "Table DI • Jump Analysis"
+},
+{
+"passageTitle": "📊 Data Table 6: Monthly Internet Users (in Millions) Across 4 Regions",
+"passage": "Region | Jan | Feb | Mar | Apr | Average\nNorth  | 40  | 45  | 50  | 65  | 50.0\nSouth  | 50  | 55  | 60  | 75  | 60.0\nEast   | 30  | 35  | 45  | 50  | 40.0\nWest   | 40  | 45  | 55  | 60  | 50.0",
+"q": "What is the average monthly user count of the North and West regions combined over the 4 months?",
+"opts": ["45 M", "48 M", "50 M", "52 M"],
+"ans": 2,
+"tag": "Table DI • Combined Average"
+},
+{
+"passageTitle": "📊 Data Table 6: Monthly Internet Users (in Millions) Across 4 Regions",
+"passage": "Region | Jan | Feb | Mar | Apr | Average\nNorth  | 40  | 45  | 50  | 65  | 50.0\nSouth  | 50  | 55  | 60  | 75  | 60.0\nEast   | 30  | 35  | 45  | 50  | 40.0\nWest   | 40  | 45  | 55  | 60  | 50.0",
+"q": "Total users in January across all four regions were what percentage of total users in April across all four regions?",
+"opts": ["60%", "64%", "65%", "70%"],
+"ans": 1,
+"tag": "Table DI • Percentage Ratio"
+}
+],
+"7": [
+{
+"passageTitle": "📊 Data Table 7: District Literacy & School Enrolment Rate (%)",
+"passage": "District | Male Lit. (%) | Female Lit. (%) | Overall Lit. (%) | Enrolment (%)\nKhordha  | 92%           | 84%             | 88%              | 96%\nCuttack  | 90%           | 80%             | 85%              | 94%\nPuri     | 88%           | 76%             | 82%              | 92%\nSambalpur| 85%           | 71%             | 78%              | 90%\nKoraput  | 72%           | 52%             | 62%              | 84%",
+"q": "Based on Data Table 7, what is the gender literacy gap (Male minus Female literacy) in Koraput?",
+"opts": ["12%", "14%", "18%", "20%"],
+"ans": 3,
+"tag": "Table DI • Gap Calculation"
+},
+{
+"passageTitle": "📊 Data Table 7: District Literacy & School Enrolment Rate (%)",
+"passage": "District | Male Lit. (%) | Female Lit. (%) | Overall Lit. (%) | Enrolment (%)\nKhordha  | 92%           | 84%             | 88%              | 96%\nCuttack  | 90%           | 80%             | 85%              | 94%\nPuri     | 88%           | 76%             | 82%              | 92%\nSambalpur| 85%           | 71%             | 78%              | 90%\nKoraput  | 72%           | 52%             | 62%              | 84%",
+"q": "What is the average Overall Literacy rate across all five districts?",
+"opts": ["78.0%", "79.0%", "80.0%", "82.0%"],
+"ans": 1,
+"tag": "Table DI • Average"
+},
+{
+"passageTitle": "📊 Data Table 7: District Literacy & School Enrolment Rate (%)",
+"passage": "District | Male Lit. (%) | Female Lit. (%) | Overall Lit. (%) | Enrolment (%)\nKhordha  | 92%           | 84%             | 88%              | 96%\nCuttack  | 90%           | 80%             | 85%              | 94%\nPuri     | 88%           | 76%             | 82%              | 92%\nSambalpur| 85%           | 71%             | 78%              | 90%\nKoraput  | 72%           | 52%             | 62%              | 84%",
+"q": "Which district exhibits the smallest gap between Male and Female literacy rates?",
+"opts": ["Khordha (8%)", "Cuttack (10%)", "Puri (12%)", "Sambalpur (14%)"],
+"ans": 0,
+"tag": "Table DI • Gap Comparison"
+},
+{
+"passageTitle": "📊 Data Table 7: District Literacy & School Enrolment Rate (%)",
+"passage": "District | Male Lit. (%) | Female Lit. (%) | Overall Lit. (%) | Enrolment (%)\nKhordha  | 92%           | 84%             | 88%              | 96%\nCuttack  | 90%           | 80%             | 85%              | 94%\nPuri     | 88%           | 76%             | 82%              | 92%\nSambalpur| 85%           | 71%             | 78%              | 90%\nKoraput  | 72%           | 52%             | 62%              | 84%",
+"q": "What is the ratio of Khordha's Female Literacy rate to Koraput's Female Literacy rate?",
+"opts": ["21 : 13", "13 : 21", "23 : 13", "7 : 4"],
+"ans": 0,
+"tag": "Table DI • Ratio"
+},
+{
+"passageTitle": "📊 Data Table 7: District Literacy & School Enrolment Rate (%)",
+"passage": "District | Male Lit. (%) | Female Lit. (%) | Overall Lit. (%) | Enrolment (%)\nKhordha  | 92%           | 84%             | 88%              | 96%\nCuttack  | 90%           | 80%             | 85%              | 94%\nPuri     | 88%           | 76%             | 82%              | 92%\nSambalpur| 85%           | 71%             | 78%              | 90%\nKoraput  | 72%           | 52%             | 62%              | 84%",
+"q": "What is the average School Enrolment rate across all five districts?",
+"opts": ["90.0%", "91.2%", "92.0%", "92.5%"],
+"ans": 1,
+"tag": "Table DI • Average"
+},
+{
+"passageTitle": "📊 Data Table 7: District Literacy & School Enrolment Rate (%)",
+"passage": "District | Male Lit. (%) | Female Lit. (%) | Overall Lit. (%) | Enrolment (%)\nKhordha  | 92%           | 84%             | 88%              | 96%\nCuttack  | 90%           | 80%             | 85%              | 94%\nPuri     | 88%           | 76%             | 82%              | 92%\nSambalpur| 85%           | 71%             | 78%              | 90%\nKoraput  | 72%           | 52%             | 62%              | 84%",
+"q": "Cuttack's Overall Literacy rate (85%) is how many percentage points higher than Koraput's Overall Literacy rate (62%)?",
+"opts": ["21 percentage points", "22 percentage points", "23 percentage points", "25 percentage points"],
+"ans": 2,
+"tag": "Table DI • Difference"
+},
+{
+"passageTitle": "📊 Data Table 7: District Literacy & School Enrolment Rate (%)",
+"passage": "District | Male Lit. (%) | Female Lit. (%) | Overall Lit. (%) | Enrolment (%)\nKhordha  | 92%           | 84%             | 88%              | 96%\nCuttack  | 90%           | 80%             | 85%              | 94%\nPuri     | 88%           | 76%             | 82%              | 92%\nSambalpur| 85%           | 71%             | 78%              | 90%\nKoraput  | 72%           | 52%             | 62%              | 84%",
+"q": "In which district is Female Literacy exactly 10 percentage points below Overall Literacy?",
+"opts": ["Khordha", "Puri", "Sambalpur", "Koraput"],
+"ans": 3,
+"tag": "Table DI • Comparison"
+},
+{
+"passageTitle": "📊 Data Table 7: District Literacy & School Enrolment Rate (%)",
+"passage": "District | Male Lit. (%) | Female Lit. (%) | Overall Lit. (%) | Enrolment (%)\nKhordha  | 92%           | 84%             | 88%              | 96%\nCuttack  | 90%           | 80%             | 85%              | 94%\nPuri     | 88%           | 76%             | 82%              | 92%\nSambalpur| 85%           | 71%             | 78%              | 90%\nKoraput  | 72%           | 52%             | 62%              | 84%",
+"q": "What is the average Male Literacy rate across Khordha, Cuttack, and Puri?",
+"opts": ["88%", "89%", "90%", "91%"],
+"ans": 2,
+"tag": "Table DI • Subset Average"
+},
+{
+"passageTitle": "📊 Data Table 7: District Literacy & School Enrolment Rate (%)",
+"passage": "District | Male Lit. (%) | Female Lit. (%) | Overall Lit. (%) | Enrolment (%)\nKhordha  | 92%           | 84%             | 88%              | 96%\nCuttack  | 90%           | 80%             | 85%              | 94%\nPuri     | 88%           | 76%             | 82%              | 92%\nSambalpur| 85%           | 71%             | 78%              | 90%\nKoraput  | 72%           | 52%             | 62%              | 84%",
+"q": "If a district has 10,000 eligible children, how many children are enrolled in school in Puri (92%)?",
+"opts": ["8,400", "9,000", "9,200", "9,600"],
+"ans": 2,
+"tag": "Table DI • Application"
+},
+{
+"passageTitle": "📊 Data Table 7: District Literacy & School Enrolment Rate (%)",
+"passage": "District | Male Lit. (%) | Female Lit. (%) | Overall Lit. (%) | Enrolment (%)\nKhordha  | 92%           | 84%             | 88%              | 96%\nCuttack  | 90%           | 80%             | 85%              | 94%\nPuri     | 88%           | 76%             | 82%              | 92%\nSambalpur| 85%           | 71%             | 78%              | 90%\nKoraput  | 72%           | 52%             | 62%              | 84%",
+"q": "Female Literacy in Cuttack (80%) is what percentage higher than Female Literacy in Sambalpur (71%)?",
+"opts": ["10.50%", "11.25%", "12.68%", "14.00%"],
+"ans": 2,
+"tag": "Table DI • Percentage Increase"
+}
+],
+"8": [
+{
+"passageTitle": "📊 Data Table 8: Department-Wise Research Grants (in ₹ Lakhs) & Publications",
+"passage": "Department | 2022 Grant | 2023 Grant | 2024 Grant | Papers Published (2022–24)\nPhysics    | 40         | 50         | 60         | 120\nChemistry  | 35         | 45         | 55         | 105\nLife Sci.  | 50         | 60         | 75         | 150\nHumanities | 15         | 20         | 30         | 90",
+"q": "Based on Data Table 8, what is the total grant received by the Life Sciences department across all three years?",
+"opts": ["₹175 Lakhs", "₹180 Lakhs", "₹185 Lakhs", "₹190 Lakhs"],
+"ans": 2,
+"tag": "Table DI • Total Grant"
+},
+{
+"passageTitle": "📊 Data Table 8: Department-Wise Research Grants (in ₹ Lakhs) & Publications",
+"passage": "Department | 2022 Grant | 2023 Grant | 2024 Grant | Papers Published (2022–24)\nPhysics    | 40         | 50         | 60         | 120\nChemistry  | 35         | 45         | 55         | 105\nLife Sci.  | 50         | 60         | 75         | 150\nHumanities | 15         | 20         | 30         | 90",
+"q": "By what percentage did the Humanities research grant double from 2022 to 2024?",
+"opts": ["50%", "75%", "100%", "125%"],
+"ans": 2,
+"tag": "Table DI • Percentage Growth"
+},
+{
+"passageTitle": "📊 Data Table 8: Department-Wise Research Grants (in ₹ Lakhs) & Publications",
+"passage": "Department | 2022 Grant | 2023 Grant | 2024 Grant | Papers Published (2022–24)\nPhysics    | 40         | 50         | 60         | 120\nChemistry  | 35         | 45         | 55         | 105\nLife Sci.  | 50         | 60         | 75         | 150\nHumanities | 15         | 20         | 30         | 90",
+"q": "What is the average annual grant received by the Physics department from 2022 to 2024?",
+"opts": ["₹45 Lakhs", "₹48 Lakhs", "₹50 Lakhs", "₹52 Lakhs"],
+"ans": 2,
+"tag": "Table DI • Average"
+},
+{
+"passageTitle": "📊 Data Table 8: Department-Wise Research Grants (in ₹ Lakhs) & Publications",
+"passage": "Department | 2022 Grant | 2023 Grant | 2024 Grant | Papers Published (2022–24)\nPhysics    | 40         | 50         | 60         | 120\nChemistry  | 35         | 45         | 55         | 105\nLife Sci.  | 50         | 60         | 75         | 150\nHumanities | 15         | 20         | 30         | 90",
+"q": "What is the ratio of total papers published in Physics to total papers published in Humanities?",
+"opts": ["4 : 3", "3 : 4", "5 : 3", "8 : 5"],
+"ans": 0,
+"tag": "Table DI • Ratio"
+},
+{
+"passageTitle": "📊 Data Table 8: Department-Wise Research Grants (in ₹ Lakhs) & Publications",
+"passage": "Department | 2022 Grant | 2023 Grant | 2024 Grant | Papers Published (2022–24)\nPhysics    | 40         | 50         | 60         | 120\nChemistry  | 35         | 45         | 55         | 105\nLife Sci.  | 50         | 60         | 75         | 150\nHumanities | 15         | 20         | 30         | 90",
+"q": "What is the total grant allocated across all four departments in 2023?",
+"opts": ["₹165 Lakhs", "₹170 Lakhs", "₹175 Lakhs", "₹180 Lakhs"],
+"ans": 2,
+"tag": "Table DI • Annual Total"
+},
+{
+"passageTitle": "📊 Data Table 8: Department-Wise Research Grants (in ₹ Lakhs) & Publications",
+"passage": "Department | 2022 Grant | 2023 Grant | 2024 Grant | Papers Published (2022–24)\nPhysics    | 40         | 50         | 60         | 120\nChemistry  | 35         | 45         | 55         | 105\nLife Sci.  | 50         | 60         | 75         | 150\nHumanities | 15         | 20         | 30         | 90",
+"q": "In 2024, Life Sciences grant (₹75 Lakhs) was what percentage of the total 2024 grant (₹220 Lakhs)?",
+"opts": ["30.00%", "32.50%", "34.09%", "35.00%"],
+"ans": 2,
+"tag": "Table DI • Percentage Share"
+},
+{
+"passageTitle": "📊 Data Table 8: Department-Wise Research Grants (in ₹ Lakhs) & Publications",
+"passage": "Department | 2022 Grant | 2023 Grant | 2024 Grant | Papers Published (2022–24)\nPhysics    | 40         | 50         | 60         | 120\nChemistry  | 35         | 45         | 55         | 105\nLife Sci.  | 50         | 60         | 75         | 150\nHumanities | 15         | 20         | 30         | 90",
+"q": "What is the total number of research papers published across all four departments (2022–24)?",
+"opts": ["450", "460", "465", "475"],
+"ans": 2,
+"tag": "Table DI • Total Papers"
+},
+{
+"passageTitle": "📊 Data Table 8: Department-Wise Research Grants (in ₹ Lakhs) & Publications",
+"passage": "Department | 2022 Grant | 2023 Grant | 2024 Grant | Papers Published (2022–24)\nPhysics    | 40         | 50         | 60         | 120\nChemistry  | 35         | 45         | 55         | 105\nLife Sci.  | 50         | 60         | 75         | 150\nHumanities | 15         | 20         | 30         | 90",
+"q": "What is the difference between total 3-year grants of Chemistry and Humanities?",
+"opts": ["₹65 Lakhs", "₹70 Lakhs", "₹75 Lakhs", "₹80 Lakhs"],
+"ans": 1,
+"tag": "Table DI • Difference"
+},
+{
+"passageTitle": "📊 Data Table 8: Department-Wise Research Grants (in ₹ Lakhs) & Publications",
+"passage": "Department | 2022 Grant | 2023 Grant | 2024 Grant | Papers Published (2022–24)\nPhysics    | 40         | 50         | 60         | 120\nChemistry  | 35         | 45         | 55         | 105\nLife Sci.  | 50         | 60         | 75         | 150\nHumanities | 15         | 20         | 30         | 90",
+"q": "From 2022 to 2023, Chemistry's grant increased by what percentage?",
+"opts": ["25.00%", "28.57%", "30.00%", "33.33%"],
+"ans": 1,
+"tag": "Table DI • Percentage Increase"
+},
+{
+"passageTitle": "📊 Data Table 8: Department-Wise Research Grants (in ₹ Lakhs) & Publications",
+"passage": "Department | 2022 Grant | 2023 Grant | 2024 Grant | Papers Published (2022–24)\nPhysics    | 40         | 50         | 60         | 120\nChemistry  | 35         | 45         | 55         | 105\nLife Sci.  | 50         | 60         | 75         | 150\nHumanities | 15         | 20         | 30         | 90",
+"q": "What is the average number of papers published per department over 2022–24?",
+"opts": ["112.50", "115.00", "116.25", "120.00"],
+"ans": 2,
+"tag": "Table DI • Average"
+}
+],
+"9": [
+{
+"passageTitle": "📊 Data Table 9: Monthly Electric Vehicle Sales (in Thousands) by Model",
+"passage": "Month | Model A | Model B | Model C | Model D | Total\nJan   | 12      | 8       | 5       | 5       | 30\nFeb   | 15      | 10      | 8       | 7       | 40\nMar   | 18      | 12      | 10      | 10      | 50\nApr   | 20      | 15      | 15      | 10      | 60",
+"q": "Based on Data Table 9, what is the total number of Model A electric vehicles sold across January to April?",
+"opts": ["60k", "65k", "70k", "75k"],
+"ans": 1,
+"tag": "Table DI • Total Sales"
+},
+{
+"passageTitle": "📊 Data Table 9: Monthly Electric Vehicle Sales (in Thousands) by Model",
+"passage": "Month | Model A | Model B | Model C | Model D | Total\nJan   | 12      | 8       | 5       | 5       | 30\nFeb   | 15      | 10      | 8       | 7       | 40\nMar   | 18      | 12      | 10      | 10      | 50\nApr   | 20      | 15      | 15      | 10      | 60",
+"q": "What is the percentage increase in total monthly EV sales from January (30k) to April (60k)?",
+"opts": ["50%", "75%", "100%", "125%"],
+"ans": 2,
+"tag": "Table DI • Percentage Growth"
+},
+{
+"passageTitle": "📊 Data Table 9: Monthly Electric Vehicle Sales (in Thousands) by Model",
+"passage": "Month | Model A | Model B | Model C | Model D | Total\nJan   | 12      | 8       | 5       | 5       | 30\nFeb   | 15      | 10      | 8       | 7       | 40\nMar   | 18      | 12      | 10      | 10      | 50\nApr   | 20      | 15      | 15      | 10      | 60",
+"q": "What is the average monthly sale of Model B from January to April?",
+"opts": ["10.50k", "11.00k", "11.25k", "12.00k"],
+"ans": 2,
+"tag": "Table DI • Average"
+},
+{
+"passageTitle": "📊 Data Table 9: Monthly Electric Vehicle Sales (in Thousands) by Model",
+"passage": "Month | Model A | Model B | Model C | Model D | Total\nJan   | 12      | 8       | 5       | 5       | 30\nFeb   | 15      | 10      | 8       | 7       | 40\nMar   | 18      | 12      | 10      | 10      | 50\nApr   | 20      | 15      | 15      | 10      | 60",
+"q": "In March, what percentage of total sales came from Model A?",
+"opts": ["30%", "32%", "36%", "40%"],
+"ans": 2,
+"tag": "Table DI • Percentage Share"
+},
+{
+"passageTitle": "📊 Data Table 9: Monthly Electric Vehicle Sales (in Thousands) by Model",
+"passage": "Month | Model A | Model B | Model C | Model D | Total\nJan   | 12      | 8       | 5       | 5       | 30\nFeb   | 15      | 10      | 8       | 7       | 40\nMar   | 18      | 12      | 10      | 10      | 50\nApr   | 20      | 15      | 15      | 10      | 60",
+"q": "What is the ratio of total sales of Model C to total sales of Model D across all four months?",
+"opts": ["19 : 16", "16 : 19", "38 : 31", "5 : 4"],
+"ans": 0,
+"tag": "Table DI • Ratio"
+},
+{
+"passageTitle": "📊 Data Table 9: Monthly Electric Vehicle Sales (in Thousands) by Model",
+"passage": "Month | Model A | Model B | Model C | Model D | Total\nJan   | 12      | 8       | 5       | 5       | 30\nFeb   | 15      | 10      | 8       | 7       | 40\nMar   | 18      | 12      | 10      | 10      | 50\nApr   | 20      | 15      | 15      | 10      | 60",
+"q": "From March to April, Model C sales increased by what percentage?",
+"opts": ["30%", "40%", "50%", "60%"],
+"ans": 2,
+"tag": "Table DI • Percentage Jump"
+},
+{
+"passageTitle": "📊 Data Table 9: Monthly Electric Vehicle Sales (in Thousands) by Model",
+"passage": "Month | Model A | Model B | Model C | Model D | Total\nJan   | 12      | 8       | 5       | 5       | 30\nFeb   | 15      | 10      | 8       | 7       | 40\nMar   | 18      | 12      | 10      | 10      | 50\nApr   | 20      | 15      | 15      | 10      | 60",
+"q": "What is the grand total of electric vehicles sold across all four months?",
+"opts": ["170k", "175k", "180k", "185k"],
+"ans": 2,
+"tag": "Table DI • Grand Total"
+},
+{
+"passageTitle": "📊 Data Table 9: Monthly Electric Vehicle Sales (in Thousands) by Model",
+"passage": "Month | Model A | Model B | Model C | Model D | Total\nJan   | 12      | 8       | 5       | 5       | 30\nFeb   | 15      | 10      | 8       | 7       | 40\nMar   | 18      | 12      | 10      | 10      | 50\nApr   | 20      | 15      | 15      | 10      | 60",
+"q": "In February, what is the difference between Model A sales and Model C sales?",
+"opts": ["5k", "6k", "7k", "8k"],
+"ans": 2,
+"tag": "Table DI • Difference"
+},
+{
+"passageTitle": "📊 Data Table 9: Monthly Electric Vehicle Sales (in Thousands) by Model",
+"passage": "Month | Model A | Model B | Model C | Model D | Total\nJan   | 12      | 8       | 5       | 5       | 30\nFeb   | 15      | 10      | 8       | 7       | 40\nMar   | 18      | 12      | 10      | 10      | 50\nApr   | 20      | 15      | 15      | 10      | 60",
+"q": "What is the average total monthly EV sales across January to April?",
+"opts": ["42.5k", "45.0k", "47.5k", "50.0k"],
+"ans": 1,
+"tag": "Table DI • Average"
+},
+{
+"passageTitle": "📊 Data Table 9: Monthly Electric Vehicle Sales (in Thousands) by Model",
+"passage": "Month | Model A | Model B | Model C | Model D | Total\nJan   | 12      | 8       | 5       | 5       | 30\nFeb   | 15      | 10      | 8       | 7       | 40\nMar   | 18      | 12      | 10      | 10      | 50\nApr   | 20      | 15      | 15      | 10      | 60",
+"q": "In January, Model A + Model B together accounted for what percentage of January's total sales?",
+"opts": ["60.00%", "65.00%", "66.67%", "70.00%"],
+"ans": 2,
+"tag": "Table DI • Combined Share"
+}
+],
+"10": [
+{
+"passageTitle": "📊 Data Table 10: Annual Public Library Visitors (in Thousands) by Age Group",
+"passage": "Year | Youth (15-24) | Adults (25-59) | Seniors (60+) | Total\n2021 | 60            | 45             | 15            | 120\n2022 | 75            | 50             | 25            | 150\n2023 | 90            | 60             | 30            | 180\n2024 | 110           | 75             | 35            | 220",
+"q": "Based on Data Table 10, what is the average annual visitor count for the Youth (15-24) group from 2021 to 2024?",
+"opts": ["80.00k", "83.75k", "85.00k", "87.50k"],
+"ans": 1,
+"tag": "Table DI • Average"
+},
+{
+"passageTitle": "📊 Data Table 10: Annual Public Library Visitors (in Thousands) by Age Group",
+"passage": "Year | Youth (15-24) | Adults (25-59) | Seniors (60+) | Total\n2021 | 60            | 45             | 15            | 120\n2022 | 75            | 50             | 25            | 150\n2023 | 90            | 60             | 30            | 180\n2024 | 110           | 75             | 35            | 220",
+"q": "By what percentage did Senior (60+) library visitors increase from 2021 (15k) to 2024 (35k)?",
+"opts": ["100.00%", "120.00%", "133.33%", "150.00%"],
+"ans": 2,
+"tag": "Table DI • Percentage Growth"
+},
+{
+"passageTitle": "📊 Data Table 10: Annual Public Library Visitors (in Thousands) by Age Group",
+"passage": "Year | Youth (15-24) | Adults (25-59) | Seniors (60+) | Total\n2021 | 60            | 45             | 15            | 120\n2022 | 75            | 50             | 25            | 150\n2023 | 90            | 60             | 30            | 180\n2024 | 110           | 75             | 35            | 220",
+"q": "In 2023, what percentage of total visitors belonged to the Youth (15-24) group?",
+"opts": ["45%", "50%", "52%", "55%"],
+"ans": 1,
+"tag": "Table DI • Percentage Share"
+},
+{
+"passageTitle": "📊 Data Table 10: Annual Public Library Visitors (in Thousands) by Age Group",
+"passage": "Year | Youth (15-24) | Adults (25-59) | Seniors (60+) | Total\n2021 | 60            | 45             | 15            | 120\n2022 | 75            | 50             | 25            | 150\n2023 | 90            | 60             | 30            | 180\n2024 | 110           | 75             | 35            | 220",
+"q": "What is the ratio of total 4-year Adult visitors to total 4-year Senior visitors?",
+"opts": ["22 : 11", "22 : 10.5", "44 : 21", "21 : 10"],
+"ans": 2,
+"tag": "Table DI • Ratio"
+},
+{
+"passageTitle": "📊 Data Table 10: Annual Public Library Visitors (in Thousands) by Age Group",
+"passage": "Year | Youth (15-24) | Adults (25-59) | Seniors (60+) | Total\n2021 | 60            | 45             | 15            | 120\n2022 | 75            | 50             | 25            | 150\n2023 | 90            | 60             | 30            | 180\n2024 | 110           | 75             | 35            | 220",
+"q": "What is the grand total of library visitors across all four years?",
+"opts": ["650k", "660k", "670k", "680k"],
+"ans": 2,
+"tag": "Table DI • Grand Total"
+},
+{
+"passageTitle": "📊 Data Table 10: Annual Public Library Visitors (in Thousands) by Age Group",
+"passage": "Year | Youth (15-24) | Adults (25-59) | Seniors (60+) | Total\n2021 | 60            | 45             | 15            | 120\n2022 | 75            | 50             | 25            | 150\n2023 | 90            | 60             | 30            | 180\n2024 | 110           | 75             | 35            | 220",
+"q": "In 2024, Youth visitors were how many thousand more than Adult visitors?",
+"opts": ["25k", "30k", "35k", "40k"],
+"ans": 2,
+"tag": "Table DI • Difference"
+},
+{
+"passageTitle": "📊 Data Table 10: Annual Public Library Visitors (in Thousands) by Age Group",
+"passage": "Year | Youth (15-24) | Adults (25-59) | Seniors (60+) | Total\n2021 | 60            | 45             | 15            | 120\n2022 | 75            | 50             | 25            | 150\n2023 | 90            | 60             | 30            | 180\n2024 | 110           | 75             | 35            | 220",
+"q": "By what percentage did total visitors grow from 2022 (150k) to 2023 (180k)?",
+"opts": ["15%", "18%", "20%", "25%"],
+"ans": 2,
+"tag": "Table DI • Percentage Growth"
+},
+{
+"passageTitle": "📊 Data Table 10: Annual Public Library Visitors (in Thousands) by Age Group",
+"passage": "Year | Youth (15-24) | Adults (25-59) | Seniors (60+) | Total\n2021 | 60            | 45             | 15            | 120\n2022 | 75            | 50             | 25            | 150\n2023 | 90            | 60             | 30            | 180\n2024 | 110           | 75             | 35            | 220",
+"q": "What is the average total annual visitors per year across the four years?",
+"opts": ["160.0k", "165.0k", "167.5k", "170.0k"],
+"ans": 2,
+"tag": "Table DI • Average"
+},
+{
+"passageTitle": "📊 Data Table 10: Annual Public Library Visitors (in Thousands) by Age Group",
+"passage": "Year | Youth (15-24) | Adults (25-59) | Seniors (60+) | Total\n2021 | 60            | 45             | 15            | 120\n2022 | 75            | 50             | 25            | 150\n2023 | 90            | 60             | 30            | 180\n2024 | 110           | 75             | 35            | 220",
+"q": "In 2021, Seniors accounted for what percentage of the 120k total visitors?",
+"opts": ["10.0%", "12.5%", "15.0%", "16.6%"],
+"ans": 1,
+"tag": "Table DI • Percentage Share"
+},
+{
+"passageTitle": "📊 Data Table 10: Annual Public Library Visitors (in Thousands) by Age Group",
+"passage": "Year | Youth (15-24) | Adults (25-59) | Seniors (60+) | Total\n2021 | 60            | 45             | 15            | 120\n2022 | 75            | 50             | 25            | 150\n2023 | 90            | 60             | 30            | 180\n2024 | 110           | 75             | 35            | 220",
+"q": "Adult visitors in 2024 (75k) were what percentage higher than Adult visitors in 2021 (45k)?",
+"opts": ["50.00%", "60.00%", "66.67%", "75.00%"],
+"ans": 2,
+"tag": "Table DI • Percentage Increase"
+}
+],
+"11": [
+{
+"passageTitle": "📊 Data Table 11: Monthly Electricity Consumption (in kWh) Across 4 Zones",
+"passage": "Zone       | Residential | Commercial | Industrial | Agricultural | Total\nZone Alpha | 1200        | 900        | 1500       | 400          | 4000\nZone Beta  | 1500        | 1100       | 1800       | 600          | 5000\nZone Gamma | 1000        | 800        | 1200       | 500          | 3500\nZone Delta | 1800        | 1400       | 2000       | 800          | 6000",
+"q": "Based on Data Table 11, what is the total monthly electricity consumption across all four zones?",
+"opts": ["17,500 kWh", "18,000 kWh", "18,500 kWh", "19,000 kWh"],
+"ans": 2,
+"tag": "Table DI • Total Sum"
+},
+{
+"passageTitle": "📊 Data Table 11: Monthly Electricity Consumption (in kWh) Across 4 Zones",
+"passage": "Zone       | Residential | Commercial | Industrial | Agricultural | Total\nZone Alpha | 1200        | 900        | 1500       | 400          | 4000\nZone Beta  | 1500        | 1100       | 1800       | 600          | 5000\nZone Gamma | 1000        | 800        | 1200       | 500          | 3500\nZone Delta | 1800        | 1400       | 2000       | 800          | 6000",
+"q": "In Zone Delta, what percentage of total consumption (6,000 kWh) is used by the Industrial sector?",
+"opts": ["30.00%", "33.33%", "35.00%", "40.00%"],
+"ans": 1,
+"tag": "Table DI • Percentage Share"
+},
+{
+"passageTitle": "📊 Data Table 11: Monthly Electricity Consumption (in kWh) Across 4 Zones",
+"passage": "Zone       | Residential | Commercial | Industrial | Agricultural | Total\nZone Alpha | 1200        | 900        | 1500       | 400          | 4000\nZone Beta  | 1500        | 1100       | 1800       | 600          | 5000\nZone Gamma | 1000        | 800        | 1200       | 500          | 3500\nZone Delta | 1800        | 1400       | 2000       | 800          | 6000",
+"q": "What is the average Residential electricity consumption across all four zones?",
+"opts": ["1325 kWh", "1350 kWh", "1375 kWh", "1400 kWh"],
+"ans": 2,
+"tag": "Table DI • Average"
+},
+{
+"passageTitle": "📊 Data Table 11: Monthly Electricity Consumption (in kWh) Across 4 Zones",
+"passage": "Zone       | Residential | Commercial | Industrial | Agricultural | Total\nZone Alpha | 1200        | 900        | 1500       | 400          | 4000\nZone Beta  | 1500        | 1100       | 1800       | 600          | 5000\nZone Gamma | 1000        | 800        | 1200       | 500          | 3500\nZone Delta | 1800        | 1400       | 2000       | 800          | 6000",
+"q": "What is the ratio of total Commercial consumption to total Agricultural consumption across all four zones?",
+"opts": ["42 : 23", "23 : 42", "21 : 11", "7 : 4"],
+"ans": 0,
+"tag": "Table DI • Ratio"
+},
+{
+"passageTitle": "📊 Data Table 11: Monthly Electricity Consumption (in kWh) Across 4 Zones",
+"passage": "Zone       | Residential | Commercial | Industrial | Agricultural | Total\nZone Alpha | 1200        | 900        | 1500       | 400          | 4000\nZone Beta  | 1500        | 1100       | 1800       | 600          | 5000\nZone Gamma | 1000        | 800        | 1200       | 500          | 3500\nZone Delta | 1800        | 1400       | 2000       | 800          | 6000",
+"q": "Zone Delta's total consumption is what percentage higher than Zone Gamma's total consumption?",
+"opts": ["50.00%", "60.00%", "71.43%", "75.00%"],
+"ans": 2,
+"tag": "Table DI • Percentage More"
+},
+{
+"passageTitle": "📊 Data Table 11: Monthly Electricity Consumption (in kWh) Across 4 Zones",
+"passage": "Zone       | Residential | Commercial | Industrial | Agricultural | Total\nZone Alpha | 1200        | 900        | 1500       | 400          | 4000\nZone Beta  | 1500        | 1100       | 1800       | 600          | 5000\nZone Gamma | 1000        | 800        | 1200       | 500          | 3500\nZone Delta | 1800        | 1400       | 2000       | 800          | 6000",
+"q": "What is the total Industrial electricity consumption across all four zones?",
+"opts": ["7,200 kWh", "7,400 kWh", "7,500 kWh", "7,800 kWh"],
+"ans": 2,
+"tag": "Table DI • Sector Sum"
+},
+{
+"passageTitle": "📊 Data Table 11: Monthly Electricity Consumption (in kWh) Across 4 Zones",
+"passage": "Zone       | Residential | Commercial | Industrial | Agricultural | Total\nZone Alpha | 1200        | 900        | 1500       | 400          | 4000\nZone Beta  | 1500        | 1100       | 1800       | 600          | 5000\nZone Gamma | 1000        | 800        | 1200       | 500          | 3500\nZone Delta | 1800        | 1400       | 2000       | 800          | 6000",
+"q": "In Zone Alpha, what is the difference between Industrial and Commercial consumption?",
+"opts": ["500 kWh", "600 kWh", "700 kWh", "800 kWh"],
+"ans": 1,
+"tag": "Table DI • Difference"
+},
+{
+"passageTitle": "📊 Data Table 11: Monthly Electricity Consumption (in kWh) Across 4 Zones",
+"passage": "Zone       | Residential | Commercial | Industrial | Agricultural | Total\nZone Alpha | 1200        | 900        | 1500       | 400          | 4000\nZone Beta  | 1500        | 1100       | 1800       | 600          | 5000\nZone Gamma | 1000        | 800        | 1200       | 500          | 3500\nZone Delta | 1800        | 1400       | 2000       | 800          | 6000",
+"q": "What is the average total consumption per zone across the four zones?",
+"opts": ["4500 kWh", "4625 kWh", "4750 kWh", "4800 kWh"],
+"ans": 1,
+"tag": "Table DI • Average"
+},
+{
+"passageTitle": "📊 Data Table 11: Monthly Electricity Consumption (in kWh) Across 4 Zones",
+"passage": "Zone       | Residential | Commercial | Industrial | Agricultural | Total\nZone Alpha | 1200        | 900        | 1500       | 400          | 4000\nZone Beta  | 1500        | 1100       | 1800       | 600          | 5000\nZone Gamma | 1000        | 800        | 1200       | 500          | 3500\nZone Delta | 1800        | 1400       | 2000       | 800          | 6000",
+"q": "Which sector has the lowest total consumption across all four zones?",
+"opts": ["Residential", "Commercial", "Industrial", "Agricultural"],
+"ans": 3,
+"tag": "Table DI • Lowest Sector"
+},
+{
+"passageTitle": "📊 Data Table 11: Monthly Electricity Consumption (in kWh) Across 4 Zones",
+"passage": "Zone       | Residential | Commercial | Industrial | Agricultural | Total\nZone Alpha | 1200        | 900        | 1500       | 400          | 4000\nZone Beta  | 1500        | 1100       | 1800       | 600          | 5000\nZone Gamma | 1000        | 800        | 1200       | 500          | 3500\nZone Delta | 1800        | 1400       | 2000       | 800          | 6000",
+"q": "In Zone Beta, Residential + Commercial consumption together is what percentage of Zone Beta's total (5,000 kWh)?",
+"opts": ["50%", "52%", "54%", "56%"],
+"ans": 1,
+"tag": "Table DI • Combined Share"
+}
+],
+"12": [
+{
+"passageTitle": "📊 Data Table 12: Annual Exports & Imports (in ₹ Crores) of a Firm",
+"passage": "Year | Exports | Imports | Trade Balance (Exports - Imports)\n2020 | 120     | 100     | +20\n2021 | 150     | 120     | +30\n2022 | 160     | 180     | -20\n2023 | 200     | 160     | +40\n2024 | 240     | 180     | +60",
+"q": "Based on Data Table 12, what is the total export value across all five years (2020–2024)?",
+"opts": ["₹800 Cr", "₹810 Cr", "₹820 Cr", "₹840 Cr"],
+"ans": 2,
+"tag": "Table DI • Total Exports"
+},
+{
+"passageTitle": "📊 Data Table 12: Annual Exports & Imports (in ₹ Crores) of a Firm",
+"passage": "Year | Exports | Imports | Trade Balance (Exports - Imports)\n2020 | 120     | 100     | +20\n2021 | 150     | 120     | +30\n2022 | 160     | 180     | -20\n2023 | 200     | 160     | +40\n2024 | 240     | 180     | +60",
+"q": "In which year did the firm experience a trade deficit (Imports exceeding Exports)?",
+"opts": ["2020", "2021", "2022", "2023"],
+"ans": 2,
+"tag": "Table DI • Deficit Analysis"
+},
+{
+"passageTitle": "📊 Data Table 12: Annual Exports & Imports (in ₹ Crores) of a Firm",
+"passage": "Year | Exports | Imports | Trade Balance (Exports - Imports)\n2020 | 120     | 100     | +20\n2021 | 150     | 120     | +30\n2022 | 160     | 180     | -20\n2023 | 200     | 160     | +40\n2024 | 240     | 180     | +60",
+"q": "What is the average annual import value over the five-year period?",
+"opts": ["₹148 Cr", "₹150 Cr", "₹152 Cr", "₹155 Cr"],
+"ans": 2,
+"tag": "Table DI • Average"
+},
+{
+"passageTitle": "📊 Data Table 12: Annual Exports & Imports (in ₹ Crores) of a Firm",
+"passage": "Year | Exports | Imports | Trade Balance (Exports - Imports)\n2020 | 120     | 100     | +20\n2021 | 150     | 120     | +30\n2022 | 160     | 180     | -20\n2023 | 200     | 160     | +40\n2024 | 240     | 180     | +60",
+"q": "By what percentage did Exports double from 2020 (₹120 Cr) to 2024 (₹240 Cr)?",
+"opts": ["50%", "75%", "100%", "120%"],
+"ans": 2,
+"tag": "Table DI • Percentage Growth"
+},
+{
+"passageTitle": "📊 Data Table 12: Annual Exports & Imports (in ₹ Crores) of a Firm",
+"passage": "Year | Exports | Imports | Trade Balance (Exports - Imports)\n2020 | 120     | 100     | +20\n2021 | 150     | 120     | +30\n2022 | 160     | 180     | -20\n2023 | 200     | 160     | +40\n2024 | 240     | 180     | +60",
+"q": "What is the net cumulative trade balance across all five years combined?",
+"opts": ["+₹110 Cr", "+₹120 Cr", "+₹125 Cr", "+₹130 Cr"],
+"ans": 1,
+"tag": "Table DI • Net Balance"
+},
+{
+"passageTitle": "📊 Data Table 12: Annual Exports & Imports (in ₹ Crores) of a Firm",
+"passage": "Year | Exports | Imports | Trade Balance (Exports - Imports)\n2020 | 120     | 100     | +20\n2021 | 150     | 120     | +30\n2022 | 160     | 180     | -20\n2023 | 200     | 160     | +40\n2024 | 240     | 180     | +60",
+"q": "What is the ratio of total 5-year Exports to total 5-year Imports?",
+"opts": ["41 : 38", "38 : 41", "21 : 19", "7 : 6"],
+"ans": 0,
+"tag": "Table DI • Ratio"
+},
+{
+"passageTitle": "📊 Data Table 12: Annual Exports & Imports (in ₹ Crores) of a Firm",
+"passage": "Year | Exports | Imports | Trade Balance (Exports - Imports)\n2020 | 120     | 100     | +20\n2021 | 150     | 120     | +30\n2022 | 160     | 180     | -20\n2023 | 200     | 160     | +40\n2024 | 240     | 180     | +60",
+"q": "In 2023, Exports were what percentage higher than Imports in the same year?",
+"opts": ["20%", "25%", "30%", "35%"],
+"ans": 1,
+"tag": "Table DI • Percentage Comparison"
+},
+{
+"passageTitle": "📊 Data Table 12: Annual Exports & Imports (in ₹ Crores) of a Firm",
+"passage": "Year | Exports | Imports | Trade Balance (Exports - Imports)\n2020 | 120     | 100     | +20\n2021 | 150     | 120     | +30\n2022 | 160     | 180     | -20\n2023 | 200     | 160     | +40\n2024 | 240     | 180     | +60",
+"q": "What is the difference between Exports in 2024 and Exports in 2021?",
+"opts": ["₹80 Cr", "₹85 Cr", "₹90 Cr", "₹95 Cr"],
+"ans": 2,
+"tag": "Table DI • Difference"
+},
+{
+"passageTitle": "📊 Data Table 12: Annual Exports & Imports (in ₹ Crores) of a Firm",
+"passage": "Year | Exports | Imports | Trade Balance (Exports - Imports)\n2020 | 120     | 100     | +20\n2021 | 150     | 120     | +30\n2022 | 160     | 180     | -20\n2023 | 200     | 160     | +40\n2024 | 240     | 180     | +60",
+"q": "In 2024, what percentage of total 2024 trade (Exports + Imports = ₹420 Cr) was contributed by Exports?",
+"opts": ["52.38%", "55.00%", "57.14%", "60.00%"],
+"ans": 2,
+"tag": "Table DI • Percentage Share"
+},
+{
+"passageTitle": "📊 Data Table 12: Annual Exports & Imports (in ₹ Crores) of a Firm",
+"passage": "Year | Exports | Imports | Trade Balance (Exports - Imports)\n2020 | 120     | 100     | +20\n2021 | 150     | 120     | +30\n2022 | 160     | 180     | -20\n2023 | 200     | 160     | +40\n2024 | 240     | 180     | +60",
+"q": "What is the average annual trade balance across all five years?",
+"opts": ["+₹22 Cr", "+₹24 Cr", "+₹25 Cr", "+₹26 Cr"],
+"ans": 1,
+"tag": "Table DI • Average Balance"
+}
+],
+"13": [
+{
+"passageTitle": "📊 Data Table 13: Train Passenger Count (in Thousands) by Class & Route",
+"passage": "Route        | General | Sleeper | AC 3-Tier | AC 2-Tier | Total\nPuri-Howrah  | 80      | 60      | 40        | 20        | 200\nBhubaneswar-Hyd| 50      | 70      | 50        | 30        | 200\nSambalpur-Del| 40      | 80      | 40        | 20        | 180\nRourkela-Blr | 30      | 50      | 30        | 10        | 120",
+"q": "Based on Data Table 13, what is the total number of passengers across all four routes?",
+"opts": ["680k", "700k", "720k", "750k"],
+"ans": 1,
+"tag": "Table DI • Grand Total"
+},
+{
+"passageTitle": "📊 Data Table 13: Train Passenger Count (in Thousands) by Class & Route",
+"passage": "Route        | General | Sleeper | AC 3-Tier | AC 2-Tier | Total\nPuri-Howrah  | 80      | 60      | 40        | 20        | 200\nBhubaneswar-Hyd| 50      | 70      | 50        | 30        | 200\nSambalpur-Del| 40      | 80      | 40        | 20        | 180\nRourkela-Blr | 30      | 50      | 30        | 10        | 120",
+"q": "What is the average number of Sleeper class passengers per route across the four routes?",
+"opts": ["60k", "62.5k", "65k", "67.5k"],
+"ans": 2,
+"tag": "Table DI • Average"
+},
+{
+"passageTitle": "📊 Data Table 13: Train Passenger Count (in Thousands) by Class & Route",
+"passage": "Route        | General | Sleeper | AC 3-Tier | AC 2-Tier | Total\nPuri-Howrah  | 80      | 60      | 40        | 20        | 200\nBhubaneswar-Hyd| 50      | 70      | 50        | 30        | 200\nSambalpur-Del| 40      | 80      | 40        | 20        | 180\nRourkela-Blr | 30      | 50      | 30        | 10        | 120",
+"q": "In Puri-Howrah route, what percentage of total passengers (200k) traveled in General class?",
+"opts": ["30%", "35%", "40%", "45%"],
+"ans": 2,
+"tag": "Table DI • Percentage Share"
+},
+{
+"passageTitle": "📊 Data Table 13: Train Passenger Count (in Thousands) by Class & Route",
+"passage": "Route        | General | Sleeper | AC 3-Tier | AC 2-Tier | Total\nPuri-Howrah  | 80      | 60      | 40        | 20        | 200\nBhubaneswar-Hyd| 50      | 70      | 50        | 30        | 200\nSambalpur-Del| 40      | 80      | 40        | 20        | 180\nRourkela-Blr | 30      | 50      | 30        | 10        | 120",
+"q": "What is the ratio of total AC 3-Tier passengers to total AC 2-Tier passengers across all routes?",
+"opts": ["2 : 1", "3 : 2", "5 : 3", "4 : 1"],
+"ans": 0,
+"tag": "Table DI • Ratio"
+},
+{
+"passageTitle": "📊 Data Table 13: Train Passenger Count (in Thousands) by Class & Route",
+"passage": "Route        | General | Sleeper | AC 3-Tier | AC 2-Tier | Total\nPuri-Howrah  | 80      | 60      | 40        | 20        | 200\nBhubaneswar-Hyd| 50      | 70      | 50        | 30        | 200\nSambalpur-Del| 40      | 80      | 40        | 20        | 180\nRourkela-Blr | 30      | 50      | 30        | 10        | 120",
+"q": "What is the total number of General class passengers across all four routes?",
+"opts": ["180k", "190k", "200k", "210k"],
+"ans": 2,
+"tag": "Table DI • Class Total"
+},
+{
+"passageTitle": "📊 Data Table 13: Train Passenger Count (in Thousands) by Class & Route",
+"passage": "Route        | General | Sleeper | AC 3-Tier | AC 2-Tier | Total\nPuri-Howrah  | 80      | 60      | 40        | 20        | 200\nBhubaneswar-Hyd| 50      | 70      | 50        | 30        | 200\nSambalpur-Del| 40      | 80      | 40        | 20        | 180\nRourkela-Blr | 30      | 50      | 30        | 10        | 120",
+"q": "Bhubaneswar-Hyderabad total passengers (200k) are what percentage more than Rourkela-Bengaluru total passengers (120k)?",
+"opts": ["50.00%", "60.00%", "66.67%", "75.00%"],
+"ans": 2,
+"tag": "Table DI • Percentage More"
+},
+{
+"passageTitle": "📊 Data Table 13: Train Passenger Count (in Thousands) by Class & Route",
+"passage": "Route        | General | Sleeper | AC 3-Tier | AC 2-Tier | Total\nPuri-Howrah  | 80      | 60      | 40        | 20        | 200\nBhubaneswar-Hyd| 50      | 70      | 50        | 30        | 200\nSambalpur-Del| 40      | 80      | 40        | 20        | 180\nRourkela-Blr | 30      | 50      | 30        | 10        | 120",
+"q": "In Sambalpur-Delhi route, Sleeper passengers (80k) are how many thousand more than General passengers (40k)?",
+"opts": ["30k", "35k", "40k", "45k"],
+"ans": 2,
+"tag": "Table DI • Difference"
+},
+{
+"passageTitle": "📊 Data Table 13: Train Passenger Count (in Thousands) by Class & Route",
+"passage": "Route        | General | Sleeper | AC 3-Tier | AC 2-Tier | Total\nPuri-Howrah  | 80      | 60      | 40        | 20        | 200\nBhubaneswar-Hyd| 50      | 70      | 50        | 30        | 200\nSambalpur-Del| 40      | 80      | 40        | 20        | 180\nRourkela-Blr | 30      | 50      | 30        | 10        | 120",
+"q": "What is the average total passenger count per route across the four routes?",
+"opts": ["165k", "170k", "175k", "180k"],
+"ans": 2,
+"tag": "Table DI • Average"
+},
+{
+"passageTitle": "📊 Data Table 13: Train Passenger Count (in Thousands) by Class & Route",
+"passage": "Route        | General | Sleeper | AC 3-Tier | AC 2-Tier | Total\nPuri-Howrah  | 80      | 60      | 40        | 20        | 200\nBhubaneswar-Hyd| 50      | 70      | 50        | 30        | 200\nSambalpur-Del| 40      | 80      | 40        | 20        | 180\nRourkela-Blr | 30      | 50      | 30        | 10        | 120",
+"q": "What percentage of total passengers (700k) across all four routes traveled in AC 2-Tier (80k)?",
+"opts": ["10.00%", "11.43%", "12.50%", "14.29%"],
+"ans": 1,
+"tag": "Table DI • Overall Share"
+},
+{
+"passageTitle": "📊 Data Table 13: Train Passenger Count (in Thousands) by Class & Route",
+"passage": "Route        | General | Sleeper | AC 3-Tier | AC 2-Tier | Total\nPuri-Howrah  | 80      | 60      | 40        | 20        | 200\nBhubaneswar-Hyd| 50      | 70      | 50        | 30        | 200\nSambalpur-Del| 40      | 80      | 40        | 20        | 180\nRourkela-Blr | 30      | 50      | 30        | 10        | 120",
+"q": "In Rourkela-Bengaluru route, General + Sleeper passengers together make up what percentage of that route's total (120k)?",
+"opts": ["60.00%", "62.50%", "66.67%", "75.00%"],
+"ans": 2,
+"tag": "Table DI • Combined Share"
+}
+],
+"14": [
+{
+"passageTitle": "📊 Data Table 14: College Exam Pass Percentage Across 4 Years",
+"passage": "Year | Appeared | Passed | Pass %\n2021 | 500      | 400    | 80.0%\n2022 | 600      | 450    | 75.0%\n2023 | 750      | 600    | 80.0%\n2024 | 800      | 680    | 85.0%",
+"q": "Based on Data Table 14, how many total students passed across all four years (2021–2024)?",
+"opts": ["2,080", "2,100", "2,130", "2,150"],
+"ans": 2,
+"tag": "Table DI • Total Passed"
+},
+{
+"passageTitle": "📊 Data Table 14: College Exam Pass Percentage Across 4 Years",
+"passage": "Year | Appeared | Passed | Pass %\n2021 | 500      | 400    | 80.0%\n2022 | 600      | 450    | 75.0%\n2023 | 750      | 600    | 80.0%\n2024 | 800      | 680    | 85.0%",
+"q": "What is the average number of students who appeared per year from 2021 to 2024?",
+"opts": ["650.0", "662.5", "675.0", "680.0"],
+"ans": 1,
+"tag": "Table DI • Average"
+},
+{
+"passageTitle": "📊 Data Table 14: College Exam Pass Percentage Across 4 Years",
+"passage": "Year | Appeared | Passed | Pass %\n2021 | 500      | 400    | 80.0%\n2022 | 600      | 450    | 75.0%\n2023 | 750      | 600    | 80.0%\n2024 | 800      | 680    | 85.0%",
+"q": "In which year was the number of failed students (Appeared minus Passed) the highest?",
+"opts": ["2021 (100)", "2022 (150)", "2023 (150)", "2024 (120)"],
+"ans": 1,
+"tag": "Table DI • Failure Count"
+},
+{
+"passageTitle": "📊 Data Table 14: College Exam Pass Percentage Across 4 Years",
+"passage": "Year | Appeared | Passed | Pass %\n2021 | 500      | 400    | 80.0%\n2022 | 600      | 450    | 75.0%\n2023 | 750      | 600    | 80.0%\n2024 | 800      | 680    | 85.0%",
+"q": "What is the ratio of Passed students in 2021 to Passed students in 2024?",
+"opts": ["10 : 17", "17 : 10", "4 : 7", "5 : 8"],
+"ans": 0,
+"tag": "Table DI • Ratio"
+},
+{
+"passageTitle": "📊 Data Table 14: College Exam Pass Percentage Across 4 Years",
+"passage": "Year | Appeared | Passed | Pass %\n2021 | 500      | 400    | 80.0%\n2022 | 600      | 450    | 75.0%\n2023 | 750      | 600    | 80.0%\n2024 | 800      | 680    | 85.0%",
+"q": "By what percentage did the number of Appeared students increase from 2021 (500) to 2024 (800)?",
+"opts": ["50%", "55%", "60%", "65%"],
+"ans": 2,
+"tag": "Table DI • Percentage Growth"
+},
+{
+"passageTitle": "📊 Data Table 14: College Exam Pass Percentage Across 4 Years",
+"passage": "Year | Appeared | Passed | Pass %\n2021 | 500      | 400    | 80.0%\n2022 | 600      | 450    | 75.0%\n2023 | 750      | 600    | 80.0%\n2024 | 800      | 680    | 85.0%",
+"q": "What is the overall 4-year pass percentage (Total Passed ÷ Total Appeared × 100)?",
+"opts": ["79.50%", "80.38%", "81.25%", "82.00%"],
+"ans": 1,
+"tag": "Table DI • Overall %"
+},
+{
+"passageTitle": "📊 Data Table 14: College Exam Pass Percentage Across 4 Years",
+"passage": "Year | Appeared | Passed | Pass %\n2021 | 500      | 400    | 80.0%\n2022 | 600      | 450    | 75.0%\n2023 | 750      | 600    | 80.0%\n2024 | 800      | 680    | 85.0%",
+"q": "How many students failed in the year 2024?",
+"opts": ["100", "110", "120", "130"],
+"ans": 2,
+"tag": "Table DI • Failed Count"
+},
+{
+"passageTitle": "📊 Data Table 14: College Exam Pass Percentage Across 4 Years",
+"passage": "Year | Appeared | Passed | Pass %\n2021 | 500      | 400    | 80.0%\n2022 | 600      | 450    | 75.0%\n2023 | 750      | 600    | 80.0%\n2024 | 800      | 680    | 85.0%",
+"q": "From 2022 to 2023, the number of Passed students increased by what percentage?",
+"opts": ["25.00%", "30.00%", "33.33%", "35.00%"],
+"ans": 2,
+"tag": "Table DI • Percentage Jump"
+},
+{
+"passageTitle": "📊 Data Table 14: College Exam Pass Percentage Across 4 Years",
+"passage": "Year | Appeared | Passed | Pass %\n2021 | 500      | 400    | 80.0%\n2022 | 600      | 450    | 75.0%\n2023 | 750      | 600    | 80.0%\n2024 | 800      | 680    | 85.0%",
+"q": "What is the total number of students who appeared across all four years?",
+"opts": ["2,550", "2,600", "2,650", "2,700"],
+"ans": 2,
+"tag": "Table DI • Total Appeared"
+},
+{
+"passageTitle": "📊 Data Table 14: College Exam Pass Percentage Across 4 Years",
+"passage": "Year | Appeared | Passed | Pass %\n2021 | 500      | 400    | 80.0%\n2022 | 600      | 450    | 75.0%\n2023 | 750      | 600    | 80.0%\n2024 | 800      | 680    | 85.0%",
+"q": "What is the average number of Passed students per year across the four years?",
+"opts": ["520.0", "525.0", "532.5", "540.0"],
+"ans": 2,
+"tag": "Table DI • Average Passed"
+}
+],
+"15": [
+{
+"passageTitle": "📊 Data Table 15: Annual Budget Allocation (in ₹ Crores) of a State",
+"passage": "Sector     | 2022 | 2023 | 2024 | Total\nEducation  | 400  | 450  | 550  | 1400\nHealth     | 300  | 350  | 450  | 1100\nAgriculture| 250  | 300  | 350  | 900\nRoads/Infra| 350  | 400  | 450  | 1200\nTotal      | 1300 | 1500 | 1800 | 4600",
+"q": "Based on Data Table 15, what is the total budget allocated to Education across 2022–2024?",
+"opts": ["₹1,300 Cr", "₹1,350 Cr", "₹1,400 Cr", "₹1,450 Cr"],
+"ans": 2,
+"tag": "Table DI • Total Allocation"
+},
+{
+"passageTitle": "📊 Data Table 15: Annual Budget Allocation (in ₹ Crores) of a State",
+"passage": "Sector     | 2022 | 2023 | 2024 | Total\nEducation  | 400  | 450  | 550  | 1400\nHealth     | 300  | 350  | 450  | 1100\nAgriculture| 250  | 300  | 350  | 900\nRoads/Infra| 350  | 400  | 450  | 1200\nTotal      | 1300 | 1500 | 1800 | 4600",
+"q": "By what percentage did the Health budget increase from 2022 (₹300 Cr) to 2024 (₹450 Cr)?",
+"opts": ["35%", "40%", "45%", "50%"],
+"ans": 3,
+"tag": "Table DI • Percentage Growth"
+},
+{
+"passageTitle": "📊 Data Table 15: Annual Budget Allocation (in ₹ Crores) of a State",
+"passage": "Sector     | 2022 | 2023 | 2024 | Total\nEducation  | 400  | 450  | 550  | 1400\nHealth     | 300  | 350  | 450  | 1100\nAgriculture| 250  | 300  | 350  | 900\nRoads/Infra| 350  | 400  | 450  | 1200\nTotal      | 1300 | 1500 | 1800 | 4600",
+"q": "In 2024, what percentage of the total state budget (₹1,800 Cr) went to Education (₹550 Cr)?",
+"opts": ["28.50%", "30.00%", "30.56%", "32.00%"],
+"ans": 2,
+"tag": "Table DI • Percentage Share"
+},
+{
+"passageTitle": "📊 Data Table 15: Annual Budget Allocation (in ₹ Crores) of a State",
+"passage": "Sector     | 2022 | 2023 | 2024 | Total\nEducation  | 400  | 450  | 550  | 1400\nHealth     | 300  | 350  | 450  | 1100\nAgriculture| 250  | 300  | 350  | 900\nRoads/Infra| 350  | 400  | 450  | 1200\nTotal      | 1300 | 1500 | 1800 | 4600",
+"q": "What is the ratio of total 3-year Education allocation to total 3-year Agriculture allocation?",
+"opts": ["14 : 9", "9 : 14", "12 : 11", "7 : 5"],
+"ans": 0,
+"tag": "Table DI • Ratio"
+},
+{
+"passageTitle": "📊 Data Table 15: Annual Budget Allocation (in ₹ Crores) of a State",
+"passage": "Sector     | 2022 | 2023 | 2024 | Total\nEducation  | 400  | 450  | 550  | 1400\nHealth     | 300  | 350  | 450  | 1100\nAgriculture| 250  | 300  | 350  | 900\nRoads/Infra| 350  | 400  | 450  | 1200\nTotal      | 1300 | 1500 | 1800 | 4600",
+"q": "What is the average annual budget across all four sectors in 2023?",
+"opts": ["₹350 Cr", "₹365 Cr", "₹375 Cr", "₹400 Cr"],
+"ans": 2,
+"tag": "Table DI • Average"
+},
+{
+"passageTitle": "📊 Data Table 15: Annual Budget Allocation (in ₹ Crores) of a State",
+"passage": "Sector     | 2022 | 2023 | 2024 | Total\nEducation  | 400  | 450  | 550  | 1400\nHealth     | 300  | 350  | 450  | 1100\nAgriculture| 250  | 300  | 350  | 900\nRoads/Infra| 350  | 400  | 450  | 1200\nTotal      | 1300 | 1500 | 1800 | 4600",
+"q": "What is the difference between total 3-year Roads/Infra budget and total 3-year Health budget?",
+"opts": ["₹80 Cr", "₹90 Cr", "₹100 Cr", "₹120 Cr"],
+"ans": 2,
+"tag": "Table DI • Difference"
+},
+{
+"passageTitle": "📊 Data Table 15: Annual Budget Allocation (in ₹ Crores) of a State",
+"passage": "Sector     | 2022 | 2023 | 2024 | Total\nEducation  | 400  | 450  | 550  | 1400\nHealth     | 300  | 350  | 450  | 1100\nAgriculture| 250  | 300  | 350  | 900\nRoads/Infra| 350  | 400  | 450  | 1200\nTotal      | 1300 | 1500 | 1800 | 4600",
+"q": "From 2023 to 2024, the total state budget increased by what percentage?",
+"opts": ["15%", "18%", "20%", "25%"],
+"ans": 2,
+"tag": "Table DI • Percentage Growth"
+},
+{
+"passageTitle": "📊 Data Table 15: Annual Budget Allocation (in ₹ Crores) of a State",
+"passage": "Sector     | 2022 | 2023 | 2024 | Total\nEducation  | 400  | 450  | 550  | 1400\nHealth     | 300  | 350  | 450  | 1100\nAgriculture| 250  | 300  | 350  | 900\nRoads/Infra| 350  | 400  | 450  | 1200\nTotal      | 1300 | 1500 | 1800 | 4600",
+"q": "In 2022, what percentage of the total budget (₹1,300 Cr) went to Agriculture (₹250 Cr)?",
+"opts": ["17.50%", "18.25%", "19.23%", "20.00%"],
+"ans": 2,
+"tag": "Table DI • Percentage Share"
+},
+{
+"passageTitle": "📊 Data Table 15: Annual Budget Allocation (in ₹ Crores) of a State",
+"passage": "Sector     | 2022 | 2023 | 2024 | Total\nEducation  | 400  | 450  | 550  | 1400\nHealth     | 300  | 350  | 450  | 1100\nAgriculture| 250  | 300  | 350  | 900\nRoads/Infra| 350  | 400  | 450  | 1200\nTotal      | 1300 | 1500 | 1800 | 4600",
+"q": "What is the average annual allocation to Agriculture across 2022–2024?",
+"opts": ["₹280 Cr", "₹290 Cr", "₹300 Cr", "₹310 Cr"],
+"ans": 2,
+"tag": "Table DI • Average"
+},
+{
+"passageTitle": "📊 Data Table 15: Annual Budget Allocation (in ₹ Crores) of a State",
+"passage": "Sector     | 2022 | 2023 | 2024 | Total\nEducation  | 400  | 450  | 550  | 1400\nHealth     | 300  | 350  | 450  | 1100\nAgriculture| 250  | 300  | 350  | 900\nRoads/Infra| 350  | 400  | 450  | 1200\nTotal      | 1300 | 1500 | 1800 | 4600",
+"q": "In 2024, Education + Health together accounted for what percentage of the ₹1,800 Cr total budget?",
+"opts": ["50.00%", "52.50%", "55.56%", "60.00%"],
+"ans": 2,
+"tag": "Table DI • Combined Share"
+}
+],
+"16": [
+{
+"passageTitle": "📊 Data Table 16: Monthly Rainfall (in mm) Across 4 Coastal Towns",
+"passage": "Town     | June | July | Aug | Sept | Total\nPuri     | 180  | 320  | 280 | 220  | 1000\nParadeep | 220  | 360  | 300 | 220  | 1100\nGopalpur | 160  | 280  | 240 | 220  | 900\nDhamra   | 200  | 340  | 260 | 200  | 1000",
+"q": "Based on Data Table 16, what is the total monsoon rainfall in Paradeep from June to September?",
+"opts": ["1000 mm", "1050 mm", "1100 mm", "1200 mm"],
+"ans": 2,
+"tag": "Table DI • Total Rainfall"
+},
+{
+"passageTitle": "📊 Data Table 16: Monthly Rainfall (in mm) Across 4 Coastal Towns",
+"passage": "Town     | June | July | Aug | Sept | Total\nPuri     | 180  | 320  | 280 | 220  | 1000\nParadeep | 220  | 360  | 300 | 220  | 1100\nGopalpur | 160  | 280  | 240 | 220  | 900\nDhamra   | 200  | 340  | 260 | 200  | 1000",
+"q": "What is the average July rainfall across all four coastal towns?",
+"opts": ["315 mm", "320 mm", "325 mm", "330 mm"],
+"ans": 2,
+"tag": "Table DI • Monthly Average"
+},
+{
+"passageTitle": "📊 Data Table 16: Monthly Rainfall (in mm) Across 4 Coastal Towns",
+"passage": "Town     | June | July | Aug | Sept | Total\nPuri     | 180  | 320  | 280 | 220  | 1000\nParadeep | 220  | 360  | 300 | 220  | 1100\nGopalpur | 160  | 280  | 240 | 220  | 900\nDhamra   | 200  | 340  | 260 | 200  | 1000",
+"q": "In Puri, what percentage of the 1,000 mm total rainfall occurred in July (320 mm)?",
+"opts": ["28%", "30%", "32%", "35%"],
+"ans": 2,
+"tag": "Table DI • Percentage Share"
+},
+{
+"passageTitle": "📊 Data Table 16: Monthly Rainfall (in mm) Across 4 Coastal Towns",
+"passage": "Town     | June | July | Aug | Sept | Total\nPuri     | 180  | 320  | 280 | 220  | 1000\nParadeep | 220  | 360  | 300 | 220  | 1100\nGopalpur | 160  | 280  | 240 | 220  | 900\nDhamra   | 200  | 340  | 260 | 200  | 1000",
+"q": "What is the ratio of Paradeep's total rainfall to Gopalpur's total rainfall?",
+"opts": ["11 : 9", "9 : 11", "10 : 9", "6 : 5"],
+"ans": 0,
+"tag": "Table DI • Ratio"
+},
+{
+"passageTitle": "📊 Data Table 16: Monthly Rainfall (in mm) Across 4 Coastal Towns",
+"passage": "Town     | June | July | Aug | Sept | Total\nPuri     | 180  | 320  | 280 | 220  | 1000\nParadeep | 220  | 360  | 300 | 220  | 1100\nGopalpur | 160  | 280  | 240 | 220  | 900\nDhamra   | 200  | 340  | 260 | 200  | 1000",
+"q": "In Gopalpur, July rainfall (280 mm) is what percentage higher than June rainfall (160 mm)?",
+"opts": ["60%", "65%", "70%", "75%"],
+"ans": 3,
+"tag": "Table DI • Percentage Increase"
+},
+{
+"passageTitle": "📊 Data Table 16: Monthly Rainfall (in mm) Across 4 Coastal Towns",
+"passage": "Town     | June | July | Aug | Sept | Total\nPuri     | 180  | 320  | 280 | 220  | 1000\nParadeep | 220  | 360  | 300 | 220  | 1100\nGopalpur | 160  | 280  | 240 | 220  | 900\nDhamra   | 200  | 340  | 260 | 200  | 1000",
+"q": "What is the grand total rainfall across all four towns and all four months?",
+"opts": ["3800 mm", "3900 mm", "4000 mm", "4100 mm"],
+"ans": 2,
+"tag": "Table DI • Grand Total"
+},
+{
+"passageTitle": "📊 Data Table 16: Monthly Rainfall (in mm) Across 4 Coastal Towns",
+"passage": "Town     | June | July | Aug | Sept | Total\nPuri     | 180  | 320  | 280 | 220  | 1000\nParadeep | 220  | 360  | 300 | 220  | 1100\nGopalpur | 160  | 280  | 240 | 220  | 900\nDhamra   | 200  | 340  | 260 | 200  | 1000",
+"q": "In August, what is the difference between Paradeep rainfall and Gopalpur rainfall?",
+"opts": ["50 mm", "60 mm", "70 mm", "80 mm"],
+"ans": 1,
+"tag": "Table DI • Difference"
+},
+{
+"passageTitle": "📊 Data Table 16: Monthly Rainfall (in mm) Across 4 Coastal Towns",
+"passage": "Town     | June | July | Aug | Sept | Total\nPuri     | 180  | 320  | 280 | 220  | 1000\nParadeep | 220  | 360  | 300 | 220  | 1100\nGopalpur | 160  | 280  | 240 | 220  | 900\nDhamra   | 200  | 340  | 260 | 200  | 1000",
+"q": "What is the average total rainfall per town across the four towns?",
+"opts": ["950 mm", "975 mm", "1000 mm", "1025 mm"],
+"ans": 2,
+"tag": "Table DI • Average"
+},
+{
+"passageTitle": "📊 Data Table 16: Monthly Rainfall (in mm) Across 4 Coastal Towns",
+"passage": "Town     | June | July | Aug | Sept | Total\nPuri     | 180  | 320  | 280 | 220  | 1000\nParadeep | 220  | 360  | 300 | 220  | 1100\nGopalpur | 160  | 280  | 240 | 220  | 900\nDhamra   | 200  | 340  | 260 | 200  | 1000",
+"q": "In September, what is the total rainfall across all four towns?",
+"opts": ["820 mm", "840 mm", "860 mm", "880 mm"],
+"ans": 2,
+"tag": "Table DI • Monthly Total"
+},
+{
+"passageTitle": "📊 Data Table 16: Monthly Rainfall (in mm) Across 4 Coastal Towns",
+"passage": "Town     | June | July | Aug | Sept | Total\nPuri     | 180  | 320  | 280 | 220  | 1000\nParadeep | 220  | 360  | 300 | 220  | 1100\nGopalpur | 160  | 280  | 240 | 220  | 900\nDhamra   | 200  | 340  | 260 | 200  | 1000",
+"q": "Which month recorded the highest total rainfall across all four towns combined?",
+"opts": ["June", "July", "August", "September"],
+"ans": 1,
+"tag": "Table DI • Peak Month"
+}
+],
+"17": [
+{
+"passageTitle": "📊 Data Table 17: Coaching Batch Strength & Selection Count (2021–2024)",
+"passage": "Year | Enrolled | Selected | Selection %\n2021 | 400      | 40       | 10.0%\n2022 | 500      | 60       | 12.0%\n2023 | 600      | 90       | 15.0%\n2024 | 800      | 160      | 20.0%",
+"q": "Based on Data Table 17, what is the total number of students selected across all four years (2021–2024)?",
+"opts": ["330", "340", "350", "360"],
+"ans": 2,
+"tag": "Table DI • Total Selections"
+},
+{
+"passageTitle": "📊 Data Table 17: Coaching Batch Strength & Selection Count (2021–2024)",
+"passage": "Year | Enrolled | Selected | Selection %\n2021 | 400      | 40       | 10.0%\n2022 | 500      | 60       | 12.0%\n2023 | 600      | 90       | 15.0%\n2024 | 800      | 160      | 20.0%",
+"q": "By what percentage did the number of Selected students increase from 2021 (40) to 2024 (160)?",
+"opts": ["200%", "250%", "300%", "400%"],
+"ans": 2,
+"tag": "Table DI • Percentage Growth"
+},
+{
+"passageTitle": "📊 Data Table 17: Coaching Batch Strength & Selection Count (2021–2024)",
+"passage": "Year | Enrolled | Selected | Selection %\n2021 | 400      | 40       | 10.0%\n2022 | 500      | 60       | 12.0%\n2023 | 600      | 90       | 15.0%\n2024 | 800      | 160      | 20.0%",
+"q": "What is the average annual number of Enrolled students from 2021 to 2024?",
+"opts": ["550.0", "575.0", "600.0", "625.0"],
+"ans": 1,
+"tag": "Table DI • Average"
+},
+{
+"passageTitle": "📊 Data Table 17: Coaching Batch Strength & Selection Count (2021–2024)",
+"passage": "Year | Enrolled | Selected | Selection %\n2021 | 400      | 40       | 10.0%\n2022 | 500      | 60       | 12.0%\n2023 | 600      | 90       | 15.0%\n2024 | 800      | 160      | 20.0%",
+"q": "What is the ratio of Selected students in 2022 to Selected students in 2024?",
+"opts": ["3 : 8", "8 : 3", "2 : 5", "1 : 3"],
+"ans": 0,
+"tag": "Table DI • Ratio"
+},
+{
+"passageTitle": "📊 Data Table 17: Coaching Batch Strength & Selection Count (2021–2024)",
+"passage": "Year | Enrolled | Selected | Selection %\n2021 | 400      | 40       | 10.0%\n2022 | 500      | 60       | 12.0%\n2023 | 600      | 90       | 15.0%\n2024 | 800      | 160      | 20.0%",
+"q": "What is the overall 4-year selection percentage (Total Selected ÷ Total Enrolled × 100)?",
+"opts": ["14.50%", "15.00%", "15.22%", "16.00%"],
+"ans": 2,
+"tag": "Table DI • Overall %"
+},
+{
+"passageTitle": "📊 Data Table 17: Coaching Batch Strength & Selection Count (2021–2024)",
+"passage": "Year | Enrolled | Selected | Selection %\n2021 | 400      | 40       | 10.0%\n2022 | 500      | 60       | 12.0%\n2023 | 600      | 90       | 15.0%\n2024 | 800      | 160      | 20.0%",
+"q": "How many enrolled students were NOT selected in the year 2023?",
+"opts": ["490", "500", "510", "520"],
+"ans": 2,
+"tag": "Table DI • Non-Selected"
+},
+{
+"passageTitle": "📊 Data Table 17: Coaching Batch Strength & Selection Count (2021–2024)",
+"passage": "Year | Enrolled | Selected | Selection %\n2021 | 400      | 40       | 10.0%\n2022 | 500      | 60       | 12.0%\n2023 | 600      | 90       | 15.0%\n2024 | 800      | 160      | 20.0%",
+"q": "From 2022 to 2023, the number of Selected students grew by what percentage?",
+"opts": ["40%", "45%", "50%", "60%"],
+"ans": 2,
+"tag": "Table DI • Percentage Growth"
+},
+{
+"passageTitle": "📊 Data Table 17: Coaching Batch Strength & Selection Count (2021–2024)",
+"passage": "Year | Enrolled | Selected | Selection %\n2021 | 400      | 40       | 10.0%\n2022 | 500      | 60       | 12.0%\n2023 | 600      | 90       | 15.0%\n2024 | 800      | 160      | 20.0%",
+"q": "What is the total number of students enrolled across all four years?",
+"opts": ["2,200", "2,250", "2,300", "2,400"],
+"ans": 2,
+"tag": "Table DI • Total Enrolled"
+},
+{
+"passageTitle": "📊 Data Table 17: Coaching Batch Strength & Selection Count (2021–2024)",
+"passage": "Year | Enrolled | Selected | Selection %\n2021 | 400      | 40       | 10.0%\n2022 | 500      | 60       | 12.0%\n2023 | 600      | 90       | 15.0%\n2024 | 800      | 160      | 20.0%",
+"q": "What is the average annual number of Selected students across 2021–2024?",
+"opts": ["82.5", "85.0", "87.5", "90.0"],
+"ans": 2,
+"tag": "Table DI • Average Selected"
+},
+{
+"passageTitle": "📊 Data Table 17: Coaching Batch Strength & Selection Count (2021–2024)",
+"passage": "Year | Enrolled | Selected | Selection %\n2021 | 400      | 40       | 10.0%\n2022 | 500      | 60       | 12.0%\n2023 | 600      | 90       | 15.0%\n2024 | 800      | 160      | 20.0%",
+"q": "In 2024, Selected students (160) were what percentage of the total 4-year selections (350)?",
+"opts": ["42.86%", "45.71%", "46.67%", "50.00%"],
+"ans": 1,
+"tag": "Table DI • Cumulative Share"
+}
+],
+"18": [
+{
+"passageTitle": "📊 Data Table 18: Weekly Hours Spent on Study Modes by 4 Students",
+"passage": "Student | Video Lectures | Mock Tests | Reading/Notes | AI/Doubt | Total\nAnanya  | 12             | 10         | 14            | 4        | 40\nBikash  | 10             | 12         | 10            | 6        | 38\nChinmay | 14             | 8          | 12            | 2        | 36\nDipika  | 10             | 14         | 14            | 4        | 42",
+"q": "Based on Data Table 18, what is the average weekly time spent on Mock Tests across all four students?",
+"opts": ["10.0 hrs", "10.5 hrs", "11.0 hrs", "11.5 hrs"],
+"ans": 2,
+"tag": "Table DI • Average"
+},
+{
+"passageTitle": "📊 Data Table 18: Weekly Hours Spent on Study Modes by 4 Students",
+"passage": "Student | Video Lectures | Mock Tests | Reading/Notes | AI/Doubt | Total\nAnanya  | 12             | 10         | 14            | 4        | 40\nBikash  | 10             | 12         | 10            | 6        | 38\nChinmay | 14             | 8          | 12            | 2        | 36\nDipika  | 10             | 14         | 14            | 4        | 42",
+"q": "In Dipika's 42-hour weekly schedule, what percentage of her total study time is spent on Mock Tests (14 hrs)?",
+"opts": ["30.00%", "33.33%", "35.00%", "40.00%"],
+"ans": 1,
+"tag": "Table DI • Percentage Share"
+},
+{
+"passageTitle": "📊 Data Table 18: Weekly Hours Spent on Study Modes by 4 Students",
+"passage": "Student | Video Lectures | Mock Tests | Reading/Notes | AI/Doubt | Total\nAnanya  | 12             | 10         | 14            | 4        | 40\nBikash  | 10             | 12         | 10            | 6        | 38\nChinmay | 14             | 8          | 12            | 2        | 36\nDipika  | 10             | 14         | 14            | 4        | 42",
+"q": "What is the ratio of total Reading/Notes hours (50 hrs) to total Video Lecture hours (46 hrs) across all four students?",
+"opts": ["25 : 23", "23 : 25", "14 : 13", "5 : 4"],
+"ans": 0,
+"tag": "Table DI • Ratio"
+},
+{
+"passageTitle": "📊 Data Table 18: Weekly Hours Spent on Study Modes by 4 Students",
+"passage": "Student | Video Lectures | Mock Tests | Reading/Notes | AI/Doubt | Total\nAnanya  | 12             | 10         | 14            | 4        | 40\nBikash  | 10             | 12         | 10            | 6        | 38\nChinmay | 14             | 8          | 12            | 2        | 36\nDipika  | 10             | 14         | 14            | 4        | 42",
+"q": "What is the total combined weekly study hours of all four students?",
+"opts": ["152 hrs", "154 hrs", "156 hrs", "160 hrs"],
+"ans": 2,
+"tag": "Table DI • Grand Total"
+},
+{
+"passageTitle": "📊 Data Table 18: Weekly Hours Spent on Study Modes by 4 Students",
+"passage": "Student | Video Lectures | Mock Tests | Reading/Notes | AI/Doubt | Total\nAnanya  | 12             | 10         | 14            | 4        | 40\nBikash  | 10             | 12         | 10            | 6        | 38\nChinmay | 14             | 8          | 12            | 2        | 36\nDipika  | 10             | 14         | 14            | 4        | 42",
+"q": "What is the difference between Dipika's total weekly hours and Chinmay's total weekly hours?",
+"opts": ["4 hrs", "5 hrs", "6 hrs", "8 hrs"],
+"ans": 2,
+"tag": "Table DI • Difference"
+},
+{
+"passageTitle": "📊 Data Table 18: Weekly Hours Spent on Study Modes by 4 Students",
+"passage": "Student | Video Lectures | Mock Tests | Reading/Notes | AI/Doubt | Total\nAnanya  | 12             | 10         | 14            | 4        | 40\nBikash  | 10             | 12         | 10            | 6        | 38\nChinmay | 14             | 8          | 12            | 2        | 36\nDipika  | 10             | 14         | 14            | 4        | 42",
+"q": "Dipika's Mock Test hours (14) are what percentage higher than Chinmay's Mock Test hours (8)?",
+"opts": ["50.0%", "62.5%", "75.0%", "80.0%"],
+"ans": 2,
+"tag": "Table DI • Percentage Increase"
+},
+{
+"passageTitle": "📊 Data Table 18: Weekly Hours Spent on Study Modes by 4 Students",
+"passage": "Student | Video Lectures | Mock Tests | Reading/Notes | AI/Doubt | Total\nAnanya  | 12             | 10         | 14            | 4        | 40\nBikash  | 10             | 12         | 10            | 6        | 38\nChinmay | 14             | 8          | 12            | 2        | 36\nDipika  | 10             | 14         | 14            | 4        | 42",
+"q": "What is the total time spent on AI/Doubt resolution across all four students?",
+"opts": ["14 hrs", "15 hrs", "16 hrs", "18 hrs"],
+"ans": 2,
+"tag": "Table DI • Mode Sum"
+},
+{
+"passageTitle": "📊 Data Table 18: Weekly Hours Spent on Study Modes by 4 Students",
+"passage": "Student | Video Lectures | Mock Tests | Reading/Notes | AI/Doubt | Total\nAnanya  | 12             | 10         | 14            | 4        | 40\nBikash  | 10             | 12         | 10            | 6        | 38\nChinmay | 14             | 8          | 12            | 2        | 36\nDipika  | 10             | 14         | 14            | 4        | 42",
+"q": "What is the average total weekly study hours per student across the four students?",
+"opts": ["38.0 hrs", "38.5 hrs", "39.0 hrs", "40.0 hrs"],
+"ans": 2,
+"tag": "Table DI • Average Total"
+},
+{
+"passageTitle": "📊 Data Table 18: Weekly Hours Spent on Study Modes by 4 Students",
+"passage": "Student | Video Lectures | Mock Tests | Reading/Notes | AI/Doubt | Total\nAnanya  | 12             | 10         | 14            | 4        | 40\nBikash  | 10             | 12         | 10            | 6        | 38\nChinmay | 14             | 8          | 12            | 2        | 36\nDipika  | 10             | 14         | 14            | 4        | 42",
+"q": "In Ananya's schedule, Reading/Notes (14 hrs) is what percentage of her total 40 hours?",
+"opts": ["30%", "32%", "35%", "40%"],
+"ans": 2,
+"tag": "Table DI • Percentage Share"
+},
+{
+"passageTitle": "📊 Data Table 18: Weekly Hours Spent on Study Modes by 4 Students",
+"passage": "Student | Video Lectures | Mock Tests | Reading/Notes | AI/Doubt | Total\nAnanya  | 12             | 10         | 14            | 4        | 40\nBikash  | 10             | 12         | 10            | 6        | 38\nChinmay | 14             | 8          | 12            | 2        | 36\nDipika  | 10             | 14         | 14            | 4        | 42",
+"q": "Which student spends the highest proportion of their weekly study time on Video Lectures?",
+"opts": ["Ananya", "Bikash", "Chinmay", "Dipika"],
+"ans": 2,
+"tag": "Table DI • Proportion Analysis"
+}
+],
+"19": [
+{
+"passageTitle": "📊 Data Table 19: Solar Rooftop Capacity (in MW) Added (2021–2024)",
+"passage": "Year | Domestic | Commercial | Industrial | Total\n2021 | 20       | 30         | 50         | 100\n2022 | 30       | 40         | 50         | 120\n2023 | 40       | 50         | 60         | 150\n2024 | 60       | 60         | 80         | 200",
+"q": "Based on Data Table 19, what is the total Domestic solar capacity added across 2021–2024?",
+"opts": ["150 MW", "160 MW", "170 MW", "180 MW"],
+"ans": 2,
+"tag": "Table DI • Total Capacity"
+},
+{
+"passageTitle": "📊 Data Table 19: Solar Rooftop Capacity (in MW) Added (2021–2024)",
+"passage": "Year | Domestic | Commercial | Industrial | Total\n2021 | 20       | 30         | 50         | 100\n2022 | 30       | 40         | 50         | 120\n2023 | 40       | 50         | 60         | 150\n2024 | 60       | 60         | 80         | 200",
+"q": "By what percentage did total annual solar capacity addition increase from 2021 (100 MW) to 2024 (200 MW)?",
+"opts": ["50%", "75%", "100%", "125%"],
+"ans": 2,
+"tag": "Table DI • Percentage Growth"
+},
+{
+"passageTitle": "📊 Data Table 19: Solar Rooftop Capacity (in MW) Added (2021–2024)",
+"passage": "Year | Domestic | Commercial | Industrial | Total\n2021 | 20       | 30         | 50         | 100\n2022 | 30       | 40         | 50         | 120\n2023 | 40       | 50         | 60         | 150\n2024 | 60       | 60         | 80         | 200",
+"q": "What is the average annual Commercial solar addition from 2021 to 2024?",
+"opts": ["42.5 MW", "45.0 MW", "47.5 MW", "50.0 MW"],
+"ans": 1,
+"tag": "Table DI • Average"
+},
+{
+"passageTitle": "📊 Data Table 19: Solar Rooftop Capacity (in MW) Added (2021–2024)",
+"passage": "Year | Domestic | Commercial | Industrial | Total\n2021 | 20       | 30         | 50         | 100\n2022 | 30       | 40         | 50         | 120\n2023 | 40       | 50         | 60         | 150\n2024 | 60       | 60         | 80         | 200",
+"q": "In 2023, what percentage of total capacity added (150 MW) came from the Industrial sector (60 MW)?",
+"opts": ["35%", "38%", "40%", "42%"],
+"ans": 2,
+"tag": "Table DI • Percentage Share"
+},
+{
+"passageTitle": "📊 Data Table 19: Solar Rooftop Capacity (in MW) Added (2021–2024)",
+"passage": "Year | Domestic | Commercial | Industrial | Total\n2021 | 20       | 30         | 50         | 100\n2022 | 30       | 40         | 50         | 120\n2023 | 40       | 50         | 60         | 150\n2024 | 60       | 60         | 80         | 200",
+"q": "What is the ratio of total 4-year Domestic capacity (170 MW) to total 4-year Industrial capacity (230 MW)?",
+"opts": ["17 : 23", "23 : 17", "15 : 23", "17 : 20"],
+"ans": 0,
+"tag": "Table DI • Ratio"
+},
+{
+"passageTitle": "📊 Data Table 19: Solar Rooftop Capacity (in MW) Added (2021–2024)",
+"passage": "Year | Domestic | Commercial | Industrial | Total\n2021 | 20       | 30         | 50         | 100\n2022 | 30       | 40         | 50         | 120\n2023 | 40       | 50         | 60         | 150\n2024 | 60       | 60         | 80         | 200",
+"q": "What is the grand total solar capacity added across all four years?",
+"opts": ["550 MW", "560 MW", "570 MW", "580 MW"],
+"ans": 2,
+"tag": "Table DI • Grand Total"
+},
+{
+"passageTitle": "📊 Data Table 19: Solar Rooftop Capacity (in MW) Added (2021–2024)",
+"passage": "Year | Domestic | Commercial | Industrial | Total\n2021 | 20       | 30         | 50         | 100\n2022 | 30       | 40         | 50         | 120\n2023 | 40       | 50         | 60         | 150\n2024 | 60       | 60         | 80         | 200",
+"q": "From 2023 to 2024, Domestic capacity addition grew by what percentage?",
+"opts": ["40%", "45%", "50%", "60%"],
+"ans": 2,
+"tag": "Table DI • Percentage Growth"
+},
+{
+"passageTitle": "📊 Data Table 19: Solar Rooftop Capacity (in MW) Added (2021–2024)",
+"passage": "Year | Domestic | Commercial | Industrial | Total\n2021 | 20       | 30         | 50         | 100\n2022 | 30       | 40         | 50         | 120\n2023 | 40       | 50         | 60         | 150\n2024 | 60       | 60         | 80         | 200",
+"q": "What is the difference between Industrial capacity added in 2024 (80 MW) and 2021 (50 MW)?",
+"opts": ["20 MW", "25 MW", "30 MW", "35 MW"],
+"ans": 2,
+"tag": "Table DI • Difference"
+},
+{
+"passageTitle": "📊 Data Table 19: Solar Rooftop Capacity (in MW) Added (2021–2024)",
+"passage": "Year | Domestic | Commercial | Industrial | Total\n2021 | 20       | 30         | 50         | 100\n2022 | 30       | 40         | 50         | 120\n2023 | 40       | 50         | 60         | 150\n2024 | 60       | 60         | 80         | 200",
+"q": "What is the average total annual solar capacity added per year across 2021–2024?",
+"opts": ["140.0 MW", "142.5 MW", "145.0 MW", "150.0 MW"],
+"ans": 1,
+"tag": "Table DI • Average"
+},
+{
+"passageTitle": "📊 Data Table 19: Solar Rooftop Capacity (in MW) Added (2021–2024)",
+"passage": "Year | Domestic | Commercial | Industrial | Total\n2021 | 20       | 30         | 50         | 100\n2022 | 30       | 40         | 50         | 120\n2023 | 40       | 50         | 60         | 150\n2024 | 60       | 60         | 80         | 200",
+"q": "In 2022, Domestic + Commercial together accounted for what percentage of 2022 total capacity (120 MW)?",
+"opts": ["50.00%", "55.00%", "58.33%", "60.00%"],
+"ans": 2,
+"tag": "Table DI • Combined Share"
+}
+],
+"20": [
+{
+"passageTitle": "📊 Data Table 20: District Soil Testing Samples (in Thousands) & Organic Carbon %",
+"passage": "District | Samples Tested | High Organic Carbon (%) | Adequate (%) | Low (%)\nBargarh  | 80             | 30%                      | 50%          | 20%\nBalangir | 60             | 25%                      | 45%          | 30%\nKalahandi| 50             | 20%                      | 40%          | 40%\nMayurbhanj| 70            | 40%                      | 40%          | 20%",
+"q": "Based on Data Table 20, how many thousand soil samples in Bargarh (80k) had High Organic Carbon (30%)?",
+"opts": ["20k", "22k", "24k", "25k"],
+"ans": 2,
+"tag": "Table DI • Exact Count"
+},
+{
+"passageTitle": "📊 Data Table 20: District Soil Testing Samples (in Thousands) & Organic Carbon %",
+"passage": "District | Samples Tested | High Organic Carbon (%) | Adequate (%) | Low (%)\nBargarh  | 80             | 30%                      | 50%          | 20%\nBalangir | 60             | 25%                      | 45%          | 30%\nKalahandi| 50             | 20%                      | 40%          | 40%\nMayurbhanj| 70            | 40%                      | 40%          | 20%",
+"q": "What is the total number of soil samples tested across all four districts?",
+"opts": ["240k", "250k", "260k", "270k"],
+"ans": 2,
+"tag": "Table DI • Total Samples"
+},
+{
+"passageTitle": "📊 Data Table 20: District Soil Testing Samples (in Thousands) & Organic Carbon %",
+"passage": "District | Samples Tested | High Organic Carbon (%) | Adequate (%) | Low (%)\nBargarh  | 80             | 30%                      | 50%          | 20%\nBalangir | 60             | 25%                      | 45%          | 30%\nKalahandi| 50             | 20%                      | 40%          | 40%\nMayurbhanj| 70            | 40%                      | 40%          | 20%",
+"q": "How many thousand samples in Mayurbhanj (70k) fell in the High Organic Carbon category (40%)?",
+"opts": ["24k", "26k", "28k", "30k"],
+"ans": 2,
+"tag": "Table DI • Exact Count"
+},
+{
+"passageTitle": "📊 Data Table 20: District Soil Testing Samples (in Thousands) & Organic Carbon %",
+"passage": "District | Samples Tested | High Organic Carbon (%) | Adequate (%) | Low (%)\nBargarh  | 80             | 30%                      | 50%          | 20%\nBalangir | 60             | 25%                      | 45%          | 30%\nKalahandi| 50             | 20%                      | 40%          | 40%\nMayurbhanj| 70            | 40%                      | 40%          | 20%",
+"q": "What is the average number of samples tested per district across the four districts?",
+"opts": ["60k", "62.5k", "65k", "67.5k"],
+"ans": 2,
+"tag": "Table DI • Average"
+},
+{
+"passageTitle": "📊 Data Table 20: District Soil Testing Samples (in Thousands) & Organic Carbon %",
+"passage": "District | Samples Tested | High Organic Carbon (%) | Adequate (%) | Low (%)\nBargarh  | 80             | 30%                      | 50%          | 20%\nBalangir | 60             | 25%                      | 45%          | 30%\nKalahandi| 50             | 20%                      | 40%          | 40%\nMayurbhanj| 70            | 40%                      | 40%          | 20%",
+"q": "How many thousand samples in Kalahandi (50k) showed Low organic carbon (40%)?",
+"opts": ["15k", "18k", "20k", "22k"],
+"ans": 2,
+"tag": "Table DI • Low Category"
+},
+{
+"passageTitle": "📊 Data Table 20: District Soil Testing Samples (in Thousands) & Organic Carbon %",
+"passage": "District | Samples Tested | High Organic Carbon (%) | Adequate (%) | Low (%)\nBargarh  | 80             | 30%                      | 50%          | 20%\nBalangir | 60             | 25%                      | 45%          | 30%\nKalahandi| 50             | 20%                      | 40%          | 40%\nMayurbhanj| 70            | 40%                      | 40%          | 20%",
+"q": "What is the ratio of samples tested in Bargarh to samples tested in Kalahandi?",
+"opts": ["8 : 5", "5 : 8", "4 : 3", "7 : 5"],
+"ans": 0,
+"tag": "Table DI • Ratio"
+},
+{
+"passageTitle": "📊 Data Table 20: District Soil Testing Samples (in Thousands) & Organic Carbon %",
+"passage": "District | Samples Tested | High Organic Carbon (%) | Adequate (%) | Low (%)\nBargarh  | 80             | 30%                      | 50%          | 20%\nBalangir | 60             | 25%                      | 45%          | 30%\nKalahandi| 50             | 20%                      | 40%          | 40%\nMayurbhanj| 70            | 40%                      | 40%          | 20%",
+"q": "In Balangir (60k), how many thousand samples had Adequate organic carbon (45%)?",
+"opts": ["24k", "25k", "27k", "30k"],
+"ans": 2,
+"tag": "Table DI • Adequate Count"
+},
+{
+"passageTitle": "📊 Data Table 20: District Soil Testing Samples (in Thousands) & Organic Carbon %",
+"passage": "District | Samples Tested | High Organic Carbon (%) | Adequate (%) | Low (%)\nBargarh  | 80             | 30%                      | 50%          | 20%\nBalangir | 60             | 25%                      | 45%          | 30%\nKalahandi| 50             | 20%                      | 40%          | 40%\nMayurbhanj| 70            | 40%                      | 40%          | 20%",
+"q": "Bargarh's tested samples (80k) are what percentage higher than Kalahandi's tested samples (50k)?",
+"opts": ["50%", "55%", "60%", "65%"],
+"ans": 2,
+"tag": "Table DI • Percentage More"
+},
+{
+"passageTitle": "📊 Data Table 20: District Soil Testing Samples (in Thousands) & Organic Carbon %",
+"passage": "District | Samples Tested | High Organic Carbon (%) | Adequate (%) | Low (%)\nBargarh  | 80             | 30%                      | 50%          | 20%\nBalangir | 60             | 25%                      | 45%          | 30%\nKalahandi| 50             | 20%                      | 40%          | 40%\nMayurbhanj| 70            | 40%                      | 40%          | 20%",
+"q": "Which district recorded the highest percentage of High Organic Carbon soil samples?",
+"opts": ["Bargarh (30%)", "Balangir (25%)", "Kalahandi (20%)", "Mayurbhanj (40%)"],
+"ans": 3,
+"tag": "Table DI • Top District"
+},
+{
+"passageTitle": "📊 Data Table 20: District Soil Testing Samples (in Thousands) & Organic Carbon %",
+"passage": "District | Samples Tested | High Organic Carbon (%) | Adequate (%) | Low (%)\nBargarh  | 80             | 30%                      | 50%          | 20%\nBalangir | 60             | 25%                      | 45%          | 30%\nKalahandi| 50             | 20%                      | 40%          | 40%\nMayurbhanj| 70            | 40%                      | 40%          | 20%",
+"q": "In Bargarh (80k), how many thousand samples had Low organic carbon (20%)?",
+"opts": ["12k", "14k", "16k", "18k"],
+"ans": 2,
+"tag": "Table DI • Low Count"
+}
+]
+}
+}
