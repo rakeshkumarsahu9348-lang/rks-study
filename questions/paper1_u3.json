@@ -1,7 +1,395 @@
-// ... existing code ...
+{
+"app": "RKS study (UGC/NET/JRF)",
+"paperKey": "paper1",
+"unitNumber": 3,
+"unitTitle": "Unit 3: Comprehension",
 "totalSets": 35,
 "sets": {
-// ... existing code ...
+"1": [
+{
+"passageTitle": "📖 Passage 1: Digital Libraries & Open Knowledge Access",
+"passage": "The rapid expansion of digital repositories and open-access journals has transformed how scholars, educators, and students access academic knowledge. Unlike traditional print libraries constrained by physical shelving, operating hours, and geographical distance, digital libraries allow learners in remote towns and rural campuses to consult peer-reviewed research papers, rare manuscripts, and digitized textbooks instantaneously. However, experts caution that mere availability of digital archives does not automatically produce critical scholarship; students must also cultivate information literacy—the ability to evaluate source credibility, cross-verify facts, and synthesize evidence ethically.",
+"q": "What is the primary advantage of digital libraries over traditional print libraries mentioned in the passage?",
+"opts": [
+"They completely eliminate the need for reading skills",
+"They provide instantaneous access without constraints of physical space, operating hours, or distance",
+"They contain only fictional novels",
+"They never require internet connectivity"
+],
+"ans": 1,
+"tag": "Reading Comprehension"
+},
+{
+"passageTitle": "📖 Passage 1: Digital Libraries & Open Knowledge Access",
+"passage": "The rapid expansion of digital repositories and open-access journals has transformed how scholars, educators, and students access academic knowledge. Unlike traditional print libraries constrained by physical shelving, operating hours, and geographical distance, digital libraries allow learners in remote towns and rural campuses to consult peer-reviewed research papers, rare manuscripts, and digitized textbooks instantaneously. However, experts caution that mere availability of digital archives does not automatically produce critical scholarship; students must also cultivate information literacy—the ability to evaluate source credibility, cross-verify facts, and synthesize evidence ethically.",
+"q": "What essential skill must students cultivate alongside access to digital archives according to experts?",
+"opts": [
+"Speed typing",
+"Information literacy",
+"Hardware repair",
+"Graphic animation"
+],
+"ans": 1,
+"tag": "Reading Comprehension"
+},
+{
+"passageTitle": "📖 Passage 1: Digital Libraries & Open Knowledge Access",
+"passage": "The rapid expansion of digital repositories and open-access journals has transformed how scholars, educators, and students access academic knowledge. Unlike traditional print libraries constrained by physical shelving, operating hours, and geographical distance, digital libraries allow learners in remote towns and rural campuses to consult peer-reviewed research papers, rare manuscripts, and digitized textbooks instantaneously. However, experts caution that mere availability of digital archives does not automatically produce critical scholarship; students must also cultivate information literacy—the ability to evaluate source credibility, cross-verify facts, and synthesize evidence ethically.",
+"q": "How does the passage define 'information literacy'?",
+"opts": [
+"Memorizing website URLs",
+"The ability to evaluate source credibility, cross-verify facts, and synthesize evidence ethically",
+"Downloading as many PDFs as possible",
+"Writing computer code in Python"
+],
+"ans": 1,
+"tag": "Reading Comprehension"
+},
+{
+"passageTitle": "📖 Passage 1: Digital Libraries & Open Knowledge Access",
+"passage": "The rapid expansion of digital repositories and open-access journals has transformed how scholars, educators, and students access academic knowledge. Unlike traditional print libraries constrained by physical shelving, operating hours, and geographical distance, digital libraries allow learners in remote towns and rural campuses to consult peer-reviewed research papers, rare manuscripts, and digitized textbooks instantaneously. However, experts caution that mere availability of digital archives does not automatically produce critical scholarship; students must also cultivate information literacy—the ability to evaluate source credibility, cross-verify facts, and synthesize evidence ethically.",
+"q": "Who especially benefits from the removal of geographical constraints by digital repositories?",
+"opts": [
+"Learners in remote towns and rural campuses",
+"Only librarians in metropolitan cities",
+"Printing press manufacturers",
+"Bookshop owners"
+],
+"ans": 0,
+"tag": "Reading Comprehension"
+},
+{
+"passageTitle": "📖 Passage 1: Digital Libraries & Open Knowledge Access",
+"passage": "The rapid expansion of digital repositories and open-access journals has transformed how scholars, educators, and students access academic knowledge. Unlike traditional print libraries constrained by physical shelving, operating hours, and geographical distance, digital libraries allow learners in remote towns and rural campuses to consult peer-reviewed research papers, rare manuscripts, and digitized textbooks instantaneously. However, experts caution that mere availability of digital archives does not automatically produce critical scholarship; students must also cultivate information literacy—the ability to evaluate source credibility, cross-verify facts, and synthesize evidence ethically.",
+"q": "In the context of the passage, the word 'constrained' most closely means:",
+"opts": [
+"Expanded freely",
+"Limited or restricted",
+"Celebrated publicly",
+"Completely destroyed"
+],
+"ans": 1,
+"tag": "Vocabulary in Context"
+},
+{
+"passageTitle": "📖 Passage 1: Digital Libraries & Open Knowledge Access",
+"passage": "The rapid expansion of digital repositories and open-access journals has transformed how scholars, educators, and students access academic knowledge. Unlike traditional print libraries constrained by physical shelving, operating hours, and geographical distance, digital libraries allow learners in remote towns and rural campuses to consult peer-reviewed research papers, rare manuscripts, and digitized textbooks instantaneously. However, experts caution that mere availability of digital archives does not automatically produce critical scholarship; students must also cultivate information literacy—the ability to evaluate source credibility, cross-verify facts, and synthesize evidence ethically.",
+"q": "Which of the following resources is NOT explicitly mentioned as accessible in digital libraries?",
+"opts": [
+"Peer-reviewed research papers",
+"Rare manuscripts",
+"Digitized textbooks",
+"Live television sports broadcasts"
+],
+"ans": 3,
+"tag": "Reading Comprehension"
+},
+{
+"passageTitle": "📖 Passage 1: Digital Libraries & Open Knowledge Access",
+"passage": "The rapid expansion of digital repositories and open-access journals has transformed how scholars, educators, and students access academic knowledge. Unlike traditional print libraries constrained by physical shelving, operating hours, and geographical distance, digital libraries allow learners in remote towns and rural campuses to consult peer-reviewed research papers, rare manuscripts, and digitized textbooks instantaneously. However, experts caution that mere availability of digital archives does not automatically produce critical scholarship; students must also cultivate information literacy—the ability to evaluate source credibility, cross-verify facts, and synthesize evidence ethically.",
+"q": "The word 'synthesize' in the final sentence means:",
+"opts": [
+"Delete and ignore",
+"Combine diverse pieces of information into a coherent whole",
+"Copy word-for-word without credit",
+"Translate into foreign languages"
+],
+"ans": 1,
+"tag": "Vocabulary in Context"
+},
+{
+"passageTitle": "📖 Passage 1: Digital Libraries & Open Knowledge Access",
+"passage": "The rapid expansion of digital repositories and open-access journals has transformed how scholars, educators, and students access academic knowledge. Unlike traditional print libraries constrained by physical shelving, operating hours, and geographical distance, digital libraries allow learners in remote towns and rural campuses to consult peer-reviewed research papers, rare manuscripts, and digitized textbooks instantaneously. However, experts caution that mere availability of digital archives does not automatically produce critical scholarship; students must also cultivate information literacy—the ability to evaluate source credibility, cross-verify facts, and synthesize evidence ethically.",
+"q": "What can be inferred from the experts' caution in the passage?",
+"opts": [
+"Digital libraries should be shut down",
+"Technology access must be paired with critical thinking and ethical research habits",
+"Print books are always inaccurate",
+"Rural students cannot use digital repositories"
+],
+"ans": 1,
+"tag": "Inference"
+},
+{
+"passageTitle": "📖 Passage 1: Digital Libraries & Open Knowledge Access",
+"passage": "The rapid expansion of digital repositories and open-access journals has transformed how scholars, educators, and students access academic knowledge. Unlike traditional print libraries constrained by physical shelving, operating hours, and geographical distance, digital libraries allow learners in remote towns and rural campuses to consult peer-reviewed research papers, rare manuscripts, and digitized textbooks instantaneously. However, experts caution that mere availability of digital archives does not automatically produce critical scholarship; students must also cultivate information literacy—the ability to evaluate source credibility, cross-verify facts, and synthesize evidence ethically.",
+"q": "What is the tone of the author in this passage?",
+"opts": [
+"Sarcastic and angry",
+"Balanced, informative, and analytical",
+"Overly pessimistic",
+"Purely humorous"
+],
+"ans": 1,
+"tag": "Tone & Attitude"
+},
+{
+"passageTitle": "📖 Passage 1: Digital Libraries & Open Knowledge Access",
+"passage": "The rapid expansion of digital repositories and open-access journals has transformed how scholars, educators, and students access academic knowledge. Unlike traditional print libraries constrained by physical shelving, operating hours, and geographical distance, digital libraries allow learners in remote towns and rural campuses to consult peer-reviewed research papers, rare manuscripts, and digitized textbooks instantaneously. However, experts caution that mere availability of digital archives does not automatically produce critical scholarship; students must also cultivate information literacy—the ability to evaluate source credibility, cross-verify facts, and synthesize evidence ethically.",
+"q": "Which title best summarizes the central theme of the passage?",
+"opts": [
+"The End of All Printed Books",
+"Digital Knowledge Access and the Need for Information Literacy",
+"How to Build a Physical Library",
+"History of Ancient Manuscripts"
+],
+"ans": 1,
+"tag": "Main Idea"
+}
+],
+"2": [
+{
+"passageTitle": "📖 Passage 2: Sustainable Urban Mobility & Public Transit",
+"passage": "As cities across developing nations expand rapidly, private automobile dependency has resulted in severe traffic congestion, rising carbon emissions, and deteriorating urban air quality. Urban planners increasingly advocate 'Transit-Oriented Development' (TOD)—designing compact, walkable neighborhoods centered around reliable metro rail, electric buses, and dedicated cycling lanes. When public transportation is punctual, affordable, and safely connected to pedestrian pathways, commuters voluntarily shift away from private cars, simultaneously reducing commute stress, household fuel expenses, and urban heat island effects.",
+"q": "What negative consequences of private automobile dependency are highlighted in the passage?",
+"opts": [
+"Empty roads and falling fuel prices",
+"Severe traffic congestion, rising carbon emissions, and poor urban air quality",
+"Excessive growth of urban parks",
+"Decline in metro rail construction"
+],
+"ans": 1,
+"tag": "Reading Comprehension"
+},
+{
+"passageTitle": "📖 Passage 2: Sustainable Urban Mobility & Public Transit",
+"passage": "As cities across developing nations expand rapidly, private automobile dependency has resulted in severe traffic congestion, rising carbon emissions, and deteriorating urban air quality. Urban planners increasingly advocate 'Transit-Oriented Development' (TOD)—designing compact, walkable neighborhoods centered around reliable metro rail, electric buses, and dedicated cycling lanes. When public transportation is punctual, affordable, and safely connected to pedestrian pathways, commuters voluntarily shift away from private cars, simultaneously reducing commute stress, household fuel expenses, and urban heat island effects.",
+"q": "What does 'Transit-Oriented Development' (TOD) emphasize?",
+"opts": [
+"Building wider highways exclusively for private cars",
+"Designing compact, walkable neighborhoods centered around metro rail, electric buses, and cycling lanes",
+"Banning all bicycles from city centers",
+"Moving all offices outside the city"
+],
+"ans": 1,
+"tag": "Reading Comprehension"
+},
+{
+"passageTitle": "📖 Passage 2: Sustainable Urban Mobility & Public Transit",
+"passage": "As cities across developing nations expand rapidly, private automobile dependency has resulted in severe traffic congestion, rising carbon emissions, and deteriorating urban air quality. Urban planners increasingly advocate 'Transit-Oriented Development' (TOD)—designing compact, walkable neighborhoods centered around reliable metro rail, electric buses, and dedicated cycling lanes. When public transportation is punctual, affordable, and safely connected to pedestrian pathways, commuters voluntarily shift away from private cars, simultaneously reducing commute stress, household fuel expenses, and urban heat island effects.",
+"q": "Under what conditions do commuters voluntarily shift away from private cars?",
+"opts": [
+"When public transport is punctual, affordable, and safely connected to pedestrian pathways",
+"When metro trains run only once a day",
+"When pedestrian footpaths are removed",
+"When bus fares become ten times more expensive"
+],
+"ans": 0,
+"tag": "Reading Comprehension"
+},
+{
+"passageTitle": "📖 Passage 2: Sustainable Urban Mobility & Public Transit",
+"passage": "As cities across developing nations expand rapidly, private automobile dependency has resulted in severe traffic congestion, rising carbon emissions, and deteriorating urban air quality. Urban planners increasingly advocate 'Transit-Oriented Development' (TOD)—designing compact, walkable neighborhoods centered around reliable metro rail, electric buses, and dedicated cycling lanes. When public transportation is punctual, affordable, and safely connected to pedestrian pathways, commuters voluntarily shift away from private cars, simultaneously reducing commute stress, household fuel expenses, and urban heat island effects.",
+"q": "Which three benefits result when commuters adopt sustainable public transit?",
+"opts": [
+"Higher taxes, longer commutes, and noisier streets",
+"Reduced commute stress, lower household fuel expenses, and reduced urban heat island effects",
+"Increased car sales, wider parking lots, and higher emissions",
+"More traffic jams and higher air pollution"
+],
+"ans": 1,
+"tag": "Reading Comprehension"
+},
+{
+"passageTitle": "📖 Passage 2: Sustainable Urban Mobility & Public Transit",
+"passage": "As cities across developing nations expand rapidly, private automobile dependency has resulted in severe traffic congestion, rising carbon emissions, and deteriorating urban air quality. Urban planners increasingly advocate 'Transit-Oriented Development' (TOD)—designing compact, walkable neighborhoods centered around reliable metro rail, electric buses, and dedicated cycling lanes. When public transportation is punctual, affordable, and safely connected to pedestrian pathways, commuters voluntarily shift away from private cars, simultaneously reducing commute stress, household fuel expenses, and urban heat island effects.",
+"q": "The word 'deteriorating' in the first sentence most closely means:",
+"opts": [
+"Rapidly improving",
+"Worsening or declining in quality",
+"Remaining unchanged",
+"Becoming fragrant"
+],
+"ans": 1,
+"tag": "Vocabulary in Context"
+},
+{
+"passageTitle": "📖 Passage 2: Sustainable Urban Mobility & Public Transit",
+"passage": "As cities across developing nations expand rapidly, private automobile dependency has resulted in severe traffic congestion, rising carbon emissions, and deteriorating urban air quality. Urban planners increasingly advocate 'Transit-Oriented Development' (TOD)—designing compact, walkable neighborhoods centered around reliable metro rail, electric buses, and dedicated cycling lanes. When public transportation is punctual, affordable, and safely connected to pedestrian pathways, commuters voluntarily shift away from private cars, simultaneously reducing commute stress, household fuel expenses, and urban heat island effects.",
+"q": "Which transport infrastructure is explicitly included in Transit-Oriented Development?",
+"opts": [
+"Private helicopters",
+"Metro rail, electric buses, and dedicated cycling lanes",
+"Diesel cargo ships",
+"Supersonic jets"
+],
+"ans": 1,
+"tag": "Reading Comprehension"
+},
+{
+"passageTitle": "📖 Passage 2: Sustainable Urban Mobility & Public Transit",
+"passage": "As cities across developing nations expand rapidly, private automobile dependency has resulted in severe traffic congestion, rising carbon emissions, and deteriorating urban air quality. Urban planners increasingly advocate 'Transit-Oriented Development' (TOD)—designing compact, walkable neighborhoods centered around reliable metro rail, electric buses, and dedicated cycling lanes. When public transportation is punctual, affordable, and safely connected to pedestrian pathways, commuters voluntarily shift away from private cars, simultaneously reducing commute stress, household fuel expenses, and urban heat island effects.",
+"q": "What does 'voluntarily' imply about how commuters change their travel habits in TOD cities?",
+"opts": [
+"They are forced at gunpoint",
+"They choose public transit willingly because it is convenient and economical",
+"They stop traveling altogether",
+"They only travel on Sundays"
+],
+"ans": 1,
+"tag": "Vocabulary in Context"
+},
+{
+"passageTitle": "📖 Passage 2: Sustainable Urban Mobility & Public Transit",
+"passage": "As cities across developing nations expand rapidly, private automobile dependency has resulted in severe traffic congestion, rising carbon emissions, and deteriorating urban air quality. Urban planners increasingly advocate 'Transit-Oriented Development' (TOD)—designing compact, walkable neighborhoods centered around reliable metro rail, electric buses, and dedicated cycling lanes. When public transportation is punctual, affordable, and safely connected to pedestrian pathways, commuters voluntarily shift away from private cars, simultaneously reducing commute stress, household fuel expenses, and urban heat island effects.",
+"q": "What can be inferred about last-mile connectivity from the passage?",
+"opts": [
+"Pedestrian pathways are irrelevant to metro users",
+"Safe walking and cycling connections are vital for encouraging public transit adoption",
+"Commuters prefer walking 20 kilometers without buses",
+"Electric buses do not need bus stops"
+],
+"ans": 1,
+"tag": "Inference"
+},
+{
+"passageTitle": "📖 Passage 2: Sustainable Urban Mobility & Public Transit",
+"passage": "As cities across developing nations expand rapidly, private automobile dependency has resulted in severe traffic congestion, rising carbon emissions, and deteriorating urban air quality. Urban planners increasingly advocate 'Transit-Oriented Development' (TOD)—designing compact, walkable neighborhoods centered around reliable metro rail, electric buses, and dedicated cycling lanes. When public transportation is punctual, affordable, and safely connected to pedestrian pathways, commuters voluntarily shift away from private cars, simultaneously reducing commute stress, household fuel expenses, and urban heat island effects.",
+"q": "Where is rapid urban expansion causing acute automobile dependency according to the passage?",
+"opts": [
+"In uninhabited polar islands",
+"Across developing nations",
+"Only in rural farming villages",
+"In underwater research stations"
+],
+"ans": 1,
+"tag": "Reading Comprehension"
+},
+{
+"passageTitle": "📖 Passage 2: Sustainable Urban Mobility & Public Transit",
+"passage": "As cities across developing nations expand rapidly, private automobile dependency has resulted in severe traffic congestion, rising carbon emissions, and deteriorating urban air quality. Urban planners increasingly advocate 'Transit-Oriented Development' (TOD)—designing compact, walkable neighborhoods centered around reliable metro rail, electric buses, and dedicated cycling lanes. When public transportation is punctual, affordable, and safely connected to pedestrian pathways, commuters voluntarily shift away from private cars, simultaneously reducing commute stress, household fuel expenses, and urban heat island effects.",
+"q": "What is the main idea of this passage?",
+"opts": [
+"How to manufacture electric car batteries",
+"How Transit-Oriented Development solves urban congestion and pollution sustainably",
+"Why rural villages need metro trains",
+"History of steam locomotives"
+],
+"ans": 1,
+"tag": "Main Idea"
+}
+],
+"3": [
+{
+"passageTitle": "📖 Passage 3: Artificial Intelligence & Ethical Higher Education",
+"passage": "Generative Artificial Intelligence tools have rapidly entered university classrooms, assisting students with brainstorming, coding, language translation, and summarizing dense literature. While proponents celebrate AI as a personalized tutor that democratizes academic support, educators express legitimate concern over uncritical over-reliance, factual hallucinations, and academic dishonesty. Leading universities are therefore shifting from outright bans toward 'AI Literacy'—teaching learners how to use AI transparently as a cognitive sparring partner while preserving original human reasoning, citation integrity, and independent voice.",
+"q": "Which positive academic uses of Generative AI are mentioned in the passage?",
+"opts": [
+"Replacing all university professors permanently",
+"Brainstorming, coding, language translation, and summarizing dense literature",
+"Printing physical diplomas",
+"Conducting sports tournaments"
+],
+"ans": 1,
+"tag": "Reading Comprehension"
+},
+{
+"passageTitle": "📖 Passage 3: Artificial Intelligence & Ethical Higher Education",
+"passage": "Generative Artificial Intelligence tools have rapidly entered university classrooms, assisting students with brainstorming, coding, language translation, and summarizing dense literature. While proponents celebrate AI as a personalized tutor that democratizes academic support, educators express legitimate concern over uncritical over-reliance, factual hallucinations, and academic dishonesty. Leading universities are therefore shifting from outright bans toward 'AI Literacy'—teaching learners how to use AI transparently as a cognitive sparring partner while preserving original human reasoning, citation integrity, and independent voice.",
+"q": "What concerns do educators have regarding Generative AI in universities?",
+"opts": [
+"High electricity bills in libraries",
+"Uncritical over-reliance, factual hallucinations, and academic dishonesty",
+"Too many students attending morning lectures",
+"Lack of paper notebooks"
+],
+"ans": 1,
+"tag": "Reading Comprehension"
+},
+{
+"passageTitle": "📖 Passage 3: Artificial Intelligence & Ethical Higher Education",
+"passage": "Generative Artificial Intelligence tools have rapidly entered university classrooms, assisting students with brainstorming, coding, language translation, and summarizing dense literature. While proponents celebrate AI as a personalized tutor that democratizes academic support, educators express legitimate concern over uncritical over-reliance, factual hallucinations, and academic dishonesty. Leading universities are therefore shifting from outright bans toward 'AI Literacy'—teaching learners how to use AI transparently as a cognitive sparring partner while preserving original human reasoning, citation integrity, and independent voice.",
+"q": "How are leading universities responding to Generative AI according to the passage?",
+"opts": [
+"By shutting down campus Wi-Fi",
+"By shifting from outright bans toward teaching 'AI Literacy'",
+"By abolishing all written assignments",
+"By banning computers in libraries"
+],
+"ans": 1,
+"tag": "Reading Comprehension"
+},
+{
+"passageTitle": "📖 Passage 3: Artificial Intelligence & Ethical Higher Education",
+"passage": "Generative Artificial Intelligence tools have rapidly entered university classrooms, assisting students with brainstorming, coding, language translation, and summarizing dense literature. While proponents celebrate AI as a personalized tutor that democratizes academic support, educators express legitimate concern over uncritical over-reliance, factual hallucinations, and academic dishonesty. Leading universities are therefore shifting from outright bans toward 'AI Literacy'—teaching learners how to use AI transparently as a cognitive sparring partner while preserving original human reasoning, citation integrity, and independent voice.",
+"q": "What does using AI as a 'cognitive sparring partner' imply?",
+"opts": [
+"Letting AI write entire theses while the student sleeps",
+"Using AI interactively to test, challenge, and sharpen one's own thinking rather than replacing it",
+"Competing against robots in boxing matches",
+"Deleting all human-written essays"
+],
+"ans": 1,
+"tag": "Inference"
+},
+{
+"passageTitle": "📖 Passage 3: Artificial Intelligence & Ethical Higher Education",
+"passage": "Generative Artificial Intelligence tools have rapidly entered university classrooms, assisting students with brainstorming, coding, language translation, and summarizing dense literature. While proponents celebrate AI as a personalized tutor that democratizes academic support, educators express legitimate concern over uncritical over-reliance, factual hallucinations, and academic dishonesty. Leading universities are therefore shifting from outright bans toward 'AI Literacy'—teaching learners how to use AI transparently as a cognitive sparring partner while preserving original human reasoning, citation integrity, and independent voice.",
+"q": "In the context of AI, 'hallucinations' refers to:",
+"opts": [
+"Visual dreams experienced by students",
+"Fabricated or factually false outputs generated confidently by AI models",
+"High-resolution 3D graphics",
+"Computer hardware overheating"
+],
+"ans": 1,
+"tag": "Vocabulary in Context"
+},
+{
+"passageTitle": "📖 Passage 3: Artificial Intelligence & Ethical Higher Education",
+"passage": "Generative Artificial Intelligence tools have rapidly entered university classrooms, assisting students with brainstorming, coding, language translation, and summarizing dense literature. While proponents celebrate AI as a personalized tutor that democratizes academic support, educators express legitimate concern over uncritical over-reliance, factual hallucinations, and academic dishonesty. Leading universities are therefore shifting from outright bans toward 'AI Literacy'—teaching learners how to use AI transparently as a cognitive sparring partner while preserving original human reasoning, citation integrity, and independent voice.",
+"q": "Which three human qualities must be preserved even when using AI tools in academics?",
+"opts": [
+"Handwriting speed, memorization, and silence",
+"Original human reasoning, citation integrity, and independent voice",
+"Blind obedience, copying, and speed",
+"Formatting, printing, and binding"
+],
+"ans": 1,
+"tag": "Reading Comprehension"
+},
+{
+"passageTitle": "📖 Passage 3: Artificial Intelligence & Ethical Higher Education",
+"passage": "Generative Artificial Intelligence tools have rapidly entered university classrooms, assisting students with brainstorming, coding, language translation, and summarizing dense literature. While proponents celebrate AI as a personalized tutor that democratizes academic support, educators express legitimate concern over uncritical over-reliance, factual hallucinations, and academic dishonesty. Leading universities are therefore shifting from outright bans toward 'AI Literacy'—teaching learners how to use AI transparently as a cognitive sparring partner while preserving original human reasoning, citation integrity, and independent voice.",
+"q": "The word 'proponents' in the second sentence means:",
+"opts": [
+"Bitter enemies",
+"Supporters and advocates",
+"Silent observers",
+"Government regulators"
+],
+"ans": 1,
+"tag": "Vocabulary in Context"
+},
+{
+"passageTitle": "📖 Passage 3: Artificial Intelligence & Ethical Higher Education",
+"passage": "Generative Artificial Intelligence tools have rapidly entered university classrooms, assisting students with brainstorming, coding, language translation, and summarizing dense literature. While proponents celebrate AI as a personalized tutor that democratizes academic support, educators express legitimate concern over uncritical over-reliance, factual hallucinations, and academic dishonesty. Leading universities are therefore shifting from outright bans toward 'AI Literacy'—teaching learners how to use AI transparently as a cognitive sparring partner while preserving original human reasoning, citation integrity, and independent voice.",
+"q": "Why do proponents describe Generative AI as democratizing academic support?",
+"opts": [
+"Because it conducts student union elections",
+"Because it gives every learner affordable access to personalized tutoring assistance",
+"Because it eliminates all exams",
+"Because it is available only to wealthy professors"
+],
+"ans": 1,
+"tag": "Inference"
+},
+{
+"passageTitle": "📖 Passage 3: Artificial Intelligence & Ethical Higher Education",
+"passage": "Generative Artificial Intelligence tools have rapidly entered university classrooms, assisting students with brainstorming, coding, language translation, and summarizing dense literature. While proponents celebrate AI as a personalized tutor that democratizes academic support, educators express legitimate concern over uncritical over-reliance, factual hallucinations, and academic dishonesty. Leading universities are therefore shifting from outright bans toward 'AI Literacy'—teaching learners how to use AI transparently as a cognitive sparring partner while preserving original human reasoning, citation integrity, and independent voice.",
+"q": "What does 'transparently' suggest about ethical AI usage in university coursework?",
+"opts": [
+"Hiding AI usage from teachers",
+"Openly disclosing and acknowledging how AI tools were used",
+"Using invisible ink on exam papers",
+"Submitting blank documents"
+],
+"ans": 1,
+"tag": "Vocabulary in Context"
+},
+{
+"passageTitle": "📖 Passage 3: Artificial Intelligence & Ethical Higher Education",
+"passage": "Generative Artificial Intelligence tools have rapidly entered university classrooms, assisting students with brainstorming, coding, language translation, and summarizing dense literature. While proponents celebrate AI as a personalized tutor that democratizes academic support, educators express legitimate concern over uncritical over-reliance, factual hallucinations, and academic dishonesty. Leading universities are therefore shifting from outright bans toward 'AI Literacy'—teaching learners how to use AI transparently as a cognitive sparring partner while preserving original human reasoning, citation integrity, and independent voice.",
 "q": "Which best describes the author's perspective on Generative AI?",
 "opts": [
 "Unconditionally optimistic without any caution",
@@ -277,930 +665,13 @@
 "tag": "Main Idea"
 }
 ],
-"6": [
-{
-"passageTitle": "📖 Passage 6: Circular Economy & Electronic Waste Management",
-"passage": "Rapid upgrades in smartphones, laptops, and household appliances have made electronic waste (e-waste) one of the fastest-growing waste streams worldwide. Discarded circuit boards and batteries contain toxic heavy metals like lead, mercury, and cadmium that contaminate soil and groundwater when dumped in open landfills. At the same time, e-waste holds valuable recoverable resources including gold, copper, and rare-earth elements. Transitioning from a linear 'take-make-dispose' model to a circular economy emphasizes modular repairable product design, extended producer responsibility, and certified urban mining facilities that safely extract precious metals while protecting informal recycling workers.",
-"q": "Why has electronic waste become one of the fastest-growing waste streams globally?",
-"opts": [
-"Because people stopped using electricity",
-"Due to rapid upgrades in smartphones, laptops, and household appliances",
-"Because landfills were closed permanently",
-"Due to a shortage of copper mines"
-],
-"ans": 1,
-"tag": "Reading Comprehension"
-},
-{
-"passageTitle": "📖 Passage 6: Circular Economy & Electronic Waste Management",
-"passage": "Rapid upgrades in smartphones, laptops, and household appliances have made electronic waste (e-waste) one of the fastest-growing waste streams worldwide. Discarded circuit boards and batteries contain toxic heavy metals like lead, mercury, and cadmium that contaminate soil and groundwater when dumped in open landfills. At the same time, e-waste holds valuable recoverable resources including gold, copper, and rare-earth elements. Transitioning from a linear 'take-make-dispose' model to a circular economy emphasizes modular repairable product design, extended producer responsibility, and certified urban mining facilities that safely extract precious metals while protecting informal recycling workers.",
-"q": "Which toxic heavy metals are mentioned as contaminating soil and groundwater from e-waste?",
-"opts": [
-"Iron, calcium, and sodium",
-"Lead, mercury, and cadmium",
-"Gold, silver, and platinum",
-"Zinc, magnesium, and potassium"
-],
-"ans": 1,
-"tag": "Reading Comprehension"
-},
-{
-"passageTitle": "📖 Passage 6: Circular Economy & Electronic Waste Management",
-"passage": "Rapid upgrades in smartphones, laptops, and household appliances have made electronic waste (e-waste) one of the fastest-growing waste streams worldwide. Discarded circuit boards and batteries contain toxic heavy metals like lead, mercury, and cadmium that contaminate soil and groundwater when dumped in open landfills. At the same time, e-waste holds valuable recoverable resources including gold, copper, and rare-earth elements. Transitioning from a linear 'take-make-dispose' model to a circular economy emphasizes modular repairable product design, extended producer responsibility, and certified urban mining facilities that safely extract precious metals while protecting informal recycling workers.",
-"q": "What valuable recoverable resources are found inside e-waste according to the passage?",
-"opts": [
-"Coal and petroleum",
-"Gold, copper, and rare-earth elements",
-"Timber and natural rubber",
-"Limestone and granite"
-],
-"ans": 1,
-"tag": "Reading Comprehension"
-},
-{
-"passageTitle": "📖 Passage 6: Circular Economy & Electronic Waste Management",
-"passage": "Rapid upgrades in smartphones, laptops, and household appliances have made electronic waste (e-waste) one of the fastest-growing waste streams worldwide. Discarded circuit boards and batteries contain toxic heavy metals like lead, mercury, and cadmium that contaminate soil and groundwater when dumped in open landfills. At the same time, e-waste holds valuable recoverable resources including gold, copper, and rare-earth elements. Transitioning from a linear 'take-make-dispose' model to a circular economy emphasizes modular repairable product design, extended producer responsibility, and certified urban mining facilities that safely extract precious metals while protecting informal recycling workers.",
-"q": "What does the 'linear model' mentioned in the passage refer to?",
-"opts": [
-"Repair-reuse-recycle",
-"Take-make-dispose",
-"Reduce-refuse-recover",
-"Design-certify-protect"
-],
-"ans": 1,
-"tag": "Reading Comprehension"
-},
-{
-"passageTitle": "📖 Passage 6: Circular Economy & Electronic Waste Management",
-"passage": "Rapid upgrades in smartphones, laptops, and household appliances have made electronic waste (e-waste) one of the fastest-growing waste streams worldwide. Discarded circuit boards and batteries contain toxic heavy metals like lead, mercury, and cadmium that contaminate soil and groundwater when dumped in open landfills. At the same time, e-waste holds valuable recoverable resources including gold, copper, and rare-earth elements. Transitioning from a linear 'take-make-dispose' model to a circular economy emphasizes modular repairable product design, extended producer responsibility, and certified urban mining facilities that safely extract precious metals while protecting informal recycling workers.",
-"q": "What does 'urban mining' refer to in the context of the passage?",
-"opts": [
-"Digging coal tunnels under city roads",
-"Recovering precious metals from discarded electronic waste in certified facilities",
-"Building underground metro stations",
-"Extracting groundwater for factories"
-],
-"ans": 1,
-"tag": "Vocabulary in Context"
-},
-{
-"passageTitle": "📖 Passage 6: Circular Economy & Electronic Waste Management",
-"passage": "Rapid upgrades in smartphones, laptops, and household appliances have made electronic waste (e-waste) one of the fastest-growing waste streams worldwide. Discarded circuit boards and batteries contain toxic heavy metals like lead, mercury, and cadmium that contaminate soil and groundwater when dumped in open landfills. At the same time, e-waste holds valuable recoverable resources including gold, copper, and rare-earth elements. Transitioning from a linear 'take-make-dispose' model to a circular economy emphasizes modular repairable product design, extended producer responsibility, and certified urban mining facilities that safely extract precious metals while protecting informal recycling workers.",
-"q": "Which of the following is emphasized by a circular economy approach to electronics?",
-"opts": [
-"Making devices impossible to repair",
-"Modular repairable product design and extended producer responsibility",
-"Dumping batteries into open rivers",
-"Increasing toxic landfill waste"
-],
-"ans": 1,
-"tag": "Reading Comprehension"
-},
-{
-"passageTitle": "📖 Passage 6: Circular Economy & Electronic Waste Management",
-"passage": "Rapid upgrades in smartphones, laptops, and household appliances have made electronic waste (e-waste) one of the fastest-growing waste streams worldwide. Discarded circuit boards and batteries contain toxic heavy metals like lead, mercury, and cadmium that contaminate soil and groundwater when dumped in open landfills. At the same time, e-waste holds valuable recoverable resources including gold, copper, and rare-earth elements. Transitioning from a linear 'take-make-dispose' model to a circular economy emphasizes modular repairable product design, extended producer responsibility, and certified urban mining facilities that safely extract precious metals while protecting informal recycling workers.",
-"q": "Who else is protected when certified recycling facilities are used instead of unsafe open dumping?",
-"opts": [
-"Informal recycling workers",
-"Offshore oil drillers",
-"Deep-sea fishermen",
-"Commercial airline pilots"
-],
-"ans": 0,
-"tag": "Reading Comprehension"
-},
-{
-"passageTitle": "📖 Passage 6: Circular Economy & Electronic Waste Management",
-"passage": "Rapid upgrades in smartphones, laptops, and household appliances have made electronic waste (e-waste) one of the fastest-growing waste streams worldwide. Discarded circuit boards and batteries contain toxic heavy metals like lead, mercury, and cadmium that contaminate soil and groundwater when dumped in open landfills. At the same time, e-waste holds valuable recoverable resources including gold, copper, and rare-earth elements. Transitioning from a linear 'take-make-dispose' model to a circular economy emphasizes modular repairable product design, extended producer responsibility, and certified urban mining facilities that safely extract precious metals while protecting informal recycling workers.",
-"q": "What dual nature of e-waste is highlighted in the passage?",
-"opts": [
-"It is both lightweight and invisible",
-"It poses severe environmental toxicity while simultaneously containing valuable recoverable metals",
-"It is biodegradable and edible",
-"It is expensive to buy and impossible to transport"
-],
-"ans": 1,
-"tag": "Inference"
-},
-{
-"passageTitle": "📖 Passage 6: Circular Economy & Electronic Waste Management",
-"passage": "Rapid upgrades in smartphones, laptops, and household appliances have made electronic waste (e-waste) one of the fastest-growing waste streams worldwide. Discarded circuit boards and batteries contain toxic heavy metals like lead, mercury, and cadmium that contaminate soil and groundwater when dumped in open landfills. At the same time, e-waste holds valuable recoverable resources including gold, copper, and rare-earth elements. Transitioning from a linear 'take-make-dispose' model to a circular economy emphasizes modular repairable product design, extended producer responsibility, and certified urban mining facilities that safely extract precious metals while protecting informal recycling workers.",
-"q": "What does 'modular' design imply in the passage?",
-"opts": [
-"Devices built from easily replaceable and repairable individual parts",
-"Devices sealed permanently with glue",
-"Devices made entirely of paper",
-"Devices that work only for one week"
-],
-"ans": 0,
-"tag": "Vocabulary in Context"
-},
-{
-"passageTitle": "📖 Passage 6: Circular Economy & Electronic Waste Management",
-"passage": "Rapid upgrades in smartphones, laptops, and household appliances have made electronic waste (e-waste) one of the fastest-growing waste streams worldwide. Discarded circuit boards and batteries contain toxic heavy metals like lead, mercury, and cadmium that contaminate soil and groundwater when dumped in open landfills. At the same time, e-waste holds valuable recoverable resources including gold, copper, and rare-earth elements. Transitioning from a linear 'take-make-dispose' model to a circular economy emphasizes modular repairable product design, extended producer responsibility, and certified urban mining facilities that safely extract precious metals while protecting informal recycling workers.",
-"q": "What is the main purpose of this passage?",
-"opts": [
-"To advertise new smartphone brands",
-"To explain the hazards of e-waste and advocate a circular economy solution",
-"To discourage people from using laptops",
-"To describe traditional gold jewelry making"
-],
-"ans": 1,
-"tag": "Main Idea"
-}
-],
-"7": [
-{
-"passageTitle": "📖 Passage 7: The Role of Public Libraries in Democratic Societies",
-"passage": "Public libraries have long served as quiet cornerstones of democratic citizenship, offering free and equal access to books, periodicals, digital archives, and community learning spaces regardless of a person's income or social background. Beyond lending printed volumes, contemporary libraries function as civic hubs where job seekers access internet terminals, senior citizens attend health literacy workshops, and students collaborate in safe study rooms. By curating reliable, peer-reviewed knowledge and hosting open public lectures, libraries counter misinformation and nurture an informed electorate capable of thoughtful civic participation.",
-"q": "According to the passage, who can access resources in a public library?",
-"opts": [
-"Only wealthy taxpayers",
-"Everyone, regardless of income or social background",
-"Only university professors",
-"Only government officials"
-],
-"ans": 1,
-"tag": "Reading Comprehension"
-},
-{
-"passageTitle": "📖 Passage 7: The Role of Public Libraries in Democratic Societies",
-"passage": "Public libraries have long served as quiet cornerstones of democratic citizenship, offering free and equal access to books, periodicals, digital archives, and community learning spaces regardless of a person's income or social background. Beyond lending printed volumes, contemporary libraries function as civic hubs where job seekers access internet terminals, senior citizens attend health literacy workshops, and students collaborate in safe study rooms. By curating reliable, peer-reviewed knowledge and hosting open public lectures, libraries counter misinformation and nurture an informed electorate capable of thoughtful civic participation.",
-"q": "Which of the following is mentioned as a modern function of contemporary libraries?",
-"opts": [
-"Selling commercial electronics",
-"Providing internet terminals for job seekers and health literacy workshops for senior citizens",
-"Conducting political election campaigns",
-"Charging high membership fees for study rooms"
-],
-"ans": 1,
-"tag": "Reading Comprehension"
-},
-{
-"passageTitle": "📖 Passage 7: The Role of Public Libraries in Democratic Societies",
-"passage": "Public libraries have long served as quiet cornerstones of democratic citizenship, offering free and equal access to books, periodicals, digital archives, and community learning spaces regardless of a person's income or social background. Beyond lending printed volumes, contemporary libraries function as civic hubs where job seekers access internet terminals, senior citizens attend health literacy workshops, and students collaborate in safe study rooms. By curating reliable, peer-reviewed knowledge and hosting open public lectures, libraries counter misinformation and nurture an informed electorate capable of thoughtful civic participation.",
-"q": "How do libraries help counter misinformation according to the passage?",
-"opts": [
-"By banning all digital technology",
-"By curating reliable, peer-reviewed knowledge and hosting open public lectures",
-"By restricting entry to children",
-"By locking away periodicals"
-],
-"ans": 1,
-"tag": "Reading Comprehension"
-},
-{
-"passageTitle": "📖 Passage 7: The Role of Public Libraries in Democratic Societies",
-"passage": "Public libraries have long served as quiet cornerstones of democratic citizenship, offering free and equal access to books, periodicals, digital archives, and community learning spaces regardless of a person's income or social background. Beyond lending printed volumes, contemporary libraries function as civic hubs where job seekers access internet terminals, senior citizens attend health literacy workshops, and students collaborate in safe study rooms. By curating reliable, peer-reviewed knowledge and hosting open public lectures, libraries counter misinformation and nurture an informed electorate capable of thoughtful civic participation.",
-"q": "In the context of the passage, the word 'electorate' refers to:",
-"opts": [
-"Electronic appliances",
-"The body of citizens entitled to vote in a democracy",
-"Library catalog software",
-"School examination boards"
-],
-"ans": 1,
-"tag": "Vocabulary in Context"
-},
-{
-"passageTitle": "📖 Passage 7: The Role of Public Libraries in Democratic Societies",
-"passage": "Public libraries have long served as quiet cornerstones of democratic citizenship, offering free and equal access to books, periodicals, digital archives, and community learning spaces regardless of a person's income or social background. Beyond lending printed volumes, contemporary libraries function as civic hubs where job seekers access internet terminals, senior citizens attend health literacy workshops, and students collaborate in safe study rooms. By curating reliable, peer-reviewed knowledge and hosting open public lectures, libraries counter misinformation and nurture an informed electorate capable of thoughtful civic participation.",
-"q": "What does the metaphor 'cornerstones of democratic citizenship' imply?",
-"opts": [
-"Libraries are built only at street corners",
-"Libraries form a vital, foundational support for an equitable and informed democracy",
-"Libraries are outdated stone buildings",
-"Libraries exist only in ancient Greece"
-],
-"ans": 1,
-"tag": "Inference"
-},
-{
-"passageTitle": "📖 Passage 7: The Role of Public Libraries in Democratic Societies",
-"passage": "Public libraries have long served as quiet cornerstones of democratic citizenship, offering free and equal access to books, periodicals, digital archives, and community learning spaces regardless of a person's income or social background. Beyond lending printed volumes, contemporary libraries function as civic hubs where job seekers access internet terminals, senior citizens attend health literacy workshops, and students collaborate in safe study rooms. By curating reliable, peer-reviewed knowledge and hosting open public lectures, libraries counter misinformation and nurture an informed electorate capable of thoughtful civic participation.",
-"q": "Which group uses public libraries to collaborate in safe study rooms according to the text?",
-"opts": [
-"Tourists",
-"Students",
-"Bank auditors",
-"Factory managers"
-],
-"ans": 1,
-"tag": "Reading Comprehension"
-},
-{
-"passageTitle": "📖 Passage 7: The Role of Public Libraries in Democratic Societies",
-"passage": "Public libraries have long served as quiet cornerstones of democratic citizenship, offering free and equal access to books, periodicals, digital archives, and community learning spaces regardless of a person's income or social background. Beyond lending printed volumes, contemporary libraries function as civic hubs where job seekers access internet terminals, senior citizens attend health literacy workshops, and students collaborate in safe study rooms. By curating reliable, peer-reviewed knowledge and hosting open public lectures, libraries counter misinformation and nurture an informed electorate capable of thoughtful civic participation.",
-"q": "The word 'curating' in the passage most closely means:",
-"opts": [
-"Destroying old records",
-"Carefully selecting, organizing, and maintaining",
-"Hiding books from readers",
-"Selling rare manuscripts"
-],
-"ans": 1,
-"tag": "Vocabulary in Context"
-},
-{
-"passageTitle": "📖 Passage 7: The Role of Public Libraries in Democratic Societies",
-"passage": "Public libraries have long served as quiet cornerstones of democratic citizenship, offering free and equal access to books, periodicals, digital archives, and community learning spaces regardless of a person's income or social background. Beyond lending printed volumes, contemporary libraries function as civic hubs where job seekers access internet terminals, senior citizens attend health literacy workshops, and students collaborate in safe study rooms. By curating reliable, peer-reviewed knowledge and hosting open public lectures, libraries counter misinformation and nurture an informed electorate capable of thoughtful civic participation.",
-"q": "What can be inferred about the evolution of public libraries from this passage?",
-"opts": [
-"They have shrunk into pure book-storage warehouses",
-"They have evolved into multifaceted community centers combining print and digital services",
-"They no longer lend printed books",
-"They serve only senior citizens"
-],
-"ans": 1,
-"tag": "Inference"
-},
-{
-"passageTitle": "📖 Passage 7: The Role of Public Libraries in Democratic Societies",
-"passage": "Public libraries have long served as quiet cornerstones of democratic citizenship, offering free and equal access to books, periodicals, digital archives, and community learning spaces regardless of a person's income or social background. Beyond lending printed volumes, contemporary libraries function as civic hubs where job seekers access internet terminals, senior citizens attend health literacy workshops, and students collaborate in safe study rooms. By curating reliable, peer-reviewed knowledge and hosting open public lectures, libraries counter misinformation and nurture an informed electorate capable of thoughtful civic participation.",
-"q": "What is the tone of the author toward public libraries?",
-"opts": [
-"Critical and dismissive",
-"Appreciative and supportive",
-"Humorous and satirical",
-"Doubtful and hesitant"
-],
-"ans": 1,
-"tag": "Tone & Attitude"
-},
-{
-"passageTitle": "📖 Passage 7: The Role of Public Libraries in Democratic Societies",
-"passage": "Public libraries have long served as quiet cornerstones of democratic citizenship, offering free and equal access to books, periodicals, digital archives, and community learning spaces regardless of a person's income or social background. Beyond lending printed volumes, contemporary libraries function as civic hubs where job seekers access internet terminals, senior citizens attend health literacy workshops, and students collaborate in safe study rooms. By curating reliable, peer-reviewed knowledge and hosting open public lectures, libraries counter misinformation and nurture an informed electorate capable of thoughtful civic participation.",
-"q": "Which of the following best summarizes the passage?",
-"opts": [
-"Why printed books are disappearing",
-"How public libraries promote social equality, lifelong learning, and healthy democracy",
-"How to apply for jobs online",
-"Rules for maintaining silence in reading halls"
-],
-"ans": 1,
-"tag": "Main Idea"
-}
-],
-"8": [
-{
-"passageTitle": "📖 Passage 8: Emotional Intelligence in Educational Leadership",
-"passage": "Technical expertise and administrative efficiency alone do not make an inspiring educational leader. Research in organizational psychology increasingly highlights Emotional Intelligence (EI)—the ability to recognize, understand, and manage one's own emotions while empathizing with the emotions of others—as a decisive factor in institutional harmony. Principals and department heads with high emotional intelligence listen actively to faculty concerns, resolve student conflicts calmly, and foster a psychologically safe climate where innovation thrives. Conversely, leaders who lack emotional self-regulation often trigger stress, high staff turnover, and defensive communication across campuses.",
-"q": "How is Emotional Intelligence (EI) defined in the passage?",
-"opts": [
-"Having the highest IQ score in mathematics",
-"The ability to recognize, understand, and manage one's own emotions while empathizing with others",
-"Strict enforcement of bureaucratic rules without emotion",
-"Memorizing institutional budgets"
-],
-"ans": 1,
-"tag": "Reading Comprehension"
-},
-{
-"passageTitle": "📖 Passage 8: Emotional Intelligence in Educational Leadership",
-"passage": "Technical expertise and administrative efficiency alone do not make an inspiring educational leader. Research in organizational psychology increasingly highlights Emotional Intelligence (EI)—the ability to recognize, understand, and manage one's own emotions while empathizing with the emotions of others—as a decisive factor in institutional harmony. Principals and department heads with high emotional intelligence listen actively to faculty concerns, resolve student conflicts calmly, and foster a psychologically safe climate where innovation thrives. Conversely, leaders who lack emotional self-regulation often trigger stress, high staff turnover, and defensive communication across campuses.",
-"q": "What positive institutional outcomes are associated with leaders who possess high Emotional Intelligence?",
-"opts": [
-"High staff turnover and defensive communication",
-"Active listening, calm conflict resolution, and a psychologically safe climate for innovation",
-"Strict silence and fear among faculty",
-"Elimination of all academic research"
-],
-"ans": 1,
-"tag": "Reading Comprehension"
-},
-{
-"passageTitle": "📖 Passage 8: Emotional Intelligence in Educational Leadership",
-"passage": "Technical expertise and administrative efficiency alone do not make an inspiring educational leader. Research in organizational psychology increasingly highlights Emotional Intelligence (EI)—the ability to recognize, understand, and manage one's own emotions while empathizing with the emotions of others—as a decisive factor in institutional harmony. Principals and department heads with high emotional intelligence listen actively to faculty concerns, resolve student conflicts calmly, and foster a psychologically safe climate where innovation thrives. Conversely, leaders who lack emotional self-regulation often trigger stress, high staff turnover, and defensive communication across campuses.",
-"q": "What happens when educational leaders lack emotional self-regulation?",
-"opts": [
-"Innovation flourishes rapidly",
-"They trigger stress, high staff turnover, and defensive communication",
-"Students stop taking examinations",
-"Administrative efficiency doubles"
-],
-"ans": 1,
-"tag": "Reading Comprehension"
-},
-{
-"passageTitle": "📖 Passage 8: Emotional Intelligence in Educational Leadership",
-"passage": "Technical expertise and administrative efficiency alone do not make an inspiring educational leader. Research in organizational psychology increasingly highlights Emotional Intelligence (EI)—the ability to recognize, understand, and manage one's own emotions while empathizing with the emotions of others—as a decisive factor in institutional harmony. Principals and department heads with high emotional intelligence listen actively to faculty concerns, resolve student conflicts calmly, and foster a psychologically safe climate where innovation thrives. Conversely, leaders who lack emotional self-regulation often trigger stress, high staff turnover, and defensive communication across campuses.",
-"q": "Which field of study is cited as highlighting Emotional Intelligence in leadership?",
-"opts": [
-"Astrophysics",
-"Organizational psychology",
-"Marine biology",
-"Civil engineering"
-],
-"ans": 1,
-"tag": "Reading Comprehension"
-},
-{
-"passageTitle": "📖 Passage 8: Emotional Intelligence in Educational Leadership",
-"passage": "Technical expertise and administrative efficiency alone do not make an inspiring educational leader. Research in organizational psychology increasingly highlights Emotional Intelligence (EI)—the ability to recognize, understand, and manage one's own emotions while empathizing with the emotions of others—as a decisive factor in institutional harmony. Principals and department heads with high emotional intelligence listen actively to faculty concerns, resolve student conflicts calmly, and foster a psychologically safe climate where innovation thrives. Conversely, leaders who lack emotional self-regulation often trigger stress, high staff turnover, and defensive communication across campuses.",
-"q": "In the context of the passage, 'staff turnover' refers to:",
-"opts": [
-"Teachers rotating classrooms every hour",
-"Employees leaving an institution and needing to be replaced",
-"Annual financial profit",
-"Faculty promotion ceremonies"
-],
-"ans": 1,
-"tag": "Vocabulary in Context"
-},
-{
-"passageTitle": "📖 Passage 8: Emotional Intelligence in Educational Leadership",
-"passage": "Technical expertise and administrative efficiency alone do not make an inspiring educational leader. Research in organizational psychology increasingly highlights Emotional Intelligence (EI)—the ability to recognize, understand, and manage one's own emotions while empathizing with the emotions of others—as a decisive factor in institutional harmony. Principals and department heads with high emotional intelligence listen actively to faculty concerns, resolve student conflicts calmly, and foster a psychologically safe climate where innovation thrives. Conversely, leaders who lack emotional self-regulation often trigger stress, high staff turnover, and defensive communication across campuses.",
-"q": "What does the opening sentence suggest about technical expertise and administrative efficiency?",
-"opts": [
-"They are completely useless for principals",
-"They are necessary but not sufficient by themselves to create an inspiring leader",
-"They replace the need for empathy",
-"They guarantee institutional harmony automatically"
-],
-"ans": 1,
-"tag": "Inference"
-},
-{
-"passageTitle": "📖 Passage 8: Emotional Intelligence in Educational Leadership",
-"passage": "Technical expertise and administrative efficiency alone do not make an inspiring educational leader. Research in organizational psychology increasingly highlights Emotional Intelligence (EI)—the ability to recognize, understand, and manage one's own emotions while empathizing with the emotions of others—as a decisive factor in institutional harmony. Principals and department heads with high emotional intelligence listen actively to faculty concerns, resolve student conflicts calmly, and foster a psychologically safe climate where innovation thrives. Conversely, leaders who lack emotional self-regulation often trigger stress, high staff turnover, and defensive communication across campuses.",
-"q": "What does 'psychologically safe climate' mean in a college or school?",
-"opts": [
-"A campus surrounded by high security walls",
-"An environment where teachers and students feel respected and free to share ideas without fear of humiliation",
-"A campus with zero academic standards",
-"A building protected against earthquakes"
-],
-"ans": 1,
-"tag": "Inference"
-},
-{
-"passageTitle": "📖 Passage 8: Emotional Intelligence in Educational Leadership",
-"passage": "Technical expertise and administrative efficiency alone do not make an inspiring educational leader. Research in organizational psychology increasingly highlights Emotional Intelligence (EI)—the ability to recognize, understand, and manage one's own emotions while empathizing with the emotions of others—as a decisive factor in institutional harmony. Principals and department heads with high emotional intelligence listen actively to faculty concerns, resolve student conflicts calmly, and foster a psychologically safe climate where innovation thrives. Conversely, leaders who lack emotional self-regulation often trigger stress, high staff turnover, and defensive communication across campuses.",
-"q": "The word 'decisive' in the second sentence most closely means:",
-"opts": [
-"Trivial and minor",
-"Crucial and determining",
-"Uncertain and vague",
-"Temporary"
-],
-"ans": 1,
-"tag": "Vocabulary in Context"
-},
-{
-"passageTitle": "📖 Passage 8: Emotional Intelligence in Educational Leadership",
-"passage": "Technical expertise and administrative efficiency alone do not make an inspiring educational leader. Research in organizational psychology increasingly highlights Emotional Intelligence (EI)—the ability to recognize, understand, and manage one's own emotions while empathizing with the emotions of others—as a decisive factor in institutional harmony. Principals and department heads with high emotional intelligence listen actively to faculty concerns, resolve student conflicts calmly, and foster a psychologically safe climate where innovation thrives. Conversely, leaders who lack emotional self-regulation often trigger stress, high staff turnover, and defensive communication across campuses.",
-"q": "Which contrast is drawn by the word 'Conversely' in the final sentence?",
-"opts": [
-"Between urban and rural universities",
-"Between emotionally intelligent leaders and leaders lacking emotional self-regulation",
-"Between science and humanities departments",
-"Between online and offline classes"
-],
-"ans": 1,
-"tag": "Text Structure"
-},
-{
-"passageTitle": "📖 Passage 8: Emotional Intelligence in Educational Leadership",
-"passage": "Technical expertise and administrative efficiency alone do not make an inspiring educational leader. Research in organizational psychology increasingly highlights Emotional Intelligence (EI)—the ability to recognize, understand, and manage one's own emotions while empathizing with the emotions of others—as a decisive factor in institutional harmony. Principals and department heads with high emotional intelligence listen actively to faculty concerns, resolve student conflicts calmly, and foster a psychologically safe climate where innovation thrives. Conversely, leaders who lack emotional self-regulation often trigger stress, high staff turnover, and defensive communication across campuses.",
-"q": "What is the main takeaway of the passage?",
-"opts": [
-"Educational leaders should focus only on accounting",
-"Emotional intelligence is vital for harmonious, innovative, and supportive educational institutions",
-"Faculty conflicts should always be ignored",
-"Technical skills are harmful to principals"
-],
-"ans": 1,
-"tag": "Main Idea"
-}
-],
-"9": [
-{
-"passageTitle": "📖 Passage 9: Biodiversity Conservation & Sacred Groves of India",
-"passage": "Across rural and tribal regions of India, patches of virgin forest known as 'Sacred Groves'—called 'Jahera' or 'Thakurani Bana' in Odisha, 'Kavus' in Kerala, and 'Devrais' in Maharashtra—have been protected for centuries by local communities out of spiritual reverence. Taboos against felling trees or hunting wildlife inside these groves have preserved rare medicinal plants, ancient trees, and endemic fauna that have vanished from surrounding agricultural lands. Ecologists today recognize sacred groves as remarkable models of community-led 'in-situ' biodiversity conservation, demonstrating how cultural traditions and ecological stewardship can reinforce one another.",
-"q": "What are 'Sacred Groves' according to the passage?",
-"opts": [
-"Commercial timber plantations",
-"Patches of virgin forest protected for centuries by local communities out of spiritual reverence",
-"Urban botanical parks built by city corporations",
-"Irrigated rice fields"
-],
-"ans": 1,
-"tag": "Reading Comprehension"
-},
-{
-"passageTitle": "📖 Passage 9: Biodiversity Conservation & Sacred Groves of India",
-"passage": "Across rural and tribal regions of India, patches of virgin forest known as 'Sacred Groves'—called 'Jahera' or 'Thakurani Bana' in Odisha, 'Kavus' in Kerala, and 'Devrais' in Maharashtra—have been protected for centuries by local communities out of spiritual reverence. Taboos against felling trees or hunting wildlife inside these groves have preserved rare medicinal plants, ancient trees, and endemic fauna that have vanished from surrounding agricultural lands. Ecologists today recognize sacred groves as remarkable models of community-led 'in-situ' biodiversity conservation, demonstrating how cultural traditions and ecological stewardship can reinforce one another.",
-"q": "By what local names are sacred groves known in Odisha according to the passage?",
-"opts": [
-"Kavus",
-"Devrais",
-"Jahera or Thakurani Bana",
-"Orans"
-],
-"ans": 2,
-"tag": "Reading Comprehension"
-},
-{
-"passageTitle": "📖 Passage 9: Biodiversity Conservation & Sacred Groves of India",
-"passage": "Across rural and tribal regions of India, patches of virgin forest known as 'Sacred Groves'—called 'Jahera' or 'Thakurani Bana' in Odisha, 'Kavus' in Kerala, and 'Devrais' in Maharashtra—have been protected for centuries by local communities out of spiritual reverence. Taboos against felling trees or hunting wildlife inside these groves have preserved rare medicinal plants, ancient trees, and endemic fauna that have vanished from surrounding agricultural lands. Ecologists today recognize sacred groves as remarkable models of community-led 'in-situ' biodiversity conservation, demonstrating how cultural traditions and ecological stewardship can reinforce one another.",
-"q": "How have local communities protected sacred groves over the centuries?",
-"opts": [
-"Through high electric fences and armed guards",
-"Through cultural taboos against felling trees or hunting wildlife inside them",
-"By charging tourist entry tickets",
-"By replacing native trees with exotic crops"
-],
-"ans": 1,
-"tag": "Reading Comprehension"
-},
-{
-"passageTitle": "📖 Passage 9: Biodiversity Conservation & Sacred Groves of India",
-"passage": "Across rural and tribal regions of India, patches of virgin forest known as 'Sacred Groves'—called 'Jahera' or 'Thakurani Bana' in Odisha, 'Kavus' in Kerala, and 'Devrais' in Maharashtra—have been protected for centuries by local communities out of spiritual reverence. Taboos against felling trees or hunting wildlife inside these groves have preserved rare medicinal plants, ancient trees, and endemic fauna that have vanished from surrounding agricultural lands. Ecologists today recognize sacred groves as remarkable models of community-led 'in-situ' biodiversity conservation, demonstrating how cultural traditions and ecological stewardship can reinforce one another.",
-"q": "What have sacred groves successfully preserved that vanished from surrounding agricultural lands?",
-"opts": [
-"Coal deposits",
-"Rare medicinal plants, ancient trees, and endemic fauna",
-"Ancient stone coins",
-"Industrial factories"
-],
-"ans": 1,
-"tag": "Reading Comprehension"
-},
-{
-"passageTitle": "📖 Passage 9: Biodiversity Conservation & Sacred Groves of India",
-"passage": "Across rural and tribal regions of India, patches of virgin forest known as 'Sacred Groves'—called 'Jahera' or 'Thakurani Bana' in Odisha, 'Kavus' in Kerala, and 'Devrais' in Maharashtra—have been protected for centuries by local communities out of spiritual reverence. Taboos against felling trees or hunting wildlife inside these groves have preserved rare medicinal plants, ancient trees, and endemic fauna that have vanished from surrounding agricultural lands. Ecologists today recognize sacred groves as remarkable models of community-led 'in-situ' biodiversity conservation, demonstrating how cultural traditions and ecological stewardship can reinforce one another.",
-"q": "In the context of ecology, what does 'in-situ' conservation mean?",
-"opts": [
-"Conserving species inside artificial zoos and seed freezers",
-"Conserving species in their natural habitat where they naturally occur",
-"Exporting plants to foreign laboratories",
-"Growing plants only in flowerpots"
-],
-"ans": 1,
-"tag": "Vocabulary in Context"
-},
-{
-"passageTitle": "📖 Passage 9: Biodiversity Conservation & Sacred Groves of India",
-"passage": "Across rural and tribal regions of India, patches of virgin forest known as 'Sacred Groves'—called 'Jahera' or 'Thakurani Bana' in Odisha, 'Kavus' in Kerala, and 'Devrais' in Maharashtra—have been protected for centuries by local communities out of spiritual reverence. Taboos against felling trees or hunting wildlife inside these groves have preserved rare medicinal plants, ancient trees, and endemic fauna that have vanished from surrounding agricultural lands. Ecologists today recognize sacred groves as remarkable models of community-led 'in-situ' biodiversity conservation, demonstrating how cultural traditions and ecological stewardship can reinforce one another.",
-"q": "What are sacred groves called in Kerala and Maharashtra respectively?",
-"opts": [
-"Devrais and Kavus",
-"Kavus and Devrais",
-"Jahera and Kavus",
-"Thakurani Bana and Devrais"
-],
-"ans": 1,
-"tag": "Reading Comprehension"
-},
-{
-"passageTitle": "📖 Passage 9: Biodiversity Conservation & Sacred Groves of India",
-"passage": "Across rural and tribal regions of India, patches of virgin forest known as 'Sacred Groves'—called 'Jahera' or 'Thakurani Bana' in Odisha, 'Kavus' in Kerala, and 'Devrais' in Maharashtra—have been protected for centuries by local communities out of spiritual reverence. Taboos against felling trees or hunting wildlife inside these groves have preserved rare medicinal plants, ancient trees, and endemic fauna that have vanished from surrounding agricultural lands. Ecologists today recognize sacred groves as remarkable models of community-led 'in-situ' biodiversity conservation, demonstrating how cultural traditions and ecological stewardship can reinforce one another.",
-"q": "What does 'endemic fauna' mean?",
-"opts": [
-"Domestic farm cattle",
-"Animal species native and restricted to a specific geographical region",
-"Migratory birds from Antarctica",
-"Extinct dinosaurs"
-],
-"ans": 1,
-"tag": "Vocabulary in Context"
-},
-{
-"passageTitle": "📖 Passage 9: Biodiversity Conservation & Sacred Groves of India",
-"passage": "Across rural and tribal regions of India, patches of virgin forest known as 'Sacred Groves'—called 'Jahera' or 'Thakurani Bana' in Odisha, 'Kavus' in Kerala, and 'Devrais' in Maharashtra—have been protected for centuries by local communities out of spiritual reverence. Taboos against felling trees or hunting wildlife inside these groves have preserved rare medicinal plants, ancient trees, and endemic fauna that have vanished from surrounding agricultural lands. Ecologists today recognize sacred groves as remarkable models of community-led 'in-situ' biodiversity conservation, demonstrating how cultural traditions and ecological stewardship can reinforce one another.",
-"q": "What broader lesson do ecologists draw from sacred groves?",
-"opts": [
-"Local communities are incapable of protecting forests",
-"Cultural traditions and ecological stewardship can mutually reinforce biodiversity conservation",
-"Only strict policing can save medicinal plants",
-"Agriculture and forests cannot coexist in India"
-],
-"ans": 1,
-"tag": "Inference"
-},
-{
-"passageTitle": "📖 Passage 9: Biodiversity Conservation & Sacred Groves of India",
-"passage": "Across rural and tribal regions of India, patches of virgin forest known as 'Sacred Groves'—called 'Jahera' or 'Thakurani Bana' in Odisha, 'Kavus' in Kerala, and 'Devrais' in Maharashtra—have been protected for centuries by local communities out of spiritual reverence. Taboos against felling trees or hunting wildlife inside these groves have preserved rare medicinal plants, ancient trees, and endemic fauna that have vanished from surrounding agricultural lands. Ecologists today recognize sacred groves as remarkable models of community-led 'in-situ' biodiversity conservation, demonstrating how cultural traditions and ecological stewardship can reinforce one another.",
-"q": "The word 'reverence' in the first sentence most closely means:",
-"opts": [
-"Deep respect and veneration",
-"Fear and hatred",
-"Commercial greed",
-"Careless neglect"
-],
-"ans": 0,
-"tag": "Vocabulary in Context"
-},
-{
-"passageTitle": "📖 Passage 9: Biodiversity Conservation & Sacred Groves of India",
-"passage": "Across rural and tribal regions of India, patches of virgin forest known as 'Sacred Groves'—called 'Jahera' or 'Thakurani Bana' in Odisha, 'Kavus' in Kerala, and 'Devrais' in Maharashtra—have been protected for centuries by local communities out of spiritual reverence. Taboos against felling trees or hunting wildlife inside these groves have preserved rare medicinal plants, ancient trees, and endemic fauna that have vanished from surrounding agricultural lands. Ecologists today recognize sacred groves as remarkable models of community-led 'in-situ' biodiversity conservation, demonstrating how cultural traditions and ecological stewardship can reinforce one another.",
-"q": "Which title best captures the essence of this passage?",
-"opts": [
-"Commercial Timber Harvesting in Rural India",
-"Sacred Groves: India's Community-Led Sanctuaries of Biodiversity",
-"Modern Urban Park Architecture",
-"History of Indian Agricultural Taxation"
-],
-"ans": 1,
-"tag": "Main Idea"
-}
-],
-"10": [
-{
-"passageTitle": "📖 Passage 10: Sleep, Memory Consolidation & Academic Performance",
-"passage": "Many students sacrifice sleep during examination weeks, believing that all-night cramming maximizes study output. However, sleep neuroscience reveals that sleep is not passive downtime; rather, it is an active biological phase essential for memory consolidation. During deep slow-wave sleep and Rapid Eye Movement (REM) cycles, the brain replays newly learned neural patterns, transfers fragile short-term information from the hippocampus to the neocortex for permanent storage, and clears metabolic waste toxins. Chronic sleep deprivation impairs attention, weakens logical reasoning, and increases anxiety, proving that consistent seven-to-eight-hour sleep is a strategic asset for academic excellence.",
-"q": "Why do many students sacrifice sleep during exam weeks according to the passage?",
-"opts": [
-"Because doctors advise staying awake all night",
-"Because they mistakenly believe all-night cramming maximizes study output",
-"Because libraries are open only at midnight",
-"Because sleep causes memory loss"
-],
-"ans": 1,
-"tag": "Reading Comprehension"
-},
-{
-"passageTitle": "📖 Passage 10: Sleep, Memory Consolidation & Academic Performance",
-"passage": "Many students sacrifice sleep during examination weeks, believing that all-night cramming maximizes study output. However, sleep neuroscience reveals that sleep is not passive downtime; rather, it is an active biological phase essential for memory consolidation. During deep slow-wave sleep and Rapid Eye Movement (REM) cycles, the brain replays newly learned neural patterns, transfers fragile short-term information from the hippocampus to the neocortex for permanent storage, and clears metabolic waste toxins. Chronic sleep deprivation impairs attention, weakens logical reasoning, and increases anxiety, proving that consistent seven-to-eight-hour sleep is a strategic asset for academic excellence.",
-"q": "How does sleep neuroscience characterize sleep?",
-"opts": [
-"As completely useless passive downtime",
-"As an active biological phase essential for memory consolidation",
-"As a barrier to long-term learning",
-"As an optional habit only for athletes"
-],
-"ans": 1,
-"tag": "Reading Comprehension"
-},
-{
-"passageTitle": "📖 Passage 10: Sleep, Memory Consolidation & Academic Performance",
-"passage": "Many students sacrifice sleep during examination weeks, believing that all-night cramming maximizes study output. However, sleep neuroscience reveals that sleep is not passive downtime; rather, it is an active biological phase essential for memory consolidation. During deep slow-wave sleep and Rapid Eye Movement (REM) cycles, the brain replays newly learned neural patterns, transfers fragile short-term information from the hippocampus to the neocortex for permanent storage, and clears metabolic waste toxins. Chronic sleep deprivation impairs attention, weakens logical reasoning, and increases anxiety, proving that consistent seven-to-eight-hour sleep is a strategic asset for academic excellence.",
-"q": "Where does the brain transfer short-term information for permanent storage during sleep?",
-"opts": [
-"From the neocortex to the spinal cord",
-"From the hippocampus to the neocortex",
-"From the lungs to the heart",
-"From the eyes to the retina"
-],
-"ans": 1,
-"tag": "Reading Comprehension"
-},
-{
-"passageTitle": "📖 Passage 10: Sleep, Memory Consolidation & Academic Performance",
-"passage": "Many students sacrifice sleep during examination weeks, believing that all-night cramming maximizes study output. However, sleep neuroscience reveals that sleep is not passive downtime; rather, it is an active biological phase essential for memory consolidation. During deep slow-wave sleep and Rapid Eye Movement (REM) cycles, the brain replays newly learned neural patterns, transfers fragile short-term information from the hippocampus to the neocortex for permanent storage, and clears metabolic waste toxins. Chronic sleep deprivation impairs attention, weakens logical reasoning, and increases anxiety, proving that consistent seven-to-eight-hour sleep is a strategic asset for academic excellence.",
-"q": "Which two sleep stages are explicitly mentioned as facilitating memory processing?",
-"opts": [
-"Daydreaming and snoring",
-"Deep slow-wave sleep and Rapid Eye Movement (REM) cycles",
-"Micro-naps and insomnia",
-"Hypnosis and meditation"
-],
-"ans": 1,
-"tag": "Reading Comprehension"
-},
-{
-"passageTitle": "📖 Passage 10: Sleep, Memory Consolidation & Academic Performance",
-"passage": "Many students sacrifice sleep during examination weeks, believing that all-night cramming maximizes study output. However, sleep neuroscience reveals that sleep is not passive downtime; rather, it is an active biological phase essential for memory consolidation. During deep slow-wave sleep and Rapid Eye Movement (REM) cycles, the brain replays newly learned neural patterns, transfers fragile short-term information from the hippocampus to the neocortex for permanent storage, and clears metabolic waste toxins. Chronic sleep deprivation impairs attention, weakens logical reasoning, and increases anxiety, proving that consistent seven-to-eight-hour sleep is a strategic asset for academic excellence.",
-"q": "What are the negative consequences of chronic sleep deprivation listed in the passage?",
-"opts": [
-"Faster reading speed and higher creativity",
-"Impaired attention, weakened logical reasoning, and increased anxiety",
-"Stronger hippocampal memory transfer",
-"Reduced metabolic waste in the brain"
-],
-"ans": 1,
-"tag": "Reading Comprehension"
-},
-{
-"passageTitle": "📖 Passage 10: Sleep, Memory Consolidation & Academic Performance",
-"passage": "Many students sacrifice sleep during examination weeks, believing that all-night cramming maximizes study output. However, sleep neuroscience reveals that sleep is not passive downtime; rather, it is an active biological phase essential for memory consolidation. During deep slow-wave sleep and Rapid Eye Movement (REM) cycles, the brain replays newly learned neural patterns, transfers fragile short-term information from the hippocampus to the neocortex for permanent storage, and clears metabolic waste toxins. Chronic sleep deprivation impairs attention, weakens logical reasoning, and increases anxiety, proving that consistent seven-to-eight-hour sleep is a strategic asset for academic excellence.",
-"q": "How many hours of consistent sleep does the passage describe as a strategic asset for students?",
-"opts": [
-"Two to three hours",
-"Four to five hours",
-"Seven to eight hours",
-"Twelve to fourteen hours"
-],
-"ans": 2,
-"tag": "Reading Comprehension"
-},
-{
-"passageTitle": "📖 Passage 10: Sleep, Memory Consolidation & Academic Performance",
-"passage": "Many students sacrifice sleep during examination weeks, believing that all-night cramming maximizes study output. However, sleep neuroscience reveals that sleep is not passive downtime; rather, it is an active biological phase essential for memory consolidation. During deep slow-wave sleep and Rapid Eye Movement (REM) cycles, the brain replays newly learned neural patterns, transfers fragile short-term information from the hippocampus to the neocortex for permanent storage, and clears metabolic waste toxins. Chronic sleep deprivation impairs attention, weakens logical reasoning, and increases anxiety, proving that consistent seven-to-eight-hour sleep is a strategic asset for academic excellence.",
-"q": "In the passage, 'consolidation' most closely means:",
-"opts": [
-"Erasing and forgetting",
-"Strengthening and stabilizing into permanent form",
-"Dividing into tiny fragments",
-"Delaying indefinitely"
-],
-"ans": 1,
-"tag": "Vocabulary in Context"
-},
-{
-"passageTitle": "📖 Passage 10: Sleep, Memory Consolidation & Academic Performance",
-"passage": "Many students sacrifice sleep during examination weeks, believing that all-night cramming maximizes study output. However, sleep neuroscience reveals that sleep is not passive downtime; rather, it is an active biological phase essential for memory consolidation. During deep slow-wave sleep and Rapid Eye Movement (REM) cycles, the brain replays newly learned neural patterns, transfers fragile short-term information from the hippocampus to the neocortex for permanent storage, and clears metabolic waste toxins. Chronic sleep deprivation impairs attention, weakens logical reasoning, and increases anxiety, proving that consistent seven-to-eight-hour sleep is a strategic asset for academic excellence.",
-"q": "What can be inferred about a student who studies for 14 hours and sleeps only 2 hours before an analytical reasoning exam?",
-"opts": [
-"They will outperform well-rested peers easily",
-"Their logical reasoning and memory recall are likely to suffer despite long study hours",
-"Their brain will clear toxins twice as fast",
-"Their hippocampus needs no sleep to store facts"
-],
-"ans": 1,
-"tag": "Inference"
-},
-{
-"passageTitle": "📖 Passage 10: Sleep, Memory Consolidation & Academic Performance",
-"passage": "Many students sacrifice sleep during examination weeks, believing that all-night cramming maximizes study output. However, sleep neuroscience reveals that sleep is not passive downtime; rather, it is an active biological phase essential for memory consolidation. During deep slow-wave sleep and Rapid Eye Movement (REM) cycles, the brain replays newly learned neural patterns, transfers fragile short-term information from the hippocampus to the neocortex for permanent storage, and clears metabolic waste toxins. Chronic sleep deprivation impairs attention, weakens logical reasoning, and increases anxiety, proving that consistent seven-to-eight-hour sleep is a strategic asset for academic excellence.",
-"q": "Besides memory transfer, what other biological housekeeping task does the brain perform during sleep?",
-"opts": [
-"Produces digestive enzymes",
-"Clears metabolic waste toxins",
-"Grows new skull bones",
-"Stops all neural activity completely"
-],
-"ans": 1,
-"tag": "Reading Comprehension"
-},
-{
-"passageTitle": "📖 Passage 10: Sleep, Memory Consolidation & Academic Performance",
-"passage": "Many students sacrifice sleep during examination weeks, believing that all-night cramming maximizes study output. However, sleep neuroscience reveals that sleep is not passive downtime; rather, it is an active biological phase essential for memory consolidation. During deep slow-wave sleep and Rapid Eye Movement (REM) cycles, the brain replays newly learned neural patterns, transfers fragile short-term information from the hippocampus to the neocortex for permanent storage, and clears metabolic waste toxins. Chronic sleep deprivation impairs attention, weakens logical reasoning, and increases anxiety, proving that consistent seven-to-eight-hour sleep is a strategic asset for academic excellence.",
-"q": "What is the central message of the passage?",
-"opts": [
-"Cramming all night is the secret to topping exams",
-"Adequate sleep is scientifically essential for memory consolidation and exam performance",
-"Neuroscience has little to offer students",
-"Anxiety improves logical reasoning"
-],
-"ans": 1,
-"tag": "Main Idea"
-}
-],
-"11": [
-{
-"passageTitle": "📖 Passage 11: Multilingualism & Mother-Tongue Education",
-"passage": "Linguistic diversity is one of India's richest cultural treasures, yet for decades many learners struggled when thrust abruptly into an unfamiliar medium of instruction during early schooling. Educational research consistently demonstrates that children grasp foundational literacy, numeracy, and abstract concepts far more deeply when taught initially in their mother tongue or home language. Strong proficiency in a first language builds a cognitive scaffold that actually accelerates the subsequent learning of additional national and international languages. Multilingual education, therefore, does not isolate students from global opportunities; rather, it anchors their identity while expanding their cognitive flexibility.",
-"q": "Why did many learners struggle during early schooling according to the passage?",
-"opts": [
-"Because schools had too many holidays",
-"Because they were thrust abruptly into an unfamiliar medium of instruction",
-"Because they learned too many folk songs",
-"Because mother-tongue textbooks were too colorful"
-],
-"ans": 1,
-"tag": "Reading Comprehension"
-},
-{
-"passageTitle": "📖 Passage 11: Multilingualism & Mother-Tongue Education",
-"passage": "Linguistic diversity is one of India's richest cultural treasures, yet for decades many learners struggled when thrust abruptly into an unfamiliar medium of instruction during early schooling. Educational research consistently demonstrates that children grasp foundational literacy, numeracy, and abstract concepts far more deeply when taught initially in their mother tongue or home language. Strong proficiency in a first language builds a cognitive scaffold that actually accelerates the subsequent learning of additional national and international languages. Multilingual education, therefore, does not isolate students from global opportunities; rather, it anchors their identity while expanding their cognitive flexibility.",
-"q": "What does educational research demonstrate about initial instruction in the mother tongue?",
-"opts": [
-"It prevents children from ever learning English",
-"Children grasp foundational literacy, numeracy, and abstract concepts far more deeply",
-"It slows down brain development",
-"It is useful only for music classes"
-],
-"ans": 1,
-"tag": "Reading Comprehension"
-},
-{
-"passageTitle": "📖 Passage 11: Multilingualism & Mother-Tongue Education",
-"passage": "Linguistic diversity is one of India's richest cultural treasures, yet for decades many learners struggled when thrust abruptly into an unfamiliar medium of instruction during early schooling. Educational research consistently demonstrates that children grasp foundational literacy, numeracy, and abstract concepts far more deeply when taught initially in their mother tongue or home language. Strong proficiency in a first language builds a cognitive scaffold that actually accelerates the subsequent learning of additional national and international languages. Multilingual education, therefore, does not isolate students from global opportunities; rather, it anchors their identity while expanding their cognitive flexibility.",
-"q": "How does strong proficiency in a first language affect the learning of additional languages?",
-"opts": [
-"It blocks the learning of second languages",
-"It builds a cognitive scaffold that accelerates learning additional languages",
-"It confuses grammar rules permanently",
-"It has zero relationship with other languages"
-],
-"ans": 1,
-"tag": "Reading Comprehension"
-},
-{
-"passageTitle": "📖 Passage 11: Multilingualism & Mother-Tongue Education",
-"passage": "Linguistic diversity is one of India's richest cultural treasures, yet for decades many learners struggled when thrust abruptly into an unfamiliar medium of instruction during early schooling. Educational research consistently demonstrates that children grasp foundational literacy, numeracy, and abstract concepts far more deeply when taught initially in their mother tongue or home language. Strong proficiency in a first language builds a cognitive scaffold that actually accelerates the subsequent learning of additional national and international languages. Multilingual education, therefore, does not isolate students from global opportunities; rather, it anchors their identity while expanding their cognitive flexibility.",
-"q": "What dual benefit of multilingual education is highlighted in the final sentence?",
-"opts": [
-"It reduces school fees and shortens degrees",
-"It anchors learners' cultural identity while expanding their cognitive flexibility",
-"It eliminates examinations and homework",
-"It replaces regional languages with a single dialect"
-],
-"ans": 1,
-"tag": "Reading Comprehension"
-},
-{
-"passageTitle": "📖 Passage 11: Multilingualism & Mother-Tongue Education",
-"passage": "Linguistic diversity is one of India's richest cultural treasures, yet for decades many learners struggled when thrust abruptly into an unfamiliar medium of instruction during early schooling. Educational research consistently demonstrates that children grasp foundational literacy, numeracy, and abstract concepts far more deeply when taught initially in their mother tongue or home language. Strong proficiency in a first language builds a cognitive scaffold that actually accelerates the subsequent learning of additional national and international languages. Multilingual education, therefore, does not isolate students from global opportunities; rather, it anchors their identity while expanding their cognitive flexibility.",
-"q": "In the context of the passage, 'cognitive scaffold' means:",
-"opts": [
-"A metal ladder used by painters",
-"A supportive mental framework that helps build higher understanding",
-"A strict punishment system",
-"A list of spelling errors"
-],
-"ans": 1,
-"tag": "Vocabulary in Context"
-},
-{
-"passageTitle": "📖 Passage 11: Multilingualism & Mother-Tongue Education",
-"passage": "Linguistic diversity is one of India's richest cultural treasures, yet for decades many learners struggled when thrust abruptly into an unfamiliar medium of instruction during early schooling. Educational research consistently demonstrates that children grasp foundational literacy, numeracy, and abstract concepts far more deeply when taught initially in their mother tongue or home language. Strong proficiency in a first language builds a cognitive scaffold that actually accelerates the subsequent learning of additional national and international languages. Multilingual education, therefore, does not isolate students from global opportunities; rather, it anchors their identity while expanding their cognitive flexibility.",
-"q": "Which misconception about multilingual education does the author explicitly refute?",
-"opts": [
-"That it is expensive to print books",
-"That it isolates students from global opportunities",
-"That children enjoy speaking their home language",
-"That India has many languages"
-],
-"ans": 1,
-"tag": "Reading Comprehension"
-},
-{
-"passageTitle": "📖 Passage 11: Multilingualism & Mother-Tongue Education",
-"passage": "Linguistic diversity is one of India's richest cultural treasures, yet for decades many learners struggled when thrust abruptly into an unfamiliar medium of instruction during early schooling. Educational research consistently demonstrates that children grasp foundational literacy, numeracy, and abstract concepts far more deeply when taught initially in their mother tongue or home language. Strong proficiency in a first language builds a cognitive scaffold that actually accelerates the subsequent learning of additional national and international languages. Multilingual education, therefore, does not isolate students from global opportunities; rather, it anchors their identity while expanding their cognitive flexibility.",
-"q": "The word 'subsequent' in the passage most closely means:",
-"opts": [
-"Previous or earlier",
-"Following or coming after",
-"Impossible",
-"Accidental"
-],
-"ans": 1,
-"tag": "Vocabulary in Context"
-},
-{
-"passageTitle": "📖 Passage 11: Multilingualism & Mother-Tongue Education",
-"passage": "Linguistic diversity is one of India's richest cultural treasures, yet for decades many learners struggled when thrust abruptly into an unfamiliar medium of instruction during early schooling. Educational research consistently demonstrates that children grasp foundational literacy, numeracy, and abstract concepts far more deeply when taught initially in their mother tongue or home language. Strong proficiency in a first language builds a cognitive scaffold that actually accelerates the subsequent learning of additional national and international languages. Multilingual education, therefore, does not isolate students from global opportunities; rather, it anchors their identity while expanding their cognitive flexibility.",
-"q": "Which policy direction aligns most closely with the argument of this passage?",
-"opts": [
-"Banning home languages inside school campuses",
-"Teaching early grades in the mother tongue while gradually introducing other languages",
-"Teaching exclusively in foreign languages from kindergarten",
-"Abolishing regional literature departments"
-],
-"ans": 1,
-"tag": "Inference"
-},
-{
-"passageTitle": "📖 Passage 11: Multilingualism & Mother-Tongue Education",
-"passage": "Linguistic diversity is one of India's richest cultural treasures, yet for decades many learners struggled when thrust abruptly into an unfamiliar medium of instruction during early schooling. Educational research consistently demonstrates that children grasp foundational literacy, numeracy, and abstract concepts far more deeply when taught initially in their mother tongue or home language. Strong proficiency in a first language builds a cognitive scaffold that actually accelerates the subsequent learning of additional national and international languages. Multilingual education, therefore, does not isolate students from global opportunities; rather, it anchors their identity while expanding their cognitive flexibility.",
-"q": "How does the author describe India's linguistic diversity in the opening sentence?",
-"opts": [
-"As an administrative burden",
-"As one of India's richest cultural treasures",
-"As an obstacle to national unity",
-"As a recent phenomenon"
-],
-"ans": 1,
-"tag": "Reading Comprehension"
-},
-{
-"passageTitle": "📖 Passage 11: Multilingualism & Mother-Tongue Education",
-"passage": "Linguistic diversity is one of India's richest cultural treasures, yet for decades many learners struggled when thrust abruptly into an unfamiliar medium of instruction during early schooling. Educational research consistently demonstrates that children grasp foundational literacy, numeracy, and abstract concepts far more deeply when taught initially in their mother tongue or home language. Strong proficiency in a first language builds a cognitive scaffold that actually accelerates the subsequent learning of additional national and international languages. Multilingual education, therefore, does not isolate students from global opportunities; rather, it anchors their identity while expanding their cognitive flexibility.",
-"q": "What is the primary purpose of this passage?",
-"opts": [
-"To compare grammar rules of Sanskrit and Latin",
-"To highlight the cognitive and cultural benefits of mother-tongue-based multilingual education",
-"To discourage learning international languages",
-"To criticize rural school teachers"
-],
-"ans": 1,
-"tag": "Main Idea"
-}
-],
-"12": [
-{
-"passageTitle": "📖 Passage 12: Citizen Science & Crowdsourced Environmental Monitoring",
-"passage": "Monitoring biodiversity across vast mountain ranges, coastlines, and river basins requires far more data than any small team of university scientists could ever collect alone. Enter 'Citizen Science'—collaborative research projects in which everyday volunteers, students, birdwatchers, and farmers record local observations using mobile applications and low-cost sensors. Platforms tracking seasonal bird migrations, butterfly populations, and local rainfall patterns have generated millions of verified data points that inform conservation policy. When guided by clear protocols and digital validation tools, citizen science democratizes scientific discovery while turning ordinary citizens into active stewards of their local ecosystems.",
-"q": "What problem in environmental research does 'Citizen Science' help solve?",
-"opts": [
-"Lack of interest in mobile phones",
-"The inability of small teams of university scientists alone to collect data across vast geographical areas",
-"Excessive funding for mountain expeditions",
-"Too many satellites orbiting Earth"
-],
-"ans": 1,
-"tag": "Reading Comprehension"
-},
-{
-"passageTitle": "📖 Passage 12: Citizen Science & Crowdsourced Environmental Monitoring",
-"passage": "Monitoring biodiversity across vast mountain ranges, coastlines, and river basins requires far more data than any small team of university scientists could ever collect alone. Enter 'Citizen Science'—collaborative research projects in which everyday volunteers, students, birdwatchers, and farmers record local observations using mobile applications and low-cost sensors. Platforms tracking seasonal bird migrations, butterfly populations, and local rainfall patterns have generated millions of verified data points that inform conservation policy. When guided by clear protocols and digital validation tools, citizen science democratizes scientific discovery while turning ordinary citizens into active stewards of their local ecosystems.",
-"q": "Who participates in Citizen Science projects according to the passage?",
-"opts": [
-"Only Nobel laureates",
-"Everyday volunteers, students, birdwatchers, and farmers",
-"Only government cabinet ministers",
-"Only laboratory chemists"
-],
-"ans": 1,
-"tag": "Reading Comprehension"
-},
-{
-"passageTitle": "📖 Passage 12: Citizen Science & Crowdsourced Environmental Monitoring",
-"passage": "Monitoring biodiversity across vast mountain ranges, coastlines, and river basins requires far more data than any small team of university scientists could ever collect alone. Enter 'Citizen Science'—collaborative research projects in which everyday volunteers, students, birdwatchers, and farmers record local observations using mobile applications and low-cost sensors. Platforms tracking seasonal bird migrations, butterfly populations, and local rainfall patterns have generated millions of verified data points that inform conservation policy. When guided by clear protocols and digital validation tools, citizen science democratizes scientific discovery while turning ordinary citizens into active stewards of their local ecosystems.",
-"q": "What tools do citizen scientists use to record local environmental observations?",
-"opts": [
-"Heavy space telescopes",
-"Mobile applications and low-cost sensors",
-"Submarine sonar radars",
-"Industrial bulldozers"
-],
-"ans": 1,
-"tag": "Reading Comprehension"
-},
-{
-"passageTitle": "📖 Passage 12: Citizen Science & Crowdsourced Environmental Monitoring",
-"passage": "Monitoring biodiversity across vast mountain ranges, coastlines, and river basins requires far more data than any small team of university scientists could ever collect alone. Enter 'Citizen Science'—collaborative research projects in which everyday volunteers, students, birdwatchers, and farmers record local observations using mobile applications and low-cost sensors. Platforms tracking seasonal bird migrations, butterfly populations, and local rainfall patterns have generated millions of verified data points that inform conservation policy. When guided by clear protocols and digital validation tools, citizen science democratizes scientific discovery while turning ordinary citizens into active stewards of their local ecosystems.",
-"q": "Which ecological phenomena are mentioned as being tracked by citizen science platforms?",
-"opts": [
-"Deep-ocean volcanic eruptions",
-"Seasonal bird migrations, butterfly populations, and local rainfall patterns",
-"Solar flares and eclipses",
-"Urban traffic jams"
-],
-"ans": 1,
-"tag": "Reading Comprehension"
-},
-{
-"passageTitle": "📖 Passage 12: Citizen Science & Crowdsourced Environmental Monitoring",
-"passage": "Monitoring biodiversity across vast mountain ranges, coastlines, and river basins requires far more data than any small team of university scientists could ever collect alone. Enter 'Citizen Science'—collaborative research projects in which everyday volunteers, students, birdwatchers, and farmers record local observations using mobile applications and low-cost sensors. Platforms tracking seasonal bird migrations, butterfly populations, and local rainfall patterns have generated millions of verified data points that inform conservation policy. When guided by clear protocols and digital validation tools, citizen science democratizes scientific discovery while turning ordinary citizens into active stewards of their local ecosystems.",
-"q": "How is the reliability of volunteer-collected data ensured according to the passage?",
-"opts": [
-"By accepting every unverified rumor",
-"Through clear protocols and digital validation tools",
-"By deleting half the observations randomly",
-"By banning farmers from participating"
-],
-"ans": 1,
-"tag": "Reading Comprehension"
-},
-{
-"passageTitle": "📖 Passage 12: Citizen Science & Crowdsourced Environmental Monitoring",
-"passage": "Monitoring biodiversity across vast mountain ranges, coastlines, and river basins requires far more data than any small team of university scientists could ever collect alone. Enter 'Citizen Science'—collaborative research projects in which everyday volunteers, students, birdwatchers, and farmers record local observations using mobile applications and low-cost sensors. Platforms tracking seasonal bird migrations, butterfly populations, and local rainfall patterns have generated millions of verified data points that inform conservation policy. When guided by clear protocols and digital validation tools, citizen science democratizes scientific discovery while turning ordinary citizens into active stewards of their local ecosystems.",
-"q": "What does 'democratizes scientific discovery' mean in the context of the passage?",
-"opts": [
-"Conducting elections inside science labs",
-"Making participation in scientific research open and accessible to ordinary people",
-"Abolishing university science degrees",
-"Voting on the laws of physics"
-],
-"ans": 1,
-"tag": "Vocabulary in Context"
-},
-{
-"passageTitle": "📖 Passage 12: Citizen Science & Crowdsourced Environmental Monitoring",
-"passage": "Monitoring biodiversity across vast mountain ranges, coastlines, and river basins requires far more data than any small team of university scientists could ever collect alone. Enter 'Citizen Science'—collaborative research projects in which everyday volunteers, students, birdwatchers, and farmers record local observations using mobile applications and low-cost sensors. Platforms tracking seasonal bird migrations, butterfly populations, and local rainfall patterns have generated millions of verified data points that inform conservation policy. When guided by clear protocols and digital validation tools, citizen science democratizes scientific discovery while turning ordinary citizens into active stewards of their local ecosystems.",
-"q": "In the final sentence, the word 'stewards' most closely means:",
-"opts": [
-"Airline flight attendants",
-"Responsible caretakers and protectors",
-"Commercial timber merchants",
-"Passive spectators"
-],
-"ans": 1,
-"tag": "Vocabulary in Context"
-},
-{
-"passageTitle": "📖 Passage 12: Citizen Science & Crowdsourced Environmental Monitoring",
-"passage": "Monitoring biodiversity across vast mountain ranges, coastlines, and river basins requires far more data than any small team of university scientists could ever collect alone. Enter 'Citizen Science'—collaborative research projects in which everyday volunteers, students, birdwatchers, and farmers record local observations using mobile applications and low-cost sensors. Platforms tracking seasonal bird migrations, butterfly populations, and local rainfall patterns have generated millions of verified data points that inform conservation policy. When guided by clear protocols and digital validation tools, citizen science democratizes scientific discovery while turning ordinary citizens into active stewards of their local ecosystems.",
-"q": "How do the millions of verified data points collected by citizen scientists create real-world impact?",
-"opts": [
-"They are sold to video game companies",
-"They inform conservation policy",
-"They are locked in private vaults forever",
-"They replace school textbooks"
-],
-"ans": 1,
-"tag": "Reading Comprehension"
-},
-{
-"passageTitle": "📖 Passage 12: Citizen Science & Crowdsourced Environmental Monitoring",
-"passage": "Monitoring biodiversity across vast mountain ranges, coastlines, and river basins requires far more data than any small team of university scientists could ever collect alone. Enter 'Citizen Science'—collaborative research projects in which everyday volunteers, students, birdwatchers, and farmers record local observations using mobile applications and low-cost sensors. Platforms tracking seasonal bird migrations, butterfly populations, and local rainfall patterns have generated millions of verified data points that inform conservation policy. When guided by clear protocols and digital validation tools, citizen science democratizes scientific discovery while turning ordinary citizens into active stewards of their local ecosystems.",
-"q": "What can be inferred about the relationship between technology and citizen science?",
-"opts": [
-"Accessible mobile technology has enabled large-scale public participation in ecological research",
-"Technology prevents volunteers from observing nature",
-"Sensors can only be operated by astronauts",
-"Mobile apps have made birdwatching obsolete"
-],
-"ans": 0,
-"tag": "Inference"
-},
-{
-"passageTitle": "📖 Passage 12: Citizen Science & Crowdsourced Environmental Monitoring",
-"passage": "Monitoring biodiversity across vast mountain ranges, coastlines, and river basins requires far more data than any small team of university scientists could ever collect alone. Enter 'Citizen Science'—collaborative research projects in which everyday volunteers, students, birdwatchers, and farmers record local observations using mobile applications and low-cost sensors. Platforms tracking seasonal bird migrations, butterfly populations, and local rainfall patterns have generated millions of verified data points that inform conservation policy. When guided by clear protocols and digital validation tools, citizen science democratizes scientific discovery while turning ordinary citizens into active stewards of their local ecosystems.",
-"q": "Which title best summarizes the main idea of the passage?",
-"opts": [
-"Why University Scientists Are Obsolete",
-"Empowering Everyday Citizens to Advance Biodiversity Research",
-"How to Build Mobile Sensors at Home",
-"Patterns of Global Rainfall"
-],
-"ans": 1,
-"tag": "Main Idea"
-}
-],
+"6": [],
+"7": [],
+"8": [],
+"9": [],
+"10": [],
+"11": [],
+"12": [],
 "13": [],
 "14": [],
 "15": [],
