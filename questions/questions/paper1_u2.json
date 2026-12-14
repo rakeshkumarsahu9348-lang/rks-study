@@ -1,0 +1,372 @@
+{
+"app": "RKS study (UGC/NET/JRF)",
+"paperKey": "paper1",
+"unitNumber": 2,
+"unitTitle": "Unit 2: Research Aptitude",
+"totalSets": 30,
+"sets": {
+"1": [
+{
+"q": "Which type of research is primarily conducted to solve an immediate, localized classroom or institutional problem through a cyclical process of Plan, Act, Observe, and Reflect?",
+"opts": [
+"Fundamental Research",
+"Historical Research",
+"Action Research",
+"Ethnographic Research"
+],
+"ans": 2,
+"tag": "Types of Research"
+},
+{
+"q": "Research aimed solely at expanding fundamental knowledge and formulating universal theories without immediate practical application is called:",
+"opts": [
+"Fundamental (Basic) Research",
+"Applied Research",
+"Action Research",
+"Evaluative Research"
+],
+"ans": 0,
+"tag": "Types of Research"
+},
+{
+"q": "In which research method does the investigator study the effect after the independent variable has already occurred, without direct manipulation?",
+"opts": [
+"True Experimental Research",
+"Ex-post facto Research",
+"Action Research",
+"Laboratory Experiment"
+],
+"ans": 1,
+"tag": "Methods of Research"
+},
+{
+"q": "The philosophical paradigm of 'Positivism' in research relies primarily on:",
+"opts": [
+"Personal intuition and subjective feelings",
+"Mythological interpretation of events",
+"Unstructured storytelling without evidence",
+"Empirical observation, objectivity, and quantitative measurement"
+],
+"ans": 3,
+"tag": "Research Paradigms"
+},
+{
+"q": "Which qualitative research design involves an in-depth, immersive study of the culture and shared patterns of a specific social group over an extended period?",
+"opts": [
+"Survey Research",
+"Ethnography",
+"Correlational Research",
+"Quasi-experimental Research"
+],
+"ans": 1,
+"tag": "Qualitative Research"
+},
+{
+"q": "'Phenomenology' as a qualitative research approach focuses primarily on:",
+"opts": [
+"Understanding the lived experiences of individuals regarding a specific phenomenon",
+"Testing mathematical hypotheses in a lab",
+"Comparing historical archives from two centuries",
+"Measuring large-scale census data"
+],
+"ans": 0,
+"tag": "Qualitative Research"
+},
+{
+"q": "In 'Grounded Theory' research (developed by Glaser and Strauss), the main objective is to:",
+"opts": [
+"Prove an existing theory using only deductive logic",
+"Summarize newspaper articles chronologically",
+"Generate or discover a theory inductively from systematically collected data",
+"Measure the physical properties of soil"
+],
+"ans": 2,
+"tag": "Qualitative Research"
+},
+{
+"q": "A study that tracks the same group of participants repeatedly over several years to observe developmental changes is known as:",
+"opts": [
+"Cross-sectional Research",
+"Longitudinal Research",
+"Exploratory Research",
+"Diagnostic Research"
+],
+"ans": 1,
+"tag": "Research Designs"
+},
+{
+"q": "Which type of research evaluates the past by critically examining primary and secondary documents using external and internal criticism?",
+"opts": [
+"Experimental Research",
+"Descriptive Survey",
+"Action Research",
+"Historical Research"
+],
+"ans": 3,
+"tag": "Methods of Research"
+},
+{
+"q": "In a 'True Experimental Research' design, which three elements are strictly essential?",
+"opts": [
+"Manipulation of independent variable, Control group, and Randomization",
+"Open-ended interviews, Field notes, and Purposive sampling",
+"Secondary data, Archival records, and Content analysis",
+"Snowball sampling, Case study, and Observation"
+],
+"ans": 0,
+"tag": "Experimental Research"
+}
+],
+"2": [
+{
+"q": "In an experimental study testing the effect of a new teaching app on students' math scores, the 'new teaching app' is the:",
+"opts": [
+"Independent Variable",
+"Dependent Variable",
+"Criterion Variable",
+"Outcome Variable"
+],
+"ans": 0,
+"tag": "Variables"
+},
+{
+"q": "An unmeasured outside factor that systematically varies with the independent variable and distorts the observed effect on the dependent variable is called:",
+"opts": [
+"Dependent Variable",
+"Categorical Variable",
+"Confounding (Extraneous) Variable",
+"Constant Factor"
+],
+"ans": 2,
+"tag": "Variables"
+},
+{
+"q": "Which hypothesis states that there is no statistically significant difference or relationship between the variables being studied?",
+"opts": [
+"Directional Hypothesis",
+"Null Hypothesis (H0)",
+"Research Hypothesis (H1)",
+"Complex Hypothesis"
+],
+"ans": 1,
+"tag": "Hypothesis Testing"
+},
+{
+"q": "A 'Type I Error' (Alpha error) in hypothesis testing occurs when the researcher:",
+"opts": [
+"Rejects a true Null Hypothesis",
+"Accepts a true Null Hypothesis",
+"Fails to reject a false Null Hypothesis",
+"Rejects a false Null Hypothesis"
+],
+"ans": 0,
+"tag": "Hypothesis Testing"
+},
+{
+"q": "A 'Type II Error' (Beta error) in hypothesis testing happens when the researcher:",
+"opts": [
+"Rejects a true Null Hypothesis",
+"Uses a sample size that is too large",
+"Collects data using a questionnaire",
+"Fails to reject (accepts) a false Null Hypothesis"
+],
+"ans": 3,
+"tag": "Hypothesis Testing"
+},
+{
+"q": "Which of the following is a 'Probability Sampling' technique where the population is divided into homogeneous subgroups before random selection?",
+"opts": [
+"Convenience Sampling",
+"Quota Sampling",
+"Stratified Random Sampling",
+"Purposive Sampling"
+],
+"ans": 2,
+"tag": "Sampling"
+},
+{
+"q": "When a researcher studying a hidden or hard-to-reach population asks initial participants to refer other eligible subjects, the technique is called:",
+"opts": [
+"Cluster Sampling",
+"Snowball Sampling",
+"Systematic Sampling",
+"Simple Random Sampling"
+],
+"ans": 1,
+"tag": "Sampling"
+},
+{
+"q": "In measurement scales, which scale possesses an 'absolute zero' point, allowing meaningful calculation of ratios (e.g., height, weight, income)?",
+"opts": [
+"Nominal Scale",
+"Ordinal Scale",
+"Interval Scale",
+"Ratio Scale"
+],
+"ans": 3,
+"tag": "Measurement Scales"
+},
+{
+"q": "When a research instrument accurately measures the specific theoretical construct it is intended to measure, it demonstrates high:",
+"opts": [
+"Test-retest Reliability",
+"Construct Validity",
+"Split-half Reliability",
+"Sampling Error"
+],
+"ans": 1,
+"tag": "Validity & Reliability"
+},
+{
+"q": "In research methodology, 'Triangulation' refers to:",
+"opts": [
+"Drawing triangles to plot statistical graphs",
+"Selecting exactly three participants for a study",
+"Using multiple data sources, methods, or investigators to cross-verify findings",
+"Deleting three outliers from a dataset"
+],
+"ans": 2,
+"tag": "Research Quality"
+}
+],
+"3": [
+{
+"q": "Which citation and referencing style is most commonly used in Social Sciences, Education, and Psychology?",
+"opts": [
+"APA Style (American Psychological Association)",
+"IEEE Style",
+"Vancouver Style",
+"Bluebook Style"
+],
+"ans": 0,
+"tag": "Thesis & Referencing"
+},
+{
+"q": "In academic footnotes and citations, the Latin abbreviation 'Ibid.' (Ibidem) signifies:",
+"opts": [
+"See the bibliography at the end",
+"The author is unknown",
+"In the exact same source as the immediately preceding citation",
+"Translated from another language"
+],
+"ans": 2,
+"tag": "Thesis & Referencing"
+},
+{
+"q": "The Latin abbreviation 'et al.' used in in-text citations stands for 'et alii', which means:",
+"opts": [
+"For example",
+"And others",
+"In the place cited",
+"That is to say"
+],
+"ans": 1,
+"tag": "Thesis & Referencing"
+},
+{
+"q": "Which of the following is an open-source reference management software widely used by researchers to organize citations and bibliographies?",
+"opts": [
+"Photoshop",
+"VLC Media Player",
+"AutoCAD",
+"Zotero"
+],
+"ans": 3,
+"tag": "ICT in Research"
+},
+{
+"q": "'Shodhganga', maintained by INFLIBNET Centre in India, is a national digital repository of:",
+"opts": [
+"Indian Electronic Theses and Dissertations (ETDs)",
+"Primary school textbooks",
+"Railway timetables and maps",
+"Weather satellite images"
+],
+"ans": 0,
+"tag": "ICT in Research"
+},
+{
+"q": "Which statistical software package is most widely used in social science research for ANOVA, regression, and factor analysis?",
+"opts": [
+"MS Paint",
+"Notepad++",
+"SPSS",
+"WinRAR"
+],
+"ans": 2,
+"tag": "ICT in Research"
+},
+{
+"q": "According to the UGC (Promotion of Academic Integrity and Prevention of Plagiarism) Regulations, 2018, similarity up to what percentage falls under 'Level 0' (minor similarities, no penalty)?",
+"opts": [
+"Up to 10%",
+"Up to 25%",
+"Up to 40%",
+"Up to 50%"
+],
+"ans": 0,
+"tag": "Research Ethics"
+},
+{
+"q": "Under the UGC Plagiarism Regulations 2018, 'Level 2' plagiarism corresponds to which range of similarity?",
+"opts": [
+"Up to 10%",
+"Above 10% to 40%",
+"Above 40% to 60%",
+"Above 60%"
+],
+"ans": 2,
+"tag": "Research Ethics"
+},
+{
+"q": "Which ethical principle in human-subject research requires that participants are fully briefed on the study's purpose, risks, and right to withdraw before participating?",
+"opts": [
+"Data Falsification",
+"Informed Consent",
+"Salami Slicing",
+"Double-blind Review"
+],
+"ans": 1,
+"tag": "Research Ethics"
+},
+{
+"q": "The unethical practice of inventing fake research data or results and recording or reporting them as genuine is termed:",
+"opts": [
+"Peer Review",
+"Citation",
+"Replication",
+"Fabrication"
+],
+"ans": 3,
+"tag": "Research Ethics"
+}
+],
+"4": [],
+"5": [],
+"6": [],
+"7": [],
+"8": [],
+"9": [],
+"10": [],
+"11": [],
+"12": [],
+"13": [],
+"14": [],
+"15": [],
+"16": [],
+"17": [],
+"18": [],
+"19": [],
+"20": [],
+"21": [],
+"22": [],
+"23": [],
+"24": [],
+"25": [],
+"26": [],
+"27": [],
+"28": [],
+"29": [],
+"30": []
+}
+}
