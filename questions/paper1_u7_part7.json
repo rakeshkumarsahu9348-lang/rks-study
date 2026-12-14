@@ -1,0 +1,1238 @@
+{
+"app": "RKS study (UGC/NET/JRF)",
+"paperKey": "paper1",
+"unitNumber": 7,
+"unitTitle": "Unit 7: Data Interpretation (Part 2: Sets 21-35 = 150 Unique MCQs with Data Tables)",
+"sets": {
+"21": [
+{
+"passageTitle": "📊 Data Table 21: Monthly Mobile Data Usage (in GB) Across 4 Users",
+"passage": "User   | Mon | Tue | Wed | Thu | Total\nArjun  | 2.0 | 2.5 | 3.0 | 2.5 | 10.0\nPriya  | 1.5 | 2.0 | 2.5 | 2.0 | 8.0\nKabir  | 3.0 | 3.0 | 2.0 | 4.0 | 12.0\nMeera  | 1.5 | 2.5 | 2.5 | 1.5 | 8.0",
+"q": "Based on Data Table 21, what is the total mobile data consumed across all four days by all four users combined?",
+"opts": ["36.0 GB", "38.0 GB", "40.0 GB", "42.0 GB"],
+"ans": 1,
+"tag": "Table DI • Grand Total"
+},
+{
+"passageTitle": "📊 Data Table 21: Monthly Mobile Data Usage (in GB) Across 4 Users",
+"passage": "User   | Mon | Tue | Wed | Thu | Total\nArjun  | 2.0 | 2.5 | 3.0 | 2.5 | 10.0\nPriya  | 1.5 | 2.0 | 2.5 | 2.0 | 8.0\nKabir  | 3.0 | 3.0 | 2.0 | 4.0 | 12.0\nMeera  | 1.5 | 2.5 | 2.5 | 1.5 | 8.0",
+"q": "What is the average daily data usage of Kabir across Monday to Thursday?",
+"opts": ["2.5 GB", "2.8 GB", "3.0 GB", "3.2 GB"],
+"ans": 2,
+"tag": "Table DI • Average"
+},
+{
+"passageTitle": "📊 Data Table 21: Monthly Mobile Data Usage (in GB) Across 4 Users",
+"passage": "User   | Mon | Tue | Wed | Thu | Total\nArjun  | 2.0 | 2.5 | 3.0 | 2.5 | 10.0\nPriya  | 1.5 | 2.0 | 2.5 | 2.0 | 8.0\nKabir  | 3.0 | 3.0 | 2.0 | 4.0 | 12.0\nMeera  | 1.5 | 2.5 | 2.5 | 1.5 | 8.0",
+"q": "On Wednesday, what is the total data used by all four users together?",
+"opts": ["9.0 GB", "9.5 GB", "10.0 GB", "10.5 GB"],
+"ans": 2,
+"tag": "Table DI • Day Sum"
+},
+{
+"passageTitle": "📊 Data Table 21: Monthly Mobile Data Usage (in GB) Across 4 Users",
+"passage": "User   | Mon | Tue | Wed | Thu | Total\nArjun  | 2.0 | 2.5 | 3.0 | 2.5 | 10.0\nPriya  | 1.5 | 2.0 | 2.5 | 2.0 | 8.0\nKabir  | 3.0 | 3.0 | 2.0 | 4.0 | 12.0\nMeera  | 1.5 | 2.5 | 2.5 | 1.5 | 8.0",
+"q": "What is the ratio of Kabir's total usage (12.0 GB) to Priya's total usage (8.0 GB)?",
+"opts": ["2 : 3", "3 : 2", "4 : 3", "5 : 3"],
+"ans": 1,
+"tag": "Table DI • Ratio"
+},
+{
+"passageTitle": "📊 Data Table 21: Monthly Mobile Data Usage (in GB) Across 4 Users",
+"passage": "User   | Mon | Tue | Wed | Thu | Total\nArjun  | 2.0 | 2.5 | 3.0 | 2.5 | 10.0\nPriya  | 1.5 | 2.0 | 2.5 | 2.0 | 8.0\nKabir  | 3.0 | 3.0 | 2.0 | 4.0 | 12.0\nMeera  | 1.5 | 2.5 | 2.5 | 1.5 | 8.0",
+"q": "Kabir's total usage (12.0 GB) is what percentage higher than Meera's total usage (8.0 GB)?",
+"opts": ["33.33%", "40.00%", "50.00%", "60.00%"],
+"ans": 2,
+"tag": "Table DI • Percentage More"
+},
+{
+"passageTitle": "📊 Data Table 21: Monthly Mobile Data Usage (in GB) Across 4 Users",
+"passage": "User   | Mon | Tue | Wed | Thu | Total\nArjun  | 2.0 | 2.5 | 3.0 | 2.5 | 10.0\nPriya  | 1.5 | 2.0 | 2.5 | 2.0 | 8.0\nKabir  | 3.0 | 3.0 | 2.0 | 4.0 | 12.0\nMeera  | 1.5 | 2.5 | 2.5 | 1.5 | 8.0",
+"q": "What is the total data used across all four users on Monday?",
+"opts": ["7.5 GB", "8.0 GB", "8.5 GB", "9.0 GB"],
+"ans": 1,
+"tag": "Table DI • Day Sum"
+},
+{
+"passageTitle": "📊 Data Table 21: Monthly Mobile Data Usage (in GB) Across 4 Users",
+"passage": "User   | Mon | Tue | Wed | Thu | Total\nArjun  | 2.0 | 2.5 | 3.0 | 2.5 | 10.0\nPriya  | 1.5 | 2.0 | 2.5 | 2.0 | 8.0\nKabir  | 3.0 | 3.0 | 2.0 | 4.0 | 12.0\nMeera  | 1.5 | 2.5 | 2.5 | 1.5 | 8.0",
+"q": "What is the average total data usage per user across the four users?",
+"opts": ["9.0 GB", "9.5 GB", "10.0 GB", "10.5 GB"],
+"ans": 1,
+"tag": "Table DI • Average"
+},
+{
+"passageTitle": "📊 Data Table 21: Monthly Mobile Data Usage (in GB) Across 4 Users",
+"passage": "User   | Mon | Tue | Wed | Thu | Total\nArjun  | 2.0 | 2.5 | 3.0 | 2.5 | 10.0\nPriya  | 1.5 | 2.0 | 2.5 | 2.0 | 8.0\nKabir  | 3.0 | 3.0 | 2.0 | 4.0 | 12.0\nMeera  | 1.5 | 2.5 | 2.5 | 1.5 | 8.0",
+"q": "On Thursday, Kabir used how many GB more than Priya?",
+"opts": ["1.5 GB", "2.0 GB", "2.5 GB", "3.0 GB"],
+"ans": 1,
+"tag": "Table DI • Difference"
+},
+{
+"passageTitle": "📊 Data Table 21: Monthly Mobile Data Usage (in GB) Across 4 Users",
+"passage": "User   | Mon | Tue | Wed | Thu | Total\nArjun  | 2.0 | 2.5 | 3.0 | 2.5 | 10.0\nPriya  | 1.5 | 2.0 | 2.5 | 2.0 | 8.0\nKabir  | 3.0 | 3.0 | 2.0 | 4.0 | 12.0\nMeera  | 1.5 | 2.5 | 2.5 | 1.5 | 8.0",
+"q": "In Arjun's 10.0 GB total, what percentage was used on Wednesday (3.0 GB)?",
+"opts": ["20%", "25%", "30%", "35%"],
+"ans": 2,
+"tag": "Table DI • Percentage Share"
+},
+{
+"passageTitle": "📊 Data Table 21: Monthly Mobile Data Usage (in GB) Across 4 Users",
+"passage": "User   | Mon | Tue | Wed | Thu | Total\nArjun  | 2.0 | 2.5 | 3.0 | 2.5 | 10.0\nPriya  | 1.5 | 2.0 | 2.5 | 2.0 | 8.0\nKabir  | 3.0 | 3.0 | 2.0 | 4.0 | 12.0\nMeera  | 1.5 | 2.5 | 2.5 | 1.5 | 8.0",
+"q": "Which day saw the highest combined data usage across all four users?",
+"opts": ["Monday (8.0 GB)", "Tuesday (10.0 GB)", "Wednesday (10.0 GB)", "Thursday (9.5 GB)"],
+"ans": 1,
+"tag": "Table DI • Peak Day"
+}
+],
+"22": [
+{
+"passageTitle": "📊 Data Table 22: Forest Cover Area (in Sq. Km) Across 4 Divisions (2020–2024)",
+"passage": "Division | 2020 | 2022 | 2024 | Net Change (2020-24)\nSimlipal | 2700 | 2750 | 2800 | +100\nGhumusar | 1800 | 1820 | 1850 | +50\nKeonjhar | 2200 | 2180 | 2160 | -40\nSundargarh| 2500| 2550 | 2600 | +100",
+"q": "Based on Data Table 22, what is the total forest cover across all four divisions in 2024?",
+"opts": ["9,210 sq km", "9,310 sq km", "9,410 sq km", "9,510 sq km"],
+"ans": 2,
+"tag": "Table DI • Total 2024"
+},
+{
+"passageTitle": "📊 Data Table 22: Forest Cover Area (in Sq. Km) Across 4 Divisions (2020–2024)",
+"passage": "Division | 2020 | 2022 | 2024 | Net Change (2020-24)\nSimlipal | 2700 | 2750 | 2800 | +100\nGhumusar | 1800 | 1820 | 1850 | +50\nKeonjhar | 2200 | 2180 | 2160 | -40\nSundargarh| 2500| 2550 | 2600 | +100",
+"q": "Which division experienced a net decline in forest cover between 2020 and 2024?",
+"opts": ["Simlipal", "Ghumusar", "Keonjhar", "Sundargarh"],
+"ans": 2,
+"tag": "Table DI • Trend Check"
+},
+{
+"passageTitle": "📊 Data Table 22: Forest Cover Area (in Sq. Km) Across 4 Divisions (2020–2024)",
+"passage": "Division | 2020 | 2022 | 2024 | Net Change (2020-24)\nSimlipal | 2700 | 2750 | 2800 | +100\nGhumusar | 1800 | 1820 | 1850 | +50\nKeonjhar | 2200 | 2180 | 2160 | -40\nSundargarh| 2500| 2550 | 2600 | +100",
+"q": "What is the average forest cover across the four divisions in 2020?",
+"opts": ["2,250 sq km", "2,300 sq km", "2,350 sq km", "2,400 sq km"],
+"ans": 1,
+"tag": "Table DI • Average"
+},
+{
+"passageTitle": "📊 Data Table 22: Forest Cover Area (in Sq. Km) Across 4 Divisions (2020–2024)",
+"passage": "Division | 2020 | 2022 | 2024 | Net Change (2020-24)\nSimlipal | 2700 | 2750 | 2800 | +100\nGhumusar | 1800 | 1820 | 1850 | +50\nKeonjhar | 2200 | 2180 | 2160 | -40\nSundargarh| 2500| 2550 | 2600 | +100",
+"q": "What is the net gain/loss across all four divisions combined from 2020 to 2024?",
+"opts": ["+190 sq km", "+200 sq km", "+210 sq km", "+220 sq km"],
+"ans": 2,
+"tag": "Table DI • Net Gain"
+},
+{
+"passageTitle": "📊 Data Table 22: Forest Cover Area (in Sq. Km) Across 4 Divisions (2020–2024)",
+"passage": "Division | 2020 | 2022 | 2024 | Net Change (2020-24)\nSimlipal | 2700 | 2750 | 2800 | +100\nGhumusar | 1800 | 1820 | 1850 | +50\nKeonjhar | 2200 | 2180 | 2160 | -40\nSundargarh| 2500| 2550 | 2600 | +100",
+"q": "In Simlipal, what is the percentage increase in forest cover from 2,700 sq km in 2020 to 2,800 sq km in 2024?",
+"opts": ["3.25%", "3.50%", "3.70%", "4.00%"],
+"ans": 2,
+"tag": "Table DI • Percentage Growth"
+},
+{
+"passageTitle": "📊 Data Table 22: Forest Cover Area (in Sq. Km) Across 4 Divisions (2020–2024)",
+"passage": "Division | 2020 | 2022 | 2024 | Net Change (2020-24)\nSimlipal | 2700 | 2750 | 2800 | +100\nGhumusar | 1800 | 1820 | 1850 | +50\nKeonjhar | 2200 | 2180 | 2160 | -40\nSundargarh| 2500| 2550 | 2600 | +100",
+"q": "What is the ratio of Simlipal's 2024 forest cover (2,800) to Ghumusar's 2024 forest cover (1,850)?",
+"opts": ["56 : 37", "37 : 56", "28 : 19", "14 : 9"],
+"ans": 0,
+"tag": "Table DI • Ratio"
+},
+{
+"passageTitle": "📊 Data Table 22: Forest Cover Area (in Sq. Km) Across 4 Divisions (2020–2024)",
+"passage": "Division | 2020 | 2022 | 2024 | Net Change (2020-24)\nSimlipal | 2700 | 2750 | 2800 | +100\nGhumusar | 1800 | 1820 | 1850 | +50\nKeonjhar | 2200 | 2180 | 2160 | -40\nSundargarh| 2500| 2550 | 2600 | +100",
+"q": "In 2024, what percentage of the 9,410 sq km total forest cover lies in Sundargarh (2,600 sq km)?",
+"opts": ["26.50%", "27.63%", "28.00%", "29.10%"],
+"ans": 1,
+"tag": "Table DI • Percentage Share"
+},
+{
+"passageTitle": "📊 Data Table 22: Forest Cover Area (in Sq. Km) Across 4 Divisions (2020–2024)",
+"passage": "Division | 2020 | 2022 | 2024 | Net Change (2020-24)\nSimlipal | 2700 | 2750 | 2800 | +100\nGhumusar | 1800 | 1820 | 1850 | +50\nKeonjhar | 2200 | 2180 | 2160 | -40\nSundargarh| 2500| 2550 | 2600 | +100",
+"q": "What is the difference between Simlipal's 2024 cover and Ghumusar's 2024 cover?",
+"opts": ["900 sq km", "950 sq km", "1,000 sq km", "1,050 sq km"],
+"ans": 1,
+"tag": "Table DI • Difference"
+},
+{
+"passageTitle": "📊 Data Table 22: Forest Cover Area (in Sq. Km) Across 4 Divisions (2020–2024)",
+"passage": "Division | 2020 | 2022 | 2024 | Net Change (2020-24)\nSimlipal | 2700 | 2750 | 2800 | +100\nGhumusar | 1800 | 1820 | 1850 | +50\nKeonjhar | 2200 | 2180 | 2160 | -40\nSundargarh| 2500| 2550 | 2600 | +100",
+"q": "What is the total forest cover across all four divisions in 2022?",
+"opts": ["9,200 sq km", "9,300 sq km", "9,350 sq km", "9,400 sq km"],
+"ans": 1,
+"tag": "Table DI • Total 2022"
+},
+{
+"passageTitle": "📊 Data Table 22: Forest Cover Area (in Sq. Km) Across 4 Divisions (2020–2024)",
+"passage": "Division | 2020 | 2022 | 2024 | Net Change (2020-24)\nSimlipal | 2700 | 2750 | 2800 | +100\nGhumusar | 1800 | 1820 | 1850 | +50\nKeonjhar | 2200 | 2180 | 2160 | -40\nSundargarh| 2500| 2550 | 2600 | +100",
+"q": "Which division had the smallest forest cover in 2022?",
+"opts": ["Simlipal", "Ghumusar", "Keonjhar", "Sundargarh"],
+"ans": 1,
+"tag": "Table DI • Lowest Cover"
+}
+],
+"23": [
+{
+"passageTitle": "📊 Data Table 23: University Faculty Strength by Rank Across 4 Campuses",
+"passage": "Campus    | Professors | Associate Prof. | Assistant Prof. | Total\nCampus A  | 25         | 45              | 130             | 200\nCampus B  | 20         | 40              | 140             | 200\nCampus C  | 15         | 35              | 100             | 150\nCampus D  | 30         | 50              | 170             | 250",
+"q": "Based on Data Table 23, what is the total faculty count across all four campuses combined?",
+"opts": ["750", "780", "800", "820"],
+"ans": 2,
+"tag": "Table DI • Grand Total"
+},
+{
+"passageTitle": "📊 Data Table 23: University Faculty Strength by Rank Across 4 Campuses",
+"passage": "Campus    | Professors | Associate Prof. | Assistant Prof. | Total\nCampus A  | 25         | 45              | 130             | 200\nCampus B  | 20         | 40              | 140             | 200\nCampus C  | 15         | 35              | 100             | 150\nCampus D  | 30         | 50              | 170             | 250",
+"q": "What is the total number of Professors across all four campuses?",
+"opts": ["80", "85", "90", "95"],
+"ans": 2,
+"tag": "Table DI • Rank Sum"
+},
+{
+"passageTitle": "📊 Data Table 23: University Faculty Strength by Rank Across 4 Campuses",
+"passage": "Campus    | Professors | Associate Prof. | Assistant Prof. | Total\nCampus A  | 25         | 45              | 130             | 200\nCampus B  | 20         | 40              | 140             | 200\nCampus C  | 15         | 35              | 100             | 150\nCampus D  | 30         | 50              | 170             | 250",
+"q": "In Campus D, what percentage of total faculty (250) are Assistant Professors (170)?",
+"opts": ["64%", "66%", "68%", "70%"],
+"ans": 2,
+"tag": "Table DI • Percentage Share"
+},
+{
+"passageTitle": "📊 Data Table 23: University Faculty Strength by Rank Across 4 Campuses",
+"passage": "Campus    | Professors | Associate Prof. | Assistant Prof. | Total\nCampus A  | 25         | 45              | 130             | 200\nCampus B  | 20         | 40              | 140             | 200\nCampus C  | 15         | 35              | 100             | 150\nCampus D  | 30         | 50              | 170             | 250",
+"q": "What is the ratio of total Associate Professors (170) to total Professors (90) across all four campuses?",
+"opts": ["17 : 9", "9 : 17", "15 : 8", "3 : 2"],
+"ans": 0,
+"tag": "Table DI • Ratio"
+},
+{
+"passageTitle": "📊 Data Table 23: University Faculty Strength by Rank Across 4 Campuses",
+"passage": "Campus    | Professors | Associate Prof. | Assistant Prof. | Total\nCampus A  | 25         | 45              | 130             | 200\nCampus B  | 20         | 40              | 140             | 200\nCampus C  | 15         | 35              | 100             | 150\nCampus D  | 30         | 50              | 170             | 250",
+"q": "What is the average total faculty strength per campus across the four campuses?",
+"opts": ["180", "190", "200", "210"],
+"ans": 2,
+"tag": "Table DI • Average"
+},
+{
+"passageTitle": "📊 Data Table 23: University Faculty Strength by Rank Across 4 Campuses",
+"passage": "Campus    | Professors | Associate Prof. | Assistant Prof. | Total\nCampus A  | 25         | 45              | 130             | 200\nCampus B  | 20         | 40              | 140             | 200\nCampus C  | 15         | 35              | 100             | 150\nCampus D  | 30         | 50              | 170             | 250",
+"q": "Campus D's total faculty (250) is what percentage higher than Campus C's total faculty (150)?",
+"opts": ["50.00%", "60.00%", "66.67%", "75.00%"],
+"ans": 2,
+"tag": "Table DI • Percentage More"
+},
+{
+"passageTitle": "📊 Data Table 23: University Faculty Strength by Rank Across 4 Campuses",
+"passage": "Campus    | Professors | Associate Prof. | Assistant Prof. | Total\nCampus A  | 25         | 45              | 130             | 200\nCampus B  | 20         | 40              | 140             | 200\nCampus C  | 15         | 35              | 100             | 150\nCampus D  | 30         | 50              | 170             | 250",
+"q": "What is the total number of Assistant Professors across all four campuses?",
+"opts": ["520", "530", "540", "550"],
+"ans": 2,
+"tag": "Table DI • Rank Sum"
+},
+{
+"passageTitle": "📊 Data Table 23: University Faculty Strength by Rank Across 4 Campuses",
+"passage": "Campus    | Professors | Associate Prof. | Assistant Prof. | Total\nCampus A  | 25         | 45              | 130             | 200\nCampus B  | 20         | 40              | 140             | 200\nCampus C  | 15         | 35              | 100             | 150\nCampus D  | 30         | 50              | 170             | 250",
+"q": "In Campus A, what is the difference between Assistant Professors (130) and Associate Professors (45)?",
+"opts": ["75", "80", "85", "90"],
+"ans": 2,
+"tag": "Table DI • Difference"
+},
+{
+"passageTitle": "📊 Data Table 23: University Faculty Strength by Rank Across 4 Campuses",
+"passage": "Campus    | Professors | Associate Prof. | Assistant Prof. | Total\nCampus A  | 25         | 45              | 130             | 200\nCampus B  | 20         | 40              | 140             | 200\nCampus C  | 15         | 35              | 100             | 150\nCampus D  | 30         | 50              | 170             | 250",
+"q": "What is the average number of Professors per campus across the four campuses?",
+"opts": ["20.0", "21.5", "22.5", "25.0"],
+"ans": 2,
+"tag": "Table DI • Average"
+},
+{
+"passageTitle": "📊 Data Table 23: University Faculty Strength by Rank Across 4 Campuses",
+"passage": "Campus    | Professors | Associate Prof. | Assistant Prof. | Total\nCampus A  | 25         | 45              | 130             | 200\nCampus B  | 20         | 40              | 140             | 200\nCampus C  | 15         | 35              | 100             | 150\nCampus D  | 30         | 50              | 170             | 250",
+"q": "Which campus has the lowest number of Professors?",
+"opts": ["Campus A", "Campus B", "Campus C", "Campus D"],
+"ans": 2,
+"tag": "Table DI • Lowest Count"
+}
+],
+"24": [
+{
+"passageTitle": "📊 Data Table 24: Monthly Municipal Solid Waste (in Tonnes) Processed",
+"passage": "Month | Organic Compost | Plastic Recycled | Inert/Landfill | Total Waste\nJan   | 180             | 70               | 50             | 300\nFeb   | 200             | 80               | 40             | 320\nMar   | 220             | 90               | 40             | 350\nApr   | 250             | 110              | 40             | 400",
+"q": "Based on Data Table 24, what is the total waste processed across all four months (Jan–Apr)?",
+"opts": ["1,320 T", "1,350 T", "1,370 T", "1,400 T"],
+"ans": 2,
+"tag": "Table DI • Grand Total"
+},
+{
+"passageTitle": "📊 Data Table 24: Monthly Municipal Solid Waste (in Tonnes) Processed",
+"passage": "Month | Organic Compost | Plastic Recycled | Inert/Landfill | Total Waste\nJan   | 180             | 70               | 50             | 300\nFeb   | 200             | 80               | 40             | 320\nMar   | 220             | 90               | 40             | 350\nApr   | 250             | 110              | 40             | 400",
+"q": "What is the total quantity of Organic Compost produced across January to April?",
+"opts": ["820 T", "840 T", "850 T", "860 T"],
+"ans": 2,
+"tag": "Table DI • Compost Sum"
+},
+{
+"passageTitle": "📊 Data Table 24: Monthly Municipal Solid Waste (in Tonnes) Processed",
+"passage": "Month | Organic Compost | Plastic Recycled | Inert/Landfill | Total Waste\nJan   | 180             | 70               | 50             | 300\nFeb   | 200             | 80               | 40             | 320\nMar   | 220             | 90               | 40             | 350\nApr   | 250             | 110              | 40             | 400",
+"q": "In April, what percentage of total waste (400 T) was converted into Organic Compost (250 T)?",
+"opts": ["60.0%", "62.5%", "65.0%", "67.5%"],
+"ans": 1,
+"tag": "Table DI • Percentage Share"
+},
+{
+"passageTitle": "📊 Data Table 24: Monthly Municipal Solid Waste (in Tonnes) Processed",
+"passage": "Month | Organic Compost | Plastic Recycled | Inert/Landfill | Total Waste\nJan   | 180             | 70               | 50             | 300\nFeb   | 200             | 80               | 40             | 320\nMar   | 220             | 90               | 40             | 350\nApr   | 250             | 110              | 40             | 400",
+"q": "By what percentage did Plastic Recycled increase from January (70 T) to April (110 T)?",
+"opts": ["50.00%", "55.00%", "57.14%", "60.00%"],
+"ans": 2,
+"tag": "Table DI • Percentage Growth"
+},
+{
+"passageTitle": "📊 Data Table 24: Monthly Municipal Solid Waste (in Tonnes) Processed",
+"passage": "Month | Organic Compost | Plastic Recycled | Inert/Landfill | Total Waste\nJan   | 180             | 70               | 50             | 300\nFeb   | 200             | 80               | 40             | 320\nMar   | 220             | 90               | 40             | 350\nApr   | 250             | 110              | 40             | 400",
+"q": "What is the average monthly Inert/Landfill waste across all four months?",
+"opts": ["40.0 T", "42.5 T", "45.0 T", "47.5 T"],
+"ans": 1,
+"tag": "Table DI • Average"
+},
+{
+"passageTitle": "📊 Data Table 24: Monthly Municipal Solid Waste (in Tonnes) Processed",
+"passage": "Month | Organic Compost | Plastic Recycled | Inert/Landfill | Total Waste\nJan   | 180             | 70               | 50             | 300\nFeb   | 200             | 80               | 40             | 320\nMar   | 220             | 90               | 40             | 350\nApr   | 250             | 110              | 40             | 400",
+"q": "What is the ratio of total Plastic Recycled (350 T) to total Inert/Landfill waste (170 T) across all four months?",
+"opts": ["35 : 17", "17 : 35", "7 : 3", "5 : 2"],
+"ans": 0,
+"tag": "Table DI • Ratio"
+},
+{
+"passageTitle": "📊 Data Table 24: Monthly Municipal Solid Waste (in Tonnes) Processed",
+"passage": "Month | Organic Compost | Plastic Recycled | Inert/Landfill | Total Waste\nJan   | 180             | 70               | 50             | 300\nFeb   | 200             | 80               | 40             | 320\nMar   | 220             | 90               | 40             | 350\nApr   | 250             | 110              | 40             | 400",
+"q": "By what percentage did total monthly waste processed rise from January (300 T) to April (400 T)?",
+"opts": ["25.00%", "30.00%", "33.33%", "35.00%"],
+"ans": 2,
+"tag": "Table DI • Percentage Growth"
+},
+{
+"passageTitle": "📊 Data Table 24: Monthly Municipal Solid Waste (in Tonnes) Processed",
+"passage": "Month | Organic Compost | Plastic Recycled | Inert/Landfill | Total Waste\nJan   | 180             | 70               | 50             | 300\nFeb   | 200             | 80               | 40             | 320\nMar   | 220             | 90               | 40             | 350\nApr   | 250             | 110              | 40             | 400",
+"q": "In March, what is the difference between Organic Compost and Plastic Recycled?",
+"opts": ["120 T", "130 T", "140 T", "150 T"],
+"ans": 1,
+"tag": "Table DI • Difference"
+},
+{
+"passageTitle": "📊 Data Table 24: Monthly Municipal Solid Waste (in Tonnes) Processed",
+"passage": "Month | Organic Compost | Plastic Recycled | Inert/Landfill | Total Waste\nJan   | 180             | 70               | 50             | 300\nFeb   | 200             | 80               | 40             | 320\nMar   | 220             | 90               | 40             | 350\nApr   | 250             | 110              | 40             | 400",
+"q": "What is the average total waste processed per month across the four months?",
+"opts": ["330.0 T", "335.0 T", "342.5 T", "350.0 T"],
+"ans": 2,
+"tag": "Table DI • Average"
+},
+{
+"passageTitle": "📊 Data Table 24: Monthly Municipal Solid Waste (in Tonnes) Processed",
+"passage": "Month | Organic Compost | Plastic Recycled | Inert/Landfill | Total Waste\nJan   | 180             | 70               | 50             | 300\nFeb   | 200             | 80               | 40             | 320\nMar   | 220             | 90               | 40             | 350\nApr   | 250             | 110              | 40             | 400",
+"q": "In January, what percentage of total waste (300 T) went to Inert/Landfill (50 T)?",
+"opts": ["12.50%", "15.00%", "16.67%", "20.00%"],
+"ans": 2,
+"tag": "Table DI • Landfill Share"
+}
+],
+"25": [
+{
+"passageTitle": "📊 Data Table 25: Online Course Registrations (in Thousands) by Platform",
+"passage": "Platform | 2021 | 2022 | 2023 | 2024 | Total\nSWAYAM   | 120  | 160  | 210  | 260  | 750\nNPTEL    | 80   | 100  | 130  | 160  | 470\nDIKSHA   | 200  | 240  | 280  | 330  | 1050\ne-PG Path| 50   | 70   | 90   | 120  | 330",
+"q": "Based on Data Table 25, what is the grand total of registrations across all four platforms from 2021 to 2024?",
+"opts": ["2,500k", "2,550k", "2,600k", "2,650k"],
+"ans": 2,
+"tag": "Table DI • Grand Total"
+},
+{
+"passageTitle": "📊 Data Table 25: Online Course Registrations (in Thousands) by Platform",
+"passage": "Platform | 2021 | 2022 | 2023 | 2024 | Total\nSWAYAM   | 120  | 160  | 210  | 260  | 750\nNPTEL    | 80   | 100  | 130  | 160  | 470\nDIKSHA   | 200  | 240  | 280  | 330  | 1050\ne-PG Path| 50   | 70   | 90   | 120  | 330",
+"q": "By what percentage did SWAYAM registrations increase from 2021 (120k) to 2024 (260k)?",
+"opts": ["100.00%", "116.67%", "125.00%", "133.33%"],
+"ans": 1,
+"tag": "Table DI • Percentage Growth"
+},
+{
+"passageTitle": "📊 Data Table 25: Online Course Registrations (in Thousands) by Platform",
+"passage": "Platform | 2021 | 2022 | 2023 | 2024 | Total\nSWAYAM   | 120  | 160  | 210  | 260  | 750\nNPTEL    | 80   | 100  | 130  | 160  | 470\nDIKSHA   | 200  | 240  | 280  | 330  | 1050\ne-PG Path| 50   | 70   | 90   | 120  | 330",
+"q": "What is the average annual registration count on NPTEL across 2021–2024?",
+"opts": ["115.0k", "117.5k", "120.0k", "122.5k"],
+"ans": 1,
+"tag": "Table DI • Average"
+},
+{
+"passageTitle": "📊 Data Table 25: Online Course Registrations (in Thousands) by Platform",
+"passage": "Platform | 2021 | 2022 | 2023 | 2024 | Total\nSWAYAM   | 120  | 160  | 210  | 260  | 750\nNPTEL    | 80   | 100  | 130  | 160  | 470\nDIKSHA   | 200  | 240  | 280  | 330  | 1050\ne-PG Path| 50   | 70   | 90   | 120  | 330",
+"q": "What is the ratio of total DIKSHA registrations (1,050k) to total SWAYAM registrations (750k)?",
+"opts": ["7 : 5", "5 : 7", "3 : 2", "11 : 7"],
+"ans": 0,
+"tag": "Table DI • Ratio"
+},
+{
+"passageTitle": "📊 Data Table 25: Online Course Registrations (in Thousands) by Platform",
+"passage": "Platform | 2021 | 2022 | 2023 | 2024 | Total\nSWAYAM   | 120  | 160  | 210  | 260  | 750\nNPTEL    | 80   | 100  | 130  | 160  | 470\nDIKSHA   | 200  | 240  | 280  | 330  | 1050\ne-PG Path| 50   | 70   | 90   | 120  | 330",
+"q": "In 2024, what is the total registration count across all four platforms combined?",
+"opts": ["850k", "860k", "870k", "880k"],
+"ans": 2,
+"tag": "Table DI • 2024 Total"
+},
+{
+"passageTitle": "📊 Data Table 25: Online Course Registrations (in Thousands) by Platform",
+"passage": "Platform | 2021 | 2022 | 2023 | 2024 | Total\nSWAYAM   | 120  | 160  | 210  | 260  | 750\nNPTEL    | 80   | 100  | 130  | 160  | 470\nDIKSHA   | 200  | 240  | 280  | 330  | 1050\ne-PG Path| 50   | 70   | 90   | 120  | 330",
+"q": "By what percentage did e-PG Pathshala grow from 2021 (50k) to 2024 (120k)?",
+"opts": ["120%", "130%", "140%", "150%"],
+"ans": 2,
+"tag": "Table DI • Percentage Growth"
+},
+{
+"passageTitle": "📊 Data Table 25: Online Course Registrations (in Thousands) by Platform",
+"passage": "Platform | 2021 | 2022 | 2023 | 2024 | Total\nSWAYAM   | 120  | 160  | 210  | 260  | 750\nNPTEL    | 80   | 100  | 130  | 160  | 470\nDIKSHA   | 200  | 240  | 280  | 330  | 1050\ne-PG Path| 50   | 70   | 90   | 120  | 330",
+"q": "In 2023, what percentage of the 710k total registrations belonged to DIKSHA (280k)?",
+"opts": ["36.44%", "38.00%", "39.44%", "40.50%"],
+"ans": 2,
+"tag": "Table DI • Percentage Share"
+},
+{
+"passageTitle": "📊 Data Table 25: Online Course Registrations (in Thousands) by Platform",
+"passage": "Platform | 2021 | 2022 | 2023 | 2024 | Total\nSWAYAM   | 120  | 160  | 210  | 260  | 750\nNPTEL    | 80   | 100  | 130  | 160  | 470\nDIKSHA   | 200  | 240  | 280  | 330  | 1050\ne-PG Path| 50   | 70   | 90   | 120  | 330",
+"q": "What is the difference between DIKSHA's total 4-year count and e-PG Pathshala's total 4-year count?",
+"opts": ["700k", "720k", "740k", "760k"],
+"ans": 1,
+"tag": "Table DI • Difference"
+},
+{
+"passageTitle": "📊 Data Table 25: Online Course Registrations (in Thousands) by Platform",
+"passage": "Platform | 2021 | 2022 | 2023 | 2024 | Total\nSWAYAM   | 120  | 160  | 210  | 260  | 750\nNPTEL    | 80   | 100  | 130  | 160  | 470\nDIKSHA   | 200  | 240  | 280  | 330  | 1050\ne-PG Path| 50   | 70   | 90   | 120  | 330",
+"q": "What is the average annual registration across all four platforms in 2022 (total 570k)?",
+"opts": ["140.0k", "142.5k", "145.0k", "150.0k"],
+"ans": 1,
+"tag": "Table DI • Average"
+},
+{
+"passageTitle": "📊 Data Table 25: Online Course Registrations (in Thousands) by Platform",
+"passage": "Platform | 2021 | 2022 | 2023 | 2024 | Total\nSWAYAM   | 120  | 160  | 210  | 260  | 750\nNPTEL    | 80   | 100  | 130  | 160  | 470\nDIKSHA   | 200  | 240  | 280  | 330  | 1050\ne-PG Path| 50   | 70   | 90   | 120  | 330",
+"q": "Which platform had the highest cumulative registrations from 2021 to 2024?",
+"opts": ["SWAYAM", "NPTEL", "DIKSHA", "e-PG Pathshala"],
+"ans": 2,
+"tag": "Table DI • Top Platform"
+}
+],
+"26": [
+{
+"passageTitle": "📊 Data Table 26: Monthly Bus Ticket Revenue (in ₹ Lakhs) Across 4 Depots",
+"passage": "Depot      | Q1 (Jan-Mar) | Q2 (Apr-Jun) | Q3 (Jul-Sep) | Total\nBhubaneswar| 120          | 140          | 130          | 390\nCuttack    | 90           | 110          | 100          | 300\nBerhampur  | 80           | 95           | 85           | 260\nRourkela   | 70           | 85           | 95           | 250",
+"q": "Based on Data Table 26, what is the total revenue generated across all four depots in Q2?",
+"opts": ["₹420 Lakhs", "₹430 Lakhs", "₹440 Lakhs", "₹450 Lakhs"],
+"ans": 2,
+"tag": "Table DI • Quarter Sum"
+},
+{
+"passageTitle": "📊 Data Table 26: Monthly Bus Ticket Revenue (in ₹ Lakhs) Across 4 Depots",
+"passage": "Depot      | Q1 (Jan-Mar) | Q2 (Apr-Jun) | Q3 (Jul-Sep) | Total\nBhubaneswar| 120          | 140          | 130          | 390\nCuttack    | 90           | 110          | 100          | 300\nBerhampur  | 80           | 95           | 85           | 260\nRourkela   | 70           | 85           | 95           | 250",
+"q": "What is the grand total revenue across all four depots and all three quarters?",
+"opts": ["₹1,150 Lakhs", "₹1,180 Lakhs", "₹1,200 Lakhs", "₹1,220 Lakhs"],
+"ans": 2,
+"tag": "Table DI • Grand Total"
+},
+{
+"passageTitle": "📊 Data Table 26: Monthly Bus Ticket Revenue (in ₹ Lakhs) Across 4 Depots",
+"passage": "Depot      | Q1 (Jan-Mar) | Q2 (Apr-Jun) | Q3 (Jul-Sep) | Total\nBhubaneswar| 120          | 140          | 130          | 390\nCuttack    | 90           | 110          | 100          | 300\nBerhampur  | 80           | 95           | 85           | 260\nRourkela   | 70           | 85           | 95           | 250",
+"q": "What is the average quarterly revenue of Bhubaneswar depot across Q1 to Q3?",
+"opts": ["₹125 Lakhs", "₹130 Lakhs", "₹135 Lakhs", "₹140 Lakhs"],
+"ans": 1,
+"tag": "Table DI • Average"
+},
+{
+"passageTitle": "📊 Data Table 26: Monthly Bus Ticket Revenue (in ₹ Lakhs) Across 4 Depots",
+"passage": "Depot      | Q1 (Jan-Mar) | Q2 (Apr-Jun) | Q3 (Jul-Sep) | Total\nBhubaneswar| 120          | 140          | 130          | 390\nCuttack    | 90           | 110          | 100          | 300\nBerhampur  | 80           | 95           | 85           | 260\nRourkela   | 70           | 85           | 95           | 250",
+"q": "What is the ratio of Bhubaneswar's total revenue (390) to Rourkela's total revenue (250)?",
+"opts": ["39 : 25", "25 : 39", "13 : 8", "8 : 5"],
+"ans": 0,
+"tag": "Table DI • Ratio"
+},
+{
+"passageTitle": "📊 Data Table 26: Monthly Bus Ticket Revenue (in ₹ Lakhs) Across 4 Depots",
+"passage": "Depot      | Q1 (Jan-Mar) | Q2 (Apr-Jun) | Q3 (Jul-Sep) | Total\nBhubaneswar| 120          | 140          | 130          | 390\nCuttack    | 90           | 110          | 100          | 300\nBerhampur  | 80           | 95           | 85           | 260\nRourkela   | 70           | 85           | 95           | 250",
+"q": "In Q1, what is the total revenue across all four depots?",
+"opts": ["₹350 Lakhs", "₹360 Lakhs", "₹370 Lakhs", "₹380 Lakhs"],
+"ans": 1,
+"tag": "Table DI • Q1 Total"
+},
+{
+"passageTitle": "📊 Data Table 26: Monthly Bus Ticket Revenue (in ₹ Lakhs) Across 4 Depots",
+"passage": "Depot      | Q1 (Jan-Mar) | Q2 (Apr-Jun) | Q3 (Jul-Sep) | Total\nBhubaneswar| 120          | 140          | 130          | 390\nCuttack    | 90           | 110          | 100          | 300\nBerhampur  | 80           | 95           | 85           | 260\nRourkela   | 70           | 85           | 95           | 250",
+"q": "For Rourkela depot, what is the percentage increase in revenue from Q1 (₹70 L) to Q3 (₹95 L)?",
+"opts": ["30.00%", "33.33%", "35.71%", "40.00%"],
+"ans": 2,
+"tag": "Table DI • Percentage Growth"
+},
+{
+"passageTitle": "📊 Data Table 26: Monthly Bus Ticket Revenue (in ₹ Lakhs) Across 4 Depots",
+"passage": "Depot      | Q1 (Jan-Mar) | Q2 (Apr-Jun) | Q3 (Jul-Sep) | Total\nBhubaneswar| 120          | 140          | 130          | 390\nCuttack    | 90           | 110          | 100          | 300\nBerhampur  | 80           | 95           | 85           | 260\nRourkela   | 70           | 85           | 95           | 250",
+"q": "In Q2, what is the difference between Bhubaneswar revenue and Rourkela revenue?",
+"opts": ["₹45 Lakhs", "₹50 Lakhs", "₹55 Lakhs", "₹60 Lakhs"],
+"ans": 2,
+"tag": "Table DI • Difference"
+},
+{
+"passageTitle": "📊 Data Table 26: Monthly Bus Ticket Revenue (in ₹ Lakhs) Across 4 Depots",
+"passage": "Depot      | Q1 (Jan-Mar) | Q2 (Apr-Jun) | Q3 (Jul-Sep) | Total\nBhubaneswar| 120          | 140          | 130          | 390\nCuttack    | 90           | 110          | 100          | 300\nBerhampur  | 80           | 95           | 85           | 260\nRourkela   | 70           | 85           | 95           | 250",
+"q": "In the grand total of ₹1,200 Lakhs, what percentage is contributed by Bhubaneswar (₹390 Lakhs)?",
+"opts": ["30.0%", "32.5%", "35.0%", "37.5%"],
+"ans": 1,
+"tag": "Table DI • Percentage Share"
+},
+{
+"passageTitle": "📊 Data Table 26: Monthly Bus Ticket Revenue (in ₹ Lakhs) Across 4 Depots",
+"passage": "Depot      | Q1 (Jan-Mar) | Q2 (Apr-Jun) | Q3 (Jul-Sep) | Total\nBhubaneswar| 120          | 140          | 130          | 390\nCuttack    | 90           | 110          | 100          | 300\nBerhampur  | 80           | 95           | 85           | 260\nRourkela   | 70           | 85           | 95           | 250",
+"q": "What is the average total revenue per depot across the four depots?",
+"opts": ["₹280 Lakhs", "₹290 Lakhs", "₹300 Lakhs", "₹310 Lakhs"],
+"ans": 2,
+"tag": "Table DI • Average"
+},
+{
+"passageTitle": "📊 Data Table 26: Monthly Bus Ticket Revenue (in ₹ Lakhs) Across 4 Depots",
+"passage": "Depot      | Q1 (Jan-Mar) | Q2 (Apr-Jun) | Q3 (Jul-Sep) | Total\nBhubaneswar| 120          | 140          | 130          | 390\nCuttack    | 90           | 110          | 100          | 300\nBerhampur  | 80           | 95           | 85           | 260\nRourkela   | 70           | 85           | 95           | 250",
+"q": "Which quarter had the highest combined revenue across all four depots?",
+"opts": ["Q1 (₹360 L)", "Q2 (₹440 L)", "Q3 (₹410 L)", "All equal"],
+"ans": 1,
+"tag": "Table DI • Peak Quarter"
+}
+],
+"27": [
+{
+"passageTitle": "📊 Data Table 27: Hospital Outpatient Visits (in Hundreds) by Department",
+"passage": "Department | Mon | Tue | Wed | Thu | Fri | Total\nGeneral Med| 120 | 130 | 110 | 140 | 120 | 640\nPediatrics | 80  | 90  | 85  | 95  | 100 | 450\nOrthopedics| 60  | 70  | 65  | 75  | 80  | 350\nENT/Eye    | 40  | 50  | 40  | 40  | 50  | 220",
+"q": "Based on Data Table 27, what is the total outpatient visit count across all four departments over the 5 days?",
+"opts": ["1,620 hundred", "1,640 hundred", "1,660 hundred", "1,680 hundred"],
+"ans": 2,
+"tag": "Table DI • Grand Total"
+},
+{
+"passageTitle": "📊 Data Table 27: Hospital Outpatient Visits (in Hundreds) by Department",
+"passage": "Department | Mon | Tue | Wed | Thu | Fri | Total\nGeneral Med| 120 | 130 | 110 | 140 | 120 | 640\nPediatrics | 80  | 90  | 85  | 95  | 100 | 450\nOrthopedics| 60  | 70  | 65  | 75  | 80  | 350\nENT/Eye    | 40  | 50  | 40  | 40  | 50  | 220",
+"q": "What is the average daily outpatient visit count in General Medicine across Monday to Friday?",
+"opts": ["124 hundred", "126 hundred", "128 hundred", "130 hundred"],
+"ans": 2,
+"tag": "Table DI • Average"
+},
+{
+"passageTitle": "📊 Data Table 27: Hospital Outpatient Visits (in Hundreds) by Department",
+"passage": "Department | Mon | Tue | Wed | Thu | Fri | Total\nGeneral Med| 120 | 130 | 110 | 140 | 120 | 640\nPediatrics | 80  | 90  | 85  | 95  | 100 | 450\nOrthopedics| 60  | 70  | 65  | 75  | 80  | 350\nENT/Eye    | 40  | 50  | 40  | 40  | 50  | 220",
+"q": "On Tuesday, what is the total number of visits (in hundreds) across all four departments?",
+"opts": ["320 hundred", "330 hundred", "340 hundred", "350 hundred"],
+"ans": 2,
+"tag": "Table DI • Day Sum"
+},
+{
+"passageTitle": "📊 Data Table 27: Hospital Outpatient Visits (in Hundreds) by Department",
+"passage": "Department | Mon | Tue | Wed | Thu | Fri | Total\nGeneral Med| 120 | 130 | 110 | 140 | 120 | 640\nPediatrics | 80  | 90  | 85  | 95  | 100 | 450\nOrthopedics| 60  | 70  | 65  | 75  | 80  | 350\nENT/Eye    | 40  | 50  | 40  | 40  | 50  | 220",
+"q": "What is the ratio of total Pediatrics visits (450) to total Orthopedics visits (350)?",
+"opts": ["9 : 7", "7 : 9", "5 : 4", "11 : 8"],
+"ans": 0,
+"tag": "Table DI • Ratio"
+},
+{
+"passageTitle": "📊 Data Table 27: Hospital Outpatient Visits (in Hundreds) by Department",
+"passage": "Department | Mon | Tue | Wed | Thu | Fri | Total\nGeneral Med| 120 | 130 | 110 | 140 | 120 | 640\nPediatrics | 80  | 90  | 85  | 95  | 100 | 450\nOrthopedics| 60  | 70  | 65  | 75  | 80  | 350\nENT/Eye    | 40  | 50  | 40  | 40  | 50  | 220",
+"q": "In Pediatrics, visits rose from 80 on Monday to 100 on Friday. What is the percentage increase?",
+"opts": ["20%", "25%", "30%", "35%"],
+"ans": 1,
+"tag": "Table DI • Percentage Growth"
+},
+{
+"passageTitle": "📊 Data Table 27: Hospital Outpatient Visits (in Hundreds) by Department",
+"passage": "Department | Mon | Tue | Wed | Thu | Fri | Total\nGeneral Med| 120 | 130 | 110 | 140 | 120 | 640\nPediatrics | 80  | 90  | 85  | 95  | 100 | 450\nOrthopedics| 60  | 70  | 65  | 75  | 80  | 350\nENT/Eye    | 40  | 50  | 40  | 40  | 50  | 220",
+"q": "In the grand total of 1,660 (hundred), what percentage came from General Medicine (640 hundred)?",
+"opts": ["36.55%", "38.55%", "40.00%", "42.10%"],
+"ans": 1,
+"tag": "Table DI • Percentage Share"
+},
+{
+"passageTitle": "📊 Data Table 27: Hospital Outpatient Visits (in Hundreds) by Department",
+"passage": "Department | Mon | Tue | Wed | Thu | Fri | Total\nGeneral Med| 120 | 130 | 110 | 140 | 120 | 640\nPediatrics | 80  | 90  | 85  | 95  | 100 | 450\nOrthopedics| 60  | 70  | 65  | 75  | 80  | 350\nENT/Eye    | 40  | 50  | 40  | 40  | 50  | 220",
+"q": "On Thursday, what is the difference between General Medicine (140) and ENT/Eye (40)?",
+"opts": ["80 hundred", "90 hundred", "100 hundred", "110 hundred"],
+"ans": 2,
+"tag": "Table DI • Difference"
+},
+{
+"passageTitle": "📊 Data Table 27: Hospital Outpatient Visits (in Hundreds) by Department",
+"passage": "Department | Mon | Tue | Wed | Thu | Fri | Total\nGeneral Med| 120 | 130 | 110 | 140 | 120 | 640\nPediatrics | 80  | 90  | 85  | 95  | 100 | 450\nOrthopedics| 60  | 70  | 65  | 75  | 80  | 350\nENT/Eye    | 40  | 50  | 40  | 40  | 50  | 220",
+"q": "What is the average daily Orthopedics visit count across Monday to Friday?",
+"opts": ["65 hundred", "68 hundred", "70 hundred", "72 hundred"],
+"ans": 2,
+"tag": "Table DI • Average"
+},
+{
+"passageTitle": "📊 Data Table 27: Hospital Outpatient Visits (in Hundreds) by Department",
+"passage": "Department | Mon | Tue | Wed | Thu | Fri | Total\nGeneral Med| 120 | 130 | 110 | 140 | 120 | 640\nPediatrics | 80  | 90  | 85  | 95  | 100 | 450\nOrthopedics| 60  | 70  | 65  | 75  | 80  | 350\nENT/Eye    | 40  | 50  | 40  | 40  | 50  | 220",
+"q": "On Wednesday, what is the total visit count (in hundreds) across all four departments?",
+"opts": ["290 hundred", "300 hundred", "310 hundred", "320 hundred"],
+"ans": 1,
+"tag": "Table DI • Day Sum"
+},
+{
+"passageTitle": "📊 Data Table 27: Hospital Outpatient Visits (in Hundreds) by Department",
+"passage": "Department | Mon | Tue | Wed | Thu | Fri | Total\nGeneral Med| 120 | 130 | 110 | 140 | 120 | 640\nPediatrics | 80  | 90  | 85  | 95  | 100 | 450\nOrthopedics| 60  | 70  | 65  | 75  | 80  | 350\nENT/Eye    | 40  | 50  | 40  | 40  | 50  | 220",
+"q": "Which department recorded the lowest 5-day cumulative outpatient visits?",
+"opts": ["General Medicine", "Pediatrics", "Orthopedics", "ENT/Eye"],
+"ans": 3,
+"tag": "Table DI • Lowest Dept"
+}
+],
+"28": [
+{
+"passageTitle": "📊 Data Table 28: Cold Storage Stock (in Tonnes) of 4 Fruits",
+"passage": "Fruit  | Week 1 | Week 2 | Week 3 | Week 4 | Average\nMango  | 120    | 140    | 160    | 180    | 150\nBanana | 90     | 100    | 110    | 100    | 100\nGuava  | 60     | 70     | 80     | 90     | 75\nApple  | 80     | 90     | 100    | 110    | 95",
+"q": "Based on Data Table 28, what is the total stock of Mango stored across all four weeks?",
+"opts": ["560 T", "580 T", "600 T", "620 T"],
+"ans": 2,
+"tag": "Table DI • Total Stock"
+},
+{
+"passageTitle": "📊 Data Table 28: Cold Storage Stock (in Tonnes) of 4 Fruits",
+"passage": "Fruit  | Week 1 | Week 2 | Week 3 | Week 4 | Average\nMango  | 120    | 140    | 160    | 180    | 150\nBanana | 90     | 100    | 110    | 100    | 100\nGuava  | 60     | 70     | 80     | 90     | 75\nApple  | 80     | 90     | 100    | 110    | 95",
+"q": "By what percentage did Mango stock increase from Week 1 (120 T) to Week 4 (180 T)?",
+"opts": ["40%", "45%", "50%", "60%"],
+"ans": 2,
+"tag": "Table DI • Percentage Growth"
+},
+{
+"passageTitle": "📊 Data Table 28: Cold Storage Stock (in Tonnes) of 4 Fruits",
+"passage": "Fruit  | Week 1 | Week 2 | Week 3 | Week 4 | Average\nMango  | 120    | 140    | 160    | 180    | 150\nBanana | 90     | 100    | 110    | 100    | 100\nGuava  | 60     | 70     | 80     | 90     | 75\nApple  | 80     | 90     | 100    | 110    | 95",
+"q": "What is the total stock across all four fruits in Week 3?",
+"opts": ["430 T", "440 T", "450 T", "460 T"],
+"ans": 2,
+"tag": "Table DI • Week Sum"
+},
+{
+"passageTitle": "📊 Data Table 28: Cold Storage Stock (in Tonnes) of 4 Fruits",
+"passage": "Fruit  | Week 1 | Week 2 | Week 3 | Week 4 | Average\nMango  | 120    | 140    | 160    | 180    | 150\nBanana | 90     | 100    | 110    | 100    | 100\nGuava  | 60     | 70     | 80     | 90     | 75\nApple  | 80     | 90     | 100    | 110    | 95",
+"q": "What is the ratio of total 4-week Mango stock (600 T) to total 4-week Guava stock (300 T)?",
+"opts": ["2 : 1", "1 : 2", "3 : 2", "4 : 3"],
+"ans": 0,
+"tag": "Table DI • Ratio"
+},
+{
+"passageTitle": "📊 Data Table 28: Cold Storage Stock (in Tonnes) of 4 Fruits",
+"passage": "Fruit  | Week 1 | Week 2 | Week 3 | Week 4 | Average\nMango  | 120    | 140    | 160    | 180    | 150\nBanana | 90     | 100    | 110    | 100    | 100\nGuava  | 60     | 70     | 80     | 90     | 75\nApple  | 80     | 90     | 100    | 110    | 95",
+"q": "What is the grand total of all four fruits across all four weeks?",
+"opts": ["1,640 T", "1,660 T", "1,680 T", "1,700 T"],
+"ans": 2,
+"tag": "Table DI • Grand Total"
+},
+{
+"passageTitle": "📊 Data Table 28: Cold Storage Stock (in Tonnes) of 4 Fruits",
+"passage": "Fruit  | Week 1 | Week 2 | Week 3 | Week 4 | Average\nMango  | 120    | 140    | 160    | 180    | 150\nBanana | 90     | 100    | 110    | 100    | 100\nGuava  | 60     | 70     | 80     | 90     | 75\nApple  | 80     | 90     | 100    | 110    | 95",
+"q": "In Week 4, what is the difference between Mango stock (180 T) and Guava stock (90 T)?",
+"opts": ["80 T", "85 T", "90 T", "95 T"],
+"ans": 2,
+"tag": "Table DI • Difference"
+},
+{
+"passageTitle": "📊 Data Table 28: Cold Storage Stock (in Tonnes) of 4 Fruits",
+"passage": "Fruit  | Week 1 | Week 2 | Week 3 | Week 4 | Average\nMango  | 120    | 140    | 160    | 180    | 150\nBanana | 90     | 100    | 110    | 100    | 100\nGuava  | 60     | 70     | 80     | 90     | 75\nApple  | 80     | 90     | 100    | 110    | 95",
+"q": "In Week 2, what percentage of the 400 T total stock was Mango (140 T)?",
+"opts": ["30%", "32%", "35%", "40%"],
+"ans": 2,
+"tag": "Table DI • Percentage Share"
+},
+{
+"passageTitle": "📊 Data Table 28: Cold Storage Stock (in Tonnes) of 4 Fruits",
+"passage": "Fruit  | Week 1 | Week 2 | Week 3 | Week 4 | Average\nMango  | 120    | 140    | 160    | 180    | 150\nBanana | 90     | 100    | 110    | 100    | 100\nGuava  | 60     | 70     | 80     | 90     | 75\nApple  | 80     | 90     | 100    | 110    | 95",
+"q": "What is the total stock of Apple across all four weeks?",
+"opts": ["360 T", "370 T", "380 T", "390 T"],
+"ans": 2,
+"tag": "Table DI • Apple Sum"
+},
+{
+"passageTitle": "📊 Data Table 28: Cold Storage Stock (in Tonnes) of 4 Fruits",
+"passage": "Fruit  | Week 1 | Week 2 | Week 3 | Week 4 | Average\nMango  | 120    | 140    | 160    | 180    | 150\nBanana | 90     | 100    | 110    | 100    | 100\nGuava  | 60     | 70     | 80     | 90     | 75\nApple  | 80     | 90     | 100    | 110    | 95",
+"q": "What is the average weekly stock per fruit across all four fruits?",
+"opts": ["100 T", "105 T", "110 T", "115 T"],
+"ans": 1,
+"tag": "Table DI • Average"
+},
+{
+"passageTitle": "📊 Data Table 28: Cold Storage Stock (in Tonnes) of 4 Fruits",
+"passage": "Fruit  | Week 1 | Week 2 | Week 3 | Week 4 | Average\nMango  | 120    | 140    | 160    | 180    | 150\nBanana | 90     | 100    | 110    | 100    | 100\nGuava  | 60     | 70     | 80     | 90     | 75\nApple  | 80     | 90     | 100    | 110    | 95",
+"q": "From Week 1 to Week 4, Guava stock rose from 60 T to 90 T. What is the percentage increase?",
+"opts": ["40%", "45%", "50%", "60%"],
+"ans": 2,
+"tag": "Table DI • Percentage Growth"
+}
+],
+"29": [
+{
+"passageTitle": "📊 Data Table 29: Annual Scholarship Recipients Across 4 Categories (2021–2024)",
+"passage": "Category | 2021 | 2022 | 2023 | 2024 | Total\nMerit    | 250  | 300  | 350  | 400  | 1300\nEWS/Need | 400  | 450  | 500  | 600  | 1950\nSC/ST    | 350  | 400  | 450  | 500  | 1700\nSports   | 100  | 150  | 200  | 250  | 700",
+"q": "Based on Data Table 29, what is the grand total of scholarship recipients across all four years?",
+"opts": ["5,550", "5,600", "5,650", "5,700"],
+"ans": 2,
+"tag": "Table DI • Grand Total"
+},
+{
+"passageTitle": "📊 Data Table 29: Annual Scholarship Recipients Across 4 Categories (2021–2024)",
+"passage": "Category | 2021 | 2022 | 2023 | 2024 | Total\nMerit    | 250  | 300  | 350  | 400  | 1300\nEWS/Need | 400  | 450  | 500  | 600  | 1950\nSC/ST    | 350  | 400  | 450  | 500  | 1700\nSports   | 100  | 150  | 200  | 250  | 700",
+"q": "By what percentage did Sports scholarship recipients increase from 2021 (100) to 2024 (250)?",
+"opts": ["100%", "125%", "150%", "175%"],
+"ans": 2,
+"tag": "Table DI • Percentage Growth"
+},
+{
+"passageTitle": "📊 Data Table 29: Annual Scholarship Recipients Across 4 Categories (2021–2024)",
+"passage": "Category | 2021 | 2022 | 2023 | 2024 | Total\nMerit    | 250  | 300  | 350  | 400  | 1300\nEWS/Need | 400  | 450  | 500  | 600  | 1950\nSC/ST    | 350  | 400  | 450  | 500  | 1700\nSports   | 100  | 150  | 200  | 250  | 700",
+"q": "What is the average annual number of Merit scholarship recipients across 2021–2024?",
+"opts": ["300", "325", "350", "375"],
+"ans": 1,
+"tag": "Table DI • Average"
+},
+{
+"passageTitle": "📊 Data Table 29: Annual Scholarship Recipients Across 4 Categories (2021–2024)",
+"passage": "Category | 2021 | 2022 | 2023 | 2024 | Total\nMerit    | 250  | 300  | 350  | 400  | 1300\nEWS/Need | 400  | 450  | 500  | 600  | 1950\nSC/ST    | 350  | 400  | 450  | 500  | 1700\nSports   | 100  | 150  | 200  | 250  | 700",
+"q": "In 2024, what is the total number of scholarships awarded across all four categories?",
+"opts": ["1,650", "1,700", "1,750", "1,800"],
+"ans": 2,
+"tag": "Table DI • 2024 Sum"
+},
+{
+"passageTitle": "📊 Data Table 29: Annual Scholarship Recipients Across 4 Categories (2021–2024)",
+"passage": "Category | 2021 | 2022 | 2023 | 2024 | Total\nMerit    | 250  | 300  | 350  | 400  | 1300\nEWS/Need | 400  | 450  | 500  | 600  | 1950\nSC/ST    | 350  | 400  | 450  | 500  | 1700\nSports   | 100  | 150  | 200  | 250  | 700",
+"q": "What is the ratio of total EWS/Need recipients (1,950) to total Sports recipients (700)?",
+"opts": ["39 : 14", "14 : 39", "27 : 10", "13 : 5"],
+"ans": 0,
+"tag": "Table DI • Ratio"
+},
+{
+"passageTitle": "📊 Data Table 29: Annual Scholarship Recipients Across 4 Categories (2021–2024)",
+"passage": "Category | 2021 | 2022 | 2023 | 2024 | Total\nMerit    | 250  | 300  | 350  | 400  | 1300\nEWS/Need | 400  | 450  | 500  | 600  | 1950\nSC/ST    | 350  | 400  | 450  | 500  | 1700\nSports   | 100  | 150  | 200  | 250  | 700",
+"q": "In 2023, what percentage of total scholarships (1,500) went to SC/ST students (450)?",
+"opts": ["25%", "28%", "30%", "32%"],
+"ans": 2,
+"tag": "Table DI • Percentage Share"
+},
+{
+"passageTitle": "📊 Data Table 29: Annual Scholarship Recipients Across 4 Categories (2021–2024)",
+"passage": "Category | 2021 | 2022 | 2023 | 2024 | Total\nMerit    | 250  | 300  | 350  | 400  | 1300\nEWS/Need | 400  | 450  | 500  | 600  | 1950\nSC/ST    | 350  | 400  | 450  | 500  | 1700\nSports   | 100  | 150  | 200  | 250  | 700",
+"q": "What is the difference between total 4-year EWS/Need recipients and total 4-year Merit recipients?",
+"opts": ["600", "650", "700", "750"],
+"ans": 1,
+"tag": "Table DI • Difference"
+},
+{
+"passageTitle": "📊 Data Table 29: Annual Scholarship Recipients Across 4 Categories (2021–2024)",
+"passage": "Category | 2021 | 2022 | 2023 | 2024 | Total\nMerit    | 250  | 300  | 350  | 400  | 1300\nEWS/Need | 400  | 450  | 500  | 600  | 1950\nSC/ST    | 350  | 400  | 450  | 500  | 1700\nSports   | 100  | 150  | 200  | 250  | 700",
+"q": "What is the total number of scholarships awarded across all four categories in 2021?",
+"opts": ["1,050", "1,100", "1,150", "1,200"],
+"ans": 1,
+"tag": "Table DI • 2021 Sum"
+},
+{
+"passageTitle": "📊 Data Table 29: Annual Scholarship Recipients Across 4 Categories (2021–2024)",
+"passage": "Category | 2021 | 2022 | 2023 | 2024 | Total\nMerit    | 250  | 300  | 350  | 400  | 1300\nEWS/Need | 400  | 450  | 500  | 600  | 1950\nSC/ST    | 350  | 400  | 450  | 500  | 1700\nSports   | 100  | 150  | 200  | 250  | 700",
+"q": "What is the average annual number of scholarships per year across 2021–2024?",
+"opts": ["1,387.5", "1,400.0", "1,412.5", "1,425.0"],
+"ans": 2,
+"tag": "Table DI • Average"
+},
+{
+"passageTitle": "📊 Data Table 29: Annual Scholarship Recipients Across 4 Categories (2021–2024)",
+"passage": "Category | 2021 | 2022 | 2023 | 2024 | Total\nMerit    | 250  | 300  | 350  | 400  | 1300\nEWS/Need | 400  | 450  | 500  | 600  | 1950\nSC/ST    | 350  | 400  | 450  | 500  | 1700\nSports   | 100  | 150  | 200  | 250  | 700",
+"q": "Which category had the highest cumulative scholarship count over the 4-year period?",
+"opts": ["Merit", "EWS/Need", "SC/ST", "Sports"],
+"ans": 1,
+"tag": "Table DI • Top Category"
+}
+],
+"30": [
+{
+"passageTitle": "📊 Data Table 30: Daily Metro Commuters (in Thousands) Across 4 Stations",
+"passage": "Station  | Morning Peak | Afternoon | Evening Peak | Total\nStation 1| 45           | 20        | 55           | 120\nStation 2| 60           | 25        | 65           | 150\nStation 3| 35           | 15        | 40           | 90\nStation 4| 40           | 20        | 40           | 100",
+"q": "Based on Data Table 30, what is the total daily commuter count across all four stations?",
+"opts": ["440k", "450k", "460k", "470k"],
+"ans": 2,
+"tag": "Table DI • Grand Total"
+},
+{
+"passageTitle": "📊 Data Table 30: Daily Metro Commuters (in Thousands) Across 4 Stations",
+"passage": "Station  | Morning Peak | Afternoon | Evening Peak | Total\nStation 1| 45           | 20        | 55           | 120\nStation 2| 60           | 25        | 65           | 150\nStation 3| 35           | 15        | 40           | 90\nStation 4| 40           | 20        | 40           | 100",
+"q": "What is the total commuter count across all four stations during Morning Peak?",
+"opts": ["170k", "175k", "180k", "185k"],
+"ans": 2,
+"tag": "Table DI • Peak Sum"
+},
+{
+"passageTitle": "📊 Data Table 30: Daily Metro Commuters (in Thousands) Across 4 Stations",
+"passage": "Station  | Morning Peak | Afternoon | Evening Peak | Total\nStation 1| 45           | 20        | 55           | 120\nStation 2| 60           | 25        | 65           | 150\nStation 3| 35           | 15        | 40           | 90\nStation 4| 40           | 20        | 40           | 100",
+"q": "In Station 2, what percentage of its 150k daily commuters travel during Evening Peak (65k)?",
+"opts": ["40.00%", "42.50%", "43.33%", "45.00%"],
+"ans": 2,
+"tag": "Table DI • Percentage Share"
+},
+{
+"passageTitle": "📊 Data Table 30: Daily Metro Commuters (in Thousands) Across 4 Stations",
+"passage": "Station  | Morning Peak | Afternoon | Evening Peak | Total\nStation 1| 45           | 20        | 55           | 120\nStation 2| 60           | 25        | 65           | 150\nStation 3| 35           | 15        | 40           | 90\nStation 4| 40           | 20        | 40           | 100",
+"q": "What is the ratio of total Evening Peak commuters (200k) to total Afternoon commuters (80k)?",
+"opts": ["5 : 2", "2 : 5", "3 : 1", "4 : 1"],
+"ans": 0,
+"tag": "Table DI • Ratio"
+},
+{
+"passageTitle": "📊 Data Table 30: Daily Metro Commuters (in Thousands) Across 4 Stations",
+"passage": "Station  | Morning Peak | Afternoon | Evening Peak | Total\nStation 1| 45           | 20        | 55           | 120\nStation 2| 60           | 25        | 65           | 150\nStation 3| 35           | 15        | 40           | 90\nStation 4| 40           | 20        | 40           | 100",
+"q": "What is the average daily commuter count per station across the four stations?",
+"opts": ["110k", "112k", "115k", "120k"],
+"ans": 2,
+"tag": "Table DI • Average"
+},
+{
+"passageTitle": "📊 Data Table 30: Daily Metro Commuters (in Thousands) Across 4 Stations",
+"passage": "Station  | Morning Peak | Afternoon | Evening Peak | Total\nStation 1| 45           | 20        | 55           | 120\nStation 2| 60           | 25        | 65           | 150\nStation 3| 35           | 15        | 40           | 90\nStation 4| 40           | 20        | 40           | 100",
+"q": "Station 2's total daily commuters (150k) are what percentage higher than Station 3's total commuters (90k)?",
+"opts": ["50.00%", "60.00%", "66.67%", "75.00%"],
+"ans": 2,
+"tag": "Table DI • Percentage More"
+},
+{
+"passageTitle": "📊 Data Table 30: Daily Metro Commuters (in Thousands) Across 4 Stations",
+"passage": "Station  | Morning Peak | Afternoon | Evening Peak | Total\nStation 1| 45           | 20        | 55           | 120\nStation 2| 60           | 25        | 65           | 150\nStation 3| 35           | 15        | 40           | 90\nStation 4| 40           | 20        | 40           | 100",
+"q": "In Station 1, what is the difference between Evening Peak (55k) and Morning Peak (45k)?",
+"opts": ["5k", "8k", "10k", "12k"],
+"ans": 2,
+"tag": "Table DI • Difference"
+},
+{
+"passageTitle": "📊 Data Table 30: Daily Metro Commuters (in Thousands) Across 4 Stations",
+"passage": "Station  | Morning Peak | Afternoon | Evening Peak | Total\nStation 1| 45           | 20        | 55           | 120\nStation 2| 60           | 25        | 65           | 150\nStation 3| 35           | 15        | 40           | 90\nStation 4| 40           | 20        | 40           | 100",
+"q": "What is the total Afternoon commuter count across all four stations?",
+"opts": ["70k", "75k", "80k", "85k"],
+"ans": 2,
+"tag": "Table DI • Slot Sum"
+},
+{
+"passageTitle": "📊 Data Table 30: Daily Metro Commuters (in Thousands) Across 4 Stations",
+"passage": "Station  | Morning Peak | Afternoon | Evening Peak | Total\nStation 1| 45           | 20        | 55           | 120\nStation 2| 60           | 25        | 65           | 150\nStation 3| 35           | 15        | 40           | 90\nStation 4| 40           | 20        | 40           | 100",
+"q": "In Station 4, what percentage of total daily commuters (100k) travel during Morning Peak (40k)?",
+"opts": ["30%", "35%", "40%", "45%"],
+"ans": 2,
+"tag": "Table DI • Percentage Share"
+},
+{
+"passageTitle": "📊 Data Table 30: Daily Metro Commuters (in Thousands) Across 4 Stations",
+"passage": "Station  | Morning Peak | Afternoon | Evening Peak | Total\nStation 1| 45           | 20        | 55           | 120\nStation 2| 60           | 25        | 65           | 150\nStation 3| 35           | 15        | 40           | 90\nStation 4| 40           | 20        | 40           | 100",
+"q": "Which station has the highest total daily commuter count?",
+"opts": ["Station 1", "Station 2", "Station 3", "Station 4"],
+"ans": 1,
+"tag": "Table DI • Busiest Station"
+}
+],
+"31": [
+{
+"passageTitle": "📊 Data Table 31: Annual Tree Plantation (in Lakhs) Across 4 Districts",
+"passage": "District | 2021 | 2022 | 2023 | 2024 | Total\nKoraput  | 15   | 20   | 25   | 30   | 90\nMayurbhanj| 18  | 22   | 26   | 34   | 100\nKandhamal| 12  | 16   | 20   | 22   | 70\nKalahandi| 10  | 14   | 18   | 18   | 60",
+"q": "Based on Data Table 31, what is the grand total of saplings planted across all four districts (2021–2024)?",
+"opts": ["290 Lakh", "300 Lakh", "310 Lakh", "320 Lakh"],
+"ans": 2,
+"tag": "Table DI • Grand Total"
+},
+{
+"passageTitle": "📊 Data Table 31: Annual Tree Plantation (in Lakhs) Across 4 Districts",
+"passage": "District | 2021 | 2022 | 2023 | 2024 | Total\nKoraput  | 15   | 20   | 25   | 30   | 90\nMayurbhanj| 18  | 22   | 26   | 34   | 100\nKandhamal| 12  | 16   | 20   | 22   | 70\nKalahandi| 10  | 14   | 18   | 18   | 60",
+"q": "By what percentage did Koraput plantation double from 2021 (15 Lakh) to 2024 (30 Lakh)?",
+"opts": ["50%", "75%", "100%", "125%"],
+"ans": 2,
+"tag": "Table DI • Percentage Growth"
+},
+{
+"passageTitle": "📊 Data Table 31: Annual Tree Plantation (in Lakhs) Across 4 Districts",
+"passage": "District | 2021 | 2022 | 2023 | 2024 | Total\nKoraput  | 15   | 20   | 25   | 30   | 90\nMayurbhanj| 18  | 22   | 26   | 34   | 100\nKandhamal| 12  | 16   | 20   | 22   | 70\nKalahandi| 10  | 14   | 18   | 18   | 60",
+"q": "What is the average annual plantation in Mayurbhanj across 2021–2024?",
+"opts": ["22 Lakh", "24 Lakh", "25 Lakh", "26 Lakh"],
+"ans": 2,
+"tag": "Table DI • Average"
+},
+{
+"passageTitle": "📊 Data Table 31: Annual Tree Plantation (in Lakhs) Across 4 Districts",
+"passage": "District | 2021 | 2022 | 2023 | 2024 | Total\nKoraput  | 15   | 20   | 25   | 30   | 90\nMayurbhanj| 18  | 22   | 26   | 34   | 100\nKandhamal| 12  | 16   | 20   | 22   | 70\nKalahandi| 10  | 14   | 18   | 18   | 60",
+"q": "What is the ratio of total 4-year plantation in Mayurbhanj (100) to Kalahandi (60)?",
+"opts": ["5 : 3", "3 : 5", "10 : 7", "7 : 5"],
+"ans": 0,
+"tag": "Table DI • Ratio"
+},
+{
+"passageTitle": "📊 Data Table 31: Annual Tree Plantation (in Lakhs) Across 4 Districts",
+"passage": "District | 2021 | 2022 | 2023 | 2024 | Total\nKoraput  | 15   | 20   | 25   | 30   | 90\nMayurbhanj| 18  | 22   | 26   | 34   | 100\nKandhamal| 12  | 16   | 20   | 22   | 70\nKalahandi| 10  | 14   | 18   | 18   | 60",
+"q": "In 2023, what is the total number of saplings planted across all four districts?",
+"opts": ["85 Lakh", "87 Lakh", "89 Lakh", "91 Lakh"],
+"ans": 2,
+"tag": "Table DI • 2023 Sum"
+},
+{
+"passageTitle": "📊 Data Table 31: Annual Tree Plantation (in Lakhs) Across 4 Districts",
+"passage": "District | 2021 | 2022 | 2023 | 2024 | Total\nKoraput  | 15   | 20   | 25   | 30   | 90\nMayurbhanj| 18  | 22   | 26   | 34   | 100\nKandhamal| 12  | 16   | 20   | 22   | 70\nKalahandi| 10  | 14   | 18   | 18   | 60",
+"q": "In 2024, what percentage of the 106 Lakh total plantation was carried out in Mayurbhanj (34 Lakh)?",
+"opts": ["30.08%", "32.08%", "34.00%", "35.50%"],
+"ans": 1,
+"tag": "Table DI • Percentage Share"
+},
+{
+"passageTitle": "📊 Data Table 31: Annual Tree Plantation (in Lakhs) Across 4 Districts",
+"passage": "District | 2021 | 2022 | 2023 | 2024 | Total\nKoraput  | 15   | 20   | 25   | 30   | 90\nMayurbhanj| 18  | 22   | 26   | 34   | 100\nKandhamal| 12  | 16   | 20   | 22   | 70\nKalahandi| 10  | 14   | 18   | 18   | 60",
+"q": "What is the difference between total 4-year plantation in Koraput (90) and Kalahandi (60)?",
+"opts": ["20 Lakh", "25 Lakh", "30 Lakh", "35 Lakh"],
+"ans": 2,
+"tag": "Table DI • Difference"
+},
+{
+"passageTitle": "📊 Data Table 31: Annual Tree Plantation (in Lakhs) Across 4 Districts",
+"passage": "District | 2021 | 2022 | 2023 | 2024 | Total\nKoraput  | 15   | 20   | 25   | 30   | 90\nMayurbhanj| 18  | 22   | 26   | 34   | 100\nKandhamal| 12  | 16   | 20   | 22   | 70\nKalahandi| 10  | 14   | 18   | 18   | 60",
+"q": "What is the total plantation across all four districts in 2021?",
+"opts": ["50 Lakh", "55 Lakh", "60 Lakh", "65 Lakh"],
+"ans": 1,
+"tag": "Table DI • 2021 Sum"
+},
+{
+"passageTitle": "📊 Data Table 31: Annual Tree Plantation (in Lakhs) Across 4 Districts",
+"passage": "District | 2021 | 2022 | 2023 | 2024 | Total\nKoraput  | 15   | 20   | 25   | 30   | 90\nMayurbhanj| 18  | 22   | 26   | 34   | 100\nKandhamal| 12  | 16   | 20   | 22   | 70\nKalahandi| 10  | 14   | 18   | 18   | 60",
+"q": "What is the average total 4-year plantation per district across the four districts?",
+"opts": ["75.0 Lakh", "77.5 Lakh", "80.0 Lakh", "82.5 Lakh"],
+"ans": 1,
+"tag": "Table DI • Average"
+},
+{
+"passageTitle": "📊 Data Table 31: Annual Tree Plantation (in Lakhs) Across 4 Districts",
+"passage": "District | 2021 | 2022 | 2023 | 2024 | Total\nKoraput  | 15   | 20   | 25   | 30   | 90\nMayurbhanj| 18  | 22   | 26   | 34   | 100\nKandhamal| 12  | 16   | 20   | 22   | 70\nKalahandi| 10  | 14   | 18   | 18   | 60",
+"q": "In Kandhamal, what is the percentage increase in plantation from 2021 (12) to 2023 (20)?",
+"opts": ["50.00%", "60.00%", "66.67%", "75.00%"],
+"ans": 2,
+"tag": "Table DI • Percentage Growth"
+}
+],
+"32": [
+{
+"passageTitle": "📊 Data Table 32: Monthly Water Reservoir Level (% Capacity) in 4 Dams",
+"passage": "Dam       | Jan | Mar | May | Jul | Sep\nHirakud   | 70% | 50% | 30% | 65% | 90%\nRengali   | 75% | 55% | 35% | 70% | 85%\nUpper Kolab| 80%| 60% | 40% | 75% | 90%\nIndravati | 85% | 65% | 45% | 80% | 95%",
+"q": "Based on Data Table 32, what is the average reservoir capacity across all four dams in May (summer low)?",
+"opts": ["35.0%", "37.5%", "40.0%", "42.5%"],
+"ans": 1,
+"tag": "Table DI • Summer Average"
+},
+{
+"passageTitle": "📊 Data Table 32: Monthly Water Reservoir Level (% Capacity) in 4 Dams",
+"passage": "Dam       | Jan | Mar | May | Jul | Sep\nHirakud   | 70% | 50% | 30% | 65% | 90%\nRengali   | 75% | 55% | 35% | 70% | 85%\nUpper Kolab| 80%| 60% | 40% | 75% | 90%\nIndravati | 85% | 65% | 45% | 80% | 95%",
+"q": "In Hirakud, by what percentage points did the water level rise from May (30%) to September (90%)?",
+"opts": ["50 percentage points", "55 percentage points", "60 percentage points", "65 percentage points"],
+"ans": 2,
+"tag": "Table DI • Percentage Points"
+},
+{
+"passageTitle": "📊 Data Table 32: Monthly Water Reservoir Level (% Capacity) in 4 Dams",
+"passage": "Dam       | Jan | Mar | May | Jul | Sep\nHirakud   | 70% | 50% | 30% | 65% | 90%\nRengali   | 75% | 55% | 35% | 70% | 85%\nUpper Kolab| 80%| 60% | 40% | 75% | 90%\nIndravati | 85% | 65% | 45% | 80% | 95%",
+"q": "Which dam maintained the highest water level across every single recorded month?",
+"opts": ["Hirakud", "Rengali", "Upper Kolab", "Indravati"],
+"ans": 3,
+"tag": "Table DI • Highest Level"
+},
+{
+"passageTitle": "📊 Data Table 32: Monthly Water Reservoir Level (% Capacity) in 4 Dams",
+"passage": "Dam       | Jan | Mar | May | Jul | Sep\nHirakud   | 70% | 50% | 30% | 65% | 90%\nRengali   | 75% | 55% | 35% | 70% | 85%\nUpper Kolab| 80%| 60% | 40% | 75% | 90%\nIndravati | 85% | 65% | 45% | 80% | 95%",
+"q": "What is the average water level of Upper Kolab across all five recorded months?",
+"opts": ["65%", "67%", "69%", "70%"],
+"ans": 2,
+"tag": "Table DI • Dam Average"
+},
+{
+"passageTitle": "📊 Data Table 32: Monthly Water Reservoir Level (% Capacity) in 4 Dams",
+"passage": "Dam       | Jan | Mar | May | Jul | Sep\nHirakud   | 70% | 50% | 30% | 65% | 90%\nRengali   | 75% | 55% | 35% | 70% | 85%\nUpper Kolab| 80%| 60% | 40% | 75% | 90%\nIndravati | 85% | 65% | 45% | 80% | 95%",
+"q": "In March, what is the average reservoir capacity across all four dams?",
+"opts": ["50.0%", "52.5%", "55.0%", "57.5%"],
+"ans": 1,
+"tag": "Table DI • March Average"
+},
+{
+"passageTitle": "📊 Data Table 32: Monthly Water Reservoir Level (% Capacity) in 4 Dams",
+"passage": "Dam       | Jan | Mar | May | Jul | Sep\nHirakud   | 70% | 50% | 30% | 65% | 90%\nRengali   | 75% | 55% | 35% | 70% | 85%\nUpper Kolab| 80%| 60% | 40% | 75% | 90%\nIndravati | 85% | 65% | 45% | 80% | 95%",
+"q": "What is the ratio of Indravati's September level (95%) to Rengali's July level (70%)?",
+"opts": ["19 : 14", "14 : 19", "18 : 13", "3 : 2"],
+"ans": 0,
+"tag": "Table DI • Ratio"
+},
+{
+"passageTitle": "📊 Data Table 32: Monthly Water Reservoir Level (% Capacity) in 4 Dams",
+"passage": "Dam       | Jan | Mar | May | Jul | Sep\nHirakud   | 70% | 50% | 30% | 65% | 90%\nRengali   | 75% | 55% | 35% | 70% | 85%\nUpper Kolab| 80%| 60% | 40% | 75% | 90%\nIndravati | 85% | 65% | 45% | 80% | 95%",
+"q": "In July, what is the average reservoir capacity across the four dams?",
+"opts": ["70.0%", "72.5%", "75.0%", "77.5%"],
+"ans": 1,
+"tag": "Table DI • July Average"
+},
+{
+"passageTitle": "📊 Data Table 32: Monthly Water Reservoir Level (% Capacity) in 4 Dams",
+"passage": "Dam       | Jan | Mar | May | Jul | Sep\nHirakud   | 70% | 50% | 30% | 65% | 90%\nRengali   | 75% | 55% | 35% | 70% | 85%\nUpper Kolab| 80%| 60% | 40% | 75% | 90%\nIndravati | 85% | 65% | 45% | 80% | 95%",
+"q": "For Rengali dam, what is the difference between its September capacity (85%) and May capacity (35%)?",
+"opts": ["40%", "45%", "50%", "55%"],
+"ans": 2,
+"tag": "Table DI • Range"
+},
+{
+"passageTitle": "📊 Data Table 32: Monthly Water Reservoir Level (% Capacity) in 4 Dams",
+"passage": "Dam       | Jan | Mar | May | Jul | Sep\nHirakud   | 70% | 50% | 30% | 65% | 90%\nRengali   | 75% | 55% | 35% | 70% | 85%\nUpper Kolab| 80%| 60% | 40% | 75% | 90%\nIndravati | 85% | 65% | 45% | 80% | 95%",
+"q": "In September, what is the average reservoir capacity across all four dams?",
+"opts": ["88%", "89%", "90%", "91%"],
+"ans": 2,
+"tag": "Table DI • September Average"
+},
+{
+"passageTitle": "📊 Data Table 32: Monthly Water Reservoir Level (% Capacity) in 4 Dams",
+"passage": "Dam       | Jan | Mar | May | Jul | Sep\nHirakud   | 70% | 50% | 30% | 65% | 90%\nRengali   | 75% | 55% | 35% | 70% | 85%\nUpper Kolab| 80%| 60% | 40% | 75% | 90%\nIndravati | 85% | 65% | 45% | 80% | 95%",
+"q": "In which month were water levels at their lowest across all four dams?",
+"opts": ["January", "March", "May", "July"],
+"ans": 2,
+"tag": "Table DI • Lowest Month"
+}
+],
+"33": [
+{
+"passageTitle": "📊 Data Table 33: Annual PhD Degrees Awarded Across 4 Faculties (2021–2024)",
+"passage": "Faculty   | 2021 | 2022 | 2023 | 2024 | Total\nHumanities| 40   | 45   | 55   | 60   | 200\nSciences  | 60   | 70   | 75   | 95   | 300\nSocial Sci| 35   | 40   | 50   | 55   | 180\nCommerce  | 15   | 20   | 20   | 25   | 80",
+"q": "Based on Data Table 33, what is the total number of PhD degrees awarded across all four faculties (2021–2024)?",
+"opts": ["740", "750", "760", "780"],
+"ans": 2,
+"tag": "Table DI • Grand Total"
+},
+{
+"passageTitle": "📊 Data Table 33: Annual PhD Degrees Awarded Across 4 Faculties (2021–2024)",
+"passage": "Faculty   | 2021 | 2022 | 2023 | 2024 | Total\nHumanities| 40   | 45   | 55   | 60   | 200\nSciences  | 60   | 70   | 75   | 95   | 300\nSocial Sci| 35   | 40   | 50   | 55   | 180\nCommerce  | 15   | 20   | 20   | 25   | 80",
+"q": "By what percentage did Humanities PhDs grow from 2021 (40) to 2024 (60)?",
+"opts": ["40%", "45%", "50%", "60%"],
+"ans": 2,
+"tag": "Table DI • Percentage Growth"
+},
+{
+"passageTitle": "📊 Data Table 33: Annual PhD Degrees Awarded Across 4 Faculties (2021–2024)",
+"passage": "Faculty   | 2021 | 2022 | 2023 | 2024 | Total\nHumanities| 40   | 45   | 55   | 60   | 200\nSciences  | 60   | 70   | 75   | 95   | 300\nSocial Sci| 35   | 40   | 50   | 55   | 180\nCommerce  | 15   | 20   | 20   | 25   | 80",
+"q": "What is the average annual number of PhDs awarded in Sciences across 2021–2024?",
+"opts": ["70", "72.5", "75", "80"],
+"ans": 2,
+"tag": "Table DI • Average"
+},
+{
+"passageTitle": "📊 Data Table 33: Annual PhD Degrees Awarded Across 4 Faculties (2021–2024)",
+"passage": "Faculty   | 2021 | 2022 | 2023 | 2024 | Total\nHumanities| 40   | 45   | 55   | 60   | 200\nSciences  | 60   | 70   | 75   | 95   | 300\nSocial Sci| 35   | 40   | 50   | 55   | 180\nCommerce  | 15   | 20   | 20   | 25   | 80",
+"q": "What is the ratio of total 4-year Humanities PhDs (200) to Commerce PhDs (80)?",
+"opts": ["5 : 2", "2 : 5", "4 : 3", "3 : 2"],
+"ans": 0,
+"tag": "Table DI • Ratio"
+},
+{
+"passageTitle": "📊 Data Table 33: Annual PhD Degrees Awarded Across 4 Faculties (2021–2024)",
+"passage": "Faculty   | 2021 | 2022 | 2023 | 2024 | Total\nHumanities| 40   | 45   | 55   | 60   | 200\nSciences  | 60   | 70   | 75   | 95   | 300\nSocial Sci| 35   | 40   | 50   | 55   | 180\nCommerce  | 15   | 20   | 20   | 25   | 80",
+"q": "In 2024, what is the total number of PhDs awarded across all four faculties?",
+"opts": ["195", "200", "205", "210"],
+"ans": 2,
+"tag": "Table DI • 2024 Sum"
+},
+{
+"passageTitle": "📊 Data Table 33: Annual PhD Degrees Awarded Across 4 Faculties (2021–2024)",
+"passage": "Faculty   | 2021 | 2022 | 2023 | 2024 | Total\nHumanities| 40   | 45   | 55   | 60   | 200\nSciences  | 60   | 70   | 75   | 95   | 300\nSocial Sci| 35   | 40   | 50   | 55   | 180\nCommerce  | 15   | 20   | 20   | 25   | 80",
+"q": "In the grand total of 760 PhDs, what percentage was awarded in Sciences (300)?",
+"opts": ["37.50%", "39.47%", "40.00%", "41.25%"],
+"ans": 1,
+"tag": "Table DI • Percentage Share"
+},
+{
+"passageTitle": "📊 Data Table 33: Annual PhD Degrees Awarded Across 4 Faculties (2021–2024)",
+"passage": "Faculty   | 2021 | 2022 | 2023 | 2024 | Total\nHumanities| 40   | 45   | 55   | 60   | 200\nSciences  | 60   | 70   | 75   | 95   | 300\nSocial Sci| 35   | 40   | 50   | 55   | 180\nCommerce  | 15   | 20   | 20   | 25   | 80",
+"q": "What is the difference between total 4-year Sciences PhDs (300) and Social Sciences PhDs (180)?",
+"opts": ["100", "110", "120", "130"],
+"ans": 2,
+"tag": "Table DI • Difference"
+},
+{
+"passageTitle": "📊 Data Table 33: Annual PhD Degrees Awarded Across 4 Faculties (2021–2024)",
+"passage": "Faculty   | 2021 | 2022 | 2023 | 2024 | Total\nHumanities| 40   | 45   | 55   | 60   | 200\nSciences  | 60   | 70   | 75   | 95   | 300\nSocial Sci| 35   | 40   | 50   | 55   | 180\nCommerce  | 15   | 20   | 20   | 25   | 80",
+"q": "What is the total number of PhDs awarded across all four faculties in 2022?",
+"opts": ["165", "170", "175", "180"],
+"ans": 2,
+"tag": "Table DI • 2022 Sum"
+},
+{
+"passageTitle": "📊 Data Table 33: Annual PhD Degrees Awarded Across 4 Faculties (2021–2024)",
+"passage": "Faculty   | 2021 | 2022 | 2023 | 2024 | Total\nHumanities| 40   | 45   | 55   | 60   | 200\nSciences  | 60   | 70   | 75   | 95   | 300\nSocial Sci| 35   | 40   | 50   | 55   | 180\nCommerce  | 15   | 20   | 20   | 25   | 80",
+"q": "What is the average total annual PhDs awarded per year across 2021–2024?",
+"opts": ["180", "185", "190", "195"],
+"ans": 2,
+"tag": "Table DI • Average"
+},
+{
+"passageTitle": "📊 Data Table 33: Annual PhD Degrees Awarded Across 4 Faculties (2021–2024)",
+"passage": "Faculty   | 2021 | 2022 | 2023 | 2024 | Total\nHumanities| 40   | 45   | 55   | 60   | 200\nSciences  | 60   | 70   | 75   | 95   | 300\nSocial Sci| 35   | 40   | 50   | 55   | 180\nCommerce  | 15   | 20   | 20   | 25   | 80",
+"q": "Which faculty recorded the lowest cumulative PhDs over the four years?",
+"opts": ["Humanities", "Sciences", "Social Sciences", "Commerce"],
+"ans": 3,
+"tag": "Table DI • Lowest Faculty"
+}
+],
+"34": [
+{
+"passageTitle": "📊 Data Table 34: Monthly Public Bus Fleet Utilization (in %)",
+"passage": "Route Group | Jan | Feb | Mar | Apr | Average\nUrban Loop  | 80% | 84% | 88% | 92% | 86%\nDistrict Link| 70%| 74% | 78% | 82% | 76%\nExpressway  | 85% | 85% | 90% | 95% | 90%\nRural Feeder| 60% | 64% | 68% | 72% | 66%",
+"q": "Based on Data Table 34, what is the average utilization across all four route groups in March?",
+"opts": ["74%", "75%", "76%", "78%"],
+"ans": 2,
+"tag": "Table DI • March Average"
+},
+{
+"passageTitle": "📊 Data Table 34: Monthly Public Bus Fleet Utilization (in %)",
+"passage": "Route Group | Jan | Feb | Mar | Apr | Average\nUrban Loop  | 80% | 84% | 88% | 92% | 86%\nDistrict Link| 70%| 74% | 78% | 82% | 76%\nExpressway  | 85% | 85% | 90% | 95% | 90%\nRural Feeder| 60% | 64% | 68% | 72% | 66%",
+"q": "For Rural Feeder routes, by how many percentage points did utilization rise from January (60%) to April (72%)?",
+"opts": ["10 percentage points", "12 percentage points", "14 percentage points", "15 percentage points"],
+"ans": 1,
+"tag": "Table DI • Percentage Points"
+},
+{
+"passageTitle": "📊 Data Table 34: Monthly Public Bus Fleet Utilization (in %)",
+"passage": "Route Group | Jan | Feb | Mar | Apr | Average\nUrban Loop  | 80% | 84% | 88% | 92% | 86%\nDistrict Link| 70%| 74% | 78% | 82% | 76%\nExpressway  | 85% | 85% | 90% | 95% | 90%\nRural Feeder| 60% | 64% | 68% | 72% | 66%",
+"q": "Which route group achieved the highest average utilization across the four months?",
+"opts": ["Urban Loop", "District Link", "Expressway", "Rural Feeder"],
+"ans": 2,
+"tag": "Table DI • Highest Group"
+},
+{
+"passageTitle": "📊 Data Table 34: Monthly Public Bus Fleet Utilization (in %)",
+"passage": "Route Group | Jan | Feb | Mar | Apr | Average\nUrban Loop  | 80% | 84% | 88% | 92% | 86%\nDistrict Link| 70%| 74% | 78% | 82% | 76%\nExpressway  | 85% | 85% | 90% | 95% | 90%\nRural Feeder| 60% | 64% | 68% | 72% | 66%",
+"q": "What is the average utilization across all four route groups in April?",
+"opts": ["84%", "85%", "86%", "88%"],
+"ans": 2,
+"tag": "Table DI • April Average"
+},
+{
+"passageTitle": "📊 Data Table 34: Monthly Public Bus Fleet Utilization (in %)",
+"passage": "Route Group | Jan | Feb | Mar | Apr | Average\nUrban Loop  | 80% | 84% | 88% | 92% | 86%\nDistrict Link| 70%| 74% | 78% | 82% | 76%\nExpressway  | 85% | 85% | 90% | 95% | 90%\nRural Feeder| 60% | 64% | 68% | 72% | 66%",
+"q": "In January, what is the difference between Expressway utilization (85%) and Rural Feeder utilization (60%)?",
+"opts": ["20 percentage points", "22 percentage points", "25 percentage points", "30 percentage points"],
+"ans": 2,
+"tag": "Table DI • Difference"
+},
+{
+"passageTitle": "📊 Data Table 34: Monthly Public Bus Fleet Utilization (in %)",
+"passage": "Route Group | Jan | Feb | Mar | Apr | Average\nUrban Loop  | 80% | 84% | 88% | 92% | 86%\nDistrict Link| 70%| 74% | 78% | 82% | 76%\nExpressway  | 85% | 85% | 90% | 95% | 90%\nRural Feeder| 60% | 64% | 68% | 72% | 66%",
+"q": "In Rural Feeder routes, what is the percentage increase in utilization from 60% in January to 72% in April?",
+"opts": ["15%", "18%", "20%", "25%"],
+"ans": 2,
+"tag": "Table DI • Percentage Growth"
+},
+{
+"passageTitle": "📊 Data Table 34: Monthly Public Bus Fleet Utilization (in %)",
+"passage": "Route Group | Jan | Feb | Mar | Apr | Average\nUrban Loop  | 80% | 84% | 88% | 92% | 86%\nDistrict Link| 70%| 74% | 78% | 82% | 76%\nExpressway  | 85% | 85% | 90% | 95% | 90%\nRural Feeder| 60% | 64% | 68% | 72% | 66%",
+"q": "What is the average utilization across all four route groups in February?",
+"opts": ["75.00%", "75.50%", "76.75%", "78.00%"],
+"ans": 2,
+"tag": "Table DI • February Average"
+},
+{
+"passageTitle": "📊 Data Table 34: Monthly Public Bus Fleet Utilization (in %)",
+"passage": "Route Group | Jan | Feb | Mar | Apr | Average\nUrban Loop  | 80% | 84% | 88% | 92% | 86%\nDistrict Link| 70%| 74% | 78% | 82% | 76%\nExpressway  | 85% | 85% | 90% | 95% | 90%\nRural Feeder| 60% | 64% | 68% | 72% | 66%",
+"q": "What is the average utilization across all four route groups in January?",
+"opts": ["72.50%", "73.75%", "75.00%", "76.25%"],
+"ans": 1,
+"tag": "Table DI • January Average"
+},
+{
+"passageTitle": "📊 Data Table 34: Monthly Public Bus Fleet Utilization (in %)",
+"passage": "Route Group | Jan | Feb | Mar | Apr | Average\nUrban Loop  | 80% | 84% | 88% | 92% | 86%\nDistrict Link| 70%| 74% | 78% | 82% | 76%\nExpressway  | 85% | 85% | 90% | 95% | 90%\nRural Feeder| 60% | 64% | 68% | 72% | 66%",
+"q": "What is the average of the four route group averages (86%, 76%, 90%, 66%)?",
+"opts": ["78.0%", "79.5%", "80.0%", "81.5%"],
+"ans": 1,
+"tag": "Table DI • Overall Average"
+},
+{
+"passageTitle": "📊 Data Table 34: Monthly Public Bus Fleet Utilization (in %)",
+"passage": "Route Group | Jan | Feb | Mar | Apr | Average\nUrban Loop  | 80% | 84% | 88% | 92% | 86%\nDistrict Link| 70%| 74% | 78% | 82% | 76%\nExpressway  | 85% | 85% | 90% | 95% | 90%\nRural Feeder| 60% | 64% | 68% | 72% | 66%",
+"q": "Which route group showed the lowest average utilization?",
+"opts": ["Urban Loop", "District Link", "Expressway", "Rural Feeder"],
+"ans": 3,
+"tag": "Table DI • Lowest Group"
+}
+],
+"35": [
+{
+"passageTitle": "📊 Data Table 35: Annual Handicraft Exports (in ₹ Crores) Across 4 Crafts",
+"passage": "Craft Type | 2021 | 2022 | 2023 | 2024 | Total\nPattachitra| 24   | 30   | 36   | 40   | 130\nSambalpuri | 40   | 48   | 52   | 60   | 200\nSilver Filigree| 16| 20   | 24   | 30   | 90\nTerracotta | 10   | 12   | 18   | 20   | 60",
+"q": "Based on Data Table 35, what is the grand total of handicraft exports across all four crafts (2021–2024)?",
+"opts": ["₹460 Cr", "₹470 Cr", "₹480 Cr", "₹490 Cr"],
+"ans": 2,
+"tag": "Table DI • Grand Total"
+},
+{
+"passageTitle": "📊 Data Table 35: Annual Handicraft Exports (in ₹ Crores) Across 4 Crafts",
+"passage": "Craft Type | 2021 | 2022 | 2023 | 2024 | Total\nPattachitra| 24   | 30   | 36   | 40   | 130\nSambalpuri | 40   | 48   | 52   | 60   | 200\nSilver Filigree| 16| 20   | 24   | 30   | 90\nTerracotta | 10   | 12   | 18   | 20   | 60",
+"q": "By what percentage did Terracotta exports double from 2021 (₹10 Cr) to 2024 (₹20 Cr)?",
+"opts": ["50%", "75%", "100%", "120%"],
+"ans": 2,
+"tag": "Table DI • Percentage Growth"
+},
+{
+"passageTitle": "📊 Data Table 35: Annual Handicraft Exports (in ₹ Crores) Across 4 Crafts",
+"passage": "Craft Type | 2021 | 2022 | 2023 | 2024 | Total\nPattachitra| 24   | 30   | 36   | 40   | 130\nSambalpuri | 40   | 48   | 52   | 60   | 200\nSilver Filigree| 16| 20   | 24   | 30   | 90\nTerracotta | 10   | 12   | 18   | 20   | 60",
+"q": "What is the average annual export value of Sambalpuri craft across 2021–2024?",
+"opts": ["₹45 Cr", "₹48 Cr", "₹50 Cr", "₹52 Cr"],
+"ans": 2,
+"tag": "Table DI • Average"
+},
+{
+"passageTitle": "📊 Data Table 35: Annual Handicraft Exports (in ₹ Crores) Across 4 Crafts",
+"passage": "Craft Type | 2021 | 2022 | 2023 | 2024 | Total\nPattachitra| 24   | 30   | 36   | 40   | 130\nSambalpuri | 40   | 48   | 52   | 60   | 200\nSilver Filigree| 16| 20   | 24   | 30   | 90\nTerracotta | 10   | 12   | 18   | 20   | 60",
+"q": "What is the ratio of total 4-year Pattachitra exports (130) to Silver Filigree exports (90)?",
+"opts": ["13 : 9", "9 : 13", "7 : 5", "5 : 3"],
+"ans": 0,
+"tag": "Table DI • Ratio"
+},
+{
+"passageTitle": "📊 Data Table 35: Annual Handicraft Exports (in ₹ Crores) Across 4 Crafts",
+"passage": "Craft Type | 2021 | 2022 | 2023 | 2024 | Total\nPattachitra| 24   | 30   | 36   | 40   | 130\nSambalpuri | 40   | 48   | 52   | 60   | 200\nSilver Filigree| 16| 20   | 24   | 30   | 90\nTerracotta | 10   | 12   | 18   | 20   | 60",
+"q": "In 2024, what is the total export value across all four crafts combined?",
+"opts": ["₹130 Cr", "₹135 Cr", "₹140 Cr", "₹145 Cr"],
+"ans": 2,
+"tag": "Table DI • 2024 Sum"
+},
+{
+"passageTitle": "📊 Data Table 35: Annual Handicraft Exports (in ₹ Crores) Across 4 Crafts",
+"passage": "Craft Type | 2021 | 2022 | 2023 | 2024 | Total\nPattachitra| 24   | 30   | 36   | 40   | 130\nSambalpuri | 40   | 48   | 52   | 60   | 200\nSilver Filigree| 16| 20   | 24   | 30   | 90\nTerracotta | 10   | 12   | 18   | 20   | 60",
+"q": "In 2024, what percentage of the ₹140 Cr total exports came from Sambalpuri craft (₹60 Cr)?",
+"opts": ["40.00%", "42.86%", "45.00%", "46.50%"],
+"ans": 1,
+"tag": "Table DI • Percentage Share"
+},
+{
+"passageTitle": "📊 Data Table 35: Annual Handicraft Exports (in ₹ Crores) Across 4 Crafts",
+"passage": "Craft Type | 2021 | 2022 | 2023 | 2024 | Total\nPattachitra| 24   | 30   | 36   | 40   | 130\nSambalpuri | 40   | 48   | 52   | 60   | 200\nSilver Filigree| 16| 20   | 24   | 30   | 90\nTerracotta | 10   | 12   | 18   | 20   | 60",
+"q": "What is the difference between total 4-year Sambalpuri exports (200) and Silver Filigree exports (90)?",
+"opts": ["₹100 Cr", "₹105 Cr", "₹110 Cr", "₹115 Cr"],
+"ans": 2,
+"tag": "Table DI • Difference"
+},
+{
+"passageTitle": "📊 Data Table 35: Annual Handicraft Exports (in ₹ Crores) Across 4 Crafts",
+"passage": "Craft Type | 2021 | 2022 | 2023 | 2024 | Total\nPattachitra| 24   | 30   | 36   | 40   | 130\nSambalpuri | 40   | 48   | 52   | 60   | 200\nSilver Filigree| 16| 20   | 24   | 30   | 90\nTerracotta | 10   | 12   | 18   | 20   | 60",
+"q": "What is the total export value across all four crafts in 2021?",
+"opts": ["₹85 Cr", "₹90 Cr", "₹95 Cr", "₹100 Cr"],
+"ans": 1,
+"tag": "Table DI • 2021 Sum"
+},
+{
+"passageTitle": "📊 Data Table 35: Annual Handicraft Exports (in ₹ Crores) Across 4 Crafts",
+"passage": "Craft Type | 2021 | 2022 | 2023 | 2024 | Total\nPattachitra| 24   | 30   | 36   | 40   | 130\nSambalpuri | 40   | 48   | 52   | 60   | 200\nSilver Filigree| 16| 20   | 24   | 30   | 90\nTerracotta | 10   | 12   | 18   | 20   | 60",
+"q": "What is the average total annual export value per year across 2021–2024?",
+"opts": ["₹115 Cr", "₹120 Cr", "₹125 Cr", "₹130 Cr"],
+"ans": 1,
+"tag": "Table DI • Average"
+},
+{
+"passageTitle": "📊 Data Table 35: Annual Handicraft Exports (in ₹ Crores) Across 4 Crafts",
+"passage": "Craft Type | 2021 | 2022 | 2023 | 2024 | Total\nPattachitra| 24   | 30   | 36   | 40   | 130\nSambalpuri | 40   | 48   | 52   | 60   | 200\nSilver Filigree| 16| 20   | 24   | 30   | 90\nTerracotta | 10   | 12   | 18   | 20   | 60",
+"q": "In 2023, what is the total export value across all four crafts?",
+"opts": ["₹120 Cr", "₹125 Cr", "₹130 Cr", "₹135 Cr"],
+"ans": 2,
+"tag": "Table DI • 2023 Sum"
+}
+]
+}
+}
