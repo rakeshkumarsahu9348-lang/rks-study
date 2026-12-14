@@ -1,0 +1,418 @@
+{
+"app": "RKS study (UGC/NET/JRF)",
+"paperKey": "paper1",
+"unitNumber": 3,
+"unitTitle": "Unit 3: Comprehension (Part 2: Sets 6-10)",
+"sets": {
+"6": [
+{
+"passageTitle": "📖 Passage 6: Citizen Science & Community Environmental Monitoring",
+"passage": "Citizen science enlists everyday volunteers—students, farmers, birdwatchers, and neighborhood residents—to collaborate with professional researchers in gathering large-scale ecological and weather data. Using smartphone apps, low-cost air-quality sensors, and rainfall gauges, citizen scientists track migratory bird routes, monitor local river water quality, and map pollinator populations across vast regions impossible for small university teams to cover alone. When paired with clear data-validation protocols, citizen science not only accelerates scientific discovery but also deepens public environmental stewardship and scientific literacy.",
+"q": "Who participates as 'citizen scientists' according to the passage?",
+"opts": ["Only Nobel Prize laureates", "Everyday volunteers such as students, farmers, birdwatchers, and local residents", "Exclusively government ministers", "Only astronauts"],
+"ans": 1,
+"tag": "Reading Comprehension"
+},
+{
+"passageTitle": "📖 Passage 6: Citizen Science & Community Environmental Monitoring",
+"passage": "Citizen science enlists everyday volunteers—students, farmers, birdwatchers, and neighborhood residents—to collaborate with professional researchers in gathering large-scale ecological and weather data. Using smartphone apps, low-cost air-quality sensors, and rainfall gauges, citizen scientists track migratory bird routes, monitor local river water quality, and map pollinator populations across vast regions impossible for small university teams to cover alone. When paired with clear data-validation protocols, citizen science not only accelerates scientific discovery but also deepens public environmental stewardship and scientific literacy.",
+"q": "Why is citizen science especially valuable for ecological and weather research?",
+"opts": ["Because university teams are forbidden from going outdoors", "Because volunteers can collect data across vast geographic areas impossible for small research teams to cover alone", "Because sensors never need calibration", "Because birds only fly near cities"],
+"ans": 1,
+"tag": "Reading Comprehension"
+},
+{
+"passageTitle": "📖 Passage 6: Citizen Science & Community Environmental Monitoring",
+"passage": "Citizen science enlists everyday volunteers—students, farmers, birdwatchers, and neighborhood residents—to collaborate with professional researchers in gathering large-scale ecological and weather data. Using smartphone apps, low-cost air-quality sensors, and rainfall gauges, citizen scientists track migratory bird routes, monitor local river water quality, and map pollinator populations across vast regions impossible for small university teams to cover alone. When paired with clear data-validation protocols, citizen science not only accelerates scientific discovery but also deepens public environmental stewardship and scientific literacy.",
+"q": "Which tools are mentioned as aiding citizen scientists in data collection?",
+"opts": ["Heavy space telescopes", "Smartphone apps, low-cost air-quality sensors, and rainfall gauges", "Submarines and nuclear reactors", "Typewriters and carbon paper"],
+"ans": 1,
+"tag": "Reading Comprehension"
+},
+{
+"passageTitle": "📖 Passage 6: Citizen Science & Community Environmental Monitoring",
+"passage": "Citizen science enlists everyday volunteers—students, farmers, birdwatchers, and neighborhood residents—to collaborate with professional researchers in gathering large-scale ecological and weather data. Using smartphone apps, low-cost air-quality sensors, and rainfall gauges, citizen scientists track migratory bird routes, monitor local river water quality, and map pollinator populations across vast regions impossible for small university teams to cover alone. When paired with clear data-validation protocols, citizen science not only accelerates scientific discovery but also deepens public environmental stewardship and scientific literacy.",
+"q": "What safeguard is necessary to ensure volunteer-collected observations remain scientifically reliable?",
+"opts": ["Clear data-validation protocols", "Hiding all observations from experts", "Deleting half of the records", "Banning smartphone cameras"],
+"ans": 0,
+"tag": "Inference"
+},
+{
+"passageTitle": "📖 Passage 6: Citizen Science & Community Environmental Monitoring",
+"passage": "Citizen science enlists everyday volunteers—students, farmers, birdwatchers, and neighborhood residents—to collaborate with professional researchers in gathering large-scale ecological and weather data. Using smartphone apps, low-cost air-quality sensors, and rainfall gauges, citizen scientists track migratory bird routes, monitor local river water quality, and map pollinator populations across vast regions impossible for small university teams to cover alone. When paired with clear data-validation protocols, citizen science not only accelerates scientific discovery but also deepens public environmental stewardship and scientific literacy.",
+"q": "In the first sentence, the word 'enlists' most closely means:",
+"opts": ["Excludes or bans", "Engages or recruits for active participation", "Punishes severely", "Ignores"],
+"ans": 1,
+"tag": "Vocabulary in Context"
+},
+{
+"passageTitle": "📖 Passage 6: Citizen Science & Community Environmental Monitoring",
+"passage": "Citizen science enlists everyday volunteers—students, farmers, birdwatchers, and neighborhood residents—to collaborate with professional researchers in gathering large-scale ecological and weather data. Using smartphone apps, low-cost air-quality sensors, and rainfall gauges, citizen scientists track migratory bird routes, monitor local river water quality, and map pollinator populations across vast regions impossible for small university teams to cover alone. When paired with clear data-validation protocols, citizen science not only accelerates scientific discovery but also deepens public environmental stewardship and scientific literacy.",
+"q": "Besides accelerating scientific discovery, what social benefit does citizen science produce?",
+"opts": ["It deepens public environmental stewardship and scientific literacy", "It eliminates the need for schools", "It increases commercial mining", "It reduces smartphone battery life"],
+"ans": 0,
+"tag": "Reading Comprehension"
+},
+{
+"passageTitle": "📖 Passage 6: Citizen Science & Community Environmental Monitoring",
+"passage": "Citizen science enlists everyday volunteers—students, farmers, birdwatchers, and neighborhood residents—to collaborate with professional researchers in gathering large-scale ecological and weather data. Using smartphone apps, low-cost air-quality sensors, and rainfall gauges, citizen scientists track migratory bird routes, monitor local river water quality, and map pollinator populations across vast regions impossible for small university teams to cover alone. When paired with clear data-validation protocols, citizen science not only accelerates scientific discovery but also deepens public environmental stewardship and scientific literacy.",
+"q": "In the final sentence, 'stewardship' means:",
+"opts": ["Responsible care and protection of the environment", "Reckless exploitation of forests", "Financial accounting", "Ship navigation"],
+"ans": 0,
+"tag": "Vocabulary in Context"
+},
+{
+"passageTitle": "📖 Passage 6: Citizen Science & Community Environmental Monitoring",
+"passage": "Citizen science enlists everyday volunteers—students, farmers, birdwatchers, and neighborhood residents—to collaborate with professional researchers in gathering large-scale ecological and weather data. Using smartphone apps, low-cost air-quality sensors, and rainfall gauges, citizen scientists track migratory bird routes, monitor local river water quality, and map pollinator populations across vast regions impossible for small university teams to cover alone. When paired with clear data-validation protocols, citizen science not only accelerates scientific discovery but also deepens public environmental stewardship and scientific literacy.",
+"q": "What can be inferred about students who participate in local river or bird monitoring projects?",
+"opts": ["They gain firsthand experiential scientific skills and stronger care for local ecosystems", "They lose interest in biology", "They replace professional ecologists completely", "They cannot use digital tools"],
+"ans": 0,
+"tag": "Inference"
+},
+{
+"passageTitle": "📖 Passage 6: Citizen Science & Community Environmental Monitoring",
+"passage": "Citizen science enlists everyday volunteers—students, farmers, birdwatchers, and neighborhood residents—to collaborate with professional researchers in gathering large-scale ecological and weather data. Using smartphone apps, low-cost air-quality sensors, and rainfall gauges, citizen scientists track migratory bird routes, monitor local river water quality, and map pollinator populations across vast regions impossible for small university teams to cover alone. When paired with clear data-validation protocols, citizen science not only accelerates scientific discovery but also deepens public environmental stewardship and scientific literacy.",
+"q": "The tone of the passage is:",
+"opts": ["Enthusiastic, informative, and constructive", "Hostile to amateur volunteers", "Sarcastic", "Pessimistic"],
+"ans": 0,
+"tag": "Tone & Attitude"
+},
+{
+"passageTitle": "📖 Passage 6: Citizen Science & Community Environmental Monitoring",
+"passage": "Citizen science enlists everyday volunteers—students, farmers, birdwatchers, and neighborhood residents—to collaborate with professional researchers in gathering large-scale ecological and weather data. Using smartphone apps, low-cost air-quality sensors, and rainfall gauges, citizen scientists track migratory bird routes, monitor local river water quality, and map pollinator populations across vast regions impossible for small university teams to cover alone. When paired with clear data-validation protocols, citizen science not only accelerates scientific discovery but also deepens public environmental stewardship and scientific literacy.",
+"q": "Which title best summarizes the passage?",
+"opts": ["Citizen Science: Public Participation in Ecological Research", "How to Manufacture Rain Gauges", "Why Migratory Birds Avoid Cities", "History of University Laboratories"],
+"ans": 0,
+"tag": "Main Idea"
+}
+],
+"7": [
+{
+"passageTitle": "📖 Passage 7: The Psychology of Sleep & Memory Consolidation",
+"passage": "Students often sacrifice sleep during examination weeks in the mistaken belief that extra late-night cramming maximizes retention. Neuroscience reveals the exact opposite: during deep slow-wave sleep and rapid-eye-movement (REM) sleep, the brain actively replays newly acquired neural patterns, transfers fragile short-term memories from the hippocampus to the neocortex for durable storage, and clears metabolic waste products. Chronic sleep deprivation impairs attention, weakens problem-solving creativity, and undermines the very memory consolidation learners seek to achieve.",
+"q": "What common mistake do students make during examination weeks according to the passage?",
+"opts": ["Sleeping for 12 hours daily", "Sacrificing sleep for late-night cramming in the false belief it boosts retention", "Taking short afternoon walks", "Drinking water between study sessions"],
+"ans": 1,
+"tag": "Reading Comprehension"
+},
+{
+"passageTitle": "📖 Passage 7: The Psychology of Sleep & Memory Consolidation",
+"passage": "Students often sacrifice sleep during examination weeks in the mistaken belief that extra late-night cramming maximizes retention. Neuroscience reveals the exact opposite: during deep slow-wave sleep and rapid-eye-movement (REM) sleep, the brain actively replays newly acquired neural patterns, transfers fragile short-term memories from the hippocampus to the neocortex for durable storage, and clears metabolic waste products. Chronic sleep deprivation impairs attention, weakens problem-solving creativity, and undermines the very memory consolidation learners seek to achieve.",
+"q": "Which two sleep stages are specifically mentioned as vital for memory processing?",
+"opts": ["Light dozing and daytime napping", "Deep slow-wave sleep and rapid-eye-movement (REM) sleep", "Insomnia and sleepwalking", "Micro-sleep and snoring"],
+"ans": 1,
+"tag": "Reading Comprehension"
+},
+{
+"passageTitle": "📖 Passage 7: The Psychology of Sleep & Memory Consolidation",
+"passage": "Students often sacrifice sleep during examination weeks in the mistaken belief that extra late-night cramming maximizes retention. Neuroscience reveals the exact opposite: during deep slow-wave sleep and rapid-eye-movement (REM) sleep, the brain actively replays newly acquired neural patterns, transfers fragile short-term memories from the hippocampus to the neocortex for durable storage, and clears metabolic waste products. Chronic sleep deprivation impairs attention, weakens problem-solving creativity, and undermines the very memory consolidation learners seek to achieve.",
+"q": "Where are fragile short-term memories transferred during sleep for durable long-term storage?",
+"opts": ["From the neocortex to the spinal cord", "From the hippocampus to the neocortex", "From the lungs to the heart", "From the eyes to the ears"],
+"ans": 1,
+"tag": "Reading Comprehension"
+},
+{
+"passageTitle": "📖 Passage 7: The Psychology of Sleep & Memory Consolidation",
+"passage": "Students often sacrifice sleep during examination weeks in the mistaken belief that extra late-night cramming maximizes retention. Neuroscience reveals the exact opposite: during deep slow-wave sleep and rapid-eye-movement (REM) sleep, the brain actively replays newly acquired neural patterns, transfers fragile short-term memories from the hippocampus to the neocortex for durable storage, and clears metabolic waste products. Chronic sleep deprivation impairs attention, weakens problem-solving creativity, and undermines the very memory consolidation learners seek to achieve.",
+"q": "What negative effects does chronic sleep deprivation have on learners?",
+"opts": ["It sharpens focus and doubles memory speed", "It impairs attention, weakens problem-solving creativity, and undermines memory consolidation", "It eliminates exam anxiety permanently", "It increases physical height"],
+"ans": 1,
+"tag": "Reading Comprehension"
+},
+{
+"passageTitle": "📖 Passage 7: The Psychology of Sleep & Memory Consolidation",
+"passage": "Students often sacrifice sleep during examination weeks in the mistaken belief that extra late-night cramming maximizes retention. Neuroscience reveals the exact opposite: during deep slow-wave sleep and rapid-eye-movement (REM) sleep, the brain actively replays newly acquired neural patterns, transfers fragile short-term memories from the hippocampus to the neocortex for durable storage, and clears metabolic waste products. Chronic sleep deprivation impairs attention, weakens problem-solving creativity, and undermines the very memory consolidation learners seek to achieve.",
+"q": "In the final sentence, the word 'undermines' most closely means:",
+"opts": ["Strengthens or supports", "Weakens or sabotages", "Measures accurately", "Celebrates"],
+"ans": 1,
+"tag": "Vocabulary in Context"
+},
+{
+"passageTitle": "📖 Passage 7: The Psychology of Sleep & Memory Consolidation",
+"passage": "Students often sacrifice sleep during examination weeks in the mistaken belief that extra late-night cramming maximizes retention. Neuroscience reveals the exact opposite: during deep slow-wave sleep and rapid-eye-movement (REM) sleep, the brain actively replays newly acquired neural patterns, transfers fragile short-term memories from the hippocampus to the neocortex for durable storage, and clears metabolic waste products. Chronic sleep deprivation impairs attention, weakens problem-solving creativity, and undermines the very memory consolidation learners seek to achieve.",
+"q": "What does 'consolidation' mean in the context of memory?",
+"opts": ["Forgetting facts immediately", "Stabilizing and strengthening newly learned memories into durable storage", "Deleting brain cells", "Writing notes faster"],
+"ans": 1,
+"tag": "Vocabulary in Context"
+},
+{
+"passageTitle": "📖 Passage 7: The Psychology of Sleep & Memory Consolidation",
+"passage": "Students often sacrifice sleep during examination weeks in the mistaken belief that extra late-night cramming maximizes retention. Neuroscience reveals the exact opposite: during deep slow-wave sleep and rapid-eye-movement (REM) sleep, the brain actively replays newly acquired neural patterns, transfers fragile short-term memories from the hippocampus to the neocortex for durable storage, and clears metabolic waste products. Chronic sleep deprivation impairs attention, weakens problem-solving creativity, and undermines the very memory consolidation learners seek to achieve.",
+"q": "Based on the passage, which study routine would produce the best exam performance?",
+"opts": ["Pulling an all-nighter with zero sleep before the exam", "Consistent daytime study paired with regular, adequate nightly sleep", "Studying only for 10 minutes once a month", "Skipping sleep for three days straight"],
+"ans": 1,
+"tag": "Inference"
+},
+{
+"passageTitle": "📖 Passage 7: The Psychology of Sleep & Memory Consolidation",
+"passage": "Students often sacrifice sleep during examination weeks in the mistaken belief that extra late-night cramming maximizes retention. Neuroscience reveals the exact opposite: during deep slow-wave sleep and rapid-eye-movement (REM) sleep, the brain actively replays newly acquired neural patterns, transfers fragile short-term memories from the hippocampus to the neocortex for durable storage, and clears metabolic waste products. Chronic sleep deprivation impairs attention, weakens problem-solving creativity, and undermines the very memory consolidation learners seek to achieve.",
+"q": "Besides memory transfer, what housekeeping function does the brain perform during sleep?",
+"opts": ["It clears metabolic waste products", "It stops blood circulation", "It shrinks the skull", "It forgets the student's name"],
+"ans": 0,
+"tag": "Reading Comprehension"
+},
+{
+"passageTitle": "📖 Passage 7: The Psychology of Sleep & Memory Consolidation",
+"passage": "Students often sacrifice sleep during examination weeks in the mistaken belief that extra late-night cramming maximizes retention. Neuroscience reveals the exact opposite: during deep slow-wave sleep and rapid-eye-movement (REM) sleep, the brain actively replays newly acquired neural patterns, transfers fragile short-term memories from the hippocampus to the neocortex for durable storage, and clears metabolic waste products. Chronic sleep deprivation impairs attention, weakens problem-solving creativity, and undermines the very memory consolidation learners seek to achieve.",
+"q": "The author's tone in this passage is:",
+"opts": ["Scientific, informative, and advisory", "Mocking and cruel", "Uncertain and vague", "Purely poetic"],
+"ans": 0,
+"tag": "Tone & Attitude"
+},
+{
+"passageTitle": "📖 Passage 7: The Psychology of Sleep & Memory Consolidation",
+"passage": "Students often sacrifice sleep during examination weeks in the mistaken belief that extra late-night cramming maximizes retention. Neuroscience reveals the exact opposite: during deep slow-wave sleep and rapid-eye-movement (REM) sleep, the brain actively replays newly acquired neural patterns, transfers fragile short-term memories from the hippocampus to the neocortex for durable storage, and clears metabolic waste products. Chronic sleep deprivation impairs attention, weakens problem-solving creativity, and undermines the very memory consolidation learners seek to achieve.",
+"q": "Which title best expresses the central idea of the passage?",
+"opts": ["Why Adequate Sleep Is Essential for Memory and Exam Success", "How to Stay Awake for 72 Hours", "History of Alarm Clocks", "Why Hippocampus Size Never Changes"],
+"ans": 0,
+"tag": "Main Idea"
+}
+],
+"8": [
+{
+"passageTitle": "📖 Passage 8: Vernacular Architecture & Climate-Responsive Design",
+"passage": "Long before electric air conditioners and steel-and-glass skyscrapers, vernacular architecture across India evolved ingenious climate-responsive solutions tailored to local geography. In hot, arid Rajasthan, thick sandstone walls, shaded courtyards, and intricately carved stone 'jalis' (latticed screens) accelerated cooling breezes while blocking harsh glare. In coastal and humid regions like Odisha and Kerala, steep pitched roofs with wide overhangs shed torrential monsoon rains and shaded mud-or-laterite walls. Modern sustainable architects increasingly revisit these time-tested passive cooling principles to slash building energy consumption.",
+"q": "What enabled traditional Indian vernacular buildings to stay comfortable without electric air conditioning?",
+"opts": ["Importing ice blocks from mountains", "Climate-responsive passive design tailored to local geography and weather", "Using thin glass walls on all sides", "Keeping windows sealed shut forever"],
+"ans": 1,
+"tag": "Reading Comprehension"
+},
+{
+"passageTitle": "📖 Passage 8: Vernacular Architecture & Climate-Responsive Design",
+"passage": "Long before electric air conditioners and steel-and-glass skyscrapers, vernacular architecture across India evolved ingenious climate-responsive solutions tailored to local geography. In hot, arid Rajasthan, thick sandstone walls, shaded courtyards, and intricately carved stone 'jalis' (latticed screens) accelerated cooling breezes while blocking harsh glare. In coastal and humid regions like Odisha and Kerala, steep pitched roofs with wide overhangs shed torrential monsoon rains and shaded mud-or-laterite walls. Modern sustainable architects increasingly revisit these time-tested passive cooling principles to slash building energy consumption.",
+"q": "How did stone 'jalis' function in traditional Rajasthani architecture?",
+"opts": ["They trapped heat inside rooms", "They accelerated cooling breezes while filtering out harsh solar glare", "They collected rainwater for swimming pools", "They supported heavy steel roofs"],
+"ans": 1,
+"tag": "Reading Comprehension"
+},
+{
+"passageTitle": "📖 Passage 8: Vernacular Architecture & Climate-Responsive Design",
+"passage": "Long before electric air conditioners and steel-and-glass skyscrapers, vernacular architecture across India evolved ingenious climate-responsive solutions tailored to local geography. In hot, arid Rajasthan, thick sandstone walls, shaded courtyards, and intricately carved stone 'jalis' (latticed screens) accelerated cooling breezes while blocking harsh glare. In coastal and humid regions like Odisha and Kerala, steep pitched roofs with wide overhangs shed torrential monsoon rains and shaded mud-or-laterite walls. Modern sustainable architects increasingly revisit these time-tested passive cooling principles to slash building energy consumption.",
+"q": "Why did traditional houses in Odisha and Kerala feature steep pitched roofs with wide overhangs?",
+"opts": ["To shed heavy monsoon rains quickly and shade walls from sun and rain", "To store snow during winter", "To support rooftop helipads", "To block sea breezes"],
+"ans": 0,
+"tag": "Reading Comprehension"
+},
+{
+"passageTitle": "📖 Passage 8: Vernacular Architecture & Climate-Responsive Design",
+"passage": "Long before electric air conditioners and steel-and-glass skyscrapers, vernacular architecture across India evolved ingenious climate-responsive solutions tailored to local geography. In hot, arid Rajasthan, thick sandstone walls, shaded courtyards, and intricately carved stone 'jalis' (latticed screens) accelerated cooling breezes while blocking harsh glare. In coastal and humid regions like Odisha and Kerala, steep pitched roofs with wide overhangs shed torrential monsoon rains and shaded mud-or-laterite walls. Modern sustainable architects increasingly revisit these time-tested passive cooling principles to slash building energy consumption.",
+"q": "In the first sentence, 'vernacular architecture' refers to:",
+"opts": ["Imported European palace designs", "Traditional local building styles constructed with regional materials and adapted to local climate", "Temporary plastic tents", "Underwater tunnels"],
+"ans": 1,
+"tag": "Vocabulary in Context"
+},
+{
+"passageTitle": "📖 Passage 8: Vernacular Architecture & Climate-Responsive Design",
+"passage": "Long before electric air conditioners and steel-and-glass skyscrapers, vernacular architecture across India evolved ingenious climate-responsive solutions tailored to local geography. In hot, arid Rajasthan, thick sandstone walls, shaded courtyards, and intricately carved stone 'jalis' (latticed screens) accelerated cooling breezes while blocking harsh glare. In coastal and humid regions like Odisha and Kerala, steep pitched roofs with wide overhangs shed torrential monsoon rains and shaded mud-or-laterite walls. Modern sustainable architects increasingly revisit these time-tested passive cooling principles to slash building energy consumption.",
+"q": "Why are modern sustainable architects studying traditional vernacular buildings?",
+"opts": ["To copy decorative paint colors only", "To apply passive cooling and climate-adaptive principles that dramatically cut building energy consumption", "To ban modern engineering", "To replace stone with plastic"],
+"ans": 1,
+"tag": "Inference"
+},
+{
+"passageTitle": "📖 Passage 8: Vernacular Architecture & Climate-Responsive Design",
+"passage": "Long before electric air conditioners and steel-and-glass skyscrapers, vernacular architecture across India evolved ingenious climate-responsive solutions tailored to local geography. In hot, arid Rajasthan, thick sandstone walls, shaded courtyards, and intricately carved stone 'jalis' (latticed screens) accelerated cooling breezes while blocking harsh glare. In coastal and humid regions like Odisha and Kerala, steep pitched roofs with wide overhangs shed torrential monsoon rains and shaded mud-or-laterite walls. Modern sustainable architects increasingly revisit these time-tested passive cooling principles to slash building energy consumption.",
+"q": "What does 'torrential' mean in the third sentence?",
+"opts": ["Light and drizzling", "Heavy, pouring, and intense", "Completely dry", "Frozen"],
+"ans": 1,
+"tag": "Vocabulary in Context"
+},
+{
+"passageTitle": "📖 Passage 8: Vernacular Architecture & Climate-Responsive Design",
+"passage": "Long before electric air conditioners and steel-and-glass skyscrapers, vernacular architecture across India evolved ingenious climate-responsive solutions tailored to local geography. In hot, arid Rajasthan, thick sandstone walls, shaded courtyards, and intricately carved stone 'jalis' (latticed screens) accelerated cooling breezes while blocking harsh glare. In coastal and humid regions like Odisha and Kerala, steep pitched roofs with wide overhangs shed torrential monsoon rains and shaded mud-or-laterite walls. Modern sustainable architects increasingly revisit these time-tested passive cooling principles to slash building energy consumption.",
+"q": "What can be inferred from comparing Rajasthan's flat/courtyard sandstone homes with Kerala's steep-roofed laterite homes?",
+"opts": ["One uniform building design works identically in every climate", "Effective sustainable architecture adapts directly to regional rainfall, temperature, and humidity", "Sandstone is only found in Kerala", "Monsoon rains never reach coastal India"],
+"ans": 1,
+"tag": "Inference"
+},
+{
+"passageTitle": "📖 Passage 8: Vernacular Architecture & Climate-Responsive Design",
+"passage": "Long before electric air conditioners and steel-and-glass skyscrapers, vernacular architecture across India evolved ingenious climate-responsive solutions tailored to local geography. In hot, arid Rajasthan, thick sandstone walls, shaded courtyards, and intricately carved stone 'jalis' (latticed screens) accelerated cooling breezes while blocking harsh glare. In coastal and humid regions like Odisha and Kerala, steep pitched roofs with wide overhangs shed torrential monsoon rains and shaded mud-or-laterite walls. Modern sustainable architects increasingly revisit these time-tested passive cooling principles to slash building energy consumption.",
+"q": "Which material is mentioned alongside mud in coastal vernacular walls?",
+"opts": ["Laterite", "Fiberglass", "Aluminum", "Marble"],
+"ans": 0,
+"tag": "Reading Comprehension"
+},
+{
+"passageTitle": "📖 Passage 8: Vernacular Architecture & Climate-Responsive Design",
+"passage": "Long before electric air conditioners and steel-and-glass skyscrapers, vernacular architecture across India evolved ingenious climate-responsive solutions tailored to local geography. In hot, arid Rajasthan, thick sandstone walls, shaded courtyards, and intricately carved stone 'jalis' (latticed screens) accelerated cooling breezes while blocking harsh glare. In coastal and humid regions like Odisha and Kerala, steep pitched roofs with wide overhangs shed torrential monsoon rains and shaded mud-or-laterite walls. Modern sustainable architects increasingly revisit these time-tested passive cooling principles to slash building energy consumption.",
+"q": "The author's attitude toward traditional Indian architecture is:",
+"opts": ["Admiring and forward-looking", "Contemptuous", "Indifferent", "Confused"],
+"ans": 0,
+"tag": "Tone & Attitude"
+},
+{
+"passageTitle": "📖 Passage 8: Vernacular Architecture & Climate-Responsive Design",
+"passage": "Long before electric air conditioners and steel-and-glass skyscrapers, vernacular architecture across India evolved ingenious climate-responsive solutions tailored to local geography. In hot, arid Rajasthan, thick sandstone walls, shaded courtyards, and intricately carved stone 'jalis' (latticed screens) accelerated cooling breezes while blocking harsh glare. In coastal and humid regions like Odisha and Kerala, steep pitched roofs with wide overhangs shed torrential monsoon rains and shaded mud-or-laterite walls. Modern sustainable architects increasingly revisit these time-tested passive cooling principles to slash building energy consumption.",
+"q": "Which title best summarizes the passage?",
+"opts": ["Climate-Responsive Wisdom in Indian Vernacular Architecture", "How to Install Central Air Conditioning", "Why Skyscrapers Need More Glass", "A Guide to Desert Tourism"],
+"ans": 0,
+"tag": "Main Idea"
+}
+],
+"9": [
+{
+"passageTitle": "📖 Passage 9: Financial Literacy & Rural Digital Inclusion",
+"passage": "The rapid expansion of mobile banking and Unified Payments Interface (UPI) platforms has brought formal financial transactions to millions of previously unbanked citizens in rural and semi-urban areas. Yet access to a bank account or payment app alone does not guarantee financial security. Without foundational financial literacy—understanding interest rates, budgeting, insurance protection, and how to recognize digital fraud or phishing links—first-time digital users remain vulnerable to predatory micro-loans and cyber scams. Integrating practical financial education into schools and community self-help groups is therefore vital.",
+"q": "What technological shift has brought formal financial transactions to millions of previously unbanked citizens?",
+"opts": ["Paper cheque books", "Mobile banking and Unified Payments Interface (UPI) platforms", "Gold coin minting", "Postal telegrams"],
+"ans": 1,
+"tag": "Reading Comprehension"
+},
+{
+"passageTitle": "📖 Passage 9: Financial Literacy & Rural Digital Inclusion",
+"passage": "The rapid expansion of mobile banking and Unified Payments Interface (UPI) platforms has brought formal financial transactions to millions of previously unbanked citizens in rural and semi-urban areas. Yet access to a bank account or payment app alone does not guarantee financial security. Without foundational financial literacy—understanding interest rates, budgeting, insurance protection, and how to recognize digital fraud or phishing links—first-time digital users remain vulnerable to predatory micro-loans and cyber scams. Integrating practical financial education into schools and community self-help groups is therefore vital.",
+"q": "Why does mere access to a payment app fail to guarantee financial security?",
+"opts": ["Because UPI apps do not work on Sundays", "Because without financial literacy, new users remain vulnerable to predatory loans and cyber fraud", "Because banks charge ₹1,000 per transaction", "Because smartphones cannot store contacts"],
+"ans": 1,
+"tag": "Reading Comprehension"
+},
+{
+"passageTitle": "📖 Passage 9: Financial Literacy & Rural Digital Inclusion",
+"passage": "The rapid expansion of mobile banking and Unified Payments Interface (UPI) platforms has brought formal financial transactions to millions of previously unbanked citizens in rural and semi-urban areas. Yet access to a bank account or payment app alone does not guarantee financial security. Without foundational financial literacy—understanding interest rates, budgeting, insurance protection, and how to recognize digital fraud or phishing links—first-time digital users remain vulnerable to predatory micro-loans and cyber scams. Integrating practical financial education into schools and community self-help groups is therefore vital.",
+"q": "Which components of foundational financial literacy are listed in the passage?",
+"opts": ["Stock market day-trading only", "Understanding interest rates, budgeting, insurance protection, and spotting digital fraud/phishing", "Memorizing bank branch addresses", "Collecting foreign currency notes"],
+"ans": 1,
+"tag": "Reading Comprehension"
+},
+{
+"passageTitle": "📖 Passage 9: Financial Literacy & Rural Digital Inclusion",
+"passage": "The rapid expansion of mobile banking and Unified Payments Interface (UPI) platforms has brought formal financial transactions to millions of previously unbanked citizens in rural and semi-urban areas. Yet access to a bank account or payment app alone does not guarantee financial security. Without foundational financial literacy—understanding interest rates, budgeting, insurance protection, and how to recognize digital fraud or phishing links—first-time digital users remain vulnerable to predatory micro-loans and cyber scams. Integrating practical financial education into schools and community self-help groups is therefore vital.",
+"q": "Where does the author recommend integrating practical financial education?",
+"opts": ["Only in corporate boardrooms", "Into schools and community self-help groups", "Exclusively in foreign universities", "Inside cinema theatres"],
+"ans": 1,
+"tag": "Reading Comprehension"
+},
+{
+"passageTitle": "📖 Passage 9: Financial Literacy & Rural Digital Inclusion",
+"passage": "The rapid expansion of mobile banking and Unified Payments Interface (UPI) platforms has brought formal financial transactions to millions of previously unbanked citizens in rural and semi-urban areas. Yet access to a bank account or payment app alone does not guarantee financial security. Without foundational financial literacy—understanding interest rates, budgeting, insurance protection, and how to recognize digital fraud or phishing links—first-time digital users remain vulnerable to predatory micro-loans and cyber scams. Integrating practical financial education into schools and community self-help groups is therefore vital.",
+"q": "In the third sentence, 'predatory micro-loans' refers to:",
+"opts": ["Zero-interest government scholarships", "Exploitative small loans charging abusive hidden fees or exorbitant interest rates", "Free bank savings accounts", "Agricultural crop subsidies"],
+"ans": 1,
+"tag": "Vocabulary in Context"
+},
+{
+"passageTitle": "📖 Passage 9: Financial Literacy & Rural Digital Inclusion",
+"passage": "The rapid expansion of mobile banking and Unified Payments Interface (UPI) platforms has brought formal financial transactions to millions of previously unbanked citizens in rural and semi-urban areas. Yet access to a bank account or payment app alone does not guarantee financial security. Without foundational financial literacy—understanding interest rates, budgeting, insurance protection, and how to recognize digital fraud or phishing links—first-time digital users remain vulnerable to predatory micro-loans and cyber scams. Integrating practical financial education into schools and community self-help groups is therefore vital.",
+"q": "What does 'vulnerable' mean in the third sentence?",
+"opts": ["Completely immune", "Exposed to the possibility of being harmed or exploited", "Wealthy and powerful", "Invisible"],
+"ans": 1,
+"tag": "Vocabulary in Context"
+},
+{
+"passageTitle": "📖 Passage 9: Financial Literacy & Rural Digital Inclusion",
+"passage": "The rapid expansion of mobile banking and Unified Payments Interface (UPI) platforms has brought formal financial transactions to millions of previously unbanked citizens in rural and semi-urban areas. Yet access to a bank account or payment app alone does not guarantee financial security. Without foundational financial literacy—understanding interest rates, budgeting, insurance protection, and how to recognize digital fraud or phishing links—first-time digital users remain vulnerable to predatory micro-loans and cyber scams. Integrating practical financial education into schools and community self-help groups is therefore vital.",
+"q": "Why are 'community self-help groups' (SHGs) effective channels for financial literacy?",
+"opts": ["Because they foster peer trust, collective saving habits, and practical grass-roots learning among rural households", "Because they ban mobile phones", "Because they operate only in foreign countries", "Because they replace all banks"],
+"ans": 0,
+"tag": "Inference"
+},
+{
+"passageTitle": "📖 Passage 9: Financial Literacy & Rural Digital Inclusion",
+"passage": "The rapid expansion of mobile banking and Unified Payments Interface (UPI) platforms has brought formal financial transactions to millions of previously unbanked citizens in rural and semi-urban areas. Yet access to a bank account or payment app alone does not guarantee financial security. Without foundational financial literacy—understanding interest rates, budgeting, insurance protection, and how to recognize digital fraud or phishing links—first-time digital users remain vulnerable to predatory micro-loans and cyber scams. Integrating practical financial education into schools and community self-help groups is therefore vital.",
+"q": "What can be inferred about a user who knows how to spot 'phishing links'?",
+"opts": ["They are less likely to accidentally share OTPs or PINs with online fraudsters", "They will never use digital payments", "They can hack bank servers", "They do not need a bank account"],
+"ans": 0,
+"tag": "Inference"
+},
+{
+"passageTitle": "📖 Passage 9: Financial Literacy & Rural Digital Inclusion",
+"passage": "The rapid expansion of mobile banking and Unified Payments Interface (UPI) platforms has brought formal financial transactions to millions of previously unbanked citizens in rural and semi-urban areas. Yet access to a bank account or payment app alone does not guarantee financial security. Without foundational financial literacy—understanding interest rates, budgeting, insurance protection, and how to recognize digital fraud or phishing links—first-time digital users remain vulnerable to predatory micro-loans and cyber scams. Integrating practical financial education into schools and community self-help groups is therefore vital.",
+"q": "The author's tone is best described as:",
+"opts": ["Pragmatic, protective, and constructive", "Anti-technology and reactionary", "Humorous", "Indifferent"],
+"ans": 0,
+"tag": "Tone & Attitude"
+},
+{
+"passageTitle": "📖 Passage 9: Financial Literacy & Rural Digital Inclusion",
+"passage": "The rapid expansion of mobile banking and Unified Payments Interface (UPI) platforms has brought formal financial transactions to millions of previously unbanked citizens in rural and semi-urban areas. Yet access to a bank account or payment app alone does not guarantee financial security. Without foundational financial literacy—understanding interest rates, budgeting, insurance protection, and how to recognize digital fraud or phishing links—first-time digital users remain vulnerable to predatory micro-loans and cyber scams. Integrating practical financial education into schools and community self-help groups is therefore vital.",
+"q": "Which title best captures the central idea of the passage?",
+"opts": ["Pairing Digital Payment Access with Financial Literacy for True Inclusion", "Why Cash Should Replace All Mobile Apps", "How to Design Smartphone Screens", "History of Paper Currency"],
+"ans": 0,
+"tag": "Main Idea"
+}
+],
+"10": [
+{
+"passageTitle": "📖 Passage 10: Slow Reading & Deep Comprehension in the Age of Distraction",
+"passage": "Constant exposure to rapid-scroll social media feeds and fragmented notifications has conditioned many readers to skim text superficially in search of quick keywords. While skimming works for checking train schedules, complex philosophical, scientific, and literary texts demand 'deep reading'—a slower, contemplative mode of engagement involving inferential reasoning, analogical thinking, critical questioning, and emotional immersion. Cultivating uninterrupted daily reading habits protects cognitive patience and strengthens analytical writing.",
+"q": "How has constant exposure to rapid-scroll feeds affected many modern readers?",
+"opts": ["It has improved their patience for 500-page treatises", "It has conditioned them to skim superficially for quick keywords rather than reading deeply", "It has eliminated internet usage", "It has taught everyone speed-chess"],
+"ans": 1,
+"tag": "Reading Comprehension"
+},
+{
+"passageTitle": "📖 Passage 10: Slow Reading & Deep Comprehension in the Age of Distraction",
+"passage": "Constant exposure to rapid-scroll social media feeds and fragmented notifications has conditioned many readers to skim text superficially in search of quick keywords. While skimming works for checking train schedules, complex philosophical, scientific, and literary texts demand 'deep reading'—a slower, contemplative mode of engagement involving inferential reasoning, analogical thinking, critical questioning, and emotional immersion. Cultivating uninterrupted daily reading habits protects cognitive patience and strengthens analytical writing.",
+"q": "When does the author acknowledge that skimming is useful?",
+"opts": ["When analyzing complex philosophical arguments", "For practical quick lookups like checking train schedules", "When reading poetry for emotional depth", "When reviewing legal contracts"],
+"ans": 1,
+"tag": "Reading Comprehension"
+},
+{
+"passageTitle": "📖 Passage 10: Slow Reading & Deep Comprehension in the Age of Distraction",
+"passage": "Constant exposure to rapid-scroll social media feeds and fragmented notifications has conditioned many readers to skim text superficially in search of quick keywords. While skimming works for checking train schedules, complex philosophical, scientific, and literary texts demand 'deep reading'—a slower, contemplative mode of engagement involving inferential reasoning, analogical thinking, critical questioning, and emotional immersion. Cultivating uninterrupted daily reading habits protects cognitive patience and strengthens analytical writing.",
+"q": "Which cognitive processes are involved in 'deep reading' according to the passage?",
+"opts": ["Inferential reasoning, analogical thinking, critical questioning, and emotional immersion", "Clicking advertisements rapidly", "Memorizing page numbers only", "Skipping every second paragraph"],
+"ans": 0,
+"tag": "Reading Comprehension"
+},
+{
+"passageTitle": "📖 Passage 10: Slow Reading & Deep Comprehension in the Age of Distraction",
+"passage": "Constant exposure to rapid-scroll social media feeds and fragmented notifications has conditioned many readers to skim text superficially in search of quick keywords. While skimming works for checking train schedules, complex philosophical, scientific, and literary texts demand 'deep reading'—a slower, contemplative mode of engagement involving inferential reasoning, analogical thinking, critical questioning, and emotional immersion. Cultivating uninterrupted daily reading habits protects cognitive patience and strengthens analytical writing.",
+"q": "What benefits result from cultivating uninterrupted daily reading habits?",
+"opts": ["It protects cognitive patience and strengthens analytical writing", "It increases phone notifications", "It reduces vocabulary size", "It slows down typing speed"],
+"ans": 0,
+"tag": "Reading Comprehension"
+},
+{
+"passageTitle": "📖 Passage 10: Slow Reading & Deep Comprehension in the Age of Distraction",
+"passage": "Constant exposure to rapid-scroll social media feeds and fragmented notifications has conditioned many readers to skim text superficially in search of quick keywords. While skimming works for checking train schedules, complex philosophical, scientific, and literary texts demand 'deep reading'—a slower, contemplative mode of engagement involving inferential reasoning, analogical thinking, critical questioning, and emotional immersion. Cultivating uninterrupted daily reading habits protects cognitive patience and strengthens analytical writing.",
+"q": "In the second sentence, the word 'contemplative' most closely means:",
+"opts": ["Rushed and careless", "Thoughtful, reflective, and deeply attentive", "Loud and noisy", "Mechanical"],
+"ans": 1,
+"tag": "Vocabulary in Context"
+},
+{
+"passageTitle": "📖 Passage 10: Slow Reading & Deep Comprehension in the Age of Distraction",
+"passage": "Constant exposure to rapid-scroll social media feeds and fragmented notifications has conditioned many readers to skim text superficially in search of quick keywords. While skimming works for checking train schedules, complex philosophical, scientific, and literary texts demand 'deep reading'—a slower, contemplative mode of engagement involving inferential reasoning, analogical thinking, critical questioning, and emotional immersion. Cultivating uninterrupted daily reading habits protects cognitive patience and strengthens analytical writing.",
+"q": "Why does deep reading strengthen a student's 'analytical writing'?",
+"opts": ["Because internalized exposure to nuanced arguments, structure, and reasoning improves how one constructs written ideas", "Because reading copies text automatically", "Because writing requires no thinking", "Because short tweets teach essay structure"],
+"ans": 0,
+"tag": "Inference"
+},
+{
+"passageTitle": "📖 Passage 10: Slow Reading & Deep Comprehension in the Age of Distraction",
+"passage": "Constant exposure to rapid-scroll social media feeds and fragmented notifications has conditioned many readers to skim text superficially in search of quick keywords. While skimming works for checking train schedules, complex philosophical, scientific, and literary texts demand 'deep reading'—a slower, contemplative mode of engagement involving inferential reasoning, analogical thinking, critical questioning, and emotional immersion. Cultivating uninterrupted daily reading habits protects cognitive patience and strengthens analytical writing.",
+"q": "In the first sentence, 'fragmented' means:",
+"opts": ["Broken into disconnected bits and pieces", "Unified and continuous", "Written in cursive", "Encrypted"],
+"ans": 0,
+"tag": "Vocabulary in Context"
+},
+{
+"passageTitle": "📖 Passage 10: Slow Reading & Deep Comprehension in the Age of Distraction",
+"passage": "Constant exposure to rapid-scroll social media feeds and fragmented notifications has conditioned many readers to skim text superficially in search of quick keywords. While skimming works for checking train schedules, complex philosophical, scientific, and literary texts demand 'deep reading'—a slower, contemplative mode of engagement involving inferential reasoning, analogical thinking, critical questioning, and emotional immersion. Cultivating uninterrupted daily reading habits protects cognitive patience and strengthens analytical writing.",
+"q": "Which habit would best help a UGC NET aspirant practice 'deep reading'?",
+"opts": ["Reading an academic article for 30 minutes with phone notifications silenced and summarizing its main arguments", "Checking social media every 90 seconds while studying", "Only reading headlines without body paragraphs", "Memorizing isolated buzzwords"],
+"ans": 0,
+"tag": "Inference"
+},
+{
+"passageTitle": "📖 Passage 10: Slow Reading & Deep Comprehension in the Age of Distraction",
+"passage": "Constant exposure to rapid-scroll social media feeds and fragmented notifications has conditioned many readers to skim text superficially in search of quick keywords. While skimming works for checking train schedules, complex philosophical, scientific, and literary texts demand 'deep reading'—a slower, contemplative mode of engagement involving inferential reasoning, analogical thinking, critical questioning, and emotional immersion. Cultivating uninterrupted daily reading habits protects cognitive patience and strengthens analytical writing.",
+"q": "The author's tone is:",
+"opts": ["Thoughtful, persuasive, and encouraging", "Angry and abusive", "Indifferent", "Sarcastic"],
+"ans": 0,
+"tag": "Tone & Attitude"
+},
+{
+"passageTitle": "📖 Passage 10: Slow Reading & Deep Comprehension in the Age of Distraction",
+"passage": "Constant exposure to rapid-scroll social media feeds and fragmented notifications has conditioned many readers to skim text superficially in search of quick keywords. While skimming works for checking train schedules, complex philosophical, scientific, and literary texts demand 'deep reading'—a slower, contemplative mode of engagement involving inferential reasoning, analogical thinking, critical questioning, and emotional immersion. Cultivating uninterrupted daily reading habits protects cognitive patience and strengthens analytical writing.",
+"q": "Which title best summarizes the passage?",
+"opts": ["Reclaiming Deep Reading in an Era of Digital Distraction", "How to Check Railway Timetables Faster", "Why Novels Should Be Replaced by Tweets", "History of Mobile Notifications"],
+"ans": 0,
+"tag": "Main Idea"
+}
+]
+}
+}
