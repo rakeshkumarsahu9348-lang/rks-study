@@ -1,0 +1,128 @@
+{
+"app": "RKS study (UGC/NET/JRF)",
+"paperKey": "paper1",
+"unitNumber": 5,
+"unitTitle": "Unit 5: Mathematical Reasoning (Part 3: Sets 11-20 = 100 Unique MCQs)",
+"sets": {
+"11": [
+{"q": "Find the missing number in the series: 6, 13, 28, 59, 122, ?", "opts": ["245", "247", "249", "251"], "ans": 2, "tag": "Number Series"},
+{"q": "Find the next term in the series: 3, 10, 29, 66, 127, ?", "opts": ["216", "218", "220", "222"], "ans": 1, "tag": "Number Series"},
+{"q": "Identify the wrong number in the series: 2, 5, 10, 17, 26, 38, 50", "opts": ["10", "17", "26", "38"], "ans": 3, "tag": "Number Series"},
+{"q": "Complete the letter series: ZYX, WUT, TRP, QOL, ?", "opts": ["NLH", "NMH", "MLH", "NKH"], "ans": 0, "tag": "Letter Series"},
+{"q": "In a certain code language, 'RESEARCH' is written as 'SFUFBSDJ'. How is 'APTITUDE' written in that code?", "opts": ["BQUJUVEF", "BQUJTVEF", "BQUKUVEF", "CQUJUVEF"], "ans": 0, "tag": "Coding-Decoding"},
+{"q": "If 'DELHI' is coded as '73541' and 'CALCUTTA' as '82589662', how will 'CALICUT' be coded?", "opts": ["8251896", "8251869", "8521896", "8258196"], "ans": 0, "tag": "Coding-Decoding"},
+{"q": "Rahul walks 15 meters West, turns left and walks 20 meters South, then turns left again and walks 15 meters East. How far and in which direction is he from his starting point?", "opts": ["20 m North", "20 m South", "15 m West", "30 m South"], "ans": 1, "tag": "Direction Sense"},
+{"q": "Pointing to a woman, Amit said, 'She is the daughter of the only child of my grandmother.' How is the woman related to Amit?", "opts": ["Mother", "Aunt", "Sister", "Cousin"], "ans": 2, "tag": "Blood Relations"},
+{"q": "If 'A + B' means A is the father of B; 'A - B' means A is the sister of B; and 'A × B' means A is the brother of B, which expression shows M is the uncle of P?", "opts": ["M × N + P", "M + N - P", "M - N + P", "M × N - P"], "ans": 0, "tag": "Coded Blood Relations"},
+{"q": "Find the missing term in the alphanumeric series: C3, F6, I9, L12, ?", "opts": ["N14", "O15", "P16", "O14"], "ans": 1, "tag": "Alphanumeric Series"}
+],
+"12": [
+{"q": "In a college examination, 65% of students passed in Paper 1, 55% passed in Paper 2, and 40% passed in both papers. What percentage of students failed in both papers?", "opts": ["15%", "20%", "25%", "30%"], "ans": 1, "tag": "Percentage & Venn"},
+{"q": "The price of sugar is reduced by 20%. Now a person can buy 4 kg more sugar for ₹160. What was the original price of sugar per kg?", "opts": ["₹8 per kg", "₹10 per kg", "₹12 per kg", "₹12.50 per kg"], "ans": 1, "tag": "Percentage"},
+{"q": "A candidate who gets 30% marks fails by 15 marks, while another candidate who gets 42% marks secures 21 marks more than the passing marks. Find the passing percentage.", "opts": ["33%", "35%", "36%", "40%"], "ans": 1, "tag": "Percentage"},
+{"q": "A fruit seller buys lemons at 2 for ₹1 and sells them at 5 for ₹3. What is his gain percentage?", "opts": ["10%", "15%", "20%", "25%"], "ans": 2, "tag": "Profit & Loss"},
+{"q": "A dishonest dealer professes to sell his goods at cost price, but uses a weight of 900 grams for a kilogram. What is his actual profit percentage?", "opts": ["10%", "11 1/9%", "12%", "9 1/11%"], "ans": 1, "tag": "Profit & Loss"},
+{"q": "A man sells two watches for ₹990 each. On one he gains 10% and on the other he loses 10%. What is his net gain or loss percentage in the whole transaction?", "opts": ["No profit, no loss", "1% gain", "1% loss", "2% loss"], "ans": 2, "tag": "Profit & Loss"},
+{"q": "At what rate percent per annum will a sum of ₹4,500 amount to ₹5,715 in 3 years at Simple Interest?", "opts": ["7%", "8%", "9%", "10%"], "ans": 2, "tag": "Simple Interest"},
+{"q": "A certain sum of money becomes ₹2,420 in 2 years and ₹2,662 in 3 years at Compound Interest compounded annually. Find the annual rate of interest.", "opts": ["8%", "10%", "12%", "15%"], "ans": 1, "tag": "Compound Interest"},
+{"q": "What is the Compound Interest on ₹16,000 at 20% per annum for 9 months, compounded quarterly?", "opts": ["₹2,400", "₹2,522", "₹2,640", "₹2,800"], "ans": 1, "tag": "Compound Interest"},
+{"q": "If the Simple Interest on a certain sum for 2 years at 6% per annum is ₹600, what is the Compound Interest on the same sum for the same period and rate?", "opts": ["₹612", "₹618", "₹624", "₹636"], "ans": 1, "tag": "SI & CI Comparison"}
+],
+"13": [
+{"q": "The incomes of A and B are in the ratio 5 : 4 and their expenditures are in the ratio 3 : 2. If each saves ₹1,600 at the end of the year, find A's annual income.", "opts": ["₹3,200", "₹4,000", "₹4,800", "₹5,000"], "ans": 1, "tag": "Ratio & Proportion"},
+{"q": "If 4A = 5B = 6C, what is the ratio A : B : C?", "opts": ["4 : 5 : 6", "6 : 5 : 4", "15 : 12 : 10", "10 : 12 : 15"], "ans": 2, "tag": "Ratio & Proportion"},
+{"q": "Find the fourth proportional to 6, 8, and 15.", "opts": ["18", "20", "22", "24"], "ans": 1, "tag": "Proportion"},
+{"q": "A container holds 40 liters of pure milk. 4 liters of milk is taken out and replaced with water. This process is repeated once more. How much milk is left in the container now?", "opts": ["32 liters", "32.4 liters", "33.6 liters", "34 liters"], "ans": 1, "tag": "Mixture & Alligation"},
+{"q": "Two vessels contain mixtures of spirit and water in the ratios 5 : 3 and 2 : 3 respectively. In what ratio must these two mixtures be mixed to get a new mixture containing half spirit and half water?", "opts": ["3 : 5", "4 : 5", "5 : 4", "2 : 3"], "ans": 1, "tag": "Mixture & Alligation"},
+{"q": "The average age of 30 students in a class is 15 years. When the teacher's age is included, the average increases by 1 year. What is the teacher's age?", "opts": ["44 years", "45 years", "46 years", "48 years"], "ans": 2, "tag": "Average"},
+{"q": "The average of 50 numbers was calculated as 38. Later it was discovered that two numbers 45 and 55 were wrongly read as 25 and 35. Find the correct average.", "opts": ["38.4", "38.8", "39.2", "40.0"], "ans": 1, "tag": "Average"},
+{"q": "Find the average of the first 15 multiples of 7.", "opts": ["52", "56", "60", "63"], "ans": 1, "tag": "Average"},
+{"q": "A, B, and C started a business with capitals in the ratio 1/2 : 1/3 : 1/4. After 2 months, A withdraws half of his capital, and after 10 months more, a profit of ₹3,780 is divided among them. What is B's share?", "opts": ["₹1,260", "₹1,440", "₹1,560", "₹1,680"], "ans": 1, "tag": "Partnership"},
+{"q": "If x : y = 3 : 4, then what is the value of (7x + 3y) : (7x - 3y)?", "opts": ["11 : 3", "33 : 9", "3 : 11", "7 : 3"], "ans": 0, "tag": "Ratio Algebra"}
+],
+"14": [
+{"q": "A can do a piece of work in 15 days and B in 20 days. They work together for 4 days, after which A leaves. In how many more days will B finish the remaining work?", "opts": ["10 days", "10 2/3 days", "11 1/3 days", "12 days"], "ans": 1, "tag": "Time & Work"},
+{"q": "A, B, and C can complete a job in 12, 15, and 20 days respectively. All three start together, but C leaves after 2 days. In how many total days is the work completed?", "opts": ["5 days", "6 days", "7 days", "8 days"], "ans": 1, "tag": "Time & Work"},
+{"q": "Two pipes A and B can fill a cistern in 20 minutes and 30 minutes respectively, while a third pipe C can empty the full cistern in 15 minutes. If all three pipes are opened together, in how many minutes will the cistern be full?", "opts": ["45 minutes", "50 minutes", "60 minutes", "75 minutes"], "ans": 2, "tag": "Pipes & Cisterns"},
+{"q": "A train running at 54 km/hr crosses a 250-meter-long bridge in 30 seconds. What is the length of the train?", "opts": ["180 meters", "200 meters", "220 meters", "250 meters"], "ans": 1, "tag": "Trains"},
+{"q": "Two trains of equal length take 10 seconds and 15 seconds respectively to cross a telegraph post. If they travel in the same direction, in how many seconds will the faster train cross the slower train?", "opts": ["45 seconds", "50 seconds", "60 seconds", "75 seconds"], "ans": 2, "tag": "Relative Speed"},
+{"q": "A thief is spotted by a policeman from a distance of 200 meters. The thief starts running at 10 km/hr and the policeman chases him at 12 km/hr. How far will the thief have run before being overtaken?", "opts": ["800 meters", "900 meters", "1,000 meters", "1,200 meters"], "ans": 2, "tag": "Time, Speed & Distance"},
+{"q": "A boat takes 4 hours to travel 32 km downstream and 8 hours to return the same distance upstream. What is the speed of the stream?", "opts": ["1.5 km/hr", "2 km/hr", "2.5 km/hr", "3 km/hr"], "ans": 1, "tag": "Boats & Streams"},
+{"q": "The sum of the present ages of a father and his son is 60 years. Six years ago, the father's age was 5 times the age of the son. What will be the son's age after 6 years?", "opts": ["18 years", "20 years", "22 years", "24 years"], "ans": 1, "tag": "Problems on Ages"},
+{"q": "If 20 men working 8 hours a day can complete a project in 12 days, how many men working 6 hours a day will complete the same project in 16 days?", "opts": ["18 men", "20 men", "24 men", "25 men"], "ans": 1, "tag": "Chain Rule"},
+{"q": "Excluding stoppages, the speed of an express bus is 54 km/hr, and including stoppages, it is 45 km/hr. For how many minutes does the bus stop per hour?", "opts": ["8 minutes", "9 minutes", "10 minutes", "12 minutes"], "ans": 2, "tag": "Time, Speed & Distance"}
+],
+"15": [
+{"q": "Find the least number which when divided by 12, 15, 20, and 54 leaves in each case a remainder of 8.", "opts": ["532", "540", "548", "556"], "ans": 2, "tag": "LCM & HCF"},
+{"q": "Find the greatest number that will divide 43, 91, and 183 so as to leave the same remainder in each case.", "opts": ["4", "7", "9", "13"], "ans": 0, "tag": "HCF Application"},
+{"q": "The HCF and LCM of two numbers are 12 and 336 respectively. If one of the numbers is 84, find the other number.", "opts": ["36", "48", "60", "72"], "ans": 1, "tag": "LCM & HCF"},
+{"q": "What is the remainder when (17^200) is divided by 18?", "opts": ["1", "2", "16", "17"], "ans": 0, "tag": "Remainder Theorem"},
+{"q": "How many zeros are there at the end of the product 1 × 2 × 3 × ... × 50 (i.e., 50!)?", "opts": ["10", "11", "12", "15"], "ans": 2, "tag": "Number System"},
+{"q": "If a 6-digit number 479X2Y is divisible by 72, what is the value of (X + Y) when Y = 4?", "opts": ["5", "6", "7", "8"], "ans": 0, "tag": "Divisibility Rules"},
+{"q": "Find the sum of all odd numbers between 1 and 50.", "opts": ["600", "625", "650", "675"], "ans": 1, "tag": "Number Series Sum"},
+{"q": "Simplify: (1 - 1/2)(1 - 1/3)(1 - 1/4)...(1 - 1/50)", "opts": ["1/25", "1/49", "1/50", "49/50"], "ans": 2, "tag": "Fractions"},
+{"q": "If 3^(x - y) = 27 and 3^(x + y) = 243, what is the value of x?", "opts": ["2", "3", "4", "5"], "ans": 2, "tag": "Indices & Surds"},
+{"q": "Which of the following numbers is a prime number?", "opts": ["143", "161", "173", "187"], "ans": 2, "tag": "Prime Numbers"}
+],
+"16": [
+{"q": "At what time between 4 o'clock and 5 o'clock will the hands of a clock be together (coincide)?", "opts": ["4 : 20", "4 : 21 9/11", "4 : 22 4/11", "4 : 24"], "ans": 1, "tag": "Clock"},
+{"q": "A clock is set right at 8 AM. The clock gains 10 minutes in 24 hours. What will be the true time when the clock indicates 1 PM on the following day?", "opts": ["12 : 48 PM", "12 : 45 PM", "12 : 50 PM", "1 : 12 PM"], "ans": 0, "tag": "Clock Faulty"},
+{"q": "How many times in 12 hours are the hands of a clock at right angles (90°)?", "opts": ["11 times", "12 times", "22 times", "24 times"], "ans": 2, "tag": "Clock"},
+{"q": "What day of the week was 15th August 1947?", "opts": ["Thursday", "Friday", "Saturday", "Sunday"], "ans": 1, "tag": "Calendar"},
+{"q": "Today is Wednesday. After 64 days, what day of the week will it be?", "opts": ["Wednesday", "Thursday", "Friday", "Saturday"], "ans": 1, "tag": "Calendar"},
+{"q": "In a row of boys, Jeevan is 7th from the start and 11th from the end. In another row of boys, Vikas is 10th from the start and 12th from the end. How many boys are there in both rows together?", "opts": ["36", "37", "38", "39"], "ans": 2, "tag": "Ranking & Order"},
+{"q": "Six persons A, B, C, D, E, and F are sitting in a circle facing the center. B is between F and C. A is between E and D. F is to the immediate left of D. Who is sitting between A and F?", "opts": ["B", "C", "D", "E"], "ans": 2, "tag": "Circular Seating"},
+{"q": "From a well-shuffled deck of 52 playing cards, one card is drawn at random. What is the probability that it is a King or a Queen?", "opts": ["1/13", "2/13", "3/13", "4/13"], "ans": 1, "tag": "Probability"},
+{"q": "A bag contains 4 red balls and 6 blue balls. If two balls are drawn at random without replacement, what is the probability that both are red?", "opts": ["2/15", "4/15", "1/5", "3/10"], "ans": 0, "tag": "Probability"},
+{"q": "In how many ways can a committee of 3 members be selected from a group of 7 professors?", "opts": ["21", "35", "42", "210"], "ans": 1, "tag": "Combination"}
+],
+"17": [
+{"q": "The ratio of the length to the breadth of a rectangular field is 5 : 3 and its perimeter is 128 meters. Find the area of the field.", "opts": ["840 sq m", "900 sq m", "960 sq m", "1,020 sq m"], "ans": 2, "tag": "Mensuration"},
+{"q": "If the radius of a circle is increased by 50%, by what percentage will its area increase?", "opts": ["50%", "100%", "125%", "150%"], "ans": 2, "tag": "Mensuration"},
+{"q": "The base of a triangle is 16 cm and its area is 96 sq cm. What is the height of the triangle?", "opts": ["8 cm", "10 cm", "12 cm", "14 cm"], "ans": 2, "tag": "Geometry"},
+{"q": "Find the curved surface area of a right circular cylinder whose base radius is 7 cm and height is 10 cm. (Take π = 22/7)", "opts": ["220 sq cm", "330 sq cm", "440 sq cm", "660 sq cm"], "ans": 2, "tag": "3D Mensuration"},
+{"q": "How many small cubes of side 2 cm can be cut from a large solid cube of side 8 cm?", "opts": ["16", "32", "48", "64"], "ans": 3, "tag": "3D Mensuration"},
+{"q": "A circular wheel makes 500 revolutions in covering a distance of 1.1 km. Find the radius of the wheel. (Take π = 22/7)", "opts": ["28 cm", "35 cm", "42 cm", "70 cm"], "ans": 1, "tag": "Circle Geometry"},
+{"q": "In a right-angled triangle, if the two perpendicular sides are 9 cm and 12 cm, what is the length of the hypotenuse?", "opts": ["14 cm", "15 cm", "16 cm", "18 cm"], "ans": 1, "tag": "Pythagoras Theorem"},
+{"q": "What is the sum of all interior angles of a regular hexagon (6-sided polygon)?", "opts": ["540°", "720°", "900°", "1080°"], "ans": 1, "tag": "Polygon Geometry"},
+{"q": "A room is 12 m long, 9 m broad, and 8 m high. What is the length of the longest bamboo pole that can be placed inside this room?", "opts": ["15 m", "16 m", "17 m", "19 m"], "ans": 2, "tag": "Cuboid Diagonal"},
+{"q": "If the area of an equilateral triangle is 16√3 sq cm, what is the length of each side?", "opts": ["4 cm", "6 cm", "8 cm", "12 cm"], "ans": 2, "tag": "Geometry"}
+],
+"18": [
+{"q": "In a class of 60 students, 40% are girls. The average weight of the boys is 62 kg and that of the girls is 55 kg. What is the average weight of the whole class?", "opts": ["58.6 kg", "59.2 kg", "59.8 kg", "60.0 kg"], "ans": 1, "tag": "Weighted Average"},
+{"q": "A number when divided by 119 leaves 19 as remainder. If the same number is divided by 17, what will be the remainder?", "opts": ["1", "2", "3", "5"], "ans": 1, "tag": "Number System"},
+{"q": "If a + b = 9 and ab = 20, find the value of a² + b².", "opts": ["36", "41", "45", "61"], "ans": 1, "tag": "Algebraic Identities"},
+{"q": "If x - y = 4 and xy = 21, find the value of x³ - y³.", "opts": ["252", "316", "340", "380"], "ans": 1, "tag": "Algebraic Identities"},
+{"q": "Two numbers are in the ratio 4 : 7. If their HCF is 13, find the larger number.", "opts": ["52", "78", "91", "104"], "ans": 2, "tag": "HCF & Ratio"},
+{"q": "A sum of ₹3,000 is lent out in two parts: one at 6% per annum and the other at 8% per annum Simple Interest. If the total annual interest earned is ₹210, how much was lent at 8%?", "opts": ["₹1,200", "₹1,500", "₹1,800", "₹2,000"], "ans": 1, "tag": "Alligation in Interest"},
+{"q": "In a 100-meter race, A beats B by 10 meters and B beats C by 10 meters. By how many meters does A beat C in the same 100-meter race?", "opts": ["18 meters", "19 meters", "20 meters", "21 meters"], "ans": 1, "tag": "Races & Games"},
+{"q": "Find the missing term in the series: 1, 4, 9, 16, 25, 36, ?", "opts": ["42", "45", "49", "64"], "ans": 2, "tag": "Square Series"},
+{"q": "If 'PENCIL' is coded as '59' and 'PAPER' is coded as '56', how is 'BOOK' coded using standard alphabetical positions (A=1, B=2...)?", "opts": ["41", "43", "45", "47"], "ans": 1, "tag": "Coding-Decoding"},
+{"q": "A man facing North turns 90° clockwise, then 180° anticlockwise, and finally 45° clockwise. Which direction is he facing now?", "opts": ["North-East", "North-West", "South-West", "South-East"], "ans": 1, "tag": "Direction & Angles"}
+],
+"19": [
+{"q": "A sum of money at Simple Interest amounts to ₹815 in 3 years and to ₹854 in 4 years. What is the principal sum?", "opts": ["₹650", "₹690", "₹698", "₹700"], "ans": 2, "tag": "Simple Interest"},
+{"q": "A shopkeeper allows a discount of 10% on the marked price of an article and still makes a profit of 20%. If the cost price of the article is ₹450, what is its marked price?", "opts": ["₹540", "₹580", "₹600", "₹650"], "ans": 2, "tag": "Marked Price & Discount"},
+{"q": "In a mixture of 45 liters, the ratio of sugar solution to salt solution is 1 : 2. What amount of sugar solution should be added to make the ratio 2 : 1?", "opts": ["30 liters", "35 liters", "45 liters", "60 liters"], "ans": 2, "tag": "Mixture & Ratio"},
+{"q": "A train 120 meters long is running at 60 km/hr. In how many seconds will it pass a man running at 6 km/hr in the SAME direction?", "opts": ["6 seconds", "7.2 seconds", "8 seconds", "9 seconds"], "ans": 2, "tag": "Relative Speed"},
+{"q": "A tank can be filled by a tap in 6 hours. After half the tank is filled, three more similar taps are opened. What is the total time taken to fill the tank completely?", "opts": ["3 hrs 15 mins", "3 hrs 45 mins", "4 hrs 00 mins", "4 hrs 15 mins"], "ans": 1, "tag": "Pipes & Cisterns"},
+{"q": "The average of 7 consecutive numbers is 20. What is the largest of these numbers?", "opts": ["20", "22", "23", "24"], "ans": 2, "tag": "Average"},
+{"q": "If 20% of (A + B) = 50% of (A - B), then find the ratio A : B.", "opts": ["3 : 7", "7 : 3", "5 : 2", "2 : 5"], "ans": 1, "tag": "Percentage & Ratio"},
+{"q": "Find the next number in the series: 8, 24, 12, 36, 18, 54, ?", "opts": ["24", "27", "36", "108"], "ans": 1, "tag": "Alternating Series"},
+{"q": "What is the unit digit of 7^95 - 3^58?", "opts": ["0", "4", "6", "7"], "ans": 1, "tag": "Number System"},
+{"q": "In a survey of 100 readers, 60 read Newspaper A, 40 read Newspaper B, and 20 read both. How many readers read ONLY Newspaper A?", "opts": ["20", "30", "40", "60"], "ans": 2, "tag": "Venn Set Theory"}
+],
+"20": [
+{"q": "Assertion (A): In any arithmetic progression, the average of an odd number of consecutive terms is always equal to the exact middle term.\nReason (R): Terms equidistant from the beginning and end of an arithmetic progression sum to twice the middle term.", "opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"], "ans": 0, "tag": "Assertion-Reason • Arithmetic Progression"},
+{"q": "Assertion (A): Increasing the price of an item by 20% and then decreasing the new price by 20% brings the price back to its original value.\nReason (R): Successive percentage changes of +x% and -x% always result in a net decrease of (x²/100)%.", "opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"], "ans": 3, "tag": "Assertion-Reason • Percentage"},
+{"q": "Assertion (A): For the first year of investment at the same annual rate compounded annually, Compound Interest equals Simple Interest.\nReason (R): Interest-on-interest compounding begins only from the second compounding period onward.", "opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"], "ans": 0, "tag": "Assertion-Reason • Interest"},
+{"q": "Assertion (A): When two objects travel equal distances at speeds u and v, their average speed is the arithmetic mean (u + v)/2.\nReason (R): Average speed over equal distances is given by the harmonic mean 2uv/(u + v).", "opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"], "ans": 3, "tag": "Assertion-Reason • Speed & Distance"},
+{"q": "Assertion (A): Every century year divisible by 4 (such as 1700, 1800, 1900) is a leap year.\nReason (R): A century year is a leap year only if it is completely divisible by 400.", "opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"], "ans": 3, "tag": "Assertion-Reason • Calendar Logic"},
+{"q": "Assertion (A): The product of two positive integers is always equal to the product of their HCF and LCM.\nReason (R): HCF captures the highest common prime factors while LCM captures all remaining prime factors of both numbers.", "opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"], "ans": 0, "tag": "Assertion-Reason • HCF & LCM"},
+{"q": "Assertion (A): If a square and a circle have the exact same perimeter, the circle encloses a larger area than the square.\nReason (R): Among all closed plane figures of a given perimeter, the circle maximizes enclosed area.", "opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"], "ans": 0, "tag": "Assertion-Reason • Geometry"},
+{"q": "Assertion (A): The probability of an impossible event is 0, while the probability of a sure event is 1.\nReason (R): The probability P(E) of any event always satisfies 0 ≤ P(E) ≤ 1.", "opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"], "ans": 0, "tag": "Assertion-Reason • Probability"},
+{"q": "Assertion (A): If A is 50% more efficient than B, A takes 50% less time than B to finish the same work.\nReason (R): Work efficiency and time taken to complete a fixed job are inversely proportional to each other.", "opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"], "ans": 3, "tag": "Assertion-Reason • Time & Work"},
+{"q": "Assertion (A): In a standard 12-hour analog clock, the minute hand moves 6° per minute while the hour hand moves 0.5° per minute.\nReason (R): The relative angular speed between the minute hand and hour hand is 5.5° per minute.", "opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"], "ans": 0, "tag": "Assertion-Reason • Clock Mechanics"}
+]
+}
+}
