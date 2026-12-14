@@ -1,0 +1,1248 @@
+{
+"app": "RKS study (UGC/NET/JRF)",
+"paperKey": "paper1",
+"unitNumber": 8,
+"unitTitle": "Unit 8: ICT (Part 1: Sets 1-20 = 200 Unique MCQs)",
+"sets": {
+"1": [
+{
+"q": "Which generation of computers introduced the Microprocessor (integrating thousands of transistors onto a single silicon chip)?",
+"opts": ["First Generation", "Second Generation", "Third Generation", "Fourth Generation"],
+"ans": 3,
+"tag": "Computer Generations"
+},
+{
+"q": "Vacuum tubes were the primary electronic switching component used in which generation of computers?",
+"opts": ["First Generation", "Second Generation", "Third Generation", "Fifth Generation"],
+"ans": 0,
+"tag": "Computer Generations"
+},
+{
+"q": "Integrated Circuits (ICs) replaced discrete transistors during which generation of computers?",
+"opts": ["First Generation", "Second Generation", "Third Generation", "Fourth Generation"],
+"ans": 2,
+"tag": "Computer Generations"
+},
+{
+"q": "What does the acronym 'ALU' stand for inside the Central Processing Unit (CPU)?",
+"opts": ["Algorithmic Logic Unit", "Arithmetic Logic Unit", "Automated Link Utility", "Application Layer Unit"],
+"ans": 1,
+"tag": "CPU Architecture"
+},
+{
+"q": "Which component of the CPU coordinates and directs the flow of instructions and data among memory, ALU, and I/O devices?",
+"opts": ["Control Unit (CU)", "Hard Disk Drive", "Power Supply Unit", "Optical Drive"],
+"ans": 0,
+"tag": "CPU Architecture"
+},
+{
+"q": "What is the standard fetch-decode-execute cycle in a computer processor often called?",
+"opts": ["Boot Cycle", "Instruction Cycle (Machine Cycle)", "Refresh Cycle", "Defragmentation Cycle"],
+"ans": 1,
+"tag": "Processor Execution"
+},
+{
+"q": "Which type of RAM must be refreshed thousands of times per second to retain stored electrical charges?",
+"opts": ["SRAM (Static RAM)", "DRAM (Dynamic RAM)", "PROM", "EEPROM"],
+"ans": 1,
+"tag": "Computer Memory"
+},
+{
+"q": "Which type of RAM is faster and more expensive than DRAM and does NOT need periodic electrical refreshing while powered?",
+"opts": ["SRAM (Static RAM)", "DRAM", "Magnetic Tape", "Floppy Disk"],
+"ans": 0,
+"tag": "Computer Memory"
+},
+{
+"q": "Cache memory sits logically between the CPU and main memory (RAM) primarily to:",
+"opts": ["Increase monitor brightness", "Bridge the speed gap between fast CPU and slower main memory by storing frequently accessed data/instructions", "Store permanent operating system installers", "Cool the motherboard"],
+"ans": 1,
+"tag": "Memory Hierarchy"
+},
+{
+"q": "In storage hierarchy, which sequence orders memory from FASTEST access speed to SLOWEST access speed?",
+"opts": ["Hard Disk → RAM → Cache → CPU Registers", "CPU Registers → Cache → RAM → SSD/HDD", "RAM → Hard Disk → Cache → Registers", "Optical Disc → RAM → Cache → Registers"],
+"ans": 1,
+"tag": "Memory Hierarchy"
+}
+],
+"2": [
+{
+"q": "What is the binary equivalent of the decimal number 42?",
+"opts": ["101010", "110010", "101100", "100110"],
+"ans": 0,
+"tag": "Number Systems"
+},
+{
+"q": "What is the decimal value of the binary number 10111?",
+"opts": ["21", "22", "23", "25"],
+"ans": 2,
+"tag": "Number Systems"
+},
+{
+"q": "What is the base (radix) of the Octal number system?",
+"opts": ["2", "8", "10", "16"],
+"ans": 1,
+"tag": "Number Systems"
+},
+{
+"q": "In the Hexadecimal number system (base 16), which symbol represents the decimal value 15?",
+"opts": ["D", "E", "F", "10"],
+"ans": 2,
+"tag": "Hexadecimal System"
+},
+{
+"q": "How many bits make up one single Byte?",
+"opts": ["4 bits", "8 bits", "16 bits", "32 bits"],
+"ans": 1,
+"tag": "Data Units"
+},
+{
+"q": "In standard binary storage capacity, 1 Gigabyte (GB) is equal to:",
+"opts": ["1024 Kilobytes", "1024 Megabytes", "1000 Megabytes", "512 Megabytes"],
+"ans": 1,
+"tag": "Storage Units"
+},
+{
+"q": "Which storage unit is larger than a Terabyte (TB)?",
+"opts": ["Kilobyte (KB)", "Megabyte (MB)", "Petabyte (PB)", "Byte"],
+"ans": 2,
+"tag": "Storage Units"
+},
+{
+"q": "What is a group of 4 consecutive bits commonly called in digital computing?",
+"opts": ["Nibble", "Sector", "Cluster", "Track"],
+"ans": 0,
+"tag": "Data Units"
+},
+{
+"q": "Which character encoding standard supports characters and scripts of almost all world languages, including Odia, Devanagari, and Emoji?",
+"opts": ["ASCII-7", "Unicode (UTF-8 / UTF-16)", "EBCDIC-only", "Morse Code"],
+"ans": 1,
+"tag": "Character Encoding"
+},
+{
+"q": "What is the binary equivalent of the decimal number 15?",
+"opts": ["1110", "1111", "1101", "1011"],
+"ans": 1,
+"tag": "Number Systems"
+}
+],
+"3": [
+{
+"q": "Which of the following is an example of 'System Software'?",
+"opts": ["MS Word", "Operating System (Windows / Linux)", "Google Chrome", "Adobe Photoshop"],
+"ans": 1,
+"tag": "Software Types"
+},
+{
+"q": "Which language translator converts an ENTIRE high-level source program into machine code at once before execution?",
+"opts": ["Compiler", "Assembler", "Text Editor", "Spreadsheet"],
+"ans": 0,
+"tag": "Language Translators"
+},
+{
+"q": "How does an 'Interpreter' differ from a 'Compiler'?",
+"opts": ["An interpreter translates and executes program code line-by-line/statement-by-statement", "An interpreter only works on printers", "A compiler cannot translate C or Java", "There is no difference"],
+"ans": 0,
+"tag": "Language Translators"
+},
+{
+"q": "Which program translates assembly language mnemonics into machine-executable binary code?",
+"opts": ["Assembler", "Browser", "Defragmenter", "Antivirus"],
+"ans": 0,
+"tag": "Language Translators"
+},
+{
+"q": "What is 'BIOS' (or UEFI) in a personal computer?",
+"opts": ["A word-processing application", "Firmware stored on non-volatile memory that initializes hardware and loads the OS during boot-up (POST)", "A video editing software", "An email protocol"],
+"ans": 1,
+"tag": "System Firmware"
+},
+{
+"q": "What does 'POST' stand for during computer startup?",
+"opts": ["Power-On Self-Test", "Program Output Standard Test", "Primary Operating System Transfer", "Peripheral Optical Scan Tool"],
+"ans": 0,
+"tag": "Boot Process"
+},
+{
+"q": "Which type of software license allows users to inspect, modify, and redistribute source code freely under open terms?",
+"opts": ["Proprietary Closed-Source", "Free and Open-Source Software (FOSS)", "Malware", "Spyware"],
+"ans": 1,
+"tag": "Software Licensing"
+},
+{
+"q": "What is 'Virtual Memory' in an operating system?",
+"opts": ["External USB flash drive only", "A memory management technique using secondary storage (SSD/HDD) to extend apparent RAM capacity for larger programs", "A computer monitor screensaver", "A network firewall"],
+"ans": 1,
+"tag": "Operating Systems"
+},
+{
+"q": "Which of the following is a 'Batch / Command-Line' interface vs 'GUI'?",
+"opts": ["GUI uses visual windows, icons, and mouse pointers, whereas CLI uses typed text commands", "CLI uses a mouse pointer exclusively", "GUI requires no display monitor", "Both are identical"],
+"ans": 0,
+"tag": "User Interfaces"
+},
+{
+"q": "What is a 'Device Driver'?",
+"opts": ["A person who drives a delivery van", "Specialized system software that enables the operating system to communicate with a specific hardware device like a printer or GPU", "A web search engine", "A spreadsheet formula"],
+"ans": 1,
+"tag": "System Software"
+}
+],
+"4": [
+{
+"q": "Which network protocol is used to retrieve emails from a mail server to a local email client while keeping copies on the server?",
+"opts": ["IMAP", "FTP", "HTTP", "ARP"],
+"ans": 0,
+"tag": "Email Protocols"
+},
+{
+"q": "Which protocol is used for transferring files between a client and a remote server over a TCP/IP network?",
+"opts": ["FTP (File Transfer Protocol)", "SMTP", "DNS", "ICMP"],
+"ans": 0,
+"tag": "Internet Protocols"
+},
+{
+"q": "In the URL 'https://www.ugc.ac.in/net/syllabus.html', what does 'ugc.ac.in' represent?",
+"opts": ["The file extension", "The Domain Name (with academic top-level domain '.ac.in' for India)", "The transfer protocol", "The local hard drive path"],
+"ans": 1,
+"tag": "URL Anatomy"
+},
+{
+"q": "What does 'URL' stand for?",
+"opts": ["Uniform Resource Locator", "Universal Routing Link", "Unified Registry List", "User Reference Line"],
+"ans": 0,
+"tag": "Web Terminology"
+},
+{
+"q": "How many bits are in an IPv6 (Internet Protocol version 6) address?",
+"opts": ["32 bits", "64 bits", "128 bits", "256 bits"],
+"ans": 2,
+"tag": "IP Addressing"
+},
+{
+"q": "Which hardware address is permanently burned into a network interface card (NIC) by the manufacturer?",
+"opts": ["MAC Address (Media Access Control)", "Dynamic IP Address", "Email Address", "Cookie ID"],
+"ans": 0,
+"tag": "Networking Hardware"
+},
+{
+"q": "Which networking device connects different computer networks together and routes data packets across them using IP addresses?",
+"opts": ["Router", "Mouse", "Scanner", "Speaker"],
+"ans": 0,
+"tag": "Network Devices"
+},
+{
+"q": "What is a 'VPN' (Virtual Private Network) primarily used for?",
+"opts": ["Printing physical photographs", "Creating an encrypted, secure tunnel over a public network to protect privacy and access remote resources safely", "Increasing screen resolution", "Defragmenting hard drives"],
+"ans": 1,
+"tag": "Network Security"
+},
+{
+"q": "Which network topology connects every node directly to a central hub or switch?",
+"opts": ["Star Topology", "Ring Topology", "Mesh Topology", "Bus Topology"],
+"ans": 0,
+"tag": "Network Topologies"
+},
+{
+"q": "What is a 'Cookie' in web browsing?",
+"opts": ["A baked snack", "A small text file stored by a web browser on the user's device to remember session state, preferences, or login info", "A computer virus", "A high-voltage cable"],
+"ans": 1,
+"tag": "Web Concepts"
+}
+],
+"5": [
+{
+"q": "Which type of malware disguises itself as useful or legitimate software to trick users into installing it?",
+"opts": ["Trojan Horse", "Firewall", "Antivirus", "Spreadsheet"],
+"ans": 0,
+"tag": "Cybersecurity"
+},
+{
+"q": "Unlike a virus that typically attaches to a host file, which self-replicating malware spreads across networks automatically without human file execution?",
+"opts": ["Computer Worm", "Bookmark", "PDF Reader", "Screensaver"],
+"ans": 0,
+"tag": "Malware Types"
+},
+{
+"q": "Software that secretly monitors user activity, keystrokes, or browsing habits without consent is called:",
+"opts": ["Spyware", "Freeware", "Firmware", "Driver"],
+"ans": 0,
+"tag": "Cybersecurity"
+},
+{
+"q": "What is 'Two-Factor Authentication' (2FA)?",
+"opts": ["Using two passwords that are identical", "Verifying identity using two distinct factors (e.g., password + OTP/authenticator app) for stronger account security", "Logging in from two computers at once", "Disabling all passwords"],
+"ans": 1,
+"tag": "Authentication Security"
+},
+{
+"q": "What is 'Encryption' in data security?",
+"opts": ["Deleting files permanently", "Scrambling readable plaintext into unreadable ciphertext using an algorithm and key so unauthorized readers cannot understand it", "Increasing monitor contrast", "Compressing zip folders"],
+"ans": 1,
+"tag": "Cryptography"
+},
+{
+"q": "In cybersecurity, what does 'OTP' stand for?",
+"opts": ["One-Time Password", "Optical Transfer Protocol", "Open Terminal Port", "Offline Text Processor"],
+"ans": 0,
+"tag": "Digital Security"
+},
+{
+"q": "Which practice represents strong password hygiene?",
+"opts": ["Using '123456' or 'password' across every account", "Using a long, unique password with uppercase, lowercase, numbers, and symbols plus 2FA", "Writing passwords on a public notice board", "Sharing OTPs with strangers"],
+"ans": 1,
+"tag": "Cyber Hygiene"
+},
+{
+"q": "What is a 'Zero-Day Vulnerability'?",
+"opts": ["A bug that exists for zero seconds", "A software security flaw unknown to the vendor/developers that attackers exploit before a patch is released", "A computer without a keyboard", "An expired antivirus license"],
+"ans": 1,
+"tag": "Cybersecurity"
+},
+{
+"q": "What is 'Social Engineering' in cyberattacks?",
+"opts": ["Building social media websites", "Manipulating human psychology, trust, or urgency to trick people into revealing confidential information or clicking malicious links", "Designing civil bridges", "Writing database queries"],
+"ans": 1,
+"tag": "Cyber Threats"
+},
+{
+"q": "Which national helpline number in India is dedicated to reporting cybercrime and financial cyber fraud?",
+"opts": ["1930", "100", "108", "101"],
+"ans": 0,
+"tag": "Cyber Safety India"
+}
+],
+"6": [
+{
+"q": "Which initiative of the Ministry of Education provides 24×7 high-definition educational DTH TV channels across India?",
+"opts": ["SWAYAM PRABHA", "BHIM", "UMANG", "DigiYatra"],
+"ans": 0,
+"tag": "Higher Ed ICT"
+},
+{
+"q": "What is 'Shodhganga'?",
+"opts": ["India's national repository of electronic theses and dissertations submitted to universities", "A river cleaning satellite", "An online railway booking app", "A school scholarship exam"],
+"ans": 0,
+"tag": "Research ICT"
+},
+{
+"q": "What is 'ShodhGangotri'?",
+"opts": ["A repository of synopses / research proposals approved by universities for PhD and M.Phil. degrees", "A weather radar network", "A digital payment wallet", "A vocational job portal"],
+"ans": 0,
+"tag": "Research ICT"
+},
+{
+"q": "Which digital platform serves as India's unified mobile app for accessing multiple central and state government citizen services in one place?",
+"opts": ["UMANG", "Tally", "Moodle", "SPSS"],
+"ans": 0,
+"tag": "E-Governance"
+},
+{
+"q": "What does 'e-ShodhSindhu' provide to higher education institutions and researchers in India?",
+"opts": ["Current-content access to thousands of peer-reviewed scholarly journals and bibliographic databases", "Free bus tickets", "Weather forecasts", "Mobile ringtones"],
+"ans": 0,
+"tag": "Academic Databases"
+},
+{
+"q": "Which organization manages the 'INFLIBNET' (Information and Library Network) Centre?",
+"opts": ["University Grants Commission (UGC)", "ISRO", "RBI", "SEBI"],
+"ans": 0,
+"tag": "Library & Research ICT"
+},
+{
+"q": "What does 'MOOC' stand for in online education?",
+"opts": ["Massive Open Online Course", "Modern Offline Operational Curriculum", "Modular Objective Oral Examination", "Ministry of Online Open Colleges"],
+"ans": 0,
+"tag": "Online Education"
+},
+{
+"q": "Which national portal hosts open-licensed school textbooks, teacher training modules, and interactive digital learning resources for school education?",
+"opts": ["DIKSHA", "IRCTC", "GSTN", "NPCI"],
+"ans": 0,
+"tag": "School & Teacher ICT"
+},
+{
+"q": "What is 'Virtual Labs' under NMEICT?",
+"opts": ["Remote web-based laboratory simulations allowing students to perform experiments online when physical lab access is limited", "Computer repair shops", "Digital gaming arcades", "Online shopping carts"],
+"ans": 0,
+"tag": "NMEICT"
+},
+{
+"q": "Which of the following is a cloud-based Learning Management System (LMS) used to host online courses, quizzes, and assignments?",
+"opts": ["Moodle / Google Classroom", "MS Paint", "Calculator", "Notepad"],
+"ans": 0,
+"tag": "E-Learning Tools"
+}
+],
+"7": [
+{
+"q": "In spreadsheet software (like MS Excel / LibreOffice Calc), which symbol is used at the beginning of a cell formula?",
+"opts": ["=", "#", "@", "&"],
+"ans": 0,
+"tag": "Spreadsheets"
+},
+{
+"q": "In a spreadsheet, what does the function =AVERAGE(A1:A5) calculate?",
+"opts": ["The arithmetic mean of numeric values in cells A1 through A5", "The largest number in A1:A5", "The count of empty cells", "The sum multiplied by 100"],
+"ans": 0,
+"tag": "Spreadsheet Functions"
+},
+{
+"q": "Which keyboard shortcut is universally used to 'Copy' selected text or items in most operating systems?",
+"opts": ["Ctrl + C", "Ctrl + V", "Ctrl + X", "Ctrl + Z"],
+"ans": 0,
+"tag": "Keyboard Shortcuts"
+},
+{
+"q": "Which keyboard shortcut is standard for 'Undo'?",
+"opts": ["Ctrl + Z", "Ctrl + Y", "Ctrl + P", "Ctrl + S"],
+"ans": 0,
+"tag": "Keyboard Shortcuts"
+},
+{
+"q": "Which file extension is commonly associated with Portable Document Format (PDF) documents?",
+"opts": [".pdf", ".mp3", ".exe", ".jpg"],
+"ans": 0,
+"tag": "File Formats"
+},
+{
+"q": "Which file extension represents a lossless/lossy compressed raster image format widely used on the web?",
+"opts": [".jpg / .png", ".mp4", ".docx", ".xlsx"],
+"ans": 0,
+"tag": "Media Formats"
+},
+{
+"q": "What is 'Cloud Computing'?",
+"opts": ["Delivering computing services—servers, storage, databases, networking, and software—over the Internet ('the cloud') on demand", "Flying drones over clouds", "Printing documents on blue paper", "Disconnecting computers from networks"],
+"ans": 0,
+"tag": "Cloud Computing"
+},
+{
+"q": "In cloud computing service models, what does 'SaaS' stand for?",
+"opts": ["Software as a Service", "System as a Storage", "Server as a Security", "Storage as a System"],
+"ans": 0,
+"tag": "Cloud Models"
+},
+{
+"q": "What does 'IoT' (Internet of Things) refer to?",
+"opts": ["A network of physical objects, sensors, and everyday devices embedded with electronics and connectivity to exchange data over the internet", "A single desktop calculator", "A printed telephone directory", "A type of keyboard switch"],
+"ans": 0,
+"tag": "Emerging ICT"
+},
+{
+"q": "What is 'Artificial Intelligence' (AI) in modern ICT?",
+"opts": ["Computer systems capable of performing tasks that typically require human intelligence, such as pattern recognition, natural language processing, reasoning, and decision support", "A mechanical typewriter", "A manual ledger book", "A basic flashlight"],
+"ans": 0,
+"tag": "Emerging ICT"
+}
+],
+"8": [
+{
+"q": "In binary arithmetic, what is 1010 + 0101?",
+"opts": ["1111", "1110", "1001", "1100"],
+"ans": 0,
+"tag": "Binary Arithmetic"
+},
+{
+"q": "What is the decimal equivalent of the octal number 17?",
+"opts": ["15", "16", "17", "19"],
+"ans": 0,
+"tag": "Number Conversion"
+},
+{
+"q": "What is the decimal equivalent of the hexadecimal number 1A?",
+"opts": ["26", "24", "28", "30"],
+"ans": 0,
+"tag": "Hexadecimal Conversion"
+},
+{
+"q": "How many bits are in 1 Kilobyte (using 1 KB = 1024 Bytes and 1 Byte = 8 bits)?",
+"opts": ["8192 bits", "1024 bits", "4096 bits", "1000 bits"],
+"ans": 0,
+"tag": "Storage Units"
+},
+{
+"q": "Which non-volatile solid-state storage uses NAND flash memory with no moving mechanical parts?",
+"opts": ["SSD (Solid State Drive)", "RAM", "CPU Cache", "Magnetic Tape"],
+"ans": 0,
+"tag": "Storage Devices"
+},
+{
+"q": "Which memory type is programmed once by the manufacturer or user and can be read many times (Read-Only)?",
+"opts": ["ROM", "SRAM", "DRAM", "L1 Cache"],
+"ans": 0,
+"tag": "Computer Memory"
+},
+{
+"q": "What does 'EEPROM' stand for?",
+"opts": ["Electrically Erasable Programmable Read-Only Memory", "Electronic External Power Read-Only Memory", "Enhanced Erasable Processor Memory", "Electrical Execution Program Module"],
+"ans": 0,
+"tag": "Non-Volatile Memory"
+},
+{
+"q": "Which input device is commonly used to grade objective multiple-choice OMR answer sheets optically?",
+"opts": ["OMR (Optical Mark Recognition) Reader", "Plotter", "Speaker", "Projector"],
+"ans": 0,
+"tag": "Input Devices"
+},
+{
+"q": "Which device converts digital computer signals into analog signals for transmission over traditional telephone lines, and vice versa?",
+"opts": ["Modem (Modulator-Demodulator)", "Keyboard", "Monitor", "Scanner"],
+"ans": 0,
+"tag": "Communication Hardware"
+},
+{
+"q": "What is the function of a 'UPS' (Uninterruptible Power Supply) attached to a desktop computer?",
+"opts": ["Provides temporary battery backup power during mains power outages so work can be saved safely", "Speeds up internet downloads", "Cleans computer viruses", "Prints color photos"],
+"ans": 0,
+"tag": "Power & Hardware"
+}
+],
+"9": [
+{
+"q": "Which protocol automatically assigns IP addresses and network configuration parameters to devices joining a network?",
+"opts": ["DHCP (Dynamic Host Configuration Protocol)", "SMTP", "FTP", "POP3"],
+"ans": 0,
+"tag": "Networking Protocols"
+},
+{
+"q": "Which protocol is used by web browsers to request and load web pages from web servers?",
+"opts": ["HTTP / HTTPS", "IMAP", "SSH", "SNMP"],
+"ans": 0,
+"tag": "Web Protocols"
+},
+{
+"q": "In computer networks, what does 'LAN' stand for?",
+"opts": ["Local Area Network", "Large Area Network", "Logical Access Node", "Linear Audio Network"],
+"ans": 0,
+"tag": "Network Types"
+},
+{
+"q": "Which network covers a broad geographic area such as countries or continents (the Internet is the largest example)?",
+"opts": ["WAN (Wide Area Network)", "PAN", "LAN", "Bluetooth"],
+"ans": 0,
+"tag": "Network Types"
+},
+{
+"q": "What is a 'Phishing Attack'?",
+"opts": ["Fraudulent attempt to obtain sensitive credentials (passwords, card numbers, OTPs) by disguising communications as trustworthy entities", "Scanning a hard drive for bad sectors", "Upgrading RAM", "Connecting a printer"],
+"ans": 0,
+"tag": "Cybersecurity"
+},
+{
+"q": "What is 'Ransomware'?",
+"opts": ["Malware that locks or encrypts a user's files/system and demands ransom payment for decryption", "Free open-source office software", "A wireless router", "A backup drive"],
+"ans": 0,
+"tag": "Cyber Threats"
+},
+{
+"q": "Why should you always check for 'https://' and a verified domain before entering login or payment details on the web?",
+"opts": ["Because HTTPS encrypts data in transit between browser and server, reducing eavesdropping and tampering risks", "Because HTTPS makes images larger", "Because HTTP is faster than electricity", "Because domains never expire"],
+"ans": 0,
+"tag": "Web Security"
+},
+{
+"q": "What is 'Malware'?",
+"opts": ["An umbrella term for malicious software—including viruses, worms, trojans, spyware, and ransomware—designed to harm or exploit systems", "A spreadsheet chart", "A computer monitor", "A USB cable"],
+"ans": 0,
+"tag": "Cybersecurity"
+},
+{
+"q": "What is a 'Botnet' in cybersecurity?",
+"opts": ["A network of internet-connected devices infected with malware and controlled remotely by an attacker to launch coordinated attacks (like DDoS)", "A robotic vacuum cleaner", "A digital library", "A word processor"],
+"ans": 0,
+"tag": "Network Security"
+},
+{
+"q": "What does '2FA' add when someone steals your account password?",
+"opts": ["An extra verification step (such as a time-based code or device prompt) that blocks unauthorized login even if the password is known", "Unlimited free storage", "Automatic password deletion", "Faster screen refresh"],
+"ans": 0,
+"tag": "Account Security"
+}
+],
+"10": [
+{
+"q": "In SWAYAM MOOCs, which quadrant contains video lectures prepared by faculty?",
+"opts": ["Quadrant 1: e-Tutorial", "Quadrant 2: e-Content", "Quadrant 3: Discussion Forum", "Quadrant 4: Self-Assessment"],
+"ans": 0,
+"tag": "SWAYAM Quadrants"
+},
+{
+"q": "In SWAYAM MOOCs, reading materials, downloadable PDFs, e-books, and reference links belong to:",
+"opts": ["Quadrant 2: e-Content", "Quadrant 1: e-Tutorial", "Quadrant 4: Assessment", "None of these"],
+"ans": 0,
+"tag": "SWAYAM Quadrants"
+},
+{
+"q": "Which Indian repository provides free access to digitized Indian theses and dissertations for academic research?",
+"opts": ["Shodhganga", "IRCTC", "BHIM", "FASTag"],
+"ans": 0,
+"tag": "Research Repositories"
+},
+{
+"q": "What is 'NDLI' (National Digital Library of India)?",
+"opts": ["A virtual repository of educational materials across disciplines and education levels operated by IIT Kharagpur for the Ministry of Education", "A banking payment switch", "A railway reservation counter", "A weather station"],
+"ans": 0,
+"tag": "Digital Libraries"
+},
+{
+"q": "What does 'ICT' stand for in education and governance?",
+"opts": ["Information and Communication Technology", "Internal Computer Translation", "Integrated Circuit Topology", "Indian Cyber Tribunal"],
+"ans": 0,
+"tag": "ICT Fundamentals"
+},
+{
+"q": "Which of the following is a 'Synchronous' online teaching tool?",
+"opts": ["Live interactive video webinar / virtual classroom", "Pre-recorded YouTube video", "Downloadable PDF notes", "Email thread"],
+"ans": 0,
+"tag": "E-Learning Modes"
+},
+{
+"q": "Which of the following is an 'Asynchronous' online learning activity?",
+"opts": ["Watching recorded lectures and submitting assignments on an LMS at one's own schedule", "Live two-way video call", "Real-time live chat Q&A", "Live radio phone-in"],
+"ans": 0,
+"tag": "E-Learning Modes"
+},
+{
+"q": "What is 'Blended Learning'?",
+"opts": ["Combining face-to-face classroom teaching with online digital learning activities and resources", "Mixing two unrelated subjects into one exam", "Teaching only via printed books", "Eliminating all exams"],
+"ans": 0,
+"tag": "Modern Pedagogy"
+},
+{
+"q": "What is 'Open Educational Resources' (OER)?",
+"opts": ["Teaching, learning, and research resources openly licensed to allow free use, adaptation, and sharing", "Paid private coaching videos", "Encrypted commercial software", "Locked exam papers"],
+"ans": 0,
+"tag": "OER"
+},
+{
+"q": "Why is digital literacy essential for modern educators and students?",
+"opts": ["It enables responsible information evaluation, effective online learning, digital safety, and lifelong skill development", "It replaces critical thinking", "It makes books obsolete", "It requires no ethics"],
+"ans": 0,
+"tag": "Digital Literacy"
+}
+],
+"11": [
+{
+"q": "What is the binary equivalent of the decimal number 100?",
+"opts": ["1100100", "1010100", "1110000", "1001100"],
+"ans": 0,
+"tag": "Number Systems"
+},
+{
+"q": "What is the decimal value of the binary number 11010?",
+"opts": ["26", "24", "28", "30"],
+"ans": 0,
+"tag": "Number Systems"
+},
+{
+"q": "What is the hexadecimal equivalent of the binary number 1111?",
+"opts": ["F", "E", "D", "A"],
+"ans": 0,
+"tag": "Number Conversions"
+},
+{
+"q": "In digital logic, which basic logic gate outputs TRUE (1) ONLY when ALL of its inputs are TRUE (1)?",
+"opts": ["AND Gate", "OR Gate", "NOT Gate", "XOR Gate"],
+"ans": 0,
+"tag": "Logic Gates"
+},
+{
+"q": "Which basic logic gate outputs TRUE (1) whenever AT LEAST ONE of its inputs is TRUE (1)?",
+"opts": ["OR Gate", "AND Gate", "NOT Gate", "NAND Gate"],
+"ans": 0,
+"tag": "Logic Gates"
+},
+{
+"q": "Which logic gate inverts its single input (turning 1 into 0 and 0 into 1)?",
+"opts": ["NOT Gate (Inverter)", "AND Gate", "OR Gate", "NOR Gate"],
+"ans": 0,
+"tag": "Logic Gates"
+},
+{
+"q": "What is a 'Bit' in digital computing?",
+"opts": ["A binary digit—the smallest unit of data having value 0 or 1", "A 100-page document", "A computer monitor", "A printer cartridge"],
+"ans": 0,
+"tag": "Digital Basics"
+},
+{
+"q": "In storage hierarchy, which unit is larger than 1 Megabyte (MB)?",
+"opts": ["1 Gigabyte (GB)", "1 Kilobyte (KB)", "1 Byte", "1 Bit"],
+"ans": 0,
+"tag": "Storage Hierarchy"
+},
+{
+"q": "Which optical storage medium uses a blue-violet laser to store high-definition video and large data volumes?",
+"opts": ["Blu-ray Disc", "Floppy Disk", "Punch Card", "Cassette Tape"],
+"ans": 0,
+"tag": "Storage Media"
+},
+{
+"q": "What does 'DPI' measure in printers and scanners?",
+"opts": ["Dots Per Inch (spatial resolution/detail)", "Data Per Internet", "Disk Power Index", "Digital Printer Interface"],
+"ans": 0,
+"tag": "Peripherals"
+}
+],
+"12": [
+{
+"q": "Which protocol is used for secure remote command-line login and encrypted communication over an unsecured network?",
+"opts": ["SSH (Secure Shell)", "HTTP", "FTP", "ARP"],
+"ans": 0,
+"tag": "Network Protocols"
+},
+{
+"q": "What does 'POP3' stand for in email protocols?",
+"opts": ["Post Office Protocol version 3", "Protocol for Online Printing 3", "Public Open Port 3", "Primary Optical Packet 3"],
+"ans": 0,
+"tag": "Email Protocols"
+},
+{
+"q": "Which topology connects devices in a closed loop where data travels around the ring?",
+"opts": ["Ring Topology", "Star Topology", "Tree Topology", "Point-to-Point"],
+"ans": 0,
+"tag": "Network Topologies"
+},
+{
+"q": "In a Mesh network topology, what is a key advantage?",
+"opts": ["High fault tolerance/redundancy because multiple paths exist if one link fails", "Zero cabling required", "Smallest possible number of wires", "No IP addresses needed"],
+"ans": 0,
+"tag": "Network Topologies"
+},
+{
+"q": "What does 'MAN' stand for in computer networking?",
+"opts": ["Metropolitan Area Network (spanning a city or large campus)", "Manual Access Node", "Main Arithmetic Network", "Mobile Application Node"],
+"ans": 0,
+"tag": "Network Types"
+},
+{
+"q": "Which wireless technology is commonly used for short-range personal device connections (like wireless earphones or smartwatches over ~10 meters)?",
+"opts": ["Bluetooth", "Satellite Dish", "Fiber Trunk", "Mainframe Bus"],
+"ans": 0,
+"tag": "Wireless Communication"
+},
+{
+"q": "What is a 'DDoS' (Distributed Denial of Service) attack?",
+"opts": ["Flooding a target website or server with overwhelming traffic from many compromised systems so legitimate users cannot access it", "Encrypting a single laptop's photos", "Sending a polite email", "Defragmenting a disk"],
+"ans": 0,
+"tag": "Cyberattacks"
+},
+{
+"q": "What is 'Adware'?",
+"opts": ["Software that automatically displays or downloads unwanted advertisements", "An operating system kernel", "A database query language", "A compiler"],
+"ans": 0,
+"tag": "Adware & Security"
+},
+{
+"q": "What is a 'Patch' or 'Software Update' in cybersecurity?",
+"opts": ["A code update released by software vendors to fix bugs and close security vulnerabilities", "A physical sticker on a laptop", "A deleted file", "A slow internet connection"],
+"ans": 0,
+"tag": "Cyber Hygiene"
+},
+{
+"q": "Why is keeping regular offline or cloud backups important for data protection?",
+"opts": ["It allows recovery of important files after hardware failure, accidental deletion, or ransomware incidents", "It makes the CPU run hotter", "It replaces passwords", "It stops Wi-Fi signals"],
+"ans": 0,
+"tag": "Data Backup"
+}
+],
+"13": [
+{
+"q": "What is 'SAMARTH eGov' in Indian higher education?",
+"opts": ["An open-source ERP platform supporting governance, academic, and administrative processes in universities and colleges", "A highway toll app", "A farming subsidy scheme", "A weather forecast radar"],
+"ans": 0,
+"tag": "Higher Ed ICT"
+},
+{
+"q": "Which initiative provides free, open-source software and educational resources in engineering and sciences in India?",
+"opts": ["FOSSEE", "IRCTC", "NPCI", "TRAI"],
+"ans": 0,
+"tag": "Open Source India"
+},
+{
+"q": "What is 'VIDWAN' maintained by INFLIBNET?",
+"opts": ["A database and expert network of scientists, faculty, and researchers in India", "A television channel", "A bus ticket app", "A banking exam"],
+"ans": 0,
+"tag": "Research ICT"
+},
+{
+"q": "Which initiative offers self-paced spoken audio-video tutorials on open-source software in multiple Indian languages?",
+"opts": ["Spoken Tutorial (IIT Bombay)", "BHIM", "FASTag", "DigiLocker"],
+"ans": 0,
+"tag": "Digital Learning"
+},
+{
+"q": "What is 'e-Yantra' in Indian technical education?",
+"opts": ["An initiative promoting experiential learning in robotics and embedded systems across colleges", "An online rail ticket portal", "A weather satellite", "A tax filing app"],
+"ans": 0,
+"tag": "Technical Education ICT"
+},
+{
+"q": "In UGC NET preparation, why is understanding 'SWAYAM PRABHA' important?",
+"opts": ["Because it is a key DTH educational television initiative telecasting quality curriculum content across India", "Because it is a social media meme page", "Because it is a hardware store", "Because it is a gaming console"],
+"ans": 0,
+"tag": "SWAYAM PRABHA"
+},
+{
+"q": "What is 'DigiLocker' designed to provide?",
+"opts": ["Secure digital issuance, storage, and verification of authentic government/academic documents", "Free online video games", "Physical paper printing", "Music streaming"],
+"ans": 0,
+"tag": "Digital India"
+},
+{
+"q": "What is the primary benefit of 'Academic Bank of Credits' (ABC) in higher education?",
+"opts": ["Digital tracking and transfer of earned academic credits across recognized institutions", "Printing paper currency notes", "Replacing faculty members", "Conducting sports matches"],
+"ans": 0,
+"tag": "NEP & Digital Credits"
+},
+{
+"q": "In an LMS (Learning Management System), what is a 'Discussion Forum' used for?",
+"opts": ["Asynchronous peer-to-peer and instructor-led academic Q&A and collaborative discussion", "Cooling the server room", "Printing exam admit cards", "Formatting hard disks"],
+"ans": 0,
+"tag": "LMS Features"
+},
+{
+"q": "Which practice ensures accessibility of digital educational content for learners with visual impairments?",
+"opts": ["Providing alt-text for images, readable text structure, and screen-reader compatibility", "Using tiny low-contrast text only", "Embedding text inside unsearchable images without alt-text", "Disabling keyboard navigation"],
+"ans": 0,
+"tag": "Digital Accessibility"
+}
+],
+"14": [
+{
+"q": "In a spreadsheet, what does the function =MAX(B1:B10) return?",
+"opts": ["The largest numerical value in the range B1 through B10", "The smallest number", "The average value", "The count of text cells"],
+"ans": 0,
+"tag": "Spreadsheet Functions"
+},
+{
+"q": "In a spreadsheet, what does the function =MIN(C1:C10) return?",
+"opts": ["The smallest numerical value in the range C1 through C10", "The largest number", "The total sum", "The median"],
+"ans": 0,
+"tag": "Spreadsheet Functions"
+},
+{
+"q": "Which keyboard shortcut is commonly used to 'Paste' copied or cut content?",
+"opts": ["Ctrl + V", "Ctrl + C", "Ctrl + X", "Ctrl + A"],
+"ans": 0,
+"tag": "Keyboard Shortcuts"
+},
+{
+"q": "Which keyboard shortcut selects all content in the active document or window?",
+"opts": ["Ctrl + A", "Ctrl + S", "Ctrl + P", "Ctrl + F"],
+"ans": 0,
+"tag": "Keyboard Shortcuts"
+},
+{
+"q": "Which keyboard shortcut opens the 'Find' search box in browsers and document editors?",
+"opts": ["Ctrl + F", "Ctrl + H", "Ctrl + N", "Ctrl + W"],
+"ans": 0,
+"tag": "Keyboard Shortcuts"
+},
+{
+"q": "What is 'CSV' (Comma-Separated Values) commonly used for in data processing?",
+"opts": ["Storing tabular data as plain text with values separated by commas for easy exchange across spreadsheets and databases", "Playing high-definition 4K movies", "Compiling C++ source code", "Encrypting Wi-Fi passwords"],
+"ans": 0,
+"tag": "Data Formats"
+},
+{
+"q": "What is 'IaaS' (Infrastructure as a Service) in cloud computing?",
+"opts": ["Renting foundational virtualized compute, storage, and networking infrastructure over the cloud", "A desktop word processor", "A local USB flash drive", "A printed manual"],
+"ans": 0,
+"tag": "Cloud Computing"
+},
+{
+"q": "What is 'PaaS' (Platform as a Service) in cloud computing?",
+"opts": ["Providing a cloud environment and runtime platform for developers to build, test, and deploy applications without managing underlying hardware", "A physical printer", "A paper notebook", "An offline calculator"],
+"ans": 0,
+"tag": "Cloud Computing"
+},
+{
+"q": "What is 'Blockchain' in modern ICT?",
+"opts": ["A distributed, append-only ledger of cryptographically linked records shared across network nodes", "A chain of bicycle links", "A spreadsheet macro", "A text font"],
+"ans": 0,
+"tag": "Emerging ICT"
+},
+{
+"q": "What is 'Natural Language Processing' (NLP) in Artificial Intelligence?",
+"opts": ["Enabling computers to understand, interpret, generate, and process human languages (text and speech)", "Measuring physical wind speed", "Formatting hard drives", "Printing barcodes"],
+"ans": 0,
+"tag": "AI & NLP"
+}
+],
+"15": [
+{
+"q": "What is the binary equivalent of the decimal number 64?",
+"opts": ["1000000", "1100000", "1010000", "1000100"],
+"ans": 0,
+"tag": "Number Systems"
+},
+{
+"q": "What is the decimal equivalent of the binary number 10000?",
+"opts": ["16", "14", "18", "20"],
+"ans": 0,
+"tag": "Number Systems"
+},
+{
+"q": "Which memory type is non-volatile and can be erased and reprogrammed in blocks (commonly used in USB drives and SSDs)?",
+"opts": ["Flash Memory", "SRAM", "DRAM", "Volatile Register"],
+"ans": 0,
+"tag": "Flash Storage"
+},
+{
+"q": "What is the primary purpose of a 'Bus' inside a computer system?",
+"opts": ["A set of electrical pathways/wires that transfer data, addresses, and control signals between components", "A public transport vehicle", "A display monitor", "A mouse pad"],
+"ans": 0,
+"tag": "Computer Architecture"
+},
+{
+"q": "Which bus carries the memory address of the data location being read from or written to?",
+"opts": ["Address Bus", "Data Bus", "Control Bus", "Power Cord"],
+"ans": 0,
+"tag": "Computer Architecture"
+},
+{
+"q": "Which bus transfers actual data bits between CPU, memory, and I/O devices?",
+"opts": ["Data Bus", "Address Bus", "Monitor Cable", "Keyboard Wire"],
+"ans": 0,
+"tag": "Computer Architecture"
+},
+{
+"q": "What is 'Spooling' in peripheral device management (such as printing)?",
+"opts": ["Simultaneous Peripheral Operations On-Line—queuing jobs in memory/disk so the CPU does not wait for slow printers", "Deleting files permanently", "Cooling the monitor", "Encrypting emails"],
+"ans": 0,
+"tag": "Operating Systems"
+},
+{
+"q": "What does 'GUI' stand for in computing?",
+"opts": ["Graphical User Interface", "General Utility Index", "Global Unified Internet", "Graphic Unit Instruction"],
+"ans": 0,
+"tag": "User Interface"
+},
+{
+"q": "Which of the following is an open-source office suite alternative to Microsoft Office?",
+"opts": ["LibreOffice", "Photoshop", "AutoCAD", "VLC"],
+"ans": 0,
+"tag": "Open Source Software"
+},
+{
+"q": "What is 'Firmware'?",
+"opts": ["Permanent or semi-permanent low-level software programmed into hardware devices (like routers or motherboards) to control device operation", "A computer virus", "A spreadsheet chart", "A text document"],
+"ans": 0,
+"tag": "Software & Hardware"
+}
+],
+"16": [
+{
+"q": "What does 'DNS' do when you type a domain name like 'rksstudy.org' into a browser?",
+"opts": ["Resolves the human-readable domain name to its corresponding numerical IP address", "Deletes your browsing history", "Prints the webpage", "Turns off Wi-Fi"],
+"ans": 0,
+"tag": "Internet Infrastructure"
+},
+{
+"q": "What is a 'Subnet Mask' in IPv4 networking?",
+"opts": ["A 32-bit number that separates the network portion of an IP address from the host portion", "A password manager", "A screen filter", "A printer driver"],
+"ans": 0,
+"tag": "IP Networking"
+},
+{
+"q": "Which device operates primarily at Layer 2 (Data Link Layer) to forward frames intelligently to specific MAC addresses on a local network?",
+"opts": ["Network Switch", "Microphone", "Scanner", "Speaker"],
+"ans": 0,
+"tag": "Networking Hardware"
+},
+{
+"q": "What is 'Bandwidth' in computer networking?",
+"opts": ["The maximum data transfer capacity of a network link/channel, typically measured in bits per second (bps / Mbps / Gbps)", "The physical weight of a router", "The number of browser tabs open", "The size of a monitor"],
+"ans": 0,
+"tag": "Networking Concepts"
+},
+{
+"q": "What is 'Latency' in a computer network?",
+"opts": ["The time delay taken for a data packet to travel from source to destination", "The color of a network cable", "The number of saved bookmarks", "The size of a font"],
+"ans": 0,
+"tag": "Networking Concepts"
+},
+{
+"q": "What is 'Spyware' vs 'Ransomware'?",
+"opts": ["Spyware covertly gathers user information/activity, whereas Ransomware blocks/encrypts access to files and demands payment", "Both are helpful antivirus tools", "Spyware is a monitor while Ransomware is a keyboard", "There is no difference"],
+"ans": 0,
+"tag": "Malware Comparison"
+},
+{
+"q": "What is 'Spear Phishing'?",
+"opts": ["A targeted phishing attempt tailored to a specific individual or organization using personalized context to increase deception success", "Randomly guessing passwords with a script", "Scanning a network port", "Backing up data to a pen drive"],
+"ans": 0,
+"tag": "Cyber Threats"
+},
+{
+"q": "Why is enabling 'Automatic Security Updates' important on operating systems and browsers?",
+"opts": ["It promptly applies patches for newly discovered security flaws before attackers can exploit them widely", "It reduces hard disk capacity to zero", "It disables passwords", "It slows down typing"],
+"ans": 0,
+"tag": "Cyber Hygiene"
+},
+{
+"q": "What is 'End-to-End Encryption' in messaging apps?",
+"opts": ["Messages are encrypted on the sender's device and decrypted only on the intended recipient's device so intermediaries cannot read plaintext content", "Messages are posted publicly on a notice board", "Messages never use encryption", "Messages are printed on paper"],
+"ans": 0,
+"tag": "Cryptography"
+},
+{
+"q": "What does 'CERT-In' stand for in India's cybersecurity ecosystem?",
+"opts": ["Indian Computer Emergency Response Team", "Central Education Research Tribunal", "Council for Electronic Radio Transmission", "Center for Environmental Research & Technology"],
+"ans": 0,
+"tag": "Cybersecurity India"
+}
+],
+"17": [
+{
+"q": "In SWAYAM MOOCs, which quadrant contains self-assessment tests, quizzes, and assignments?",
+"opts": ["Quadrant 4: Self-Assessment (Tests, Quizzes & Assignments)", "Quadrant 1: e-Tutorial", "Quadrant 2: e-Content", "Quadrant 3: Discussion Forum"],
+"ans": 0,
+"tag": "SWAYAM Quadrants"
+},
+{
+"q": "In SWAYAM MOOCs, which quadrant provides an interactive space for clarifying doubts with peers and course mentors?",
+"opts": ["Quadrant 3: Discussion Forum", "Quadrant 1: e-Tutorial", "Quadrant 2: e-Content", "Quadrant 4: Self-Assessment"],
+"ans": 0,
+"tag": "SWAYAM Quadrants"
+},
+{
+"q": "Which Indian national repository archives open-access research publications, theses, and scholarly works from institutions?",
+"opts": ["Shodhganga / NDLI", "IRCTC", "BHIM", "FASTag"],
+"ans": 0,
+"tag": "Open Repositories"
+},
+{
+"q": "What does 'NMEICT' aim to leverage across Indian higher education institutions?",
+"opts": ["Information and Communication Technology to enhance teaching-learning quality, content creation, and connectivity", "Commercial airline ticketing", "Highway construction tolls", "Agricultural commodity trading"],
+"ans": 0,
+"tag": "NMEICT"
+},
+{
+"q": "What is 'e-PG Pathshala'?",
+"opts": ["An MHRD/MoE initiative under NMEICT offering high-quality curriculum-based interactive e-content in postgraduate subjects", "A primary school bus pass", "A mobile payment app", "A weather forecast map"],
+"ans": 0,
+"tag": "Higher Ed E-Content"
+},
+{
+"q": "Which of the following is an open-source Learning Management System (LMS)?",
+"opts": ["Moodle", "MS Excel", "Photoshop", "WinZip"],
+"ans": 0,
+"tag": "LMS"
+},
+{
+"q": "How does 'Flipped Classroom' use ICT effectively?",
+"opts": ["Students watch concise instructional videos or read materials before class so live class time focuses on active discussion, problem-solving, and feedback", "Students take final exams every day without teaching", "Teachers never interact with students", "Computers are banned in class"],
+"ans": 0,
+"tag": "ICT Pedagogy"
+},
+{
+"q": "What is 'Digital Divide' in education?",
+"opts": ["Unequal access to digital devices, reliable internet, and digital skills across socioeconomic or geographic groups", "Splitting a computer screen in half", "A math division operator", "A keyboard shortcut"],
+"ans": 0,
+"tag": "Digital Equity"
+},
+{
+"q": "What is 'Creative Commons' licensing in Open Educational Resources (OER)?",
+"opts": ["A set of standardized copyright licenses enabling creators to permit free reuse, sharing, or adaptation under specified conditions", "A secret government password", "A paid software subscription", "A computer virus"],
+"ans": 0,
+"tag": "OER Licensing"
+},
+{
+"q": "Why is 'Academic Integrity' critical when using digital sources and AI tools?",
+"opts": ["It requires honest attribution, avoiding plagiarism, verifying facts, and taking responsibility for one's own learning and research", "It encourages copying without citation", "It ignores source accuracy", "It replaces research ethics"],
+"ans": 0,
+"tag": "Digital Ethics"
+}
+],
+"18": [
+{
+"q": "In a spreadsheet, what does the function =SUM(A1:A10) compute?",
+"opts": ["The sum of all numbers in cells A1 through A10", "The average of A1:A10", "The maximum value", "The count of cells"],
+"ans": 0,
+"tag": "Spreadsheet Functions"
+},
+{
+"q": "Which keyboard shortcut is standard for 'Cut' (removing selected text/item to clipboard)?",
+"opts": ["Ctrl + X", "Ctrl + C", "Ctrl + V", "Ctrl + Z"],
+"ans": 0,
+"tag": "Keyboard Shortcuts"
+},
+{
+"q": "Which keyboard shortcut is standard for 'Save' in most applications?",
+"opts": ["Ctrl + S", "Ctrl + P", "Ctrl + Z", "Ctrl + F"],
+"ans": 0,
+"tag": "Keyboard Shortcuts"
+},
+{
+"q": "Which keyboard shortcut is standard for 'Print'?",
+"opts": ["Ctrl + P", "Ctrl + S", "Ctrl + X", "Ctrl + C"],
+"ans": 0,
+"tag": "Keyboard Shortcuts"
+},
+{
+"q": "Which file format is standard for storing structured tabular data in plain text using comma delimiters?",
+"opts": [".csv", ".mp3", ".exe", ".bmp"],
+"ans": 0,
+"tag": "File Formats"
+},
+{
+"q": "What is 'JSON' (JavaScript Object Notation) widely used for on the web?",
+"opts": ["Lightweight, human-readable structured data exchange between web servers, APIs, and applications", "Playing audio tracks", "Cooling computer CPUs", "Printing physical books"],
+"ans": 0,
+"tag": "Web Data Formats"
+},
+{
+"q": "In cloud computing, which deployment model is operated exclusively for a single organization?",
+"opts": ["Private Cloud", "Public Entertainment TV", "Printed Ledger", "Offline Floppy"],
+"ans": 0,
+"tag": "Cloud Deployment"
+},
+{
+"q": "What is a 'Hybrid Cloud' deployment model?",
+"opts": ["Combining public cloud and private cloud environments while allowing data and applications to be shared between them", "Using only one calculator", "A paper notebook", "A disconnected monitor"],
+"ans": 0,
+"tag": "Cloud Deployment"
+},
+{
+"q": "What is 'Machine Learning' (ML) in AI?",
+"opts": ["Algorithms and statistical models that enable systems to learn patterns from data and improve performance on tasks without explicit hard-coded rules for every case", "A mechanical type of printer", "A battery charger", "A network cable"],
+"ans": 0,
+"tag": "AI & Machine Learning"
+},
+{
+"q": "Why should AI-generated text or summaries be verified against reliable sources in academic study?",
+"opts": ["Because AI models can occasionally generate plausible-sounding errors or outdated details ('hallucinations')", "Because AI never makes mistakes", "Because verification is illegal", "Because sources do not matter"],
+"ans": 0,
+"tag": "Responsible AI Use"
+}
+],
+"19": [
+{
+"q": "What is the binary equivalent of the decimal number 8?",
+"opts": ["1000", "0100", "1100", "1010"],
+"ans": 0,
+"tag": "Number Systems"
+},
+{
+"q": "What is the decimal equivalent of the binary number 1100?",
+"opts": ["12", "10", "14", "8"],
+"ans": 0,
+"tag": "Number Systems"
+},
+{
+"q": "Which memory unit is smallest among Kilobyte (KB), Megabyte (MB), Gigabyte (GB), and Terabyte (TB)?",
+"opts": ["Kilobyte (KB)", "Megabyte (MB)", "Gigabyte (GB)", "Terabyte (TB)"],
+"ans": 0,
+"tag": "Storage Units"
+},
+{
+"q": "Which memory unit is largest among Kilobyte (KB), Megabyte (MB), Gigabyte (GB), and Terabyte (TB)?",
+"opts": ["Terabyte (TB)", "Gigabyte (GB)", "Megabyte (MB)", "Kilobyte (KB)"],
+"ans": 0,
+"tag": "Storage Units"
+},
+{
+"q": "Which component of a computer is responsible for executing arithmetic and logical comparisons?",
+"opts": ["Arithmetic Logic Unit (ALU)", "Mouse", "Keyboard", "Monitor"],
+"ans": 0,
+"tag": "CPU Components"
+},
+{
+"q": "Why is RAM called 'Volatile' memory?",
+"opts": ["Because data stored in RAM is lost when electric power to the memory is switched off", "Because it catches fire easily", "Because it can only be read once", "Because it is made of glass"],
+"ans": 0,
+"tag": "Memory Characteristics"
+},
+{
+"q": "Why is ROM called 'Non-Volatile' memory?",
+"opts": ["Because it retains its stored instructions/data even when the computer is powered off", "Because it is slower than a mouse", "Because it requires constant internet", "Because it cannot hold instructions"],
+"ans": 0,
+"tag": "Memory Characteristics"
+},
+{
+"q": "Which of the following is an Input Device?",
+"opts": ["Keyboard / Scanner / Microphone", "Monitor", "Printer", "Speaker"],
+"ans": 0,
+"tag": "Input Devices"
+},
+{
+"q": "Which of the following is an Output Device?",
+"opts": ["Monitor / Printer / Projector", "Keyboard", "Mouse", "Scanner"],
+"ans": 0,
+"tag": "Output Devices"
+},
+{
+"q": "What is the primary purpose of an 'Operating System'?",
+"opts": ["Managing hardware resources, memory, files, processes, and providing a user interface to run applications", "Printing physical books", "Generating electricity", "Manufacturing silicon chips"],
+"ans": 0,
+"tag": "Operating Systems"
+}
+],
+"20": [
+{
+"q": "Assertion (A): Cache memory improves overall system speed by bridging the speed gap between the CPU and main memory.\nReason (R): Cache memory is faster than main RAM and stores frequently used instructions and data close to the processor.",
+"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"ans": 0,
+"tag": "Assertion-Reason • Memory Hierarchy"
+},
+{
+"q": "Assertion (A): RAM is non-volatile and retains all unsaved work permanently after a power cut.\nReason (R): RAM requires continuous electrical power to maintain stored data, whereas non-volatile storage like SSD/ROM retains data without power.",
+"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"ans": 3,
+"tag": "Assertion-Reason • Volatile vs Non-Volatile"
+},
+{
+"q": "Assertion (A): A compiler translates an entire high-level program into machine code before execution.\nReason (R): Compiling the whole program upfront enables optimization and standalone executable generation.",
+"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"ans": 0,
+"tag": "Assertion-Reason • Compiler"
+},
+{
+"q": "Assertion (A): HTTPS provides encrypted communication between a user's browser and a website server.\nReason (R): Encryption protects sensitive data like passwords and payment details from interception over the network.",
+"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"ans": 0,
+"tag": "Assertion-Reason • Web Security"
+},
+{
+"q": "Assertion (A): Phishing attacks rely on technical hardware defects rather than human deception.\nReason (R): Phishing uses deceptive messages or fake login pages to trick users into revealing credentials voluntarily.",
+"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"ans": 3,
+"tag": "Assertion-Reason • Phishing"
+},
+{
+"q": "Assertion (A): Two-Factor Authentication (2FA) strengthens account security beyond a password alone.\nReason (R): Even if a password is leaked or guessed, a second verification factor provides an additional security barrier.",
+"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"ans": 0,
+"tag": "Assertion-Reason • Authentication"
+},
+{
+"q": "Assertion (A): SWAYAM MOOCs in India follow a four-quadrant instructional design.\nReason (R): Combining video e-tutorials, e-content, discussion forums, and self-assessment supports structured online learning.",
+"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"ans": 0,
+"tag": "Assertion-Reason • SWAYAM"
+},
+{
+"q": "Assertion (A): Shodhganga facilitates research discovery by hosting Indian electronic theses and dissertations.\nReason (R): Open access to completed theses helps scholars review prior work and avoid unintentional duplication.",
+"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"ans": 0,
+"tag": "Assertion-Reason • Shodhganga"
+},
+{
+"q": "Assertion (A): A Firewall blocks all legitimate internet traffic permanently.\nReason (R): Firewalls filter network traffic according to configured security rules to block unauthorized access while allowing permitted traffic.",
+"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"ans": 3,
+"tag": "Assertion-Reason • Firewall"
+},
+{
+"q": "Assertion (A): Digital literacy and ethical ICT use empower learners and educators in higher education.\nReason (R): Responsible use of digital tools combines technical skills with source verification, privacy awareness, and academic integrity.",
+"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"ans": 0,
+"tag": "Assertion-Reason • Digital Literacy"
+}
+]
+}
+}
