@@ -1,0 +1,128 @@
+{
+"app": "RKS study (UGC/NET/JRF)",
+"paperKey": "paper1",
+"unitNumber": 5,
+"unitTitle": "Unit 5: Mathematical Reasoning (Part 4: Sets 21-30 = 100 Unique MCQs)",
+"sets": {
+"21": [
+{"q": "Find the missing number in the series: 11, 23, 48, 99, 202, ?", "opts": ["405", "407", "409", "411"], "ans": 2, "tag": "Number Series"},
+{"q": "Find the next term in the series: 5, 16, 51, 158, ?", "opts": ["479", "481", "483", "485"], "ans": 1, "tag": "Number Series"},
+{"q": "Identify the wrong term in the series: 4, 9, 19, 39, 78, 159", "opts": ["19", "39", "78", "159"], "ans": 2, "tag": "Number Series"},
+{"q": "Complete the letter series: QPO, NML, KJI, HGF, ?", "opts": ["EDC", "DCB", "FED", "CBA"], "ans": 0, "tag": "Letter Series"},
+{"q": "In a certain code language, 'SYSTEM' is written as 'SYSMET' and 'NEARER' is written as 'AENRER'. How is 'FRACTION' written in that code?", "opts": ["CARFNOIT", "CARFTION", "FRACNOIT", "ARFCNOIT"], "ans": 0, "tag": "Coding-Decoding"},
+{"q": "If 'WATER' is called 'FOOD', 'FOOD' is called 'TREE', 'TREE' is called 'SKY', and 'SKY' is called 'WALL', on which of the following does a fruit grow?", "opts": ["WATER", "TREE", "SKY", "WALL"], "ans": 2, "tag": "Substitution Coding"},
+{"q": "Deepak starts walking straight towards East. After walking 75 meters, he turns to the left and walks 25 meters straight. Again he turns to the left, walks a distance of 40 meters straight, again he turns to the left and walks a distance of 25 meters. How far is he from the starting point?", "opts": ["25 meters", "35 meters", "40 meters", "50 meters"], "ans": 1, "tag": "Direction Sense"},
+{"q": "Pointing to a gentleman, Deepa said, 'His only brother is the father of my daughter's father.' How is the gentleman related to Deepa?", "opts": ["Father", "Grandfather", "Uncle", "Brother-in-law"], "ans": 2, "tag": "Blood Relations"},
+{"q": "Find the missing term in the alphanumeric series: B2E, D5H, F12K, H27N, ?", "opts": ["J56Q", "J58Q", "I58P", "J54Q"], "ans": 1, "tag": "Alphanumeric Series"},
+{"q": "If 'P $ Q' means P is the brother of Q; 'P # Q' means P is the mother of Q; and 'P * Q' means P is the daughter of Q, which expression indicates A is the father of B?", "opts": ["B * C # A", "A # C * B", "B # C * A", "A $ C * B"], "ans": 0, "tag": "Coded Blood Relations"}
+],
+"22": [
+{"q": "A man spends 75% of his income. His income increases by 20% and his expenditure also increases by 10%. Find the percentage increase in his savings.", "opts": ["40%", "45%", "50%", "60%"], "ans": 2, "tag": "Percentage"},
+{"q": "In a library, 20% of the books are in Hindi, 50% of the remaining are in English, and 30% of the remaining are in Odia. The remaining 6,300 books are in regional languages. What is the total number of books in the library?", "opts": ["20,000", "22,500", "25,000", "30,000"], "ans": 1, "tag": "Percentage"},
+{"q": "Fresh grapes contain 80% water by weight, whereas dry grapes contain 20% water by weight. How many kg of dry grapes can be obtained from 100 kg of fresh grapes?", "opts": ["20 kg", "25 kg", "30 kg", "40 kg"], "ans": 1, "tag": "Percentage"},
+{"q": "A trader sells an article at a loss of 8%. Had he sold it for ₹56 more, he would have gained 6%. What is the cost price of the article?", "opts": ["₹350", "₹400", "₹450", "₹500"], "ans": 1, "tag": "Profit & Loss"},
+{"q": "By selling 33 meters of cloth, a shopkeeper gains an amount equal to the selling price of 11 meters of cloth. Find his gain percentage.", "opts": ["33 1/3%", "40%", "50%", "60%"], "ans": 2, "tag": "Profit & Loss"},
+{"q": "A retailer buys a radio for ₹225. His overhead expenses are ₹15. He sells the radio for ₹300. What is his profit percentage?", "opts": ["20%", "25%", "30%", "33 1/3%"], "ans": 1, "tag": "Profit & Loss"},
+{"q": "A sum of ₹12,500 amounts to ₹15,500 in 4 years at the rate of Simple Interest. What is the rate of interest per annum?", "opts": ["4%", "5%", "6%", "8%"], "ans": 2, "tag": "Simple Interest"},
+{"q": "In how many years will ₹2,000 amount to ₹2,662 at 10% per annum Compound Interest, compounded annually?", "opts": ["2 years", "2.5 years", "3 years", "4 years"], "ans": 2, "tag": "Compound Interest"},
+{"q": "What is the present worth of ₹1,323 due 2 years hence at 5% per annum Compound Interest?", "opts": ["₹1,150", "₹1,200", "₹1,220", "₹1,250"], "ans": 1, "tag": "Compound Interest"},
+{"q": "A sum of money becomes 3 times itself in 10 years at Simple Interest. In how many years will it become 5 times itself at the same rate?", "opts": ["15 years", "20 years", "25 years", "30 years"], "ans": 1, "tag": "Simple Interest"}
+],
+"23": [
+{"q": "A sum of ₹1,300 is divided among A, B, C, and D such that (A's share)/(B's share) = (B's share)/(C's share) = (C's share)/(D's share) = 2/3. What is A's share?", "opts": ["₹140", "₹160", "₹240", "₹320"], "ans": 1, "tag": "Ratio & Proportion"},
+{"q": "Two numbers are in the ratio 5 : 7. On diminishing each of them by 40, they become in the ratio 17 : 27. What is the difference between the two numbers?", "opts": ["18", "20", "30", "50"], "ans": 2, "tag": "Ratio & Proportion"},
+{"q": "In what ratio must water be mixed with milk costing ₹12 per liter to obtain a mixture worth ₹8 per liter?", "opts": ["1 : 2", "2 : 1", "2 : 3", "3 : 2"], "ans": 0, "tag": "Mixture & Alligation"},
+{"q": "A vessel is filled with liquid, 3 parts of which are water and 5 parts syrup. How much of the mixture must be drawn off and replaced with water so that the mixture may be half water and half syrup?", "opts": ["1/3", "1/4", "1/5", "1/7"], "ans": 2, "tag": "Mixture & Alligation"},
+{"q": "The average weight of A, B, and C is 45 kg. If the average weight of A and B is 40 kg and that of B and C is 43 kg, then what is the weight of B?", "opts": ["17 kg", "20 kg", "26 kg", "31 kg"], "ans": 3, "tag": "Average"},
+{"q": "The average of 20 numbers is zero. Of them, at the most, how many may be greater than zero?", "opts": ["0", "1", "10", "19"], "ans": 3, "tag": "Average Logic"},
+{"q": "Nine persons went to a hotel for taking their meals. Eight of them spent ₹12 each on their meals and the ninth spent ₹8 more than the average expenditure of all the nine. What was the total money spent by them?", "opts": ["₹104", "₹117", "₹120", "₹126"], "ans": 1, "tag": "Average"},
+{"q": "A, B, and C subscribe ₹50,000 for a business. A subscribes ₹4,000 more than B and B ₹5,000 more than C. Out of a total profit of ₹35,000, how much does A receive?", "opts": ["₹8,400", "₹11,900", "₹13,600", "₹14,700"], "ans": 3, "tag": "Partnership"},
+{"q": "If a : b = 5 : 9 and b : c = 4 : 7, find a : b : c.", "opts": ["20 : 36 : 63", "20 : 28 : 63", "15 : 36 : 63", "20 : 36 : 49"], "ans": 0, "tag": "Ratio & Proportion"},
+{"q": "Find the compound ratio of (2 : 3), (6 : 11), and (11 : 2).", "opts": ["1 : 1", "2 : 1", "3 : 2", "6 : 11"], "ans": 1, "tag": "Ratio & Proportion"}
+],
+"24": [
+{"q": "A can finish a work in 18 days and B can do the same work in 15 days. B worked for 10 days and left the job. In how many days can A alone finish the remaining work?", "opts": ["5 days", "5.5 days", "6 days", "8 days"], "ans": 2, "tag": "Time & Work"},
+{"q": "4 men and 6 women can complete a work in 8 days, while 3 men and 7 women can complete it in 10 days. In how many days will 10 women complete it?", "opts": ["35 days", "40 days", "45 days", "50 days"], "ans": 1, "tag": "Time & Work"},
+{"q": "Two pipes A and B can fill a tank in 36 minutes and 45 minutes respectively. A water pipe C can empty the tank in 30 minutes. First A and B are opened. After 7 minutes, C is also opened. In how much total time is the tank full?", "opts": ["39 minutes", "42 minutes", "46 minutes", "48 minutes"], "ans": 2, "tag": "Pipes & Cisterns"},
+{"q": "Two trains running in opposite directions cross a man standing on the platform in 27 seconds and 17 seconds respectively, and they cross each other in 23 seconds. What is the ratio of their speeds?", "opts": ["1 : 3", "3 : 2", "3 : 4", "2 : 3"], "ans": 1, "tag": "Trains"},
+{"q": "A train 110 meters long is running with a speed of 60 km/hr. In what time will it pass a man who is running at 6 km/hr in the direction opposite to that in which the train is going?", "opts": ["5 seconds", "6 seconds", "7 seconds", "10 seconds"], "ans": 1, "tag": "Relative Speed"},
+{"q": "A person crosses a 600-meter-long street in 5 minutes. What is his speed in km per hour?", "opts": ["3.6 km/hr", "7.2 km/hr", "8.4 km/hr", "10 km/hr"], "ans": 1, "tag": "Time, Speed & Distance"},
+{"q": "A man can row at 5 km/hr in still water. If the velocity of current is 1 km/hr and it takes him 1 hour to row to a place and come back, how far is the place?", "opts": ["2.4 km", "2.5 km", "3 km", "3.6 km"], "ans": 0, "tag": "Boats & Streams"},
+{"q": "A father said to his son, 'I was as old as you are at the present at the time of your birth.' If the father's age is 38 years now, what was the son's age five years back?", "opts": ["14 years", "19 years", "33 years", "38 years"], "ans": 0, "tag": "Problems on Ages"},
+{"q": "Present ages of Sameer and Anand are in the ratio of 5 : 4 respectively. Three years hence, the ratio of their ages will become 11 : 9 respectively. What is Anand's present age in years?", "opts": ["24", "27", "40", "28"], "ans": 0, "tag": "Problems on Ages"},
+{"q": "A farmer traveled a distance of 61 km in 9 hours. He traveled partly on foot at 4 km/hr and partly on bicycle at 9 km/hr. What was the distance traveled on foot?", "opts": ["14 km", "15 km", "16 km", "17 km"], "ans": 2, "tag": "Time, Speed & Distance"}
+],
+"25": [
+{"q": "Find the greatest number of 5 digits that is divisible by 12, 15, 18, and 27.", "opts": ["99900", "99720", "99360", "99840"], "ans": 0, "tag": "LCM & HCF"},
+{"q": "The ratio of two numbers is 3 : 4 and their HCF is 4. What is their LCM?", "opts": ["12", "16", "24", "48"], "ans": 3, "tag": "LCM & HCF"},
+{"q": "Six bells commence tolling together and toll at intervals of 2, 4, 6, 8, 10, and 12 seconds respectively. In 30 minutes, how many times do they toll together?", "opts": ["4", "10", "15", "16"], "ans": 3, "tag": "LCM Application"},
+{"q": "What is the remainder when (2^31) is divided by 5?", "opts": ["1", "2", "3", "4"], "ans": 2, "tag": "Remainder Theorem"},
+{"q": "Find the sum of all 2-digit numbers divisible by 5.", "opts": ["900", "945", "950", "990"], "ans": 1, "tag": "Arithmetic Progression"},
+{"q": "How many terms are there in the Geometric Progression: 3, 6, 12, 24, ..., 384?", "opts": ["7", "8", "9", "10"], "ans": 1, "tag": "Geometric Progression"},
+{"q": "If a - b = 3 and a² + b² = 29, find the value of ab.", "opts": ["10", "12", "15", "18"], "ans": 0, "tag": "Algebraic Identities"},
+{"q": "Simplify: (1/3 + 1/4) ÷ (1/2 - 1/3)", "opts": ["2.5", "3.0", "3.5", "4.0"], "ans": 2, "tag": "Fractions"},
+{"q": "What is the square root of 0.0009?", "opts": ["0.3", "0.03", "0.003", "0.09"], "ans": 1, "tag": "Decimals & Roots"},
+{"q": "Which of the following numbers is completely divisible by 11?", "opts": ["235641", "245642", "315624", "415624"], "ans": 3, "tag": "Divisibility Rules"}
+],
+"26": [
+{"q": "How much does a watch lose per day if its hands coincide every 64 minutes?", "opts": ["32 8/11 min", "36 5/11 min", "90 min", "96 min"], "ans": 0, "tag": "Clock Faulty"},
+{"q": "At what angle are the hands of a clock inclined at 15 minutes past 5?", "opts": ["58.5°", "64°", "67.5°", "72.5°"], "ans": 2, "tag": "Clock Angles"},
+{"q": "The calendar for the year 2007 will be the exact same for which subsequent year?", "opts": ["2014", "2016", "2017", "2018"], "ans": 3, "tag": "Calendar"},
+{"q": "On what dates of April 2001 did Wednesday fall?", "opts": ["1st, 8th, 15th, 22nd, 29th", "2nd, 9th, 16th, 23rd, 30th", "3rd, 10th, 17th, 24th", "4th, 11th, 18th, 25th"], "ans": 3, "tag": "Calendar"},
+{"q": "In a class of 35 students, Kunal is placed 7th from the bottom whereas Sonali is placed 9th from the top. Pulkit is placed exactly in between the two. What is Kunal's position from Pulkit?", "opts": ["9", "10", "11", "13"], "ans": 1, "tag": "Ranking & Order"},
+{"q": "A, P, R, X, S, and Z are sitting in a row. S and Z are in the center. A and P are at the ends. R is sitting to the left of A. Who is to the right of P?", "opts": ["A", "X", "S", "Z"], "ans": 1, "tag": "Seating Arrangement"},
+{"q": "Tickets numbered 1 to 20 are mixed up and then a ticket is drawn at random. What is the probability that the ticket drawn has a number which is a multiple of 3 or 5?", "opts": ["1/2", "2/5", "8/15", "9/20"], "ans": 3, "tag": "Probability"},
+{"q": "Two dice are thrown simultaneously. What is the probability of getting two numbers whose product is even?", "opts": ["1/2", "3/4", "3/8", "5/16"], "ans": 1, "tag": "Probability"},
+{"q": "In how many different ways can the letters of the word 'LEADING' be arranged in such a way that the vowels always come together?", "opts": ["360", "480", "720", "5040"], "ans": 2, "tag": "Permutation"},
+{"q": "Out of 7 consonants and 4 vowels, how many words of 3 consonants and 2 vowels can be formed?", "opts": ["210", "1050", "25200", "21400"], "ans": 2, "tag": "Permutation & Combination"}
+],
+"27": [
+{"q": "The length of a rectangular plot is 20 meters more than its breadth. If the cost of fencing the plot at ₹26.50 per meter is ₹5,300, what is the length of the plot in meters?", "opts": ["40", "50", "60", "120"], "ans": 2, "tag": "Mensuration"},
+{"q": "A rectangular park 60 m long and 40 m wide has two concrete crossroads running in the middle of the park and the rest of the park has been used as a lawn. If the area of the lawn is 2,109 sq. m, then what is the width of the road?", "opts": ["2.91 m", "3 m", "5.82 m", "4 m"], "ans": 1, "tag": "Mensuration"},
+{"q": "The ratio between the perimeter and the breadth of a rectangle is 5 : 1. If the area of the rectangle is 216 sq. cm, what is the length of the rectangle?", "opts": ["16 cm", "18 cm", "24 cm", "28 cm"], "ans": 1, "tag": "Mensuration"},
+{"q": "A hollow iron pipe is 21 cm long and its external diameter is 8 cm. If the thickness of the pipe is 1 cm and iron weighs 8 g/cm³, then the weight of the pipe is: (Take π = 22/7)", "opts": ["3.6 kg", "3.696 kg", "36 kg", "36.9 kg"], "ans": 1, "tag": "3D Mensuration"},
+{"q": "A metallic sheet is of rectangular shape with dimensions 48 m × 36 m. From each of its corners, a square of 8 m is cut off. An open box is made of the remaining sheet. What is the volume of the box?", "opts": ["4830 m³", "5120 m³", "6420 m³", "8960 m³"], "ans": 1, "tag": "3D Mensuration"},
+{"q": "If the radius of a sphere is doubled, what happens to its surface area?", "opts": ["Becomes 2 times", "Becomes 4 times", "Becomes 6 times", "Becomes 8 times"], "ans": 1, "tag": "Sphere Geometry"},
+{"q": "The slant height of a right circular cone is 10 m and its height is 8 m. Find the area of its curved surface. (Take π = 22/7)", "opts": ["30π sq m", "40π sq m", "60π sq m", "80π sq m"], "ans": 2, "tag": "Cone Geometry"},
+{"q": "In a triangle ABC, if angle A = 50° and angle B = 60°, what is the measure of the exterior angle at vertex C?", "opts": ["70°", "110°", "120°", "130°"], "ans": 1, "tag": "Triangle Geometry"},
+{"q": "What is the area of a rhombus whose diagonals are 16 cm and 12 cm?", "opts": ["48 sq cm", "96 sq cm", "112 sq cm", "192 sq cm"], "ans": 1, "tag": "Quadrilateral Geometry"},
+{"q": "A wheel that has 6 cogs is meshed with a larger wheel of 14 cogs. When the smaller wheel has made 21 revolutions, then the number of revolutions made by the larger wheel is:", "opts": ["4", "9", "12", "49"], "ans": 1, "tag": "Ratio & Gears"}
+],
+"28": [
+{"q": "In a 500-meter race, the ratio of the speeds of two contestants A and B is 3 : 4. A has a start of 140 meters. Then, A wins by:", "opts": ["60 meters", "40 meters", "20 meters", "10 meters"], "ans": 2, "tag": "Races & Games"},
+{"q": "A can run 22.5 meters while B runs 25 meters. In a kilometer race, B beats A by:", "opts": ["100 meters", "111 1/9 meters", "25 meters", "50 meters"], "ans": 0, "tag": "Races & Games"},
+{"q": "Two pipes can fill a tank in 20 and 24 minutes respectively and a waste pipe can empty 3 gallons per minute. All the three pipes working together can fill the tank in 15 minutes. What is the capacity of the tank?", "opts": ["60 gallons", "100 gallons", "120 gallons", "180 gallons"], "ans": 2, "tag": "Pipes & Cisterns"},
+{"q": "A sum of ₹725 is lent in the beginning of a year at a certain rate of interest. After 8 months, a sum of ₹362.50 more is lent but at the rate twice the former. At the end of the year, ₹33.50 is earned as interest from both the loans. What was the original rate of interest?", "opts": ["3.6%", "4.5%", "3.46%", "6%"], "ans": 2, "tag": "Simple Interest"},
+{"q": "A man took a loan from a bank at the rate of 12% p.a. simple interest. After 3 years he had to pay ₹5,400 interest only for the period. The principal amount borrowed by him was:", "opts": ["₹2,000", "₹10,000", "₹15,000", "₹20,000"], "ans": 2, "tag": "Simple Interest"},
+{"q": "The effective annual rate of interest corresponding to a nominal rate of 6% per annum payable half-yearly is:", "opts": ["6.06%", "6.07%", "6.08%", "6.09%"], "ans": 3, "tag": "Compound Interest"},
+{"q": "Find the odd man out in the series: 10, 25, 45, 54, 60, 75, 80", "opts": ["10", "45", "54", "75"], "ans": 2, "tag": "Classification"},
+{"q": "Find the next term in the series: 1, 2, 6, 24, 120, ?", "opts": ["240", "480", "600", "720"], "ans": 3, "tag": "Factorial Series"},
+{"q": "If 'Z = 52' and 'ACT = 48', then 'BAT' will be equal to:", "opts": ["39", "41", "44", "46"], "ans": 3, "tag": "Coding-Decoding"},
+{"q": "In a survey of 200 students, 120 like Mathematics, 90 like Science, and 40 like both. How many students like NEITHER Mathematics NOR Science?", "opts": ["20", "30", "40", "50"], "ans": 1, "tag": "Venn Set Theory"}
+],
+"29": [
+{"q": "A grocer has a sale of ₹6,435, ₹6,927, ₹6,855, ₹7,230, and ₹6,562 for 5 consecutive months. How much sale must he have in the sixth month so that he gets an average sale of ₹6,500?", "opts": ["₹4,991", "₹5,991", "₹6,001", "₹6,991"], "ans": 0, "tag": "Average"},
+{"q": "The average monthly income of P and Q is ₹5,050. The average monthly income of Q and R is ₹6,250 and the average monthly income of P and R is ₹5,200. What is the monthly income of P?", "opts": ["₹3,500", "₹4,000", "₹4,050", "₹5,000"], "ans": 1, "tag": "Average"},
+{"q": "A fruit seller had some apples. He sells 40% apples and still has 420 apples. Originally, how many apples did he have?", "opts": ["588 apples", "600 apples", "672 apples", "700 apples"], "ans": 3, "tag": "Percentage"},
+{"q": "Two students appeared at an examination. One of them secured 9 marks more than the other and his marks was 56% of the sum of their marks. What are the marks obtained by them?", "opts": ["39, 30", "41, 32", "42, 33", "43, 34"], "ans": 2, "tag": "Percentage"},
+{"q": "When a plot is sold for ₹18,700, the owner loses 15%. At what price must that plot be sold in order to gain 15%?", "opts": ["₹21,000", "₹22,500", "₹25,300", "₹25,800"], "ans": 2, "tag": "Profit & Loss"},
+{"q": "A trader mixes 26 kg of rice at ₹20 per kg with 30 kg of rice of other variety at ₹36 per kg and sells the mixture at ₹30 per kg. What is his profit percentage?", "opts": ["No profit, no loss", "5%", "8%", "10%"], "ans": 1, "tag": "Profit & Loss"},
+{"q": "Seats for Mathematics, Physics, and Biology in a school are in the ratio 5 : 7 : 8. There is a proposal to increase these seats by 40%, 50%, and 75% respectively. What will be the ratio of increased seats?", "opts": ["2 : 3 : 4", "6 : 7 : 8", "6 : 8 : 9", "4 : 5 : 6"], "ans": 0, "tag": "Ratio & Percentage"},
+{"q": "Salaries of Ravi and Sumit are in the ratio 2 : 3. If the salary of each is increased by ₹4,000, the new ratio becomes 40 : 57. What is Sumit's present salary?", "opts": ["₹17,000", "₹20,000", "₹25,500", "₹38,000"], "ans": 3, "tag": "Ratio & Proportion"},
+{"q": "A tank is 2/5 full. If 16 liters of water is added to it, it becomes 6/7 full. What is the total capacity of the tank?", "opts": ["28 liters", "32 liters", "35 liters", "42 liters"], "ans": 2, "tag": "Fractions"},
+{"q": "Find the missing number in the series: 7, 26, 63, 124, 215, 342, ?", "opts": ["391", "421", "481", "511"], "ans": 3, "tag": "Cube Minus One Series"}
+],
+"30": [
+{"q": "If log10(2) = 0.3010 and log10(3) = 0.4771, what is the value of log10(6)?", "opts": ["0.7781", "0.1761", "0.1436", "0.9542"], "ans": 0, "tag": "Logarithms"},
+{"q": "What is the value of (256)^0.16 × (256)^0.09?", "opts": ["4", "16", "64", "256.25"], "ans": 0, "tag": "Indices & Powers"},
+{"q": "A number consists of two digits. If the digits interchange places and the new number is added to the original number, then the resulting number will always be divisible by:", "opts": ["3", "5", "9", "11"], "ans": 3, "tag": "Number Properties"},
+{"q": "The difference between a two-digit number and the number obtained by interchanging the positions of its digits is 36. What is the difference between the two digits of that number?", "opts": ["3", "4", "9", "6"], "ans": 1, "tag": "Number Properties"},
+{"q": "In a class, 3/5 of the students are girls and the rest are boys. If 2/9 of the girls and 1/4 of the boys are absent, what part of the total number of students is present?", "opts": ["17/25", "18/49", "23/30", "23/36"], "ans": 2, "tag": "Fractions"},
+{"q": "A man has ₹480 in the denominations of one-rupee notes, five-rupee notes, and ten-rupee notes. The number of notes of each denomination is equal. What is the total number of notes that he has?", "opts": ["45", "60", "75", "90"], "ans": 3, "tag": "Linear Equations"},
+{"q": "There are two examination rooms A and B. If 10 students are sent from A to B, then the number of students in each room is the same. If 20 candidates are sent from B to A, then the number of students in A is double the number of students in B. The number of students in room A is:", "opts": ["20", "80", "100", "200"], "ans": 2, "tag": "Linear Equations"},
+{"q": "Find the missing term in the series: 19, 2, 38, 3, 114, 4, ?", "opts": ["228", "256", "352", "456"], "ans": 3, "tag": "Mixed Series"},
+{"q": "Which of the following is the largest fraction: 6/7, 5/6, 7/8, 4/5?", "opts": ["6/7", "5/6", "7/8", "4/5"], "ans": 2, "tag": "Fractions"},
+{"q": "If a clock strikes 6 times in 5 seconds, how many seconds will it take to strike 12 times at the same uniform interval?", "opts": ["10 seconds", "11 seconds", "12 seconds", "15 seconds"], "ans": 1, "tag": "Logical Math"}
+]
+}
+}
