@@ -1,0 +1,372 @@
+{
+"app": "RKS study (UGC/NET/JRF)",
+"paperKey": "paper1",
+"unitNumber": 6,
+"unitTitle": "Unit 6: Logical Reasoning",
+"totalSets": 30,
+"sets": {
+"1": [
+{
+"q": "In classical categorical propositions (A, E, I, O), which proposition distributes BOTH its Subject term and Predicate term?",
+"opts": [
+"Universal Affirmative (A)",
+"Universal Negative (E)",
+"Particular Affirmative (I)",
+"Particular Negative (O)"
+],
+"ans": 1,
+"tag": "Categorical Propositions"
+},
+{
+"q": "In the Classical Square of Opposition, which pair of propositions stands in a 'Contradictory' relationship?",
+"opts": [
+"A and E",
+"I and O",
+"A and O",
+"A and I"
+],
+"ans": 2,
+"tag": "Square of Opposition"
+},
+{
+"q": "If 'All philosophers are wise' (A) and 'No philosophers are wise' (E) are 'Contrary' propositions, which rule applies to them?",
+"opts": [
+"They can both be true, but cannot both be false",
+"They cannot both be true, but can both be false",
+"They must always have the same truth value",
+"If one is false, the other must be true"
+],
+"ans": 1,
+"tag": "Square of Opposition"
+},
+{
+"q": "In the Square of Opposition, the relationship between 'Some students are hardworking' (I) and 'Some students are not hardworking' (O) is called:",
+"opts": [
+"Contrary",
+"Contradictory",
+"Sub-contrary",
+"Subalternation"
+],
+"ans": 2,
+"tag": "Square of Opposition"
+},
+{
+"q": "A deductive argument is considered 'Sound' when:",
+"opts": [
+"Its conclusion is popular among experts",
+"It is structurally valid and all of its premises are actually true",
+"It has at least three premises",
+"Its premises are false but the conclusion is true"
+],
+"ans": 1,
+"tag": "Deductive Reasoning"
+},
+{
+"q": "In a standard-form categorical syllogism, the 'Middle Term' (M) must be distributed at least once; failure to do so commits which formal fallacy?",
+"opts": [
+"Illicit Major",
+"Illicit Minor",
+"Fallacy of Undistributed Middle",
+"Existential Fallacy"
+],
+"ans": 2,
+"tag": "Categorical Syllogism"
+},
+{
+"q": "Which of the following categorical propositions can be validly converted by simple 'Conversion' (swapping subject and predicate without changing truth value)?",
+"opts": [
+"A and O propositions",
+"E and I propositions",
+"A and E propositions",
+"I and O propositions"
+],
+"ans": 1,
+"tag": "Immediate Inference"
+},
+{
+"q": "An argument that infers that because two things share several known similarities, they probably share another similarity is called:",
+"opts": [
+"Deductive Syllogism",
+"Analogical Argument",
+"Circular Argument",
+"Reductio ad Absurdum"
+],
+"ans": 1,
+"tag": "Inductive Reasoning"
+},
+{
+"q": "In an inductive argument, adding new true premises can:",
+"opts": [
+"Never change the strength of the conclusion",
+"Strengthen or weaken the probability of the conclusion",
+"Automatically make the argument deductively valid",
+"Eliminate the need for evidence"
+],
+"ans": 1,
+"tag": "Inductive Reasoning"
+},
+{
+"q": "Which diagrammatic method uses overlapping circles to test the validity of categorical syllogisms?",
+"opts": [
+"Histogram",
+"Scatter Plot",
+"Venn Diagram",
+"Pie Chart"
+],
+"ans": 2,
+"tag": "Venn Diagrams"
+}
+],
+"2": [
+{
+"q": "Which informal fallacy occurs when someone attacks the personal character of an opponent instead of addressing their argument?",
+"opts": [
+"Straw Man",
+"Ad Hominem",
+"Red Herring",
+"Slippery Slope"
+],
+"ans": 1,
+"tag": "Informal Fallacies"
+},
+{
+"q": "Deliberately distorting or exaggerating an opponent's position to make it easier to refute is known as the:",
+"opts": [
+"Straw Man Fallacy",
+"Appeal to Authority",
+"Composition Fallacy",
+"Division Fallacy"
+],
+"ans": 0,
+"tag": "Informal Fallacies"
+},
+{
+"q": "'If we allow students to submit this assignment one day late, soon they will stop attending classes altogether and the entire university will collapse.' This is an example of:",
+"opts": [
+"Hasty Generalization",
+"Equivocation",
+"Slippery Slope",
+"Appeal to Pity"
+],
+"ans": 2,
+"tag": "Informal Fallacies"
+},
+{
+"q": "Introducing an irrelevant topic during a debate to distract attention away from the original issue commits the fallacy of:",
+"opts": [
+"Red Herring",
+"Post Hoc",
+"False Dichotomy",
+"Begging the Question"
+],
+"ans": 0,
+"tag": "Informal Fallacies"
+},
+{
+"q": "'No one has ever proven that aliens do not exist; therefore, aliens definitely exist.' This argument commits which fallacy?",
+"opts": [
+"Appeal to Force (Ad Baculum)",
+"Appeal to Ignorance (Ad Ignorantiam)",
+"Appeal to People (Ad Populum)",
+"Appeal to Tradition"
+],
+"ans": 1,
+"tag": "Informal Fallacies"
+},
+{
+"q": "The fallacy of 'Petitio Principii' (Begging the Question) occurs when an argument:",
+"opts": [
+"Uses statistical data from a large survey",
+"Assumes the very conclusion it is trying to prove within its own premises (circular reasoning)",
+"Relies on an eyewitness testimony",
+"Asks a polite question during a seminar"
+],
+"ans": 1,
+"tag": "Informal Fallacies"
+},
+{
+"q": "Drawing a sweeping conclusion about an entire population based on only one or two isolated examples is the fallacy of:",
+"opts": [
+"Hasty Generalization",
+"Amphiboly",
+"Tu Quoque",
+"No True Scotsman"
+],
+"ans": 0,
+"tag": "Informal Fallacies"
+},
+{
+"q": "'A feather is light. What is light cannot be dark. Therefore, a feather cannot be dark.' This argument commits the fallacy of:",
+"opts": [
+"Division",
+"Equivocation",
+"False Cause",
+"Ad Verecundiam"
+],
+"ans": 1,
+"tag": "Fallacies of Ambiguity"
+},
+{
+"q": "'I wore my lucky blue pen today and topped the mock test; therefore, the blue pen caused my high score.' This commits the fallacy of:",
+"opts": [
+"Post Hoc Ergo Propter Hoc (False Cause)",
+"Straw Man",
+"Appeal to Ignorance",
+"Illicit Minor"
+],
+"ans": 0,
+"tag": "Informal Fallacies"
+},
+{
+"q": "Evaluate the syllogism: 'All roses are flowers. Some flowers fade quickly. Therefore, some roses fade quickly.' This argument is:",
+"opts": [
+"Valid and Sound",
+"Invalid due to Undistributed Middle",
+"Valid because both premises are true",
+"Invalid due to Negative Premises"
+],
+"ans": 1,
+"tag": "Syllogism"
+}
+],
+"3": [
+{
+"q": "Which classical Indian school of philosophy accepts ONLY 'Pratyaksha' (Direct Perception) as a valid source of knowledge (Pramana)?",
+"opts": [
+"Nyaya",
+"Sankhya",
+"Charvaka",
+"Advaita Vedanta"
+],
+"ans": 2,
+"tag": "Indian Logic"
+},
+{
+"q": "How many Pramanas (means of valid knowledge) are accepted by the classical Nyaya school of Indian philosophy?",
+"opts": [
+"Two (Pratyaksha, Anumana)",
+"Three (Pratyaksha, Anumana, Shabda)",
+"Four (Pratyaksha, Anumana, Upamana, Shabda)",
+"Six (including Arthapatti and Anupalabdhi)"
+],
+"ans": 2,
+"tag": "Indian Logic"
+},
+{
+"q": "What is the exact sequence of the five members (Panchavayava) of a Nyaya syllogism (Pararthanumana)?",
+"opts": [
+"Pratijna, Hetu, Udaharana, Upanaya, Nigamana",
+"Hetu, Pratijna, Upanaya, Udaharana, Nigamana",
+"Pratijna, Udaharana, Hetu, Nigamana, Upanaya",
+"Udaharana, Pratijna, Hetu, Upanaya, Nigamana"
+],
+"ans": 0,
+"tag": "Anumana"
+},
+{
+"q": "In Indian Logic, the term 'Vyapti' signifies:",
+"opts": [
+"Direct sensory perception of an object",
+"Invariable concomitance (universal relation) between the Hetu (middle term) and Sadhya (major term)",
+"Verbal testimony of a trustworthy expert",
+"Non-apprehension of an absent object"
+],
+"ans": 1,
+"tag": "Vyapti"
+},
+{
+"q": "In the classic Nyaya inference 'The hill has fire, because it has smoke, wherever there is smoke there is fire', the 'Hill' (Parvata) represents the:",
+"opts": [
+"Sadhya (Major Term)",
+"Hetu (Middle Term)",
+"Paksha (Minor Term)",
+"Drishtanta (Example)"
+],
+"ans": 2,
+"tag": "Anumana"
+},
+{
+"q": "'Devadatta is healthy and fat, yet he never eats during the daytime; therefore, he must eat at night.' Which Pramana is used here?",
+"opts": [
+"Upamana (Comparison)",
+"Arthapatti (Postulation / Implication)",
+"Anupalabdhi (Non-apprehension)",
+"Pratyaksha (Perception)"
+],
+"ans": 1,
+"tag": "Pramanas"
+},
+{
+"q": "Knowing the immediate absence of an object, such as perceiving 'There is no jar on the table', is classified under which Pramana in Advaita Vedanta and Bhatta Mimamsa?",
+"opts": [
+"Upamana",
+"Shabda",
+"Arthapatti",
+"Anupalabdhi"
+],
+"ans": 3,
+"tag": "Pramanas"
+},
+{
+"q": "Acquiring knowledge of an unfamiliar animal 'Gavaya' (wild cow) by comparing it with the description 'it resembles a domestic cow' is an example of:",
+"opts": [
+"Upamana (Comparison / Analogy)",
+"Anupalabdhi",
+"Pratyaksha",
+"Hetvabhasa"
+],
+"ans": 0,
+"tag": "Pramanas"
+},
+{
+"q": "In Nyaya epistemology, the term 'Hetvabhasa' specifically refers to:",
+"opts": [
+"A valid deductive proof",
+"A fallacy of inference caused by a defective middle term (Hetu)",
+"The authority of ancient scriptures",
+"A type of yogic perception"
+],
+"ans": 1,
+"tag": "Hetvabhasa"
+},
+{
+"q": "The inference 'Fire is cold because it is a substance' commits which type of Hetvabhasa (where the middle term is contradicted by direct perception)?",
+"opts": [
+"Savyabhichara",
+"Asiddha",
+"Badhita",
+"Satpratipaksha"
+],
+"ans": 2,
+"tag": "Hetvabhasa"
+}
+],
+"4": [],
+"5": [],
+"6": [],
+"7": [],
+"8": [],
+"9": [],
+"10": [],
+"11": [],
+"12": [],
+"13": [],
+"14": [],
+"15": [],
+"16": [],
+"17": [],
+"18": [],
+"19": [],
+"20": [],
+"21": [],
+"22": [],
+"23": [],
+"24": [],
+"25": [],
+"26": [],
+"27": [],
+"28": [],
+"29": [],
+"30": []
+}
+}
