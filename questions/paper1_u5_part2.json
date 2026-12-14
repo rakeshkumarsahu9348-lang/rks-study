@@ -5,438 +5,88 @@
 "unitTitle": "Unit 5: Mathematical Reasoning (Part 2: Sets 4-10)",
 "sets": {
 "4": [
-{
-"q": "Find the next term in the number series: 4, 11, 25, 53, 109, ?",
-"opts": ["218", "221", "225", "219"],
-"ans": 1,
-"tag": "Number Series"
-},
-{
-"q": "Identify the missing number in the series: 1, 8, 27, 64, 125, ?, 343",
-"opts": ["196", "216", "225", "256"],
-"ans": 1,
-"tag": "Number Series"
-},
-{
-"q": "Find the next number in the series: 7, 13, 21, 31, 43, ?",
-"opts": ["55", "57", "59", "61"],
-"ans": 1,
-"tag": "Number Series"
-},
-{
-"q": "Find the wrong number in the series: 3, 6, 12, 24, 50, 96",
-"opts": ["12", "24", "50", "96"],
-"ans": 2,
-"tag": "Number Series"
-},
-{
-"q": "Complete the alphabetical series: BDF, CFI, DHL, EJO, ?",
-"opts": ["FLR", "FKR", "GLR", "EKQ"],
-"ans": 0,
-"tag": "Letter Series"
-},
-{
-"q": "In a certain code language, 'TEACHER' is written as 'VGCEJGT'. How is 'STUDENT' written in that same code?",
-"opts": ["UVWFGPV", "UVWFGPW", "UUVFGPV", "TUWEGOU"],
-"ans": 0,
-"tag": "Coding-Decoding"
-},
-{
-"q": "If 'ORANGE' is coded as '60' and 'APPLE' is coded as '50', how will 'MANGO' be coded using the same pattern?",
-"opts": ["48", "50", "52", "55"],
-"ans": 1,
-"tag": "Coding-Decoding"
-},
-{
-"q": "If '+' means '×', '−' means '÷', '×' means '−', and '÷' means '+', then what is the value of: 18 ÷ 6 + 4 − 2 × 5?",
-"opts": ["25", "27", "30", "35"],
-"ans": 0,
-"tag": "Mathematical Operations"
-},
-{
-"q": "A woman walks 10 km South, turns left and walks 6 km East, then turns left again and walks 10 km North. How far and in which direction is she from her starting point?",
-"opts": ["6 km West", "6 km East", "10 km North", "16 km East"],
-"ans": 1,
-"tag": "Direction Sense"
-},
-{
-"q": "Introducing a boy, Seema said, 'His mother is the only daughter of my mother.' How is Seema related to that boy?",
-"opts": ["Aunt", "Sister", "Mother", "Grandmother"],
-"ans": 2,
-"tag": "Blood Relations"
-}
+{"q": "Find the next term in the number series: 4, 11, 25, 53, 109, ?", "opts": ["218", "221", "225", "219"], "ans": 1, "tag": "Number Series"},
+{"q": "Identify the missing number in the series: 1, 8, 27, 64, 125, ?, 343", "opts": ["196", "216", "225", "256"], "ans": 1, "tag": "Number Series"},
+{"q": "Find the next number in the series: 7, 13, 21, 31, 43, ?", "opts": ["55", "57", "59", "61"], "ans": 1, "tag": "Number Series"},
+{"q": "Find the wrong number in the series: 3, 6, 12, 24, 50, 96", "opts": ["12", "24", "50", "96"], "ans": 2, "tag": "Number Series"},
+{"q": "Complete the alphabetical series: BDF, CFI, DHL, EJO, ?", "opts": ["FLR", "FKR", "GLR", "EKQ"], "ans": 0, "tag": "Letter Series"},
+{"q": "In a certain code language, 'TEACHER' is written as 'VGCEJGT'. How is 'STUDENT' written in that same code?", "opts": ["UVWFGPV", "UVWFGPW", "UUVFGPV", "TUWEGOU"], "ans": 0, "tag": "Coding-Decoding"},
+{"q": "If 'ORANGE' is coded as '60' and 'APPLE' is coded as '50', how will 'MANGO' be coded using the same pattern?", "opts": ["48", "50", "52", "55"], "ans": 1, "tag": "Coding-Decoding"},
+{"q": "If '+' means '×', '−' means '÷', '×' means '−', and '÷' means '+', then what is the value of: 18 ÷ 6 + 4 − 2 × 5?", "opts": ["25", "27", "30", "35"], "ans": 0, "tag": "Mathematical Operations"},
+{"q": "A woman walks 10 km South, turns left and walks 6 km East, then turns left again and walks 10 km North. How far and in which direction is she from her starting point?", "opts": ["6 km West", "6 km East", "10 km North", "16 km East"], "ans": 1, "tag": "Direction Sense"},
+{"q": "Introducing a boy, Seema said, 'His mother is the only daughter of my mother.' How is Seema related to that boy?", "opts": ["Aunt", "Sister", "Mother", "Grandmother"], "ans": 2, "tag": "Blood Relations"}
 ],
 "5": [
-{
-"q": "A student needs 40% marks to pass an examination. He scores 178 marks and fails by 22 marks. What are the maximum marks for the exam?",
-"opts": ["450", "500", "550", "600"],
-"ans": 1,
-"tag": "Percentage"
-},
-{
-"q": "In an election between two candidates, the winning candidate secured 58% of the valid votes and won by a majority of 1,440 votes. Find the total number of valid votes polled.",
-"opts": ["8,000", "9,000", "9,600", "10,000"],
-"ans": 1,
-"tag": "Percentage"
-},
-{
-"q": "A's salary is 25% more than B's salary. By what percentage is B's salary less than A's salary?",
-"opts": ["15%", "20%", "25%", "30%"],
-"ans": 1,
-"tag": "Percentage"
-},
-{
-"q": "The cost price of 15 articles is equal to the selling price of 12 articles. What is the profit percentage?",
-"opts": ["20%", "25%", "30%", "15%"],
-"ans": 1,
-"tag": "Profit & Loss"
-},
-{
-"q": "A merchant marks his goods 40% above the cost price and allows a discount of 20% on the marked price. What is his net profit percentage?",
-"opts": ["10%", "12%", "15%", "20%"],
-"ans": 1,
-"tag": "Profit & Discount"
-},
-{
-"q": "A single discount equivalent to two successive discounts of 20% and 25% is:",
-"opts": ["35%", "40%", "42%", "45%"],
-"ans": 1,
-"tag": "Discount"
-},
-{
-"q": "At what annual rate of Simple Interest will a sum of money double itself in 8 years?",
-"opts": ["10%", "12.5%", "15%", "16%"],
-"ans": 1,
-"tag": "Simple Interest"
-},
-{
-"q": "The difference between Compound Interest and Simple Interest on ₹8,000 for 2 years at 5% per annum is:",
-"opts": ["₹15", "₹20", "₹25", "₹40"],
-"ans": 1,
-"tag": "Compound Interest"
-},
-{
-"q": "A sum of money placed at Compound Interest doubles itself in 5 years. In how many years will it become 8 times itself at the same rate?",
-"opts": ["10 years", "15 years", "20 years", "25 years"],
-"ans": 1,
-"tag": "Compound Interest"
-},
-{
-"q": "If 15% of X is equal to 20% of Y, then what is the ratio X : Y?",
-"opts": ["3 : 4", "4 : 3", "5 : 4", "3 : 5"],
-"ans": 1,
-"tag": "Ratio & Percentage"
-}
+{"q": "A student needs 40% marks to pass an examination. He scores 178 marks and fails by 22 marks. What are the maximum marks for the exam?", "opts": ["450", "500", "550", "600"], "ans": 1, "tag": "Percentage"},
+{"q": "In an election between two candidates, the winning candidate secured 58% of the valid votes and won by a majority of 1,440 votes. Find the total number of valid votes polled.", "opts": ["8,000", "9,000", "9,600", "10,000"], "ans": 1, "tag": "Percentage"},
+{"q": "A's salary is 25% more than B's salary. By what percentage is B's salary less than A's salary?", "opts": ["15%", "20%", "25%", "30%"], "ans": 1, "tag": "Percentage"},
+{"q": "The cost price of 15 articles is equal to the selling price of 12 articles. What is the profit percentage?", "opts": ["20%", "25%", "30%", "15%"], "ans": 1, "tag": "Profit & Loss"},
+{"q": "A merchant marks his goods 40% above the cost price and allows a discount of 20% on the marked price. What is his net profit percentage?", "opts": ["10%", "12%", "15%", "20%"], "ans": 1, "tag": "Profit & Discount"},
+{"q": "A single discount equivalent to two successive discounts of 20% and 25% is:", "opts": ["35%", "40%", "42%", "45%"], "ans": 1, "tag": "Discount"},
+{"q": "At what annual rate of Simple Interest will a sum of money double itself in 8 years?", "opts": ["10%", "12.5%", "15%", "16%"], "ans": 1, "tag": "Simple Interest"},
+{"q": "The difference between Compound Interest and Simple Interest on ₹8,000 for 2 years at 5% per annum is:", "opts": ["₹15", "₹20", "₹25", "₹40"], "ans": 1, "tag": "Compound Interest"},
+{"q": "A sum of money placed at Compound Interest doubles itself in 5 years. In how many years will it become 8 times itself at the same rate?", "opts": ["10 years", "15 years", "20 years", "25 years"], "ans": 1, "tag": "Compound Interest"},
+{"q": "If 15% of X is equal to 20% of Y, then what is the ratio X : Y?", "opts": ["3 : 4", "4 : 3", "5 : 4", "3 : 5"], "ans": 1, "tag": "Ratio & Percentage"}
 ],
 "6": [
-{
-"q": "Two numbers are in the ratio 3 : 5. If 9 is subtracted from each, the new numbers are in the ratio 12 : 23. Find the smaller number.",
-"opts": ["27", "33", "45", "55"],
-"ans": 1,
-"tag": "Ratio & Proportion"
-},
-{
-"q": "A bag contains ₹1, 50-paise, and 25-paise coins in the ratio 5 : 6 : 8. If the total amount in the bag is ₹210, find the number of 50-paise coins.",
-"opts": ["105", "126", "140", "168"],
-"ans": 1,
-"tag": "Ratio & Proportion"
-},
-{
-"q": "In a 60-liter mixture of milk and water, the ratio of milk to water is 2 : 1. How much water must be added to make the ratio 1 : 2?",
-"opts": ["40 liters", "50 liters", "60 liters", "75 liters"],
-"ans": 2,
-"tag": "Mixture & Alligation"
-},
-{
-"q": "Find the third proportional to 16 and 24.",
-"opts": ["32", "36", "40", "48"],
-"ans": 1,
-"tag": "Proportion"
-},
-{
-"q": "Find the mean proportional between 9 and 25.",
-"opts": ["12", "15", "17", "18"],
-"ans": 1,
-"tag": "Proportion"
-},
-{
-"q": "A, B, and C enter into a partnership investing ₹20,000, ₹30,000, and ₹50,000 respectively. Out of an annual profit of ₹40,000, what is B's share?",
-"opts": ["₹8,000", "₹12,000", "₹15,000", "₹20,000"],
-"ans": 1,
-"tag": "Partnership"
-},
-{
-"q": "The average of 11 numbers is 50. If the average of the first 6 numbers is 49 and that of the last 6 numbers is 52, find the 6th number.",
-"opts": ["52", "54", "56", "58"],
-"ans": 2,
-"tag": "Average"
-},
-{
-"q": "The average age of a husband and wife was 23 years at the time of their marriage. After 5 years they have a 1-year-old child. What is the average age of the family now?",
-"opts": ["19 years", "20 years", "21 years", "23 years"],
-"ans": 0,
-"tag": "Average"
-},
-{
-"q": "A batsman scores 87 runs in his 17th innings and thereby increases his average by 3 runs. What is his average after the 17th innings?",
-"opts": ["36", "39", "42", "45"],
-"ans": 1,
-"tag": "Average"
-},
-{
-"q": "Find the average of all prime numbers between 20 and 40.",
-"opts": ["28", "30", "31", "32"],
-"ans": 1,
-"tag": "Average"
-}
+{"q": "Two numbers are in the ratio 3 : 5. If 9 is subtracted from each, the new numbers are in the ratio 12 : 23. Find the smaller number.", "opts": ["27", "33", "45", "55"], "ans": 1, "tag": "Ratio & Proportion"},
+{"q": "A bag contains ₹1, 50-paise, and 25-paise coins in the ratio 5 : 6 : 8. If the total amount in the bag is ₹210, find the number of 50-paise coins.", "opts": ["105", "126", "140", "168"], "ans": 1, "tag": "Ratio & Proportion"},
+{"q": "In a 60-liter mixture of milk and water, the ratio of milk to water is 2 : 1. How much water must be added to make the ratio 1 : 2?", "opts": ["40 liters", "50 liters", "60 liters", "75 liters"], "ans": 2, "tag": "Mixture & Alligation"},
+{"q": "Find the third proportional to 16 and 24.", "opts": ["32", "36", "40", "48"], "ans": 1, "tag": "Proportion"},
+{"q": "Find the mean proportional between 9 and 25.", "opts": ["12", "15", "17", "18"], "ans": 1, "tag": "Proportion"},
+{"q": "A, B, and C enter into a partnership investing ₹20,000, ₹30,000, and ₹50,000 respectively. Out of an annual profit of ₹40,000, what is B's share?", "opts": ["₹8,000", "₹12,000", "₹15,000", "₹20,000"], "ans": 1, "tag": "Partnership"},
+{"q": "The average of 11 numbers is 50. If the average of the first 6 numbers is 49 and that of the last 6 numbers is 52, find the 6th number.", "opts": ["52", "54", "56", "58"], "ans": 2, "tag": "Average"},
+{"q": "The average age of a husband and wife was 23 years at the time of their marriage. After 5 years they have a 1-year-old child. What is the average age of the family now?", "opts": ["19 years", "20 years", "21 years", "23 years"], "ans": 0, "tag": "Average"},
+{"q": "A batsman scores 87 runs in his 17th innings and thereby increases his average by 3 runs. What is his average after the 17th innings?", "opts": ["36", "39", "42", "45"], "ans": 1, "tag": "Average"},
+{"q": "Find the average of all prime numbers between 20 and 40.", "opts": ["28", "30", "31", "32"], "ans": 1, "tag": "Average"}
 ],
 "7": [
-{
-"q": "A and B together can finish a work in 10 days, B and C together in 15 days, and C and A together in 20 days. In how many days will A, B, and C working together finish the work?",
-"opts": ["8 days", "9 3/13 days", "10 days", "12 days"],
-"ans": 1,
-"tag": "Time & Work"
-},
-{
-"q": "A is twice as efficient a workman as B, and together they finish a task in 14 days. In how many days can A alone finish the task?",
-"opts": ["18 days", "21 days", "24 days", "28 days"],
-"ans": 1,
-"tag": "Time & Work"
-},
-{
-"q": "Pipe A can fill a tank in 12 hours and Pipe B can empty the full tank in 18 hours. If both pipes are opened together, in how many hours will the tank be filled?",
-"opts": ["24 hours", "30 hours", "36 hours", "42 hours"],
-"ans": 2,
-"tag": "Pipes & Cisterns"
-},
-{
-"q": "A train 240 meters long passes a platform 360 meters long in 30 seconds. What is the speed of the train in km/hr?",
-"opts": ["60 km/hr", "68 km/hr", "72 km/hr", "80 km/hr"],
-"ans": 2,
-"tag": "Trains"
-},
-{
-"q": "Two trains 140 m and 160 m long are running toward each other on parallel tracks at speeds of 60 km/hr and 48 km/hr respectively. How long will they take to cross each other completely?",
-"opts": ["8 seconds", "10 seconds", "12 seconds", "15 seconds"],
-"ans": 1,
-"tag": "Relative Speed"
-},
-{
-"q": "Walking at 3/4 of his usual speed, a person reaches his office 20 minutes late. What is his usual time to reach the office?",
-"opts": ["45 minutes", "60 minutes", "75 minutes", "80 minutes"],
-"ans": 1,
-"tag": "Time, Speed & Distance"
-},
-{
-"q": "A boat travels 24 km downstream in 2 hours and 16 km upstream in 2 hours. What is the speed of the boat in still water?",
-"opts": ["8 km/hr", "10 km/hr", "12 km/hr", "14 km/hr"],
-"ans": 1,
-"tag": "Boats & Streams"
-},
-{
-"q": "Six years ago, the ratio of the ages of Kunal and Sagar was 6 : 5. Four years hence, the ratio of their ages will be 11 : 10. What is Sagar's present age?",
-"opts": ["14 years", "16 years", "18 years", "20 years"],
-"ans": 1,
-"tag": "Problems on Ages"
-},
-{
-"q": "The sum of the ages of a mother and her daughter is 50 years. Five years ago, the mother's age was 7 times the age of her daughter. What is the mother's present age?",
-"opts": ["35 years", "38 years", "40 years", "42 years"],
-"ans": 2,
-"tag": "Problems on Ages"
-},
-{
-"q": "If 12 men or 18 women can reap a field in 14 days, in how many days will 8 men and 16 women together reap the same field?",
-"opts": ["7 days", "9 days", "10 days", "12 days"],
-"ans": 1,
-"tag": "Time & Work"
-}
+{"q": "A and B together can finish a work in 10 days, B and C together in 15 days, and C and A together in 20 days. In how many days will A, B, and C working together finish the work?", "opts": ["8 days", "9 3/13 days", "10 days", "12 days"], "ans": 1, "tag": "Time & Work"},
+{"q": "A is twice as efficient a workman as B, and together they finish a task in 14 days. In how many days can A alone finish the task?", "opts": ["18 days", "21 days", "24 days", "28 days"], "ans": 1, "tag": "Time & Work"},
+{"q": "Pipe A can fill a tank in 12 hours and Pipe B can empty the full tank in 18 hours. If both pipes are opened together, in how many hours will the tank be filled?", "opts": ["24 hours", "30 hours", "36 hours", "42 hours"], "ans": 2, "tag": "Pipes & Cisterns"},
+{"q": "A train 240 meters long passes a platform 360 meters long in 30 seconds. What is the speed of the train in km/hr?", "opts": ["60 km/hr", "68 km/hr", "72 km/hr", "80 km/hr"], "ans": 2, "tag": "Trains"},
+{"q": "Two trains 140 m and 160 m long are running toward each other on parallel tracks at speeds of 60 km/hr and 48 km/hr respectively. How long will they take to cross each other completely?", "opts": ["8 seconds", "10 seconds", "12 seconds", "15 seconds"], "ans": 1, "tag": "Relative Speed"},
+{"q": "Walking at 3/4 of his usual speed, a person reaches his office 20 minutes late. What is his usual time to reach the office?", "opts": ["45 minutes", "60 minutes", "75 minutes", "80 minutes"], "ans": 1, "tag": "Time, Speed & Distance"},
+{"q": "A boat travels 24 km downstream in 2 hours and 16 km upstream in 2 hours. What is the speed of the boat in still water?", "opts": ["8 km/hr", "10 km/hr", "12 km/hr", "14 km/hr"], "ans": 1, "tag": "Boats & Streams"},
+{"q": "Six years ago, the ratio of the ages of Kunal and Sagar was 6 : 5. Four years hence, the ratio of their ages will be 11 : 10. What is Sagar's present age?", "opts": ["14 years", "16 years", "18 years", "20 years"], "ans": 1, "tag": "Problems on Ages"},
+{"q": "The sum of the ages of a mother and her daughter is 50 years. Five years ago, the mother's age was 7 times the age of her daughter. What is the mother's present age?", "opts": ["35 years", "38 years", "40 years", "42 years"], "ans": 2, "tag": "Problems on Ages"},
+{"q": "If 12 men or 18 women can reap a field in 14 days, in how many days will 8 men and 16 women together reap the same field?", "opts": ["7 days", "9 days", "10 days", "12 days"], "ans": 1, "tag": "Time & Work"}
 ],
 "8": [
-{
-"q": "What is the greatest 4-digit number that is completely divisible by 15, 25, 40, and 75?",
-"opts": ["9000", "9400", "9600", "9800"],
-"ans": 2,
-"tag": "LCM & HCF"
-},
-{
-"q": "Three traffic lights at different road crossings change after every 48 seconds, 72 seconds, and 108 seconds respectively. If they change simultaneously at 8:00:00 AM, at what time will they next change simultaneously?",
-"opts": ["8:07:12 AM", "8:07:24 AM", "8:08:12 AM", "8:06:48 AM"],
-"ans": 0,
-"tag": "LCM Application"
-},
-{
-"q": "What is the unit digit in the product (2467)^153 × (341)^72?",
-"opts": ["1", "3", "7", "9"],
-"ans": 2,
-"tag": "Number System"
-},
-{
-"q": "The sum of three consecutive even numbers is 84. What is the smallest of these three numbers?",
-"opts": ["24", "26", "28", "30"],
-"ans": 1,
-"tag": "Number System"
-},
-{
-"q": "If a number is divided by 56, the remainder is 29. What will be the remainder if the same number is divided by 8?",
-"opts": ["3", "4", "5", "7"],
-"ans": 2,
-"tag": "Number System"
-},
-{
-"q": "Simplify: (0.85 × 0.85 − 0.15 × 0.15) ÷ (0.85 − 0.15)",
-"opts": ["0.70", "0.85", "1.00", "1.15"],
-"ans": 2,
-"tag": "Algebraic Simplification"
-},
-{
-"q": "If x + (1/x) = 5, what is the value of x² + (1/x²)?",
-"opts": ["21", "23", "25", "27"],
-"ans": 1,
-"tag": "Algebra"
-},
-{
-"q": "Find the sum of the first 20 natural numbers: 1 + 2 + 3 + ... + 20.",
-"opts": ["190", "200", "210", "220"],
-"ans": 2,
-"tag": "Arithmetic Progression"
-},
-{
-"q": "How many 2-digit numbers are divisible by 7?",
-"opts": ["12", "13", "14", "15"],
-"ans": 1,
-"tag": "Number System"
-},
-{
-"q": "If √(1 + x/144) = 13/12, then what is the value of x?",
-"opts": ["1", "13", "25", "27"],
-"ans": 2,
-"tag": "Square Roots"
-}
+{"q": "What is the greatest 4-digit number that is completely divisible by 15, 25, 40, and 75?", "opts": ["9000", "9400", "9600", "9800"], "ans": 2, "tag": "LCM & HCF"},
+{"q": "Three traffic lights at different road crossings change after every 48 seconds, 72 seconds, and 108 seconds respectively. If they change simultaneously at 8:00:00 AM, at what time will they next change simultaneously?", "opts": ["8:07:12 AM", "8:07:24 AM", "8:08:12 AM", "8:06:48 AM"], "ans": 0, "tag": "LCM Application"},
+{"q": "What is the unit digit in the product (2467)^153 × (341)^72?", "opts": ["1", "3", "7", "9"], "ans": 2, "tag": "Number System"},
+{"q": "The sum of three consecutive even numbers is 84. What is the smallest of these three numbers?", "opts": ["24", "26", "28", "30"], "ans": 1, "tag": "Number System"},
+{"q": "If a number is divided by 56, the remainder is 29. What will be the remainder if the same number is divided by 8?", "opts": ["3", "4", "5", "7"], "ans": 2, "tag": "Number System"},
+{"q": "Simplify: (0.85 × 0.85 − 0.15 × 0.15) ÷ (0.85 − 0.15)", "opts": ["0.70", "0.85", "1.00", "1.15"], "ans": 2, "tag": "Algebraic Simplification"},
+{"q": "If x + (1/x) = 5, what is the value of x² + (1/x²)?", "opts": ["21", "23", "25", "27"], "ans": 1, "tag": "Algebra"},
+{"q": "Find the sum of the first 20 natural numbers: 1 + 2 + 3 + ... + 20.", "opts": ["190", "200", "210", "220"], "ans": 2, "tag": "Arithmetic Progression"},
+{"q": "How many 2-digit numbers are divisible by 7?", "opts": ["12", "13", "14", "15"], "ans": 1, "tag": "Number System"},
+{"q": "If √(1 + x/144) = 13/12, then what is the value of x?", "opts": ["1", "13", "25", "27"], "ans": 2, "tag": "Square Roots"}
 ],
 "9": [
-{
-"q": "What angle is formed between the hour hand and the minute hand of a clock at 3:30?",
-"opts": ["60°", "75°", "85°", "90°"],
-"ans": 1,
-"tag": "Clock"
-},
-{
-"q": "How many times in 24 hours do the hands of a clock coincide (overlap each other)?",
-"opts": ["11 times", "22 times", "24 times", "44 times"],
-"ans": 1,
-"tag": "Clock"
-},
-{
-"q": "If 1st January 2024 was a Monday, what day of the week was 1st January 2025?",
-"opts": ["Tuesday", "Wednesday", "Thursday", "Friday"],
-"ans": 1,
-"tag": "Calendar"
-},
-{
-"q": "Which of the following years is NOT a leap year?",
-"opts": ["1600", "1900", "2000", "2024"],
-"ans": 1,
-"tag": "Calendar"
-},
-{
-"q": "In a row of 40 students, Rohan is 14th from the left end. What is his rank from the right end?",
-"opts": ["25th", "26th", "27th", "28th"],
-"ans": 2,
-"tag": "Ranking & Order"
-},
-{
-"q": "Five friends P, Q, R, S, and T are sitting in a row facing North. R is exactly in the middle. P and Q are at the two extreme ends. S is to the immediate right of P. Who is sitting to the immediate left of Q?",
-"opts": ["R", "S", "T", "P"],
-"ans": 2,
-"tag": "Seating Arrangement"
-},
-{
-"q": "A fair six-sided die is rolled once. What is the probability of getting a prime number?",
-"opts": ["1/6", "1/3", "1/2", "2/3"],
-"ans": 2,
-"tag": "Probability"
-},
-{
-"q": "Two unbiased coins are tossed simultaneously. What is the probability of getting at least one Head?",
-"opts": ["1/4", "1/2", "3/4", "1"],
-"ans": 2,
-"tag": "Probability"
-},
-{
-"q": "In how many different ways can the letters of the word 'NET' be arranged?",
-"opts": ["3", "4", "6", "9"],
-"ans": 2,
-"tag": "Permutation"
-},
-{
-"q": "In a class of 50 students, 30 play Cricket, 25 play Football, and 10 play both games. How many students play neither Cricket nor Football?",
-"opts": ["5", "10", "15", "20"],
-"ans": 0,
-"tag": "Venn Set Theory"
-}
+{"q": "What angle is formed between the hour hand and the minute hand of a clock at 3:30?", "opts": ["60°", "75°", "85°", "90°"], "ans": 1, "tag": "Clock"},
+{"q": "How many times in 24 hours do the hands of a clock coincide (overlap each other)?", "opts": ["11 times", "22 times", "24 times", "44 times"], "ans": 1, "tag": "Clock"},
+{"q": "If 1st January 2024 was a Monday, what day of the week was 1st January 2025?", "opts": ["Tuesday", "Wednesday", "Thursday", "Friday"], "ans": 1, "tag": "Calendar"},
+{"q": "Which of the following years is NOT a leap year?", "opts": ["1600", "1900", "2000", "2024"], "ans": 1, "tag": "Calendar"},
+{"q": "In a row of 40 students, Rohan is 14th from the left end. What is his rank from the right end?", "opts": ["25th", "26th", "27th", "28th"], "ans": 2, "tag": "Ranking & Order"},
+{"q": "Five friends P, Q, R, S, and T are sitting in a row facing North. R is exactly in the middle. P and Q are at the two extreme ends. S is to the immediate right of P. Who is sitting to the immediate left of Q?", "opts": ["R", "S", "T", "P"], "ans": 2, "tag": "Seating Arrangement"},
+{"q": "A fair six-sided die is rolled once. What is the probability of getting a prime number?", "opts": ["1/6", "1/3", "1/2", "2/3"], "ans": 2, "tag": "Probability"},
+{"q": "Two unbiased coins are tossed simultaneously. What is the probability of getting at least one Head?", "opts": ["1/4", "1/2", "3/4", "1"], "ans": 2, "tag": "Probability"},
+{"q": "In how many different ways can the letters of the word 'NET' be arranged?", "opts": ["3", "4", "6", "9"], "ans": 2, "tag": "Permutation"},
+{"q": "In a class of 50 students, 30 play Cricket, 25 play Football, and 10 play both games. How many students play neither Cricket nor Football?", "opts": ["5", "10", "15", "20"], "ans": 0, "tag": "Venn Set Theory"}
 ],
 "10": [
-{
-"q": "The length of a rectangle is increased by 20% and its breadth is decreased by 20%. What is the net percentage change in its area?",
-"opts": ["No change (0%)", "4% increase", "4% decrease", "2% decrease"],
-"ans": 2,
-"tag": "Mensuration"
-},
-{
-"q": "If the perimeter of a square is 48 cm, what is its area?",
-"opts": ["96 sq cm", "120 sq cm", "144 sq cm", "196 sq cm"],
-"ans": 2,
-"tag": "Mensuration"
-},
-{
-"q": "What is the area of a circle whose circumference is 44 cm? (Take π = 22/7)",
-"opts": ["132 sq cm", "144 sq cm", "154 sq cm", "176 sq cm"],
-"ans": 2,
-"tag": "Mensuration"
-},
-{
-"q": "Find the length of the diagonal of a rectangle whose sides are 12 cm and 5 cm.",
-"opts": ["13 cm", "15 cm", "17 cm", "19 cm"],
-"ans": 0,
-"tag": "Geometry"
-},
-{
-"q": "If the edge of a cube is doubled, by how many times does its volume increase?",
-"opts": ["2 times", "4 times", "6 times", "8 times"],
-"ans": 3,
-"tag": "3D Mensuration"
-},
-{
-"q": "A and B start a business with investments in the ratio 4 : 5. After 6 months, C joins with an investment equal to B's investment. At the end of 1 year, in what ratio will the profit be shared among A, B, and C?",
-"opts": ["4 : 5 : 5", "8 : 10 : 5", "8 : 5 : 5", "4 : 10 : 5"],
-"ans": 1,
-"tag": "Partnership"
-},
-{
-"q": "In what ratio must rice at ₹30 per kg be mixed with rice at ₹45 per kg so that the resulting mixture is worth ₹36 per kg?",
-"opts": ["2 : 3", "3 : 2", "1 : 2", "4 : 3"],
-"ans": 1,
-"tag": "Alligation"
-},
-{
-"q": "A sum of ₹1,200 amounts to ₹1,560 in 3 years at Simple Interest. If the interest rate is increased by 3% per annum, what will it amount to in the same 3 years?",
-"opts": ["₹1,632", "₹1,650", "₹1,668", "₹1,704"],
-"ans": 2,
-"tag": "Simple Interest"
-},
-{
-"q": "Find the missing term in the series: 5, 11, 24, 51, 106, ?",
-"opts": ["215", "217", "219", "221"],
-"ans": 1,
-"tag": "Number Series"
-},
-{
-"q": "A student multiplied a number by 3/5 instead of 5/3. What is the percentage error in the calculation?",
-"opts": ["36%", "44%", "54%", "64%"],
-"ans": 3,
-"tag": "Percentage Error"
-}
+{"q": "The length of a rectangle is increased by 20% and its breadth is decreased by 20%. What is the net percentage change in its area?", "opts": ["No change (0%)", "4% increase", "4% decrease", "2% decrease"], "ans": 2, "tag": "Mensuration"},
+{"q": "If the perimeter of a square is 48 cm, what is its area?", "opts": ["96 sq cm", "120 sq cm", "144 sq cm", "196 sq cm"], "ans": 2, "tag": "Mensuration"},
+{"q": "What is the area of a circle whose circumference is 44 cm? (Take π = 22/7)", "opts": ["132 sq cm", "144 sq cm", "154 sq cm", "176 sq cm"], "ans": 2, "tag": "Mensuration"},
+{"q": "Find the length of the diagonal of a rectangle whose sides are 12 cm and 5 cm.", "opts": ["13 cm", "15 cm", "17 cm", "19 cm"], "ans": 0, "tag": "Geometry"},
+{"q": "If the edge of a cube is doubled, by how many times does its volume increase?", "opts": ["2 times", "4 times", "6 times", "8 times"], "ans": 3, "tag": "3D Mensuration"},
+{"q": "A and B start a business with investments in the ratio 4 : 5. After 6 months, C joins with an investment equal to B's investment. At the end of 1 year, in what ratio will the profit be shared among A, B, and C?", "opts": ["4 : 5 : 5", "8 : 10 : 5", "8 : 5 : 5", "4 : 10 : 5"], "ans": 1, "tag": "Partnership"},
+{"q": "In what ratio must rice at ₹30 per kg be mixed with rice at ₹45 per kg so that the resulting mixture is worth ₹36 per kg?", "opts": ["2 : 3", "3 : 2", "1 : 2", "4 : 3"], "ans": 1, "tag": "Alligation"},
+{"q": "A sum of ₹1,200 amounts to ₹1,560 in 3 years at Simple Interest. If the interest rate is increased by 3% per annum, what will it amount to in the same 3 years?", "opts": ["₹1,632", "₹1,650", "₹1,668", "₹1,704"], "ans": 2, "tag": "Simple Interest"},
+{"q": "Find the missing term in the series: 5, 11, 24, 51, 106, ?", "opts": ["215", "217", "219", "221"], "ans": 1, "tag": "Number Series"},
+{"q": "A student multiplied a number by 3/5 instead of 5/3. What is the percentage error in the calculation?", "opts": ["36%", "44%", "54%", "64%"], "ans": 3, "tag": "Percentage Error"}
 ]
 }
 }
