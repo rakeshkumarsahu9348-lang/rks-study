@@ -341,7 +341,118 @@
 "tag": "Evaluation Systems"
 }
 ],
-"4": [],
+"4": [
+  {
+    "q": "Which principle of teaching emphasizes moving from known concepts to unknown concepts?",
+    "opts": [
+      "Principle of activity",
+      "Principle of known to unknown",
+      "Principle of repetition",
+      "Principle of individual differences"
+    ],
+    "ans": 1,
+    "tag": "Teaching Principles"
+  },
+  {
+    "q": "Which of the following is a major feature of constructivist teaching?",
+    "opts": [
+      "Passive reception of information",
+      "Exclusive dependence on textbooks",
+      "Active construction of knowledge by learners",
+      "Memorization without understanding"
+    ],
+    "ans": 2,
+    "tag": "Constructivism"
+  },
+  {
+    "q": "Which teaching approach is most appropriate for developing metacognitive abilities?",
+    "opts": [
+      "Encouraging learners to reflect on their own thinking processes",
+      "Providing repeated dictation",
+      "Using only objective tests",
+      "Promoting mechanical memorization"
+    ],
+    "ans": 0,
+    "tag": "Metacognition"
+  },
+  {
+    "q": "In instructional design, learning objectives should ideally be:",
+    "opts": [
+      "Vague and general",
+      "Based only on textbook chapters",
+      "Focused exclusively on teacher activities",
+      "Specific, measurable, and learner-oriented"
+    ],
+    "ans": 3,
+    "tag": "Instructional Objectives"
+  },
+  {
+    "q": "Which of the following best represents the concept of scaffolding in teaching?",
+    "opts": [
+      "Providing permanent assistance for every task",
+      "Giving temporary support and gradually withdrawing it as competence develops",
+      "Allowing learners to work without any guidance",
+      "Increasing the difficulty without providing feedback"
+    ],
+    "ans": 1,
+    "tag": "Scaffolding"
+  },
+  {
+    "q": "A teacher uses questions of increasing complexity to stimulate learners' higher-order thinking. This practice is primarily associated with:",
+    "opts": [
+      "Drill method",
+      "Lecture method",
+      "Socratic questioning",
+      "Programmed learning"
+    ],
+    "ans": 2,
+    "tag": "Teaching Strategies"
+  },
+  {
+    "q": "Which of the following is the most appropriate indicator of transfer of learning?",
+    "opts": [
+      "Applying previously learned concepts to a new situation",
+      "Repeating a definition exactly",
+      "Remembering the sequence of textbook pages",
+      "Copying an example from the board"
+    ],
+    "ans": 0,
+    "tag": "Transfer of Learning"
+  },
+  {
+    "q": "The primary purpose of remedial teaching is to:",
+    "opts": [
+      "Accelerate the syllabus for advanced learners",
+      "Replace classroom instruction",
+      "Rank learners according to achievement",
+      "Address identified learning gaps through targeted support"
+    ],
+    "ans": 3,
+    "tag": "Remedial Teaching"
+  },
+  {
+    "q": "Which classroom environment is most conducive to effective collaborative learning?",
+    "opts": [
+      "Competition in which only one learner succeeds",
+      "Positive interdependence with individual accountability",
+      "Complete absence of group interaction",
+      "Teacher control over every learner response"
+    ],
+    "ans": 1,
+    "tag": "Collaborative Learning"
+  },
+  {
+    "q": "When a teacher provides feedback that identifies a learner's error and suggests how to improve, it is best described as:",
+    "opts": [
+      "Punitive feedback",
+      "Summative grading",
+      "Constructive formative feedback",
+      "Norm-referenced ranking"
+    ],
+    "ans": 2,
+    "tag": "Feedback"
+  }
+],
 "5": [],
 "6": [],
 "7": [],
