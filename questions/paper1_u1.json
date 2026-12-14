@@ -1,567 +1,429 @@
-// ... existing code ...
-"ans": 1,
-"tag": "Teaching Excellence"
-}
+{
+"app": "RKS study (UGC/NET/JRF)",
+"paperKey": "paper1",
+"unitNumber": 1,
+"unitTitle": "Unit 1: Teaching Aptitude",
+"totalSets": 35,
+"sets": {
+"1": [
+{"q": "Which level of teaching is primarily focused on rote memorization, recall, and recognition of facts without deep comprehension?", "opts": ["Memory Level of Teaching (MLT)", "Understanding Level of Teaching (ULT)", "Reflective Level of Teaching (RLT)", "Autonomous Development Level"], "ans": 0, "tag": "Levels of Teaching"},
+{"q": "Who is universally regarded as the chief propounder of the 'Memory Level of Teaching' (MLT)?", "opts": ["Morrison", "Hunt", "Herbart", "Bloom"], "ans": 2, "tag": "Levels of Teaching"},
+{"q": "Which level of teaching emphasizes problem-solving, critical thinking, and hypothesis testing by learners?", "opts": ["Memory Level", "Understanding Level", "Reflective Level", "Conditioning Level"], "ans": 2, "tag": "Levels of Teaching"},
+{"q": "Who developed the 'Understanding Level of Teaching' (ULT) model emphasizing mastery of concepts and generalizations?", "opts": ["Morris L. Bigge", "Henry C. Morrison", "John Dewey", "B.F. Skinner"], "ans": 1, "tag": "Levels of Teaching"},
+{"q": "In Bloom's Revised Taxonomy (2001), which is the highest-order cognitive skill?", "opts": ["Evaluating", "Analyzing", "Creating", "Applying"], "ans": 2, "tag": "Bloom's Taxonomy"},
+{"q": "Which domain of Bloom's Taxonomy deals with attitudes, values, appreciation, and emotional responses?", "opts": ["Cognitive Domain", "Affective Domain", "Psychomotor Domain", "Metacognitive Domain"], "ans": 1, "tag": "Bloom's Taxonomy"},
+{"q": "The teaching maxim 'From Concrete to Abstract' suggests that a teacher should begin with:", "opts": ["Complex mathematical formulas", "Tangible real-life objects and examples before theoretical concepts", "Philosophical definitions", "Unseen hypothetical cases"], "ans": 1, "tag": "Maxims of Teaching"},
+{"q": "Which of the following distinguishes 'Teaching' from 'Indoctrination'?", "opts": ["Teaching encourages critical questioning while indoctrination suppresses inquiry", "Teaching uses textbooks while indoctrination never uses books", "Indoctrination occurs only in universities", "There is no difference between them"], "ans": 0, "tag": "Teaching Concepts"},
+{"q": "In a triadic process of teaching (as proposed by John Dewey), what are the three essential poles?", "opts": ["Principal, Clerk, and Student", "Teacher, Learner, and Curriculum/Social Environment", "Blackboard, Chalk, and Duster", "Exam, Marks, and Certificate"], "ans": 1, "tag": "Teaching Nature"},
+{"q": "Which philosopher introduced the 'Dialectic / Question-Answer Method' (Maieutics) to stimulate critical thinking?", "opts": ["Aristotle", "Socrates", "Rousseau", "Froebel"], "ans": 1, "tag": "Teaching Methods"}
+],
+"2": [
+{"q": "Malcolm Knowles is famously associated with which theory of adult learning?", "opts": ["Pedagogy", "Andragogy", "Heutagogy", "Behaviorism"], "ans": 1, "tag": "Learner Characteristics"},
+{"q": "What does 'Heutagogy' refer to in modern higher education?", "opts": ["Teacher-directed rote learning", "Self-determined learning where learners design their own learning path", "Preschool play-way learning", "Punishment-based conditioning"], "ans": 1, "tag": "Learner Characteristics"},
+{"q": "According to Jean Piaget, during which stage of cognitive development does abstract and hypothetical-deductive reasoning emerge?", "opts": ["Sensorimotor Stage", "Pre-operational Stage", "Concrete Operational Stage", "Formal Operational Stage"], "ans": 3, "tag": "Cognitive Development"},
+{"q": "Lev Vygotsky's concept of the 'Zone of Proximal Development' (ZPD) represents:", "opts": ["Tasks a child can perform independently without help", "The gap between what a learner can do alone and what they can do with skilled guidance", "Skills permanently beyond a learner's capacity", "Physical distance between teacher and student"], "ans": 1, "tag": "Social Constructivism"},
+{"q": "Temporary instructional support provided by a teacher or peer to help a student master a task is called:", "opts": ["Conditioning", "Scaffolding", "Assimilation", "Extinction"], "ans": 1, "tag": "Social Constructivism"},
+{"q": "Howard Gardner's Theory of Multiple Intelligences includes which of the following?", "opts": ["Linguistic, Logical-Mathematical, Spatial, Musical, Bodily-Kinesthetic, Interpersonal, Intrapersonal, Naturalistic", "Only IQ and EQ", "Only Verbal and Numerical ability", "Only Mechanical and Artistic ability"], "ans": 0, "tag": "Individual Differences"},
+{"q": "A learner who prefers global perception, social interaction, and external cues is characterized as having which cognitive style?", "opts": ["Field-Independent", "Field-Dependent", "Impulsive", "Convergent"], "ans": 1, "tag": "Cognitive Styles"},
+{"q": "Which type of motivation arises from internal curiosity, personal satisfaction, and mastery of a subject?", "opts": ["Extrinsic Motivation", "Intrinsic Motivation", "Coercive Motivation", "Material Motivation"], "ans": 1, "tag": "Motivation"},
+{"q": "In Erik Erikson's psychosocial theory, the central developmental crisis of adolescence (ages 12–18) is:", "opts": ["Trust vs. Mistrust", "Autonomy vs. Shame", "Identity vs. Role Confusion", "Integrity vs. Despair"], "ans": 2, "tag": "Adolescent Learners"},
+{"q": "Which of the following is a hallmark characteristic of adult learners compared to young children?", "opts": ["Complete dependence on the teacher for all decisions", "Rich reservoir of prior life experience that serves as a learning resource", "Lack of interest in practical application", "Inability to self-evaluate"], "ans": 1, "tag": "Adult Learners"}
+],
+"3": [
+{"q": "Which factor is considered a 'Presage Variable' in Dunkin and Biddle's model of classroom teaching?", "opts": ["Student achievement scores", "Teacher's formative training, personality, and subject expertise", "Classroom seating arrangement", "Final examination grading"], "ans": 1, "tag": "Factors Affecting Teaching"},
+{"q": "Which of the following is the most effective method for developing creative divergent thinking in a group?", "opts": ["Dictation", "Brainstorming", "Drill and Practice", "Rote Recitation"], "ans": 1, "tag": "Teaching Methods"},
+{"q": "Who coined and popularized the 'Brainstorming' technique for creative group problem-solving?", "opts": ["Alex F. Osborn", "William Kilpatrick", "Maria Montessori", "Ivan Pavlov"], "ans": 0, "tag": "Teaching Methods"},
+{"q": "The 'Project Method' of teaching, rooted in Pragmatism, was systematized by:", "opts": ["W.H. Kilpatrick", "Herbart", "Thorndike", "B.S. Bloom"], "ans": 0, "tag": "Teaching Methods"},
+{"q": "In a 'Flipped Classroom' model, what happens before the live face-to-face class session?", "opts": ["Students take their final summative exam", "Students watch pre-recorded lectures or read materials at home", "Teachers grade final report cards", "No preparation is expected from students"], "ans": 1, "tag": "Modern Pedagogy"},
+{"q": "Micro-teaching, developed by Dwight W. Allen at Stanford University, is primarily used for:", "opts": ["Teaching large stadium audiences", "Training teachers in specific pedagogical skills in a scaled-down simulated setting", "Conducting national census surveys", "Replacing university degree exams"], "ans": 1, "tag": "Teacher Training"},
+{"q": "What is the standard total duration of one complete Indian Micro-Teaching cycle (Plan, Teach, Feedback, Re-plan, Re-teach, Re-feedback)?", "opts": ["15 minutes", "36 minutes", "60 minutes", "90 minutes"], "ans": 1, "tag": "Micro-Teaching"},
+{"q": "Which teaching method places students in the position of active discoverers solving scientific problems independently?", "opts": ["Lecture Method", "Heuristic Method (H.E. Armstrong)", "Storytelling Method", "Textbook Reading Method"], "ans": 1, "tag": "Teaching Methods"},
+{"q": "Team Teaching involves:", "opts": ["Two or more teachers collaboratively planning, instructing, and evaluating the same group of students", "Students teaching without any faculty supervision", "One teacher handling five different schools simultaneously", "Replacing teachers with automated robots"], "ans": 0, "tag": "Teaching Methods"},
+{"q": "Which seating arrangement is most conducive to open seminar discussions and equal peer interaction?", "opts": ["Strict military rows", "Circular or U-shaped arrangement", "Facing the back wall", "Isolated cubicles"], "ans": 1, "tag": "Classroom Management"}
+],
+"4": [
+{"q": "Evaluation conducted continuously during the teaching-learning process to monitor progress and provide immediate feedback is:", "opts": ["Summative Evaluation", "Formative Evaluation", "Placement Evaluation", "Prognostic Evaluation"], "ans": 1, "tag": "Evaluation Systems"},
+{"q": "End-of-semester university examinations used for certification and final grading are examples of:", "opts": ["Diagnostic Evaluation", "Formative Evaluation", "Summative Evaluation", "Ipsative Evaluation"], "ans": 2, "tag": "Evaluation Systems"},
+{"q": "Which type of evaluation is specifically designed to identify the root causes of a student's persistent learning difficulties?", "opts": ["Placement Evaluation", "Diagnostic Evaluation", "Summative Evaluation", "Norm-Referenced Evaluation"], "ans": 1, "tag": "Evaluation Systems"},
+{"q": "In 'Criterion-Referenced Testing' (CRT), a student's score is interpreted by comparing it against:", "opts": ["The average score of other students in the class", "A predetermined mastery standard or specific learning objective", "The highest scorer in the country", "The teacher's personal mood"], "ans": 1, "tag": "Testing Types"},
+{"q": "Competitive entrance exams like UGC NET or JEE, which rank candidates relative to peer performance, are examples of:", "opts": ["Norm-Referenced Testing (NRT)", "Criterion-Referenced Testing (CRT)", "Ipsative Assessment", "Diagnostic Testing"], "ans": 0, "tag": "Testing Types"},
+{"q": "When a student's current performance is compared against their own previous performance to measure personal growth, it is called:", "opts": ["Norm-Referenced Assessment", "Ipsative Assessment", "Summative Grading", "External Audit"], "ans": 1, "tag": "Assessment Types"},
+{"q": "The consistency and stability of test scores across repeated administrations is known as:", "opts": ["Validity", "Reliability", "Objectivity", "Usability"], "ans": 1, "tag": "Test Characteristics"},
+{"q": "The degree to which an assessment instrument actually measures what it claims to measure is called:", "opts": ["Reliability", "Validity", "Difficulty Index", "Discrimination Power"], "ans": 1, "tag": "Test Characteristics"},
+{"q": "In the Choice Based Credit System (CBCS) recommended by UGC, what does 'SGPA' stand for?", "opts": ["Student General Performance Average", "Semester Grade Point Average", "Standard Grading and Placement Assessment", "Systematic Grade Percentage Analysis"], "ans": 1, "tag": "CBCS"},
+{"q": "Which assessment tool uses a structured matrix of criteria and performance levels to grade essays, presentations, or projects objectively?", "opts": ["Attendance Register", "Scoring Rubric", "Logbook", "Cumulative Record"], "ans": 1, "tag": "Assessment Tools"}
+],
+"5": [
+{"q": "Edgar Dale's 'Cone of Experience' demonstrates that learners retain the highest percentage of information when they:", "opts": ["Only read printed text", "Only listen to a lecture", "Simulate or perform the real-life task directly", "Only look at static diagrams"], "ans": 2, "tag": "Teaching Aids"},
+{"q": "What does the acronym 'SWAYAM', India's national MOOC platform, stand for?", "opts": ["Study Webs of Active-Learning for Young Aspiring Minds", "Systematic Web Application for Youth Academic Mastery", "Student Welfare and Youth Advancement Mission", "Software for Web-Assisted Youth Academic Management"], "ans": 0, "tag": "Digital Initiatives"},
+{"q": "How many instructional quadrants does every SWAYAM MOOC course contain?", "opts": ["Two", "Three", "Four", "Six"], "ans": 2, "tag": "SWAYAM"},
+{"q": "Which of the following is NOT one of the four quadrants of SWAYAM?", "opts": ["e-Tutorial (Video lectures)", "e-Content (Reading material)", "Discussion Forum", "Mandatory Offline Hostel Stay"], "ans": 3, "tag": "SWAYAM"},
+{"q": "Which DTH educational channel initiative of the Ministry of Education telecasts high-quality curriculum-based programs 24×7?", "opts": ["SWAYAM PRABHA", "Doordarshan Sports", "Sansad TV", "DD Bharati"], "ans": 0, "tag": "Digital Initiatives"},
+{"q": "What is 'SAMARTH' in the context of Indian Higher Education?", "opts": ["An e-Governance ERP suite for Universities and Higher Education Institutions", "A rural road construction scheme", "A space satellite launch vehicle", "An agricultural crop insurance portal"], "ans": 0, "tag": "ICT in Education"},
+{"q": "Which organization serves as the National Coordinator for SWAYAM courses in Non-Technology Postgraduate education?", "opts": ["AICTE", "UGC", "NCERT", "IGNOU"], "ans": 1, "tag": "SWAYAM Coordinators"},
+{"q": "Which National Coordinator manages SWAYAM MOOCs for Engineering and Technical programs?", "opts": ["NPTEL", "CEC", "NIOS", "NITTTR"], "ans": 0, "tag": "SWAYAM Coordinators"},
+{"q": "A Learning Management System (LMS) like Moodle or Google Classroom is primarily used to:", "opts": ["Manufacture computer hardware", "Organize course content, assignments, quizzes, and student-teacher interaction online", "Replace internet service providers", "Print physical newspapers"], "ans": 1, "tag": "Teaching Support"},
+{"q": "Projected visual aids include which of the following?", "opts": ["Chalkboard and Flannel Board", "Overhead Projector (OHP) and LCD Multimedia Projector", "Printed Flashcards", "Globe and 3D Clay Models"], "ans": 1, "tag": "Teaching Aids"}
+],
+"6": [
+{"q": "According to Carl Rogers, which three core conditions must a teacher-facilitator embody for meaningful humanistic learning?", "opts": ["Strictness, Fear, and Punishment", "Congruence (Genuineness), Unconditional Positive Regard, and Empathic Understanding", "Memorization, Drill, and Testing", "Silence, Isolation, and Competition"], "ans": 1, "tag": "Humanistic Approach"},
+{"q": "David Kolb's Experiential Learning Cycle consists of which four stages in sequence?", "opts": ["Concrete Experience → Reflective Observation → Abstract Conceptualization → Active Experimentation", "Reading → Writing → Memorizing → Forgetting", "Lecture → Notes → Exam → Certificate", "Hypothesis → Observation → Theory → Law"], "ans": 0, "tag": "Experiential Learning"},
+{"q": "In Robert Gagne's 'Nine Events of Instruction', what is the very first event a teacher must perform?", "opts": ["Assess performance", "Gain attention of the learners", "Administer final exam", "Assign homework"], "ans": 1, "tag": "Instructional Design"},
+{"q": "Which learning theory emphasizes stimulus-response associations and observable behavior modification through reinforcement?", "opts": ["Constructivism", "Behaviorism", "Humanism", "Cognitivism"], "ans": 1, "tag": "Learning Theories"},
+{"q": "B.F. Skinner's 'Programmed Instruction' is directly based on which psychological principle?", "opts": ["Classical Conditioning", "Operant Conditioning with immediate reinforcement", "Insight Learning", "Psychoanalysis"], "ans": 1, "tag": "Programmed Learning"},
+{"q": "In 'Branching Programmed Instruction' (developed by Norman Crowder), what happens when a learner selects an incorrect option?", "opts": ["The program immediately terminates", "The learner is routed to a remedial frame explaining why the answer was wrong", "The learner is awarded full marks", "The screen freezes permanently"], "ans": 1, "tag": "Programmed Learning"},
+{"q": "Albert Bandura's Social Learning Theory highlights the crucial role of:", "opts": ["Observational learning, modeling, and self-efficacy", "Pure genetic inheritance only", "Dream interpretation", "Corporal punishment"], "ans": 0, "tag": "Learning Theories"},
+{"q": "What is 'Metacognition' in student learning?", "opts": ["Forgetting formulas after an exam", "Thinking about one's own thinking and regulating one's learning strategies", "Copying notes from a classmate", "Reading without understanding"], "ans": 1, "tag": "Cognitive Strategies"},
+{"q": "Jerome Bruner proposed which three modes of cognitive representation in sequence?", "opts": ["Enactive → Iconic → Symbolic", "Symbolic → Iconic → Enactive", "Sensorimotor → Concrete → Formal", "Memory → Understanding → Reflective"], "ans": 0, "tag": "Bruner's Theory"},
+{"q": "A 'Spiral Curriculum' (proposed by Jerome Bruner) means:", "opts": ["Teaching a topic once and never revisiting it", "Revisiting basic ideas repeatedly at increasing levels of complexity", "Teaching only in circular classrooms", "Eliminating foundational concepts"], "ans": 1, "tag": "Curriculum Design"}
+],
+"7": [
+{"q": "Under NEP 2020, the traditional 10+2 school structure is replaced by which new curricular and pedagogical structure?", "opts": ["5+3+3+4", "6+3+3", "4+4+4", "5+4+3"], "ans": 0, "tag": "NEP 2020"},
+{"q": "In NEP 2020's 5+3+3+4 structure, the 'Foundational Stage' covers ages 3 to 8 and comprises:", "opts": ["3 years of Anganwadi/Pre-school + Grades 1 and 2", "Grades 1 to 5", "Grades 6 to 8", "Grades 9 to 12"], "ans": 0, "tag": "NEP 2020"},
+{"q": "What is 'PARAKH', established as a national assessment center under NEP 2020?", "opts": ["Performance Assessment, Review, and Analysis of Knowledge for Holistic Development", "Primary Academic Research and Knowledge Hub", "Portal for Automated Ranking and Accreditation of Higher Ed", "Program for Adult Reading and Knowledge Habits"], "ans": 0, "tag": "NEP 2020 Assessment"},
+{"q": "Which of the following best exemplifies 'Inclusive Education'?", "opts": ["Segregating students with disabilities into isolated institutions", "Adapting pedagogy, curriculum, and environment so all diverse learners learn together equitably", "Admitting only top-scoring students", "Ignoring special educational needs"], "ans": 1, "tag": "Inclusive Education"},
+{"q": "What is 'Dyslexia'?", "opts": ["A specific learning disability affecting reading, decoding, and spelling", "A visual impairment requiring spectacles", "A hearing loss condition", "A physical bone fracture"], "ans": 0, "tag": "Learning Disabilities"},
+{"q": "Difficulty in performing arithmetic calculations and grasping number concepts is known as:", "opts": ["Dysgraphia", "Dyscalculia", "Dyspraxia", "Aphasia"], "ans": 1, "tag": "Learning Disabilities"},
+{"q": "A specific learning disability that impairs handwriting, spelling, and written expression is called:", "opts": ["Dysgraphia", "Dyslexia", "ADHD", "Autism"], "ans": 0, "tag": "Learning Disabilities"},
+{"q": "Universal Design for Learning (UDL) is built around providing multiple means of:", "opts": ["Engagement, Representation, and Action/Expression", "Punishment, Grading, and Detention", "Lectures, Exams, and Certificates", "Fees, Fines, and Attendance"], "ans": 0, "tag": "Inclusive Pedagogy"},
+{"q": "Continuous and Comprehensive Evaluation (CCE) aims to assess:", "opts": ["Only end-of-year written memory", "Both scholastic and co-scholastic aspects of a learner's holistic development continuously", "Only sports achievements", "Only teacher attendance"], "ans": 1, "tag": "Evaluation"},
+{"q": "What is a 'Portfolio Assessment'?", "opts": ["A single 3-hour surprise exam", "A purposeful, longitudinal collection of a student's work samples, reflections, and progress over time", "A financial stock market report", "A teacher's salary slip"], "ans": 1, "tag": "Assessment Tools"}
+],
+"8": [
+{"q": "In the Revised Bloom's Taxonomy (Anderson & Krathwohl), what are the four types of Knowledge?", "opts": ["Factual, Conceptual, Procedural, and Metacognitive", "Primary, Secondary, Tertiary, and Quaternary", "Oral, Written, Practical, and Digital", "Simple, Moderate, Hard, and Expert"], "ans": 0, "tag": "Bloom's Taxonomy"},
+{"q": "Which verb belongs to the 'Analyzing' level of Bloom's Cognitive Taxonomy?", "opts": ["Recite", "Differentiate / Deconstruct", "Memorize", "List"], "ans": 1, "tag": "Bloom's Taxonomy"},
+{"q": "In Simpson's Psychomotor Domain taxonomy, which level represents automatic, effortless, and highly coordinated physical performance?", "opts": ["Perception", "Guided Response", "Origination / Adaptation", "Mechanism / Complex Overt Response"], "ans": 3, "tag": "Psychomotor Domain"},
+{"q": "Krathwohl's Affective Domain progresses from lowest to highest in which sequence?", "opts": ["Receiving → Responding → Valuing → Organizing → Characterizing", "Valuing → Receiving → Responding → Characterizing → Organizing", "Characterizing → Organizing → Valuing → Responding → Receiving", "Responding → Receiving → Organizing → Valuing → Characterizing"], "ans": 0, "tag": "Affective Domain"},
+{"q": "What is 'Pedagogical Content Knowledge' (PCK), a concept introduced by Lee Shulman?", "opts": ["Knowing only pure subject theory without teaching skills", "The unique blend of deep subject-matter mastery and knowing how to represent and teach it effectively to diverse learners", "Knowing only school administrative rules", "Memorizing textbook page numbers"], "ans": 1, "tag": "Teacher Competence"},
+{"q": "Which classroom questioning technique encourages higher-order critical thinking?", "opts": ["Closed-ended Yes/No recall questions", "Open-ended probing 'Why' and 'What if' questions with adequate wait-time", "Rapid-fire trivia without waiting for answers", "Asking questions only to punish inattentive students"], "ans": 1, "tag": "Classroom Communication"},
+{"q": "Mary Budd Rowe's research on 'Wait Time' in classroom questioning showed that increasing pause time after a question to 3–5 seconds leads to:", "opts": ["Complete classroom chaos", "Longer, more analytical student responses and wider participation", "Lower test scores", "Less student confidence"], "ans": 1, "tag": "Classroom Interaction"},
+{"q": "In Ned Flanders' Interaction Analysis Categories System (FIACS), classroom verbal behavior is classified into how many categories?", "opts": ["5 categories", "7 categories", "10 categories", "12 categories"], "ans": 2, "tag": "Classroom Observation"},
+{"q": "In Flanders' Interaction Analysis (FIACS), 'Indirect Teacher Influence' includes:", "opts": ["Lecturing and giving directions", "Accepting feelings, praising/encouraging, accepting/using student ideas, and asking questions", "Criticizing or justifying authority", "Silence or confusion"], "ans": 1, "tag": "Classroom Interaction"},
+{"q": "What does 'TPACK' stand for in modern technology-integrated teaching?", "opts": ["Technological Pedagogical Content Knowledge", "Teacher Performance and Academic Credit Key", "Technical Program for Automated Classroom Knowledge", "Testing Protocol for Academic Coursework"], "ans": 0, "tag": "ICT Pedagogy"}
+],
+"9": [
+{"q": "Which teaching strategy involves small heterogeneous groups of students working together to maximize their own and each other's learning?", "opts": ["Competitive Isolation", "Cooperative Learning", "Individual Rote Drill", "Authoritarian Lecture"], "ans": 1, "tag": "Cooperative Learning"},
+{"q": "In Elliot Aronson's 'Jigsaw Classroom' cooperative technique, how do students master a complex topic?", "opts": ["Each student becomes an 'expert' on one sub-topic in an expert group and then teaches it to their home group", "Only the topper speaks while others stay silent", "Students compete individually to hide notes", "The teacher reads the entire textbook aloud"], "ans": 0, "tag": "Cooperative Learning"},
+{"q": "What is 'Think-Pair-Share'?", "opts": ["A silent individual exam", "An active learning strategy where students think individually, discuss with a partner, and share with the class", "A software antivirus tool", "A university admission portal"], "ans": 1, "tag": "Active Learning"},
+{"q": "Problem-Based Learning (PBL) begins with:", "opts": ["A structured, real-world open-ended problem before formal lectures on theory", "Memorizing a 50-page glossary", "Taking a multiple-choice final test", "Copying definitions from the board"], "ans": 0, "tag": "Active Learning"},
+{"q": "Which of the following is an example of 'Asynchronous' online learning?", "opts": ["Live Zoom webinar with real-time Q&A", "Watching recorded video lectures and posting on a discussion board at one's own schedule", "Live telephone viva-voce", "In-person classroom debate"], "ans": 1, "tag": "Digital Learning"},
+{"q": "What is 'Blended Learning'?", "opts": ["Mixing two different subjects into one exam", "Thoughtful integration of face-to-face classroom instruction with online digital learning activities", "Eliminating all human teachers", "Using only printed books without computers"], "ans": 1, "tag": "Modern Pedagogy"},
+{"q": "Open Educational Resources (OER) are best defined as:", "opts": ["Expensive copyrighted textbooks", "Teaching, learning, and research materials in the public domain or released under an open license (e.g., Creative Commons) permitting free use and adaptation", "Password-protected private coaching notes", "Commercial software trials"], "ans": 1, "tag": "OER"},
+{"q": "In David Wiley's '5 Rs of Open Educational Resources', what are the five permissions?", "opts": ["Retain, Reuse, Revise, Remix, Redistribute", "Read, Recite, Remember, Repeat, Review", "Record, Report, Rank, Rate, Reward", "Restrict, Remove, Refuse, Reject, Refund"], "ans": 0, "tag": "OER"},
+{"q": "Which Indian repository hosts openly licensed digital textbooks and e-resources for school and teacher education?", "opts": ["DIKSHA / e-Pathshala", "IRCTC", "BHIM UPI", "UMANG"], "ans": 0, "tag": "Digital Initiatives"},
+{"q": "What is 'Adaptive Learning Technology'?", "opts": ["A static PDF file", "AI-driven educational software that dynamically adjusts question difficulty and learning paths based on each student's real-time performance", "A standard overhead projector", "A manual attendance sheet"], "ans": 1, "tag": "EdTech"}
+],
+"10": [
+{"q": "Which quality of a teacher has been consistently rated by students and researchers as most vital for inspiring learner trust and engagement?", "opts": ["Strict authoritarian control", "Empathy, clarity of communication, subject mastery, and fairness", "Rapid dictation speed", "Giving zero homework"], "ans": 1, "tag": "Teacher Qualities"},
+{"q": "In instructional planning, what is a 'Lesson Plan'?", "opts": ["An annual college financial budget", "A teacher's detailed blueprint of learning objectives, teaching methods, aids, activities, and assessment for a single class session", "A student's personal diary", "A university holiday calendar"], "ans": 1, "tag": "Lesson Planning"},
+{"q": "Herbart's Five Formal Steps of Lesson Planning follow which exact order?", "opts": ["Preparation → Presentation → Association/Comparison → Generalization → Application", "Application → Generalization → Presentation → Preparation → Association", "Presentation → Preparation → Application → Generalization → Association", "Generalization → Application → Preparation → Presentation → Association"], "ans": 0, "tag": "Lesson Planning"},
+{"q": "When writing SMART learning objectives, what does 'M' stand for?", "opts": ["Memorizable", "Measurable", "Mandatory", "Mechanical"], "ans": 1, "tag": "Learning Objectives"},
+{"q": "Which of the following is a well-written, measurable behavioral learning objective?", "opts": ["Students will understand photosynthesis.", "Students will be able to explain the four stages of photosynthesis and label a diagram with 90% accuracy.", "Students will appreciate biology.", "Students will know about plants."], "ans": 1, "tag": "Learning Objectives"},
+{"q": "What is 'Remedial Teaching'?", "opts": ["Punishing low-scoring students after exams", "Targeted, individualized instruction designed to help learners overcome specific conceptual gaps identified through diagnostic testing", "Teaching advanced PhD topics to school children", "Skipping difficult chapters"], "ans": 1, "tag": "Remedial Teaching"},
+{"q": "In classroom assessment, 'Halo Effect' refers to:", "opts": ["Using bright LED lights in the classroom", "An evaluator's general positive or negative impression of a student biasing the grading of specific answers", "A statistical normal distribution curve", "A group brainstorming exercise"], "ans": 1, "tag": "Evaluation Bias"},
+{"q": "How can a teacher minimize subjectivity and 'Halo Effect' while grading descriptive answer scripts?", "opts": ["Grade based on handwriting neatness alone", "Use a clear analytic scoring rubric and blind/coded grading without looking at student names", "Award higher marks to front-benchers", "Grade all papers in 5 minutes"], "ans": 1, "tag": "Evaluation Fairness"},
+{"q": "Peer Assessment in higher education primarily develops which skill among students?", "opts": ["Critical evaluative judgment, self-reflection, and constructive feedback skills", "Blind obedience", "Rote memorization", "Test anxiety"], "ans": 0, "tag": "Assessment"},
+{"q": "The ultimate goal of effective teaching in higher education is to transform students into:", "opts": ["Passive note-takers", "Autonomous, critical, ethical, and lifelong learners", "Dependent test-takers", "Silent listeners"], "ans": 1, "tag": "Teaching Excellence"}
+],
+"11": [
+{"q": "In the context of teaching, 'Pedagogy' literally translates from Greek as:", "opts": ["The science of adult education", "Leading the child (art and science of teaching children)", "Self-directed machine learning", "Philosophical debate"], "ans": 1, "tag": "Foundations of Teaching"},
+{"q": "Which teaching maxim advises a teacher to move from 'Empirical to Rational'?", "opts": ["Start with abstract mathematical proofs before real observation", "Begin with direct sensory observation and experience before deriving logical principles", "Teach only theoretical philosophy", "Avoid laboratory experiments"], "ans": 1, "tag": "Maxims of Teaching"},
+{"q": "When a teacher presents an overview of the entire chapter before breaking it down into smaller sub-topics, which maxim of teaching is applied?", "opts": ["From Part to Whole", "From Whole to Part", "From Particular to General", "From Indefinite to Definite"], "ans": 1, "tag": "Maxims of Teaching"},
+{"q": "According to Morris L. Bigge, which level of teaching operates entirely without any external compulsion or formal teacher direction, driven by natural curiosity?", "opts": ["Memory Level", "Autonomous Development Level", "Understanding Level", "Reflective Level"], "ans": 1, "tag": "Levels of Teaching"},
+{"q": "In Herbart's Memory Level of Teaching, the 'Apperception' theory suggests that new ideas are assimilated when:", "opts": ["They are repeated 100 times mechanically", "They connect with existing related ideas already present in the learner's mind", "The teacher uses strict punishment", "Students study in complete isolation"], "ans": 1, "tag": "Memory Level"},
+{"q": "Which of the following is the primary role of a teacher in the 'Reflective Level of Teaching' (Hunt's Model)?", "opts": ["Authoritarian dictator of facts", "Democratic guide and facilitator who encourages problem-raising and critical inquiry", "Passive attendance marker", "Strict examiner of rote definitions"], "ans": 1, "tag": "Reflective Level"},
+{"q": "The 'Tri-polar Process of Education' was explicitly articulated by which famous educationist?", "opts": ["Sir John Adams", "John Dewey", "B.F. Skinner", "Ivan Pavlov"], "ans": 1, "tag": "Education Philosophy"},
+{"q": "Which statement accurately differentiates 'Training' from 'Education'?", "opts": ["Training focuses on narrow, specific job skills, whereas Education aims at holistic intellectual, moral, and social growth", "Training is only for professors, while Education is only for mechanics", "Training requires universities, while Education requires factories", "There is zero distinction between training and education"], "ans": 0, "tag": "Teaching Concepts"},
+{"q": "In classroom instruction, 'Advance Organizers' (introduced by David Ausubel) serve to:", "opts": ["Punish latecomers", "Provide an introductory conceptual framework bridging what learners already know and what they need to learn", "Replace final examinations", "Organize classroom furniture"], "ans": 1, "tag": "Meaningful Learning"},
+{"q": "David Ausubel's 'Subsumption Theory' primarily advocates for:", "opts": ["Rote memorization of disconnected facts", "Meaningful reception learning where new concepts are anchored to existing cognitive structures", "Trial-and-error animal conditioning", "Unstructured play without guidance"], "ans": 1, "tag": "Meaningful Learning"}
+],
+"12": [
+{"q": "According to Abraham Maslow's Hierarchy of Needs, a student struggling with severe hunger, insecurity, or bullying will find it difficult to focus on learning because:", "opts": ["Self-actualization is innate", "Deficiency needs (physiological and safety needs) must be reasonably met before higher cognitive/growth needs emerge", "Intellectual curiosity requires starvation", "Aesthetic needs come before survival"], "ans": 1, "tag": "Learner Psychology"},
+{"q": "Which characteristic best describes 'Impulsive' learners compared to 'Reflective' learners (Jerome Kagan's conceptual tempo)?", "opts": ["They respond very quickly with higher error rates before analyzing all alternatives", "They pause for a long time and rarely make errors", "They never participate in class", "They prefer solo library work only"], "ans": 0, "tag": "Cognitive Styles"},
+{"q": "In Neil Fleming's VARK model of learning preferences, what do the four letters stand for?", "opts": ["Visual, Auditory, Read/Write, Kinesthetic", "Verbal, Analytical, Reflective, Kinetic", "Virtual, Automated, Remote, Knowledge", "Vocal, Artistic, Rational, Keen"], "ans": 0, "tag": "Learning Styles"},
+{"q": "According to Albert Bandura, a student's belief in their own capability to organize and execute actions required to succeed in a specific academic task is called:", "opts": ["Self-Esteem", "Self-Efficacy", "Self-Centeredness", "Locus of Control"], "ans": 1, "tag": "Learner Characteristics"},
+{"q": "Students with an 'Internal Locus of Control' (Julian Rotter) tend to attribute their exam success or failure primarily to:", "opts": ["Luck, fate, or biased examiners", "Their own effort, study habits, and preparation", "Astrology and weather", "Classroom seating"], "ans": 1, "tag": "Learner Psychology"},
+{"q": "According to Carol Dweck, a learner who believes intelligence is malleable and can be developed through dedication and hard work possesses a:", "opts": ["Fixed Mindset", "Growth Mindset", "Fatalistic Mindset", "Authoritarian Mindset"], "ans": 1, "tag": "Learner Motivation"},
+{"q": "In adolescent learners, 'Imaginary Audience' and 'Personal Fable' (described by David Elkind) are manifestations of:", "opts": ["Adolescent Egocentrism", "Sensorimotor Reflexes", "Senile Dementia", "Field Independence"], "ans": 0, "tag": "Adolescent Learners"},
+{"q": "Which of the following is one of Malcolm Knowles' core assumptions of Andragogy (Adult Learning)?", "opts": ["Adults learn best when forced to memorize irrelevant dates", "Adults have a strong 'Readiness to Learn' things directly relevant to their social or professional roles", "Adults prefer zero autonomy in learning", "Adults have no prior experience to draw upon"], "ans": 1, "tag": "Adult Learners"},
+{"q": "Emotional Intelligence (popularized by Daniel Goleman) includes five key components: Self-awareness, Self-regulation, Motivation, Empathy, and:", "opts": ["Mathematical Speed", "Social Skills", "Physical Strength", "Rote Recall"], "ans": 1, "tag": "Emotional Intelligence"},
+{"q": "In Vygotsky's sociocultural theory, 'Private Speech' (children talking aloud to themselves while solving a puzzle) functions as:", "opts": ["A sign of cognitive disorder", "An important tool for self-regulation and guiding one's own thinking", "Mere social imitation without meaning", "Distraction that must be punished"], "ans": 1, "tag": "Constructivism"}
+],
+"13": [
+{"q": "In Dunkin and Biddle's Model of Teaching, variables related to actual teacher-student classroom behaviors and interactions during a lesson are called:", "opts": ["Presage Variables", "Context Variables", "Process Variables", "Product Variables"], "ans": 2, "tag": "Teaching Models"},
+{"q": "In Dunkin and Biddle's model, community background, school size, and student socio-economic status are classified as:", "opts": ["Presage Variables", "Context Variables", "Process Variables", "Product Variables"], "ans": 1, "tag": "Teaching Models"},
+{"q": "Which teaching method is most suitable when a professor wants to introduce a broad conceptual overview to 300 students within a single 50-minute period?", "opts": ["Individual Laboratory Experiment", "Well-structured Interactive Lecture with visual aids", "One-on-one Tutorial", "Field Excursion"], "ans": 1, "tag": "Teaching Methods"},
+{"q": "The 'Demonstration Method' of teaching is superior to pure lecturing in science classes because:", "opts": ["It eliminates the need for any explanation", "It combines visual observation of real phenomena with verbal explanation, engaging multiple senses", "It takes zero preparation", "It works only for literature"], "ans": 1, "tag": "Teaching Methods"},
+{"q": "In a 'Seminar' method in higher education, the primary learning benefit comes from:", "opts": ["Passive copying from a blackboard", "In-depth paper presentation by a participant followed by critical peer discussion and defense", "Silent reading of newspapers", "Dictation of exam answers"], "ans": 1, "tag": "Higher Ed Methods"},
+{"q": "A 'Symposium' differs from a 'Panel Discussion' primarily because in a Symposium:", "opts": ["Speakers engage in heated informal arguments without prepared papers", "Several experts deliver formal, prepared speeches on different aspects of a common theme", "Only one speaker talks for 5 hours", "The audience is not allowed to listen"], "ans": 1, "tag": "Group Methods"},
+{"q": "Which teacher-training technique involves practicing isolated teaching skills (such as set induction, probing questioning, or stimulus variation) in 5-to-7-minute sessions?", "opts": ["Team Teaching", "Micro-Teaching", "Distance Education", "Field Survey"], "ans": 1, "tag": "Micro-Teaching"},
+{"q": "In Micro-Teaching, the skill of 'Stimulus Variation' involves:", "opts": ["Standing completely still and speaking in a monotone voice", "Purposefully varying gestures, voice modulation, movement, pause, and interaction styles to sustain student attention", "Changing the syllabus every day", "Giving different exams to every student"], "ans": 1, "tag": "Teaching Skills"},
+{"q": "The 'Case Study Method' of teaching, widely used in management, law, and social sciences, primarily develops:", "opts": ["Rote memorization of dates", "Analytical decision-making and application of theory to complex real-world dilemmas", "Handwriting speed", "Physical endurance"], "ans": 1, "tag": "Teaching Methods"},
+{"q": "Which of the following is a 'Learner-Centered' teaching strategy?", "opts": ["Chalk-and-Talk Monologue", "Inquiry-Based Discovery Learning", "Authoritarian Dictation", "Unquestioned Textbook Recitation"], "ans": 1, "tag": "Learner-Centered Teaching"}
+],
+"14": [
+{"q": "In assessment terminology, 'Prognostic Evaluation' is used primarily to:", "opts": ["Diagnose past mistakes", "Predict a student's future aptitude or likely success in a specific course or career", "Assign final degree divisions", "Count daily attendance"], "ans": 1, "tag": "Evaluation Types"},
+{"q": "Placement Evaluation is conducted:", "opts": ["At the very end of the final semester", "Prior to instruction to determine learners' entry behavior and place them in the appropriate level or group", "Only when a student fails", "After graduation"], "ans": 1, "tag": "Evaluation Types"},
+{"q": "Which statistical measure indicates how consistently different scorers award the same marks to the same descriptive answer script?", "opts": ["Test-Retest Reliability", "Inter-Rater (Inter-Scorer) Reliability", "Split-Half Reliability", "Predictive Validity"], "ans": 1, "tag": "Reliability"},
+{"q": "If a test yields very consistent scores every time it is taken (high reliability), does that automatically guarantee high validity?", "opts": ["Yes, reliability and validity are identical", "No; a test can be reliably consistent while measuring the wrong construct (low validity)", "Yes, if the test has 100 questions", "Only in mathematics exams"], "ans": 1, "tag": "Validity & Reliability"},
+{"q": "Content Validity of an achievement test is best ensured by:", "opts": ["Making the questions extremely difficult", "Preparing a 'Table of Specifications' (Blueprint) matching test items proportionally to syllabus topics and learning objectives", "Using only True/False questions", "Testing only the first chapter"], "ans": 1, "tag": "Validity"},
+{"q": "In Multiple-Choice Questions (MCQs), the incorrect but plausible answer choices designed to attract uninformed test-takers are called:", "opts": ["Stems", "Keys", "Distractors", "Rubrics"], "ans": 2, "tag": "Item Construction"},
+{"q": "In item analysis of an MCQ, an ideal 'Difficulty Index (p-value)' for a standard achievement test generally falls around:", "opts": ["0.05 (5% correct)", "0.50 (50% correct)", "0.99 (99% correct)", "0.00 (0% correct)"], "ans": 1, "tag": "Item Analysis"},
+{"q": "What does a positive 'Discrimination Index' of a test item signify?", "opts": ["Low-scoring students answered it correctly more often than high-scoring students", "High-achieving students answered it correctly significantly more often than low-achieving students", "Every student guessed the answer randomly", "The question had a printing error"], "ans": 1, "tag": "Item Analysis"},
+{"q": "In the Choice Based Credit System (CBCS), 'CGPA' stands for:", "opts": ["Cumulative Grade Point Average", "Central Grading Performance Assessment", "Course General Percentage Analysis", "Credit Grade Point Allocation"], "ans": 0, "tag": "CBCS"},
+{"q": "Open-Book Examinations primarily test a student's ability to:", "opts": ["Memorize textbook definitions verbatim", "Locate, synthesize, analyze, and apply information critically under time constraints", "Copy pages without reading", "Skip studying altogether"], "ans": 1, "tag": "Evaluation Innovations"}
+],
+"15": [
+{"q": "According to Edgar Dale's Cone of Experience, which of the following represents the most abstract (least concrete) form of learning experience?", "opts": ["Direct Purposeful Experiences", "Dramatized Experiences", "Verbal Symbols (Written and Spoken Words)", "Field Trips"], "ans": 2, "tag": "Edgar Dale's Cone"},
+{"q": "Which of the following is a 'Three-Dimensional (3D) Non-Projected Teaching Aid'?", "opts": ["Wall Chart", "Diorama / Working Model", "Filmstrip", "Slide Transparency"], "ans": 1, "tag": "Teaching Aids"},
+{"q": "In SWAYAM, who is the National Coordinator responsible for School Education MOOCs?", "opts": ["UGC", "NCERT & NIOS", "AICTE", "IIM Bangalore"], "ans": 1, "tag": "SWAYAM Coordinators"},
+{"q": "Which organization serves as the SWAYAM National Coordinator for Management Studies?", "opts": ["IIM Bangalore", "IIT Madras", "IGNOU", "CEC"], "ans": 0, "tag": "SWAYAM Coordinators"},
+{"q": "What is the primary function of 'CEC' (Consortium for Educational Communication) in Indian higher education?", "opts": ["Conducting medical entrance exams", "Coordinating undergraduate non-technology e-content and SWAYAM MOOCs for UGC", "Regulating engineering polytechnics", "Managing railway recruitment"], "ans": 1, "tag": "Higher Ed ICT"},
+{"q": "Under UGC regulations, a university student is permitted to earn up to what percentage of their total credits in a semester through online SWAYAM courses?", "opts": ["10%", "20%", "40%", "100%"], "ans": 2, "tag": "SWAYAM Credit Transfer"},
+{"q": "Which interactive online tool allows teachers to conduct live real-time polls, word clouds, and formative quizzes during a lecture?", "opts": ["Mentimeter / Kahoot", "MS Paint", "VLC Player", "WinZip"], "ans": 0, "tag": "Digital Teaching Tools"},
+{"q": "What is 'Virtual Laboratory (Virtual Labs)', an initiative of the Ministry of Education under NMEICT?", "opts": ["A physical chemistry lab in Delhi", "Web-based simulated science and engineering experiments accessible remotely by students", "A video game portal", "A digital library of novels"], "ans": 1, "tag": "NMEICT Initiatives"},
+{"q": "When designing multimedia presentation slides for classroom teaching, Richard Mayer's 'Cognitive Theory of Multimedia Learning' recommends:", "opts": ["Filling slides with dense paragraphs of text", "Combining concise visual graphics with spoken narration rather than redundant on-screen text", "Using flashing neon animations on every word", "Reading slides word-for-word with back to the class"], "ans": 1, "tag": "Multimedia Pedagogy"},
+{"q": "Which Creative Commons license condition requires users to give appropriate credit to the original creator of an OER?", "opts": ["BY (Attribution)", "NC (Non-Commercial)", "ND (No Derivatives)", "SA (Share Alike)"], "ans": 0, "tag": "OER Licensing"}
+],
+"16": [
+{"q": "Which type of syllabus is organized around real-life tasks and communicative functions rather than isolated grammatical rules?", "opts": ["Grammatical Syllabus", "Task-Based / Functional Syllabus", "Chronological Syllabus", "Alphabetical Syllabus"], "ans": 1, "tag": "Curriculum & Syllabus"},
+{"q": "The 'Hidden Curriculum' in a school or college refers to:", "opts": ["Secret exam papers locked in a safe", "Implicit values, norms, attitudes, and social behaviors learned unintentionally through institutional culture and routines", "Optional elective courses", "Syllabus chapters omitted due to holidays"], "ans": 1, "tag": "Curriculum Concepts"},
+{"q": "Which curriculum model (proposed by Hilda Taba) follows a 'grassroots' inductive approach starting with teachers designing specific teaching-learning units?", "opts": ["Tyler's Top-Down Model", "Taba's Inverted (Grassroots) Model", "Wheeler's Cyclical Model", "Kerr's Model"], "ans": 1, "tag": "Curriculum Models"},
+{"q": "In Ralph Tyler's Rationale for Curriculum Development, which four fundamental questions must be answered?", "opts": ["Purposes, Learning Experiences, Organization of Experiences, and Evaluation", "Budget, Building, Staffing, and Marketing", "Admission, Attendance, Fees, and Graduation", "Textbooks, Homework, Tuition, and Exams"], "ans": 0, "tag": "Curriculum Models"},
+{"q": "Constructive Alignment (coined by John Biggs) in outcome-based education requires alignment between:", "opts": ["Intended Learning Outcomes (ILOs), Teaching-Learning Activities (TLAs), and Assessment Tasks", "Classroom wall color, furniture, and lighting", "Student roll numbers, fees, and library cards", "Principal, Vice-Principal, and Clerk"], "ans": 0, "tag": "Outcome-Based Education"},
+{"q": "What is 'Differentiated Instruction' (Carol Ann Tomlinson)?", "opts": ["Teaching only gifted students and ignoring others", "Proactively tailoring content, process, and products to match students' readiness, interests, and learning profiles", "Giving every student the exact same worksheet at the same pace", "Separating students by family income"], "ans": 1, "tag": "Inclusive Pedagogy"},
+{"q": "In classroom behavior management, 'Positive Reinforcement' (Skinner) involves:", "opts": ["Scolding a student in front of peers", "Presenting a desirable stimulus (such as specific praise or recognition) immediately after a desired behavior to increase its frequency", "Removing recess time", "Assigning extra punitive homework"], "ans": 1, "tag": "Classroom Management"},
+{"q": "Jacob Kounin's concept of 'Withitness' in classroom management refers to a teacher's ability to:", "opts": ["Know what is happening in every corner of the classroom at all times and address off-task behavior calmly before it escalates", "Memorize every student's phone number", "Finish the syllabus in two weeks", "Use complicated vocabulary"], "ans": 0, "tag": "Classroom Management"},
+{"q": "What is 'Pygmalion Effect' (Rosenthal & Jacobson) in classroom teaching?", "opts": ["Students perform better when teachers hold high, positive expectations of their potential", "Teachers lose interest when classes are small", "Students learn better without any feedback", "Exams become easier over time"], "ans": 0, "tag": "Teacher Expectations"},
+{"q": "The opposite of the Pygmalion Effect, where low teacher expectations lead to lower student achievement, is known as the:", "opts": ["Halo Effect", "Golem Effect", "Hawthorne Effect", "Placebo Effect"], "ans": 1, "tag": "Teacher Expectations"}
+],
+"17": [
+{"q": "Which philosophical school of education emphasizes 'Learning by Doing', democratic social experience, and practical problem-solving (championed by John Dewey)?", "opts": ["Idealism", "Pragmatism", "Perennialism", "Essentialism"], "ans": 1, "tag": "Educational Philosophy"},
+{"q": "Rabindranath Tagore's educational philosophy at Santiniketan emphasized:", "opts": ["Rigid rote memorization within four concrete walls", "Harmony with nature, creative freedom, arts, and internationalism", "Strict colonial military discipline", "Exclusively technical engineering training"], "ans": 1, "tag": "Indian Educational Thinkers"},
+{"q": "Mahatma Gandhi's 'Nai Talim' (Basic Education Scheme, 1937) centered on:", "opts": ["Holistic education of Head, Heart, and Hand through productive handicraft and mother-tongue instruction", "English-only university education", "Eliminating manual work from schools", "Purely online instruction"], "ans": 0, "tag": "Indian Educational Thinkers"},
+{"q": "Swami Vivekananda defined education as:", "opts": ["The accumulation of external facts for passing exams", "The manifestation of the perfection already in man", "Training for clerical jobs", "Memorization of foreign languages"], "ans": 1, "tag": "Indian Educational Thinkers"},
+{"q": "Sri Aurobindo's 'Integral Education' aims at the simultaneous development of which five aspects of human personality?", "opts": ["Physical, Vital, Mental, Psychic, and Spiritual", "Reading, Writing, Arithmetic, Science, and History", "Listening, Speaking, Reading, Writing, and Typing", "Income, Status, Power, Fame, and Wealth"], "ans": 0, "tag": "Indian Educational Thinkers"},
+{"q": "Jiddu Krishnamurti's educational philosophy stresses:", "opts": ["Fear-free inquiry, self-knowledge, and freedom from psychological conditioning", "Intense exam competition and ranking", "Blind obedience to authority", "Standardized rote testing"], "ans": 0, "tag": "Indian Educational Thinkers"},
+{"q": "Maria Montessori's educational approach for young children is characterized by:", "opts": ["Prepared environment, self-correcting sensorial materials, and child-led exploration", "Three-hour lectures for 4-year-olds", "Strict desk-bound memorization", "Weekly standardized tests"], "ans": 0, "tag": "Early Childhood Pedagogy"},
+{"q": "Paulo Freire, in 'Pedagogy of the Oppressed', criticized the traditional 'Banking Concept of Education' because it:", "opts": ["Teaches financial literacy", "Treats students as passive empty vessels into which teachers deposit facts without critical dialogue", "Encourages revolutionary critical consciousness", "Uses group discussions"], "ans": 1, "tag": "Critical Pedagogy"},
+{"q": "Paulo Freire advocated replacing the banking model with:", "opts": ["Problem-Posing Education built on dialogue and critical consciousness (Conscientization)", "Silent rote copying", "Automated multiple-choice grading", "Military drills"], "ans": 0, "tag": "Critical Pedagogy"},
+{"q": "Jean-Jacques Rousseau's 'Naturalism' in education (as depicted in 'Emile') advocates:", "opts": ["Educating children in harmony with their natural developmental stages free from artificial social corruption", "Forcing adult curriculum onto infants", "Strict corporal punishment", "Bookish memorization from age two"], "ans": 0, "tag": "Educational Philosophy"}
+],
+"18": [
+{"q": "What is 'Formative Feedback' most effective at doing when returned to a student?", "opts": ["Giving only a single letter grade like 'C' with no comments", "Providing timely, specific, actionable guidance on how to bridge the gap between current and desired performance", "Comparing the student negatively with siblings", "Returning papers six months after the course ends"], "ans": 1, "tag": "Feedback in Teaching"},
+{"q": "Which type of assessment occurs when students actively reflect on and judge the quality of their own work against clear criteria?", "opts": ["Self-Assessment", "External Board Exam", "Norm-Referenced Ranking", "Summative Audit"], "ans": 0, "tag": "Assessment Strategies"},
+{"q": "In competency-based education, progression to the next module depends primarily on:", "opts": ["Seat time (number of hours sat in class)", "Demonstrated mastery of specified competencies and skills", "Student age alone", "Alphabetical order of names"], "ans": 1, "tag": "Competency-Based Ed"},
+{"q": "What is 'Micro-Credentialing' or 'Digital Badging' in higher education?", "opts": ["A traditional 4-year degree", "Verified, bite-sized certifications recognizing mastery of specific targeted skills or competencies", "A school ID card", "A library fine receipt"], "ans": 1, "tag": "Modern Higher Ed"},
+{"q": "Which teaching technique involves students acting out realistic scenarios to develop empathy, communication, and interpersonal problem-solving skills?", "opts": ["Role-Play", "Silent Reading", "Dictation", "Lecture"], "ans": 0, "tag": "Active Learning"},
+{"q": "In a 'Buzz Group' classroom technique, what happens?", "opts": ["Students sleep during the lecture", "A large class splits into small groups of 2–6 students for a few minutes to discuss a focused question and report back", "The teacher leaves the room for an hour", "Students take an individual closed-book test"], "ans": 1, "tag": "Group Techniques"},
+{"q": "The 'Think-Aloud' instructional strategy is used by teachers primarily to:", "opts": ["Talk louder than noisy students", "Model invisible cognitive and problem-solving processes verbally while working through a complex task", "Read attendance lists aloud", "Punish daydreaming students"], "ans": 1, "tag": "Cognitive Modeling"},
+{"q": "What is 'Anchored Instruction' (developed by the Cognition and Technology Group at Vanderbilt)?", "opts": ["Tying students to their chairs", "Situating learning around a realistic multimedia narrative or 'anchor' problem that students collaboratively solve", "Teaching only maritime navigation", "Memorizing isolated dictionary words"], "ans": 1, "tag": "Constructivist Pedagogy"},
+{"q": "In Bloom's Taxonomy, asking a student to 'defend a policy decision using ethical and economic criteria' targets which cognitive level?", "opts": ["Remembering", "Understanding", "Applying", "Evaluating"], "ans": 3, "tag": "Bloom's Taxonomy"},
+{"q": "Which of the following is an essential ethical responsibility of a college or university teacher?", "opts": ["Favoring students from one's own hometown", "Maintaining academic integrity, impartiality in grading, respect for learner dignity, and continuous professional updating", "Sharing confidential student grades publicly", "Using class time for personal commercial business"], "ans": 1, "tag": "Teaching Ethics"}
+],
+"19": [
+{"q": "According to the Cognitive Load Theory (John Sweller), instructional materials become ineffective when:", "opts": ["They connect to prior knowledge", "Extraneous cognitive load overwhelms the limited capacity of a learner's working memory", "They use clear diagrams", "Students practice problems step-by-step"], "ans": 1, "tag": "Cognitive Psychology"},
+{"q": "Which memory system holds information temporarily for about 15–30 seconds while actively processing it?", "opts": ["Sensory Register", "Working (Short-Term) Memory", "Long-Term Procedural Memory", "Episodic Memory"], "ans": 1, "tag": "Memory & Learning"},
+{"q": "'Chunking' is an effective cognitive strategy that helps learners overcome the capacity limits of working memory by:", "opts": ["Skipping difficult chapters", "Grouping individual pieces of information into larger, meaningful units", "Studying only at midnight", "Highlighting every single word in yellow"], "ans": 1, "tag": "Learning Strategies"},
+{"q": "The 'Spacing Effect' (Distributed Practice) in educational psychology proves that:", "opts": ["Cramming all night before an exam produces permanent mastery", "Spreading study sessions over time yields far stronger long-term retention than massed cramming", "Taking zero breaks improves focus", "Studying once is enough forever"], "ans": 1, "tag": "Memory & Retention"},
+{"q": "The 'Testing Effect' (Retrieval Practice) demonstrates that:", "opts": ["Tests only measure learning without enhancing it", "Actively recalling information through low-stakes practice quizzes strengthens long-term memory more than passive re-reading", "Quizzes cause permanent amnesia", "Re-reading notes is superior to self-testing"], "ans": 1, "tag": "Assessment for Learning"},
+{"q": "Interleaved Practice differs from Blocked Practice because Interleaving involves:", "opts": ["Practicing only one single type of problem for five hours straight", "Mixing different related topics or problem types within a single study session to improve discrimination and transfer", "Never practicing problems", "Studying only easy questions"], "ans": 1, "tag": "Learning Strategies"},
+{"q": "What is 'Transfer of Learning'?", "opts": ["Moving a student from one school to another", "Applying knowledge, skills, or strategies learned in one context to solve problems in a new, unfamiliar context", "Copying homework from a friend", "Transferring university credits"], "ans": 1, "tag": "Learning Psychology"},
+{"q": "When prior learning of one skill interferes with and hinders the learning of a new skill (e.g., old keyboard layout slowing down typing on a new layout), it is called:", "opts": ["Positive Transfer", "Negative Transfer", "Zero Transfer", "Bilateral Transfer"], "ans": 1, "tag": "Transfer of Learning"},
+{"q": "Gestalt psychologists (like Wolfgang Kohler) emphasized which mechanism of learning?", "opts": ["Blind trial-and-error", "Insight Learning—sudden holistic perception of relationships within a problem", "Mechanical conditioning", "Rote repetition"], "ans": 1, "tag": "Gestalt Psychology"},
+{"q": "In classical conditioning (Ivan Pavlov), when a conditioned response gradually weakens and disappears because the conditioned stimulus is repeatedly presented without the unconditioned stimulus, it is called:", "opts": ["Generalization", "Extinction", "Spontaneous Recovery", "Discrimination"], "ans": 1, "tag": "Behaviorism"}
+],
+"20": [
+{"q": "Which of the following best describes 'Reflective Practice' for a teacher (Donald Schon)?", "opts": ["Teaching the exact same lecture notes for 30 years without change", "Continuously examining one's own teaching assumptions, classroom decisions, and student outcomes ('Reflection-in-action' and 'Reflection-on-action') to improve pedagogy", "Looking in a mirror before class", "Blaming students for every low score"], "ans": 1, "tag": "Reflective Teaching"},
+{"q": "What is 'Action Research' when conducted by a classroom teacher?", "opts": ["A global theoretical study taking 10 years", "Systematic, cyclical inquiry conducted by a teacher in their own classroom to solve an immediate pedagogical problem and improve practice", "Writing a fiction novel", "Conducting national census"], "ans": 1, "tag": "Teacher Research"},
+{"q": "In the 5E Instructional Model (Roger Bybee) used in science and inquiry teaching, what are the five phases in sequence?", "opts": ["Engage → Explore → Explain → Elaborate → Evaluate", "Explain → Engage → Evaluate → Explore → Elaborate", "Evaluate → Explain → Explore → Engage → Elaborate", "Explore → Elaborate → Engage → Explain → Evaluate"], "ans": 0, "tag": "Instructional Models"},
+{"q": "What is 'Gamification' in education?", "opts": ["Replacing all classes with commercial video games", "Applying game-design elements (such as points, levels, badges, challenges, and immediate feedback) to non-game learning contexts to boost engagement", "Banning sports in schools", "Giving random marks by rolling dice"], "ans": 1, "tag": "Educational Innovation"},
+{"q": "Which type of rubric provides a single overall score based on an integrated global impression of student performance?", "opts": ["Analytic Rubric", "Holistic Rubric", "Diagnostic Checklist", "Attendance Sheet"], "ans": 1, "tag": "Rubrics"},
+{"q": "Why is an 'Analytic Rubric' generally preferred over a Holistic Rubric for formative feedback?", "opts": ["It is faster to guess a single grade", "It breaks performance down into separate dimensions/criteria, showing students exact strengths and areas needing improvement", "It requires no criteria", "It eliminates teacher feedback"], "ans": 1, "tag": "Rubrics"},
+{"q": "In higher education governance in India, what does 'IQAC' stand for?", "opts": ["Internal Quality Assurance Cell", "Indian Qualification and Accreditation Council", "International Quality Assessment Committee", "Institute for Quantitative Academic Credit"], "ans": 0, "tag": "Quality in Higher Ed"},
+{"q": "What is the primary purpose of 'Peer Observation of Teaching' among university faculty?", "opts": ["To humiliate junior lecturers", "Collegial, non-punitive feedback and shared pedagogical improvement among fellow educators", "To reduce teaching hours", "To replace student exams"], "ans": 1, "tag": "Professional Development"},
+{"q": "A 'Concept Map' (developed by Joseph Novak) is a visual learning tool that represents:", "opts": ["Geographical road highways", "Hierarchical relationships among concepts connected by labeled linking words", "Financial balance sheets", "Classroom seating rows"], "ans": 1, "tag": "Cognitive Tools"},
+{"q": "Which principle best summarizes effective teaching in the 21st century?", "opts": ["Teacher as the sole 'Sage on the Stage'", "Teacher as a 'Guide on the Side' fostering critical thinking, digital literacy, collaboration, and ethical citizenship", "Strict reliance on 19th-century rote dictation", "Eliminating student questions"], "ans": 1, "tag": "21st Century Pedagogy"}
+],
+"21": [
+{"q": "Which of the following is the most accurate definition of 'Teaching' in modern educational science?", "opts": ["One-way transmission of textbook facts from teacher to silent students", "A purposeful, interactive, and planned system of actions designed to facilitate holistic learning and behavioral change", "Strict enforcement of classroom discipline", "Preparing students solely to pass memory-based tests"], "ans": 1, "tag": "Teaching Concept"},
+{"q": "In Herbart's Memory Level of Teaching, which step involves connecting newly presented facts with the learner's previously acquired knowledge?", "opts": ["Preparation", "Comparison / Association", "Generalization", "Application"], "ans": 1, "tag": "Memory Level"},
+{"q": "Morrison's 'Understanding Level of Teaching' (ULT) follows which five-step instructional sequence?", "opts": ["Exploration → Presentation → Assimilation → Organization → Recitation", "Preparation → Presentation → Association → Generalization → Application", "Engage → Explore → Explain → Elaborate → Evaluate", "Plan → Act → Observe → Reflect → Revise"], "ans": 0, "tag": "Understanding Level"},
+{"q": "In Morrison's Understanding Level model, during which step do students independently study, experiment, and internalize concepts in the library or lab?", "opts": ["Exploration", "Presentation", "Assimilation", "Recitation"], "ans": 2, "tag": "Understanding Level"},
+{"q": "Hunt's 'Reflective Level of Teaching' (RLT) is primarily modeled on which psychological framework?", "opts": ["Ivan Pavlov's Classical Conditioning", "Kurt Lewin's Field Theory and John Dewey's Problem-Solving Approach", "Thorndike's Trial and Error", "Watson's Behaviorism"], "ans": 1, "tag": "Reflective Level"},
+{"q": "Which teaching maxim states that instruction should proceed from 'Psychological to Logical'?", "opts": ["Start with rigid academic taxonomy before considering child interest", "Begin with the learner's natural interests, curiosity, and readiness before organizing subject matter into formal logical order", "Teach logic before language", "Ignore student age and readiness"], "ans": 1, "tag": "Maxims of Teaching"},
+{"q": "When a teacher guides students from 'Analysis to Synthesis', what cognitive shift occurs?", "opts": ["Students break a complex whole into constituent parts first, and then recombine them into a coherent whole", "Students memorize definitions without breaking them down", "Students skip practical examples", "Students copy diagrams blindly"], "ans": 0, "tag": "Maxims of Teaching"},
+{"q": "Which of the following is an essential difference between 'Teaching' and 'Instruction'?", "opts": ["Instruction is confined mainly to cognitive knowledge delivery, whereas Teaching encompasses cognitive, affective, and psychomotor development", "Instruction requires a classroom, while Teaching never occurs in schools", "Teaching uses computers, while Instruction never uses technology", "There is zero distinction between the two"], "ans": 0, "tag": "Teaching Concepts"},
+{"q": "In classroom teaching, 'Conditioning' differs from 'Teaching' because Conditioning:", "opts": ["Develops higher-order critical reasoning", "Modifies behavior through repetitive stimulus-response association without necessarily involving rational understanding", "Is used only in PhD seminars", "Requires open-ended philosophical debate"], "ans": 1, "tag": "Teaching vs Conditioning"},
+{"q": "Which characteristic best defines 'Autonomous Development Level' of teaching?", "opts": ["Heavy teacher supervision and frequent testing", "Minimal or zero teacher intervention where self-directed feelings and curiosity guide natural learning", "Strict rote memorization of tables", "Punitive homework assignments"], "ans": 1, "tag": "Levels of Teaching"}
+],
+"22": [
+{"q": "According to Jean Piaget, the cognitive process of fitting new environmental information into existing mental schemas without changing the schema is called:", "opts": ["Accommodation", "Assimilation", "Equilibration", "Scaffolding"], "ans": 1, "tag": "Piaget's Theory"},
+{"q": "In Piaget's theory, when a learner modifies an existing mental schema or creates a new one to deal with novel information, it is known as:", "opts": ["Assimilation", "Accommodation", "Centration", "Conservation"], "ans": 1, "tag": "Piaget's Theory"},
+{"q": "During which stage of Piaget's cognitive development do children master 'Conservation' (understanding that quantity remains the same despite changes in container shape) and 'Reversibility'?", "opts": ["Sensorimotor Stage", "Pre-operational Stage", "Concrete Operational Stage (ages 7–11)", "Formal Operational Stage"], "ans": 2, "tag": "Piaget's Theory"},
+{"q": "In Lawrence Kohlberg's theory of Moral Development, at which level is moral reasoning governed by internalized universal ethical principles of justice and human rights rather than mere fear of punishment or social approval?", "opts": ["Pre-conventional Level", "Conventional Level", "Post-conventional Level", "Egocentric Level"], "ans": 2, "tag": "Moral Development"},
+{"q": "Which characteristic distinguishes 'Field-Independent' learners from 'Field-Dependent' learners?", "opts": ["Field-Independent learners easily separate details from surrounding context and prefer analytical, self-structured study", "Field-Independent learners rely heavily on group peer approval", "Field-Independent learners cannot study alone", "Field-Independent learners avoid problem-solving"], "ans": 0, "tag": "Cognitive Styles"},
+{"q": "According to Sternberg's 'Triarchic Theory of Intelligence', human intelligence comprises which three dimensions?", "opts": ["Analytical, Creative, and Practical Intelligence", "Verbal, Numerical, and Musical Intelligence", "IQ, EQ, and SQ", "Memory, Speed, and Accuracy"], "ans": 0, "tag": "Intelligence Theories"},
+{"q": "In adult learning (Andragogy), what does 'Self-Concept' mean according to Malcolm Knowles?", "opts": ["Adults view themselves as responsible, self-directing individuals rather than dependent children", "Adults expect teachers to decide every single detail", "Adults dislike practical relevance", "Adults cannot learn new technology"], "ans": 0, "tag": "Adult Learners"},
+{"q": "Which factor is most critical in motivating adult learners in continuing higher education?", "opts": ["Threat of detention", "Internal desire for personal growth, career advancement, and solving real-life problems", "Gold stars on notebooks", "Parental pressure"], "ans": 1, "tag": "Adult Learners"},
+{"q": "Students who exhibit 'Learned Helplessness' (Martin Seligman) typically believe that:", "opts": ["Hard work always guarantees success", "No matter how hard they try, they have no control over academic failure, leading to passivity", "Exams are easy", "Teachers are always helpful"], "ans": 1, "tag": "Learner Psychology"},
+{"q": "How can a teacher help a student overcome 'Learned Helplessness'?", "opts": ["Assign impossible tasks to toughen them up", "Break tasks into achievable milestones, provide constructive attribution feedback linking effort to strategy, and celebrate incremental mastery", "Ignore the student completely", "Publicly compare their low grades with toppers"], "ans": 1, "tag": "Learner Support"}
+],
+"23": [
+{"q": "Which factor is classified as a 'Learner-Related Factor' affecting teaching-learning effectiveness?", "opts": ["Classroom ventilation", "Learner's readiness, aptitude, motivation, and prior knowledge", "Size of the university library", "Availability of projectors"], "ans": 1, "tag": "Factors Affecting Teaching"},
+{"q": "Which of the following is an 'Institutional / Support Material Factor' influencing teaching quality?", "opts": ["Student's native intelligence", "Availability of well-equipped laboratories, digital libraries, ICT infrastructure, and manageable class size", "Teacher's childhood memories", "Weather outside the campus"], "ans": 1, "tag": "Factors Affecting Teaching"},
+{"q": "In the 'Panel Discussion' method of teaching, how is the session structured?", "opts": ["A small group of 4–6 experts discusses a topic conversationally in front of an audience under a moderator, followed by audience Q&A", "One professor lectures for three hours without interruption", "Students write silent essays", "Only true/false questions are read aloud"], "ans": 0, "tag": "Group Methods"},
+{"q": "What is the primary pedagogical advantage of the 'Tutorial Method' in universities?", "opts": ["Teaching 500 students at once", "Providing personalized, small-group or one-on-one academic mentoring, doubt resolution, and essay feedback", "Eliminating all reading assignments", "Replacing laboratory practicals"], "ans": 1, "tag": "Higher Ed Methods"},
+{"q": "In 'Simulation' and 'Role-Play' methods, students learn primarily through:", "opts": ["Passive memorization", "Experiential enactment of realistic situations in a safe, risk-free environment", "Copying textbook chapters", "Listening to radio broadcasts"], "ans": 1, "tag": "Experiential Methods"},
+{"q": "Which teaching method is most effective when the objective is to develop manual precision and operational skill on machinery or lab apparatus?", "opts": ["Lecture Method", "Demonstration-cum-Performance (Practice) Method", "Storytelling Method", "Debate Method"], "ans": 1, "tag": "Skill Teaching"},
+{"q": "In Micro-Teaching, what is the purpose of the 'Re-plan and Re-teach' cycle?", "opts": ["To punish the trainee teacher", "To allow the trainee teacher to immediately incorporate supervisor/peer feedback and refine the targeted teaching skill", "To double the syllabus length", "To waste spare time"], "ans": 1, "tag": "Micro-Teaching"},
+{"q": "Which micro-teaching skill involves using meaningful verbal praise, smiling, nodding, and writing student responses on the board to encourage participation?", "opts": ["Skill of Reinforcement", "Skill of Blackboard Writing", "Skill of Closure", "Skill of Lecturing"], "ans": 0, "tag": "Micro-Teaching"},
+{"q": "The 'Skill of Set Induction' at the beginning of a lesson aims to:", "opts": ["Assign final grades", "Capture student attention, establish rapport, and link prior knowledge to the new topic", "Summarize the end of the lesson", "Dismiss the class early"], "ans": 1, "tag": "Teaching Skills"},
+{"q": "What is 'Buzz Session' vs 'Fishbowl Discussion' in active classroom pedagogy?", "opts": ["In Fishbowl, an inner circle discusses a topic while an outer circle observes and later rotates in to contribute", "In Fishbowl, students swim in a pool", "Both are silent individual written tests", "Neither involves student speaking"], "ans": 0, "tag": "Active Learning"}
+],
+"24": [
+{"q": "Which type of assessment is embedded directly within daily classroom activities to guide immediate instructional adjustments without grading pressure?", "opts": ["Assessment OF Learning (Summative)", "Assessment FOR Learning (Formative)", "High-Stakes Board Certification", "Entrance Selection Test"], "ans": 1, "tag": "Assessment Paradigms"},
+{"q": "When students monitor their own learning strategies, set personal goals, and self-evaluate their progress, it is termed:", "opts": ["Assessment OF Learning", "Assessment AS Learning", "Norm-Referenced Ranking", "Placement Testing"], "ans": 1, "tag": "Assessment Paradigms"},
+{"q": "Which type of validity evaluates how well scores on a current test predict a student's future academic or professional performance?", "opts": ["Face Validity", "Predictive Validity", "Concurrent Validity", "Construct Validity"], "ans": 1, "tag": "Validity"},
+{"q": "When a new test is administered alongside an already established, trusted test of the same skill at the same time to check correlation, it establishes:", "opts": ["Predictive Validity", "Concurrent Validity", "Face Validity", "Historical Validity"], "ans": 1, "tag": "Validity"},
+{"q": "The 'Split-Half Method' is used in educational measurement to estimate a test's:", "opts": ["Internal Consistency Reliability", "Predictive Validity", "Administrative Cost", "Printing Quality"], "ans": 0, "tag": "Reliability"},
+{"q": "Which statistical formula is used to calculate the internal consistency reliability of a test with dichotomously scored items (Right = 1, Wrong = 0)?", "opts": ["Kuder-Richardson Formula 20 (KR-20)", "Pythagorean Theorem", "Chi-Square Formula", "Boyle's Law"], "ans": 0, "tag": "Reliability"},
+{"q": "Cronbach's Alpha (α) is widely used to measure the internal consistency reliability of:", "opts": ["Likert-scale attitude questionnaires and multi-point rating scales", "Binary yes/no switches only", "Classroom room temperature", "Student height"], "ans": 0, "tag": "Reliability"},
+{"q": "In Computer-Based Testing (CBT), what is 'Computerized Adaptive Testing' (CAT)?", "opts": ["Every candidate gets the exact same static PDF", "An algorithm dynamically selects the next question's difficulty based on whether the candidate answered the previous question correctly", "Candidates can browse Google during the exam", "Only true/false questions are asked"], "ans": 1, "tag": "ICT in Evaluation"},
+{"q": "Under the UGC Choice Based Credit System (CBCS), 'Core Courses' are:", "opts": ["Compulsory foundational papers that every student in a specific degree discipline must study", "Optional hobby classes", "Extra-curricular sports events", "Remedial classes only"], "ans": 0, "tag": "CBCS"},
+{"q": "In CBCS, 'Ability Enhancement Compulsory Courses' (AECC) typically include:", "opts": ["Environmental Studies and English/MIL Communication", "Advanced Quantum Mechanics", "Surgical Medicine", "Corporate Law"], "ans": 0, "tag": "CBCS"}
+],
+"25": [
+{"q": "Which teaching aid category includes specimens, real objects, models, and mock-ups?", "opts": ["Audio Aids", "Three-Dimensional (3D) Activity/Visual Aids", "Projected Digital Aids", "Print Periodicals"], "ans": 1, "tag": "Teaching Support"},
+{"q": "What is a 'Diorama' in educational teaching aids?", "opts": ["A 2D black-and-white graph", "A three-dimensional miniature scenic model representing a historical event, ecosystem, or architectural scene", "An audio cassette", "A multiple-choice answer sheet"], "ans": 1, "tag": "Teaching Aids"},
+{"q": "Which DTH educational channel initiative of NCERT broadcasts curriculum content for Classes 1 to 12 under the 'One Class, One Channel' program?", "opts": ["PM e-VIDYA", "Sansad TV", "DD Kisan", "Gyan Vani FM"], "ans": 0, "tag": "Digital Initiatives"},
+{"q": "'Gyan Darshan' and 'Gyan Vani' are educational television and FM radio networks operated primarily by:", "opts": ["IGNOU", "AICTE", "CBSE", "NCTE"], "ans": 0, "tag": "Educational Media"},
+{"q": "Which organization serves as the SWAYAM National Coordinator for Diploma and Out-of-School Open Schooling programs?", "opts": ["NIOS (National Institute of Open Schooling)", "UGC", "IIM Bangalore", "NPTEL"], "ans": 0, "tag": "SWAYAM Coordinators"},
+{"q": "What is the role of 'NITTTR' (National Institute of Technical Teachers Training and Research) in SWAYAM?", "opts": ["National Coordinator for Teacher Training Programs", "Medical college accreditation", "Agricultural seed distribution", "Banking regulation"], "ans": 0, "tag": "SWAYAM Coordinators"},
+{"q": "In modern digital classrooms, an 'Interactive Whiteboard (Smart Board)' enhances teaching primarily by:", "opts": ["Replacing the need for lesson planning", "Allowing teachers and students to annotate, manipulate multimedia, save notes digitally, and interact touch-screen style", "Blocking internet access", "Working only with chalk"], "ans": 1, "tag": "Classroom ICT"},
+{"q": "What is 'Podcasting' in educational support systems?", "opts": ["A live physical lab session", "Episodic digital audio files that students can download or stream on mobile devices for flexible, on-the-go revision", "A printed newspaper", "A spreadsheet formula"], "ans": 1, "tag": "Audio ICT"},
+{"q": "Which principle of effective teaching aid selection states that an aid should be chosen only if it directly clarifies a specific instructional objective?", "opts": ["Principle of Purposefulness / Relevance", "Principle of Maximum Cost", "Principle of Decoration", "Principle of Random Selection"], "ans": 0, "tag": "Teaching Aids"},
+{"q": "What is 'Assistive Technology' in an inclusive classroom?", "opts": ["Expensive gaming consoles", "Specialized hardware and software (such as screen readers, Braille displays, speech-to-text, and magnifiers) enabling learners with disabilities to participate fully", "Standard chalkboards", "Security CCTV cameras"], "ans": 1, "tag": "Inclusive ICT"}
+],
+"26": [
+{"q": "In Bloom's Cognitive Taxonomy, which level is demonstrated when a student translates a verbal mathematical word problem into an algebraic equation?", "opts": ["Remembering", "Understanding (Translating / Interpreting)", "Evaluating", "Creating"], "ans": 1, "tag": "Bloom's Taxonomy"},
+{"q": "Asking students to 'compare and contrast inductive and deductive reasoning using a Venn diagram' targets which cognitive process?", "opts": ["Remembering", "Analyzing", "Remembering verbatim", "Psychomotor imitation"], "ans": 1, "tag": "Bloom's Taxonomy"},
+{"q": "In Dave's Psychomotor Domain taxonomy, what are the five levels from lowest to highest?", "opts": ["Imitation → Manipulation → Precision → Articulation → Naturalization", "Naturalization → Articulation → Precision → Manipulation → Imitation", "Receiving → Responding → Valuing → Organizing → Characterizing", "Knowledge → Comprehension → Application → Analysis → Synthesis"], "ans": 0, "tag": "Psychomotor Domain"},
+{"q": "Which level of Dave's Psychomotor Domain is reached when a surgeon or pianist performs complex movements effortlessly, automatically, and with mastery?", "opts": ["Imitation", "Manipulation", "Precision", "Naturalization"], "ans": 3, "tag": "Psychomotor Domain"},
+{"q": "In Krathwohl's Affective Domain, 'Internalizing values so that they consistently guide a person's lifestyle and ethical behavior' represents the highest level, called:", "opts": ["Receiving", "Responding", "Valuing", "Characterization by a Value Set"], "ans": 3, "tag": "Affective Domain"},
+{"q": "What is 'Scaffolded Inquiry' in science and social science teaching?", "opts": ["Giving students the final answer immediately", "Providing structured guiding questions, templates, and prompts while students actively investigate evidence", "Leaving beginners completely alone with zero guidance", "Memorizing lab manuals without experiments"], "ans": 1, "tag": "Inquiry Pedagogy"},
+{"q": "In 'Reciprocal Teaching' (developed by Palincsar and Brown) for reading comprehension, students take turns leading group dialogue using which four strategies?", "opts": ["Predicting, Questioning, Clarifying, and Summarizing", "Copying, Memorizing, Reciting, and Testing", "Skimming, Skipping, Guessing, and Closing", "Drawing, Coloring, Singing, and Dancing"], "ans": 0, "tag": "Reading Pedagogy"},
+{"q": "Which classroom questioning error occurs when a teacher asks a complex question and immediately answers it themselves without giving students time to think?", "opts": ["Probing", "Answering One's Own Question (Zero Wait-Time)", "Prompting", "Redirecting"], "ans": 1, "tag": "Questioning Skills"},
+{"q": "In classroom questioning, 'Redirecting' refers to:", "opts": ["Changing the subject completely", "Inviting another student to respond to or build upon a classmate's initial answer to promote peer-to-peer dialogue", "Sending a student out of class", "Repeating the same word ten times"], "ans": 1, "tag": "Questioning Skills"},
+{"q": "What is 'Concept Attainment Model' (developed by Jerome Bruner)?", "opts": ["Teaching concepts by having students compare 'Positive Examples' (Yes) and 'Negative Examples' (No) to deduce defining attributes", "Memorizing dictionary entries alphabetically", "Dictating notes without examples", "Giving weekly spelling tests"], "ans": 0, "tag": "Models of Teaching"}
+],
+"27": [
+{"q": "Joyce and Weil categorized Models of Teaching into which four broad families?", "opts": ["Information-Processing, Social, Personal, and Behavioral Systems Families", "Primary, Secondary, Higher, and Adult Families", "Audio, Visual, Print, and Digital Families", "Oral, Written, Practical, and Project Families"], "ans": 0, "tag": "Models of Teaching"},
+{"q": "Which family of Teaching Models (Joyce & Weil) includes Synectics, Advance Organizers, and Concept Attainment?", "opts": ["Behavioral Systems Family", "Information-Processing Family", "Personal Family", "Social Family"], "ans": 1, "tag": "Models of Teaching"},
+{"q": "William Gordon's 'Synectics' model of teaching is specifically designed to foster:", "opts": ["Rote memorization of dates", "Creative thinking and problem-solving through the use of analogies and metaphors", "Physical fitness drills", "Silent handwriting"], "ans": 1, "tag": "Creative Teaching"},
+{"q": "Which family of Teaching Models includes Carl Rogers' 'Non-Directive Teaching' aimed at self-awareness and personal autonomy?", "opts": ["Personal Family", "Behavioral Family", "Information-Processing Family", "Military Family"], "ans": 0, "tag": "Models of Teaching"},
+{"q": "Richard Suchman's 'Inquiry Training Model' trains students in:", "opts": ["Causal reasoning and scientific hypothesis testing by asking 'Yes/No' data-gathering questions about a puzzling event", "Blind obedience to authority", "Rapid shorthand dictation", "Memorizing poems"], "ans": 0, "tag": "Inquiry Models"},
+{"q": "What is 'Peer Tutoring' in a mixed-ability classroom?", "opts": ["Replacing teachers permanently to save salaries", "Structured pairing where a slightly more advanced student guides and reinforces learning for a classmate, benefiting both learners", "Allowing students to cheat on exams", "Leaving the class unsupervised"], "ans": 1, "tag": "Peer Learning"},
+{"q": "In 'Mastery Learning' (developed by Benjamin Bloom), why do almost all students eventually achieve high mastery?", "opts": ["Because the exam is canceled", "Because time and corrective feedback are varied flexibly to match individual learning needs rather than holding time fixed and letting achievement fail", "Because everyone gets grace marks", "Because only easy topics are taught"], "ans": 1, "tag": "Mastery Learning"},
+{"q": "What is a 'Diagnostic-Prescriptive' approach to teaching?", "opts": ["Administering medicine in school", "Assessing specific learner strengths/gaps first (Diagnostic) and tailoring targeted learning activities accordingly (Prescriptive)", "Using the exact same lecture for every batch", "Punishing low attendance"], "ans": 1, "tag": "Individualized Instruction"},
+{"q": "Which type of syllabus design integrates multiple disciplines around a central real-world theme (such as 'Climate Change' or 'Urbanization')?", "opts": ["Fragmented Subject Syllabus", "Interdisciplinary / Thematic Curriculum", "Linear Grammar Syllabus", "Rote Vocabulary List"], "ans": 1, "tag": "Curriculum Design"},
+{"q": "Under NEP 2020, 'Multidisciplinary Education' at the undergraduate level encourages students to:", "opts": ["Study only one narrow subject with zero electives", "Combine majors and minors across humanities, sciences, arts, and vocational fields with flexible entry/exit", "Skip all examinations", "Study only online without campus interaction"], "ans": 1, "tag": "NEP 2020"}
+],
+"28": [
+{"q": "Which quality of a good test ensures that administrative procedures, time limits, and scoring keys are uniform for all candidates?", "opts": ["Standardization", "Ambiguity", "Subjectivity", "Randomness"], "ans": 0, "tag": "Test Standardization"},
+{"q": "In educational assessment, what is a 'Checklist' vs a 'Rating Scale'?", "opts": ["A Checklist records presence/absence (Yes/No), whereas a Rating Scale measures the degree or quality of performance (e.g., 1 to 5)", "Both are identical", "A Checklist is only for math, while a Rating Scale is only for sports", "Neither is used by teachers"], "ans": 0, "tag": "Assessment Tools"},
+{"q": "An 'Anecdotal Record' maintained by a teacher consists of:", "opts": ["A student's monthly fee receipts", "Brief, objective, factual written observations of significant incidents in a student's behavior and social development", "Final board exam marks", "A list of library books"], "ans": 1, "tag": "Observation Tools"},
+{"q": "What is 'Sociometry' (developed by Jacob L. Moreno) used for in classroom evaluation?", "opts": ["Measuring classroom square footage", "Mapping social relationships, peer acceptance, friendship patterns, and isolates within a student group", "Calculating algebra scores", "Testing eyesight"], "ans": 1, "tag": "Sociometric Assessment"},
+{"q": "In Continuous and Comprehensive Evaluation (CCE), 'Comprehensive' signifies assessing:", "opts": ["Only mathematics and science", "Both scholastic (academic) and co-scholastic (life skills, attitudes, values, arts, health) domains", "Only the final exam paper", "Only handwriting"], "ans": 1, "tag": "CCE"},
+{"q": "Which grading error occurs when a teacher gives almost every student average marks (e.g., 60–65%) and avoids both high and low extremes?", "opts": ["Generosity Error", "Severity Error", "Central Tendency Error", "Contrast Error"], "ans": 2, "tag": "Evaluation Errors"},
+{"q": "When a teacher's evaluation of a mediocre paper is artificially inflated simply because it was read immediately after a very poor paper, it is called:", "opts": ["Contrast Error", "Logical Error", "Proximity Error", "Halo Effect"], "ans": 0, "tag": "Evaluation Errors"},
+{"q": "What is 'Ipsative Feedback'?", "opts": ["Comparing a student against the national topper", "Highlighting how much a student has improved compared to their own previous attempts", "Giving only a fail stamp", "Ranking students alphabetically"], "ans": 1, "tag": "Feedback"},
+{"q": "In higher education outcome-based assessment, 'Course Outcomes (COs)' are mapped to broader:", "opts": ["Program Outcomes (POs) and Program Specific Outcomes (PSOs)", "University cafeteria menus", "Bus route numbers", "Holiday schedules"], "ans": 0, "tag": "Outcome-Based Education"},
+{"q": "Which digital assessment practice helps prevent plagiarism in student research assignments?", "opts": ["Designing authentic, personalized case-based prompts and using similarity-detection tools constructively to teach proper citation", "Giving the exact same essay prompt every year for 20 years", "Never reading student submissions", "Banning all library books"], "ans": 0, "tag": "Academic Integrity"}
+],
+"29": [
+{"q": "Which ICT tool is specifically designed as a free, open-source Learning Management System (LMS) used by universities worldwide?", "opts": ["Moodle", "Adobe Illustrator", "CorelDRAW", "WinRAR"], "ans": 0, "tag": "LMS Platforms"},
+{"q": "What is 'Flipped Mastery' in modern pedagogy?", "opts": ["Combining flipped video lectures with self-paced mastery learning where students demonstrate proficiency before advancing", "Canceling all homework", "Teaching backward from the last page", "Eliminating teacher feedback"], "ans": 0, "tag": "Educational Innovation"},
+{"q": "In online education, 'Netiquette' refers to:", "opts": ["High-speed fiber internet cables", "Respectful, ethical, and courteous communication norms in digital classrooms and discussion forums", "A computer virus", "A government tax on Wi-Fi"], "ans": 1, "tag": "Digital Citizenship"},
+{"q": "Which of the following is a synchronous collaborative whiteboard tool useful for live remote brainstorming?", "opts": ["Miro / Google Jamboard", "Notepad", "Calculator", "Device Manager"], "ans": 0, "tag": "Digital Collaboration"},
+{"q": "What does 'MOOC' stand for in higher education?", "opts": ["Massive Open Online Course", "Modern Offline Operational Curriculum", "Ministry of Online Open Colleges", "Modular Objective Oral Examination"], "ans": 0, "tag": "MOOCs"},
+{"q": "Which characteristic distinguishes a 'cMOOC' (Connectivist MOOC) from an 'xMOOC'?", "opts": ["cMOOC emphasizes networked peer creation, autonomy, and social knowledge sharing, whereas xMOOC follows a traditional video-lecture and quiz format", "cMOOC has no internet access", "xMOOC is only for primary school", "There is no difference"], "ans": 0, "tag": "MOOC Typology"},
+{"q": "George Siemens and Stephen Downes are the pioneers of which digital-age learning theory?", "opts": ["Connectivism", "Classical Conditioning", "Psychoanalysis", "Phrenology"], "ans": 0, "tag": "Learning Theories"},
+{"q": "According to 'Connectivism', learning in the digital age resides largely in:", "opts": ["Isolated memorization of static books", "Building and navigating networks of human and digital information nodes", "Avoiding all technology", "Copying handwritten scrolls"], "ans": 1, "tag": "Connectivism"},
+{"q": "What is 'Digital Divide' in the context of educational equity?", "opts": ["A math division shortcut", "The gap between individuals and communities who have reliable access to ICT devices/internet and digital literacy versus those who do not", "Splitting a computer screen into two windows", "Separating science and arts departments"], "ans": 1, "tag": "Educational Equity"},
+{"q": "How can a teacher bridge the Digital Divide in a semi-urban or rural college?", "opts": ["Mandate expensive laptops for all students overnight", "Provide mobile-friendly low-bandwidth materials, offline downloadable PDFs, and peer-supported campus lab access", "Stop using digital resources completely", "Fail students without home Wi-Fi"], "ans": 1, "tag": "Inclusive Pedagogy"}
+],
+"30": [
+{"q": "Which principle of classroom communication ensures that a teacher's verbal message aligns with their facial expressions, posture, and tone?", "opts": ["Congruence / Non-verbal Consistency", "Semantic Noise", "Information Overload", "Authoritarian Distance"], "ans": 0, "tag": "Classroom Communication"},
+{"q": "What is 'Semantic Noise' in a classroom lecture?", "opts": ["Traffic horns outside the window", "Students misunderstanding a teacher because of unfamiliar technical jargon, ambiguous words, or language barriers", "A broken microphone", "Flickering tube lights"], "ans": 1, "tag": "Communication Barriers"},
+{"q": "When a teacher summarizes key takeaways at the end of a lecture and links them to the next session, which teaching skill is demonstrated?", "opts": ["Skill of Set Induction", "Skill of Achieving Closure", "Skill of Probing", "Skill of Blackboard Cleaning"], "ans": 1, "tag": "Teaching Skills"},
+{"q": "In higher education, 'Mentoring' differs from 'Classroom Lecturing' because Mentoring focuses on:", "opts": ["One-way syllabus coverage for 200 students", "Long-term holistic academic, research, and career guidance tailored to an individual mentee's growth", "Marking daily attendance", "Invigilating exam halls"], "ans": 1, "tag": "Academic Mentoring"},
+{"q": "Which of the following is an essential step in 'Curriculum Evaluation'?", "opts": ["Ignoring student and alumni feedback", "Systematically collecting evidence on learning outcomes, relevance, and instructional effectiveness to revise and improve the curriculum", "Keeping the syllabus unchanged for 50 years", "Evaluating only building paint"], "ans": 1, "tag": "Curriculum Evaluation"},
+{"q": "What is 'Experiential Learning' according to NEP 2020?", "opts": ["Learning solely by reading summaries", "Hands-on learning, arts-integrated and sports-integrated education, and storytelling-based pedagogy", "Memorizing exam guides", "Watching advertisements"], "ans": 1, "tag": "NEP 2020 Pedagogy"},
+{"q": "In Bloom's Revised Taxonomy, 'Checking' and 'Critiquing' are cognitive processes under which category?", "opts": ["Remembering", "Applying", "Evaluating", "Understanding"], "ans": 2, "tag": "Bloom's Taxonomy"},
+{"q": "'Generating', 'Planning', and 'Producing' are the three cognitive processes belonging to which top tier of Bloom's Revised Taxonomy?", "opts": ["Analyzing", "Evaluating", "Creating", "Applying"], "ans": 2, "tag": "Bloom's Taxonomy"},
+{"q": "Which of the following best describes a 'Democratic Classroom Climate'?", "opts": ["Students vote on whether to cancel all exams", "Mutual respect, shared responsibility, open dialogue, and psychological safety where every learner's voice is valued", "Complete absence of rules or structure", "Strict silence enforced by fear"], "ans": 1, "tag": "Classroom Climate"},
+{"q": "Why is 'Continuous Professional Development (CPD)' mandatory for teachers under NEP 2020 (at least 50 hours per year)?", "opts": ["To keep teachers away from classrooms", "To ensure educators continuously update their pedagogical skills, subject knowledge, and digital competencies", "To reduce teacher salaries", "To replace university degrees"], "ans": 1, "tag": "Teacher Development"}
 ],
 "31": [
-{
-"q": "Assertion (A): Teaching is fundamentally a triadic process rather than a mere bipolar interaction.\nReason (R): Effective teaching involves dynamic interaction among the teacher, the learner, and the curriculum/social environment.",
-"opts": [
-"Both (A) and (R) are true and (R) is the correct explanation of (A)",
-"Both (A) and (R) are true but (R) is NOT the correct explanation of (A)",
-"(A) is true but (R) is false",
-"(A) is false but (R) is true"
-],
-"ans": 0,
-"tag": "Assertion-Reason • Teaching Concept"
-},
-{
-"q": "Assertion (A): Memory Level of Teaching (MLT) is considered essential as a foundational base for Understanding and Reflective levels of teaching.\nReason (R): Without basic retention of facts, symbols, and definitions, a learner cannot analyze relationships or solve complex problems.",
-"opts": [
-"Both (A) and (R) are true and (R) is the correct explanation of (A)",
-"Both (A) and (R) are true but (R) is NOT the correct explanation of (A)",
-"(A) is true but (R) is false",
-"(A) is false but (R) is true"
-],
-"ans": 0,
-"tag": "Assertion-Reason • Levels of Teaching"
-},
-{
-"q": "Assertion (A): Reflective Level of Teaching (RLT) is completely teacher-centered and relies heavily on authoritarian dictation.\nReason (R): At the Reflective Level, learners independently explore real-life problems and formulate hypotheses.",
-"opts": [
-"Both (A) and (R) are true and (R) is the correct explanation of (A)",
-"Both (A) and (R) are true but (R) is NOT the correct explanation of (A)",
-"(A) is true but (R) is false",
-"(A) is false but (R) is true"
-],
-"ans": 3,
-"tag": "Assertion-Reason • Levels of Teaching"
-},
-{
-"q": "Assertion (A): Indoctrination represents the highest form of democratic teaching.\nReason (R): Indoctrination suppresses critical questioning and forces unconditional acceptance of a single belief system.",
-"opts": [
-"Both (A) and (R) are true and (R) is the correct explanation of (A)",
-"Both (A) and (R) are true but (R) is NOT the correct explanation of (A)",
-"(A) is true but (R) is false",
-"(A) is false but (R) is true"
-],
-"ans": 3,
-"tag": "Assertion-Reason • Teaching vs Indoctrination"
-},
-{
-"q": "Assertion (A): Autonomous Development Level of Teaching (associated with Morris Bigge) requires zero external compulsion from a teacher.\nReason (R): At this level, learning occurs naturally through self-directed curiosity, intrinsic motivation, and personal initiative.",
-"opts": [
-"Both (A) and (R) are true and (R) is the correct explanation of (A)",
-"Both (A) and (R) are true but (R) is NOT the correct explanation of (A)",
-"(A) is true but (R) is false",
-"(A) is false but (R) is true"
-],
-"ans": 0,
-"tag": "Assertion-Reason • Levels of Teaching"
-},
-{
-"q": "Assertion (A): Understanding Level of Teaching (ULT) encourages learners to grasp generalizations, principles, and cause-effect relationships.\nReason (R): Herbart is universally recognized as the chief propounder of the Understanding Level of Teaching.",
-"opts": [
-"Both (A) and (R) are true and (R) is the correct explanation of (A)",
-"Both (A) and (R) are true but (R) is NOT the correct explanation of (A)",
-"(A) is true but (R) is false",
-"(A) is false but (R) is true"
-],
-"ans": 2,
-"tag": "Assertion-Reason • Levels of Teaching"
-},
-{
-"q": "Assertion (A): Training and Teaching are completely synonymous terms in educational psychology.\nReason (R): Training primarily focuses on developing specific practical skills and habits, whereas teaching aims at holistic cognitive, affective, and psychomotor development.",
-"opts": [
-"Both (A) and (R) are true and (R) is the correct explanation of (A)",
-"Both (A) and (R) are true but (R) is NOT the correct explanation of (A)",
-"(A) is true but (R) is false",
-"(A) is false but (R) is true"
-],
-"ans": 3,
-"tag": "Assertion-Reason • Teaching Concepts"
-},
-{
-"q": "Assertion (A): Conditioning modifies behavior through stimulus-response association without necessarily developing higher-order reasoning.\nReason (R): Teaching requires active intellectual engagement and conscious understanding on the part of the learner.",
-"opts": [
-"Both (A) and (R) are true and (R) is the correct explanation of (A)",
-"Both (A) and (R) are true but (R) is NOT the correct explanation of (A)",
-"(A) is true but (R) is false",
-"(A) is false but (R) is true"
-],
-"ans": 1,
-"tag": "Assertion-Reason • Conditioning vs Teaching"
-},
-{
-"q": "Assertion (A): Maxim of 'From Known to Unknown' reduces cognitive anxiety among new learners.\nReason (R): Linking unfamiliar concepts to a student's existing mental schema facilitates meaningful assimilation.",
-"opts": [
-"Both (A) and (R) are true and (R) is the correct explanation of (A)",
-"Both (A) and (R) are true but (R) is NOT the correct explanation of (A)",
-"(A) is true but (R) is false",
-"(A) is false but (R) is true"
-],
-"ans": 0,
-"tag": "Assertion-Reason • Maxims of Teaching"
-},
-{
-"q": "Assertion (A): Instruction is a broader concept than Education.\nReason (R): Education encompasses lifelong formal, informal, and non-formal holistic growth, whereas instruction is mainly confined to structured classroom delivery.",
-"opts": [
-"Both (A) and (R) are true and (R) is the correct explanation of (A)",
-"Both (A) and (R) are true but (R) is NOT the correct explanation of (A)",
-"(A) is true but (R) is false",
-"(A) is false but (R) is true"
-],
-"ans": 3,
-"tag": "Assertion-Reason • Education & Instruction"
-}
+{"q": "Assertion (A): Teaching is fundamentally a triadic process rather than a mere bipolar interaction.\nReason (R): Effective teaching involves dynamic interaction among the teacher, the learner, and the curriculum/social environment.", "opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"], "ans": 0, "tag": "Assertion-Reason • Teaching Concept"},
+{"q": "Assertion (A): Memory Level of Teaching (MLT) is considered essential as a foundational base for Understanding and Reflective levels of teaching.\nReason (R): Without basic retention of facts, symbols, and definitions, a learner cannot analyze relationships or solve complex problems.", "opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"], "ans": 0, "tag": "Assertion-Reason • Levels of Teaching"},
+{"q": "Assertion (A): Reflective Level of Teaching (RLT) is completely teacher-centered and relies heavily on authoritarian dictation.\nReason (R): At the Reflective Level, learners independently explore real-life problems and formulate hypotheses.", "opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"], "ans": 3, "tag": "Assertion-Reason • Levels of Teaching"},
+{"q": "Assertion (A): Indoctrination represents the highest form of democratic teaching.\nReason (R): Indoctrination suppresses critical questioning and forces unconditional acceptance of a single belief system.", "opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"], "ans": 3, "tag": "Assertion-Reason • Teaching vs Indoctrination"},
+{"q": "Assertion (A): Autonomous Development Level of Teaching (associated with Morris Bigge) requires zero external compulsion from a teacher.\nReason (R): At this level, learning occurs naturally through self-directed curiosity, intrinsic motivation, and personal initiative.", "opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"], "ans": 0, "tag": "Assertion-Reason • Levels of Teaching"},
+{"q": "Assertion (A): Understanding Level of Teaching (ULT) encourages learners to grasp generalizations, principles, and cause-effect relationships.\nReason (R): Herbart is universally recognized as the chief propounder of the Understanding Level of Teaching.", "opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"], "ans": 2, "tag": "Assertion-Reason • Levels of Teaching"},
+{"q": "Assertion (A): Training and Teaching are completely synonymous terms in educational psychology.\nReason (R): Training primarily focuses on developing specific practical skills and habits, whereas teaching aims at holistic cognitive, affective, and psychomotor development.", "opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"], "ans": 3, "tag": "Assertion-Reason • Teaching Concepts"},
+{"q": "Assertion (A): Conditioning modifies behavior through stimulus-response association without necessarily developing higher-order reasoning.\nReason (R): Teaching requires active intellectual engagement and conscious understanding on the part of the learner.", "opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"], "ans": 1, "tag": "Assertion-Reason • Conditioning vs Teaching"},
+{"q": "Assertion (A): Maxim of 'From Known to Unknown' reduces cognitive anxiety among new learners.\nReason (R): Linking unfamiliar concepts to a student's existing mental schema facilitates meaningful assimilation.", "opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"], "ans": 0, "tag": "Assertion-Reason • Maxims of Teaching"},
+{"q": "Assertion (A): Instruction is a broader concept than Education.\nReason (R): Education encompasses lifelong formal, informal, and non-formal holistic growth, whereas instruction is mainly confined to structured classroom delivery.", "opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"], "ans": 3, "tag": "Assertion-Reason • Education & Instruction"}
 ],
 "32": [
-{
-"q": "Assertion (A): Adult learners (Andragogy) prefer problem-centered learning over purely subject-centered memorization.\nReason (R): Adults bring rich prior life experiences and seek immediate practical relevance to their personal or professional roles.",
-"opts": [
-"Both (A) and (R) are true and (R) is the correct explanation of (A)",
-"Both (A) and (R) are true but (R) is NOT the correct explanation of (A)",
-"(A) is true but (R) is false",
-"(A) is false but (R) is true"
-],
-"ans": 0,
-"tag": "Assertion-Reason • Learner Characteristics"
-},
-{
-"q": "Assertion (A): Adolescent learners often experience heightened emotional sensitivity and identity exploration.\nReason (R): Rapid physiological, hormonal, and social role transitions occur during adolescence.",
-"opts": [
-"Both (A) and (R) are true and (R) is the correct explanation of (A)",
-"Both (A) and (R) are true but (R) is NOT the correct explanation of (A)",
-"(A) is true but (R) is false",
-"(A) is false but (R) is true"
-],
-"ans": 0,
-"tag": "Assertion-Reason • Adolescent Learners"
-},
-{
-"q": "Assertion (A): Field-Independent learners struggle to analyze isolated details without constant group guidance.\nReason (R): Field-Independent learners excel at analytical restructuring and self-directed study independent of external social cues.",
-"opts": [
-"Both (A) and (R) are true and (R) is the correct explanation of (A)",
-"Both (A) and (R) are true but (R) is NOT the correct explanation of (A)",
-"(A) is true but (R) is false",
-"(A) is false but (R) is true"
-],
-"ans": 3,
-"tag": "Assertion-Reason • Cognitive Styles"
-},
-{
-"q": "Assertion (A): Intrinsic motivation produces deeper and more sustainable learning than extrinsic rewards alone.\nReason (R): Intrinsically motivated students engage in learning out of genuine curiosity, mastery satisfaction, and autonomy.",
-"opts": [
-"Both (A) and (R) are true and (R) is the correct explanation of (A)",
-"Both (A) and (R) are true but (R) is NOT the correct explanation of (A)",
-"(A) is true but (R) is false",
-"(A) is false but (R) is true"
-],
-"ans": 0,
-"tag": "Assertion-Reason • Motivation"
-},
-{
-"q": "Assertion (A): According to Vygotsky, peer collaboration and scaffolding accelerate a learner's movement through the Zone of Proximal Development (ZPD).\nReason (R): Social interaction with a More Knowledgeable Other (MKO) internalizes higher psychological functions.",
-"opts": [
-"Both (A) and (R) are true and (R) is the correct explanation of (A)",
-"Both (A) and (R) are true but (R) is NOT the correct explanation of (A)",
-"(A) is true but (R) is false",
-"(A) is false but (R) is true"
-],
-"ans": 0,
-"tag": "Assertion-Reason • Constructivism"
-},
-{
-"q": "Assertion (A): Emotional Intelligence (EQ) has zero impact on a student's academic resilience.\nReason (R): Self-regulation, empathy, and stress management help learners persist through academic challenges and examinations.",
-"opts": [
-"Both (A) and (R) are true and (R) is the correct explanation of (A)",
-"Both (A) and (R) are true but (R) is NOT the correct explanation of (A)",
-"(A) is true but (R) is false",
-"(A) is false but (R) is true"
-],
-"ans": 3,
-"tag": "Assertion-Reason • Emotional Intelligence"
-},
-{
-"q": "Assertion (A): Metacognition empowers students to become self-regulated lifelong learners.\nReason (R): Metacognitive awareness enables learners to plan, monitor, and evaluate their own comprehension strategies.",
-"opts": [
-"Both (A) and (R) are true and (R) is the correct explanation of (A)",
-"Both (A) and (R) are true but (R) is NOT the correct explanation of (A)",
-"(A) is true but (R) is false",
-"(A) is false but (R) is true"
-],
-"ans": 0,
-"tag": "Assertion-Reason • Metacognition"
-},
-{
-"q": "Assertion (A): According to Piaget, children in the Pre-operational stage (ages 2–7) easily master abstract hypothetical-deductive algebra.\nReason (R): Pre-operational thinking is characterized by egocentrism and centration, whereas abstract reasoning emerges in the Formal Operational stage.",
-"opts": [
-"Both (A) and (R) are true and (R) is the correct explanation of (A)",
-"Both (A) and (R) are true but (R) is NOT the correct explanation of (A)",
-"(A) is true but (R) is false",
-"(A) is false but (R) is true"
-],
-"ans": 3,
-"tag": "Assertion-Reason • Piaget's Theory"
-},
-{
-"q": "Assertion (A): Individual differences in intelligence, aptitude, and socio-cultural background require differentiated pedagogy.\nReason (R): A rigid 'one-size-fits-all' lecture style leaves both gifted and struggling learners underserved.",
-"opts": [
-"Both (A) and (R) are true and (R) is the correct explanation of (A)",
-"Both (A) and (R) are true but (R) is NOT the correct explanation of (A)",
-"(A) is true but (R) is false",
-"(A) is false but (R) is true"
-],
-"ans": 0,
-"tag": "Assertion-Reason • Individual Differences"
-},
-{
-"q": "Assertion (A): Learners with a Growth Mindset (Carol Dweck) view mistakes as valuable feedback for improvement.\nReason (R): They believe intelligence and abilities can be developed through dedicated effort, effective strategies, and mentorship.",
-"opts": [
-"Both (A) and (R) are true and (R) is the correct explanation of (A)",
-"Both (A) and (R) are true but (R) is NOT the correct explanation of (A)",
-"(A) is true but (R) is false",
-"(A) is false but (R) is true"
-],
-"ans": 0,
-"tag": "Assertion-Reason • Learner Mindset"
-}
+{"q": "Assertion (A): Adult learners (Andragogy) prefer problem-centered learning over purely subject-centered memorization.\nReason (R): Adults bring rich prior life experiences and seek immediate practical relevance to their personal or professional roles.", "opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"], "ans": 0, "tag": "Assertion-Reason • Learner Characteristics"},
+{"q": "Assertion (A): Adolescent learners often experience heightened emotional sensitivity and identity exploration.\nReason (R): Rapid physiological, hormonal, and social role transitions occur during adolescence.", "opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"], "ans": 0, "tag": "Assertion-Reason • Adolescent Learners"},
+{"q": "Assertion (A): Field-Independent learners struggle to analyze isolated details without constant group guidance.\nReason (R): Field-Independent learners excel at analytical restructuring and self-directed study independent of external social cues.", "opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"], "ans": 3, "tag": "Assertion-Reason • Cognitive Styles"},
+{"q": "Assertion (A): Intrinsic motivation produces deeper and more sustainable learning than extrinsic rewards alone.\nReason (R): Intrinsically motivated students engage in learning out of genuine curiosity, mastery satisfaction, and autonomy.", "opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"], "ans": 0, "tag": "Assertion-Reason • Motivation"},
+{"q": "Assertion (A): According to Vygotsky, peer collaboration and scaffolding accelerate a learner's movement through the Zone of Proximal Development (ZPD).\nReason (R): Social interaction with a More Knowledgeable Other (MKO) internalizes higher psychological functions.", "opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"], "ans": 0, "tag": "Assertion-Reason • Constructivism"},
+{"q": "Assertion (A): Emotional Intelligence (EQ) has zero impact on a student's academic resilience.\nReason (R): Self-regulation, empathy, and stress management help learners persist through academic challenges and examinations.", "opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"], "ans": 3, "tag": "Assertion-Reason • Emotional Intelligence"},
+{"q": "Assertion (A): Metacognition empowers students to become self-regulated lifelong learners.\nReason (R): Metacognitive awareness enables learners to plan, monitor, and evaluate their own comprehension strategies.", "opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"], "ans": 0, "tag": "Assertion-Reason • Metacognition"},
+{"q": "Assertion (A): According to Piaget, children in the Pre-operational stage (ages 2–7) easily master abstract hypothetical-deductive algebra.\nReason (R): Pre-operational thinking is characterized by egocentrism and centration, whereas abstract reasoning emerges in the Formal Operational stage.", "opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"], "ans": 3, "tag": "Assertion-Reason • Piaget's Theory"},
+{"q": "Assertion (A): Individual differences in intelligence, aptitude, and socio-cultural background require differentiated pedagogy.\nReason (R): A rigid 'one-size-fits-all' lecture style leaves both gifted and struggling learners underserved.", "opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"], "ans": 0, "tag": "Assertion-Reason • Individual Differences"},
+{"q": "Assertion (A): Learners with a Growth Mindset (Carol Dweck) view mistakes as valuable feedback for improvement.\nReason (R): They believe intelligence and abilities can be developed through dedicated effort, effective strategies, and mentorship.", "opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"], "ans": 0, "tag": "Assertion-Reason • Learner Mindset"}
 ],
 "33": [
-{
-"q": "Assertion (A): The lecture method is highly effective for developing psychomotor laboratory skills.\nReason (R): Psychomotor skills require hands-on practice, demonstration, and guided motor repetition rather than passive listening.",
-"opts": [
-"Both (A) and (R) are true and (R) is the correct explanation of (A)",
-"Both (A) and (R) are true but (R) is NOT the correct explanation of (A)",
-"(A) is true but (R) is false",
-"(A) is false but (R) is true"
-],
-"ans": 3,
-"tag": "Assertion-Reason • Teaching Methods"
-},
-{
-"q": "Assertion (A): Brainstorming sessions forbid immediate criticism of unusual ideas during the initial generation phase.\nReason (R): Deferring judgment encourages divergent thinking, psychological safety, and creative fluency among participants.",
-"opts": [
-"Both (A) and (R) are true and (R) is the correct explanation of (A)",
-"Both (A) and (R) are true but (R) is NOT the correct explanation of (A)",
-"(A) is true but (R) is false",
-"(A) is false but (R) is true"
-],
-"ans": 0,
-"tag": "Assertion-Reason • Creative Methods"
-},
-{
-"q": "Assertion (A): Flipped Classroom pedagogy maximizes active problem-solving during face-to-face class hours.\nReason (R): Students review foundational video lectures at home beforehand, freeing class time for discussion, mentoring, and application.",
-"opts": [
-"Both (A) and (R) are true and (R) is the correct explanation of (A)",
-"Both (A) and (R) are true but (R) is NOT the correct explanation of (A)",
-"(A) is true but (R) is false",
-"(A) is false but (R) is true"
-],
-"ans": 0,
-"tag": "Assertion-Reason • Flipped Classroom"
-},
-{
-"q": "Assertion (A): Micro-teaching is designed to train student-teachers in specific, isolated teaching skills within a scaled-down setting.\nReason (R): Practicing one skill at a time with a small peer group (5–10 students) for 5–7 minutes allows focused feedback and immediate re-teaching.",
-"opts": [
-"Both (A) and (R) are true and (R) is the correct explanation of (A)",
-"Both (A) and (R) are true but (R) is NOT the correct explanation of (A)",
-"(A) is true but (R) is false",
-"(A) is false but (R) is true"
-],
-"ans": 0,
-"tag": "Assertion-Reason • Micro-Teaching"
-},
-{
-"q": "Assertion (A): Heuristic Method (propounded by H.E. Armstrong) places the student in the role of an active discoverer.\nReason (R): Students learn scientific principles by investigating problems firsthand rather than being told ready-made answers.",
-"opts": [
-"Both (A) and (R) are true and (R) is the correct explanation of (A)",
-"Both (A) and (R) are true but (R) is NOT the correct explanation of (A)",
-"(A) is true but (R) is false",
-"(A) is false but (R) is true"
-],
-"ans": 0,
-"tag": "Assertion-Reason • Heuristic Method"
-},
-{
-"q": "Assertion (A): Team Teaching diminishes the quality of instruction by confusing students.\nReason (R): Collaborative planning and joint delivery by two or more teachers pool diverse subject expertise and pedagogical strengths.",
-"opts": [
-"Both (A) and (R) are true and (R) is the correct explanation of (A)",
-"Both (A) and (R) are true but (R) is NOT the correct explanation of (A)",
-"(A) is true but (R) is false",
-"(A) is false but (R) is true"
-],
-"ans": 3,
-"tag": "Assertion-Reason • Team Teaching"
-},
-{
-"q": "Assertion (A): Programmed Instruction (B.F. Skinner) relies on small sequential frames and immediate reinforcement.\nReason (R): Instant confirmation of a correct response strengthens operant conditioning and allows self-paced mastery.",
-"opts": [
-"Both (A) and (R) are true and (R) is the correct explanation of (A)",
-"Both (A) and (R) are true but (R) is NOT the correct explanation of (A)",
-"(A) is true but (R) is false",
-"(A) is false but (R) is true"
-],
-"ans": 0,
-"tag": "Assertion-Reason • Programmed Learning"
-},
-{
-"q": "Assertion (A): Case Study method in higher education strengthens analytical and decision-making abilities.\nReason (R): Examining real-world dilemmas forces learners to apply theoretical concepts to complex, ambiguous contexts.",
-"opts": [
-"Both (A) and (R) are true and (R) is the correct explanation of (A)",
-"Both (A) and (R) are true but (R) is NOT the correct explanation of (A)",
-"(A) is true but (R) is false",
-"(A) is false but (R) is true"
-],
-"ans": 0,
-"tag": "Assertion-Reason • Case Study Method"
-},
-{
-"q": "Assertion (A): Role-play is an ineffective technique for teaching empathy and communication skills.\nReason (R): Enacting diverse perspectives helps learners experience emotional realities and practice interpersonal responses safely.",
-"opts": [
-"Both (A) and (R) are true and (R) is the correct explanation of (A)",
-"Both (A) and (R) are true but (R) is NOT the correct explanation of (A)",
-"(A) is true but (R) is false",
-"(A) is false but (R) is true"
-],
-"ans": 3,
-"tag": "Assertion-Reason • Role-Play"
-},
-{
-"q": "Assertion (A): Inductive teaching moves from specific concrete observations toward general rules or principles.\nReason (R): Observing multiple examples first enables students to discover underlying patterns and construct rules themselves.",
-"opts": [
-"Both (A) and (R) are true and (R) is the correct explanation of (A)",
-"Both (A) and (R) are true but (R) is NOT the correct explanation of (A)",
-"(A) is true but (R) is false",
-"(A) is false but (R) is true"
-],
-"ans": 0,
-"tag": "Assertion-Reason • Inductive Method"
-}
+{"q": "Assertion (A): The lecture method is highly effective for developing psychomotor laboratory skills.\nReason (R): Psychomotor skills require hands-on practice, demonstration, and guided motor repetition rather than passive listening.", "opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"], "ans": 3, "tag": "Assertion-Reason • Teaching Methods"},
+{"q": "Assertion (A): Brainstorming sessions forbid immediate criticism of unusual ideas during the initial generation phase.\nReason (R): Deferring judgment encourages divergent thinking, psychological safety, and creative fluency among participants.", "opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"], "ans": 0, "tag": "Assertion-Reason • Creative Methods"},
+{"q": "Assertion (A): Flipped Classroom pedagogy maximizes active problem-solving during face-to-face class hours.\nReason (R): Students review foundational video lectures at home beforehand, freeing class time for discussion, mentoring, and application.", "opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"], "ans": 0, "tag": "Assertion-Reason • Flipped Classroom"},
+{"q": "Assertion (A): Micro-teaching is designed to train student-teachers in specific, isolated teaching skills within a scaled-down setting.\nReason (R): Practicing one skill at a time with a small peer group (5–10 students) for 5–7 minutes allows focused feedback and immediate re-teaching.", "opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"], "ans": 0, "tag": "Assertion-Reason • Micro-Teaching"},
+{"q": "Assertion (A): Heuristic Method (propounded by H.E. Armstrong) places the student in the role of an active discoverer.\nReason (R): Students learn scientific principles by investigating problems firsthand rather than being told ready-made answers.", "opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"], "ans": 0, "tag": "Assertion-Reason • Heuristic Method"},
+{"q": "Assertion (A): Team Teaching diminishes the quality of instruction by confusing students.\nReason (R): Collaborative planning and joint delivery by two or more teachers pool diverse subject expertise and pedagogical strengths.", "opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"], "ans": 3, "tag": "Assertion-Reason • Team Teaching"},
+{"q": "Assertion (A): Programmed Instruction (B.F. Skinner) relies on small sequential frames and immediate reinforcement.\nReason (R): Instant confirmation of a correct response strengthens operant conditioning and allows self-paced mastery.", "opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"], "ans": 0, "tag": "Assertion-Reason • Programmed Learning"},
+{"q": "Assertion (A): Case Study method in higher education strengthens analytical and decision-making abilities.\nReason (R): Examining real-world dilemmas forces learners to apply theoretical concepts to complex, ambiguous contexts.", "opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"], "ans": 0, "tag": "Assertion-Reason • Case Study Method"},
+{"q": "Assertion (A): Role-play is an ineffective technique for teaching empathy and communication skills.\nReason (R): Enacting diverse perspectives helps learners experience emotional realities and practice interpersonal responses safely.", "opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"], "ans": 3, "tag": "Assertion-Reason • Role-Play"},
+{"q": "Assertion (A): Inductive teaching moves from specific concrete observations toward general rules or principles.\nReason (R): Observing multiple examples first enables students to discover underlying patterns and construct rules themselves.", "opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"], "ans": 0, "tag": "Assertion-Reason • Inductive Method"}
 ],
 "34": [
-{
-"q": "Assertion (A): Formative evaluation is conducted during the instructional process primarily to assign final end-of-term grades.\nReason (R): Formative assessment provides ongoing diagnostic feedback so teachers and learners can modify instruction and improve learning.",
-"opts": [
-"Both (A) and (R) are true and (R) is the correct explanation of (A)",
-"Both (A) and (R) are true but (R) is NOT the correct explanation of (A)",
-"(A) is true but (R) is false",
-"(A) is false but (R) is true"
-],
-"ans": 3,
-"tag": "Assertion-Reason • Evaluation Systems"
-},
-{
-"q": "Assertion (A): Criterion-Referenced Testing (CRT) measures a student's mastery against predefined learning standards rather than peer rankings.\nReason (R): In CRT, every student in a class can theoretically achieve 100% if all master the specified objectives.",
-"opts": [
-"Both (A) and (R) are true and (R) is the correct explanation of (A)",
-"Both (A) and (R) are true but (R) is NOT the correct explanation of (A)",
-"(A) is true but (R) is false",
-"(A) is false but (R) is true"
-],
-"ans": 0,
-"tag": "Assertion-Reason • Criterion-Referenced Test"
-},
-{
-"q": "Assertion (A): Norm-Referenced Testing (NRT) is best suited for competitive selection exams with limited seats.\nReason (R): NRT compares an individual's performance against the score distribution of a peer group (norm group) to rank candidates.",
-"opts": [
-"Both (A) and (R) are true and (R) is the correct explanation of (A)",
-"Both (A) and (R) are true but (R) is NOT the correct explanation of (A)",
-"(A) is true but (R) is false",
-"(A) is false but (R) is true"
-],
-"ans": 0,
-"tag": "Assertion-Reason • Norm-Referenced Test"
-},
-{
-"q": "Assertion (A): A test with high reliability is automatically guaranteed to have high validity.\nReason (R): An assessment can consistently yield the exact same inaccurate score (high reliability) while failing to measure the intended construct (low validity).",
-"opts": [
-"Both (A) and (R) are true and (R) is the correct explanation of (A)",
-"Both (A) and (R) are true but (R) is NOT the correct explanation of (A)",
-"(A) is true but (R) is false",
-"(A) is false but (R) is true"
-],
-"ans": 3,
-"tag": "Assertion-Reason • Reliability & Validity"
-},
-{
-"q": "Assertion (A): Analytic scoring rubrics improve objectivity and fairness in grading subjective essays.\nReason (R): Breaking performance into explicit criteria and clear proficiency descriptors reduces evaluator halo effect and bias.",
-"opts": [
-"Both (A) and (R) are true and (R) is the correct explanation of (A)",
-"Both (A) and (R) are true but (R) is NOT the correct explanation of (A)",
-"(A) is true but (R) is false",
-"(A) is false but (R) is true"
-],
-"ans": 0,
-"tag": "Assertion-Reason • Rubrics & Assessment"
-},
-{
-"q": "Assertion (A): Diagnostic evaluation is administered specifically to uncover the root causes of persistent learning difficulties.\nReason (R): Without identifying underlying conceptual gaps, remedial teaching remains unfocused and ineffective.",
-"opts": [
-"Both (A) and (R) are true and (R) is the correct explanation of (A)",
-"Both (A) and (R) are true but (R) is NOT the correct explanation of (A)",
-"(A) is true but (R) is false",
-"(A) is false but (R) is true"
-],
-"ans": 0,
-"tag": "Assertion-Reason • Diagnostic Evaluation"
-},
-{
-"q": "Assertion (A): Choice Based Credit System (CBCS) promotes interdisciplinary flexibility and student mobility across institutions.\nReason (R): CBCS allows learners to choose core, elective, and skill-enhancement courses while accumulating transferable credits.",
-"opts": [
-"Both (A) and (R) are true and (R) is the correct explanation of (A)",
-"Both (A) and (R) are true but (R) is NOT the correct explanation of (A)",
-"(A) is true but (R) is false",
-"(A) is false but (R) is true"
-],
-"ans": 0,
-"tag": "Assertion-Reason • CBCS"
-},
-{
-"q": "Assertion (A): Portfolio assessment captures a learner's longitudinal growth better than a single one-day final exam.\nReason (R): Portfolios curate authentic work samples, drafts, and self-reflections collected systematically over time.",
-"opts": [
-"Both (A) and (R) are true and (R) is the correct explanation of (A)",
-"Both (A) and (R) are true but (R) is NOT the correct explanation of (A)",
-"(A) is true but (R) is false",
-"(A) is false but (R) is true"
-],
-"ans": 0,
-"tag": "Assertion-Reason • Portfolio Assessment"
-},
-{
-"q": "Assertion (A): Halo effect occurs when a teacher's general impression of a student distorts the grading of specific answers.\nReason (R): Strict anonymous coding of answer scripts helps minimize rater bias during summative evaluation.",
-"opts": [
-"Both (A) and (R) are true and (R) is the correct explanation of (A)",
-"Both (A) and (R) are true but (R) is NOT the correct explanation of (A)",
-"(A) is true but (R) is false",
-"(A) is false but (R) is true"
-],
-"ans": 1,
-"tag": "Assertion-Reason • Assessment Bias"
-},
-{
-"q": "Assertion (A): NEP 2020 recommends shifting from high-stakes rote-memorization exams toward competency-based formative assessment.\nReason (R): Competency-based assessment evaluates higher-order thinking skills such as analysis, critical reasoning, and conceptual clarity.",
-"opts": [
-"Both (A) and (R) are true and (R) is the correct explanation of (A)",
-"Both (A) and (R) are true but (R) is NOT the correct explanation of (A)",
-"(A) is true but (R) is false",
-"(A) is false but (R) is true"
-],
-"ans": 0,
-"tag": "Assertion-Reason • NEP 2020 Assessment"
-}
+{"q": "Assertion (A): Formative evaluation is conducted during the instructional process primarily to assign final end-of-term grades.\nReason (R): Formative assessment provides ongoing diagnostic feedback so teachers and learners can modify instruction and improve learning.", "opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"], "ans": 3, "tag": "Assertion-Reason • Evaluation Systems"},
+{"q": "Assertion (A): Criterion-Referenced Testing (CRT) measures a student's mastery against predefined learning standards rather than peer rankings.\nReason (R): In CRT, every student in a class can theoretically achieve 100% if all master the specified objectives.", "opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"], "ans": 0, "tag": "Assertion-Reason • Criterion-Referenced Test"},
+{"q": "Assertion (A): Norm-Referenced Testing (NRT) is best suited for competitive selection exams with limited seats.\nReason (R): NRT compares an individual's performance against the score distribution of a peer group (norm group) to rank candidates.", "opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"], "ans": 0, "tag": "Assertion-Reason • Norm-Referenced Test"},
+{"q": "Assertion (A): A test with high reliability is automatically guaranteed to have high validity.\nReason (R): An assessment can consistently yield the exact same inaccurate score (high reliability) while failing to measure the intended construct (low validity).", "opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"], "ans": 3, "tag": "Assertion-Reason • Reliability & Validity"},
+{"q": "Assertion (A): Analytic scoring rubrics improve objectivity and fairness in grading subjective essays.\nReason (R): Breaking performance into explicit criteria and clear proficiency descriptors reduces evaluator halo effect and bias.", "opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"], "ans": 0, "tag": "Assertion-Reason • Rubrics & Assessment"},
+{"q": "Assertion (A): Diagnostic evaluation is administered specifically to uncover the root causes of persistent learning difficulties.\nReason (R): Without identifying underlying conceptual gaps, remedial teaching remains unfocused and ineffective.", "opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"], "ans": 0, "tag": "Assertion-Reason • Diagnostic Evaluation"},
+{"q": "Assertion (A): Choice Based Credit System (CBCS) promotes interdisciplinary flexibility and student mobility across institutions.\nReason (R): CBCS allows learners to choose core, elective, and skill-enhancement courses while accumulating transferable credits.", "opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"], "ans": 0, "tag": "Assertion-Reason • CBCS"},
+{"q": "Assertion (A): Portfolio assessment captures a learner's longitudinal growth better than a single one-day final exam.\nReason (R): Portfolios curate authentic work samples, drafts, and self-reflections collected systematically over time.", "opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"], "ans": 0, "tag": "Assertion-Reason • Portfolio Assessment"},
+{"q": "Assertion (A): Halo effect occurs when a teacher's general impression of a student distorts the grading of specific answers.\nReason (R): Strict anonymous coding of answer scripts helps minimize rater bias during summative evaluation.", "opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"], "ans": 1, "tag": "Assertion-Reason • Assessment Bias"},
+{"q": "Assertion (A): NEP 2020 recommends shifting from high-stakes rote-memorization exams toward competency-based formative assessment.\nReason (R): Competency-based assessment evaluates higher-order thinking skills such as analysis, critical reasoning, and conceptual clarity.", "opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"], "ans": 0, "tag": "Assertion-Reason • NEP 2020 Assessment"}
 ],
 "35": [
-{
-"q": "Assertion (A): Teaching aids should supplement rather than replace the active pedagogical role of a teacher.\nReason (R): Visual and digital aids clarify abstract concepts, while human teachers provide empathy, scaffolding, and adaptive questioning.",
-"opts": [
-"Both (A) and (R) are true and (R) is the correct explanation of (A)",
-"Both (A) and (R) are true but (R) is NOT the correct explanation of (A)",
-"(A) is true but (R) is false",
-"(A) is false but (R) is true"
-],
-"ans": 0,
-"tag": "Assertion-Reason • Teaching Support System"
-},
-{
-"q": "Assertion (A): According to Edgar Dale's Cone of Experience, direct purposeful experiences produce stronger retention than passive reading alone.\nReason (R): Multisensory active participation engages deeper cognitive processing than purely abstract verbal symbols.",
-"opts": [
-"Both (A) and (R) are true and (R) is the correct explanation of (A)",
-"Both (A) and (R) are true but (R) is NOT the correct explanation of (A)",
-"(A) is true but (R) is false",
-"(A) is false but (R) is true"
-],
-"ans": 0,
-"tag": "Assertion-Reason • Dale's Cone"
-},
-{
-"q": "Assertion (A): SWAYAM MOOCs operate on a four-quadrant instructional model.\nReason (R): The four quadrants comprise e-Tutorial (video), e-Content (reading material), Discussion Forum, and Self-Assessment tests.",
-"opts": [
-"Both (A) and (R) are true and (R) is the correct explanation of (A)",
-"Both (A) and (R) are true but (R) is NOT the correct explanation of (A)",
-"(A) is true but (R) is false",
-"(A) is false but (R) is true"
-],
-"ans": 0,
-"tag": "Assertion-Reason • SWAYAM & ICT"
-},
-{
-"q": "Assertion (A): Universal Design for Learning (UDL) benefits only students with certified physical disabilities.\nReason (R): Providing multiple means of engagement, representation, and expression improves accessibility and learning for all diverse learners.",
-"opts": [
-"Both (A) and (R) are true and (R) is the correct explanation of (A)",
-"Both (A) and (R) are true but (R) is NOT the correct explanation of (A)",
-"(A) is true but (R) is false",
-"(A) is false but (R) is true"
-],
-"ans": 3,
-"tag": "Assertion-Reason • Inclusive Teaching"
-},
-{
-"q": "Assertion (A): Open Educational Resources (OER) democratize access to quality higher education.\nReason (R): OER are openly licensed teaching and learning materials that anyone can freely retain, reuse, revise, remix, and redistribute.",
-"opts": [
-"Both (A) and (R) are true and (R) is the correct explanation of (A)",
-"Both (A) and (R) are true but (R) is NOT the correct explanation of (A)",
-"(A) is true but (R) is false",
-"(A) is false but (R) is true"
-],
-"ans": 0,
-"tag": "Assertion-Reason • Digital Teaching Aids"
-},
-{
-"q": "Assertion (A): A democratic classroom climate encourages students to voice doubts without fear of ridicule.\nReason (R): Psychological safety in the classroom fosters intellectual risk-taking, curiosity, and deeper conceptual dialogue.",
-"opts": [
-"Both (A) and (R) are true and (R) is the correct explanation of (A)",
-"Both (A) and (R) are true but (R) is NOT the correct explanation of (A)",
-"(A) is true but (R) is false",
-"(A) is false but (R) is true"
-],
-"ans": 0,
-"tag": "Assertion-Reason • Classroom Climate"
-},
-{
-"q": "Assertion (A): Teacher expectancy (Pygmalion Effect) can measurably influence student academic achievement.\nReason (R): When teachers hold high, supportive expectations, they subconsciously provide richer feedback, warmer climate, and greater learning opportunities.",
-"opts": [
-"Both (A) and (R) are true and (R) is the correct explanation of (A)",
-"Both (A) and (R) are true but (R) is NOT the correct explanation of (A)",
-"(A) is true but (R) is false",
-"(A) is false but (R) is true"
-],
-"ans": 0,
-"tag": "Assertion-Reason • Teacher Psychology"
-},
-{
-"q": "Assertion (A): Overcrowded multimedia slides packed with dense paragraphs enhance student comprehension during lectures.\nReason (R): Excessive visual text overloads working memory (Cognitive Load Theory), whereas concise visuals paired with clear narration aid retention.",
-"opts": [
-"Both (A) and (R) are true and (R) is the correct explanation of (A)",
-"Both (A) and (R) are true but (R) is NOT the correct explanation of (A)",
-"(A) is true but (R) is false",
-"(A) is false but (R) is true"
-],
-"ans": 3,
-"tag": "Assertion-Reason • Multimedia Learning"
-},
-{
-"q": "Assertion (A): Reflective teaching requires educators to critically examine their own instructional assumptions and student outcomes after every lesson.\nReason (R): Continuous self-reflection prevents pedagogical stagnation and drives evidence-based improvement in teaching.",
-"opts": [
-"Both (A) and (R) are true and (R) is the correct explanation of (A)",
-"Both (A) and (R) are true but (R) is NOT the correct explanation of (A)",
-"(A) is true but (R) is false",
-"(A) is false but (R) is true"
-],
-"ans": 0,
-"tag": "Assertion-Reason • Reflective Practice"
-},
-{
-"q": "Assertion (A): Subject mastery alone is sufficient to make a university professor an inspiring teacher.\nReason (R): Pedagogical Content Knowledge (PCK), empathy, communication clarity, and ethical integrity are equally vital for effective teaching.",
-"opts": [
-"Both (A) and (R) are true and (R) is the correct explanation of (A)",
-"Both (A) and (R) are true but (R) is NOT the correct explanation of (A)",
-"(A) is true but (R) is false",
-"(A) is false but (R) is true"
-],
-"ans": 3,
-"tag": "Assertion-Reason • Teacher Qualities"
-}
+{"q": "Assertion (A): Teaching aids should supplement rather than replace the active pedagogical role of a teacher.\nReason (R): Visual and digital aids clarify abstract concepts, while human teachers provide empathy, scaffolding, and adaptive questioning.", "opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"], "ans": 0, "tag": "Assertion-Reason • Teaching Support System"},
+{"q": "Assertion (A): According to Edgar Dale's Cone of Experience, direct purposeful experiences produce stronger retention than passive reading alone.\nReason (R): Multisensory active participation engages deeper cognitive processing than purely abstract verbal symbols.", "opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"], "ans": 0, "tag": "Assertion-Reason • Dale's Cone"},
+{"q": "Assertion (A): SWAYAM MOOCs operate on a four-quadrant instructional model.\nReason (R): The four quadrants comprise e-Tutorial (video), e-Content (reading material), Discussion Forum, and Self-Assessment tests.", "opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"], "ans": 0, "tag": "Assertion-Reason • SWAYAM & ICT"},
+{"q": "Assertion (A): Universal Design for Learning (UDL) benefits only students with certified physical disabilities.\nReason (R): Providing multiple means of engagement, representation, and expression improves accessibility and learning for all diverse learners.", "opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"], "ans": 3, "tag": "Assertion-Reason • Inclusive Teaching"},
+{"q": "Assertion (A): Open Educational Resources (OER) democratize access to quality higher education.\nReason (R): OER are openly licensed teaching and learning materials that anyone can freely retain, reuse, revise, remix, and redistribute.", "opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"], "ans": 0, "tag": "Assertion-Reason • Digital Teaching Aids"},
+{"q": "Assertion (A): A democratic classroom climate encourages students to voice doubts without fear of ridicule.\nReason (R): Psychological safety in the classroom fosters intellectual risk-taking, curiosity, and deeper conceptual dialogue.", "opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"], "ans": 0, "tag": "Assertion-Reason • Classroom Climate"},
+{"q": "Assertion (A): Teacher expectancy (Pygmalion Effect) can measurably influence student academic achievement.\nReason (R): When teachers hold high, supportive expectations, they subconsciously provide richer feedback, warmer climate, and greater learning opportunities.", "opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"], "ans": 0, "tag": "Assertion-Reason • Teacher Psychology"},
+{"q": "Assertion (A): Overcrowded multimedia slides packed with dense paragraphs enhance student comprehension during lectures.\nReason (R): Excessive visual text overloads working memory (Cognitive Load Theory), whereas concise visuals paired with clear narration aid retention.", "opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"], "ans": 3, "tag": "Assertion-Reason • Multimedia Learning"},
+{"q": "Assertion (A): Reflective teaching requires educators to critically examine their own instructional assumptions and student outcomes after every lesson.\nReason (R): Continuous self-reflection prevents pedagogical stagnation and drives evidence-based improvement in teaching.", "opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"], "ans": 0, "tag": "Assertion-Reason • Reflective Practice"},
+{"q": "Assertion (A): Subject mastery alone is sufficient to make a university professor an inspiring teacher.\nReason (R): Pedagogical Content Knowledge (PCK), empathy, communication clarity, and ethical integrity are equally vital for effective teaching.", "opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"], "ans": 3, "tag": "Assertion-Reason • Teacher Qualities"}
 ]
 }
 }
