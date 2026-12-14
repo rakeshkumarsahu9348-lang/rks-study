@@ -5,1124 +5,1124 @@
   "unitTitle": "Unit 4: Communication",
   "totalSets": 10,
   "sets": {
-    "1": [
+    "11": [
       {
-        "q": "In a classroom, a learner interprets “you may submit it later” as permission to delay, while the teacher intended a one-hour extension. The primary failure is at which level?",
+        "q": "In intercultural communication, ethnocentrism is best defined as:",
         "opts": [
-          "Physical transmission",
-          "Semantic encoding/decoding",
-          "Channel capacity",
-          "Mechanical feedback"
-        ],
-        "ans": 1,
-        "tag": "Semantics"
-      },
-      {
-        "q": "Which feature makes Schramm’s model more suitable than a strictly linear model for explaining a conversation between peers?",
-        "opts": [
-          "It excludes context",
-          "It treats communication as one-way",
-          "It emphasizes overlapping fields of experience and feedback",
-          "It assumes identical messages"
-        ],
-        "ans": 2,
-        "tag": "Models"
-      },
-      {
-        "q": "A sender deliberately repeats key information in a noisy auditorium. In information theory, this is chiefly an attempt to:",
-        "opts": [
-          "Increase entropy without limit",
-          "Use redundancy to reduce decoding errors",
-          "Eliminate the receiver’s role",
-          "Convert feedback into noise"
-        ],
-        "ans": 1,
-        "tag": "Shannon-Weaver"
-      },
-      {
-        "q": "A lecturer says “excellent” but rolls their eyes and sighs. Students trust the:",
-        "opts": [
-          "Verbal statement alone",
-          "Nonverbal cues as potentially contradictory evidence",
-          "Channel regardless of context",
-          "Formal title only"
-        ],
-        "ans": 1,
-        "tag": "Nonverbal"
-      },
-      {
-        "q": "Which situation best illustrates a ‘selective perception’ barrier?",
-        "opts": [
-          "A microphone cable is broken",
-          "A listener notices only arguments supporting their prior belief",
-          "A message is delivered in a local language",
-          "A speaker pauses for feedback"
-        ],
-        "ans": 1,
-        "tag": "Barriers"
-      },
-      {
-        "q": "In Berlo’s SMCR framework, which factor is explicitly associated with both source and receiver?",
-        "opts": [
-          "Communication skills",
-          "Channel noise only",
-          "Mass audience size",
-          "Gatekeeping"
+          "Evaluating other cultural practices primarily through one’s own cultural standards",
+          "Learning another culture’s meanings",
+          "Using translation",
+          "Recognizing contextual differences"
         ],
         "ans": 0,
-        "tag": "Models"
+        "tag": "Intercultural Communication"
       },
       {
-        "q": "A public campaign changes its slogan after audience testing reveals unintended meanings. This is an example of:",
+        "q": "A person interprets silence as agreement, while another culture uses silence to signal respect or reflection. This is chiefly a difference in:",
         "opts": [
-          "Feedback informing message redesign",
-          "Purely one-way transmission",
-          "Channel elimination",
-          "Semantic noise being unavoidable"
+          "Cultural communication norms and pragmatics",
+          "Signal bandwidth",
+          "Encoding alphabet",
+          "Media ownership"
         ],
         "ans": 0,
-        "tag": "Feedback"
+        "tag": "Intercultural Communication"
       },
       {
-        "q": "Which claim best distinguishes interpersonal communication from mass communication in traditional formulations?",
+        "q": "Which approach best reflects cultural relativism in communication analysis?",
         "opts": [
-          "Interpersonal communication never uses media",
-          "Mass communication typically addresses dispersed, heterogeneous audiences through institutional media",
-          "Interpersonal communication has no feedback",
-          "Mass communication always has immediate feedback"
-        ],
-        "ans": 1,
-        "tag": "Types"
-      },
-      {
-        "q": "A communicator uses jargon with novices, causing misunderstanding despite accurate facts. The most direct remedy is to:",
-        "opts": [
-          "Increase message length",
-          "Adapt code and vocabulary to receiver competence",
-          "Remove all examples",
-          "Use a noisier channel"
-        ],
-        "ans": 1,
-        "tag": "Audience adaptation"
-      },
-      {
-        "q": "A message is technically received but interpreted opposite to its intended meaning. The strongest diagnostic focus is:",
-        "opts": [
-          "Only physical noise",
-          "Meaning construction and shared codes",
-          "Transmission speed alone",
-          "The sender’s credentials"
-        ],
-        "ans": 1,
-        "tag": "Semantics"
-      }
-    ],
-    "2": [
-      {
-        "q": "A communication researcher observes that a receiver’s reply changes the speaker’s next utterance continuously. Which model orientation is most apt?",
-        "opts": [
-          "Linear",
-          "Interactive only with delayed turn-taking",
-          "Transactional",
-          "Transmission without feedback"
-        ],
-        "ans": 2,
-        "tag": "Models"
-      },
-      {
-        "q": "In Lasswell’s formula, “with what effect?” directs analysis primarily toward:",
-        "opts": [
-          "The communicator’s biography",
-          "Audience outcomes or consequences",
-          "The medium’s ownership alone",
-          "The message’s grammar"
-        ],
-        "ans": 1,
-        "tag": "Lasswell"
-      },
-      {
-        "q": "A newspaper editor suppresses some incoming stories and prioritizes others before publication. The role is best described as:",
-        "opts": [
-          "Gatekeeping",
-          "Encoding",
-          "Decoding",
-          "Noise amplification"
+          "Suspend premature judgment and interpret practices within their cultural context",
+          "Assume one culture’s norms are universally superior",
+          "Ignore power differences",
+          "Treat culture as biologically fixed"
         ],
         "ans": 0,
-        "tag": "Mass communication"
-      },
-      {
-        "q": "A campaign’s reach is high but recall is low. Which evaluation distinction is most useful?",
-        "opts": [
-          "Reach measures exposure; recall indicates remembered content",
-          "Recall and reach are interchangeable",
-          "Reach measures persuasion only",
-          "Recall measures channel capacity"
-        ],
-        "ans": 0,
-        "tag": "Evaluation"
-      },
-      {
-        "q": "A sender and receiver share language but not cultural assumptions about eye contact. The likely barrier is:",
-        "opts": [
-          "Purely physiological noise",
-          "Cultural-pragmatic mismatch",
-          "Mechanical distortion",
-          "Lack of message existence"
-        ],
-        "ans": 1,
         "tag": "Culture"
       },
       {
-        "q": "Which is the clearest example of a ‘feedback loop’ rather than a response?",
+        "q": "The “uncertainty reduction” perspective proposes that initial interaction often involves efforts to:",
         "opts": [
-          "A student says “yes” once",
-          "Audience reactions are monitored and repeatedly shape subsequent broadcasts",
-          "A poster is printed",
-          "A message is encoded in text"
-        ],
-        "ans": 1,
-        "tag": "Feedback"
-      },
-      {
-        "q": "The ‘two-step flow’ hypothesis highlights the influence of:",
-        "opts": [
-          "Opinion leaders mediating media messages to others",
-          "Direct effects on every audience member equally",
-          "No interpersonal discussion",
-          "Only the sender’s technical skills"
+          "Predict and explain the other person’s behavior",
+          "Eliminate all cultural identity",
+          "Avoid all questions",
+          "Replace communication with broadcast"
         ],
         "ans": 0,
-        "tag": "Theories"
+        "tag": "Interpersonal Communication"
       },
       {
-        "q": "A teacher asks learners to paraphrase the instruction before starting. This technique primarily checks:",
+        "q": "Face-negotiation theory is especially concerned with:",
         "opts": [
-          "Transmission power",
-          "Decoding and shared understanding",
-          "Audience size",
-          "Gatekeeping"
-        ],
-        "ans": 1,
-        "tag": "Classroom"
-      },
-      {
-        "q": "Which is a defensible distinction between denotation and connotation?",
-        "opts": [
-          "Denotation is emotional association; connotation is dictionary meaning",
-          "Denotation is literal reference; connotation includes associated meanings",
-          "Both are identical",
-          "Connotation applies only to images"
-        ],
-        "ans": 1,
-        "tag": "Semiotics"
-      },
-      {
-        "q": "A media outlet publishes a correction prominently after an inaccurate report. This most directly supports:",
-        "opts": [
-          "Accountability and credibility repair",
-          "Agenda-setting only",
-          "Encoding efficiency",
-          "Audience homogeneity"
+          "How people manage face and conflict across cultural contexts",
+          "The bandwidth of video calls",
+          "News gatekeeping",
+          "Only facial muscle movement"
         ],
         "ans": 0,
-        "tag": "Ethics"
+        "tag": "Conflict Communication"
+      },
+      {
+        "q": "A translator preserves literal words but loses humor, register, and social meaning. The issue illustrates:",
+        "opts": [
+          "Pragmatic and cultural equivalence, not merely lexical equivalence",
+          "Perfect translation",
+          "Noise-free communication",
+          "Audience measurement"
+        ],
+        "ans": 0,
+        "tag": "Translation"
+      },
+      {
+        "q": "Which is an example of code-switching?",
+        "opts": [
+          "Changing language or variety within an interaction according to context or interlocutor",
+          "Repeating the same phrase louder",
+          "Using only gestures",
+          "Removing all jargon"
+        ],
+        "ans": 0,
+        "tag": "Sociolinguistics"
+      },
+      {
+        "q": "A multilingual classroom validates students’ home languages while developing the instructional language. This approach is most aligned with:",
+        "opts": [
+          "Linguistic inclusion and additive multilingualism",
+          "Language deficit assumptions",
+          "Communication isolation",
+          "Monolingual exclusion"
+        ],
+        "ans": 0,
+        "tag": "Education Communication"
+      },
+      {
+        "q": "Which factor is most likely to make a cultural stereotype harmful in communication?",
+        "opts": [
+          "It treats group membership as a fixed predictor and erases individual variation",
+          "It is carefully qualified",
+          "It is checked against evidence",
+          "It invites self-description"
+        ],
+        "ans": 0,
+        "tag": "Stereotypes"
+      },
+      {
+        "q": "Intercultural competence is best assessed through:",
+        "opts": [
+          "Context-sensitive knowledge, skills, reflection, and adaptive interaction—not nationality-based assumptions",
+          "Accent imitation alone",
+          "Memorized country rankings",
+          "One universal gesture list"
+        ],
+        "ans": 0,
+        "tag": "Intercultural Competence"
       }
     ],
-    "3": [
+    "12": [
       {
-        "q": "A speaker’s message is interrupted by construction noise. This is most clearly:",
+        "q": "In classroom discourse, Initiation–Response–Feedback (IRF) is often criticized when it:",
         "opts": [
-          "Semantic noise",
-          "Physical noise",
-          "Psychological noise",
-          "Cultural noise"
+          "Restricts student turns to short answers evaluated by the teacher",
+          "Creates every form of dialogue equally",
+          "Guarantees inquiry",
+          "Removes teacher authority"
         ],
-        "ans": 1,
-        "tag": "Barriers"
+        "ans": 0,
+        "tag": "Classroom Discourse"
       },
       {
-        "q": "A listener is distracted by anxiety and cannot process a clear explanation. Identify the barrier:",
+        "q": "Which teacher question is most likely to elicit higher-order thinking?",
         "opts": [
-          "Physical",
-          "Psychological",
-          "Mechanical",
-          "Lexical only"
+          "“What year was it?”",
+          "“Which evidence best supports the interpretation, and why?”",
+          "“Repeat the definition.”",
+          "“Is the answer A?”"
         ],
         "ans": 1,
-        "tag": "Barriers"
+        "tag": "Questioning"
       },
       {
-        "q": "Which statement about nonverbal communication is most accurate?",
+        "q": "Wait-time after a question can improve classroom participation because it:",
         "opts": [
-          "Its meanings are universal and fixed",
-          "It can regulate interaction and convey affect, but meanings depend on context",
-          "It always overrides words",
-          "It is limited to facial expressions"
+          "Allows processing and formulation, especially for complex responses",
+          "Makes feedback unnecessary",
+          "Ensures only fast learners respond",
+          "Reduces all cognitive demand"
         ],
-        "ans": 1,
-        "tag": "Nonverbal"
+        "ans": 0,
+        "tag": "Teaching Communication"
       },
       {
-        "q": "When a teacher changes speaking pace after observing puzzled faces, the adjustment demonstrates:",
+        "q": "A teacher’s feedback says, “Your argument is coherent; strengthen it by comparing the counter-evidence.” This is:",
         "opts": [
-          "Adaptive feedback use",
-          "Gatekeeping",
-          "One-way diffusion",
-          "Channel saturation"
+          "Specific, actionable formative feedback",
+          "A summative grade only",
+          "A semantic barrier",
+          "A vague personal judgment"
         ],
         "ans": 0,
         "tag": "Feedback"
       },
       {
-        "q": "A communicator deliberately chooses an infographic for complex comparative data. The key selection criterion is:",
+        "q": "Which practice best supports psychological safety in classroom communication?",
         "opts": [
-          "Personal preference alone",
-          "Fit between message structure, audience, and channel affordances",
-          "Avoiding all visual codes",
-          "Maximizing jargon"
+          "Publicly ridicule incorrect answers",
+          "Normalize uncertainty and respond constructively to questions and mistakes",
+          "Reward only immediate responses",
+          "Prevent peer discussion"
         ],
         "ans": 1,
-        "tag": "Channels"
+        "tag": "Classroom Climate"
       },
       {
-        "q": "In agenda-setting theory, media influence is primarily framed as shaping:",
+        "q": "A student understands the content but cannot express it in the dominant academic register. The teacher should recognize:",
         "opts": [
-          "What people think about",
-          "Exactly what every person believes",
-          "Only interpersonal tone",
-          "The physical channel"
+          "A possible linguistic-access barrier, not automatically a conceptual deficit",
+          "Proof of low intelligence",
+          "A physical noise problem",
+          "An absence of learning"
         ],
         "ans": 0,
-        "tag": "Theories"
+        "tag": "Inclusive Teaching"
       },
       {
-        "q": "Framing differs from agenda-setting because framing emphasizes:",
+        "q": "Which classroom arrangement is most conducive to collaborative dialogue when the task requires shared problem-solving?",
         "opts": [
-          "How an issue is presented and interpreted",
-          "Whether a channel exists",
-          "The number of receivers only",
-          "The speed of transmission"
-        ],
-        "ans": 0,
-        "tag": "Theories"
-      },
-      {
-        "q": "A message is decoded differently by subgroups due to their social positions and lived experience. This aligns most closely with:",
-        "opts": [
-          "Uniform-effects assumption",
-          "Active audience/encoding-decoding perspectives",
-          "Noiseless transmission",
-          "Mechanical determinism"
+          "Rigid rows with no peer interaction",
+          "Small groups with clear roles, shared task, and accountable discussion",
+          "Silent individual dictation",
+          "Teacher-only talk"
         ],
         "ans": 1,
-        "tag": "Audience"
+        "tag": "Collaborative Learning"
       },
       {
-        "q": "A sender uses a confidential student case in a public lecture without consent. The main ethical concern is:",
+        "q": "The “hidden curriculum” in classroom communication may be conveyed through:",
         "opts": [
-          "Privacy and confidentiality",
+          "Implicit norms about whose speech, accent, or knowledge is valued",
+          "Only the official syllabus",
+          "Textbook page numbers",
+          "Exam duration"
+        ],
+        "ans": 0,
+        "tag": "Hidden Curriculum"
+      },
+      {
+        "q": "Which measure is a direct indicator of student participation equity?",
+        "opts": [
+          "Total teacher talk time only",
+          "Distribution of speaking turns and substantive contributions across students",
+          "Classroom wall color",
+          "Number of slides"
+        ],
+        "ans": 1,
+        "tag": "Classroom Assessment"
+      },
+      {
+        "q": "A teacher checks comprehension by asking learners to explain the idea in their own words and apply it to a new example. This is:",
+        "opts": [
+          "A formative diagnostic probe",
+          "A one-way transmission",
+          "A gatekeeping filter",
+          "A chronemic cue"
+        ],
+        "ans": 0,
+        "tag": "Assessment"
+      }
+    ],
+    "13": [
+      {
+        "q": "In organizational communication, a “communication climate” refers to:",
+        "opts": [
+          "Perceived openness, trust, supportiveness, and defensiveness in interactions",
+          "The room’s temperature",
+          "The formal organogram alone",
+          "The number of email servers"
+        ],
+        "ans": 0,
+        "tag": "Organizational Communication"
+      },
+      {
+        "q": "An employee withholds bad news because managers punish messengers. This indicates:",
+        "opts": [
+          "A defensive climate and upward information distortion",
+          "Ideal upward communication",
+          "Media convergence",
+          "High psychological safety"
+        ],
+        "ans": 0,
+        "tag": "Organizational Climate"
+      },
+      {
+        "q": "Which mechanism is most likely to reduce information distortion across hierarchical levels?",
+        "opts": [
+          "Punitive responses to dissent",
+          "Multiple safe feedback channels and leaders visibly acting on concerns",
+          "Only top-down circulars",
+          "Anonymous rumor alone"
+        ],
+        "ans": 1,
+        "tag": "Organizational Communication"
+      },
+      {
+        "q": "A matrix organization creates conflicting instructions from two supervisors. The communication problem is primarily:",
+        "opts": [
+          "Role ambiguity and competing authority channels",
+          "Oculesics",
+          "Cultivation",
+          "Encoding redundancy"
+        ],
+        "ans": 0,
+        "tag": "Organizational Communication"
+      },
+      {
+        "q": "Which distinction between formal and informal communication is accurate?",
+        "opts": [
+          "Formal communication follows recognized organizational channels; informal communication emerges through social networks",
+          "Informal communication is always false",
+          "Formal communication never carries feedback",
+          "They differ only by medium"
+        ],
+        "ans": 0,
+        "tag": "Organizational Communication"
+      },
+      {
+        "q": "A team documents decisions, owners, deadlines, and unresolved assumptions after a meeting. This primarily improves:",
+        "opts": [
+          "Shared memory, accountability, and coordination",
+          "Nonverbal immediacy",
+          "Audience passivity",
+          "Rumor transmission"
+        ],
+        "ans": 0,
+        "tag": "Team Communication"
+      },
+      {
+        "q": "Which conflict response is most consistent with collaborative problem-solving?",
+        "opts": [
+          "Avoid the issue indefinitely",
+          "Explore underlying interests and develop mutually acceptable options",
+          "Impose a solution without listening",
+          "Personalize the disagreement"
+        ],
+        "ans": 1,
+        "tag": "Conflict Management"
+      },
+      {
+        "q": "In negotiation, separating people from the problem helps parties:",
+        "opts": [
+          "Address substantive interests without turning disagreement into personal attack",
+          "Avoid all emotion",
+          "Guarantee agreement",
+          "Suppress evidence"
+        ],
+        "ans": 0,
+        "tag": "Negotiation"
+      },
+      {
+        "q": "A manager says “my door is open” but repeatedly interrupts staff and dismisses concerns. The inconsistency most undermines:",
+        "opts": [
+          "Credibility between verbal claims and enacted behavior",
           "Channel capacity",
-          "Redundancy",
-          "Feedback latency"
+          "Message encoding",
+          "Punctuality"
         ],
         "ans": 0,
-        "tag": "Ethics"
+        "tag": "Leadership Communication"
       },
       {
-        "q": "Which practice best reduces ambiguity in emergency instructions?",
+        "q": "Which is the best indicator that a meeting was communicatively effective?",
         "opts": [
-          "Use vague metaphors",
-          "Give concise action verbs, sequence, and confirmation mechanism",
-          "Avoid repeating critical details",
-          "Use unexplained acronyms"
+          "It lasted the scheduled time",
+          "Participants share an accurate understanding of decisions, responsibilities, and next steps",
+          "The chair spoke most",
+          "No one asked questions"
         ],
         "ans": 1,
-        "tag": "Crisis communication"
+        "tag": "Meeting Communication"
       }
     ],
-    "4": [
+    "14": [
       {
-        "q": "A sender’s credibility is evaluated through expertise and trustworthiness. This is commonly associated with:",
+        "q": "The concept of “media framing” is most accurately operationalized by examining:",
         "opts": [
-          "Source credibility",
-          "Channel bandwidth",
-          "Semantic entropy",
-          "Feedback delay"
+          "Selection, emphasis, exclusion, and organization of attributes in a message",
+          "Only total audience size",
+          "Transmission speed",
+          "The sender’s handwriting"
         ],
         "ans": 0,
-        "tag": "Persuasion"
+        "tag": "Framing"
       },
       {
-        "q": "A persuasive message uses a strong counterargument and then refutes it. This is:",
+        "q": "A news story repeatedly labels protestors as “crowds” but names officials individually. This invites analysis of:",
         "opts": [
-          "Inoculation or refutational strategy",
-          "Pure repetition",
-          "Noise filtering",
-          "Gatekeeping"
+          "Linguistic framing and asymmetrical representation",
+          "Chronemics",
+          "Signal attenuation",
+          "Uses and gratifications"
         ],
         "ans": 0,
-        "tag": "Persuasion"
+        "tag": "News Framing"
       },
       {
-        "q": "A communicator adapts a message for audience knowledge but does not distort facts. This is best described as:",
+        "q": "Which distinction is central to the difference between denotation and connotation?",
         "opts": [
-          "Audience-centered design",
-          "Propaganda by definition",
-          "Semantic interference",
-          "Selective exposure"
-        ],
-        "ans": 0,
-        "tag": "Audience"
-      },
-      {
-        "q": "Which condition makes feedback least reliable as evidence of understanding?",
-        "opts": [
-          "Receiver explains in own words",
-          "Receiver answers a targeted transfer question",
-          "Receiver merely nods while distracted",
-          "Receiver identifies a key step"
-        ],
-        "ans": 2,
-        "tag": "Feedback"
-      },
-      {
-        "q": "In a synchronous online class, delayed audio and overlapping speech chiefly impair:",
-        "opts": [
-          "Turn-taking and interactional coordination",
-          "Message existence",
-          "The sender’s identity",
-          "Denotation"
-        ],
-        "ans": 0,
-        "tag": "Digital communication"
-      },
-      {
-        "q": "A podcast permits listeners to pause and replay but does not provide live reply. It offers:",
-        "opts": [
-          "Asynchronous reception with limited immediate feedback",
-          "Fully synchronous dialogue",
-          "No channel",
-          "Face-to-face communication"
-        ],
-        "ans": 0,
-        "tag": "Media"
-      },
-      {
-        "q": "A media literacy lesson asks who created content, for what purpose, and whose interests are served. It develops:",
-        "opts": [
-          "Critical source evaluation",
-          "Only decoding speed",
-          "Channel redundancy",
-          "Audience passivity"
-        ],
-        "ans": 0,
-        "tag": "Media literacy"
-      },
-      {
-        "q": "Which is the best example of misinformation rather than disinformation?",
-        "opts": [
-          "False content shared without intent to deceive",
-          "False content deliberately fabricated to mislead",
-          "Accurate content with attribution",
-          "Satire clearly labeled"
-        ],
-        "ans": 0,
-        "tag": "Information integrity"
-      },
-      {
-        "q": "An organization publishes identical content on platforms without adapting format or audience conventions. The principal weakness is:",
-        "opts": [
-          "Insufficient audience/channel adaptation",
-          "Excessive feedback",
-          "Too much cultural competence",
-          "Perfect encoding"
-        ],
-        "ans": 0,
-        "tag": "Digital media"
-      },
-      {
-        "q": "A message’s credibility falls because its headline exaggerates the evidence. This is chiefly a failure of:",
-        "opts": [
-          "Ethical accuracy and framing",
-          "Physical channel",
-          "Receiver’s hearing",
-          "Feedback timing"
-        ],
-        "ans": 0,
-        "tag": "Ethics"
-      }
-    ],
-    "5": [
-      {
-        "q": "Which communication function is served when a group negotiates who speaks next and when?",
-        "opts": [
-          "Regulation/interaction management",
-          "Pure referential function",
-          "Noise creation",
-          "Mass diffusion"
-        ],
-        "ans": 0,
-        "tag": "Functions"
-      },
-      {
-        "q": "A teacher uses a question to establish whether students have understood the preceding explanation. The question is functioning as:",
-        "opts": [
-          "Feedback elicitation",
-          "Gatekeeping",
-          "Channel coding",
-          "Agenda setting"
-        ],
-        "ans": 0,
-        "tag": "Classroom"
-      },
-      {
-        "q": "A receiver reconstructs meaning using prior knowledge rather than simply copying the signal. This supports the view that communication is:",
-        "opts": [
-          "Interpretive and active",
-          "A perfect transfer of objects",
-          "Always linear",
-          "Independent of context"
-        ],
-        "ans": 0,
-        "tag": "Models"
-      },
-      {
-        "q": "A diagram’s arrows are interpreted as causal although they only indicate sequence. The issue is:",
-        "opts": [
-          "Visual-code ambiguity",
-          "Physical noise only",
-          "Source credibility",
-          "Feedback absence"
-        ],
-        "ans": 0,
-        "tag": "Visual communication"
-      },
-      {
-        "q": "Which measure most directly assesses message comprehension rather than satisfaction?",
-        "opts": [
-          "Learners rate the speaker’s charisma",
-          "Learners solve a new task using the conveyed principle",
-          "Audience counts",
-          "Likes and shares"
-        ],
-        "ans": 1,
-        "tag": "Evaluation"
-      },
-      {
-        "q": "A rumor spreads because recipients forward it before checking provenance. The most relevant intervention is:",
-        "opts": [
-          "Source verification and friction before sharing",
-          "More emotional wording",
-          "Removing all feedback",
-          "Increasing anonymity"
-        ],
-        "ans": 0,
-        "tag": "Digital ethics"
-      },
-      {
-        "q": "In communication, ‘channel richness’ is generally higher when a medium supports:",
-        "opts": [
-          "Multiple cues, rapid feedback, and personalization",
-          "Only static text",
-          "No social presence",
-          "Long delays"
-        ],
-        "ans": 0,
-        "tag": "Media richness"
-      },
-      {
-        "q": "A complex, equivocal conflict is addressed only through a terse email. Media richness theory would suggest:",
-        "opts": [
-          "A richer interactive medium may better handle ambiguity",
-          "Email always has highest richness",
-          "Medium is irrelevant",
-          "No communication should occur"
-        ],
-        "ans": 0,
-        "tag": "Media theory"
-      },
-      {
-        "q": "A person communicates “I’m fine” with a strained voice and closed posture. The receiver should:",
-        "opts": [
-          "Treat nonverbal cues as contextual evidence, not infallible proof",
-          "Assume words are always false",
-          "Ignore context",
-          "Infer one universal meaning"
-        ],
-        "ans": 0,
-        "tag": "Nonverbal"
-      },
-      {
-        "q": "Which practice is most consistent with inclusive communication?",
-        "opts": [
-          "Assume one format suits everyone",
-          "Provide accessible formats and check preferred terminology",
-          "Use unexplained acronyms",
-          "Exclude feedback"
-        ],
-        "ans": 1,
-        "tag": "Accessibility"
-      }
-    ],
-    "6": [
-      {
-        "q": "A public health message is translated literally and becomes offensive in the target community. The needed process is:",
-        "opts": [
-          "Cultural and pragmatic localization",
-          "Mechanical retransmission",
-          "Channel compression",
-          "Audience homogenization"
-        ],
-        "ans": 0,
-        "tag": "Intercultural"
-      },
-      {
-        "q": "A team member avoids disagreement in public because of culturally learned face concerns. A facilitator should:",
-        "opts": [
-          "Offer safe alternatives for dissent and clarify norms",
-          "Label the person irrational",
-          "Force immediate public confrontation",
-          "Ignore power dynamics"
-        ],
-        "ans": 0,
-        "tag": "Intercultural"
-      },
-      {
-        "q": "Which is the strongest indicator of active listening?",
-        "opts": [
-          "Planning rebuttal while speaker talks",
-          "Reflecting content and checking interpretation",
-          "Interrupting to finish sentences",
-          "Maintaining eye contact regardless of culture"
-        ],
-        "ans": 1,
-        "tag": "Listening"
-      },
-      {
-        "q": "A listener repeats the speaker’s feeling without endorsing the claim. This is:",
-        "opts": [
-          "Empathic reflection",
-          "Disinformation",
-          "Encoding failure",
-          "Agenda setting"
-        ],
-        "ans": 0,
-        "tag": "Listening"
-      },
-      {
-        "q": "A communication audit discovers departments use conflicting definitions for “urgent.” The root issue is:",
-        "opts": [
-          "Semantic inconsistency in organizational codes",
-          "Low bandwidth",
-          "Too much feedback",
-          "Nonverbal leakage"
-        ],
-        "ans": 0,
-        "tag": "Organizational"
-      },
-      {
-        "q": "Which channel is preferable for communicating a sensitive performance concern requiring dialogue and nuance?",
-        "opts": [
-          "A public group post",
-          "A private synchronous conversation with opportunity for clarification",
-          "A mass email",
-          "An anonymous poster"
-        ],
-        "ans": 1,
-        "tag": "Channel choice"
-      },
-      {
-        "q": "A message is sent to a large group, but only a few members can respond publicly. This creates:",
-        "opts": [
-          "Asymmetric participation/feedback",
-          "Perfect transactional exchange",
-          "No audience",
-          "Semantic certainty"
-        ],
-        "ans": 0,
-        "tag": "Digital communication"
-      },
-      {
-        "q": "A platform’s recommendation algorithm repeatedly exposes users to similar viewpoints. The likely communication concern is:",
-        "opts": [
-          "Selective exposure and filter-bubble dynamics",
-          "No message encoding",
-          "Guaranteed pluralism",
-          "Universal audience interpretation"
-        ],
-        "ans": 0,
-        "tag": "Media effects"
-      },
-      {
-        "q": "When evaluating a claim, triangulating independent sources primarily reduces:",
-        "opts": [
-          "Dependence on a single source and confirmation risk",
-          "All uncertainty to zero",
-          "The need for evidence",
-          "The role of context"
-        ],
-        "ans": 0,
-        "tag": "Verification"
-      },
-      {
-        "q": "Which communication principle is most critical when issuing a correction?",
-        "opts": [
-          "Bury it in unrelated content",
-          "Clearly identify the error, provide accurate replacement, and explain scope",
-          "Delete evidence without notice",
-          "Blame recipients"
-        ],
-        "ans": 1,
-        "tag": "Crisis"
-      }
-    ],
-    "7": [
-      {
-        "q": "A campaign communicates risk using absolute certainty despite probabilistic evidence. The ethical defect is:",
-        "opts": [
-          "Misrepresenting uncertainty",
-          "Using feedback",
-          "Audience adaptation",
-          "Accessible language"
-        ],
-        "ans": 0,
-        "tag": "Ethics"
-      },
-      {
-        "q": "A journalist distinguishes verified facts, allegations, and commentary. This practice strengthens:",
-        "opts": [
-          "Transparency and epistemic clarity",
-          "Channel richness",
-          "Noise",
-          "Interpersonal immediacy"
-        ],
-        "ans": 0,
-        "tag": "Journalism"
-      },
-      {
-        "q": "A teacher gives instructions in three stages and asks students to confirm each stage. This primarily manages:",
-        "opts": [
-          "Cognitive load and comprehension monitoring",
-          "Mass audience size",
-          "Gatekeeping",
-          "Cultural distance"
-        ],
-        "ans": 0,
-        "tag": "Instruction"
-      },
-      {
-        "q": "Which is a plausible consequence of excessive message complexity for working memory?",
-        "opts": [
-          "Improved retention automatically",
-          "Greater processing burden and possible loss of key points",
-          "No effect on comprehension",
-          "Elimination of ambiguity"
-        ],
-        "ans": 1,
-        "tag": "Cognition"
-      },
-      {
-        "q": "A receiver asks “Do you mean the deadline is Friday at 5 p.m.?” This is:",
-        "opts": [
-          "Clarification feedback",
-          "Noise",
-          "Framing",
-          "Encoding"
-        ],
-        "ans": 0,
-        "tag": "Feedback"
-      },
-      {
-        "q": "A message uses a familiar metaphor that is meaningful only within one profession. The barrier is:",
-        "opts": [
-          "In-group code/jargon",
-          "Channel failure",
-          "Physical noise",
-          "Mass reach"
-        ],
-        "ans": 0,
-        "tag": "Language"
-      },
-      {
-        "q": "A company’s internal announcement is contradicted by employees’ observed practices. Trust is damaged mainly by:",
-        "opts": [
-          "Inconsistency between stated and enacted communication",
-          "Too much redundancy",
-          "Receiver feedback",
-          "Audience segmentation"
-        ],
-        "ans": 0,
-        "tag": "Credibility"
-      },
-      {
-        "q": "Which concept describes the gap between intended message and received interpretation?",
-        "opts": [
-          "Communication distortion/misalignment",
-          "Channel richness",
-          "Audience reach",
-          "Gatekeeping alone"
-        ],
-        "ans": 0,
-        "tag": "Meaning"
-      },
-      {
-        "q": "A public service announcement is tested with intended users before launch, including accessibility checks. This is:",
-        "opts": [
-          "Formative audience testing",
-          "Summative-only evaluation",
-          "Noise amplification",
-          "One-way dissemination"
-        ],
-        "ans": 0,
-        "tag": "Evaluation"
-      },
-      {
-        "q": "Which is a sound rule for communicating uncertainty?",
-        "opts": [
-          "Hide confidence limits",
-          "State what is known, unknown, and what evidence could change the conclusion",
-          "Use false precision",
-          "Equate absence of evidence with proof of absence"
-        ],
-        "ans": 1,
-        "tag": "Risk communication"
-      }
-    ],
-    "8": [
-      {
-        "q": "A receiver’s response is shaped by status differences that make them reluctant to disagree. This is a:",
-        "opts": [
-          "Power-related feedback constraint",
-          "Purely technical noise",
-          "Semantic redundancy",
-          "Channel advantage"
-        ],
-        "ans": 0,
-        "tag": "Power"
-      },
-      {
-        "q": "A meeting chair invites written anonymous input before open discussion. The strategy chiefly:",
-        "opts": [
-          "Reduces participation barriers and status pressure",
-          "Eliminates all bias",
-          "Guarantees truth",
-          "Removes the receiver"
-        ],
-        "ans": 0,
-        "tag": "Organizational"
-      },
-      {
-        "q": "Which statement best captures the difference between persuasion and coercion?",
-        "opts": [
-          "Persuasion supports choice through reasons; coercion constrains choice through threats or force",
-          "They are identical",
-          "Persuasion always uses deception",
-          "Coercion requires accurate evidence"
-        ],
-        "ans": 0,
-        "tag": "Persuasion"
-      },
-      {
-        "q": "A communicator selectively presents only favorable statistics while omitting relevant base rates. This is:",
-        "opts": [
-          "Misleading omission",
-          "Neutral brevity",
-          "Feedback",
-          "Accessible communication"
-        ],
-        "ans": 0,
-        "tag": "Ethics"
-      },
-      {
-        "q": "A receiver interprets a meme differently from its creator because of intertextual references. Meaning depends on:",
-        "opts": [
-          "Shared cultural knowledge and interpretive context",
-          "Signal alone",
-          "No prior experience",
-          "Only syntax"
+          "Denotation is a conventional literal reference; connotation includes associated meanings and affect",
+          "Both mean sound frequency",
+          "Connotation is always false",
+          "Denotation depends only on gestures"
         ],
         "ans": 0,
         "tag": "Semiotics"
       },
       {
-        "q": "Which statement about symbols is most accurate?",
+        "q": "In Peircean semiotics, an index is a sign that relates to its object through:",
         "opts": [
-          "Their meaning is often conventional and culturally learned",
-          "Every symbol has a universal fixed meaning",
-          "Symbols cannot convey abstract ideas",
-          "Symbols are only spoken"
+          "A causal, physical, or existential connection",
+          "Pure resemblance only",
+          "Arbitrary convention only",
+          "A grammatical rule"
         ],
         "ans": 0,
         "tag": "Semiotics"
       },
       {
-        "q": "A team uses a shared dashboard to make progress visible and coordinate work. The dashboard primarily functions as:",
+        "q": "A road sign depicting a curved road resembles the feature it signifies. In Peirce’s classification, it primarily functions as:",
         "opts": [
-          "A persistent externalized communication artifact",
-          "A nonverbal facial cue",
-          "A noise source by definition",
-          "A private channel"
+          "Icon",
+          "Index",
+          "Symbol",
+          "Code noise"
         ],
         "ans": 0,
-        "tag": "Digital communication"
+        "tag": "Semiotics"
       },
       {
-        "q": "A crisis spokesperson answers a different question from the one asked, repeatedly. Audiences may perceive:",
+        "q": "A national flag signifies a country chiefly through learned convention. It is therefore primarily:",
         "opts": [
-          "Evasion, undermining credibility",
-          "Perfect transparency",
-          "Improved semantic fit",
-          "Increased feedback accuracy"
+          "Symbol",
+          "Index",
+          "Icon",
+          "Paralanguage"
         ],
         "ans": 0,
-        "tag": "Crisis"
+        "tag": "Semiotics"
       },
       {
-        "q": "A communication outcome is measured immediately and again after three months. The second measurement assesses:",
+        "q": "Which statement about denaturalization in critical media analysis is correct?",
         "opts": [
-          "Persistence/longer-term effect",
-          "Initial exposure only",
-          "Encoding speed",
-          "Channel capacity"
+          "It reveals how socially constructed representations can appear natural or inevitable",
+          "It treats media as biologically determined",
+          "It removes historical context",
+          "It measures decibels"
         ],
         "ans": 0,
-        "tag": "Evaluation"
+        "tag": "Critical Media Studies"
       },
       {
-        "q": "Which design choice best supports users with hearing impairment in a video lecture?",
+        "q": "A photograph is cropped so that a peaceful gathering appears densely packed and threatening. The communicative manipulation lies chiefly in:",
         "opts": [
-          "Captions and transcript, checked for accuracy",
-          "Background music",
-          "Fast speech",
-          "Audio-only delivery"
+          "Selection and framing of visual evidence",
+          "Chronemics",
+          "Feedback latency",
+          "A receiver’s hearing"
         ],
         "ans": 0,
-        "tag": "Accessibility"
+        "tag": "Visual Communication"
+      },
+      {
+        "q": "Which is a key limitation of interpreting body language through universal fixed rules?",
+        "opts": [
+          "Nonverbal meanings vary with context, culture, relationship, and individual differences",
+          "Gestures never communicate",
+          "Facial expression is always consciously controlled",
+          "All cultures share identical proxemic norms"
+        ],
+        "ans": 0,
+        "tag": "Non-Verbal Interpretation"
+      },
+      {
+        "q": "A multimodal message combines text, image, sound, layout, and gesture. Analysis should consider:",
+        "opts": [
+          "How modes interact to produce meaning, not each mode in isolation only",
+          "Only word count",
+          "Only the sender’s intention",
+          "Only network speed"
+        ],
+        "ans": 0,
+        "tag": "Multimodal Communication"
       }
     ],
-    "9": [
+    "15": [
       {
-        "q": "A researcher codes interview transcripts for recurring patterns in how participants interpret a campaign. This examines:",
+        "q": "Which statement best differentiates public service broadcasting from purely commercial broadcasting as an ideal?",
         "opts": [
-          "Reception/meaning-making",
-          "Only transmission physics",
-          "Channel bandwidth",
-          "Sender credentials"
+          "Public-interest obligations such as universal access, education, pluralism, and accountability",
+          "Maximizing advertising revenue as the sole criterion",
+          "Serving only elite audiences",
+          "Avoiding news and education"
         ],
         "ans": 0,
-        "tag": "Research"
+        "tag": "Broadcasting"
       },
       {
-        "q": "An experiment compares two message framings while holding other features constant. Its primary strength is:",
+        "q": "The term “digital divide” should be understood most comprehensively as differences in:",
         "opts": [
-          "Better isolation of framing’s causal effect",
-          "Guaranteed ecological validity",
-          "Elimination of all confounds",
-          "No need for sampling"
+          "Access, affordability, skills, meaningful use, and outcomes—not connectivity alone",
+          "Device ownership alone",
+          "Age alone",
+          "The number of television channels"
         ],
         "ans": 0,
-        "tag": "Research"
+        "tag": "Digital Divide"
       },
       {
-        "q": "A survey item asks, “How helpful and trustworthy was the excellent program?” The main measurement flaw is:",
+        "q": "A community has broadband but lacks language-appropriate content and digital skills. This illustrates:",
         "opts": [
-          "Double-barrelled and leading wording",
-          "Randomized exposure",
-          "Clear operationalization",
-          "Neutral phrasing"
+          "A second-level/usage dimension of digital inequality",
+          "Complete absence of infrastructure",
+          "Media convergence",
+          "No communication barrier"
         ],
         "ans": 0,
-        "tag": "Research"
+        "tag": "Digital Inclusion"
       },
       {
-        "q": "A focus group reveals why participants disliked a slogan but cannot estimate population prevalence. This reflects:",
+        "q": "Which policy principle best supports pluralism in media systems?",
         "opts": [
-          "Qualitative depth versus statistical generalizability",
-          "A failure of all qualitative methods",
-          "Proof of causal effect",
-          "Measurement without interpretation"
-        ],
-        "ans": 0,
-        "tag": "Research"
-      },
-      {
-        "q": "Which outcome is most appropriate for assessing whether a message changed behavior?",
-        "opts": [
-          "Self-reported liking alone",
-          "Observed or credibly measured behavior against a baseline/comparison",
-          "Number of words in the message",
-          "Speaker popularity"
+          "Concentration of ownership without safeguards",
+          "Diversity of ownership, viewpoints, and access alongside protections for editorial independence",
+          "Uniformity of all content",
+          "Eliminating community media"
         ],
         "ans": 1,
-        "tag": "Evaluation"
+        "tag": "Media Policy"
       },
       {
-        "q": "A communicator uses an emotionally vivid anecdote alongside representative statistics. The best rationale is:",
+        "q": "Why is media ownership concentration a concern for democratic communication?",
         "opts": [
-          "Narrative may aid engagement while data contextualize prevalence",
-          "Anecdote proves population rates",
-          "Statistics are unnecessary",
-          "Emotion guarantees accuracy"
+          "It can reduce diversity of editorial voices and agenda-setting power",
+          "It guarantees pluralism",
+          "It removes all gatekeeping",
+          "It makes audiences automatically active"
         ],
         "ans": 0,
-        "tag": "Persuasion"
+        "tag": "Media Ownership"
       },
       {
-        "q": "A message is shared widely because users find it identity-affirming, even when factual accuracy is weak. This illustrates:",
+        "q": "Community radio is especially valuable when it:",
         "opts": [
-          "Social/identity motives influencing sharing",
-          "Perfect rational evaluation",
-          "Channel noise only",
-          "No audience agency"
+          "Provides locally relevant, participatory content in accessible languages and formats",
+          "Only retransmits national advertising",
+          "Excludes local contributors",
+          "Uses one-way communication exclusively"
         ],
         "ans": 0,
-        "tag": "Digital media"
+        "tag": "Community Media"
       },
       {
-        "q": "A platform labels sponsored content clearly and identifies the sponsor. This addresses:",
+        "q": "Which is the strongest rationale for preserving archives and metadata for public communication?",
         "opts": [
-          "Disclosure and transparency",
-          "Encoding entropy",
-          "Feedback delay",
-          "Interpersonal distance"
+          "It supports provenance, accountability, retrievability, and historical verification",
+          "It makes information impossible to search",
+          "It replaces editorial judgment",
+          "It guarantees neutrality"
         ],
         "ans": 0,
-        "tag": "Ethics"
+        "tag": "Information Preservation"
       },
       {
-        "q": "When a receiver challenges a message, the sender asks what evidence would resolve the disagreement. This promotes:",
+        "q": "A media regulation proposal restricts content broadly without clear criteria or appeal. The central democratic risk is:",
         "opts": [
-          "Dialogic, evidence-oriented communication",
-          "Defensive one-way messaging",
-          "Coercion",
-          "Selective omission"
+          "Disproportionate censorship and chilling of expression",
+          "Improved transparency automatically",
+          "Greater audience agency",
+          "More accurate encoding"
+        ],
+        "ans": 0,
+        "tag": "Media Regulation"
+      },
+      {
+        "q": "Which approach best balances misinformation response with freedom of expression?",
+        "opts": [
+          "Opaque blanket removal of all disputed speech",
+          "Transparent, proportionate measures, due process, context, and appeal",
+          "No correction or accountability ever",
+          "Punishment for every mistaken opinion"
+        ],
+        "ans": 1,
+        "tag": "Platform Governance"
+      },
+      {
+        "q": "The right to reply in journalism primarily supports:",
+        "opts": [
+          "Fairness and an opportunity for affected parties to respond to allegations",
+          "A guarantee that every claim is true",
+          "Elimination of editorial judgment",
+          "Audience measurement"
+        ],
+        "ans": 0,
+        "tag": "Media Ethics"
+      }
+    ],
+    "16": [
+      {
+        "q": "In research on communication effects, a randomized controlled experiment is especially useful for estimating:",
+        "opts": [
+          "Causal effects under the assumptions and conditions of the design",
+          "Historical meaning without data",
+          "All effects in every population automatically",
+          "Only descriptive frequencies"
+        ],
+        "ans": 0,
+        "tag": "Research Methods"
+      },
+      {
+        "q": "A researcher finds that people who use social media more often are more politically engaged. Which alternative explanation must be considered?",
+        "opts": [
+          "Self-selection and confounding",
+          "Perfect randomization",
+          "No measurement error",
+          "Guaranteed media causation"
+        ],
+        "ans": 0,
+        "tag": "Causal Inference"
+      },
+      {
+        "q": "A construct such as “communication competence” is measured only by counting words spoken. The major concern is:",
+        "opts": [
+          "Construct validity and underrepresentation of the construct",
+          "Perfect operationalization",
+          "External validity only",
+          "No possible bias"
+        ],
+        "ans": 0,
+        "tag": "Measurement"
+      },
+      {
+        "q": "Two coders classify news frames and obtain low agreement. The immediate methodological priority is to:",
+        "opts": [
+          "Clarify coding rules, train coders, and assess intercoder reliability",
+          "Average scores without checking",
+          "Remove the codebook",
+          "Claim high validity"
+        ],
+        "ans": 0,
+        "tag": "Content Analysis"
+      },
+      {
+        "q": "Which statistic is commonly used to assess agreement between two coders on categorical classifications beyond chance?",
+        "opts": [
+          "Cohen’s kappa",
+          "Pearson’s r as the only option",
+          "Mean",
+          "Standard deviation"
+        ],
+        "ans": 0,
+        "tag": "Reliability"
+      },
+      {
+        "q": "A sample of online volunteers is used to infer attitudes of all citizens. The main threat is:",
+        "opts": [
+          "Selection bias and limited generalizability",
+          "High internal validity by definition",
+          "Perfect representativeness",
+          "No sampling frame needed"
+        ],
+        "ans": 0,
+        "tag": "Sampling"
+      },
+      {
+        "q": "A focus group is best suited to:",
+        "opts": [
+          "Exploring meanings, experiences, and interactional perspectives, not estimating population prevalence",
+          "Producing unbiased national percentages",
+          "Proving causality",
+          "Replacing all quantitative research"
+        ],
+        "ans": 0,
+        "tag": "Qualitative Methods"
+      },
+      {
+        "q": "In a survey, many respondents choose “neutral” because the item is confusing. This may reflect:",
+        "opts": [
+          "Measurement error and response-process problems",
+          "High reliability necessarily",
+          "A perfect scale",
+          "Random assignment"
+        ],
+        "ans": 0,
+        "tag": "Survey Design"
+      },
+      {
+        "q": "A researcher reports only statistically significant message effects among dozens of tests. This raises concern about:",
+        "opts": [
+          "Selective reporting and multiplicity",
+          "Transparency",
+          "Preregistered analysis",
+          "Complete reporting"
+        ],
+        "ans": 0,
+        "tag": "Research Integrity"
+      },
+      {
+        "q": "Preregistration helps communication research by:",
+        "opts": [
+          "Documenting hypotheses and planned analyses before outcomes are known, reducing undisclosed analytic flexibility",
+          "Guaranteeing a significant result",
+          "Eliminating all bias",
+          "Replacing peer review"
+        ],
+        "ans": 0,
+        "tag": "Open Science"
+      }
+    ],
+    "17": [
+      {
+        "q": "Which communication barrier is most directly created by an overloaded inbox and competing alerts?",
+        "opts": [
+          "Information overload",
+          "Proxemics",
+          "Oculesics",
+          "Cultural relativism"
+        ],
+        "ans": 0,
+        "tag": "Communication Barriers"
+      },
+      {
+        "q": "A message uses specialized abbreviations unfamiliar to the audience. The most direct remedy is:",
+        "opts": [
+          "Audience-appropriate language and explanation of terms",
+          "Increasing message speed",
+          "Removing all examples",
+          "Using more abbreviations"
+        ],
+        "ans": 0,
+        "tag": "Clarity"
+      },
+      {
+        "q": "When channel failure is likely, a critical instruction should be:",
+        "opts": [
+          "Sent through a suitable redundant channel with confirmation where appropriate",
+          "Sent once with no verification",
+          "Made more ambiguous",
+          "Delivered only as rumor"
+        ],
+        "ans": 0,
+        "tag": "Reliability"
+      },
+      {
+        "q": "Which example best demonstrates feedback as a diagnostic rather than merely ceremonial process?",
+        "opts": [
+          "Collect responses but never examine them",
+          "Use learner responses to identify misconceptions and adjust instruction",
+          "Ask “any questions?” and immediately end",
+          "Count nods as proof of mastery"
+        ],
+        "ans": 1,
+        "tag": "Feedback"
+      },
+      {
+        "q": "A speaker’s facial expression contradicts their verbal reassurance. Receivers may experience:",
+        "opts": [
+          "Incongruence between verbal and nonverbal cues",
+          "Perfect message consistency",
+          "A reduction in all ambiguity",
+          "No interpretive issue"
+        ],
+        "ans": 0,
+        "tag": "Non-Verbal Communication"
+      },
+      {
+        "q": "Which statement about silence is most defensible?",
+        "opts": [
+          "Silence always means consent",
+          "Silence is context-dependent and may indicate reflection, dissent, respect, discomfort, or power dynamics",
+          "Silence is never communicative",
+          "Silence has the same meaning worldwide"
+        ],
+        "ans": 1,
+        "tag": "Non-Verbal Communication"
+      },
+      {
+        "q": "The “bystander effect” in group communication can be intensified when:",
+        "opts": [
+          "Responsibility is diffused among many observers",
+          "Roles are clear and accountability is assigned",
+          "A single person is explicitly tasked",
+          "The message is verified"
+        ],
+        "ans": 0,
+        "tag": "Group Communication"
+      },
+      {
+        "q": "A team member paraphrases another’s point before disagreeing. This technique helps:",
+        "opts": [
+          "Demonstrate understanding and reduce misattribution",
+          "Guarantee agreement",
+          "Suppress conflict",
+          "Avoid evidence"
         ],
         "ans": 0,
         "tag": "Dialogue"
       },
       {
-        "q": "Which is the most appropriate conclusion from a message receiving many likes?",
+        "q": "Which practice best prevents a communication chain from distorting urgent operational information?",
         "opts": [
-          "It necessarily changed beliefs",
-          "It indicates engagement, not necessarily comprehension or persuasion",
-          "It proves behavior change",
-          "It establishes causal impact"
+          "Unstructured repeated forwarding",
+          "Standardized concise message, source identification, and read-back/confirmation",
+          "Anonymous rumor",
+          "Multiple contradictory versions"
         ],
         "ans": 1,
-        "tag": "Metrics"
+        "tag": "Operational Communication"
+      },
+      {
+        "q": "In risk communication, audiences are more likely to trust institutions that:",
+        "opts": [
+          "Acknowledge uncertainty, explain evidence, show empathy, and update transparently",
+          "Claim certainty regardless of evidence",
+          "Hide errors",
+          "Use technical jargon without explanation"
+        ],
+        "ans": 0,
+        "tag": "Risk Communication"
       }
     ],
-    "10": [
+    "18": [
       {
-        "q": "A receiver can access a message but lacks the literacy needed to interpret its chart. The main issue is:",
+        "q": "Which is the most defensible distinction between misinformation and disinformation?",
         "opts": [
-          "Accessibility of meaning/receiver competence",
-          "Transmission failure",
-          "Sender absence",
-          "Feedback surplus"
+          "Misinformation is false or misleading information regardless of intent; disinformation involves deliberate deception",
+          "Both require proven malicious intent",
+          "Disinformation is always satire",
+          "Misinformation is always state-sponsored"
         ],
         "ans": 0,
-        "tag": "Audience"
+        "tag": "Information Disorder"
       },
       {
-        "q": "A teacher asks learners to explain a concept to a peer using a new example. This is a stronger check than recall because it tests:",
+        "q": "Malinformation is generally understood as:",
         "opts": [
-          "Transfer and constructed understanding",
-          "Exposure only",
-          "Channel availability",
-          "Message length"
+          "Genuine information used or shared to cause harm, often out of context or with malicious intent",
+          "A fully verified neutral correction",
+          "An accidental typo only",
+          "Any unpopular opinion"
         ],
         "ans": 0,
-        "tag": "Learning"
+        "tag": "Information Disorder"
       },
       {
-        "q": "A broadcast reaches millions but cannot tailor responses to individual viewers. Its defining limitation is:",
+        "q": "A fact-check labels a claim “false” but omits the conditions under which it was partly accurate. The key weakness is:",
         "opts": [
-          "Low personalization and limited individualized feedback",
-          "No encoding",
-          "No audience",
-          "No persuasive capacity"
+          "Insufficient contextualization and nuance",
+          "Too much transparency",
+          "Excessive source attribution",
+          "Perfect calibration"
         ],
         "ans": 0,
-        "tag": "Mass communication"
+        "tag": "Fact Checking"
       },
       {
-        "q": "A message is intentionally designed to trigger outrage so users share it impulsively. The key ethical risk is:",
+        "q": "Which technique is most useful for verifying whether an image is old but recirculated as current?",
         "opts": [
-          "Manipulative emotional exploitation",
-          "Audience adaptation",
-          "Accessible design",
-          "Feedback validation"
+          "Reverse image search and tracing earliest available source/context",
+          "Trusting the caption",
+          "Counting reposts",
+          "Checking only image resolution"
         ],
         "ans": 0,
-        "tag": "Ethics"
+        "tag": "Verification"
       },
       {
-        "q": "A communicator includes a clear call-to-action, deadline, and contact route. This improves:",
+        "q": "A deepfake detection system has high accuracy on a benchmark but poor performance on new platforms. This chiefly indicates:",
         "opts": [
-          "Actionability and response pathway",
-          "Semantic ambiguity",
+          "Generalization/domain-shift limitations",
+          "Guaranteed validity",
+          "No need for human review",
+          "A purely semantic barrier"
+        ],
+        "ans": 0,
+        "tag": "AI Media"
+      },
+      {
+        "q": "The “prebunking” approach aims to:",
+        "opts": [
+          "Build resistance by teaching common manipulation techniques before exposure",
+          "Correct only after a rumor spreads",
+          "Increase exposure to false claims without context",
+          "Suppress media literacy"
+        ],
+        "ans": 0,
+        "tag": "Misinformation"
+      },
+      {
+        "q": "Which correction is generally more responsible?",
+        "opts": [
+          "Repeat a false claim prominently without warning",
+          "Lead with the accurate fact, clearly identify the falsehood, and explain the evidence",
+          "Use ridicule instead of evidence",
+          "Avoid citing sources"
+        ],
+        "ans": 1,
+        "tag": "Correction"
+      },
+      {
+        "q": "A claim is supported by screenshots without provenance. What is the strongest conclusion?",
+        "opts": [
+          "Screenshots alone may be insufficient; seek original records and independent corroboration",
+          "The claim is certainly true",
+          "The claim is certainly false",
+          "Provenance is irrelevant"
+        ],
+        "ans": 0,
+        "tag": "Verification"
+      },
+      {
+        "q": "When evaluating a source, lateral reading means:",
+        "opts": [
+          "Leaving the page to investigate what independent sources say about its credibility",
+          "Reading the page repeatedly from top to bottom",
+          "Checking only its design",
+          "Ignoring ownership"
+        ],
+        "ans": 0,
+        "tag": "Media Literacy"
+      },
+      {
+        "q": "A platform labels synthetic media but does not explain how the label was assigned. The missing element is:",
+        "opts": [
+          "Transparent provenance and labeling criteria",
+          "More engagement",
+          "A longer headline",
+          "Audience segmentation"
+        ],
+        "ans": 0,
+        "tag": "AI Transparency"
+      }
+    ],
+    "19": [
+      {
+        "q": "Which communication mode is asynchronous?",
+        "opts": [
+          "Live video call",
+          "A discussion-board post read and answered hours later",
+          "Face-to-face debate",
+          "Telephone conversation"
+        ],
+        "ans": 1,
+        "tag": "Communication Modes"
+      },
+      {
+        "q": "A synchronous channel is especially useful when participants need:",
+        "opts": [
+          "Immediate clarification and coordinated negotiation",
+          "No interaction",
+          "Only archival retrieval",
+          "Guaranteed anonymity"
+        ],
+        "ans": 0,
+        "tag": "Communication Channels"
+      },
+      {
+        "q": "Which is a key affordance of asynchronous communication?",
+        "opts": [
+          "Time for reflection and participation across schedules, with possible delay in feedback",
+          "Instant shared timing always",
+          "No persistence",
+          "No written record"
+        ],
+        "ans": 0,
+        "tag": "Digital Communication"
+      },
+      {
+        "q": "A team chooses video for a sensitive conversation despite low bandwidth and accessibility constraints. The best channel-selection principle is:",
+        "opts": [
+          "Match channel richness to task while accounting for access, privacy, and inclusion",
+          "Always choose the richest medium",
+          "Use video for every message",
+          "Ignore audience needs"
+        ],
+        "ans": 0,
+        "tag": "Media Selection"
+      },
+      {
+        "q": "Which communication task is most appropriately handled by a durable written record?",
+        "opts": [
+          "Confirming contractual scope, responsibilities, and agreed deadlines",
+          "Resolving every emotional misunderstanding without dialogue",
+          "Assessing empathy from facial cues",
+          "Replacing all feedback"
+        ],
+        "ans": 0,
+        "tag": "Written Communication"
+      },
+      {
+        "q": "A voice message is misunderstood because tone is ambiguous and there is no visual context. A useful mitigation is:",
+        "opts": [
+          "Clarify intent and summarize key points in text or follow-up dialogue",
+          "Increase ambiguity",
+          "Remove all context",
+          "Assume the receiver is at fault"
+        ],
+        "ans": 0,
+        "tag": "Channel Limitations"
+      },
+      {
+        "q": "The term “affordance” in media studies refers to:",
+        "opts": [
+          "Action possibilities and constraints a technology or environment offers users",
+          "A message’s literal dictionary definition",
+          "A sender’s personality only",
+          "The number of subscribers"
+        ],
+        "ans": 0,
+        "tag": "Media Affordances"
+      },
+      {
+        "q": "Which feature can make email a poor channel for resolving a rapidly escalating interpersonal conflict?",
+        "opts": [
+          "Delayed turn-taking and reduced contextual cues can amplify misinterpretation",
+          "It always transmits emotion perfectly",
+          "It guarantees common ground",
+          "It prevents record keeping"
+        ],
+        "ans": 0,
+        "tag": "Channel Choice"
+      },
+      {
+        "q": "A group uses chat for quick coordination and a shared document for decisions. This is an example of:",
+        "opts": [
+          "Complementary channel use across communication functions",
+          "Channel exclusivity",
+          "No convergence",
+          "A linear model"
+        ],
+        "ans": 0,
+        "tag": "Collaboration"
+      },
+      {
+        "q": "When a communication platform is used for confidential counseling, the primary selection concern should include:",
+        "opts": [
+          "Privacy, security, consent, and suitability—not convenience alone",
+          "Follower count",
+          "Visual effects",
+          "Message virality"
+        ],
+        "ans": 0,
+        "tag": "Privacy"
+      }
+    ],
+    "20": [
+      {
+        "q": "Which rhetorical appeal relies primarily on the perceived character and credibility of the speaker?",
+        "opts": [
+          "Ethos",
+          "Pathos",
+          "Logos",
+          "Kairos"
+        ],
+        "ans": 0,
+        "tag": "Rhetoric"
+      },
+      {
+        "q": "An argument uses emotional stories to motivate action. In classical rhetoric, this primarily engages:",
+        "opts": [
+          "Pathos",
+          "Ethos",
+          "Logos",
+          "Syntax"
+        ],
+        "ans": 0,
+        "tag": "Rhetoric"
+      },
+      {
+        "q": "A claim supported by relevant premises and evidence primarily appeals to:",
+        "opts": [
+          "Logos",
+          "Pathos",
+          "Proxemics",
+          "Chronemics"
+        ],
+        "ans": 0,
+        "tag": "Argumentation"
+      },
+      {
+        "q": "Kairos in rhetoric concerns:",
+        "opts": [
+          "Timeliness and appropriateness of an argument to its moment and context",
+          "The physical distance between speakers",
+          "The grammatical subject",
+          "A media channel"
+        ],
+        "ans": 0,
+        "tag": "Rhetoric"
+      },
+      {
+        "q": "Which is an ad hominem fallacy?",
+        "opts": [
+          "Rejecting a claim by attacking the claimant’s character instead of addressing evidence",
+          "Testing a claim with data",
+          "Identifying a valid counterexample",
+          "Distinguishing correlation from causation"
+        ],
+        "ans": 0,
+        "tag": "Fallacies"
+      },
+      {
+        "q": "A communicator presents only two options when several viable alternatives exist. This is:",
+        "opts": [
+          "False dilemma",
+          "Straw man",
+          "Post hoc",
+          "Appeal to authority"
+        ],
+        "ans": 0,
+        "tag": "Fallacies"
+      },
+      {
+        "q": "A speaker misrepresents an opponent’s nuanced position as an extreme claim and refutes that version. This is:",
+        "opts": [
+          "Straw man",
+          "Ad hominem",
+          "Slippery slope necessarily",
+          "Appeal to popularity"
+        ],
+        "ans": 0,
+        "tag": "Fallacies"
+      },
+      {
+        "q": "Which practice strengthens argument quality?",
+        "opts": [
+          "State claim, provide relevant evidence, explain warrant, and address counterarguments",
+          "Use confident tone instead of proof",
+          "Hide assumptions",
+          "Attack dissenters"
+        ],
+        "ans": 0,
+        "tag": "Argumentation"
+      },
+      {
+        "q": "A statistic is technically accurate but uses a misleading denominator. The problem is:",
+        "opts": [
+          "Numerical framing and deceptive contextualization",
+          "A valid inference automatically",
+          "No ethical concern",
+          "Only nonverbal communication"
+        ],
+        "ans": 0,
+        "tag": "Data Communication"
+      },
+      {
+        "q": "A communicator distinguishes fact, interpretation, and value judgment. This improves:",
+        "opts": [
+          "Epistemic clarity and critical evaluation",
           "Noise",
-          "Gatekeeping"
+          "Audience passivity",
+          "Message ambiguity"
         ],
         "ans": 0,
-        "tag": "Design"
-      },
-      {
-        "q": "A meeting’s minutes record decisions, owners, and deadlines. They serve as:",
-        "opts": [
-          "A durable shared reference that reduces memory ambiguity",
-          "A replacement for all dialogue",
-          "A nonverbal signal",
-          "A mass-media effect"
-        ],
-        "ans": 0,
-        "tag": "Organizational"
-      },
-      {
-        "q": "In a high-context communication setting, meaning may rely more heavily on:",
-        "opts": [
-          "Relational context and implicit cues",
-          "Explicit words alone in every case",
-          "Technical bandwidth",
-          "Only written codes"
-        ],
-        "ans": 0,
-        "tag": "Culture"
-      },
-      {
-        "q": "A low-context message style typically favors:",
-        "opts": [
-          "Explicit verbal detail and direct articulation",
-          "Unspoken assumptions only",
-          "Ambiguous references",
-          "Silence as sole code"
-        ],
-        "ans": 0,
-        "tag": "Culture"
-      },
-      {
-        "q": "A communication plan maps audience segments, objectives, channels, messages, and evaluation indicators. It is best understood as:",
-        "opts": [
-          "Strategic communication planning",
-          "Noise diagnosis alone",
-          "A single encoding act",
-          "A feedback-free model"
-        ],
-        "ans": 0,
-        "tag": "Planning"
-      },
-      {
-        "q": "A team closes a feedback loop by reporting what input was received, what changed, and what could not change. This is:",
-        "opts": [
-          "Responsive accountability",
-          "Gatekeeping without explanation",
-          "Selective perception",
-          "Channel switching"
-        ],
-        "ans": 0,
-        "tag": "Feedback"
+        "tag": "Critical Thinking"
       }
     ]
   }
