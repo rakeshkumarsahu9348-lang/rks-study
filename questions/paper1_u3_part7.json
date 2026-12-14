@@ -1,0 +1,318 @@
+{
+"app": "RKS study (UGC/NET/JRF)",
+"paperKey": "paper1",
+"unitNumber": 3,
+"unitTitle": "Unit 3: Comprehension (Part 7: Sets 31-35 Assertion-Reason)",
+"sets": {
+"31": [
+{
+"q": "Assertion (A): Active reading comprehension requires identifying the author's underlying assumptions and tone alongside literal facts.\nReason (R): In UGC NET exams, inference and tone-based questions test whether a reader grasps implied meaning rather than merely matching surface keywords.",
+"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"ans": 0,
+"tag": "Assertion-Reason • Reading Strategy"
+},
+{
+"q": "Assertion (A): During a Reading Comprehension test, readers should bring in outside personal opinions to override facts explicitly stated in the passage.\nReason (R): Valid comprehension answers must be strictly grounded in textual evidence and logical deductions permitted by the passage.",
+"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"ans": 3,
+"tag": "Assertion-Reason • Textual Evidence"
+},
+{
+"q": "Assertion (A): Determining the meaning of an unfamiliar word in a passage depends heavily on surrounding context clues.\nReason (R): Many English words carry multiple dictionary meanings, and only the sentence context reveals the author's intended sense.",
+"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"ans": 0,
+"tag": "Assertion-Reason • Vocabulary in Context"
+},
+{
+"q": "Assertion (A): A good title for a comprehension passage should capture its overarching central theme rather than a minor supporting detail.\nReason (R): Choosing an overly narrow detail as the title misrepresents the scope and primary purpose of the entire passage.",
+"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"ans": 0,
+"tag": "Assertion-Reason • Main Idea"
+},
+{
+"q": "Assertion (A): Transition words such as 'however', 'nevertheless', and 'conversely' signal a continuation of the exact same argument without contrast.\nReason (R): Contrastive discourse markers alert the reader to a shift, qualification, or counterargument in the passage's reasoning.",
+"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"ans": 3,
+"tag": "Assertion-Reason • Discourse Markers"
+},
+{
+"q": "Assertion (A): Skimming and scanning serve identical cognitive functions during academic reading.\nReason (R): Skimming quickly captures the general gist of a text, whereas scanning locates specific facts, dates, or numbers.",
+"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"ans": 3,
+"tag": "Assertion-Reason • Reading Techniques"
+},
+{
+"q": "Assertion (A): Extreme answer choices containing absolute words like 'always', 'never', or 'completely' are frequently incorrect in nuanced academic passages.\nReason (R): Scholarly authors typically qualify their arguments with measured evidence rather than sweeping, unsubstantiated absolutes.",
+"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"ans": 0,
+"tag": "Assertion-Reason • Option Elimination"
+},
+{
+"q": "Assertion (A): Recognizing an author's 'satirical' tone requires noticing irony, exaggeration, or ridicule used to critique human folly.\nReason (R): Taking satirical statements literally leads to a complete misinterpretation of the author's true message.",
+"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"ans": 0,
+"tag": "Assertion-Reason • Tone & Irony"
+},
+{
+"q": "Assertion (A): Reading the questions briefly before reading a dense passage can sharpen selective attention.\nReason (R): Knowing what analytical targets to look for helps the reader mentally flag key arguments and structural shifts while reading.",
+"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"ans": 0,
+"tag": "Assertion-Reason • Exam Strategy"
+},
+{
+"q": "Assertion (A): Paraphrasing complex sentences in one's own words confirms genuine comprehension.\nReason (R): Translating ideas into fresh phrasing requires processing underlying semantic relationships rather than passive visual recognition.",
+"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"ans": 0,
+"tag": "Assertion-Reason • Deep Comprehension"
+}
+],
+"32": [
+{
+"q": "Assertion (A): Open-access digital repositories alone cannot guarantee educational equity in rural regions.\nReason (R): Meaningful access also requires affordable broadband infrastructure, multilingual interfaces, and critical information literacy.",
+"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"ans": 0,
+"tag": "Assertion-Reason • Digital Equity"
+},
+{
+"q": "Assertion (A): Sacred Groves in India demonstrate that cultural traditions can play a vital role in biodiversity conservation.\nReason (R): Community-enforced customary taboos against logging and hunting protected virgin forest patches long before statutory wildlife laws.",
+"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"ans": 0,
+"tag": "Assertion-Reason • Ecological Heritage"
+},
+{
+"q": "Assertion (A): Peer review eliminates every single error and fraudulent claim from academic literature permanently.\nReason (R): Reviewer fatigue, confirmation bias toward positive results, and predatory journals remain ongoing challenges requiring transparency and data sharing.",
+"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"ans": 3,
+"tag": "Assertion-Reason • Scholarly Publishing"
+},
+{
+"q": "Assertion (A): Beginning primary education in a child's mother tongue slows down conceptual understanding.\nReason (R): Familiar home languages act as cognitive bridges, enabling children to grasp foundational concepts deeply before adding other languages.",
+"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"ans": 3,
+"tag": "Assertion-Reason • Multilingual Education"
+},
+{
+"q": "Assertion (A): A Circular Economy decouples economic prosperity from environmental degradation.\nReason (R): Designing products for durability, modular repair, and closed-loop recycling transforms industrial waste into valuable raw feedstock.",
+"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"ans": 0,
+"tag": "Assertion-Reason • Sustainability"
+},
+{
+"q": "Assertion (A): Citizen science projects expand the geographic reach of ecological monitoring far beyond what small university teams can cover alone.\nReason (R): Trained volunteers using mobile apps and low-cost sensors gather widespread data on birds, water quality, and weather.",
+"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"ans": 0,
+"tag": "Assertion-Reason • Citizen Science"
+},
+{
+"q": "Assertion (A): Sacrificing nightly sleep during exam weeks strengthens long-term memory consolidation.\nReason (R): During deep slow-wave and REM sleep, the brain transfers fragile memories from the hippocampus to the neocortex and clears metabolic waste.",
+"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"ans": 3,
+"tag": "Assertion-Reason • Cognitive Neuroscience"
+},
+{
+"q": "Assertion (A): Traditional Indian vernacular architecture offers valuable lessons for modern low-energy green buildings.\nReason (R): Features like stone jalis, shaded courtyards, and steep overhanging roofs utilize passive cooling and climate adaptation without heavy electricity use.",
+"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"ans": 0,
+"tag": "Assertion-Reason • Sustainable Design"
+},
+{
+"q": "Assertion (A): Access to digital payment apps like UPI automatically protects rural users from financial fraud.\nReason (R): Without practical financial literacy on interest rates, budgeting, and phishing scams, first-time digital users remain vulnerable to exploitation.",
+"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"ans": 3,
+"tag": "Assertion-Reason • Financial Inclusion"
+},
+{
+"q": "Assertion (A): Uninterrupted 'deep reading' is essential for mastering complex philosophical and scientific texts.\nReason (R): Unlike superficial skimming for keywords, deep reading engages inferential reasoning, analogical thinking, and critical questioning.",
+"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"ans": 0,
+"tag": "Assertion-Reason • Deep Reading"
+}
+],
+"33": [
+{
+"q": "Assertion (A): Redesigning university assessments around oral defenses and iterative drafts helps preserve academic integrity in the age of Generative AI.\nReason (R): Live oral questioning and staged progress reviews verify genuine student reasoning while allowing ethical use of AI for brainstorming.",
+"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"ans": 0,
+"tag": "Assertion-Reason • AI & Education"
+},
+{
+"q": "Assertion (A): Urban Heat Islands make densely built cities cooler at night than surrounding rural farmlands.\nReason (R): Dark asphalt roofs, concrete surfaces, vehicle exhaust, and loss of tree canopy trap solar heat during the day and radiate it slowly at night.",
+"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"ans": 3,
+"tag": "Assertion-Reason • Urban Ecology"
+},
+{
+"q": "Assertion (A): Safeguarding intangible cultural heritage requires supporting living folk artists rather than merely storing recordings in museums.\nReason (R): Oral traditions stay vibrant only when communities actively practice, adapt, and transmit them across generations.",
+"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"ans": 0,
+"tag": "Assertion-Reason • Cultural Heritage"
+},
+{
+"q": "Assertion (A): Policy 'nudges' in behavioral economics steer citizens toward beneficial choices while preserving freedom of choice.\nReason (R): Thoughtful choice architecture—such as opt-out retirement savings or healthy food placement—overcomes human inertia without rigid coercion.",
+"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"ans": 0,
+"tag": "Assertion-Reason • Behavioral Economics"
+},
+{
+"q": "Assertion (A): Draining coastal mangrove wetlands for real estate reduces flood risks during cyclones.\nReason (R): Wetlands act as natural sponges that absorb monsoon runoff, recharge groundwater, and buffer coastal settlements against storm surges.",
+"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"ans": 3,
+"tag": "Assertion-Reason • Wetland Ecology"
+},
+{
+"q": "Assertion (A): Even millimeter-sized orbital debris poses a severe hazard to active spacecraft in low-Earth orbit.\nReason (R): At orbital speeds exceeding 28,000 km/h, tiny fragments carry immense kinetic energy capable of puncturing pressurized modules.",
+"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"ans": 0,
+"tag": "Assertion-Reason • Space Sustainability"
+},
+{
+"q": "Assertion (A): Indigenous millets are well suited for both climate-resilient farming and public nutrition.\nReason (R): Millets thrive in semi-arid soils with minimal rainfall while providing rich dietary fiber, iron, calcium, and slow-digesting carbohydrates.",
+"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"ans": 0,
+"tag": "Assertion-Reason • Sustainable Agriculture"
+},
+{
+"q": "Assertion (A): The extinction of an indigenous language represents a loss solely to dictionary compilers.\nReason (R): Every language encodes irreplaceable ecological knowledge, oral history, and unique ways of understanding human kinship and time.",
+"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"ans": 3,
+"tag": "Assertion-Reason • Linguistic Diversity"
+},
+{
+"q": "Assertion (A): Empathetic, clear physician communication is itself a meaningful therapeutic factor in patient care.\nReason (R): Patient trust and positive expectation can trigger beneficial neurochemical responses (placebo), whereas alarmist communication can induce negative symptoms (nocebo).",
+"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"ans": 0,
+"tag": "Assertion-Reason • Medical Psychology"
+},
+{
+"q": "Assertion (A): Ancient Kalingan maritime voyages across the Bay of Bengal fostered enduring cultural links with Southeast Asia.\nReason (R): Sailing with seasonal monsoon winds, Kalingan Sadhabas carried Indian scripts, architectural motifs, and philosophical traditions alongside trade goods.",
+"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"ans": 0,
+"tag": "Assertion-Reason • Maritime History"
+}
+],
+"34": [
+{
+"q": "Assertion (A): Reviving traditional water-harvesting systems like baolis, erys, and bandhas strengthens modern drought resilience.\nReason (R): Decentralized community-managed structures capture seasonal monsoon runoff, prevent soil erosion, and recharge shallow aquifers.",
+"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"ans": 0,
+"tag": "Assertion-Reason • Water Conservation"
+},
+{
+"q": "Assertion (A): Late-night exposure to blue light from digital screens has no effect on human circadian rhythms.\nReason (R): The brain's suprachiasmatic nucleus regulates hormone secretion and sleep-wake cycles directly in response to light and darkness cues.",
+"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"ans": 3,
+"tag": "Assertion-Reason • Circadian Biology"
+},
+{
+"q": "Assertion (A): Microplastics entering ocean food webs ultimately pose health concerns for human seafood consumers.\nReason (R): Zooplankton and small fish ingest plankton-sized plastic fragments, which then bioaccumulate along with adsorbed toxins up the marine food chain.",
+"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"ans": 0,
+"tag": "Assertion-Reason • Marine Ecology"
+},
+{
+"q": "Assertion (A): The Socratic method cultivates intellectual humility and analytical rigor among students.\nReason (R): Disciplined, open-ended questioning uncovers hidden assumptions and encourages learners to revise beliefs when confronted with stronger evidence.",
+"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"ans": 0,
+"tag": "Assertion-Reason • Socratic Inquiry"
+},
+{
+"q": "Assertion (A): Decentralized solar microgrids offer a practical alternative to extending high-voltage power lines into rugged remote villages.\nReason (R): Combining local solar generation with battery storage reliably powers rural clinics, digital classrooms, cold storage, and irrigation without grid-extension losses.",
+"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"ans": 0,
+"tag": "Assertion-Reason • Clean Energy"
+},
+{
+"q": "Assertion (A): In reading comprehension, an 'inference' is a wild guess completely unsupported by the passage.\nReason (R): A valid inference is a logical conclusion derived from combining stated textual clues with sound reasoning.",
+"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"ans": 3,
+"tag": "Assertion-Reason • Inference Logic"
+},
+{
+"q": "Assertion (A): Identifying the topic sentence of each paragraph helps map the logical flow of an argumentative passage.\nReason (R): Topic sentences typically state the core claim of a paragraph, which subsequent sentences elaborate with evidence or examples.",
+"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"ans": 0,
+"tag": "Assertion-Reason • Paragraph Structure"
+},
+{
+"q": "Assertion (A): An author's 'objective' tone is characterized by neutral, evidence-based language free from emotional bias.\nReason (R): Scientific and encyclopedia passages prioritize factual accuracy and balanced exposition over personal persuasion.",
+"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"ans": 0,
+"tag": "Assertion-Reason • Authorial Tone"
+},
+{
+"q": "Assertion (A): Concessive clauses starting with 'Although' or 'While' indicate that the author completely agrees with the opposing viewpoint.\nReason (R): Concessive clauses acknowledge a partial truth or counter-consideration before asserting the author's main thesis.",
+"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"ans": 3,
+"tag": "Assertion-Reason • Syntax & Meaning"
+},
+{
+"q": "Assertion (A): Analogies and metaphors in expository passages help clarify unfamiliar abstract ideas.\nReason (R): Comparing a novel concept to a familiar everyday object (such as comparing wetlands to sponges) builds immediate conceptual understanding.",
+"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"ans": 0,
+"tag": "Assertion-Reason • Figurative Language"
+}
+],
+"35": [
+{
+"q": "Assertion (A): Critical readers distinguish between verifiable empirical facts and an author's value judgments.\nReason (R): Confusing subjective opinions with objective facts weakens analytical evaluation of persuasive texts.",
+"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"ans": 0,
+"tag": "Assertion-Reason • Critical Reading"
+},
+{
+"q": "Assertion (A): A conclusion that reverses the cause-and-effect relationship stated in a passage is a classic comprehension trap.\nReason (R): Careful tracking of causal connectors like 'because', 'therefore', and 'consequently' prevents reversing cause and effect.",
+"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"ans": 0,
+"tag": "Assertion-Reason • Causal Reasoning"
+},
+{
+"q": "Assertion (A): Pronoun resolution (identifying what 'it', 'they', or 'this' refers to) is trivial and never affects comprehension accuracy.\nReason (R): Misidentifying the antecedent of a pronoun in complex multi-clause sentences frequently causes readers to attribute an action to the wrong subject.",
+"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"ans": 3,
+"tag": "Assertion-Reason • Cohesion & Reference"
+},
+{
+"q": "Assertion (A): Strengthening an author's argument requires finding new evidence that supports the passage's underlying assumption.\nReason (R): Conversely, weakening an argument involves exposing a flaw, counterexample, or alternative explanation that undermines the assumption.",
+"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"ans": 1,
+"tag": "Assertion-Reason • Argument Analysis"
+},
+{
+"q": "Assertion (A): Out-of-scope answer choices often use exact buzzwords copied from the passage to trick hasty readers.\nReason (R): Even if an option contains familiar words from the text, it is incorrect if it distorts the passage's actual relationship or introduces unstated claims.",
+"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"ans": 0,
+"tag": "Assertion-Reason • Distractor Analysis"
+},
+{
+"q": "Assertion (A): Prior background knowledge of a subject can sometimes bias a test-taker during Reading Comprehension.\nReason (R): A reader may mistakenly select an answer that is true in the real world rather than what is specifically supported by the given passage.",
+"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"ans": 0,
+"tag": "Assertion-Reason • Reading Discipline"
+},
+{
+"q": "Assertion (A): Summarizing a 300-word passage into a single crisp sentence trains high-level synthesis skills.\nReason (R): Effective synthesis requires separating the core thesis from illustrative examples and minor qualifiers.",
+"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"ans": 0,
+"tag": "Assertion-Reason • Synthesis"
+},
+{
+"q": "Assertion (A): Rhetorical questions in an essay are asked because the author genuinely does not know the answer.\nReason (R): Authors use rhetorical questions as a stylistic device to engage readers and emphasize an obvious or persuasive point.",
+"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"ans": 3,
+"tag": "Assertion-Reason • Rhetorical Devices"
+},
+{
+"q": "Assertion (A): Consistent daily practice with diverse passages (science, philosophy, economics, environment) improves UGC NET Paper 1 speed and accuracy.\nReason (R): Exposure to varied disciplinary vocabularies and rhetorical structures reduces cognitive friction during timed exams.",
+"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"ans": 0,
+"tag": "Assertion-Reason • Exam Mastery"
+},
+{
+"q": "Assertion (A): True reading literacy in higher education goes beyond decoding words to questioning, evaluating, and applying ideas ethically.\nReason (R): Reflective engagement with texts transforms passive information consumers into independent critical thinkers.",
+"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"ans": 0,
+"tag": "Assertion-Reason • Higher Ed Literacy"
+}
+]
+}
+}
