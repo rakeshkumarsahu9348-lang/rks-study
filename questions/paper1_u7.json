@@ -1,0 +1,432 @@
+{
+"app": "RKS study (UGC/NET/JRF)",
+"paperKey": "paper1",
+"unitNumber": 7,
+"unitTitle": "Unit 7: Data Interpretation",
+"totalSets": 30,
+"sets": {
+"1": [
+{
+"passageTitle": "📊 Table 1: Student Enrollment Across 4 College Streams (2021–2024)",
+"passage": "Year | Arts | Science | Commerce | IT | Total || 2021: Arts=200, Science=150, Commerce=100, IT=50 (Total=500) || 2022: Arts=240, Science=180, Commerce=120, IT=60 (Total=600) || 2023: Arts=250, Science=200, Commerce=150, IT=100 (Total=700) || 2024: Arts=310, Science=270, Commerce=130, IT=90 (Total=800).",
+"q": "What is the total number of students enrolled across all four streams in the year 2023?",
+"opts": [
+"650",
+"700",
+"750",
+"800"
+],
+"ans": 1,
+"tag": "Table DI"
+},
+{
+"passageTitle": "📊 Table 1: Student Enrollment Across 4 College Streams (2021–2024)",
+"passage": "Year | Arts | Science | Commerce | IT | Total || 2021: Arts=200, Science=150, Commerce=100, IT=50 (Total=500) || 2022: Arts=240, Science=180, Commerce=120, IT=60 (Total=600) || 2023: Arts=250, Science=200, Commerce=150, IT=100 (Total=700) || 2024: Arts=310, Science=270, Commerce=130, IT=90 (Total=800).",
+"q": "What is the average annual enrollment in the Arts stream from 2021 to 2024?",
+"opts": [
+"240",
+"250",
+"260",
+"275"
+],
+"ans": 1,
+"tag": "Average DI"
+},
+{
+"passageTitle": "📊 Table 1: Student Enrollment Across 4 College Streams (2021–2024)",
+"passage": "Year | Arts | Science | Commerce | IT | Total || 2021: Arts=200, Science=150, Commerce=100, IT=50 (Total=500) || 2022: Arts=240, Science=180, Commerce=120, IT=60 (Total=600) || 2023: Arts=250, Science=200, Commerce=150, IT=100 (Total=700) || 2024: Arts=310, Science=270, Commerce=130, IT=90 (Total=800).",
+"q": "What is the percentage increase in total college enrollment from 2021 to 2024?",
+"opts": [
+"50%",
+"55%",
+"60%",
+"65%"
+],
+"ans": 2,
+"tag": "Percentage Growth"
+},
+{
+"passageTitle": "📊 Table 1: Student Enrollment Across 4 College Streams (2021–2024)",
+"passage": "Year | Arts | Science | Commerce | IT | Total || 2021: Arts=200, Science=150, Commerce=100, IT=50 (Total=500) || 2022: Arts=240, Science=180, Commerce=120, IT=60 (Total=600) || 2023: Arts=250, Science=200, Commerce=150, IT=100 (Total=700) || 2024: Arts=310, Science=270, Commerce=130, IT=90 (Total=800).",
+"q": "What is the ratio of total Science students to total Commerce students over all four years combined?",
+"opts": [
+"8 : 5",
+"5 : 8",
+"4 : 3",
+"7 : 5"
+],
+"ans": 0,
+"tag": "Ratio DI"
+},
+{
+"passageTitle": "📊 Table 1: Student Enrollment Across 4 College Streams (2021–2024)",
+"passage": "Year | Arts | Science | Commerce | IT | Total || 2021: Arts=200, Science=150, Commerce=100, IT=50 (Total=500) || 2022: Arts=240, Science=180, Commerce=120, IT=60 (Total=600) || 2023: Arts=250, Science=200, Commerce=150, IT=100 (Total=700) || 2024: Arts=310, Science=270, Commerce=130, IT=90 (Total=800).",
+"q": "In the year 2022, what percentage of the total enrolled students chose the Arts stream?",
+"opts": [
+"35%",
+"40%",
+"45%",
+"48%"
+],
+"ans": 1,
+"tag": "Percentage Share"
+},
+{
+"passageTitle": "📊 Table 1: Student Enrollment Across 4 College Streams (2021–2024)",
+"passage": "Year | Arts | Science | Commerce | IT | Total || 2021: Arts=200, Science=150, Commerce=100, IT=50 (Total=500) || 2022: Arts=240, Science=180, Commerce=120, IT=60 (Total=600) || 2023: Arts=250, Science=200, Commerce=150, IT=100 (Total=700) || 2024: Arts=310, Science=270, Commerce=130, IT=90 (Total=800).",
+"q": "What is the difference between the total 4-year enrollment in Arts and the total 4-year enrollment in IT?",
+"opts": [
+"600",
+"650",
+"700",
+"750"
+],
+"ans": 2,
+"tag": "Difference DI"
+},
+{
+"passageTitle": "📊 Table 1: Student Enrollment Across 4 College Streams (2021–2024)",
+"passage": "Year | Arts | Science | Commerce | IT | Total || 2021: Arts=200, Science=150, Commerce=100, IT=50 (Total=500) || 2022: Arts=240, Science=180, Commerce=120, IT=60 (Total=600) || 2023: Arts=250, Science=200, Commerce=150, IT=100 (Total=700) || 2024: Arts=310, Science=270, Commerce=130, IT=90 (Total=800).",
+"q": "In which year did IT enrollment record the highest percentage growth compared to the immediately preceding year?",
+"opts": [
+"2021",
+"2022",
+"2023",
+"2024"
+],
+"ans": 2,
+"tag": "Growth Rate"
+},
+{
+"passageTitle": "📊 Table 1: Student Enrollment Across 4 College Streams (2021–2024)",
+"passage": "Year | Arts | Science | Commerce | IT | Total || 2021: Arts=200, Science=150, Commerce=100, IT=50 (Total=500) || 2022: Arts=240, Science=180, Commerce=120, IT=60 (Total=600) || 2023: Arts=250, Science=200, Commerce=150, IT=100 (Total=700) || 2024: Arts=310, Science=270, Commerce=130, IT=90 (Total=800).",
+"q": "Science enrollment in 2024 is what percentage more than Science enrollment in 2021?",
+"opts": [
+"60%",
+"75%",
+"80%",
+"85%"
+],
+"ans": 2,
+"tag": "Percentage Change"
+},
+{
+"passageTitle": "📊 Table 1: Student Enrollment Across 4 College Streams (2021–2024)",
+"passage": "Year | Arts | Science | Commerce | IT | Total || 2021: Arts=200, Science=150, Commerce=100, IT=50 (Total=500) || 2022: Arts=240, Science=180, Commerce=120, IT=60 (Total=600) || 2023: Arts=250, Science=200, Commerce=150, IT=100 (Total=700) || 2024: Arts=310, Science=270, Commerce=130, IT=90 (Total=800).",
+"q": "What is the average enrollment per stream in the year 2024?",
+"opts": [
+"180",
+"190",
+"200",
+"210"
+],
+"ans": 2,
+"tag": "Average DI"
+},
+{
+"passageTitle": "📊 Table 1: Student Enrollment Across 4 College Streams (2021–2024)",
+"passage": "Year | Arts | Science | Commerce | IT | Total || 2021: Arts=200, Science=150, Commerce=100, IT=50 (Total=500) || 2022: Arts=240, Science=180, Commerce=120, IT=60 (Total=600) || 2023: Arts=250, Science=200, Commerce=150, IT=100 (Total=700) || 2024: Arts=310, Science=270, Commerce=130, IT=90 (Total=800).",
+"q": "What is the ratio of IT students to Commerce students in the year 2023?",
+"opts": [
+"2 : 3",
+"3 : 2",
+"1 : 2",
+"3 : 5"
+],
+"ans": 0,
+"tag": "Ratio DI"
+}
+],
+"2": [
+{
+"passageTitle": "📈 Table 2: Monthly Income & Expenditure of a Company (in ₹ Lakhs)",
+"passage": "Month | Income | Expenditure || January: Income=40, Expenditure=30 || February: Income=50, Expenditure=35 || March: Income=60, Expenditure=40 || April: Income=45, Expenditure=45 || May: Income=55, Expenditure=30. (Note: Profit = Income - Expenditure; Profit % = [Profit / Expenditure] × 100).",
+"q": "What is the total Income of the company across all five months (January to May)?",
+"opts": [
+"₹240 Lakhs",
+"₹250 Lakhs",
+"₹260 Lakhs",
+"₹275 Lakhs"
+],
+"ans": 1,
+"tag": "Sum DI"
+},
+{
+"passageTitle": "📈 Table 2: Monthly Income & Expenditure of a Company (in ₹ Lakhs)",
+"passage": "Month | Income | Expenditure || January: Income=40, Expenditure=30 || February: Income=50, Expenditure=35 || March: Income=60, Expenditure=40 || April: Income=45, Expenditure=45 || May: Income=55, Expenditure=30. (Note: Profit = Income - Expenditure; Profit % = [Profit / Expenditure] × 100).",
+"q": "What is the average monthly Expenditure of the company from January to May?",
+"opts": [
+"₹34 Lakhs",
+"₹35 Lakhs",
+"₹36 Lakhs",
+"₹38 Lakhs"
+],
+"ans": 2,
+"tag": "Average DI"
+},
+{
+"passageTitle": "📈 Table 2: Monthly Income & Expenditure of a Company (in ₹ Lakhs)",
+"passage": "Month | Income | Expenditure || January: Income=40, Expenditure=30 || February: Income=50, Expenditure=35 || March: Income=60, Expenditure=40 || April: Income=45, Expenditure=45 || May: Income=55, Expenditure=30. (Note: Profit = Income - Expenditure; Profit % = [Profit / Expenditure] × 100).",
+"q": "In which month did the company earn the highest absolute Profit?",
+"opts": [
+"February",
+"March",
+"April",
+"May"
+],
+"ans": 3,
+"tag": "Profit Analysis"
+},
+{
+"passageTitle": "📈 Table 2: Monthly Income & Expenditure of a Company (in ₹ Lakhs)",
+"passage": "Month | Income | Expenditure || January: Income=40, Expenditure=30 || February: Income=50, Expenditure=35 || March: Income=60, Expenditure=40 || April: Income=45, Expenditure=45 || May: Income=55, Expenditure=30. (Note: Profit = Income - Expenditure; Profit % = [Profit / Expenditure] × 100).",
+"q": "What is the Profit percentage of the company in March?",
+"opts": [
+"40%",
+"45%",
+"50%",
+"60%"
+],
+"ans": 2,
+"tag": "Profit Percentage"
+},
+{
+"passageTitle": "📈 Table 2: Monthly Income & Expenditure of a Company (in ₹ Lakhs)",
+"passage": "Month | Income | Expenditure || January: Income=40, Expenditure=30 || February: Income=50, Expenditure=35 || March: Income=60, Expenditure=40 || April: Income=45, Expenditure=45 || May: Income=55, Expenditure=30. (Note: Profit = Income - Expenditure; Profit % = [Profit / Expenditure] × 100).",
+"q": "What is the ratio of Total Income to Total Expenditure over the five-month period?",
+"opts": [
+"25 : 18",
+"18 : 25",
+"5 : 4",
+"25 : 19"
+],
+"ans": 0,
+"tag": "Ratio DI"
+},
+{
+"passageTitle": "📈 Table 2: Monthly Income & Expenditure of a Company (in ₹ Lakhs)",
+"passage": "Month | Income | Expenditure || January: Income=40, Expenditure=30 || February: Income=50, Expenditure=35 || March: Income=60, Expenditure=40 || April: Income=45, Expenditure=45 || May: Income=55, Expenditure=30. (Note: Profit = Income - Expenditure; Profit % = [Profit / Expenditure] × 100).",
+"q": "By what percentage did the company's Income increase from January to March?",
+"opts": [
+"40%",
+"45%",
+"50%",
+"60%"
+],
+"ans": 2,
+"tag": "Percentage Growth"
+},
+{
+"passageTitle": "📈 Table 2: Monthly Income & Expenditure of a Company (in ₹ Lakhs)",
+"passage": "Month | Income | Expenditure || January: Income=40, Expenditure=30 || February: Income=50, Expenditure=35 || March: Income=60, Expenditure=40 || April: Income=45, Expenditure=45 || May: Income=55, Expenditure=30. (Note: Profit = Income - Expenditure; Profit % = [Profit / Expenditure] × 100).",
+"q": "In which month did the company break even (neither profit nor loss)?",
+"opts": [
+"January",
+"February",
+"April",
+"May"
+],
+"ans": 2,
+"tag": "Profit Analysis"
+},
+{
+"passageTitle": "📈 Table 2: Monthly Income & Expenditure of a Company (in ₹ Lakhs)",
+"passage": "Month | Income | Expenditure || January: Income=40, Expenditure=30 || February: Income=50, Expenditure=35 || March: Income=60, Expenditure=40 || April: Income=45, Expenditure=45 || May: Income=55, Expenditure=30. (Note: Profit = Income - Expenditure; Profit % = [Profit / Expenditure] × 100).",
+"q": "What is the total Profit earned by the company across all five months combined?",
+"opts": [
+"₹60 Lakhs",
+"₹65 Lakhs",
+"₹70 Lakhs",
+"₹75 Lakhs"
+],
+"ans": 2,
+"tag": "Profit Analysis"
+},
+{
+"passageTitle": "📈 Table 2: Monthly Income & Expenditure of a Company (in ₹ Lakhs)",
+"passage": "Month | Income | Expenditure || January: Income=40, Expenditure=30 || February: Income=50, Expenditure=35 || March: Income=60, Expenditure=40 || April: Income=45, Expenditure=45 || May: Income=55, Expenditure=30. (Note: Profit = Income - Expenditure; Profit % = [Profit / Expenditure] × 100).",
+"q": "In January, Expenditure was what percentage of Income?",
+"opts": [
+"70%",
+"75%",
+"80%",
+"65%"
+],
+"ans": 1,
+"tag": "Percentage DI"
+},
+{
+"passageTitle": "📈 Table 2: Monthly Income & Expenditure of a Company (in ₹ Lakhs)",
+"passage": "Month | Income | Expenditure || January: Income=40, Expenditure=30 || February: Income=50, Expenditure=35 || March: Income=60, Expenditure=40 || April: Income=45, Expenditure=45 || May: Income=55, Expenditure=30. (Note: Profit = Income - Expenditure; Profit % = [Profit / Expenditure] × 100).",
+"q": "What is the difference between the average monthly Income and the average monthly Expenditure?",
+"opts": [
+"₹12 Lakhs",
+"₹14 Lakhs",
+"₹15 Lakhs",
+"₹16 Lakhs"
+],
+"ans": 1,
+"tag": "Average Difference"
+}
+],
+"3": [
+{
+"passageTitle": "🥧 Table 3: Monthly Household Budget Distribution (Total Budget = ₹40,000)",
+"passage": "Category-wise Share of ₹40,000 Monthly Budget: Food = 30% | House Rent = 25% | Education = 15% | Transport = 10% | Savings = 12% | Miscellaneous = 8% (Total = 100%).",
+"q": "How much money does the household spend on Food every month?",
+"opts": [
+"₹10,000",
+"₹11,000",
+"₹12,000",
+"₹14,000"
+],
+"ans": 2,
+"tag": "Pie Chart DI"
+},
+{
+"passageTitle": "🥧 Table 3: Monthly Household Budget Distribution (Total Budget = ₹40,000)",
+"passage": "Category-wise Share of ₹40,000 Monthly Budget: Food = 30% | House Rent = 25% | Education = 15% | Transport = 10% | Savings = 12% | Miscellaneous = 8% (Total = 100%).",
+"q": "What is the combined monthly expenditure on House Rent and Education?",
+"opts": [
+"₹14,000",
+"₹15,000",
+"₹16,000",
+"₹18,000"
+],
+"ans": 2,
+"tag": "Pie Chart DI"
+},
+{
+"passageTitle": "🥧 Table 3: Monthly Household Budget Distribution (Total Budget = ₹40,000)",
+"passage": "Category-wise Share of ₹40,000 Monthly Budget: Food = 30% | House Rent = 25% | Education = 15% | Transport = 10% | Savings = 12% | Miscellaneous = 8% (Total = 100%).",
+"q": "What is the difference between the monthly amount spent on Food and the monthly amount kept as Savings?",
+"opts": [
+"₹6,800",
+"₹7,200",
+"₹7,600",
+"₹8,000"
+],
+"ans": 1,
+"tag": "Difference DI"
+},
+{
+"passageTitle": "🥧 Table 3: Monthly Household Budget Distribution (Total Budget = ₹40,000)",
+"passage": "Category-wise Share of ₹40,000 Monthly Budget: Food = 30% | House Rent = 25% | Education = 15% | Transport = 10% | Savings = 12% | Miscellaneous = 8% (Total = 100%).",
+"q": "If this budget is represented on a Pie Chart, what is the central angle corresponding to House Rent (25%)?",
+"opts": [
+"72°",
+"80°",
+"90°",
+"108°"
+],
+"ans": 2,
+"tag": "Central Angle"
+},
+{
+"passageTitle": "🥧 Table 3: Monthly Household Budget Distribution (Total Budget = ₹40,000)",
+"passage": "Category-wise Share of ₹40,000 Monthly Budget: Food = 30% | House Rent = 25% | Education = 15% | Transport = 10% | Savings = 12% | Miscellaneous = 8% (Total = 100%).",
+"q": "What is the central angle in a Pie Chart for the Education category (15%)?",
+"opts": [
+"45°",
+"54°",
+"60°",
+"36°"
+],
+"ans": 1,
+"tag": "Central Angle"
+},
+{
+"passageTitle": "🥧 Table 3: Monthly Household Budget Distribution (Total Budget = ₹40,000)",
+"passage": "Category-wise Share of ₹40,000 Monthly Budget: Food = 30% | House Rent = 25% | Education = 15% | Transport = 10% | Savings = 12% | Miscellaneous = 8% (Total = 100%).",
+"q": "What is the ratio of monthly expenditure on Education to monthly expenditure on Transport?",
+"opts": [
+"3 : 2",
+"2 : 3",
+"5 : 3",
+"4 : 3"
+],
+"ans": 0,
+"tag": "Ratio DI"
+},
+{
+"passageTitle": "🥧 Table 3: Monthly Household Budget Distribution (Total Budget = ₹40,000)",
+"passage": "Category-wise Share of ₹40,000 Monthly Budget: Food = 30% | House Rent = 25% | Education = 15% | Transport = 10% | Savings = 12% | Miscellaneous = 8% (Total = 100%).",
+"q": "Expenditure on Miscellaneous (8%) is what percentage of expenditure on Transport (10%)?",
+"opts": [
+"75%",
+"80%",
+"85%",
+"90%"
+],
+"ans": 1,
+"tag": "Percentage Comparison"
+},
+{
+"passageTitle": "🥧 Table 3: Monthly Household Budget Distribution (Total Budget = ₹40,000)",
+"passage": "Category-wise Share of ₹40,000 Monthly Budget: Food = 30% | House Rent = 25% | Education = 15% | Transport = 10% | Savings = 12% | Miscellaneous = 8% (Total = 100%).",
+"q": "If the household saves the same amount every month, what will be its total Savings in 1 full year (12 months)?",
+"opts": [
+"₹48,000",
+"₹54,000",
+"₹57,600",
+"₹60,000"
+],
+"ans": 2,
+"tag": "Annual Calculation"
+},
+{
+"passageTitle": "🥧 Table 3: Monthly Household Budget Distribution (Total Budget = ₹40,000)",
+"passage": "Category-wise Share of ₹40,000 Monthly Budget: Food = 30% | House Rent = 25% | Education = 15% | Transport = 10% | Savings = 12% | Miscellaneous = 8% (Total = 100%).",
+"q": "How much more is spent on House Rent than on Miscellaneous expenses each month?",
+"opts": [
+"₹6,400",
+"₹6,800",
+"₹7,000",
+"₹7,200"
+],
+"ans": 1,
+"tag": "Difference DI"
+},
+{
+"passageTitle": "🥧 Table 3: Monthly Household Budget Distribution (Total Budget = ₹40,000)",
+"passage": "Category-wise Share of ₹40,000 Monthly Budget: Food = 30% | House Rent = 25% | Education = 15% | Transport = 10% | Savings = 12% | Miscellaneous = 8% (Total = 100%).",
+"q": "What is the average monthly amount allocated across Food, Education, and Savings combined?",
+"opts": [
+"₹7,200",
+"₹7,400",
+"₹7,600",
+"₹7,800"
+],
+"ans": 2,
+"tag": "Average DI"
+}
+],
+"4": [],
+"5": [],
+"6": [],
+"7": [],
+"8": [],
+"9": [],
+"10": [],
+"11": [],
+"12": [],
+"13": [],
+"14": [],
+"15": [],
+"16": [],
+"17": [],
+"18": [],
+"19": [],
+"20": [],
+"21": [],
+"22": [],
+"23": [],
+"24": [],
+"25": [],
+"26": [],
+"27": [],
+"28": [],
+"29": [],
+"30": []
+}
+}
