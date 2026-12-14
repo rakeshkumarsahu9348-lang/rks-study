@@ -7,141 +7,95 @@
 "sets": {
 "1": [
 {
-"q": "Which level of teaching focuses on problem-solving, critical thinking, and independent inquiry by the learner?",
+"q": "Which level of teaching focuses primarily on rote memorization, recall of facts, and systematic presentation of information by the teacher?",
 "opts": [
-"Memory Level",
-"Understanding Level",
 "Reflective Level",
+"Understanding Level",
+"Memory Level",
 "Autonomous Development Level"
 ],
 "ans": 2,
 "tag": "Levels of Teaching"
 },
 {
-"q": "Who is the main proponent of the Understanding Level of Teaching?",
+"q": "Who is universally credited as the main exponent of the 'Understanding Level of Teaching'?",
 "opts": [
 "Johann Friedrich Herbart",
 "Henry C. Morrison",
-"Maurice P. Hunt",
-"Benjamin Bloom"
+"Morris L. Bigge",
+"B. F. Skinner"
 ],
 "ans": 1,
 "tag": "Levels of Teaching"
 },
 {
-"q": "In Anderson and Krathwohl's Revised Bloom's Taxonomy (2001), which is the highest category in the Cognitive Domain?",
-"opts": [
-"Evaluating",
-"Analyzing",
-"Synthesizing",
-"Creating"
-],
-"ans": 3,
-"tag": "Bloom's Taxonomy"
-},
-{
-"q": "Herbart's Five Formal Steps of Teaching follow which exact sequence?",
-"opts": [
-"Preparation, Presentation, Association, Generalization, Application",
-"Presentation, Preparation, Generalization, Association, Application",
-"Preparation, Association, Presentation, Application, Generalization",
-"Application, Preparation, Presentation, Association, Generalization"
-],
-"ans": 0,
-"tag": "Teaching Models"
-},
-{
-"q": "Which level of teaching was proposed by Morris L. Bigge as a student-centered, feeling-oriented stage with minimal teacher intervention?",
+"q": "At which level of teaching do learners actively engage in critical thinking, problem-solving, and hypothesis testing?",
 "opts": [
 "Memory Level",
+"Understanding Level",
 "Reflective Level",
-"Autonomous Development Level",
 "Conditioning Level"
 ],
 "ans": 2,
 "tag": "Levels of Teaching"
 },
 {
-"q": "In Krathwohl's Taxonomy of the Affective Domain, what is the correct ascending order of categories?",
+"q": "Which of the following represents the correct sequence of Herbartian steps in Memory Level teaching?",
 "opts": [
-"Receiving, Responding, Valuing, Organization, Characterization",
-"Responding, Receiving, Valuing, Characterization, Organization",
-"Receiving, Valuing, Responding, Organization, Characterization",
-"Valuing, Receiving, Responding, Characterization, Organization"
+"Preparation, Presentation, Comparison, Generalization, Application",
+"Presentation, Preparation, Generalization, Comparison, Application",
+"Preparation, Comparison, Presentation, Application, Generalization",
+"Generalization, Preparation, Presentation, Comparison, Application"
 ],
 "ans": 0,
-"tag": "Affective Domain"
+"tag": "Teaching Models"
 },
 {
-"q": "In R. H. Dave's Taxonomy of the Psychomotor Domain, 'Naturalization' refers to:",
+"q": "In Morris L. Bigge's classification of teaching levels, 'Autonomous Development Level' is characterized by:",
 "opts": [
-"Copying an action observed from a teacher",
-"Performing a skill independently with high accuracy",
-"Automated, effortless, and instinctive performance of a skill",
-"Following written instructions to perform a task"
-],
-"ans": 2,
-"tag": "Psychomotor Domain"
-},
-{
-"q": "Which of the following best differentiates 'Teaching' from 'Indoctrination'?",
-"opts": [
-"Teaching discourages questioning while indoctrination encourages debate",
-"Teaching develops critical reasoning and allows questioning, whereas indoctrination imposes fixed beliefs",
-"Indoctrination is strictly used in higher education",
-"Teaching and indoctrination are identical processes"
+"Strict teacher-centered drill and repetition",
+"Negative or minimal teacher imposition and self-directed learner curiosity",
+"Formal laboratory experimentation only",
+"Standardized national testing"
 ],
 "ans": 1,
-"tag": "Nature of Teaching"
+"tag": "Levels of Teaching"
 },
 {
-"q": "Micro-teaching, a scaled-down teaching encounter for teacher training, was first developed by Dwight W. Allen at:",
+"q": "Which domain of Bloom's Taxonomy deals with attitudes, values, appreciation, and emotional responses?",
 "opts": [
-"Harvard University",
-"Oxford University",
-"Stanford University",
-"Columbia University"
+"Cognitive Domain",
+"Affective Domain",
+"Psychomotor Domain",
+"Meta-cognitive Domain"
 ],
-"ans": 2,
-"tag": "Teacher Training"
+"ans": 1,
+"tag": "Bloom's Taxonomy"
 },
 {
-"q": "In Robert Gagne's Hierarchy of Learning (8 types), which type sits at the very top as the most complex form of learning?",
+"q": "In the Revised Bloom's Taxonomy (2001) by Anderson and Krathwohl, what is the highest-order cognitive skill?",
 "opts": [
-"Concept Learning",
-"Rule Learning",
-"Discrimination Learning",
-"Problem Solving"
-],
-"ans": 3,
-"tag": "Learning Theories"
-}
-],
-"2": [
-{
-"q": "According to Erik Erikson's Psychosocial Theory, what is the primary developmental crisis faced by adolescent learners?",
-"opts": [
-"Trust vs. Mistrust",
-"Industry vs. Inferiority",
-"Identity vs. Role Confusion",
-"Intimacy vs. Isolation"
+"Evaluating",
+"Analyzing",
+"Creating",
+"Applying"
 ],
 "ans": 2,
+"tag": "Bloom's Taxonomy"
+},
+{
+"q": "Which of the following is a key characteristic of 'Andragogy' (adult learning) as formulated by Malcolm Knowles?",
+"opts": [
+"Complete dependence on the teacher for what and how to learn",
+"Self-directedness and drawing upon rich prior life experiences",
+"Learning solely for future delayed application in adulthood",
+"Lack of intrinsic motivation"
+],
+"ans": 1,
 "tag": "Learner Characteristics"
 },
 {
-"q": "The term 'Andragogy', referring to the art and science of helping adults learn, was popularized by:",
-"opts": [
-"Malcolm Knowles",
-"Jean Piaget",
-"B. F. Skinner",
-"Jerome Bruner"
-],
-"ans": 0,
-"tag": "Adult Learners"
-},
-{
-"q": "In Jean Piaget's theory of cognitive development, abstract thinking and hypothetical-deductive reasoning emerge during which stage?",
+"q": "According to Jean Piaget's stages of cognitive development, adolescents (12 years and above) typically operate at which stage?",
 "opts": [
 "Sensorimotor Stage",
 "Preoperational Stage",
@@ -149,100 +103,135 @@
 "Formal Operational Stage"
 ],
 "ans": 3,
-"tag": "Cognitive Development"
+"tag": "Learner Characteristics"
 },
 {
-"q": "Lev Vygotsky's concept of the 'Zone of Proximal Development' (ZPD) describes:",
+"q": "Lev Vygotsky's concept of the 'Zone of Proximal Development' (ZPD) refers to:",
 "opts": [
-"Tasks a learner can perform entirely without any help",
-"The gap between what a learner can do independently and what they can achieve with skilled guidance",
-"The physical distance between teacher and student in a classroom",
-"Skills that are permanently beyond a learner's capacity"
-],
-"ans": 1,
-"tag": "Constructivism"
-},
-{
-"q": "Who propounded the 'Heuristic Method' of teaching, where students are placed in the position of discoverers?",
-"opts": [
-"Prof. Henry Edward Armstrong",
-"John Dewey",
-"Maria Montessori",
-"Friedrich Froebel"
-],
-"ans": 0,
-"tag": "Teaching Methods"
-},
-{
-"q": "The 'Project Method' of teaching, rooted in John Dewey's pragmatism, was systematically developed by:",
-"opts": [
-"Helen Parkhurst",
-"William Heard Kilpatrick",
-"Carl Rogers",
-"Albert Bandura"
-],
-"ans": 1,
-"tag": "Teaching Methods"
-},
-{
-"q": "Which teaching technique, introduced by Alex F. Osborn, encourages learners to generate a large number of creative ideas without immediate criticism?",
-"opts": [
-"Programmed Instruction",
-"Lecture Demonstration",
-"Brainstorming",
-"Drill and Practice"
+"Tasks a learner can perform completely independently without any help",
+"Tasks a learner cannot perform even with expert assistance",
+"The gap between what a learner can do independently and what they can achieve with guidance",
+"The physical seating arrangement inside a classroom"
 ],
 "ans": 2,
-"tag": "Interactive Methods"
+"tag": "Constructivism"
+}
+],
+"2": [
+{
+"q": "Which teaching method encourages small groups of learners to generate as many creative ideas as possible without immediate criticism?",
+"opts": [
+"Lecture Method",
+"Brainstorming",
+"Dictation Method",
+"Demonstration Method"
+],
+"ans": 1,
+"tag": "Teaching Methods"
 },
 {
-"q": "In a 'Flipped Classroom' pedagogical model, how is instructional time structured?",
+"q": "In 'Flipped Classroom' pedagogy, what happens during class hours vs. at home?",
 "opts": [
-"Students only attend live lectures and do no homework",
-"Students review instructional content (videos/readings) at home and engage in active problem-solving in class",
-"Teachers switch subjects every week",
-"Examinations are conducted before teaching any topic"
+"Lectures are delivered in class and videos are banned at home",
+"Students watch instructional videos at home and engage in active problem-solving in class",
+"Only summative exams are conducted every day",
+"Teachers read textbooks aloud while students take notes"
 ],
 "ans": 1,
 "tag": "Modern Pedagogy"
 },
 {
-"q": "Courses hosted on the Indian Government's SWAYAM MOOC platform are structured into which four quadrants?",
+"q": "'Micro-teaching', developed by Dwight W. Allen at Stanford University, is primarily designed as a:",
 "opts": [
-"Video lecture, Reading material, Self-assessment tests, and Online discussion forum",
-"Textbook, Offline exam, Attendance sheet, and Viva",
-"Audio clip, Radio broadcast, Printed booklet, and Field trip",
-"Live seminar, Poster presentation, Group dance, and Quiz"
-],
-"ans": 0,
-"tag": "Digital Initiatives"
-},
-{
-"q": "SWAYAM PRABHA is an educational initiative of the Ministry of Education that telecasts high-quality curriculum channels 24x7 using which satellite?",
-"opts": [
-"INSAT-1A",
-"GSAT-15",
-"Aryabhata",
-"Rohini-RS1"
+"Method for teaching primary school children in rural areas",
+"Scaled-down teacher training technique focusing on mastering one specific teaching skill at a time",
+"Technique for grading university Ph.D. theses",
+"Distance education correspondence course"
 ],
 "ans": 1,
-"tag": "Digital Initiatives"
+"tag": "Teacher Training"
+},
+{
+"q": "What is the standard duration of the 'Teach' phase in the Indian model of Micro-teaching cycle (36 minutes total)?",
+"opts": [
+"6 minutes",
+"12 minutes",
+"15 minutes",
+"20 minutes"
+],
+"ans": 0,
+"tag": "Teacher Training"
+},
+{
+"q": "Which of the following is a 'Learner-Centered' teaching strategy?",
+"opts": [
+"Chalk-and-Talk Lecture",
+"Project-Based Learning (PBL)",
+"Authoritarian Recitation",
+"One-way Radio Broadcast"
+],
+"ans": 1,
+"tag": "Teaching Methods"
+},
+{
+"q": "According to Edgar Dale's 'Cone of Experience', learners retain the highest percentage of information when they:",
+"opts": [
+"Read silent text from a book",
+"Listen to an audio lecture",
+"View still pictures on a wall",
+"Simulate or perform the real task themselves (Direct Purposeful Experience)"
+],
+"ans": 3,
+"tag": "Teaching Support System"
+},
+{
+"q": "SWAYAM, the Government of India's MOOCs platform, is built on which three cardinal principles of Education Policy?",
+"opts": [
+"Access, Equity, and Quality",
+"Speed, Profit, and Competition",
+"Privatization, Globalisation, and Deregulation",
+"Memorization, Testing, and Ranking"
+],
+"ans": 0,
+"tag": "ICT in Teaching"
+},
+{
+"q": "How many quadrants does an e-Tutorial course hosted on the SWAYAM platform consist of?",
+"opts": [
+"Two quadrants",
+"Three quadrants",
+"Four quadrants",
+"Six quadrants"
+],
+"ans": 2,
+"tag": "ICT in Teaching"
+},
+{
+"q": "'SWAYAM Prabha' is a group of DTH channels devoted to telecasting high-quality educational programs on a 24x7 basis using which satellite?",
+"opts": [
+"GSAT-15",
+"INSAT-1B",
+"Aryabhata",
+"Chandrayaan-2"
+],
+"ans": 0,
+"tag": "ICT in Teaching"
+},
+{
+"q": "Which of the following teaching aids is classified as a 'Projected Visual Aid'?",
+"opts": [
+"Flannel Board",
+"3D Clay Model",
+"Overhead Projector (OHP) / LCD Multimedia Projector",
+"Chalkboard"
+],
+"ans": 2,
+"tag": "Teaching Support System"
 }
 ],
 "3": [
 {
-"q": "In Edgar Dale's 'Cone of Experience', which type of learning experience lies at the broadest base, yielding the highest retention?",
-"opts": [
-"Verbal Symbols (Reading)",
-"Still Pictures and Recordings",
-"Motion Pictures",
-"Direct Purposeful Experiences"
-],
-"ans": 3,
-"tag": "Teaching Aids"
-},
-{
-"q": "Which type of evaluation is conducted continuously during the teaching-learning process to monitor progress and provide immediate feedback?",
+"q": "Which type of evaluation is conducted continuously DURING the teaching-learning process to provide immediate feedback and improve instruction?",
 "opts": [
 "Summative Evaluation",
 "Formative Evaluation",
@@ -253,23 +242,23 @@
 "tag": "Evaluation Systems"
 },
 {
-"q": "An end-of-semester university examination used to assign final grades and certify course completion is an example of:",
+"q": "End-of-semester university examinations conducted to certify student achievement and assign final grades are an example of:",
 "opts": [
 "Diagnostic Evaluation",
 "Formative Evaluation",
 "Summative Evaluation",
-"Ipsative Evaluation"
+"Prognostic Evaluation"
 ],
 "ans": 2,
 "tag": "Evaluation Systems"
 },
 {
-"q": "Which evaluation type is specifically designed to identify the root causes of persistent learning difficulties so remedial instruction can be planned?",
+"q": "Which evaluation type is specifically used to identify the underlying causes of persistent learning difficulties in a student?",
 "opts": [
 "Diagnostic Evaluation",
+"Placement Evaluation",
 "Norm-Referenced Evaluation",
-"Summative Evaluation",
-"Prognostic Evaluation"
+"External Audit"
 ],
 "ans": 0,
 "tag": "Evaluation Systems"
@@ -278,56 +267,67 @@
 "q": "In 'Criterion-Referenced Testing' (CRT), a student's performance is interpreted by comparing it against:",
 "opts": [
 "The average score of other students in the class",
-"Pre-determined learning standards or specific instructional objectives",
-"The national percentile rank",
+"A pre-defined standard or set of learning objectives",
+"The highest scorer in the state",
 "The teacher's personal expectations"
 ],
 "ans": 1,
-"tag": "Testing Types"
+"tag": "Evaluation Systems"
 },
 {
-"q": "In the Choice Based Credit System (CBCS) introduced by UGC in Indian higher education, which three main course types are included?",
-"opts": [
-"Core, Elective, and Ability Enhancement Courses",
-"Primary, Secondary, and Tertiary Courses",
-"Compulsory, Remedial, and Sports Courses",
-"Basic, Intermediate, and Master Courses"
-],
-"ans": 0,
-"tag": "CBCS"
-},
-{
-"q": "If an assessment tool produces consistent scores when administered repeatedly under identical conditions, it possesses high:",
+"q": "When a test yields consistent results across repeated administrations under similar conditions, it is said to possess high:",
 "opts": [
 "Validity",
-"Usability",
 "Reliability",
-"Subjectivity"
-],
-"ans": 2,
-"tag": "Assessment Quality"
-},
-{
-"q": "What is the primary purpose of using an 'Assessment Rubric' while grading essays or projects?",
-"opts": [
-"To reduce the syllabus length",
-"To provide transparent, pre-defined scoring criteria and performance levels for objective grading",
-"To replace all written exams with oral quizzes",
-"To hide grading standards from students"
+"Objectivity",
+"Usability"
 ],
 "ans": 1,
-"tag": "Modern Assessment"
+"tag": "Characteristics of Evaluation"
 },
 {
-"q": "A purposeful, systematic collection of a student's work over time that showcases effort, progress, and achievements is known as:",
+"q": "The Choice Based Credit System (CBCS) introduced by the UGC allows students to:",
+"opts": [
+"Study only rigid, fixed subjects without any electives",
+"Choose from prescribed Core, Elective, and Ability Enhancement courses with credit transfer",
+"Skip all internal continuous assessments",
+"Graduate without earning minimum credits"
+],
+"ans": 1,
+"tag": "Evaluation Innovations"
+},
+{
+"q": "In Computer-Based Testing (CBT), 'Adaptive Testing' refers to a system where:",
+"opts": [
+"Every candidate receives the exact same fixed question sequence",
+"The difficulty level of the next question adjusts dynamically based on the test-taker's previous answer",
+"Students can browse the internet during the exam",
+"Questions are printed on paper after the exam"
+],
+"ans": 1,
+"tag": "Evaluation Innovations"
+},
+{
+"q": "A structured scoring guide with explicit criteria and performance levels used to grade essays, projects, or presentations is called a:",
+"opts": [
+"Syllabus",
+"Rubric",
+"Prospectus",
+"Timetable"
+],
+"ans": 1,
+"tag": "Assessment Tools"
+},
+{
+"q": "A purposeful, longitudinal collection of a student's best work, reflections, and progress over a course is known as:",
 "opts": [
 "Anecdotal Record",
-"Rating Scale",
 "Portfolio Assessment",
-"Sociogram"
+"Cumulative Attendance Sheet",
+"Standardized Aptitude Test"
 ],
-"ans": 2,
-"tag": "Modern Assessment"
+"ans": 1,
+"tag": "Assessment Tools"
 },
 {
 "q": "In Continuous and Comprehensive Evaluation (CCE), the word 'Comprehensive' specifically signifies the assessment of:",
@@ -341,9 +341,342 @@
 "tag": "Evaluation Systems"
 }
 ],
-"4": [],
-"5": [],
-"6": [],
+"4": [
+{
+"q": "According to Ned Flanders' Interaction Analysis Categories System (FIACS), classroom verbal behavior is divided into how many categories?",
+"opts": [
+"7 categories",
+"10 categories",
+"12 categories",
+"15 categories"
+],
+"ans": 1,
+"tag": "Classroom Interaction"
+},
+{
+"q": "In FIACS (Flanders' Interaction Analysis), the first seven categories (Categories 1 to 7) represent:",
+"opts": [
+"Student Talk",
+"Silence or Confusion",
+"Teacher Talk (Indirect and Direct Influence)",
+"Administrative Announcements"
+],
+"ans": 2,
+"tag": "Classroom Interaction"
+},
+{
+"q": "Who developed 'Programmed Instruction' based on Operant Conditioning using small frames and immediate reinforcement?",
+"opts": [
+"B. F. Skinner",
+"Ivan Pavlov",
+"Wolfgang Kohler",
+"Sigmund Freud"
+],
+"ans": 0,
+"tag": "Instructional Design"
+},
+{
+"q": "Which type of Programmed Instruction, developed by Norman A. Crowder, adapts the next frame based on the learner's incorrect response?",
+"opts": [
+"Linear Programming",
+"Branching (Intrinsic) Programming",
+"Mathetics Programming",
+"Computer-Assisted Drill"
+],
+"ans": 1,
+"tag": "Instructional Design"
+},
+{
+"q": "The 'Dalton Plan', an individualized educational system emphasizing self-paced contracts and laboratories, was originated by:",
+"opts": [
+"Maria Montessori",
+"Helen Parkhurst",
+"Friedrich Froebel",
+"John Dewey"
+],
+"ans": 1,
+"tag": "Teaching Innovations"
+},
+{
+"q": "In Carl Rogers' Humanistic Theory of Learning, the teacher's primary role in a learner-centered classroom is that of a:",
+"opts": [
+"Strict disciplinarian",
+"Facilitator of learning",
+"Sole authority on facts",
+"Passive observer"
+],
+"ans": 1,
+"tag": "Learning Theories"
+},
+{
+"q": "Albert Bandura's Social Learning Theory emphasizes that children acquire new behaviors primarily through:",
+"opts": [
+"Trial and error in isolation",
+"Observation, imitation, and modeling",
+"Classical reflex conditioning",
+"Genetic inheritance alone"
+],
+"ans": 1,
+"tag": "Learning Theories"
+},
+{
+"q": "In Jerome Bruner's Theory of Cognitive Representation, what is the correct developmental sequence of modes of learning?",
+"opts": [
+"Symbolic, Iconic, Enactive",
+"Iconic, Enactive, Symbolic",
+"Enactive, Iconic, Symbolic",
+"Enactive, Symbolic, Iconic"
+],
+"ans": 2,
+"tag": "Cognitive Theories"
+},
+{
+"q": "David Ausubel's 'Advance Organizer Model' is specifically designed to:",
+"opts": [
+"Punish latecomers in class",
+"Bridge the gap between what the learner already knows and new meaningful material",
+"Replace textbooks with physical sports",
+"Test motor coordination"
+],
+"ans": 1,
+"tag": "Teaching Models"
+},
+{
+"q": "According to Howard Gardner's Theory of Multiple Intelligences, a poet, novelist, or skilled orator exhibits high:",
+"opts": [
+"Bodily-Kinesthetic Intelligence",
+"Spatial Intelligence",
+"Linguistic Intelligence",
+"Naturalistic Intelligence"
+],
+"ans": 2,
+"tag": "Individual Differences"
+}
+],
+"5": [
+{
+"q": "Which instructional strategy involves two or more teachers collaboratively planning, teaching, and evaluating the same group of students?",
+"opts": [
+"Micro-teaching",
+"Team Teaching",
+"Simulated Teaching",
+"Tutorials"
+],
+"ans": 1,
+"tag": "Teaching Methods"
+},
+{
+"q": "In 'Simulated Teaching' (role-playing before actual classroom practice), student-teachers primarily develop pedagogical skills in:",
+"opts": [
+"An artificial, risk-free peer-group environment",
+"A national board examination hall",
+"A chemical laboratory",
+"A distance-learning correspondence office"
+],
+"ans": 0,
+"tag": "Teacher Training"
+},
+{
+"q": "What is the key difference between a 'Symposium' and a 'Panel Discussion' in higher education?",
+"opts": [
+"A symposium has no audience",
+"In a symposium, speakers deliver formal prepared speeches on different aspects of a theme, whereas a panel discussion involves spontaneous conversational interaction among experts",
+"A panel discussion allows only one speaker",
+"A symposium is strictly for primary school children"
+],
+"ans": 1,
+"tag": "Higher Ed Methods"
+},
+{
+"q": "A 'Workshop' as a teaching-learning method is distinct from a lecture primarily because it emphasizes:",
+"opts": [
+"Passive listening to a keynote address",
+"Hands-on practical work and producing tangible outputs by participants",
+"Memorizing historical dates",
+"Written summative testing only"
+],
+"ans": 1,
+"tag": "Higher Ed Methods"
+},
+{
+"q": "In Mastery Learning (proposed by Benjamin Bloom), if a student fails to achieve mastery on the first formative test, what follows?",
+"opts": [
+"Permanent expulsion from the course",
+"Corrective instruction followed by a parallel formative assessment",
+"Immediate promotion to the next grade without help",
+"Deduction of attendance marks"
+],
+"ans": 1,
+"tag": "Instructional Strategies"
+},
+{
+"q": "Which teaching aid category includes models, globes, specimens, and puppets that provide three-dimensional learning experiences?",
+"opts": [
+"Projected Aids",
+"Audio Aids",
+"Three-Dimensional (3D) Non-Projected Aids",
+"Graphic Aids"
+],
+"ans": 2,
+"tag": "Teaching Aids"
+},
+{
+"q": "The 'Keller Plan' (Personalized System of Instruction - PSI) emphasizes:",
+"opts": [
+"Group lectures at a fixed uniform pace",
+"Self-pacing, unit mastery, and proctor-assisted feedback",
+"Elimination of written study guides",
+"Annual examinations without unit tests"
+],
+"ans": 1,
+"tag": "Instructional Design"
+},
+{
+"q": "In Cooperative Learning (e.g., Jigsaw Classroom by Elliot Aronson), student success depends on:",
+"opts": [
+"Fierce individual competition where one's gain is another's loss",
+"Positive interdependence and individual accountability within small diverse groups",
+"Working completely alone without speaking",
+"Teacher dictating every answer word-for-word"
+],
+"ans": 1,
+"tag": "Collaborative Learning"
+},
+{
+"q": "Which open-source Learning Management System (LMS) is globally used by universities to host online courses, quizzes, and assignments?",
+"opts": [
+"Moodle",
+"CorelDRAW",
+"Audacity",
+"7-Zip"
+],
+"ans": 0,
+"tag": "ICT in Teaching"
+},
+{
+"q": "'PARAKH', established as a national assessment center under NEP 2020, stands for:",
+"opts": [
+"Performance Assessment, Review, and Analysis of Knowledge for Holistic Development",
+"Primary Academic Research and Knowledge Hub",
+"Program for Accreditation and Ranking of All Higher Institutes",
+"Public Agency for Rural Advancement and Knowledge Help"
+],
+"ans": 0,
+"tag": "NEP 2020 Assessment"
+}
+],
+"6": [
+{
+"q": "Which type of validity refers to how well the items on a test represent the entire domain of subject matter being assessed?",
+"opts": [
+"Predictive Validity",
+"Content Validity",
+"Concurrent Validity",
+"Face Validity"
+],
+"ans": 1,
+"tag": "Assessment Quality"
+},
+{
+"q": "In 'Norm-Referenced Testing' (NRT), an individual student's score is interpreted primarily in relation to:",
+"opts": [
+"A fixed passing cutoff of 40%",
+"The performance of a representative peer group (norm group)",
+"The teacher's subjective mood",
+"The number of pages written"
+],
+"ans": 1,
+"tag": "Testing Types"
+},
+{
+"q": "When a student's current test score is compared against their own previous performance to measure personal growth, it is called:",
+"opts": [
+"Norm-Referenced Evaluation",
+"Ipsative Assessment",
+"Placement Evaluation",
+"Prognostic Evaluation"
+],
+"ans": 1,
+"tag": "Evaluation Systems"
+},
+{
+"q": "The 'Halo Effect' in teacher evaluation occurs when:",
+"opts": [
+"A teacher grades every answer blindly using a rubric",
+"A teacher's overall positive or negative impression of a student biases grading across unrelated traits or answers",
+"Students evaluate their own notebooks",
+"A test has high split-half reliability"
+],
+"ans": 1,
+"tag": "Evaluation Biases"
+},
+{
+"q": "Which statistical method is commonly used to estimate the internal consistency reliability of a multiple-choice test in a single administration?",
+"opts": [
+"Kuder-Richardson Formula (KR-20) / Cronbach's Alpha",
+"Chi-Square Goodness of Fit",
+"One-Way ANOVA",
+"Mann-Whitney U Test"
+],
+"ans": 0,
+"tag": "Psychometrics"
+},
+{
+"q": "'Placement Evaluation' is typically conducted at which stage of an instructional program?",
+"opts": [
+"At the very beginning to determine entry-level knowledge and appropriate course placement",
+"Midway through the semester",
+"After final graduation",
+"Only when a student fails"
+],
+"ans": 0,
+"tag": "Evaluation Systems"
+},
+{
+"q": "In Multiple-Choice Question (MCQ) construction, the incorrect options designed to attract uninformed test-takers are called:",
+"opts": [
+"Stems",
+"Keys",
+"Distractors",
+"Rubrics"
+],
+"ans": 2,
+"tag": "Test Construction"
+},
+{
+"q": "An 'Anecdotal Record' maintained by a teacher consists of:",
+"opts": [
+"Annual numerical exam percentages",
+"Brief, factual, objective written descriptions of significant incidents in a student's behavior",
+"Daily attendance roll calls",
+"Library book issue receipts"
+],
+"ans": 1,
+"tag": "Assessment Tools"
+},
+{
+"q": "Which of the following is a 'Projective Technique' used in psychology and guidance to assess a learner's unconscious personality traits?",
+"opts": [
+"Rorschach Inkblot Test",
+"Standardized Achievement Test",
+"True-False Checklist",
+"Typing Speed Test"
+],
+"ans": 0,
+"tag": "Guidance & Counseling"
+},
+{
+"q": "In a 'Sociogram' (developed by J. L. Moreno), a teacher visually maps:",
+"opts": [
+"Students' semester GPA trends",
+"Social acceptance, peer relationships, and group dynamics inside a classroom",
+"School bus routes",
+"Textbook chapter weightage"
+],
+"ans": 1,
+"tag": "Classroom Dynamics"
+}
+],
 "7": [],
 "8": [],
 "9": [],
