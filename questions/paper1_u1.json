@@ -1,0 +1,372 @@
+{
+"app": "RKS study (UGC/NET/JRF)",
+"paperKey": "paper1",
+"unitNumber": 1,
+"unitTitle": "Unit 1: Teaching Aptitude",
+"totalSets": 30,
+"sets": {
+"1": [
+{
+"q": "Which level of teaching focuses on problem-solving, critical thinking, and independent inquiry by the learner?",
+"opts": [
+"Memory Level",
+"Understanding Level",
+"Reflective Level",
+"Autonomous Development Level"
+],
+"ans": 2,
+"tag": "Levels of Teaching"
+},
+{
+"q": "Who is the main proponent of the Understanding Level of Teaching?",
+"opts": [
+"Johann Friedrich Herbart",
+"Henry C. Morrison",
+"Maurice P. Hunt",
+"Benjamin Bloom"
+],
+"ans": 1,
+"tag": "Levels of Teaching"
+},
+{
+"q": "In Anderson and Krathwohl's Revised Bloom's Taxonomy (2001), which is the highest category in the Cognitive Domain?",
+"opts": [
+"Evaluating",
+"Analyzing",
+"Synthesizing",
+"Creating"
+],
+"ans": 3,
+"tag": "Bloom's Taxonomy"
+},
+{
+"q": "Herbart's Five Formal Steps of Teaching follow which exact sequence?",
+"opts": [
+"Preparation, Presentation, Association, Generalization, Application",
+"Presentation, Preparation, Generalization, Association, Application",
+"Preparation, Association, Presentation, Application, Generalization",
+"Application, Preparation, Presentation, Association, Generalization"
+],
+"ans": 0,
+"tag": "Teaching Models"
+},
+{
+"q": "Which level of teaching was proposed by Morris L. Bigge as a student-centered, feeling-oriented stage with minimal teacher intervention?",
+"opts": [
+"Memory Level",
+"Reflective Level",
+"Autonomous Development Level",
+"Conditioning Level"
+],
+"ans": 2,
+"tag": "Levels of Teaching"
+},
+{
+"q": "In Krathwohl's Taxonomy of the Affective Domain, what is the correct ascending order of categories?",
+"opts": [
+"Receiving, Responding, Valuing, Organization, Characterization",
+"Responding, Receiving, Valuing, Characterization, Organization",
+"Receiving, Valuing, Responding, Organization, Characterization",
+"Valuing, Receiving, Responding, Characterization, Organization"
+],
+"ans": 0,
+"tag": "Affective Domain"
+},
+{
+"q": "In R. H. Dave's Taxonomy of the Psychomotor Domain, 'Naturalization' refers to:",
+"opts": [
+"Copying an action observed from a teacher",
+"Performing a skill independently with high accuracy",
+"Automated, effortless, and instinctive performance of a skill",
+"Following written instructions to perform a task"
+],
+"ans": 2,
+"tag": "Psychomotor Domain"
+},
+{
+"q": "Which of the following best differentiates 'Teaching' from 'Indoctrination'?",
+"opts": [
+"Teaching discourages questioning while indoctrination encourages debate",
+"Teaching develops critical reasoning and allows questioning, whereas indoctrination imposes fixed beliefs",
+"Indoctrination is strictly used in higher education",
+"Teaching and indoctrination are identical processes"
+],
+"ans": 1,
+"tag": "Nature of Teaching"
+},
+{
+"q": "Micro-teaching, a scaled-down teaching encounter for teacher training, was first developed by Dwight W. Allen at:",
+"opts": [
+"Harvard University",
+"Oxford University",
+"Stanford University",
+"Columbia University"
+],
+"ans": 2,
+"tag": "Teacher Training"
+},
+{
+"q": "In Robert Gagne's Hierarchy of Learning (8 types), which type sits at the very top as the most complex form of learning?",
+"opts": [
+"Concept Learning",
+"Rule Learning",
+"Discrimination Learning",
+"Problem Solving"
+],
+"ans": 3,
+"tag": "Learning Theories"
+}
+],
+"2": [
+{
+"q": "According to Erik Erikson's Psychosocial Theory, what is the primary developmental crisis faced by adolescent learners?",
+"opts": [
+"Trust vs. Mistrust",
+"Industry vs. Inferiority",
+"Identity vs. Role Confusion",
+"Intimacy vs. Isolation"
+],
+"ans": 2,
+"tag": "Learner Characteristics"
+},
+{
+"q": "The term 'Andragogy', referring to the art and science of helping adults learn, was popularized by:",
+"opts": [
+"Malcolm Knowles",
+"Jean Piaget",
+"B. F. Skinner",
+"Jerome Bruner"
+],
+"ans": 0,
+"tag": "Adult Learners"
+},
+{
+"q": "In Jean Piaget's theory of cognitive development, abstract thinking and hypothetical-deductive reasoning emerge during which stage?",
+"opts": [
+"Sensorimotor Stage",
+"Preoperational Stage",
+"Concrete Operational Stage",
+"Formal Operational Stage"
+],
+"ans": 3,
+"tag": "Cognitive Development"
+},
+{
+"q": "Lev Vygotsky's concept of the 'Zone of Proximal Development' (ZPD) describes:",
+"opts": [
+"Tasks a learner can perform entirely without any help",
+"The gap between what a learner can do independently and what they can achieve with skilled guidance",
+"The physical distance between teacher and student in a classroom",
+"Skills that are permanently beyond a learner's capacity"
+],
+"ans": 1,
+"tag": "Constructivism"
+},
+{
+"q": "Who propounded the 'Heuristic Method' of teaching, where students are placed in the position of discoverers?",
+"opts": [
+"Prof. Henry Edward Armstrong",
+"John Dewey",
+"Maria Montessori",
+"Friedrich Froebel"
+],
+"ans": 0,
+"tag": "Teaching Methods"
+},
+{
+"q": "The 'Project Method' of teaching, rooted in John Dewey's pragmatism, was systematically developed by:",
+"opts": [
+"Helen Parkhurst",
+"William Heard Kilpatrick",
+"Carl Rogers",
+"Albert Bandura"
+],
+"ans": 1,
+"tag": "Teaching Methods"
+},
+{
+"q": "Which teaching technique, introduced by Alex F. Osborn, encourages learners to generate a large number of creative ideas without immediate criticism?",
+"opts": [
+"Programmed Instruction",
+"Lecture Demonstration",
+"Brainstorming",
+"Drill and Practice"
+],
+"ans": 2,
+"tag": "Interactive Methods"
+},
+{
+"q": "In a 'Flipped Classroom' pedagogical model, how is instructional time structured?",
+"opts": [
+"Students only attend live lectures and do no homework",
+"Students review instructional content (videos/readings) at home and engage in active problem-solving in class",
+"Teachers switch subjects every week",
+"Examinations are conducted before teaching any topic"
+],
+"ans": 1,
+"tag": "Modern Pedagogy"
+},
+{
+"q": "Courses hosted on the Indian Government's SWAYAM MOOC platform are structured into which four quadrants?",
+"opts": [
+"Video lecture, Reading material, Self-assessment tests, and Online discussion forum",
+"Textbook, Offline exam, Attendance sheet, and Viva",
+"Audio clip, Radio broadcast, Printed booklet, and Field trip",
+"Live seminar, Poster presentation, Group dance, and Quiz"
+],
+"ans": 0,
+"tag": "Digital Initiatives"
+},
+{
+"q": "SWAYAM PRABHA is an educational initiative of the Ministry of Education that telecasts high-quality curriculum channels 24x7 using which satellite?",
+"opts": [
+"INSAT-1A",
+"GSAT-15",
+"Aryabhata",
+"Rohini-RS1"
+],
+"ans": 1,
+"tag": "Digital Initiatives"
+}
+],
+"3": [
+{
+"q": "In Edgar Dale's 'Cone of Experience', which type of learning experience lies at the broadest base, yielding the highest retention?",
+"opts": [
+"Verbal Symbols (Reading)",
+"Still Pictures and Recordings",
+"Motion Pictures",
+"Direct Purposeful Experiences"
+],
+"ans": 3,
+"tag": "Teaching Aids"
+},
+{
+"q": "Which type of evaluation is conducted continuously during the teaching-learning process to monitor progress and provide immediate feedback?",
+"opts": [
+"Summative Evaluation",
+"Formative Evaluation",
+"Placement Evaluation",
+"Terminal Evaluation"
+],
+"ans": 1,
+"tag": "Evaluation Systems"
+},
+{
+"q": "An end-of-semester university examination used to assign final grades and certify course completion is an example of:",
+"opts": [
+"Diagnostic Evaluation",
+"Formative Evaluation",
+"Summative Evaluation",
+"Ipsative Evaluation"
+],
+"ans": 2,
+"tag": "Evaluation Systems"
+},
+{
+"q": "Which evaluation type is specifically designed to identify the root causes of persistent learning difficulties so remedial instruction can be planned?",
+"opts": [
+"Diagnostic Evaluation",
+"Norm-Referenced Evaluation",
+"Summative Evaluation",
+"Prognostic Evaluation"
+],
+"ans": 0,
+"tag": "Evaluation Systems"
+},
+{
+"q": "In 'Criterion-Referenced Testing' (CRT), a student's performance is interpreted by comparing it against:",
+"opts": [
+"The average score of other students in the class",
+"Pre-determined learning standards or specific instructional objectives",
+"The national percentile rank",
+"The teacher's personal expectations"
+],
+"ans": 1,
+"tag": "Testing Types"
+},
+{
+"q": "In the Choice Based Credit System (CBCS) introduced by UGC in Indian higher education, which three main course types are included?",
+"opts": [
+"Core, Elective, and Ability Enhancement Courses",
+"Primary, Secondary, and Tertiary Courses",
+"Compulsory, Remedial, and Sports Courses",
+"Basic, Intermediate, and Master Courses"
+],
+"ans": 0,
+"tag": "CBCS"
+},
+{
+"q": "If an assessment tool produces consistent scores when administered repeatedly under identical conditions, it possesses high:",
+"opts": [
+"Validity",
+"Usability",
+"Reliability",
+"Subjectivity"
+],
+"ans": 2,
+"tag": "Assessment Quality"
+},
+{
+"q": "What is the primary purpose of using an 'Assessment Rubric' while grading essays or projects?",
+"opts": [
+"To reduce the syllabus length",
+"To provide transparent, pre-defined scoring criteria and performance levels for objective grading",
+"To replace all written exams with oral quizzes",
+"To hide grading standards from students"
+],
+"ans": 1,
+"tag": "Modern Assessment"
+},
+{
+"q": "A purposeful, systematic collection of a student's work over time that showcases effort, progress, and achievements is known as:",
+"opts": [
+"Anecdotal Record",
+"Rating Scale",
+"Portfolio Assessment",
+"Sociogram"
+],
+"ans": 2,
+"tag": "Modern Assessment"
+},
+{
+"q": "In Continuous and Comprehensive Evaluation (CCE), the word 'Comprehensive' specifically signifies the assessment of:",
+"opts": [
+"Only written memory-based tests",
+"Both Scholastic and Co-scholastic aspects of a learner's growth",
+"Only final annual examination marks",
+"Attendance and uniform discipline alone"
+],
+"ans": 1,
+"tag": "Evaluation Systems"
+}
+],
+"4": [],
+"5": [],
+"6": [],
+"7": [],
+"8": [],
+"9": [],
+"10": [],
+"11": [],
+"12": [],
+"13": [],
+"14": [],
+"15": [],
+"16": [],
+"17": [],
+"18": [],
+"19": [],
+"20": [],
+"21": [],
+"22": [],
+"23": [],
+"24": [],
+"25": [],
+"26": [],
+"27": [],
+"28": [],
+"29": [],
+"30": []
+}
+}
