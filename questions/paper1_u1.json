@@ -1013,12 +1013,678 @@
 "tag": "Assessment Innovations"
 }
 ],
-"10": [],
-"11": [],
-"12": [],
-"13": [],
-"14": [],
-"15": [],
+"10": [
+{
+"q": "According to Edward Thorndike's 'Law of Readiness' in learning, a learner acquires knowledge most effectively when:",
+"opts": [
+"Forced to study when physically exhausted",
+"Mentally and emotionally prepared and motivated to engage with the task",
+"Punished after every incorrect attempt",
+"Given no clear learning objectives"
+],
+"ans": 1,
+"tag": "Laws of Learning"
+},
+{
+"q": "Thorndike's 'Law of Effect' states that responses followed by satisfying consequences are:",
+"opts": [
+"Weakened and forgotten immediately",
+"Strengthened and more likely to recur in similar situations",
+"Unaffected by feedback",
+"Converted into involuntary reflexes"
+],
+"ans": 1,
+"tag": "Laws of Learning"
+},
+{
+"q": "In Wolfgang Kohler's Gestalt theory of 'Insightful Learning', problem-solving occurs suddenly through:",
+"opts": [
+"Blind mechanical trial and error",
+"Holistic cognitive restructuring and perceiving the relationship among elements of a situation",
+"Rote repetition of formulas",
+"External reward tokens alone"
+],
+"ans": 1,
+"tag": "Learning Theories"
+},
+{
+"q": "What is 'Positive Transfer of Learning'?",
+"opts": [
+"When prior learning interferes with and slows down new learning",
+"When knowledge or skill acquired in one context facilitates and improves learning in a new context",
+"When previous learning has zero effect on future tasks",
+"When a student forgets old concepts after learning new ones"
+],
+"ans": 1,
+"tag": "Transfer of Learning"
+},
+{
+"q": "According to Abraham Maslow's Hierarchy of Needs, a student struggling with severe hunger, insecurity, or lack of belongingness will find it difficult to focus on:",
+"opts": [
+"Basic survival needs",
+"Higher-order cognitive and self-actualization learning goals",
+"Sleep and shelter",
+"Physical safety"
+],
+"ans": 1,
+"tag": "Learner Motivation"
+},
+{
+"q": "Which of the following is an example of 'Intrinsic Motivation' in a learner?",
+"opts": [
+"Studying solely to win a cash prize",
+"Reading a philosophy book out of genuine curiosity and personal joy of discovery",
+"Completing homework only to avoid teacher scolding",
+"Attending class strictly for attendance marks"
+],
+"ans": 1,
+"tag": "Learner Motivation"
+},
+{
+"q": "In Carol Dweck's mindset theory, students with a 'Growth Mindset' believe that intelligence and academic ability:",
+"opts": [
+"Are fixed genetic traits that can never change",
+"Can be developed and strengthened through dedicated effort, effective strategies, and feedback",
+"Depend entirely on luck during exams",
+"Are determined solely by socioeconomic status"
+],
+"ans": 1,
+"tag": "Learner Psychology"
+},
+{
+"q": "Which developmental characteristic distinguishes 'Adolescent Learners' from 'Young Children' in a classroom?",
+"opts": [
+"Inability to think beyond physical concrete objects",
+"Capacity for abstract hypothetical reasoning, identity exploration, and strong peer-group sensitivity",
+"Complete absence of emotional self-awareness",
+"Total dependence on sensory-motor imitation"
+],
+"ans": 1,
+"tag": "Learner Characteristics"
+},
+{
+"q": "In David Kolb's 'Experiential Learning Cycle', what are the four sequential stages of learning from experience?",
+"opts": [
+"Concrete Experience, Reflective Observation, Abstract Conceptualization, Active Experimentation",
+"Listening, Copying, Memorizing, Reciting",
+"Planning, Testing, Grading, Certifying",
+"Reading, Writing, Speaking, Listening"
+],
+"ans": 0,
+"tag": "Experiential Learning"
+},
+{
+"q": "What is 'Dyscalculia' among learners with specific learning disabilities?",
+"opts": [
+"Difficulty in reading and decoding written words",
+"Persistent difficulty in understanding numbers, arithmetic operations, and mathematical reasoning",
+"Difficulty in physical handwriting motor skills",
+"Loss of hearing in noisy classrooms"
+],
+"ans": 1,
+"tag": "Inclusive Pedagogy"
+}
+],
+"11": [
+{
+"q": "In the 'Socratic Method' (Dialectic Method) of teaching, the teacher guides students toward truth primarily by:",
+"opts": [
+"Delivering a 90-minute uninterrupted monologue",
+"Asking a disciplined sequence of probing questions that expose contradictions and stimulate critical inquiry",
+"Dictating summarized answers to be memorized",
+"Assigning silent reading without discussion"
+],
+"ans": 1,
+"tag": "Teaching Methods"
+},
+{
+"q": "Which teaching model developed by Richard Suchman trains students to ask 'Yes/No' questions to investigate puzzling phenomena and formulate hypotheses?",
+"opts": [
+"Inquiry Training Model",
+"Memory Drill Model",
+"Direct Lecture Model",
+"Social Simulation Model"
+],
+"ans": 0,
+"tag": "Models of Teaching"
+},
+{
+"q": "In Hilda Taba's 'Inductive Thinking Model', students begin learning by:",
+"opts": [
+"Memorizing abstract universal laws first",
+"Listing, grouping, and labeling specific data items before forming generalizations",
+"Taking a standardized multiple-choice exam",
+"Listening to a historical biography"
+],
+"ans": 1,
+"tag": "Models of Teaching"
+},
+{
+"q": "William Gordon's 'Synectics Model' of teaching is specifically designed to foster student creativity through:",
+"opts": [
+"Strict adherence to traditional formulas",
+"Making the strange familiar and the familiar strange using metaphors and analogies",
+"Silent individual copying",
+"Timed speed-arithmetic drills"
+],
+"ans": 1,
+"tag": "Models of Teaching"
+},
+{
+"q": "Which teaching strategy involves dividing a large class into small groups of 2–6 students for a few minutes to discuss a focused question before sharing with the whole class?",
+"opts": [
+"Buzz Group / Think-Pair-Share",
+"Monologue Lecture",
+"Dictation Drill",
+"Annual Convocation"
+],
+"ans": 0,
+"tag": "Active Learning"
+},
+{
+"q": "In 'Case Study Method' of teaching (popularized in management, law, and social sciences), learners analyze:",
+"opts": [
+"Isolated vocabulary lists",
+"Detailed, real-life complex situations to diagnose issues and propose evidence-based decisions",
+"Only mathematical theorems",
+"Grammatical punctuation rules"
+],
+"ans": 1,
+"tag": "Higher Ed Methods"
+},
+{
+"q": "What is the primary pedagogical advantage of the 'Demonstration Method' in science and vocational teaching?",
+"opts": [
+"It avoids using any laboratory equipment",
+"It bridges theory and practice by visually showing step-by-step procedures and real phenomena in action",
+"It requires zero preparation by the teacher",
+"It eliminates student observation"
+],
+"ans": 1,
+"tag": "Teaching Methods"
+},
+{
+"q": "In 'Tutorial Teaching' in colleges and universities, the main purpose is to:",
+"opts": [
+"Address large audiences of 500 students simultaneously",
+"Provide personalized, small-group or one-on-one academic guidance, doubt resolution, and essay feedback",
+"Conduct university administrative meetings",
+"Replace library services completely"
+],
+"ans": 1,
+"tag": "Higher Ed Methods"
+},
+{
+"q": "Which of the following is a 'Non-Projected Graphic Teaching Aid'?",
+"opts": [
+"LCD Multimedia Projector",
+"Charts, Maps, Posters, and Flashcards",
+"Overhead Projector (OHP)",
+"Educational Documentary Film"
+],
+"ans": 1,
+"tag": "Teaching Aids"
+},
+{
+"q": "According to 'Universal Design for Learning' (UDL), effective curriculum and teaching must provide multiple means of:",
+"opts": [
+"Punishment, Ranking, and Exclusion",
+"Engagement, Representation, and Action & Expression",
+"Memorization, Dictation, and Copying",
+"Tuition Fees, Fines, and Attendance"
+],
+"ans": 1,
+"tag": "Inclusive Teaching"
+}
+],
+"12": [
+{
+"q": "In test construction, what is a 'Table of Specifications' (Test Blueprint)?",
+"opts": [
+"A seating chart for the examination hall",
+"A two-way matrix aligning course content areas with cognitive levels (e.g., Bloom's taxonomy) to ensure balanced content validity",
+"A list of student roll numbers and fees",
+"A timetable of university holidays"
+],
+"ans": 1,
+"tag": "Test Construction"
+},
+{
+"q": "Which type of validity measures how accurately a test score predicts a candidate's future performance in a job or advanced academic program?",
+"opts": [
+"Face Validity",
+"Predictive Validity",
+"Content Validity",
+"Construct Validity"
+],
+"ans": 1,
+"tag": "Assessment Quality"
+},
+{
+"q": "What is 'Inter-Rater Reliability' in subjective essay or viva-voce evaluation?",
+"opts": [
+"Consistency of scores when the same student takes the test twice",
+"Degree of agreement among two or more independent evaluators grading the same student response",
+"Speed at which OMR sheets are scanned",
+"Length of the question paper"
+],
+"ans": 1,
+"tag": "Assessment Quality"
+},
+{
+"q": "In 'Criterion-Referenced' vs. 'Norm-Referenced' grading, a driving license test where every candidate must pass specific safety maneuvers regardless of how others perform is:",
+"opts": [
+"Norm-Referenced Evaluation",
+"Criterion-Referenced Evaluation",
+"Ipsative Evaluation",
+"Placement Evaluation"
+],
+"ans": 1,
+"tag": "Evaluation Systems"
+},
+{
+"q": "Which assessment technique asks students at the end of a class to write down the most important point they learned and one lingering question ('Muddiest Point')?",
+"opts": [
+"Summative Board Exam",
+"Classroom Assessment Technique (CAT) / Minute Paper",
+"Standardized IQ Test",
+"Aptitude Battery"
+],
+"ans": 1,
+"tag": "Formative Assessment"
+},
+{
+"q": "In Cumulative Grade Point Average (CGPA) systems under UGC guidelines, a 'Credit' primarily measures:",
+"opts": [
+"The monetary tuition fee of a subject",
+"The instructional workload (lecture, tutorial, and practical hours per week) required for a course",
+"The student's attendance percentage alone",
+"The number of library books borrowed"
+],
+"ans": 1,
+"tag": "CBCS & Grading"
+},
+{
+"q": "What is 'Synoptic Assessment' in higher education?",
+"opts": [
+"Testing isolated facts from a single page only",
+"An assessment task that encourages students to integrate and synthesize knowledge across multiple modules or units of a program",
+"An oral attendance roll call",
+"A pre-admission medical checkup"
+],
+"ans": 1,
+"tag": "Evaluation Innovations"
+},
+{
+"q": "Which type of test item is best suited for objectively measuring higher-order skills like interpreting data, analyzing scenarios, and evaluating evidence?",
+"opts": [
+"Simple recall True/False items",
+"Context-dependent / Case-based Multiple-Choice Items",
+"Fill-in-the-blank date questions",
+"Dictation spelling tests"
+],
+"ans": 1,
+"tag": "Test Construction"
+},
+{
+"q": "What does 'Standardization' of an achievement test primarily involve?",
+"opts": [
+"Allowing each examiner to invent their own grading rules",
+"Uniform procedures for administration and scoring, established reliability/validity, and normative data from a representative sample",
+"Printing the test on colored paper",
+"Limiting the test to 5 questions"
+],
+"ans": 1,
+"tag": "Standardized Testing"
+},
+{
+"q": "In modern Digital Assessment, 'e-Portfolios' enhance student learning primarily by enabling:",
+"opts": [
+"One-time anonymous multiple-choice guessing",
+"Continuous multimedia documentation of artifacts, self-reflection, peer feedback, and longitudinal skill progression",
+"Automatic deletion of past assignments",
+"Elimination of teacher feedback"
+],
+"ans": 1,
+"tag": "ICT in Evaluation"
+}
+],
+"13": [
+{
+"q": "In classroom discipline and management, 'Withitness'—a concept coined by Jacob Kounin—refers to a teacher's ability to:",
+"opts": [
+"Punish the entire class for one student's mistake",
+"Maintain continuous awareness of what is happening in every corner of the classroom at all times",
+"Read directly from lecture notes without looking up",
+"Assign extra homework every Friday"
+],
+"ans": 1,
+"tag": "Classroom Management"
+},
+{
+"q": "According to Jacob Kounin, the 'Ripple Effect' in a classroom occurs when:",
+"opts": [
+"A teacher's correction of one student's misbehavior positively influences the behavior of nearby observing students",
+"Water spills near the blackboard",
+"Students copy answers from each other during an exam",
+"A lecture runs beyond the scheduled bell"
+],
+"ans": 0,
+"tag": "Classroom Management"
+},
+{
+"q": "What is 'Pygmalion Effect' (Rosenthal Effect) in educational psychology?",
+"opts": [
+"Students perform poorly regardless of teacher support",
+"Higher teacher expectations lead to an actual improvement in student academic performance",
+"Students forget everything learned after summer vacation",
+"Only gifted students benefit from group work"
+],
+"ans": 1,
+"tag": "Teacher Expectations"
+},
+{
+"q": "Conversely, the 'Golem Effect' in a classroom describes a phenomenon where:",
+"opts": [
+"High expectations produce extraordinary results",
+"Low expectations placed upon learners by teachers lead to a decline in student performance",
+"Technology completely replaces human teachers",
+"Peer tutoring eliminates exam anxiety"
+],
+"ans": 1,
+"tag": "Teacher Expectations"
+},
+{
+"q": "In Benjamin Bloom's 'Affective Domain' (developed with Krathwohl), what is the highest level where a value system consistently controls a learner's lifestyle and behavior?",
+"opts": [
+"Receiving",
+"Responding",
+"Valuing",
+"Characterization by a Value Set"
+],
+"ans": 3,
+"tag": "Bloom's Taxonomy"
+},
+{
+"q": "Which philosophical school of education, associated with John Dewey, emphasizes 'Learning by Doing', democratic classrooms, and problem-solving?",
+"opts": [
+"Idealism",
+"Pragmatism / Progressivism",
+"Perennialism",
+"Essentialism"
+],
+"ans": 1,
+"tag": "Philosophy of Teaching"
+},
+{
+"q": "In Lev Vygotsky's sociocultural theory, 'More Knowledgeable Other' (MKO) refers to:",
+"opts": [
+"Strictly the school principal alone",
+"Anyone (teacher, parent, peer, or even an intelligent digital tool) who has a better understanding or higher skill level than the learner for a specific task",
+"Only a textbook printed before 1950",
+"An external board examiner"
+],
+"ans": 1,
+"tag": "Constructivism"
+},
+{
+"q": "What is 'Wait Time' (discovered by Mary Budd Rowe) in effective classroom questioning?",
+"opts": [
+"The time students wait outside the principal's office",
+"The 3 to 5 seconds of silent pause a teacher allows after asking a question before calling on a student, which significantly improves response quality",
+"The interval between two semester exams",
+"The time taken to distribute question papers"
+],
+"ans": 1,
+"tag": "Questioning Skills"
+},
+{
+"q": "Which of the following is an essential component of 'Pedagogical Content Knowledge' (PCK), introduced by Lee Shulman?",
+"opts": [
+"Knowing only financial accounting of the college",
+"Knowing how to transform and represent specific subject matter into examples, analogies, and explanations comprehensible to diverse learners",
+"Memorizing building maintenance rules",
+"Focusing solely on sports coaching"
+],
+"ans": 1,
+"tag": "Teacher Competency"
+},
+{
+"q": "In Rudolf Dreikurs' democratic classroom discipline model, 'Logical Consequences' differ from 'Punishment' because logical consequences are:",
+"opts": [
+"Arbitrary, harsh, and unrelated to the behavior",
+"Directly related to the misbehavior, respectful, and aimed at teaching responsibility rather than inflicting pain",
+"Administered only by police officers",
+"Designed to humiliate the student publicly"
+],
+"ans": 1,
+"tag": "Classroom Management"
+}
+],
+"14": [
+{
+"q": "What is 'Heutagogy' (propounded by Stewart Hase and Chris Kenyon) in adult and higher education?",
+"opts": [
+"Teacher-directed elementary instruction",
+"Self-determined learning where learners design their own learning path, develop capability, and reflect on how they learn",
+"Strict rote memorization of classical texts",
+"Military drill training"
+],
+"ans": 1,
+"tag": "Modern Pedagogy"
+},
+{
+"q": "In 'Concept Mapping' (developed by Joseph D. Novak based on Ausubel's theory), learners visually organize knowledge using:",
+"opts": [
+"Random unrelated doodles",
+"Nodes (concepts) connected by labeled linking lines showing hierarchical and cross-link relationships",
+"Only numerical spreadsheets",
+"Alphabetical attendance lists"
+],
+"ans": 1,
+"tag": "Cognitive Tools"
+},
+{
+"q": "Which ICT-based teaching strategy allows students to conduct realistic science experiments virtually when physical lab equipment is scarce or hazardous?",
+"opts": [
+"Virtual Labs (e.g., Ministry of Education Virtual Labs initiative)",
+"Audio Radio Broadcast",
+"Mimeographed Handouts",
+"Overhead Transparencies"
+],
+"ans": 0,
+"tag": "ICT in Teaching"
+},
+{
+"q": "In 'Micro-teaching', the skill of 'Stimulus Variation' requires a teacher to:",
+"opts": [
+"Stand completely motionless in one corner while speaking in a monotone voice",
+"Deliberately vary gestures, voice modulation, movement, focusing, and interaction styles to sustain student attention",
+"Change the syllabus every ten minutes",
+"Show unrelated movies during a math class"
+],
+"ans": 1,
+"tag": "Teaching Skills"
+},
+{
+"q": "Which skill in Micro-teaching focuses on connecting a new lesson with students' prior knowledge and arousing curiosity at the beginning of a class?",
+"opts": [
+"Skill of Closure",
+"Skill of Set Induction (Introducing a Lesson)",
+"Skill of Blackboard Writing",
+"Skill of Probing Questions"
+],
+"ans": 1,
+"tag": "Teaching Skills"
+},
+{
+"q": "In 'Probing Questioning' skill, when a student gives a partially correct or superficial answer, the teacher uses:",
+"opts": [
+"Immediate ridicule",
+"Prompting, seeking further information, refocusing, and redirection techniques to deepen the student's thinking",
+"Skipping to the next chapter without feedback",
+"Deducting marks immediately"
+],
+"ans": 1,
+"tag": "Teaching Skills"
+},
+{
+"q": "What is 'HyFlex' (Hybrid-Flexible) course design in higher education?",
+"opts": [
+"A course offered strictly in offline mode with zero online materials",
+"A multi-modal course model where students can choose session-by-session to attend face-to-face, synchronously online, or asynchronously online",
+"A physical fitness training schedule",
+"A course with no final assessment"
+],
+"ans": 1,
+"tag": "Modern Pedagogy"
+},
+{
+"q": "In 'Flipped Mastery' classrooms, how does technology support differentiated pacing?",
+"opts": [
+"Every student is forced to watch the lecture at the exact same speed",
+"Students can pause, rewind, and rewatch video lessons at their own pace while receiving targeted teacher help in class",
+"Videos are deleted after 5 minutes",
+"Teachers never interact with struggling learners"
+],
+"ans": 1,
+"tag": "Modern Pedagogy"
+},
+{
+"q": "'DIKSHA' (Digital Infrastructure for Knowledge Sharing), a national digital platform for school education in India, primarily provides:",
+"opts": [
+"Railway ticket booking",
+"QR-coded energized textbooks, e-content, and teacher training courses across multiple Indian languages",
+"Agricultural crop insurance",
+"Hospital appointment scheduling"
+],
+"ans": 1,
+"tag": "Digital Initiatives"
+},
+{
+"q": "In 'Service-Learning' pedagogy, students achieve academic learning objectives by:",
+"opts": [
+"Reading novels in isolation",
+"Participating in organized community service activities connected directly to course concepts and structured reflection",
+"Working only in commercial factories for wages",
+"Memorizing civic laws without field exposure"
+],
+"ans": 1,
+"tag": "Experiential Pedagogy"
+}
+],
+"15": [
+{
+"q": "What is 'Dynamic Assessment' (rooted in Vygotsky's ZPD) as opposed to traditional static testing?",
+"opts": [
+"Testing students while they are running outdoors",
+"Integrating instruction and feedback directly into the assessment process to measure a learner's responsiveness and learning potential",
+"Using only multiple-choice OMR sheets",
+"Giving the exact same test every week without feedback"
+],
+"ans": 1,
+"tag": "Assessment Innovations"
+},
+{
+"q": "In Item Response Theory (IRT), unlike Classical Test Theory (CTT), an examinee's latent ability ($\theta$) is estimated independently of:",
+"opts": [
+"Their actual knowledge",
+"The specific sample of test-takers or particular subset of items administered",
+"The language of the exam",
+"The duration of the semester"
+],
+"ans": 1,
+"tag": "Modern Psychometrics"
+},
+{
+"q": "What does 'Concurrent Validity' of a newly developed test measure?",
+"opts": [
+"How well the test predicts future career earnings 10 years later",
+"How closely scores on the new test correlate with scores on an established, validated criterion test administered at the same time",
+"Whether the font size is readable",
+"How many students passed on the first attempt"
+],
+"ans": 1,
+"tag": "Assessment Quality"
+},
+{
+"q": "In rubric design, an 'Analytic Rubric' differs from a 'Holistic Rubric' because an Analytic Rubric:",
+"opts": [
+"Assigns only a single overall impression score",
+"Breaks performance down into separate criteria (e.g., Content, Organization, Grammar) and scores each dimension individually",
+"Contains no performance descriptors",
+"Is used only for true-false quizzes"
+],
+"ans": 1,
+"tag": "Assessment Tools"
+},
+{
+"q": "Which phenomenon occurs in educational testing when high-stakes exams narrow the curriculum so teachers only teach topics likely to appear on the test?",
+"opts": [
+"Constructive Alignment",
+"Negative Washback Effect (Teaching to the Test)",
+"Positive Transfer",
+"Metacognitive Scaffolding"
+],
+"ans": 1,
+"tag": "Evaluation Issues"
+},
+{
+"q": "John Biggs' principle of 'Constructive Alignment' in higher education curriculum design requires alignment among which three elements?",
+"opts": [
+"Tuition Fees, Hostel Rules, and Library Hours",
+"Intended Learning Outcomes (ILOs), Teaching-Learning Activities (TLAs), and Assessment Tasks (ATs)",
+"Campus Architecture, Sports Fields, and Canteen Menu",
+"Attendance, Dress Code, and Exam Seating"
+],
+"ans": 1,
+"tag": "Curriculum & Evaluation"
+},
+{
+"q": "In 'Open-Book Examinations' (OBE), the questions are specifically designed to assess:",
+"opts": [
+"Verbatim copying of definitions from the textbook",
+"Higher-order analytical, evaluative, and problem-solving skills using reference material effectively",
+"Handwriting speed alone",
+"Ability to hide notes from invigilators"
+],
+"ans": 1,
+"tag": "Evaluation Innovations"
+},
+{
+"q": "What is 'Split-Half Reliability' in educational measurement?",
+"opts": [
+"Dividing the class into two rooms during an exam",
+"Dividing a single test into two equivalent halves (e.g., odd vs. even items) and correlating the scores of both halves",
+"Giving half marks for every unanswered question",
+"Conducting exams in two different languages"
+],
+"ans": 1,
+"tag": "Assessment Quality"
+},
+{
+"q": "In 'Diagnostic Testing' for mathematics or language learning, 'Error Analysis' helps teachers primarily by:",
+"opts": [
+"Ranking students from 1st to 100th position",
+"Identifying systematic misconceptions or procedural patterns behind a student's recurring mistakes so targeted remediation can be planned",
+"Deleting low scores from the register",
+"Replacing formative feedback with grades"
+],
+"ans": 1,
+"tag": "Diagnostic Evaluation"
+},
+{
+"q": "Under NEP 2020's '360-Degree Holistic Progress Card' for learners, assessment includes feedback from:",
+"opts": [
+"Only the final board examiner",
+"Self-assessment, peer-assessment, teacher assessment, and parents across cognitive, affective, and psychomotor domains",
+"Automated attendance software alone",
+"External university auditors only"
+],
+"ans": 1,
+"tag": "NEP 2020 Assessment"
+}
+],
 "16": [],
 "17": [],
 "18": [],
