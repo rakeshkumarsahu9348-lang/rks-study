@@ -1,659 +1,4 @@
-{
-"app": "RKS study (UGC/NET/JRF)",
-"paperKey": "paper1",
-"unitNumber": 3,
-"unitTitle": "Unit 3: Comprehension",
-"totalSets": 35,
-"sets": {
-"1": [
-{
-"passageTitle": "📖 Passage 1: Digital Libraries & Open Knowledge Access",
-"passage": "The rapid expansion of digital repositories and open-access journals has transformed how scholars, educators, and students access academic knowledge. Unlike traditional print libraries constrained by physical shelving, operating hours, and geographical distance, digital libraries allow learners in remote towns and rural campuses to consult peer-reviewed research papers, rare manuscripts, and digitized textbooks instantaneously. However, experts caution that mere availability of digital archives does not automatically produce critical scholarship; students must also cultivate information literacy—the ability to evaluate source credibility, cross-verify facts, and synthesize evidence ethically.",
-"q": "What is the primary advantage of digital libraries over traditional print libraries mentioned in the passage?",
-"opts": [
-"They completely eliminate the need for reading skills",
-"They provide instantaneous access without constraints of physical space, operating hours, or distance",
-"They contain only fictional novels",
-"They never require internet connectivity"
-],
-"ans": 1,
-"tag": "Reading Comprehension"
-},
-{
-"passageTitle": "📖 Passage 1: Digital Libraries & Open Knowledge Access",
-"passage": "The rapid expansion of digital repositories and open-access journals has transformed how scholars, educators, and students access academic knowledge. Unlike traditional print libraries constrained by physical shelving, operating hours, and geographical distance, digital libraries allow learners in remote towns and rural campuses to consult peer-reviewed research papers, rare manuscripts, and digitized textbooks instantaneously. However, experts caution that mere availability of digital archives does not automatically produce critical scholarship; students must also cultivate information literacy—the ability to evaluate source credibility, cross-verify facts, and synthesize evidence ethically.",
-"q": "What essential skill must students cultivate alongside access to digital archives according to experts?",
-"opts": [
-"Speed typing",
-"Information literacy",
-"Hardware repair",
-"Graphic animation"
-],
-"ans": 1,
-"tag": "Reading Comprehension"
-},
-{
-"passageTitle": "📖 Passage 1: Digital Libraries & Open Knowledge Access",
-"passage": "The rapid expansion of digital repositories and open-access journals has transformed how scholars, educators, and students access academic knowledge. Unlike traditional print libraries constrained by physical shelving, operating hours, and geographical distance, digital libraries allow learners in remote towns and rural campuses to consult peer-reviewed research papers, rare manuscripts, and digitized textbooks instantaneously. However, experts caution that mere availability of digital archives does not automatically produce critical scholarship; students must also cultivate information literacy—the ability to evaluate source credibility, cross-verify facts, and synthesize evidence ethically.",
-"q": "How does the passage define 'information literacy'?",
-"opts": [
-"Memorizing website URLs",
-"The ability to evaluate source credibility, cross-verify facts, and synthesize evidence ethically",
-"Downloading as many PDFs as possible",
-"Writing computer code in Python"
-],
-"ans": 1,
-"tag": "Reading Comprehension"
-},
-{
-"passageTitle": "📖 Passage 1: Digital Libraries & Open Knowledge Access",
-"passage": "The rapid expansion of digital repositories and open-access journals has transformed how scholars, educators, and students access academic knowledge. Unlike traditional print libraries constrained by physical shelving, operating hours, and geographical distance, digital libraries allow learners in remote towns and rural campuses to consult peer-reviewed research papers, rare manuscripts, and digitized textbooks instantaneously. However, experts caution that mere availability of digital archives does not automatically produce critical scholarship; students must also cultivate information literacy—the ability to evaluate source credibility, cross-verify facts, and synthesize evidence ethically.",
-"q": "Who especially benefits from the removal of geographical constraints by digital repositories?",
-"opts": [
-"Learners in remote towns and rural campuses",
-"Only librarians in metropolitan cities",
-"Printing press manufacturers",
-"Bookshop owners"
-],
-"ans": 0,
-"tag": "Reading Comprehension"
-},
-{
-"passageTitle": "📖 Passage 1: Digital Libraries & Open Knowledge Access",
-"passage": "The rapid expansion of digital repositories and open-access journals has transformed how scholars, educators, and students access academic knowledge. Unlike traditional print libraries constrained by physical shelving, operating hours, and geographical distance, digital libraries allow learners in remote towns and rural campuses to consult peer-reviewed research papers, rare manuscripts, and digitized textbooks instantaneously. However, experts caution that mere availability of digital archives does not automatically produce critical scholarship; students must also cultivate information literacy—the ability to evaluate source credibility, cross-verify facts, and synthesize evidence ethically.",
-"q": "In the context of the passage, the word 'constrained' most closely means:",
-"opts": [
-"Expanded freely",
-"Limited or restricted",
-"Celebrated publicly",
-"Completely destroyed"
-],
-"ans": 1,
-"tag": "Vocabulary in Context"
-},
-{
-"passageTitle": "📖 Passage 1: Digital Libraries & Open Knowledge Access",
-"passage": "The rapid expansion of digital repositories and open-access journals has transformed how scholars, educators, and students access academic knowledge. Unlike traditional print libraries constrained by physical shelving, operating hours, and geographical distance, digital libraries allow learners in remote towns and rural campuses to consult peer-reviewed research papers, rare manuscripts, and digitized textbooks instantaneously. However, experts caution that mere availability of digital archives does not automatically produce critical scholarship; students must also cultivate information literacy—the ability to evaluate source credibility, cross-verify facts, and synthesize evidence ethically.",
-"q": "Which of the following resources is NOT explicitly mentioned as accessible in digital libraries?",
-"opts": [
-"Peer-reviewed research papers",
-"Rare manuscripts",
-"Digitized textbooks",
-"Live television sports broadcasts"
-],
-"ans": 3,
-"tag": "Reading Comprehension"
-},
-{
-"passageTitle": "📖 Passage 1: Digital Libraries & Open Knowledge Access",
-"passage": "The rapid expansion of digital repositories and open-access journals has transformed how scholars, educators, and students access academic knowledge. Unlike traditional print libraries constrained by physical shelving, operating hours, and geographical distance, digital libraries allow learners in remote towns and rural campuses to consult peer-reviewed research papers, rare manuscripts, and digitized textbooks instantaneously. However, experts caution that mere availability of digital archives does not automatically produce critical scholarship; students must also cultivate information literacy—the ability to evaluate source credibility, cross-verify facts, and synthesize evidence ethically.",
-"q": "The word 'synthesize' in the final sentence means:",
-"opts": [
-"Delete and ignore",
-"Combine diverse pieces of information into a coherent whole",
-"Copy word-for-word without credit",
-"Translate into foreign languages"
-],
-"ans": 1,
-"tag": "Vocabulary in Context"
-},
-{
-"passageTitle": "📖 Passage 1: Digital Libraries & Open Knowledge Access",
-"passage": "The rapid expansion of digital repositories and open-access journals has transformed how scholars, educators, and students access academic knowledge. Unlike traditional print libraries constrained by physical shelving, operating hours, and geographical distance, digital libraries allow learners in remote towns and rural campuses to consult peer-reviewed research papers, rare manuscripts, and digitized textbooks instantaneously. However, experts caution that mere availability of digital archives does not automatically produce critical scholarship; students must also cultivate information literacy—the ability to evaluate source credibility, cross-verify facts, and synthesize evidence ethically.",
-"q": "What can be inferred from the experts' caution in the passage?",
-"opts": [
-"Digital libraries should be shut down",
-"Technology access must be paired with critical thinking and ethical research habits",
-"Print books are always inaccurate",
-"Rural students cannot use digital repositories"
-],
-"ans": 1,
-"tag": "Inference"
-},
-{
-"passageTitle": "📖 Passage 1: Digital Libraries & Open Knowledge Access",
-"passage": "The rapid expansion of digital repositories and open-access journals has transformed how scholars, educators, and students access academic knowledge. Unlike traditional print libraries constrained by physical shelving, operating hours, and geographical distance, digital libraries allow learners in remote towns and rural campuses to consult peer-reviewed research papers, rare manuscripts, and digitized textbooks instantaneously. However, experts caution that mere availability of digital archives does not automatically produce critical scholarship; students must also cultivate information literacy—the ability to evaluate source credibility, cross-verify facts, and synthesize evidence ethically.",
-"q": "What is the tone of the author in this passage?",
-"opts": [
-"Sarcastic and angry",
-"Balanced, informative, and analytical",
-"Overly pessimistic",
-"Purely humorous"
-],
-"ans": 1,
-"tag": "Tone & Attitude"
-},
-{
-"passageTitle": "📖 Passage 1: Digital Libraries & Open Knowledge Access",
-"passage": "The rapid expansion of digital repositories and open-access journals has transformed how scholars, educators, and students access academic knowledge. Unlike traditional print libraries constrained by physical shelving, operating hours, and geographical distance, digital libraries allow learners in remote towns and rural campuses to consult peer-reviewed research papers, rare manuscripts, and digitized textbooks instantaneously. However, experts caution that mere availability of digital archives does not automatically produce critical scholarship; students must also cultivate information literacy—the ability to evaluate source credibility, cross-verify facts, and synthesize evidence ethically.",
-"q": "Which title best summarizes the central theme of the passage?",
-"opts": [
-"The End of All Printed Books",
-"Digital Knowledge Access and the Need for Information Literacy",
-"How to Build a Physical Library",
-"History of Ancient Manuscripts"
-],
-"ans": 1,
-"tag": "Main Idea"
-}
-],
-"2": [
-{
-"passageTitle": "📖 Passage 2: Sustainable Urban Mobility & Public Transit",
-"passage": "As cities across developing nations expand rapidly, private automobile dependency has resulted in severe traffic congestion, rising carbon emissions, and deteriorating urban air quality. Urban planners increasingly advocate 'Transit-Oriented Development' (TOD)—designing compact, walkable neighborhoods centered around reliable metro rail, electric buses, and dedicated cycling lanes. When public transportation is punctual, affordable, and safely connected to pedestrian pathways, commuters voluntarily shift away from private cars, simultaneously reducing commute stress, household fuel expenses, and urban heat island effects.",
-"q": "What negative consequences of private automobile dependency are highlighted in the passage?",
-"opts": [
-"Empty roads and falling fuel prices",
-"Severe traffic congestion, rising carbon emissions, and poor urban air quality",
-"Excessive growth of urban parks",
-"Decline in metro rail construction"
-],
-"ans": 1,
-"tag": "Reading Comprehension"
-},
-{
-"passageTitle": "📖 Passage 2: Sustainable Urban Mobility & Public Transit",
-"passage": "As cities across developing nations expand rapidly, private automobile dependency has resulted in severe traffic congestion, rising carbon emissions, and deteriorating urban air quality. Urban planners increasingly advocate 'Transit-Oriented Development' (TOD)—designing compact, walkable neighborhoods centered around reliable metro rail, electric buses, and dedicated cycling lanes. When public transportation is punctual, affordable, and safely connected to pedestrian pathways, commuters voluntarily shift away from private cars, simultaneously reducing commute stress, household fuel expenses, and urban heat island effects.",
-"q": "What does 'Transit-Oriented Development' (TOD) emphasize?",
-"opts": [
-"Building wider highways exclusively for private cars",
-"Designing compact, walkable neighborhoods centered around metro rail, electric buses, and cycling lanes",
-"Banning all bicycles from city centers",
-"Moving all offices outside the city"
-],
-"ans": 1,
-"tag": "Reading Comprehension"
-},
-{
-"passageTitle": "📖 Passage 2: Sustainable Urban Mobility & Public Transit",
-"passage": "As cities across developing nations expand rapidly, private automobile dependency has resulted in severe traffic congestion, rising carbon emissions, and deteriorating urban air quality. Urban planners increasingly advocate 'Transit-Oriented Development' (TOD)—designing compact, walkable neighborhoods centered around reliable metro rail, electric buses, and dedicated cycling lanes. When public transportation is punctual, affordable, and safely connected to pedestrian pathways, commuters voluntarily shift away from private cars, simultaneously reducing commute stress, household fuel expenses, and urban heat island effects.",
-"q": "Under what conditions do commuters voluntarily shift away from private cars?",
-"opts": [
-"When public transport is punctual, affordable, and safely connected to pedestrian pathways",
-"When metro trains run only once a day",
-"When pedestrian footpaths are removed",
-"When bus fares become ten times more expensive"
-],
-"ans": 0,
-"tag": "Reading Comprehension"
-},
-{
-"passageTitle": "📖 Passage 2: Sustainable Urban Mobility & Public Transit",
-"passage": "As cities across developing nations expand rapidly, private automobile dependency has resulted in severe traffic congestion, rising carbon emissions, and deteriorating urban air quality. Urban planners increasingly advocate 'Transit-Oriented Development' (TOD)—designing compact, walkable neighborhoods centered around reliable metro rail, electric buses, and dedicated cycling lanes. When public transportation is punctual, affordable, and safely connected to pedestrian pathways, commuters voluntarily shift away from private cars, simultaneously reducing commute stress, household fuel expenses, and urban heat island effects.",
-"q": "Which three benefits result when commuters adopt sustainable public transit?",
-"opts": [
-"Higher taxes, longer commutes, and noisier streets",
-"Reduced commute stress, lower household fuel expenses, and reduced urban heat island effects",
-"Increased car sales, wider parking lots, and higher emissions",
-"More traffic jams and higher air pollution"
-],
-"ans": 1,
-"tag": "Reading Comprehension"
-},
-{
-"passageTitle": "📖 Passage 2: Sustainable Urban Mobility & Public Transit",
-"passage": "As cities across developing nations expand rapidly, private automobile dependency has resulted in severe traffic congestion, rising carbon emissions, and deteriorating urban air quality. Urban planners increasingly advocate 'Transit-Oriented Development' (TOD)—designing compact, walkable neighborhoods centered around reliable metro rail, electric buses, and dedicated cycling lanes. When public transportation is punctual, affordable, and safely connected to pedestrian pathways, commuters voluntarily shift away from private cars, simultaneously reducing commute stress, household fuel expenses, and urban heat island effects.",
-"q": "The word 'deteriorating' in the first sentence most closely means:",
-"opts": [
-"Rapidly improving",
-"Worsening or declining in quality",
-"Remaining unchanged",
-"Becoming fragrant"
-],
-"ans": 1,
-"tag": "Vocabulary in Context"
-},
-{
-"passageTitle": "📖 Passage 2: Sustainable Urban Mobility & Public Transit",
-"passage": "As cities across developing nations expand rapidly, private automobile dependency has resulted in severe traffic congestion, rising carbon emissions, and deteriorating urban air quality. Urban planners increasingly advocate 'Transit-Oriented Development' (TOD)—designing compact, walkable neighborhoods centered around reliable metro rail, electric buses, and dedicated cycling lanes. When public transportation is punctual, affordable, and safely connected to pedestrian pathways, commuters voluntarily shift away from private cars, simultaneously reducing commute stress, household fuel expenses, and urban heat island effects.",
-"q": "Which transport infrastructure is explicitly included in Transit-Oriented Development?",
-"opts": [
-"Private helicopters",
-"Metro rail, electric buses, and dedicated cycling lanes",
-"Diesel cargo ships",
-"Supersonic jets"
-],
-"ans": 1,
-"tag": "Reading Comprehension"
-},
-{
-"passageTitle": "📖 Passage 2: Sustainable Urban Mobility & Public Transit",
-"passage": "As cities across developing nations expand rapidly, private automobile dependency has resulted in severe traffic congestion, rising carbon emissions, and deteriorating urban air quality. Urban planners increasingly advocate 'Transit-Oriented Development' (TOD)—designing compact, walkable neighborhoods centered around reliable metro rail, electric buses, and dedicated cycling lanes. When public transportation is punctual, affordable, and safely connected to pedestrian pathways, commuters voluntarily shift away from private cars, simultaneously reducing commute stress, household fuel expenses, and urban heat island effects.",
-"q": "What does 'voluntarily' imply about how commuters change their travel habits in TOD cities?",
-"opts": [
-"They are forced at gunpoint",
-"They choose public transit willingly because it is convenient and economical",
-"They stop traveling altogether",
-"They only travel on Sundays"
-],
-"ans": 1,
-"tag": "Vocabulary in Context"
-},
-{
-"passageTitle": "📖 Passage 2: Sustainable Urban Mobility & Public Transit",
-"passage": "As cities across developing nations expand rapidly, private automobile dependency has resulted in severe traffic congestion, rising carbon emissions, and deteriorating urban air quality. Urban planners increasingly advocate 'Transit-Oriented Development' (TOD)—designing compact, walkable neighborhoods centered around reliable metro rail, electric buses, and dedicated cycling lanes. When public transportation is punctual, affordable, and safely connected to pedestrian pathways, commuters voluntarily shift away from private cars, simultaneously reducing commute stress, household fuel expenses, and urban heat island effects.",
-"q": "What can be inferred about last-mile connectivity from the passage?",
-"opts": [
-"Pedestrian pathways are irrelevant to metro users",
-"Safe walking and cycling connections are vital for encouraging public transit adoption",
-"Commuters prefer walking 20 kilometers without buses",
-"Electric buses do not need bus stops"
-],
-"ans": 1,
-"tag": "Inference"
-},
-{
-"passageTitle": "📖 Passage 2: Sustainable Urban Mobility & Public Transit",
-"passage": "As cities across developing nations expand rapidly, private automobile dependency has resulted in severe traffic congestion, rising carbon emissions, and deteriorating urban air quality. Urban planners increasingly advocate 'Transit-Oriented Development' (TOD)—designing compact, walkable neighborhoods centered around reliable metro rail, electric buses, and dedicated cycling lanes. When public transportation is punctual, affordable, and safely connected to pedestrian pathways, commuters voluntarily shift away from private cars, simultaneously reducing commute stress, household fuel expenses, and urban heat island effects.",
-"q": "Where is rapid urban expansion causing acute automobile dependency according to the passage?",
-"opts": [
-"In uninhabited polar islands",
-"Across developing nations",
-"Only in rural farming villages",
-"In underwater research stations"
-],
-"ans": 1,
-"tag": "Reading Comprehension"
-},
-{
-"passageTitle": "📖 Passage 2: Sustainable Urban Mobility & Public Transit",
-"passage": "As cities across developing nations expand rapidly, private automobile dependency has resulted in severe traffic congestion, rising carbon emissions, and deteriorating urban air quality. Urban planners increasingly advocate 'Transit-Oriented Development' (TOD)—designing compact, walkable neighborhoods centered around reliable metro rail, electric buses, and dedicated cycling lanes. When public transportation is punctual, affordable, and safely connected to pedestrian pathways, commuters voluntarily shift away from private cars, simultaneously reducing commute stress, household fuel expenses, and urban heat island effects.",
-"q": "What is the main idea of this passage?",
-"opts": [
-"How to manufacture electric car batteries",
-"How Transit-Oriented Development solves urban congestion and pollution sustainably",
-"Why rural villages need metro trains",
-"History of steam locomotives"
-],
-"ans": 1,
-"tag": "Main Idea"
-}
-],
-"3": [
-{
-"passageTitle": "📖 Passage 3: Artificial Intelligence & Ethical Higher Education",
-"passage": "Generative Artificial Intelligence tools have rapidly entered university classrooms, assisting students with brainstorming, coding, language translation, and summarizing dense literature. While proponents celebrate AI as a personalized tutor that democratizes academic support, educators express legitimate concern over uncritical over-reliance, factual hallucinations, and academic dishonesty. Leading universities are therefore shifting from outright bans toward 'AI Literacy'—teaching learners how to use AI transparently as a cognitive sparring partner while preserving original human reasoning, citation integrity, and independent voice.",
-"q": "Which positive academic uses of Generative AI are mentioned in the passage?",
-"opts": [
-"Replacing all university professors permanently",
-"Brainstorming, coding, language translation, and summarizing dense literature",
-"Printing physical diplomas",
-"Conducting sports tournaments"
-],
-"ans": 1,
-"tag": "Reading Comprehension"
-},
-{
-"passageTitle": "📖 Passage 3: Artificial Intelligence & Ethical Higher Education",
-"passage": "Generative Artificial Intelligence tools have rapidly entered university classrooms, assisting students with brainstorming, coding, language translation, and summarizing dense literature. While proponents celebrate AI as a personalized tutor that democratizes academic support, educators express legitimate concern over uncritical over-reliance, factual hallucinations, and academic dishonesty. Leading universities are therefore shifting from outright bans toward 'AI Literacy'—teaching learners how to use AI transparently as a cognitive sparring partner while preserving original human reasoning, citation integrity, and independent voice.",
-"q": "What concerns do educators have regarding Generative AI in universities?",
-"opts": [
-"High electricity bills in libraries",
-"Uncritical over-reliance, factual hallucinations, and academic dishonesty",
-"Too many students attending morning lectures",
-"Lack of paper notebooks"
-],
-"ans": 1,
-"tag": "Reading Comprehension"
-},
-{
-"passageTitle": "📖 Passage 3: Artificial Intelligence & Ethical Higher Education",
-"passage": "Generative Artificial Intelligence tools have rapidly entered university classrooms, assisting students with brainstorming, coding, language translation, and summarizing dense literature. While proponents celebrate AI as a personalized tutor that democratizes academic support, educators express legitimate concern over uncritical over-reliance, factual hallucinations, and academic dishonesty. Leading universities are therefore shifting from outright bans toward 'AI Literacy'—teaching learners how to use AI transparently as a cognitive sparring partner while preserving original human reasoning, citation integrity, and independent voice.",
-"q": "How are leading universities responding to Generative AI according to the passage?",
-"opts": [
-"By shutting down campus Wi-Fi",
-"By shifting from outright bans toward teaching 'AI Literacy'",
-"By abolishing all written assignments",
-"By banning computers in libraries"
-],
-"ans": 1,
-"tag": "Reading Comprehension"
-},
-{
-"passageTitle": "📖 Passage 3: Artificial Intelligence & Ethical Higher Education",
-"passage": "Generative Artificial Intelligence tools have rapidly entered university classrooms, assisting students with brainstorming, coding, language translation, and summarizing dense literature. While proponents celebrate AI as a personalized tutor that democratizes academic support, educators express legitimate concern over uncritical over-reliance, factual hallucinations, and academic dishonesty. Leading universities are therefore shifting from outright bans toward 'AI Literacy'—teaching learners how to use AI transparently as a cognitive sparring partner while preserving original human reasoning, citation integrity, and independent voice.",
-"q": "What does using AI as a 'cognitive sparring partner' imply?",
-"opts": [
-"Letting AI write entire theses while the student sleeps",
-"Using AI interactively to test, challenge, and sharpen one's own thinking rather than replacing it",
-"Competing against robots in boxing matches",
-"Deleting all human-written essays"
-],
-"ans": 1,
-"tag": "Inference"
-},
-{
-"passageTitle": "📖 Passage 3: Artificial Intelligence & Ethical Higher Education",
-"passage": "Generative Artificial Intelligence tools have rapidly entered university classrooms, assisting students with brainstorming, coding, language translation, and summarizing dense literature. While proponents celebrate AI as a personalized tutor that democratizes academic support, educators express legitimate concern over uncritical over-reliance, factual hallucinations, and academic dishonesty. Leading universities are therefore shifting from outright bans toward 'AI Literacy'—teaching learners how to use AI transparently as a cognitive sparring partner while preserving original human reasoning, citation integrity, and independent voice.",
-"q": "In the context of AI, 'hallucinations' refers to:",
-"opts": [
-"Visual dreams experienced by students",
-"Fabricated or factually false outputs generated confidently by AI models",
-"High-resolution 3D graphics",
-"Computer hardware overheating"
-],
-"ans": 1,
-"tag": "Vocabulary in Context"
-},
-{
-"passageTitle": "📖 Passage 3: Artificial Intelligence & Ethical Higher Education",
-"passage": "Generative Artificial Intelligence tools have rapidly entered university classrooms, assisting students with brainstorming, coding, language translation, and summarizing dense literature. While proponents celebrate AI as a personalized tutor that democratizes academic support, educators express legitimate concern over uncritical over-reliance, factual hallucinations, and academic dishonesty. Leading universities are therefore shifting from outright bans toward 'AI Literacy'—teaching learners how to use AI transparently as a cognitive sparring partner while preserving original human reasoning, citation integrity, and independent voice.",
-"q": "Which three human qualities must be preserved even when using AI tools in academics?",
-"opts": [
-"Handwriting speed, memorization, and silence",
-"Original human reasoning, citation integrity, and independent voice",
-"Blind obedience, copying, and speed",
-"Formatting, printing, and binding"
-],
-"ans": 1,
-"tag": "Reading Comprehension"
-},
-{
-"passageTitle": "📖 Passage 3: Artificial Intelligence & Ethical Higher Education",
-"passage": "Generative Artificial Intelligence tools have rapidly entered university classrooms, assisting students with brainstorming, coding, language translation, and summarizing dense literature. While proponents celebrate AI as a personalized tutor that democratizes academic support, educators express legitimate concern over uncritical over-reliance, factual hallucinations, and academic dishonesty. Leading universities are therefore shifting from outright bans toward 'AI Literacy'—teaching learners how to use AI transparently as a cognitive sparring partner while preserving original human reasoning, citation integrity, and independent voice.",
-"q": "The word 'proponents' in the second sentence means:",
-"opts": [
-"Bitter enemies",
-"Supporters and advocates",
-"Silent observers",
-"Government regulators"
-],
-"ans": 1,
-"tag": "Vocabulary in Context"
-},
-{
-"passageTitle": "📖 Passage 3: Artificial Intelligence & Ethical Higher Education",
-"passage": "Generative Artificial Intelligence tools have rapidly entered university classrooms, assisting students with brainstorming, coding, language translation, and summarizing dense literature. While proponents celebrate AI as a personalized tutor that democratizes academic support, educators express legitimate concern over uncritical over-reliance, factual hallucinations, and academic dishonesty. Leading universities are therefore shifting from outright bans toward 'AI Literacy'—teaching learners how to use AI transparently as a cognitive sparring partner while preserving original human reasoning, citation integrity, and independent voice.",
-"q": "Why do proponents describe Generative AI as democratizing academic support?",
-"opts": [
-"Because it conducts student union elections",
-"Because it gives every learner affordable access to personalized tutoring assistance",
-"Because it eliminates all exams",
-"Because it is available only to wealthy professors"
-],
-"ans": 1,
-"tag": "Inference"
-},
-{
-"passageTitle": "📖 Passage 3: Artificial Intelligence & Ethical Higher Education",
-"passage": "Generative Artificial Intelligence tools have rapidly entered university classrooms, assisting students with brainstorming, coding, language translation, and summarizing dense literature. While proponents celebrate AI as a personalized tutor that democratizes academic support, educators express legitimate concern over uncritical over-reliance, factual hallucinations, and academic dishonesty. Leading universities are therefore shifting from outright bans toward 'AI Literacy'—teaching learners how to use AI transparently as a cognitive sparring partner while preserving original human reasoning, citation integrity, and independent voice.",
-"q": "What does 'transparently' suggest about ethical AI usage in university coursework?",
-"opts": [
-"Hiding AI usage from teachers",
-"Openly disclosing and acknowledging how AI tools were used",
-"Using invisible ink on exam papers",
-"Submitting blank documents"
-],
-"ans": 1,
-"tag": "Vocabulary in Context"
-},
-{
-"passageTitle": "📖 Passage 3: Artificial Intelligence & Ethical Higher Education",
-"passage": "Generative Artificial Intelligence tools have rapidly entered university classrooms, assisting students with brainstorming, coding, language translation, and summarizing dense literature. While proponents celebrate AI as a personalized tutor that democratizes academic support, educators express legitimate concern over uncritical over-reliance, factual hallucinations, and academic dishonesty. Leading universities are therefore shifting from outright bans toward 'AI Literacy'—teaching learners how to use AI transparently as a cognitive sparring partner while preserving original human reasoning, citation integrity, and independent voice.",
-"q": "Which best describes the author's perspective on Generative AI?",
-"opts": [
-"Unconditionally optimistic without any caution",
-"Cautiously supportive, advocating ethical and human-guided use",
-"Completely hostile to all digital technology",
-"Unaware of how AI functions"
-],
-"ans": 1,
-"tag": "Tone & Attitude"
-}
-],
-"4": [
-{
-"passageTitle": "📖 Passage 4: Odisha's Maritime Heritage & Kalinga Seafarers",
-"passage": "Long before modern shipping routes were charted, ancient Kalinga—corresponding largely to present-day Odisha—was a thriving hub of maritime trade across the Bay of Bengal. Historical inscriptions, Buddhist texts, and archaeological excavations at ports like Tamralipti, Palur, and Manikapatna reveal that Odia mariners, fondly remembered as 'Sadhavas', sailed in sturdy wooden vessels called 'Boitas' to Sri Lanka, Java, Sumatra, and Bali. These voyages carried fine textiles, spices, ivory, and temple craftsmanship while fostering enduring cultural and linguistic exchanges across Southeast Asia. Today, the annual 'Boita Bandana' festival celebrated on Kartika Purnima keeps alive the collective memory of this courageous seafaring spirit.",
-"q": "Who were the 'Sadhavas' mentioned in the passage?",
-"opts": [
-"Ancient royal court astronomers",
-"Odia mariners and sea traders who sailed across the Bay of Bengal",
-"Temple stone sculptors from central India",
-"Agricultural tax collectors"
-],
-"ans": 1,
-"tag": "Reading Comprehension"
-},
-{
-"passageTitle": "📖 Passage 4: Odisha's Maritime Heritage & Kalinga Seafarers",
-"passage": "Long before modern shipping routes were charted, ancient Kalinga—corresponding largely to present-day Odisha—was a thriving hub of maritime trade across the Bay of Bengal. Historical inscriptions, Buddhist texts, and archaeological excavations at ports like Tamralipti, Palur, and Manikapatna reveal that Odia mariners, fondly remembered as 'Sadhavas', sailed in sturdy wooden vessels called 'Boitas' to Sri Lanka, Java, Sumatra, and Bali. These voyages carried fine textiles, spices, ivory, and temple craftsmanship while fostering enduring cultural and linguistic exchanges across Southeast Asia. Today, the annual 'Boita Bandana' festival celebrated on Kartika Purnima keeps alive the collective memory of this courageous seafaring spirit.",
-"q": "What were the sturdy wooden ships used by ancient Kalinga mariners called?",
-"opts": [
-"Viharas",
-"Boitas",
-"Chaitis",
-"Panchasakhas"
-],
-"ans": 1,
-"tag": "Reading Comprehension"
-},
-{
-"passageTitle": "📖 Passage 4: Odisha's Maritime Heritage & Kalinga Seafarers",
-"passage": "Long before modern shipping routes were charted, ancient Kalinga—corresponding largely to present-day Odisha—was a thriving hub of maritime trade across the Bay of Bengal. Historical inscriptions, Buddhist texts, and archaeological excavations at ports like Tamralipti, Palur, and Manikapatna reveal that Odia mariners, fondly remembered as 'Sadhavas', sailed in sturdy wooden vessels called 'Boitas' to Sri Lanka, Java, Sumatra, and Bali. These voyages carried fine textiles, spices, ivory, and temple craftsmanship while fostering enduring cultural and linguistic exchanges across Southeast Asia. Today, the annual 'Boita Bandana' festival celebrated on Kartika Purnima keeps alive the collective memory of this courageous seafaring spirit.",
-"q": "Which of the following ancient ports is explicitly mentioned in the passage?",
-"opts": [
-"Lothal",
-"Palur and Manikapatna",
-"Muziris",
-"Dwaraka"
-],
-"ans": 1,
-"tag": "Reading Comprehension"
-},
-{
-"passageTitle": "📖 Passage 4: Odisha's Maritime Heritage & Kalinga Seafarers",
-"passage": "Long before modern shipping routes were charted, ancient Kalinga—corresponding largely to present-day Odisha—was a thriving hub of maritime trade across the Bay of Bengal. Historical inscriptions, Buddhist texts, and archaeological excavations at ports like Tamralipti, Palur, and Manikapatna reveal that Odia mariners, fondly remembered as 'Sadhavas', sailed in sturdy wooden vessels called 'Boitas' to Sri Lanka, Java, Sumatra, and Bali. These voyages carried fine textiles, spices, ivory, and temple craftsmanship while fostering enduring cultural and linguistic exchanges across Southeast Asia. Today, the annual 'Boita Bandana' festival celebrated on Kartika Purnima keeps alive the collective memory of this courageous seafaring spirit.",
-"q": "Besides commercial goods, what else did Kalinga's maritime voyages foster?",
-"opts": [
-"Military colonization of Europe",
-"Enduring cultural and linguistic exchanges across Southeast Asia",
-"Closure of coastal ports",
-"Isolation from neighboring islands"
-],
-"ans": 1,
-"tag": "Reading Comprehension"
-},
-{
-"passageTitle": "📖 Passage 4: Odisha's Maritime Heritage & Kalinga Seafarers",
-"passage": "Long before modern shipping routes were charted, ancient Kalinga—corresponding largely to present-day Odisha—was a thriving hub of maritime trade across the Bay of Bengal. Historical inscriptions, Buddhist texts, and archaeological excavations at ports like Tamralipti, Palur, and Manikapatna reveal that Odia mariners, fondly remembered as 'Sadhavas', sailed in sturdy wooden vessels called 'Boitas' to Sri Lanka, Java, Sumatra, and Bali. These voyages carried fine textiles, spices, ivory, and temple craftsmanship while fostering enduring cultural and linguistic exchanges across Southeast Asia. Today, the annual 'Boita Bandana' festival celebrated on Kartika Purnima keeps alive the collective memory of this courageous seafaring spirit.",
-"q": "Which festival celebrated on Kartika Purnima commemorates this maritime heritage?",
-"opts": [
-"Raja Parba",
-"Nuakhai",
-"Boita Bandana",
-"Sitalasasthi"
-],
-"ans": 2,
-"tag": "Reading Comprehension"
-},
-{
-"passageTitle": "📖 Passage 4: Odisha's Maritime Heritage & Kalinga Seafarers",
-"passage": "Long before modern shipping routes were charted, ancient Kalinga—corresponding largely to present-day Odisha—was a thriving hub of maritime trade across the Bay of Bengal. Historical inscriptions, Buddhist texts, and archaeological excavations at ports like Tamralipti, Palur, and Manikapatna reveal that Odia mariners, fondly remembered as 'Sadhavas', sailed in sturdy wooden vessels called 'Boitas' to Sri Lanka, Java, Sumatra, and Bali. These voyages carried fine textiles, spices, ivory, and temple craftsmanship while fostering enduring cultural and linguistic exchanges across Southeast Asia. Today, the annual 'Boita Bandana' festival celebrated on Kartika Purnima keeps alive the collective memory of this courageous seafaring spirit.",
-"q": "In the passage, the word 'thriving' most closely means:",
-"opts": [
-"Declining rapidly",
-"Prospering and flourishing",
-"Completely abandoned",
-"Secretive and hidden"
-],
-"ans": 1,
-"tag": "Vocabulary in Context"
-},
-{
-"passageTitle": "📖 Passage 4: Odisha's Maritime Heritage & Kalinga Seafarers",
-"passage": "Long before modern shipping routes were charted, ancient Kalinga—corresponding largely to present-day Odisha—was a thriving hub of maritime trade across the Bay of Bengal. Historical inscriptions, Buddhist texts, and archaeological excavations at ports like Tamralipti, Palur, and Manikapatna reveal that Odia mariners, fondly remembered as 'Sadhavas', sailed in sturdy wooden vessels called 'Boitas' to Sri Lanka, Java, Sumatra, and Bali. These voyages carried fine textiles, spices, ivory, and temple craftsmanship while fostering enduring cultural and linguistic exchanges across Southeast Asia. Today, the annual 'Boita Bandana' festival celebrated on Kartika Purnima keeps alive the collective memory of this courageous seafaring spirit.",
-"q": "Which evidence sources confirm Kalinga's ancient maritime trade according to the passage?",
-"opts": [
-"Satellite weather maps",
-"Historical inscriptions, Buddhist texts, and archaeological excavations",
-"Modern railway timetables",
-"European industrial patents"
-],
-"ans": 1,
-"tag": "Reading Comprehension"
-},
-{
-"passageTitle": "📖 Passage 4: Odisha's Maritime Heritage & Kalinga Seafarers",
-"passage": "Long before modern shipping routes were charted, ancient Kalinga—corresponding largely to present-day Odisha—was a thriving hub of maritime trade across the Bay of Bengal. Historical inscriptions, Buddhist texts, and archaeological excavations at ports like Tamralipti, Palur, and Manikapatna reveal that Odia mariners, fondly remembered as 'Sadhavas', sailed in sturdy wooden vessels called 'Boitas' to Sri Lanka, Java, Sumatra, and Bali. These voyages carried fine textiles, spices, ivory, and temple craftsmanship while fostering enduring cultural and linguistic exchanges across Southeast Asia. Today, the annual 'Boita Bandana' festival celebrated on Kartika Purnima keeps alive the collective memory of this courageous seafaring spirit.",
-"q": "Which of the following items was NOT mentioned as cargo carried on Boitas?",
-"opts": [
-"Fine textiles",
-"Spices",
-"Crude petroleum",
-"Ivory"
-],
-"ans": 2,
-"tag": "Reading Comprehension"
-},
-{
-"passageTitle": "📖 Passage 4: Odisha's Maritime Heritage & Kalinga Seafarers",
-"passage": "Long before modern shipping routes were charted, ancient Kalinga—corresponding largely to present-day Odisha—was a thriving hub of maritime trade across the Bay of Bengal. Historical inscriptions, Buddhist texts, and archaeological excavations at ports like Tamralipti, Palur, and Manikapatna reveal that Odia mariners, fondly remembered as 'Sadhavas', sailed in sturdy wooden vessels called 'Boitas' to Sri Lanka, Java, Sumatra, and Bali. These voyages carried fine textiles, spices, ivory, and temple craftsmanship while fostering enduring cultural and linguistic exchanges across Southeast Asia. Today, the annual 'Boita Bandana' festival celebrated on Kartika Purnima keeps alive the collective memory of this courageous seafaring spirit.",
-"q": "What can be inferred about the relationship between ancient Odisha and Bali?",
-"opts": [
-"They had zero contact until the 20th century",
-"Ancient sea trade linked Odisha with Bali culturally and commercially",
-"Bali was a landlocked desert kingdom",
-"Only military battles occurred between them"
-],
-"ans": 1,
-"tag": "Inference"
-},
-{
-"passageTitle": "📖 Passage 4: Odisha's Maritime Heritage & Kalinga Seafarers",
-"passage": "Long before modern shipping routes were charted, ancient Kalinga—corresponding largely to present-day Odisha—was a thriving hub of maritime trade across the Bay of Bengal. Historical inscriptions, Buddhist texts, and archaeological excavations at ports like Tamralipti, Palur, and Manikapatna reveal that Odia mariners, fondly remembered as 'Sadhavas', sailed in sturdy wooden vessels called 'Boitas' to Sri Lanka, Java, Sumatra, and Bali. These voyages carried fine textiles, spices, ivory, and temple craftsmanship while fostering enduring cultural and linguistic exchanges across Southeast Asia. Today, the annual 'Boita Bandana' festival celebrated on Kartika Purnima keeps alive the collective memory of this courageous seafaring spirit.",
-"q": "What is the central theme of the passage?",
-"opts": [
-"Modern shipbuilding engineering in Europe",
-"The rich maritime trade and cultural legacy of ancient Kalinga",
-"Decline of river fishing in Odisha",
-"Architecture of medieval forts"
-],
-"ans": 1,
-"tag": "Main Idea"
-}
-],
-"5": [
-{
-"passageTitle": "📖 Passage 5: The Value of Deep Reading in an Age of Distraction",
-"passage": "In an era dominated by short-form videos and constant smartphone notifications, the human capacity for sustained, deep reading faces subtle erosion. Skimming headlines trains the brain to scan rapidly for surface keywords, but it rarely nurtures critical inference, empathy, or complex argument synthesis. Cognitive neuroscientists emphasize that deep reading—immersing oneself uninterruptedly in nuanced essays, literature, or scholarly monographs—activates neural circuits linked to analytical reasoning and perspective-taking. Reclaiming even thirty minutes of distraction-free reading each day strengthens mental stamina and equips students to dissect intricate academic texts with clarity.",
-"q": "What modern habit is identified in the passage as eroding deep reading?",
-"opts": [
-"Visiting public libraries",
-"Short-form videos and constant smartphone notifications",
-"Writing handwritten summaries",
-"Discussing books in study groups"
-],
-"ans": 1,
-"tag": "Reading Comprehension"
-},
-{
-"passageTitle": "📖 Passage 5: The Value of Deep Reading in an Age of Distraction",
-"passage": "In an era dominated by short-form videos and constant smartphone notifications, the human capacity for sustained, deep reading faces subtle erosion. Skimming headlines trains the brain to scan rapidly for surface keywords, but it rarely nurtures critical inference, empathy, or complex argument synthesis. Cognitive neuroscientists emphasize that deep reading—immersing oneself uninterruptedly in nuanced essays, literature, or scholarly monographs—activates neural circuits linked to analytical reasoning and perspective-taking. Reclaiming even thirty minutes of distraction-free reading each day strengthens mental stamina and equips students to dissect intricate academic texts with clarity.",
-"q": "What does skimming headlines primarily train the brain to do?",
-"opts": [
-"Synthesize complex philosophical arguments",
-"Scan rapidly for surface keywords",
-"Develop deep emotional empathy",
-"Memorize entire scholarly monographs"
-],
-"ans": 1,
-"tag": "Reading Comprehension"
-},
-{
-"passageTitle": "📖 Passage 5: The Value of Deep Reading in an Age of Distraction",
-"passage": "In an era dominated by short-form videos and constant smartphone notifications, the human capacity for sustained, deep reading faces subtle erosion. Skimming headlines trains the brain to scan rapidly for surface keywords, but it rarely nurtures critical inference, empathy, or complex argument synthesis. Cognitive neuroscientists emphasize that deep reading—immersing oneself uninterruptedly in nuanced essays, literature, or scholarly monographs—activates neural circuits linked to analytical reasoning and perspective-taking. Reclaiming even thirty minutes of distraction-free reading each day strengthens mental stamina and equips students to dissect intricate academic texts with clarity.",
-"q": "According to cognitive neuroscientists, what does uninterrupted deep reading activate?",
-"opts": [
-"Reflexes for video gaming",
-"Neural circuits linked to analytical reasoning and perspective-taking",
-"Impulsive social media scrolling",
-"Short-term visual distraction"
-],
-"ans": 1,
-"tag": "Reading Comprehension"
-},
-{
-"passageTitle": "📖 Passage 5: The Value of Deep Reading in an Age of Distraction",
-"passage": "In an era dominated by short-form videos and constant smartphone notifications, the human capacity for sustained, deep reading faces subtle erosion. Skimming headlines trains the brain to scan rapidly for surface keywords, but it rarely nurtures critical inference, empathy, or complex argument synthesis. Cognitive neuroscientists emphasize that deep reading—immersing oneself uninterruptedly in nuanced essays, literature, or scholarly monographs—activates neural circuits linked to analytical reasoning and perspective-taking. Reclaiming even thirty minutes of distraction-free reading each day strengthens mental stamina and equips students to dissect intricate academic texts with clarity.",
-"q": "How much daily distraction-free reading does the author suggest as a practical starting step?",
-"opts": [
-"Five hours",
-"Thirty minutes",
-"Two minutes",
-"Ten hours"
-],
-"ans": 1,
-"tag": "Reading Comprehension"
-},
-{
-"passageTitle": "📖 Passage 5: The Value of Deep Reading in an Age of Distraction",
-"passage": "In an era dominated by short-form videos and constant smartphone notifications, the human capacity for sustained, deep reading faces subtle erosion. Skimming headlines trains the brain to scan rapidly for surface keywords, but it rarely nurtures critical inference, empathy, or complex argument synthesis. Cognitive neuroscientists emphasize that deep reading—immersing oneself uninterruptedly in nuanced essays, literature, or scholarly monographs—activates neural circuits linked to analytical reasoning and perspective-taking. Reclaiming even thirty minutes of distraction-free reading each day strengthens mental stamina and equips students to dissect intricate academic texts with clarity.",
-"q": "In the context of the passage, the word 'nuanced' means:",
-"opts": [
-"Overly simplistic and loud",
-"Subtle, complex, and rich in shades of meaning",
-"Completely blank",
-"Grammatically incorrect"
-],
-"ans": 1,
-"tag": "Vocabulary in Context"
-},
-{
-"passageTitle": "📖 Passage 5: The Value of Deep Reading in an Age of Distraction",
-"passage": "In an era dominated by short-form videos and constant smartphone notifications, the human capacity for sustained, deep reading faces subtle erosion. Skimming headlines trains the brain to scan rapidly for surface keywords, but it rarely nurtures critical inference, empathy, or complex argument synthesis. Cognitive neuroscientists emphasize that deep reading—immersing oneself uninterruptedly in nuanced essays, literature, or scholarly monographs—activates neural circuits linked to analytical reasoning and perspective-taking. Reclaiming even thirty minutes of distraction-free reading each day strengthens mental stamina and equips students to dissect intricate academic texts with clarity.",
-"q": "What benefit does daily deep reading provide to students?",
-"opts": [
-"It eliminates the need to attend exams",
-"It strengthens mental stamina and helps dissect intricate academic texts",
-"It increases smartphone battery life",
-"It teaches rapid keyword skimming only"
-],
-"ans": 1,
-"tag": "Reading Comprehension"
-},
-{
-"passageTitle": "📖 Passage 5: The Value of Deep Reading in an Age of Distraction",
-"passage": "In an era dominated by short-form videos and constant smartphone notifications, the human capacity for sustained, deep reading faces subtle erosion. Skimming headlines trains the brain to scan rapidly for surface keywords, but it rarely nurtures critical inference, empathy, or complex argument synthesis. Cognitive neuroscientists emphasize that deep reading—immersing oneself uninterruptedly in nuanced essays, literature, or scholarly monographs—activates neural circuits linked to analytical reasoning and perspective-taking. Reclaiming even thirty minutes of distraction-free reading each day strengthens mental stamina and equips students to dissect intricate academic texts with clarity.",
-"q": "Which of the following is NOT nurtured by mere headline skimming?",
-"opts": [
-"Critical inference",
-"Empathy",
-"Complex argument synthesis",
-"Rapid keyword scanning"
-],
-"ans": 3,
-"tag": "Reading Comprehension"
-},
-{
-"passageTitle": "📖 Passage 5: The Value of Deep Reading in an Age of Distraction",
-"passage": "In an era dominated by short-form videos and constant smartphone notifications, the human capacity for sustained, deep reading faces subtle erosion. Skimming headlines trains the brain to scan rapidly for surface keywords, but it rarely nurtures critical inference, empathy, or complex argument synthesis. Cognitive neuroscientists emphasize that deep reading—immersing oneself uninterruptedly in nuanced essays, literature, or scholarly monographs—activates neural circuits linked to analytical reasoning and perspective-taking. Reclaiming even thirty minutes of distraction-free reading each day strengthens mental stamina and equips students to dissect intricate academic texts with clarity.",
-"q": "What does 'dissect' mean in the final sentence of the passage?",
-"opts": [
-"Physically tear apart books",
-"Analyze carefully and break down into key components",
-"Ignore completely",
-"Hide from classmates"
-],
-"ans": 1,
-"tag": "Vocabulary in Context"
-},
-{
-"passageTitle": "📖 Passage 5: The Value of Deep Reading in an Age of Distraction",
-"passage": "In an era dominated by short-form videos and constant smartphone notifications, the human capacity for sustained, deep reading faces subtle erosion. Skimming headlines trains the brain to scan rapidly for surface keywords, but it rarely nurtures critical inference, empathy, or complex argument synthesis. Cognitive neuroscientists emphasize that deep reading—immersing oneself uninterruptedly in nuanced essays, literature, or scholarly monographs—activates neural circuits linked to analytical reasoning and perspective-taking. Reclaiming even thirty minutes of distraction-free reading each day strengthens mental stamina and equips students to dissect intricate academic texts with clarity.",
-"q": "What can be inferred about reading comprehension exams like UGC NET from this passage?",
-"opts": [
-"Skimming headlines is sufficient to answer inference questions",
-"Practicing deep, uninterrupted reading directly improves analytical comprehension performance",
-"Neuroscientists discourage reading scholarly essays",
-"Notifications improve reading concentration"
-],
-"ans": 1,
-"tag": "Inference"
-},
-{
-"passageTitle": "📖 Passage 5: The Value of Deep Reading in an Age of Distraction",
-"passage": "In an era dominated by short-form videos and constant smartphone notifications, the human capacity for sustained, deep reading faces subtle erosion. Skimming headlines trains the brain to scan rapidly for surface keywords, but it rarely nurtures critical inference, empathy, or complex argument synthesis. Cognitive neuroscientists emphasize that deep reading—immersing oneself uninterruptedly in nuanced essays, literature, or scholarly monographs—activates neural circuits linked to analytical reasoning and perspective-taking. Reclaiming even thirty minutes of distraction-free reading each day strengthens mental stamina and equips students to dissect intricate academic texts with clarity.",
+// ... existing code ...
 "q": "Which title best fits this passage?",
 "opts": [
 "Why Smartphones Should Be Banned Globally",
@@ -665,35 +10,666 @@
 "tag": "Main Idea"
 }
 ],
-"6": [],
-"7": [],
-"8": [],
-"9": [],
-"10": [],
+"6": [
+{
+"passageTitle": "📖 Passage 6: Circular Economy & Electronic Waste Management",
+"passage": "Global demand for smartphones, laptops, and renewable energy batteries has triggered an unprecedented surge in electronic waste (e-waste). Under the traditional linear 'take-make-dispose' economic model, discarded devices often end up in informal landfills, leaching toxic lead, mercury, and cadmium into groundwater while squandering valuable rare-earth metals. In contrast, a 'Circular Economy' designs electronics for modularity, easy repair, refurbishment, and closed-loop material recovery. Implementing Extended Producer Responsibility (EPR) policies compels manufacturers to collect and safely recycle end-of-life products, turning urban e-waste streams into sustainable secondary mines.",
+"q": "What environmental hazard is caused by dumping e-waste in informal landfills?",
+"opts": [
+"Increased snowfall in tropical cities",
+"Leaching of toxic heavy metals like lead, mercury, and cadmium into groundwater",
+"Expansion of freshwater lakes",
+"Reduction in rare-earth mining"
+],
+"ans": 1,
+"tag": "Reading Comprehension"
+},
+{
+"passageTitle": "📖 Passage 6: Circular Economy & Electronic Waste Management",
+"passage": "Global demand for smartphones, laptops, and renewable energy batteries has triggered an unprecedented surge in electronic waste (e-waste). Under the traditional linear 'take-make-dispose' economic model, discarded devices often end up in informal landfills, leaching toxic lead, mercury, and cadmium into groundwater while squandering valuable rare-earth metals. In contrast, a 'Circular Economy' designs electronics for modularity, easy repair, refurbishment, and closed-loop material recovery. Implementing Extended Producer Responsibility (EPR) policies compels manufacturers to collect and safely recycle end-of-life products, turning urban e-waste streams into sustainable secondary mines.",
+"q": "How does a 'Circular Economy' differ from the traditional linear economic model?",
+"opts": [
+"It encourages throwing away broken phones immediately",
+"It designs products for modularity, easy repair, refurbishment, and closed-loop material recovery",
+"It bans all electronic manufacturing",
+"It relies exclusively on single-use plastics"
+],
+"ans": 1,
+"tag": "Reading Comprehension"
+},
+{
+"passageTitle": "📖 Passage 6: Circular Economy & Electronic Waste Management",
+"passage": "Global demand for smartphones, laptops, and renewable energy batteries has triggered an unprecedented surge in electronic waste (e-waste). Under the traditional linear 'take-make-dispose' economic model, discarded devices often end up in informal landfills, leaching toxic lead, mercury, and cadmium into groundwater while squandering valuable rare-earth metals. In contrast, a 'Circular Economy' designs electronics for modularity, easy repair, refurbishment, and closed-loop material recovery. Implementing Extended Producer Responsibility (EPR) policies compels manufacturers to collect and safely recycle end-of-life products, turning urban e-waste streams into sustainable secondary mines.",
+"q": "What is the role of Extended Producer Responsibility (EPR) policies mentioned in the passage?",
+"opts": [
+"To subsidize fossil fuel power plants",
+"To compel manufacturers to collect and safely recycle end-of-life products",
+"To prevent consumers from repairing their laptops",
+"To increase landfill dumping capacity"
+],
+"ans": 1,
+"tag": "Reading Comprehension"
+},
+{
+"passageTitle": "📖 Passage 6: Circular Economy & Electronic Waste Management",
+"passage": "Global demand for smartphones, laptops, and renewable energy batteries has triggered an unprecedented surge in electronic waste (e-waste). Under the traditional linear 'take-make-dispose' economic model, discarded devices often end up in informal landfills, leaching toxic lead, mercury, and cadmium into groundwater while squandering valuable rare-earth metals. In contrast, a 'Circular Economy' designs electronics for modularity, easy repair, refurbishment, and closed-loop material recovery. Implementing Extended Producer Responsibility (EPR) policies compels manufacturers to collect and safely recycle end-of-life products, turning urban e-waste streams into sustainable secondary mines.",
+"q": "Why does the author describe recycled urban e-waste streams as 'sustainable secondary mines'?",
+"opts": [
+"Because coal is buried underneath electronics factories",
+"Because valuable rare-earth and precious metals can be recovered from discarded electronics instead of virgin mining",
+"Because landfills are tourist attractions",
+"Because batteries grow naturally in soil"
+],
+"ans": 1,
+"tag": "Inference"
+},
+{
+"passageTitle": "📖 Passage 6: Circular Economy & Electronic Waste Management",
+"passage": "Global demand for smartphones, laptops, and renewable energy batteries has triggered an unprecedented surge in electronic waste (e-waste). Under the traditional linear 'take-make-dispose' economic model, discarded devices often end up in informal landfills, leaching toxic lead, mercury, and cadmium into groundwater while squandering valuable rare-earth metals. In contrast, a 'Circular Economy' designs electronics for modularity, easy repair, refurbishment, and closed-loop material recovery. Implementing Extended Producer Responsibility (EPR) policies compels manufacturers to collect and safely recycle end-of-life products, turning urban e-waste streams into sustainable secondary mines.",
+"q": "In the context of the passage, the word 'squandering' most closely means:",
+"opts": [
+"Carefully conserving",
+"Wasting recklessly",
+"Selling at high profit",
+"Scientifically inventing"
+],
+"ans": 1,
+"tag": "Vocabulary in Context"
+},
+{
+"passageTitle": "📖 Passage 6: Circular Economy & Electronic Waste Management",
+"passage": "Global demand for smartphones, laptops, and renewable energy batteries has triggered an unprecedented surge in electronic waste (e-waste). Under the traditional linear 'take-make-dispose' economic model, discarded devices often end up in informal landfills, leaching toxic lead, mercury, and cadmium into groundwater while squandering valuable rare-earth metals. In contrast, a 'Circular Economy' designs electronics for modularity, easy repair, refurbishment, and closed-loop material recovery. Implementing Extended Producer Responsibility (EPR) policies compels manufacturers to collect and safely recycle end-of-life products, turning urban e-waste streams into sustainable secondary mines.",
+"q": "What does 'modularity' in electronic product design imply?",
+"opts": [
+"Gluing all internal parts permanently so nothing can be opened",
+"Building devices with replaceable, upgradable components that simplify repair",
+"Making devices heavier and non-portable",
+"Using only wooden cases"
+],
+"ans": 1,
+"tag": "Vocabulary in Context"
+},
+{
+"passageTitle": "📖 Passage 6: Circular Economy & Electronic Waste Management",
+"passage": "Global demand for smartphones, laptops, and renewable energy batteries has triggered an unprecedented surge in electronic waste (e-waste). Under the traditional linear 'take-make-dispose' economic model, discarded devices often end up in informal landfills, leaching toxic lead, mercury, and cadmium into groundwater while squandering valuable rare-earth metals. In contrast, a 'Circular Economy' designs electronics for modularity, easy repair, refurbishment, and closed-loop material recovery. Implementing Extended Producer Responsibility (EPR) policies compels manufacturers to collect and safely recycle end-of-life products, turning urban e-waste streams into sustainable secondary mines.",
+"q": "Which of the following is NOT mentioned as a toxic substance leached from e-waste?",
+"opts": [
+"Lead",
+"Mercury",
+"Cadmium",
+"Oxygen"
+],
+"ans": 3,
+"tag": "Reading Comprehension"
+},
+{
+"passageTitle": "📖 Passage 6: Circular Economy & Electronic Waste Management",
+"passage": "Global demand for smartphones, laptops, and renewable energy batteries has triggered an unprecedented surge in electronic waste (e-waste). Under the traditional linear 'take-make-dispose' economic model, discarded devices often end up in informal landfills, leaching toxic lead, mercury, and cadmium into groundwater while squandering valuable rare-earth metals. In contrast, a 'Circular Economy' designs electronics for modularity, easy repair, refurbishment, and closed-loop material recovery. Implementing Extended Producer Responsibility (EPR) policies compels manufacturers to collect and safely recycle end-of-life products, turning urban e-waste streams into sustainable secondary mines.",
+"q": "What is the traditional linear economic model summarized as in the passage?",
+"opts": [
+"Reduce-Reuse-Recycle",
+"Take-Make-Dispose",
+"Plan-Act-Observe",
+"Buy-Hold-Sell"
+],
+"ans": 1,
+"tag": "Reading Comprehension"
+},
+{
+"passageTitle": "📖 Passage 6: Circular Economy & Electronic Waste Management",
+"passage": "Global demand for smartphones, laptops, and renewable energy batteries has triggered an unprecedented surge in electronic waste (e-waste). Under the traditional linear 'take-make-dispose' economic model, discarded devices often end up in informal landfills, leaching toxic lead, mercury, and cadmium into groundwater while squandering valuable rare-earth metals. In contrast, a 'Circular Economy' designs electronics for modularity, easy repair, refurbishment, and closed-loop material recovery. Implementing Extended Producer Responsibility (EPR) policies compels manufacturers to collect and safely recycle end-of-life products, turning urban e-waste streams into sustainable secondary mines.",
+"q": "What can be inferred about consumer habits in a successful Circular Economy?",
+"opts": [
+"Consumers buy brand-new phones every two months",
+"Consumers favor refurbished, repairable devices and return old gadgets to authorized collection channels",
+"Consumers burn old batteries in backyards",
+"Consumers stop using renewable energy"
+],
+"ans": 1,
+"tag": "Inference"
+},
+{
+"passageTitle": "📖 Passage 6: Circular Economy & Electronic Waste Management",
+"passage": "Global demand for smartphones, laptops, and renewable energy batteries has triggered an unprecedented surge in electronic waste (e-waste). Under the traditional linear 'take-make-dispose' economic model, discarded devices often end up in informal landfills, leaching toxic lead, mercury, and cadmium into groundwater while squandering valuable rare-earth metals. In contrast, a 'Circular Economy' designs electronics for modularity, easy repair, refurbishment, and closed-loop material recovery. Implementing Extended Producer Responsibility (EPR) policies compels manufacturers to collect and safely recycle end-of-life products, turning urban e-waste streams into sustainable secondary mines.",
+"q": "Which title best captures the central idea of the passage?",
+"opts": [
+"How to Manufacture Smartphone Screens",
+"Transitioning to a Circular Economy for Sustainable E-Waste Management",
+"The History of Groundwater Drilling",
+"Why Batteries Are Dangerous to Use"
+],
+"ans": 1,
+"tag": "Main Idea"
+}
+],
+"7": [
+{
+"passageTitle": "📖 Passage 7: Multilingualism & Mother-Tongue Instruction in Early Education",
+"passage": "Cognitive and linguistic research consistently demonstrates that children grasp foundational concepts in mathematics, science, and ethics far more deeply when taught in their home language during early schooling. Far from hindering second-language acquisition, strong literacy in one's mother tongue builds transferable metalinguistic awareness that accelerates learning additional national and international languages later. Conversely, abrupt immersion in an unfamiliar language often forces young learners into mechanical rote memorization without genuine comprehension, widening educational inequities between urban elites and rural or tribal communities.",
+"q": "What does cognitive and linguistic research reveal about early instruction in a child's home language?",
+"opts": [
+"It prevents children from ever learning English",
+"It helps children grasp foundational concepts in math, science, and ethics much more deeply",
+"It slows down brain development",
+"It is useful only for music classes"
+],
+"ans": 1,
+"tag": "Reading Comprehension"
+},
+{
+"passageTitle": "📖 Passage 7: Multilingualism & Mother-Tongue Instruction in Early Education",
+"passage": "Cognitive and linguistic research consistently demonstrates that children grasp foundational concepts in mathematics, science, and ethics far more deeply when taught in their home language during early schooling. Far from hindering second-language acquisition, strong literacy in one's mother tongue builds transferable metalinguistic awareness that accelerates learning additional national and international languages later. Conversely, abrupt immersion in an unfamiliar language often forces young learners into mechanical rote memorization without genuine comprehension, widening educational inequities between urban elites and rural or tribal communities.",
+"q": "How does strong mother-tongue literacy affect the learning of additional languages later?",
+"opts": [
+"It permanently blocks second-language learning",
+"It builds transferable metalinguistic awareness that accelerates learning other languages",
+"It confuses grammar rules permanently",
+"It has zero effect on language learning"
+],
+"ans": 1,
+"tag": "Reading Comprehension"
+},
+{
+"passageTitle": "📖 Passage 7: Multilingualism & Mother-Tongue Instruction in Early Education",
+"passage": "Cognitive and linguistic research consistently demonstrates that children grasp foundational concepts in mathematics, science, and ethics far more deeply when taught in their home language during early schooling. Far from hindering second-language acquisition, strong literacy in one's mother tongue builds transferable metalinguistic awareness that accelerates learning additional national and international languages later. Conversely, abrupt immersion in an unfamiliar language often forces young learners into mechanical rote memorization without genuine comprehension, widening educational inequities between urban elites and rural or tribal communities.",
+"q": "What negative consequence often results from abrupt early immersion in an unfamiliar language?",
+"opts": [
+"Immediate creative fluency in three languages",
+"Mechanical rote memorization without genuine comprehension and wider educational inequity",
+"Higher graduation rates among tribal students",
+"Elimination of exam stress"
+],
+"ans": 1,
+"tag": "Reading Comprehension"
+},
+{
+"passageTitle": "📖 Passage 7: Multilingualism & Mother-Tongue Instruction in Early Education",
+"passage": "Cognitive and linguistic research consistently demonstrates that children grasp foundational concepts in mathematics, science, and ethics far more deeply when taught in their home language during early schooling. Far from hindering second-language acquisition, strong literacy in one's mother tongue builds transferable metalinguistic awareness that accelerates learning additional national and international languages later. Conversely, abrupt immersion in an unfamiliar language often forces young learners into mechanical rote memorization without genuine comprehension, widening educational inequities between urban elites and rural or tribal communities.",
+"q": "Which communities are particularly disadvantaged when early schooling ignores local home languages?",
+"opts": [
+"Urban elite households",
+"Rural and tribal communities",
+"Foreign diplomats",
+"University professors"
+],
+"ans": 1,
+"tag": "Reading Comprehension"
+},
+{
+"passageTitle": "📖 Passage 7: Multilingualism & Mother-Tongue Instruction in Early Education",
+"passage": "Cognitive and linguistic research consistently demonstrates that children grasp foundational concepts in mathematics, science, and ethics far more deeply when taught in their home language during early schooling. Far from hindering second-language acquisition, strong literacy in one's mother tongue builds transferable metalinguistic awareness that accelerates learning additional national and international languages later. Conversely, abrupt immersion in an unfamiliar language often forces young learners into mechanical rote memorization without genuine comprehension, widening educational inequities between urban elites and rural or tribal communities.",
+"q": "In the passage, the word 'hindering' most closely means:",
+"opts": [
+"Accelerating",
+"Obstructing or holding back",
+"Celebrating",
+"Translating"
+],
+"ans": 1,
+"tag": "Vocabulary in Context"
+},
+{
+"passageTitle": "📖 Passage 7: Multilingualism & Mother-Tongue Instruction in Early Education",
+"passage": "Cognitive and linguistic research consistently demonstrates that children grasp foundational concepts in mathematics, science, and ethics far more deeply when taught in their home language during early schooling. Far from hindering second-language acquisition, strong literacy in one's mother tongue builds transferable metalinguistic awareness that accelerates learning additional national and international languages later. Conversely, abrupt immersion in an unfamiliar language often forces young learners into mechanical rote memorization without genuine comprehension, widening educational inequities between urban elites and rural or tribal communities.",
+"q": "What does 'metalinguistic awareness' refer to in the context of the passage?",
+"opts": [
+"Ability to repair metallic instruments",
+"Understanding how language structures and meanings work, which transfers across languages",
+"Forgetting one's native dialect",
+"Memorizing dictionary page numbers"
+],
+"ans": 1,
+"tag": "Vocabulary in Context"
+},
+{
+"passageTitle": "📖 Passage 7: Multilingualism & Mother-Tongue Instruction in Early Education",
+"passage": "Cognitive and linguistic research consistently demonstrates that children grasp foundational concepts in mathematics, science, and ethics far more deeply when taught in their home language during early schooling. Far from hindering second-language acquisition, strong literacy in one's mother tongue builds transferable metalinguistic awareness that accelerates learning additional national and international languages later. Conversely, abrupt immersion in an unfamiliar language often forces young learners into mechanical rote memorization without genuine comprehension, widening educational inequities between urban elites and rural or tribal communities.",
+"q": "What policy recommendation aligns most closely with the author's argument?",
+"opts": [
+"Ban all regional languages from primary schools",
+"Begin primary education in the child's mother tongue while gradually introducing additional languages",
+"Teach mathematics only through silent gestures",
+"Eliminate science from primary curricula"
+],
+"ans": 1,
+"tag": "Inference"
+},
+{
+"passageTitle": "📖 Passage 7: Multilingualism & Mother-Tongue Instruction in Early Education",
+"passage": "Cognitive and linguistic research consistently demonstrates that children grasp foundational concepts in mathematics, science, and ethics far more deeply when taught in their home language during early schooling. Far from hindering second-language acquisition, strong literacy in one's mother tongue builds transferable metalinguistic awareness that accelerates learning additional national and international languages later. Conversely, abrupt immersion in an unfamiliar language often forces young learners into mechanical rote memorization without genuine comprehension, widening educational inequities between urban elites and rural or tribal communities.",
+"q": "The word 'inequities' in the last sentence means:",
+"opts": [
+"Equal opportunities",
+"Unfair disparities and inequalities",
+"Mathematical equations",
+"Classroom textbooks"
+],
+"ans": 1,
+"tag": "Vocabulary in Context"
+},
+{
+"passageTitle": "📖 Passage 7: Multilingualism & Mother-Tongue Instruction in Early Education",
+"passage": "Cognitive and linguistic research consistently demonstrates that children grasp foundational concepts in mathematics, science, and ethics far more deeply when taught in their home language during early schooling. Far from hindering second-language acquisition, strong literacy in one's mother tongue builds transferable metalinguistic awareness that accelerates learning additional national and international languages later. Conversely, abrupt immersion in an unfamiliar language often forces young learners into mechanical rote memorization without genuine comprehension, widening educational inequities between urban elites and rural or tribal communities.",
+"q": "What is the tone of the passage?",
+"opts": [
+"Evidence-based, persuasive, and advocates educational equity",
+"Mocking and dismissive of rural students",
+"Indifferent to child learning",
+"Purely fictional"
+],
+"ans": 0,
+"tag": "Tone & Attitude"
+},
+{
+"passageTitle": "📖 Passage 7: Multilingualism & Mother-Tongue Instruction in Early Education",
+"passage": "Cognitive and linguistic research consistently demonstrates that children grasp foundational concepts in mathematics, science, and ethics far more deeply when taught in their home language during early schooling. Far from hindering second-language acquisition, strong literacy in one's mother tongue builds transferable metalinguistic awareness that accelerates learning additional national and international languages later. Conversely, abrupt immersion in an unfamiliar language often forces young learners into mechanical rote memorization without genuine comprehension, widening educational inequities between urban elites and rural or tribal communities.",
+"q": "Which title best summarizes the passage?",
+"opts": [
+"Why Foreign Languages Are Impossible to Learn",
+"Mother-Tongue Instruction as a Foundation for Equity and Multilingual Fluency",
+"The Decline of Mathematics in Universities",
+"How to Memorize Textbooks Quickly"
+],
+"ans": 1,
+"tag": "Main Idea"
+}
+],
+"8": [
+{
+"passageTitle": "📖 Passage 8: Behavioral Economics & The Power of 'Nudges'",
+"passage": "Classical economic theory long assumed that human beings act as 'Homo economicus'—completely rational decision-makers who carefully weigh all costs and benefits before choosing. However, behavioral economists demonstrated that real-world human choices are systematically shaped by cognitive biases, inertia, and choice architecture. Rather than restricting freedom through heavy-handed bans, 'Nudge Theory' modifies how options are presented—such as making organ donation or retirement savings the automatic default choice, or placing fresh fruit at eye level in cafeterias—gently steering people toward healthier and socially beneficial decisions while preserving full freedom to opt out.",
+"q": "How did classical economic theory view human decision-makers ('Homo economicus')?",
+"opts": [
+"As completely emotional and impulsive",
+"As completely rational actors who carefully weigh all costs and benefits",
+"As incapable of making any financial choices",
+"As indifferent to personal benefit"
+],
+"ans": 1,
+"tag": "Reading Comprehension"
+},
+{
+"passageTitle": "📖 Passage 8: Behavioral Economics & The Power of 'Nudges'",
+"passage": "Classical economic theory long assumed that human beings act as 'Homo economicus'—completely rational decision-makers who carefully weigh all costs and benefits before choosing. However, behavioral economists demonstrated that real-world human choices are systematically shaped by cognitive biases, inertia, and choice architecture. Rather than restricting freedom through heavy-handed bans, 'Nudge Theory' modifies how options are presented—such as making organ donation or retirement savings the automatic default choice, or placing fresh fruit at eye level in cafeterias—gently steering people toward healthier and socially beneficial decisions while preserving full freedom to opt out.",
+"q": "According to behavioral economists, what systematically shapes real-world human choices?",
+"opts": [
+"Pure mathematical perfection",
+"Cognitive biases, inertia, and choice architecture",
+"Government censorship alone",
+"Astrological charts"
+],
+"ans": 1,
+"tag": "Reading Comprehension"
+},
+{
+"passageTitle": "📖 Passage 8: Behavioral Economics & The Power of 'Nudges'",
+"passage": "Classical economic theory long assumed that human beings act as 'Homo economicus'—completely rational decision-makers who carefully weigh all costs and benefits before choosing. However, behavioral economists demonstrated that real-world human choices are systematically shaped by cognitive biases, inertia, and choice architecture. Rather than restricting freedom through heavy-handed bans, 'Nudge Theory' modifies how options are presented—such as making organ donation or retirement savings the automatic default choice, or placing fresh fruit at eye level in cafeterias—gently steering people toward healthier and socially beneficial decisions while preserving full freedom to opt out.",
+"q": "How does 'Nudge Theory' differ from heavy-handed government bans?",
+"opts": [
+"It imposes heavy prison sentences",
+"It modifies how choices are presented to steer better decisions while preserving full freedom to opt out",
+"It removes all healthy options from stores",
+"It eliminates consumer choice completely"
+],
+"ans": 1,
+"tag": "Reading Comprehension"
+},
+{
+"passageTitle": "📖 Passage 8: Behavioral Economics & The Power of 'Nudges'",
+"passage": "Classical economic theory long assumed that human beings act as 'Homo economicus'—completely rational decision-makers who carefully weigh all costs and benefits before choosing. However, behavioral economists demonstrated that real-world human choices are systematically shaped by cognitive biases, inertia, and choice architecture. Rather than restricting freedom through heavy-handed bans, 'Nudge Theory' modifies how options are presented—such as making organ donation or retirement savings the automatic default choice, or placing fresh fruit at eye level in cafeterias—gently steering people toward healthier and socially beneficial decisions while preserving full freedom to opt out.",
+"q": "Which of the following is given as an example of a 'Nudge' in the passage?",
+"opts": [
+"Banning all sugar by law",
+"Placing fresh fruit at eye level in cafeterias or making retirement savings the automatic default",
+"Doubling taxes on all groceries",
+"Closing down all cafeterias"
+],
+"ans": 1,
+"tag": "Reading Comprehension"
+},
+{
+"passageTitle": "📖 Passage 8: Behavioral Economics & The Power of 'Nudges'",
+"passage": "Classical economic theory long assumed that human beings act as 'Homo economicus'—completely rational decision-makers who carefully weigh all costs and benefits before choosing. However, behavioral economists demonstrated that real-world human choices are systematically shaped by cognitive biases, inertia, and choice architecture. Rather than restricting freedom through heavy-handed bans, 'Nudge Theory' modifies how options are presented—such as making organ donation or retirement savings the automatic default choice, or placing fresh fruit at eye level in cafeterias—gently steering people toward healthier and socially beneficial decisions while preserving full freedom to opt out.",
+"q": "In the context of the passage, 'inertia' refers to:",
+"opts": [
+"Rapid physical running speed",
+"Human tendency to stick with the status quo or default option rather than taking active effort to change",
+"A physics laboratory experiment",
+"Extreme enthusiasm for paperwork"
+],
+"ans": 1,
+"tag": "Vocabulary in Context"
+},
+{
+"passageTitle": "📖 Passage 8: Behavioral Economics & The Power of 'Nudges'",
+"passage": "Classical economic theory long assumed that human beings act as 'Homo economicus'—completely rational decision-makers who carefully weigh all costs and benefits before choosing. However, behavioral economists demonstrated that real-world human choices are systematically shaped by cognitive biases, inertia, and choice architecture. Rather than restricting freedom through heavy-handed bans, 'Nudge Theory' modifies how options are presented—such as making organ donation or retirement savings the automatic default choice, or placing fresh fruit at eye level in cafeterias—gently steering people toward healthier and socially beneficial decisions while preserving full freedom to opt out.",
+"q": "What does 'choice architecture' mean in behavioral economics?",
+"opts": [
+"Designing residential skyscrapers",
+"The intentional design and arrangement of the environment in which people make decisions",
+"Building wooden bookshelves",
+"A computer hardware motherboard"
+],
+"ans": 1,
+"tag": "Vocabulary in Context"
+},
+{
+"passageTitle": "📖 Passage 8: Behavioral Economics & The Power of 'Nudges'",
+"passage": "Classical economic theory long assumed that human beings act as 'Homo economicus'—completely rational decision-makers who carefully weigh all costs and benefits before choosing. However, behavioral economists demonstrated that real-world human choices are systematically shaped by cognitive biases, inertia, and choice architecture. Rather than restricting freedom through heavy-handed bans, 'Nudge Theory' modifies how options are presented—such as making organ donation or retirement savings the automatic default choice, or placing fresh fruit at eye level in cafeterias—gently steering people toward healthier and socially beneficial decisions while preserving full freedom to opt out.",
+"q": "Why are automatic default options so effective in increasing retirement savings?",
+"opts": [
+"Because employees are forbidden from withdrawing money forever",
+"Because human inertia makes most people stay with the pre-selected beneficial default rather than filling out opt-out forms",
+"Because banks triple every deposit overnight",
+"Because salaries are paid in gold coins"
+],
+"ans": 1,
+"tag": "Inference"
+},
+{
+"passageTitle": "📖 Passage 8: Behavioral Economics & The Power of 'Nudges'",
+"passage": "Classical economic theory long assumed that human beings act as 'Homo economicus'—completely rational decision-makers who carefully weigh all costs and benefits before choosing. However, behavioral economists demonstrated that real-world human choices are systematically shaped by cognitive biases, inertia, and choice architecture. Rather than restricting freedom through heavy-handed bans, 'Nudge Theory' modifies how options are presented—such as making organ donation or retirement savings the automatic default choice, or placing fresh fruit at eye level in cafeterias—gently steering people toward healthier and socially beneficial decisions while preserving full freedom to opt out.",
+"q": "Which philosophical term is often associated with Nudges because they guide welfare while preserving liberty?",
+"opts": [
+"Authoritarian dictatorship",
+"Libertarian paternalism (soft steering with freedom to opt out)",
+"Pure anarchy",
+"Feudalism"
+],
+"ans": 1,
+"tag": "Inference"
+},
+{
+"passageTitle": "📖 Passage 8: Behavioral Economics & The Power of 'Nudges'",
+"passage": "Classical economic theory long assumed that human beings act as 'Homo economicus'—completely rational decision-makers who carefully weigh all costs and benefits before choosing. However, behavioral economists demonstrated that real-world human choices are systematically shaped by cognitive biases, inertia, and choice architecture. Rather than restricting freedom through heavy-handed bans, 'Nudge Theory' modifies how options are presented—such as making organ donation or retirement savings the automatic default choice, or placing fresh fruit at eye level in cafeterias—gently steering people toward healthier and socially beneficial decisions while preserving full freedom to opt out.",
+"q": "The author's attitude toward Nudge Theory in the passage is:",
+"opts": [
+"Hostile and dismissive",
+"Explanatory and appreciative of its non-coercive effectiveness",
+"Confused and uncertain",
+"Sarcastic"
+],
+"ans": 1,
+"tag": "Tone & Attitude"
+},
+{
+"passageTitle": "📖 Passage 8: Behavioral Economics & The Power of 'Nudges'",
+"passage": "Classical economic theory long assumed that human beings act as 'Homo economicus'—completely rational decision-makers who carefully weigh all costs and benefits before choosing. However, behavioral economists demonstrated that real-world human choices are systematically shaped by cognitive biases, inertia, and choice architecture. Rather than restricting freedom through heavy-handed bans, 'Nudge Theory' modifies how options are presented—such as making organ donation or retirement savings the automatic default choice, or placing fresh fruit at eye level in cafeterias—gently steering people toward healthier and socially beneficial decisions while preserving full freedom to opt out.",
+"q": "Which title best summarizes the passage?",
+"opts": [
+"How to Build Modern Cafeterias",
+"Behavioral Economics and How Gentle 'Nudges' Shape Better Choices",
+"Why Classical Economics Was Always Right",
+"The History of Organ Transplant Surgery"
+],
+"ans": 1,
+"tag": "Main Idea"
+}
+],
+"9": [
+{
+"passageTitle": "📖 Passage 9: Wetland Ecosystems & Coastal Resilience",
+"passage": "Often dismissed in the past as unproductive wastelands to be drained for real estate, coastal and inland wetlands—such as mangroves, marshes, and lagoons like Odisha's Chilika Lake—are among Earth's most biologically productive ecosystems. Acting as natural sponges, wetlands absorb excess monsoon floodwaters, recharge underground aquifers, filter agricultural runoff, and buffer coastal villages against devastating cyclonic storm surges. Moreover, coastal 'blue carbon' habitats like mangrove forests sequester atmospheric carbon up to four times faster per hectare than mature tropical rainforests, making wetland conservation indispensable for climate adaptation.",
+"q": "How were wetlands mistakenly viewed in the past according to the passage?",
+"opts": [
+"As sacred national monuments",
+"As unproductive wastelands to be drained for real estate",
+"As the primary source of coal mining",
+"As desert tourist resorts"
+],
+"ans": 1,
+"tag": "Reading Comprehension"
+},
+{
+"passageTitle": "📖 Passage 9: Wetland Ecosystems & Coastal Resilience",
+"passage": "Often dismissed in the past as unproductive wastelands to be drained for real estate, coastal and inland wetlands—such as mangroves, marshes, and lagoons like Odisha's Chilika Lake—are among Earth's most biologically productive ecosystems. Acting as natural sponges, wetlands absorb excess monsoon floodwaters, recharge underground aquifers, filter agricultural runoff, and buffer coastal villages against devastating cyclonic storm surges. Moreover, coastal 'blue carbon' habitats like mangrove forests sequester atmospheric carbon up to four times faster per hectare than mature tropical rainforests, making wetland conservation indispensable for climate adaptation.",
+"q": "Which ecological services do wetlands perform by acting as 'natural sponges'?",
+"opts": [
+"They increase desert temperatures",
+"They absorb excess monsoon floodwaters, recharge aquifers, filter runoff, and buffer cyclonic storm surges",
+"They block all rainfall from reaching rivers",
+"They produce synthetic plastics"
+],
+"ans": 1,
+"tag": "Reading Comprehension"
+},
+{
+"passageTitle": "📖 Passage 9: Wetland Ecosystems & Coastal Resilience",
+"passage": "Often dismissed in the past as unproductive wastelands to be drained for real estate, coastal and inland wetlands—such as mangroves, marshes, and lagoons like Odisha's Chilika Lake—are among Earth's most biologically productive ecosystems. Acting as natural sponges, wetlands absorb excess monsoon floodwaters, recharge underground aquifers, filter agricultural runoff, and buffer coastal villages against devastating cyclonic storm surges. Moreover, coastal 'blue carbon' habitats like mangrove forests sequester atmospheric carbon up to four times faster per hectare than mature tropical rainforests, making wetland conservation indispensable for climate adaptation.",
+"q": "How fast do coastal 'blue carbon' habitats like mangroves sequester carbon compared to mature tropical rainforests?",
+"opts": [
+"Ten times slower",
+"At the exact same rate",
+"Up to four times faster per hectare",
+"They do not absorb carbon at all"
+],
+"ans": 2,
+"tag": "Reading Comprehension"
+},
+{
+"passageTitle": "📖 Passage 9: Wetland Ecosystems & Coastal Resilience",
+"passage": "Often dismissed in the past as unproductive wastelands to be drained for real estate, coastal and inland wetlands—such as mangroves, marshes, and lagoons like Odisha's Chilika Lake—are among Earth's most biologically productive ecosystems. Acting as natural sponges, wetlands absorb excess monsoon floodwaters, recharge underground aquifers, filter agricultural runoff, and buffer coastal villages against devastating cyclonic storm surges. Moreover, coastal 'blue carbon' habitats like mangrove forests sequester atmospheric carbon up to four times faster per hectare than mature tropical rainforests, making wetland conservation indispensable for climate adaptation.",
+"q": "Which Indian coastal lagoon is explicitly cited as an example in the passage?",
+"opts": [
+"Dal Lake",
+"Odisha's Chilika Lake",
+"Vembanad Lake",
+"Wular Lake"
+],
+"ans": 1,
+"tag": "Reading Comprehension"
+},
+{
+"passageTitle": "📖 Passage 9: Wetland Ecosystems & Coastal Resilience",
+"passage": "Often dismissed in the past as unproductive wastelands to be drained for real estate, coastal and inland wetlands—such as mangroves, marshes, and lagoons like Odisha's Chilika Lake—are among Earth's most biologically productive ecosystems. Acting as natural sponges, wetlands absorb excess monsoon floodwaters, recharge underground aquifers, filter agricultural runoff, and buffer coastal villages against devastating cyclonic storm surges. Moreover, coastal 'blue carbon' habitats like mangrove forests sequester atmospheric carbon up to four times faster per hectare than mature tropical rainforests, making wetland conservation indispensable for climate adaptation.",
+"q": "In the passage, the word 'sequester' most closely means:",
+"opts": [
+"Release violently into the sky",
+"Capture and store away safely",
+"Burn into ash",
+"Measure with a ruler"
+],
+"ans": 1,
+"tag": "Vocabulary in Context"
+},
+{
+"passageTitle": "📖 Passage 9: Wetland Ecosystems & Coastal Resilience",
+"passage": "Often dismissed in the past as unproductive wastelands to be drained for real estate, coastal and inland wetlands—such as mangroves, marshes, and lagoons like Odisha's Chilika Lake—are among Earth's most biologically productive ecosystems. Acting as natural sponges, wetlands absorb excess monsoon floodwaters, recharge underground aquifers, filter agricultural runoff, and buffer coastal villages against devastating cyclonic storm surges. Moreover, coastal 'blue carbon' habitats like mangrove forests sequester atmospheric carbon up to four times faster per hectare than mature tropical rainforests, making wetland conservation indispensable for climate adaptation.",
+"q": "What does 'indispensable' mean in the final sentence of the passage?",
+"opts": [
+"Completely unnecessary",
+"Absolutely essential and vital",
+"Easily replaceable",
+"Temporarily optional"
+],
+"ans": 1,
+"tag": "Vocabulary in Context"
+},
+{
+"passageTitle": "📖 Passage 9: Wetland Ecosystems & Coastal Resilience",
+"passage": "Often dismissed in the past as unproductive wastelands to be drained for real estate, coastal and inland wetlands—such as mangroves, marshes, and lagoons like Odisha's Chilika Lake—are among Earth's most biologically productive ecosystems. Acting as natural sponges, wetlands absorb excess monsoon floodwaters, recharge underground aquifers, filter agricultural runoff, and buffer coastal villages against devastating cyclonic storm surges. Moreover, coastal 'blue carbon' habitats like mangrove forests sequester atmospheric carbon up to four times faster per hectare than mature tropical rainforests, making wetland conservation indispensable for climate adaptation.",
+"q": "What can be inferred about coastal villages where mangrove forests have been destroyed?",
+"opts": [
+"They become completely immune to cyclones",
+"They face heightened vulnerability to cyclonic storm surges and coastal flooding",
+"Their groundwater aquifers automatically overflow",
+"They experience zero monsoon rainfall"
+],
+"ans": 1,
+"tag": "Inference"
+},
+{
+"passageTitle": "📖 Passage 9: Wetland Ecosystems & Coastal Resilience",
+"passage": "Often dismissed in the past as unproductive wastelands to be drained for real estate, coastal and inland wetlands—such as mangroves, marshes, and lagoons like Odisha's Chilika Lake—are among Earth's most biologically productive ecosystems. Acting as natural sponges, wetlands absorb excess monsoon floodwaters, recharge underground aquifers, filter agricultural runoff, and buffer coastal villages against devastating cyclonic storm surges. Moreover, coastal 'blue carbon' habitats like mangrove forests sequester atmospheric carbon up to four times faster per hectare than mature tropical rainforests, making wetland conservation indispensable for climate adaptation.",
+"q": "What does 'blue carbon' refer to in the context of this passage?",
+"opts": [
+"Carbon stored in coastal and marine ecosystems such as mangroves and marshes",
+"Blue ink used in printing presses",
+"Coal mined from deep mountains",
+"Industrial smoke dyed blue"
+],
+"ans": 0,
+"tag": "Vocabulary in Context"
+},
+{
+"passageTitle": "📖 Passage 9: Wetland Ecosystems & Coastal Resilience",
+"passage": "Often dismissed in the past as unproductive wastelands to be drained for real estate, coastal and inland wetlands—such as mangroves, marshes, and lagoons like Odisha's Chilika Lake—are among Earth's most biologically productive ecosystems. Acting as natural sponges, wetlands absorb excess monsoon floodwaters, recharge underground aquifers, filter agricultural runoff, and buffer coastal villages against devastating cyclonic storm surges. Moreover, coastal 'blue carbon' habitats like mangrove forests sequester atmospheric carbon up to four times faster per hectare than mature tropical rainforests, making wetland conservation indispensable for climate adaptation.",
+"q": "Which of the following is NOT listed as a function of wetlands in the passage?",
+"opts": [
+"Filtering agricultural runoff",
+"Recharging underground aquifers",
+"Generating nuclear electricity",
+"Buffering coastal villages against storm surges"
+],
+"ans": 2,
+"tag": "Reading Comprehension"
+},
+{
+"passageTitle": "📖 Passage 9: Wetland Ecosystems & Coastal Resilience",
+"passage": "Often dismissed in the past as unproductive wastelands to be drained for real estate, coastal and inland wetlands—such as mangroves, marshes, and lagoons like Odisha's Chilika Lake—are among Earth's most biologically productive ecosystems. Acting as natural sponges, wetlands absorb excess monsoon floodwaters, recharge underground aquifers, filter agricultural runoff, and buffer coastal villages against devastating cyclonic storm surges. Moreover, coastal 'blue carbon' habitats like mangrove forests sequester atmospheric carbon up to four times faster per hectare than mature tropical rainforests, making wetland conservation indispensable for climate adaptation.",
+"q": "Which title best summarizes the central message of the passage?",
+"opts": [
+"How to Drain Wetlands for Urban Housing",
+"Wetlands and Mangroves: Vital Shields for Coastal Resilience and Climate Action",
+"Why Tropical Rainforests Are Unimportant",
+"History of Monsoon Forecasting"
+],
+"ans": 1,
+"tag": "Main Idea"
+}
+],
+"10": [
+{
+"passageTitle": "📖 Passage 10: Peer Review & Self-Correction in Scientific Inquiry",
+"passage": "Science does not claim infallibility; rather, its enduring credibility rests on institutionalized self-correction. Before a scientific finding is accepted into the scholarly canon, it undergoes rigorous peer review, where independent experts scrutinize methodology, statistical validity, and alternative explanations. Even after publication, open data sharing and replication studies allow global researchers to verify, refine, or overturn earlier conclusions when stronger evidence emerges. Thus, when scientific consensus evolves in light of new data, it signifies not weakness, but the healthy functioning of empirical inquiry.",
+"q": "On what does the enduring credibility of science rest according to the passage?",
+"opts": [
+"Unquestioned authority of famous scientists",
+"Institutionalized self-correction",
+"Secrecy of laboratory data",
+"Refusal to ever revise old textbooks"
+],
+"ans": 1,
+"tag": "Reading Comprehension"
+},
+{
+"passageTitle": "📖 Passage 10: Peer Review & Self-Correction in Scientific Inquiry",
+"passage": "Science does not claim infallibility; rather, its enduring credibility rests on institutionalized self-correction. Before a scientific finding is accepted into the scholarly canon, it undergoes rigorous peer review, where independent experts scrutinize methodology, statistical validity, and alternative explanations. Even after publication, open data sharing and replication studies allow global researchers to verify, refine, or overturn earlier conclusions when stronger evidence emerges. Thus, when scientific consensus evolves in light of new data, it signifies not weakness, but the healthy functioning of empirical inquiry.",
+"q": "What do independent experts examine during peer review?",
+"opts": [
+"The author's personal wealth and social status",
+"Methodology, statistical validity, and alternative explanations",
+"Only the cover design of the journal",
+"Whether the findings match popular political slogans"
+],
+"ans": 1,
+"tag": "Reading Comprehension"
+},
+{
+"passageTitle": "📖 Passage 10: Peer Review & Self-Correction in Scientific Inquiry",
+"passage": "Science does not claim infallibility; rather, its enduring credibility rests on institutionalized self-correction. Before a scientific finding is accepted into the scholarly canon, it undergoes rigorous peer review, where independent experts scrutinize methodology, statistical validity, and alternative explanations. Even after publication, open data sharing and replication studies allow global researchers to verify, refine, or overturn earlier conclusions when stronger evidence emerges. Thus, when scientific consensus evolves in light of new data, it signifies not weakness, but the healthy functioning of empirical inquiry.",
+"q": "What mechanisms allow global researchers to verify or overturn published findings after publication?",
+"opts": [
+"Censorship and copyright lawsuits",
+"Open data sharing and replication studies",
+"Deleting online archives",
+"Banning international conferences"
+],
+"ans": 1,
+"tag": "Reading Comprehension"
+},
+{
+"passageTitle": "📖 Passage 10: Peer Review & Self-Correction in Scientific Inquiry",
+"passage": "Science does not claim infallibility; rather, its enduring credibility rests on institutionalized self-correction. Before a scientific finding is accepted into the scholarly canon, it undergoes rigorous peer review, where independent experts scrutinize methodology, statistical validity, and alternative explanations. Even after publication, open data sharing and replication studies allow global researchers to verify, refine, or overturn earlier conclusions when stronger evidence emerges. Thus, when scientific consensus evolves in light of new data, it signifies not weakness, but the healthy functioning of empirical inquiry.",
+"q": "What does it signify when scientific consensus changes in response to new empirical data?",
+"opts": [
+"That science is unreliable and should be abandoned",
+"The healthy functioning of empirical inquiry rather than weakness",
+"That peer review never works",
+"That statistics are useless"
+],
+"ans": 1,
+"tag": "Reading Comprehension"
+},
+{
+"passageTitle": "📖 Passage 10: Peer Review & Self-Correction in Scientific Inquiry",
+"passage": "Science does not claim infallibility; rather, its enduring credibility rests on institutionalized self-correction. Before a scientific finding is accepted into the scholarly canon, it undergoes rigorous peer review, where independent experts scrutinize methodology, statistical validity, and alternative explanations. Even after publication, open data sharing and replication studies allow global researchers to verify, refine, or overturn earlier conclusions when stronger evidence emerges. Thus, when scientific consensus evolves in light of new data, it signifies not weakness, but the healthy functioning of empirical inquiry.",
+"q": "In the first sentence, the word 'infallibility' most closely means:",
+"opts": [
+"Inability to ever make a mistake or be wrong",
+"Constant failure",
+"Rapid speed",
+"Financial profit"
+],
+"ans": 0,
+"tag": "Vocabulary in Context"
+},
+{
+"passageTitle": "📖 Passage 10: Peer Review & Self-Correction in Scientific Inquiry",
+"passage": "Science does not claim infallibility; rather, its enduring credibility rests on institutionalized self-correction. Before a scientific finding is accepted into the scholarly canon, it undergoes rigorous peer review, where independent experts scrutinize methodology, statistical validity, and alternative explanations. Even after publication, open data sharing and replication studies allow global researchers to verify, refine, or overturn earlier conclusions when stronger evidence emerges. Thus, when scientific consensus evolves in light of new data, it signifies not weakness, but the healthy functioning of empirical inquiry.",
+"q": "The word 'scrutinize' in the second sentence means:",
+"opts": [
+"Ignore casually",
+"Examine and inspect closely and critically",
+"Approve blindly without reading",
+"Translate into poetry"
+],
+"ans": 1,
+"tag": "Vocabulary in Context"
+},
+{
+"passageTitle": "📖 Passage 10: Peer Review & Self-Correction in Scientific Inquiry",
+"passage": "Science does not claim infallibility; rather, its enduring credibility rests on institutionalized self-correction. Before a scientific finding is accepted into the scholarly canon, it undergoes rigorous peer review, where independent experts scrutinize methodology, statistical validity, and alternative explanations. Even after publication, open data sharing and replication studies allow global researchers to verify, refine, or overturn earlier conclusions when stronger evidence emerges. Thus, when scientific consensus evolves in light of new data, it signifies not weakness, but the healthy functioning of empirical inquiry.",
+"q": "What can be inferred about a study whose authors refuse to share data and whose results cannot be replicated?",
+"opts": [
+"It immediately becomes an unquestioned scientific law",
+"Its credibility within the scientific community will remain doubtful until independently verified",
+"It requires no peer review",
+"It proves that replication is unnecessary"
+],
+"ans": 1,
+"tag": "Inference"
+},
+{
+"passageTitle": "📖 Passage 10: Peer Review & Self-Correction in Scientific Inquiry",
+"passage": "Science does not claim infallibility; rather, its enduring credibility rests on institutionalized self-correction. Before a scientific finding is accepted into the scholarly canon, it undergoes rigorous peer review, where independent experts scrutinize methodology, statistical validity, and alternative explanations. Even after publication, open data sharing and replication studies allow global researchers to verify, refine, or overturn earlier conclusions when stronger evidence emerges. Thus, when scientific consensus evolves in light of new data, it signifies not weakness, but the healthy functioning of empirical inquiry.",
+"q": "What does 'scholarly canon' refer to in the passage?",
+"opts": [
+"A military artillery weapon",
+"The established body of accepted academic knowledge and literature",
+"A university printing press",
+"A student hostel rulebook"
+],
+"ans": 1,
+"tag": "Vocabulary in Context"
+},
+{
+"passageTitle": "📖 Passage 10: Peer Review & Self-Correction in Scientific Inquiry",
+"passage": "Science does not claim infallibility; rather, its enduring credibility rests on institutionalized self-correction. Before a scientific finding is accepted into the scholarly canon, it undergoes rigorous peer review, where independent experts scrutinize methodology, statistical validity, and alternative explanations. Even after publication, open data sharing and replication studies allow global researchers to verify, refine, or overturn earlier conclusions when stronger evidence emerges. Thus, when scientific consensus evolves in light of new data, it signifies not weakness, but the healthy functioning of empirical inquiry.",
+"q": "What is the author's tone in this passage?",
+"opts": [
+"Objective, lucid, and supportive of rigorous scientific standards",
+"Cynical and anti-science",
+"Emotional and melodramatic",
+"Humorous and satirical"
+],
+"ans": 0,
+"tag": "Tone & Attitude"
+},
+{
+"passageTitle": "📖 Passage 10: Peer Review & Self-Correction in Scientific Inquiry",
+"passage": "Science does not claim infallibility; rather, its enduring credibility rests on institutionalized self-correction. Before a scientific finding is accepted into the scholarly canon, it undergoes rigorous peer review, where independent experts scrutinize methodology, statistical validity, and alternative explanations. Even after publication, open data sharing and replication studies allow global researchers to verify, refine, or overturn earlier conclusions when stronger evidence emerges. Thus, when scientific consensus evolves in light of new data, it signifies not weakness, but the healthy functioning of empirical inquiry.",
+"q": "Which title best expresses the main idea of the passage?",
+"opts": [
+"Why Science Never Changes Its Conclusions",
+"How Peer Review and Self-Correction Build Scientific Credibility",
+"The Cost of Publishing Academic Journals",
+"How to Memorize Statistical Formulas"
+],
+"ans": 1,
+"tag": "Main Idea"
+}
+],
 "11": [],
 "12": [],
-"13": [],
-"14": [],
-"15": [],
-"16": [],
-"17": [],
-"18": [],
-"19": [],
-"20": [],
-"21": [],
-"22": [],
-"23": [],
-"24": [],
-"25": [],
-"26": [],
-"27": [],
-"28": [],
-"29": [],
-"30": [],
-"31": [],
-"32": [],
-"33": [],
-"34": [],
-"35": []
-}
-}
+// ... existing code ...
