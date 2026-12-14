@@ -3,7 +3,7 @@
 "paperKey": "paper1",
 "unitNumber": 2,
 "unitTitle": "Unit 2: Research Aptitude",
-"totalSets": 30,
+"totalSets": 35,
 "sets": {
 "1": [
 {
@@ -341,9 +341,342 @@
 "tag": "Research Ethics"
 }
 ],
-"4": [],
-"5": [],
-"6": [],
+"4": [
+{
+"q": "What is the exact logical sequence of steps in the Scientific Research Process?",
+"opts": [
+"Formulating Problem → Literature Review → Hypothesis Formulation → Research Design → Data Collection → Data Analysis → Report Writing",
+"Data Collection → Report Writing → Hypothesis Formulation → Literature Review → Problem Identification",
+"Hypothesis Testing → Data Analysis → Problem Formulation → Sampling → Conclusion",
+"Literature Review → Report Writing → Sampling → Problem Identification → Data Collection"
+],
+"ans": 0,
+"tag": "Steps of Research"
+},
+{
+"q": "A 'Post-Positivist' research paradigm differs from strict Positivism because Post-Positivism recognizes that:",
+"opts": [
+"Reality can only be known probabilistically and researcher values/biases may subtly influence observation",
+"Empirical evidence is completely useless",
+"Only mythological texts hold truth",
+"Quantitative measurement should be banned"
+],
+"ans": 0,
+"tag": "Research Paradigms"
+},
+{
+"q": "Which qualitative research method involves an intensive, holistic investigation of a single bounded system (such as one institution, individual, or unique event) using multiple evidence sources?",
+"opts": [
+"Case Study Method",
+"Cross-Sectional Survey",
+"Factorial Experiment",
+"Meta-Analysis"
+],
+"ans": 0,
+"tag": "Qualitative Methods"
+},
+{
+"q": "In Kurt Lewin's Action Research model, the four iterative phases proceed in which exact order?",
+"opts": [
+"Plan → Act → Observe → Reflect",
+"Observe → Reflect → Act → Plan",
+"Act → Plan → Reflect → Observe",
+"Reflect → Act → Plan → Observe"
+],
+"ans": 0,
+"tag": "Action Research"
+},
+{
+"q": "Which type of research combines both quantitative and qualitative data collection and analysis within a single study to gain deeper insight?",
+"opts": [
+"Mixed-Methods Research",
+"Pure Historical Research",
+"Ex-post Facto Research",
+"Monographic Research"
+],
+"ans": 0,
+"tag": "Research Approaches"
+},
+{
+"q": "In a 'Quasi-Experimental Design', which essential feature of a True Experiment is missing?",
+"opts": [
+"Random assignment of participants to experimental and control groups",
+"A dependent variable",
+"Data collection",
+"A research question"
+],
+"ans": 0,
+"tag": "Experimental Design"
+},
+{
+"q": "What is 'Exploratory Research' primarily designed to accomplish?",
+"opts": [
+"Clarify ambiguous problems, gain preliminary insights, and formulate precise hypotheses for future formal investigation",
+"Establish final causal proof in a laboratory",
+"Conduct a mandatory national population census",
+"Evaluate employee annual appraisals"
+],
+"ans": 0,
+"tag": "Types of Research"
+},
+{
+"q": "In Historical Research, 'External Criticism' of a document is conducted to verify its:",
+"opts": [
+"Authenticity and genuineness (whether the document is original and not a forgery)",
+"Literary style and emotional tone",
+"Accuracy and truthfulness of the statements inside the text",
+"Current market selling price"
+],
+"ans": 0,
+"tag": "Historical Research"
+},
+{
+"q": "In Historical Research, 'Internal Criticism' examines the:",
+"opts": [
+"Paper quality and ink age",
+"Credibility, accuracy, and trustworthiness of the content within the authentic document",
+"Library shelf number",
+"Author's handwriting neatness"
+],
+"ans": 1,
+"tag": "Historical Research"
+},
+{
+"q": "What is 'Meta-Analysis' in research?",
+"opts": [
+"A quantitative statistical technique that synthesizes and combines results from multiple independent studies on the same research question",
+"An interview with a single participant",
+"A pilot study on 5 students",
+"A qualitative diary analysis"
+],
+"ans": 0,
+"tag": "Research Synthesis"
+}
+],
+"5": [
+{
+"q": "Which sampling technique selects every k-th element from a numbered sampling frame after a random start?",
+"opts": [
+"Systematic Sampling",
+"Snowball Sampling",
+"Quota Sampling",
+"Convenience Sampling"
+],
+"ans": 0,
+"tag": "Probability Sampling"
+},
+{
+"q": "When a researcher divides a large geographical area into naturally occurring groups (such as districts or schools) and randomly selects entire groups for study, it is called:",
+"opts": [
+"Cluster Sampling",
+"Stratified Sampling",
+"Purposive (Judgmental) Sampling",
+"Accidental Sampling"
+],
+"ans": 0,
+"tag": "Probability Sampling"
+},
+{
+"q": "Which of the following is a 'Non-Probability Sampling' method where the researcher deliberately selects information-rich cases based on specific expertise or criteria?",
+"opts": [
+"Purposive (Judgmental) Sampling",
+"Simple Random Sampling",
+"Stratified Random Sampling",
+"Multi-stage Random Sampling"
+],
+"ans": 0,
+"tag": "Non-Probability Sampling"
+},
+{
+"q": "What happens to 'Sampling Error' as the sample size increases (assuming random selection)?",
+"opts": [
+"Sampling error decreases",
+"Sampling error increases exponentially",
+"Sampling error remains permanently fixed at 50%",
+"Sampling error becomes identical to non-sampling error"
+],
+"ans": 0,
+"tag": "Sampling Theory"
+},
+{
+"q": "Which measurement scale categorizes data into mutually exclusive labels without any quantitative order or ranking (e.g., Gender, Blood Group, Pin Code)?",
+"opts": [
+"Nominal Scale",
+"Ordinal Scale",
+"Interval Scale",
+"Ratio Scale"
+],
+"ans": 0,
+"tag": "Measurement Scales"
+},
+{
+"q": "Temperature measured in Celsius or Fahrenheit (where zero is arbitrary rather than an absolute absence of heat) belongs to which scale of measurement?",
+"opts": [
+"Interval Scale",
+"Ratio Scale",
+"Nominal Scale",
+"Ordinal Scale"
+],
+"ans": 0,
+"tag": "Measurement Scales"
+},
+{
+"q": "Which parametric statistical test is used to compare the means of THREE or more independent groups simultaneously?",
+"opts": [
+"One-Way ANOVA (Analysis of Variance)",
+"Chi-Square Test",
+"Mann-Whitney U Test",
+"Spearman Rank Correlation"
+],
+"ans": 0,
+"tag": "Inferential Statistics"
+},
+{
+"q": "Which non-parametric test is most appropriate for testing whether there is a significant association between two categorical (nominal) variables?",
+"opts": [
+"Chi-Square (χ²) Test",
+"Student's t-test",
+"Pearson's r",
+"Multiple Linear Regression"
+],
+"ans": 0,
+"tag": "Non-Parametric Tests"
+},
+{
+"q": "In hypothesis testing, if the obtained p-value is 0.02 and the researcher's significance level (alpha) is set at 0.05, what decision should be made?",
+"opts": [
+"Reject the Null Hypothesis (H0) because p < 0.05",
+"Fail to reject the Null Hypothesis (H0)",
+"Discard the dataset",
+"Increase alpha to 0.50"
+],
+"ans": 0,
+"tag": "Hypothesis Testing"
+},
+{
+"q": "Which experimental threat to 'Internal Validity' occurs when participants drop out unevenly from the experimental and control groups during a longitudinal study?",
+"opts": [
+"Experimental Mortality (Attrition)",
+"Maturation",
+"Instrumentation",
+"Statistical Regression"
+],
+"ans": 0,
+"tag": "Experimental Validity"
+}
+],
+"6": [
+{
+"q": "In a standard PhD thesis or research report, which section provides a concise 200–300 word summary of the problem, methodology, major findings, and conclusion?",
+"opts": [
+"Abstract",
+"Appendix",
+"Bibliography",
+"Glossary"
+],
+"ans": 0,
+"tag": "Thesis Writing"
+},
+{
+"q": "In academic writing, what is the key difference between 'References' and a 'Bibliography'?",
+"opts": [
+"References list only sources explicitly cited in the text, whereas a Bibliography may also include background works consulted but not directly cited",
+"References are written in alphabetical order while a Bibliography is written randomly",
+"References are only for books while Bibliography is only for websites",
+"There is zero difference between them"
+],
+"ans": 0,
+"tag": "Thesis & Referencing"
+},
+{
+"q": "In MLA (Modern Language Association) 9th edition formatting, which style of in-text citation is standard?",
+"opts": [
+"Author-Page format (e.g., (Senapati 45))",
+"Author-Year-Page format with comma (e.g., (Senapati, 1898, p. 45))",
+"Numbered superscript footnotes only",
+"URL-only citations"
+],
+"ans": 0,
+"tag": "Citation Styles"
+},
+{
+"q": "What is 'Salami Slicing' in academic publishing ethics?",
+"opts": [
+"Improperly splitting data from a single research study into multiple minimal publishable articles to artificially inflate publication count",
+"Collaborating with international co-authors",
+"Using statistical software to clean outliers",
+"Publishing an open-access dataset"
+],
+"ans": 0,
+"tag": "Publication Ethics"
+},
+{
+"q": "Under the UGC Plagiarism Regulations (2018), what penalty applies to a student if their thesis shows 'Level 3' plagiarism (similarity above 60%)?",
+"opts": [
+"Registration for that program shall be cancelled",
+"Revised script must be resubmitted within 6 months",
+"Debarred from submitting revised script for 1 year",
+"No penalty is imposed"
+],
+"ans": 0,
+"tag": "UGC Plagiarism Rules"
+},
+{
+"q": "Under UGC Plagiarism Regulations (2018), 'Level 1' plagiarism (similarity above 10% to 40%) requires a student to:",
+"opts": [
+"Submit a revised script within a stipulated time period not exceeding 6 months",
+"Face immediate degree cancellation",
+"Pay a ₹50,000 fine",
+"Wait 3 years before resubmission"
+],
+"ans": 0,
+"tag": "UGC Plagiarism Rules"
+},
+{
+"q": "What is 'Self-Plagiarism' (Text Recycling)?",
+"opts": [
+"Reusing substantial parts of one's own previously published work as if it were brand-new original research without proper citation or disclosure",
+"Quoting another author with proper quotation marks",
+"Writing a summary of one's own thesis in the Abstract",
+"Citing one's own earlier paper accurately"
+],
+"ans": 0,
+"tag": "Research Ethics"
+},
+{
+"q": "What does 'Double-Blind Peer Review' mean in scholarly journals?",
+"opts": [
+"Neither the author(s) nor the reviewer(s) know each other's identities during the review process",
+"Two reviewers reject every manuscript automatically",
+"The editor publishes papers without reading them",
+"Only visually impaired scholars review the paper"
+],
+"ans": 0,
+"tag": "Scholarly Publishing"
+},
+{
+"q": "What does a journal's 'Impact Factor' (calculated by Clarivate Journal Citation Reports) measure?",
+"opts": [
+"The average number of citations received per paper published in that journal during the two preceding years",
+"The total number of pages printed in a year",
+"The subscription fee charged to universities",
+"The number of editors on the board"
+],
+"ans": 0,
+"tag": "Research Metrics"
+},
+{
+"q": "A researcher has an 'h-index' of 12. What does this bibliometric indicator signify?",
+"opts": [
+"The researcher has published at least 12 papers that have each been cited at least 12 times",
+"The researcher has published exactly 12 papers in total",
+"The researcher has 12 co-authors",
+"The researcher's papers have been cited 12 times in total"
+],
+"ans": 0,
+"tag": "Research Metrics"
+}
+],
 "7": [],
 "8": [],
 "9": [],
@@ -367,6 +700,11 @@
 "27": [],
 "28": [],
 "29": [],
-"30": []
+"30": [],
+"31": [],
+"32": [],
+"33": [],
+"34": [],
+"35": []
 }
 }
