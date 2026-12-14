@@ -2,316 +2,316 @@
 "app": "RKS study (UGC/NET/JRF)",
 "paperKey": "paper1",
 "unitNumber": 4,
-"unitTitle": "Unit 4: Communication (Part 5: Sets 31-35 Assertion-Reason)",
+"unitTitle": "Unit 4: Communication (Part 6: Sets 26-30)",
 "sets": {
-"31": [
+"26": [
 {
-"q": "Assertion (A): Communication is complete only when the receiver decodes the message and provides feedback to the sender.\nReason (R): Without feedback, the sender cannot verify whether the intended meaning was accurately understood or distorted by noise.",
-"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"q": "In communication theory, what is 'Semantic Differential' used to measure?",
+"opts": ["The speed of radio waves", "The connotative meaning and emotional attitude people associate with specific words or concepts", "The loudness of classroom speakers", "Newspaper printing cost"],
+"ans": 1,
+"tag": "Semantics"
+},
+{
+"q": "Which term describes the communication phenomenon where a speaker unintentionally reveals true feelings through slight hesitation, posture shifts, or micro-expressions?",
+"opts": ["Non-Verbal Leakage", "Channel Redundancy", "Linear Encoding", "Gatekeeping"],
 "ans": 0,
-"tag": "Assertion-Reason • Communication Process"
+"tag": "Non-Verbal Communication"
 },
 {
-"q": "Assertion (A): Barnlund's Transactional Model views human communication as a one-way linear transmission from a passive audience to an active speaker.\nReason (R): In transactional communication, participants act simultaneously as senders and receivers continuously co-creating shared meaning.",
-"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
-"ans": 3,
-"tag": "Assertion-Reason • Models of Communication"
-},
-{
-"q": "Assertion (A): Effective communication between a teacher and students requires overlapping Fields of Experience (Wilbur Schramm).\nReason (R): Shared language, cultural references, and background knowledge enable learners to decode symbolic messages accurately.",
-"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"q": "In classroom communication, 'Turn-Taking' cues are primarily regulated through:",
+"opts": ["Oculesics (eye contact), vocal inflection, and hand gestures", "Classroom wall paint", "Textbook page numbers", "Attendance registers"],
 "ans": 0,
-"tag": "Assertion-Reason • Schramm's Model"
+"tag": "Classroom Interaction"
 },
 {
-"q": "Assertion (A): Frank Dance's Helical Model depicts communication as moving backward to repeat exact past states.\nReason (R): The helix illustrates that communication is dynamic, continuous, irreversible, and constantly shaped by prior interactions.",
-"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
-"ans": 3,
-"tag": "Assertion-Reason • Helical Model"
+"q": "What is 'Communication Competence' (defined by Brian Spitzberg)?",
+"opts": ["Speaking faster than anyone else in the room", "Communicating in a manner that is both effective (achieves goals) and appropriate (fits social/cultural norms)", "Memorizing dictionary definitions", "Using only technical jargon"],
+"ans": 1,
+"tag": "Communication Skills"
 },
 {
-"q": "Assertion (A): Planned redundancy in a lecture helps overcome physical and semantic noise.\nReason (R): Summarizing and restating key concepts in varied words reinforces comprehension when students miss an initial explanation.",
-"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"q": "In organizational communication, a 'Memo' (Memorandum) is primarily used for:",
+"opts": ["External newspaper advertisements", "Brief, formal internal written communication within the same institution or office", "International diplomatic treaties", "Personal family letters"],
+"ans": 1,
+"tag": "Written Communication"
+},
+{
+"q": "What is 'Horizontal Integration' in mass media ownership?",
+"opts": ["One company owning a paper mill and a bookstore", "A media corporation acquiring multiple outlets within the same medium (e.g., owning several newspapers or TV channels)", "Printing newspapers horizontally", "Community radio broadcasting"],
+"ans": 1,
+"tag": "Media Economics"
+},
+{
+"q": "What is 'Vertical Integration' in the media industry?",
+"opts": ["A single media conglomerate controlling production, distribution, and exhibition stages of content", "Hanging TV screens vertically", "Local village folk theatre", "Open-source academic publishing"],
 "ans": 0,
-"tag": "Assertion-Reason • Information Theory"
+"tag": "Media Economics"
 },
 {
-"q": "Assertion (A): Intrapersonal communication has no impact on a person's external interpersonal interactions.\nReason (R): Internal self-talk, self-concept, and emotional regulation directly shape how confidently and empathetically an individual communicates with others.",
-"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
-"ans": 3,
-"tag": "Assertion-Reason • Intrapersonal Communication"
-},
-{
-"q": "Assertion (A): Face-to-face dialogue possesses higher Channel Richness than a printed notice board.\nReason (R): Face-to-face interaction simultaneously transmits verbal words, vocal tone, facial expressions, and immediate two-way feedback.",
-"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"q": "In digital communication, what does 'Asynchronous Video' (like recorded micro-lectures) allow students to do?",
+"opts": ["Pause, rewind, replay complex explanations, and learn at their own cognitive pace", "Interrupt the speaker live", "Eliminate all studying", "Avoid internet use completely"],
 "ans": 0,
-"tag": "Assertion-Reason • Media Richness"
+"tag": "Digital Pedagogy"
 },
 {
-"q": "Assertion (A): In Aristotle's rhetorical model, Ethos refers to the logical statistics used in a speech.\nReason (R): Ethos represents the speaker's moral character, credibility, and goodwill, whereas Logos refers to logical reasoning and evidence.",
-"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
-"ans": 3,
-"tag": "Assertion-Reason • Rhetoric"
+"q": "What is 'Tactile Communication' in assistive education for visually impaired learners?",
+"opts": ["Using colorful slides", "Communicating information through touch-based systems such as Braille, embossed tactile maps, and 3D models", "Loud background music", "Silent lip-reading"],
+"ans": 1,
+"tag": "Inclusive Communication"
 },
 {
-"q": "Assertion (A): Phatic communication (such as warm greetings before a class) is a waste of academic time.\nReason (R): Phatic expressions establish social rapport, psychological safety, and channel readiness before complex instruction begins.",
-"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
-"ans": 3,
-"tag": "Assertion-Reason • Phatic Function"
-},
-{
-"q": "Assertion (A): Concreteness and clarity in academic instructions reduce student confusion and errors.\nReason (R): Specific facts, clear deadlines, and unambiguous language minimize divergent interpretations by receivers.",
-"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"q": "Which barrier occurs when an audience dismisses a speaker's message because the speaker's actions contradict their words?",
+"opts": ["Credibility Gap (Behavioral Inconsistency)", "Physical Distance", "Mechanical Noise", "Channel Bandwidth"],
 "ans": 0,
-"tag": "Assertion-Reason • 7 Cs of Communication"
+"tag": "Communication Barriers"
 }
 ],
-"32": [
+"27": [
 {
-"q": "Assertion (A): When verbal words contradict non-verbal body language, listeners generally trust the non-verbal cues.\nReason (R): Facial expressions, posture, and vocal tone are largely spontaneous and harder to consciously manipulate than spoken words.",
-"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
-"ans": 0,
-"tag": "Assertion-Reason • Non-Verbal Primacy"
+"q": "In Everett Rogers' Diffusion of Innovations, which adopter category consists of respected opinion leaders who try new ideas early and influence peers?",
+"opts": ["Laggards", "Early Adopters", "Late Majority", "Non-Adopters"],
+"ans": 1,
+"tag": "Diffusion of Innovations"
 },
 {
-"q": "Assertion (A): Proxemics studies how variations in vocal pitch and speaking speed alter message meaning.\nReason (R): Proxemics examines the communicative use of physical space and interpersonal distance, whereas vocalics is studied under Paralanguage.",
-"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
-"ans": 3,
-"tag": "Assertion-Reason • Proxemics vs Paralanguage"
+"q": "What is 'Agenda-Building' in political and public communication?",
+"opts": ["Constructing university auditoriums", "The collaborative process by which journalists, policymakers, and citizen groups elevate issues onto the public policy agenda", "Printing daily calendars", "Deleting news archives"],
+"ans": 1,
+"tag": "Mass Media Theories"
 },
 {
-"q": "Assertion (A): Teacher immediacy behaviors such as eye contact, smiling, and open posture enhance student motivation.\nReason (R): Immediacy reduces perceived psychological distance between teacher and learners, fostering a supportive classroom climate.",
-"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
-"ans": 0,
-"tag": "Assertion-Reason • Classroom Immediacy"
+"q": "In journalism, what is 'Embargoed News'?",
+"opts": ["News banned forever by courts", "Information shared with journalists in advance on the condition that it not be published until a specified date and time", "Fake rumors on social media", "Sports scores"],
+"ans": 1,
+"tag": "Journalism Practices"
 },
 {
-"q": "Assertion (A): High-context cultures rely exclusively on detailed written contracts with zero non-verbal interpretation.\nReason (R): High-context communication embeds meaning deeply in shared cultural norms, interpersonal relationships, and subtle non-verbal cues.",
-"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
-"ans": 3,
-"tag": "Assertion-Reason • Intercultural Context"
+"q": "What is an 'Op-Ed' page in a newspaper?",
+"opts": ["The sports scoreboard", "The page opposite the editorial page featuring signed opinion essays by guest columnists and experts", "Classified matrimonial ads", "Weather forecast map"],
+"ans": 1,
+"tag": "Print Media"
 },
 {
-"q": "Assertion (A): Chronemics plays a significant role in organizational and classroom communication.\nReason (R): Punctuality, waiting times, and allocation of speaking time communicate respect, status, and priority.",
-"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
-"ans": 0,
-"tag": "Assertion-Reason • Chronemics"
+"q": "In broadcast media, what is 'Narrowcasting' as opposed to 'Broadcasting'?",
+"opts": ["Using narrower TV screens", "Tailoring specialized content to a specific niche audience segment rather than a mass general public", "Transmitting without electricity", "Radio static noise"],
+"ans": 1,
+"tag": "Media Concepts"
 },
 {
-"q": "Assertion (A): Emblems in Kinesics have universal identical meanings across every culture worldwide.\nReason (R): Gestures like hand signs are culturally learned conventions and can carry completely different meanings across societies.",
-"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
-"ans": 3,
-"tag": "Assertion-Reason • Cultural Gestures"
+"q": "What is 'Transmedia Storytelling'?",
+"opts": ["Translating a novel into one language", "Unfolding a unified narrative or educational theme across multiple platforms (books, video, podcasts, interactive web) where each medium adds unique value", "Reading a story aloud once", "Printing newspapers in black and white"],
+"ans": 1,
+"tag": "New Media"
 },
 {
-"q": "Assertion (A): Strategic pauses during a lecture improve student comprehension and note-taking.\nReason (R): Brief silence gives learners cognitive processing time to absorb complex points and formulate thoughtful questions.",
-"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
-"ans": 0,
-"tag": "Assertion-Reason • Paralanguage"
+"q": "In interpersonal communication, what is 'Self-Disclosure'?",
+"opts": ["Hiding all personal thoughts permanently", "Voluntarily sharing genuine personal thoughts, feelings, and experiences with another person to build trust", "Reading someone else's diary", "Posting public advertisements"],
+"ans": 1,
+"tag": "Interpersonal Communication"
 },
 {
-"q": "Assertion (A): Oculesics (eye contact) is a powerful regulator of turn-taking in group discussions.\nReason (R): Making or averting eye gaze signals readiness to speak, invites responses from peers, and conveys attentiveness.",
-"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
-"ans": 0,
-"tag": "Assertion-Reason • Oculesics"
+"q": "What is 'Dyadic Effect' in interpersonal communication?",
+"opts": ["One person speaking while the other sleeps", "The tendency for one person's self-disclosure or warmth to be reciprocated at a similar level by the conversation partner", "Using two microphones", "Two-way radio interference"],
+"ans": 1,
+"tag": "Interpersonal Dynamics"
 },
 {
-"q": "Assertion (A): Haptic communication (touch) requires high cultural and professional sensitivity in educational settings.\nReason (R): Norms governing appropriate physical contact vary sharply across cultures, genders, and institutional roles.",
-"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
-"ans": 0,
-"tag": "Assertion-Reason • Haptics"
+"q": "In public speaking, what is 'Impromptu Speaking'?",
+"opts": ["Reading from a teleprompter", "Delivering a brief speech on the spur of the moment with little or no advance preparation", "Reciting a memorized drama", "Playing a recorded audio file"],
+"ans": 1,
+"tag": "Public Speaking"
 },
 {
-"q": "Assertion (A): Classroom seating layout has zero influence on student participation rates.\nReason (R): Semi-circular or U-shaped seating increases direct eye contact and peer-to-peer dialogue compared to rigid rows facing backs.",
-"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
-"ans": 3,
-"tag": "Assertion-Reason • Environmental Cues"
+"q": "What is 'Audience Analysis' before preparing an academic lecture or public speech?",
+"opts": ["Counting chairs in the auditorium", "Assessing the listeners' prior knowledge, age, cultural background, interests, and expectations to tailor message clarity", "Checking ticket prices", "Testing stage lighting"],
+"ans": 1,
+"tag": "Effective Speaking"
 }
 ],
-"33": [
+"28": [
 {
-"q": "Assertion (A): Semantic barriers occur even when both sender and receiver speak the exact same national language.\nReason (R): Ambiguous words, specialized jargon, and differing connotative associations can cause two speakers to attach different meanings to the same word.",
-"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
-"ans": 0,
-"tag": "Assertion-Reason • Semantic Barriers"
+"q": "In communication psychology, what is 'Selective Exposure'?",
+"opts": ["Taking photographs in bright sunlight", "Audiences actively choosing media channels and viewpoints that align with their existing attitudes while avoiding dissonant information", "Watching every TV channel equally", "Reading random encyclopedia pages"],
+"ans": 1,
+"tag": "Audience Behavior"
 },
 {
-"q": "Assertion (A): Grapevine communication in an organization always spreads 100% false malicious rumors.\nReason (R): While grapevine networks can carry rumors, they also transmit rapid informal feedback and social bonding among colleagues.",
-"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
-"ans": 3,
-"tag": "Assertion-Reason • Grapevine"
+"q": "What is 'Selective Retention' in mass and classroom communication?",
+"opts": ["Remembering every single word of a 3-hour lecture", "Remembering messages that reinforce one's existing beliefs and interests far better than messages that challenge them", "Forgetting one's own name", "Saving files on a hard drive"],
+"ans": 1,
+"tag": "Audience Behavior"
 },
 {
-"q": "Assertion (A): Active listening requires suspending premature judgment while the speaker is still explaining their point.\nReason (R): Jumping to conclusions or preparing rebuttals mid-sentence blocks accurate comprehension of the speaker's full message.",
-"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
-"ans": 0,
-"tag": "Assertion-Reason • Active Listening"
+"q": "In persuasive communication, 'Fear Appeals' are most effective when:",
+"opts": ["They induce extreme panic without offering any solution", "They present a credible threat paired with clear, practical, achievable steps the audience can take to prevent harm", "They use cartoonish jokes only", "They ignore the audience's values"],
+"ans": 1,
+"tag": "Health & Persuasive Communication"
 },
 {
-"q": "Assertion (A): Upward distortion occurs when subordinates hide operational problems from senior administrators.\nReason (R): Fear of punitive authority and status hierarchy discourage candid upward reporting in rigid organizations.",
-"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
-"ans": 0,
-"tag": "Assertion-Reason • Organizational Barriers"
+"q": "What is 'Sleeper Effect' in persuasion research (Carl Hovland)?",
+"opts": ["Audiences falling asleep during dull speeches", "A delayed increase in persuasion over time when an audience remembers a compelling message while forgetting that it came from a low-credibility source", "Morning radio broadcasts", "Hypnotic advertising"],
+"ans": 1,
+"tag": "Persuasion Theory"
 },
 {
-"q": "Assertion (A): Information overload improves decision accuracy among students and managers.\nReason (R): Exceeding cognitive processing capacity causes fatigue, selective omission of critical facts, and slower, error-prone decisions.",
-"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
-"ans": 3,
-"tag": "Assertion-Reason • Information Overload"
+"q": "In non-verbal communication, 'Illustrators' differ from 'Emblems' because Illustrators:",
+"opts": ["Have independent dictionary meanings without speech", "Are directly tied to accompanying speech to visually depict size, direction, or emphasis", "Are used only by deaf communities", "Are unconscious nervous habits"],
+"ans": 1,
+"tag": "Kinesics"
 },
 {
-"q": "Assertion (A): Ethnocentrism is a major psychological and cultural barrier to effective intercultural communication.\nReason (R): Assuming one's own cultural norms are the sole natural standard leads to stereotyping and misinterpreting others' behaviors.",
-"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
-"ans": 0,
-"tag": "Assertion-Reason • Intercultural Barriers"
+"q": "What is 'Affect Displays' in Paul Ekman and Wallace Friesen's classification of body movements?",
+"opts": ["Hand signals for traffic control", "Facial expressions and body postures that communicate emotional states such as joy, grief, surprise, or anger", "Pointing at a map", "Tapping fingers impatiently"],
+"ans": 1,
+"tag": "Kinesics"
 },
 {
-"q": "Assertion (A): Code-switching in a multilingual Indian classroom can enhance conceptual clarity for diverse learners.\nReason (R): Bridging English academic terminology with familiar regional languages helps students connect abstract concepts to lived experience.",
-"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
-"ans": 0,
-"tag": "Assertion-Reason • Multilingual Classroom"
+"q": "In classroom communication, 'Probing Questions' are used by a teacher to:",
+"opts": ["End a discussion abruptly", "Prompt a student to clarify, justify, or think more deeply about an initial brief response", "Humiliate students who make errors", "Change the topic immediately"],
+"ans": 1,
+"tag": "Classroom Questioning"
 },
 {
-"q": "Assertion (A): Defensive listening fosters healthy collaborative problem-solving in academic teams.\nReason (R): Defensive listeners misread constructive feedback as personal attacks, escalating conflict instead of resolving issues.",
-"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
-"ans": 3,
-"tag": "Assertion-Reason • Listening Barriers"
+"q": "What is 'Non-Verbal Immediacy' in online video teaching?",
+"opts": ["Turning off the webcam permanently", "Looking directly into the camera lens, nodding warmly, smiling, and using expressive vocal tone", "Reading flatly from a hidden script", "Hiding behind a blank avatar"],
+"ans": 1,
+"tag": "Online Teaching"
 },
 {
-"q": "Assertion (A): Expanding the 'Open Arena' in the Johari Window improves teamwork and trust.\nReason (R): Mutual feedback and transparent self-disclosure reduce blind spots and hidden agendas among team members.",
-"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
-"ans": 0,
-"tag": "Assertion-Reason • Johari Window"
+"q": "In organizational communication, what is 'Consensus Decision-Making'?",
+"opts": ["One boss imposing orders unilaterally", "Collaborative group discussion where members work together until everyone understands and supports the final decision", "Flipping a coin", "Ignoring minority concerns"],
+"ans": 1,
+"tag": "Group Communication"
 },
 {
-"q": "Assertion (A): All-Channel (decentralized) communication networks outperform Wheel networks on complex, non-routine tasks.\nReason (R): Open multi-directional sharing allows every member to contribute expertise and cross-check solutions collaboratively.",
-"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
-"ans": 0,
-"tag": "Assertion-Reason • Communication Networks"
+"q": "What is 'Cultural Empathy' in global academic collaboration?",
+"opts": ["Assuming all cultures think identically to one's own", "The capacity to imaginatively step into another culture's worldview and appreciate diverse communication styles with respect", "Avoiding international conferences", "Speaking only one language"],
+"ans": 1,
+"tag": "Intercultural Competence"
 }
 ],
-"34": [
+"29": [
 {
-"q": "Assertion (A): Agenda-Setting Theory asserts that news media dictate exact opinions to passive audiences.\nReason (R): By selecting which stories receive prominent coverage, media shape the public's perception of which issues are most important to think about.",
-"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
-"ans": 3,
-"tag": "Assertion-Reason • Agenda-Setting"
+"q": "In Indian media history, the 'Press Trust of India' (PTI), founded in 1947, is India's largest:",
+"opts": ["Film production studio", "Non-profit cooperative news agency supplying news to print, broadcast, and digital media", "Telecom mobile operator", "University accreditation council"],
+"ans": 1,
+"tag": "Indian Media Institutions"
 },
 {
-"q": "Assertion (A): Uses and Gratifications Theory views media audiences as active decision-makers rather than passive victims.\nReason (R): Individuals purposefully select specific media platforms and content to satisfy cognitive, emotional, social, or entertainment needs.",
-"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"q": "Which Indian educational television channel consortium was established by UGC to coordinate electronic media programs for higher education?",
+"opts": ["CEC (Consortium for Educational Communication)", "IRCTC", "NABARD", "SEBI"],
 "ans": 0,
-"tag": "Assertion-Reason • Uses & Gratifications"
+"tag": "Educational Media"
 },
 {
-"q": "Assertion (A): George Gerbner's Cultivation Theory links heavy long-term television violence exposure to 'Mean World Syndrome'.\nReason (R): Repeated consumption of dramatized crime cultivates an exaggerated belief that the real world is far more dangerous than actual statistics show.",
-"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"q": "What is 'MOOC Discussion Forum Etiquette' for students?",
+"opts": ["Posting spam links and personal insults", "Writing clear, respectful, evidence-backed posts that stay on topic and engage peers constructively", "Writing entirely in ALL CAPS", "Copying other students' posts verbatim"],
+"ans": 1,
+"tag": "Digital Etiquette"
+},
+{
+"q": "What is 'Algorithmic Bias' in digital news and search engines?",
+"opts": ["Neutral mathematical perfection", "Systematic skew in automated content ranking or recommendations caused by biased training data or engagement-maximizing design", "A broken computer keyboard", "Manual newspaper typesetting"],
+"ans": 1,
+"tag": "New Media Ethics"
+},
+{
+"q": "What is 'Deep Reading vs. Skimming' in digital media comprehension?",
+"opts": ["Skimming builds deep critical analysis", "Skimming extracts surface keywords rapidly, whereas deep reading requires sustained focus to evaluate logic, nuance, and subtext", "Both are identical", "Neither works on screens"],
+"ans": 1,
+"tag": "Media Literacy"
+},
+{
+"q": "In crisis and health communication, why is 'Source Credibility' (trustworthiness + expertise) decisive?",
+"opts": ["Because audiences ignore medical advice when institutional trust is low, regardless of scientific accuracy", "Because loud voices always win", "Because credentials are illegal", "Because posters need no text"],
 "ans": 0,
-"tag": "Assertion-Reason • Cultivation Theory"
+"tag": "Health Communication"
 },
 {
-"q": "Assertion (A): Elisabeth Noelle-Neumann's Spiral of Silence explains why minority viewpoints often disappear from public debate.\nReason (R): Fear of social isolation leads individuals who perceive their views as unpopular to self-censor rather than speak out.",
-"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
-"ans": 0,
-"tag": "Assertion-Reason • Spiral of Silence"
+"q": "What is 'Framing Effect' in decision-making communication (Tversky and Kahneman)?",
+"opts": ["Choosing picture frames for offices", "People reacting differently to the exact same logical information depending on whether it is presented as a 'gain' (e.g., 90% survival) or a 'loss' (e.g., 10% mortality)", "Printing borders around headlines", "Framing laws in parliament"],
+"ans": 1,
+"tag": "Communication Psychology"
 },
 {
-"q": "Assertion (A): Traditional folk media (like Pala, Daskathia, and Nukkad Natak) remain vital for rural development communication.\nReason (R): Folk media use familiar local dialects, cultural symbols, and live participatory performance that resonate deeply with grassroots audiences.",
-"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
-"ans": 0,
-"tag": "Assertion-Reason • Folk Media"
+"q": "In organizational meetings, what is the role of a 'Facilitator'?",
+"opts": ["To dominate the conversation and impose personal views", "To guide the discussion process neutrally, ensure balanced participation, keep time, and help the group achieve its agenda", "To take attendance only", "To cancel all group questions"],
+"ans": 1,
+"tag": "Group Leadership"
 },
 {
-"q": "Assertion (A): Social media echo chambers strengthen democratic consensus by exposing users equally to all opposing viewpoints.\nReason (R): Algorithmic personalization and selective following often insulate users inside ideological bubbles that reinforce confirmation bias.",
-"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
-"ans": 3,
-"tag": "Assertion-Reason • Digital Media"
+"q": "What is 'Feedback Loop' in cybernetics and communication systems (Norbert Wiener)?",
+"opts": ["A tangled microphone cable", "A self-regulating mechanism where system output is fed back as input to adjust and improve subsequent performance", "One-way radio transmission", "A closed door"],
+"ans": 1,
+"tag": "Systems Theory"
 },
 {
-"q": "Assertion (A): In Stuart Hall's Reception Theory, audiences always accept the dominant ideological message encoded by media producers.\nReason (R): Audiences actively decode media texts through dominant, negotiated, or oppositional readings shaped by their own social backgrounds.",
-"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
-"ans": 3,
-"tag": "Assertion-Reason • Reception Theory"
-},
-{
-"q": "Assertion (A): Paid news undermines journalistic credibility and democratic accountability.\nReason (R): Disguising paid political or corporate promotion as independent editorial reporting deceives readers and erodes public trust.",
-"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
-"ans": 0,
-"tag": "Assertion-Reason • Media Ethics"
-},
-{
-"q": "Assertion (A): Media convergence has dissolved rigid boundaries between print, broadcast, and digital communication.\nReason (R): Single digital platforms now integrate text, audio, live video, and interactive user feedback simultaneously.",
-"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
-"ans": 0,
-"tag": "Assertion-Reason • Media Convergence"
-},
-{
-"q": "Assertion (A): Knowledge Gap Hypothesis suggests that mass media campaigns automatically eliminate inequality between educated and less-educated groups.\nReason (R): Higher socioeconomic and educated segments often acquire and process mediated information faster, potentially widening the knowledge gap.",
-"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
-"ans": 3,
-"tag": "Assertion-Reason • Knowledge Gap"
+"q": "Which characteristic makes 'Dialogue' (Martin Buber's 'I-Thou' relationship) distinct from 'Monologue' ('I-It')?",
+"opts": ["Treating the listener as an object to be lectured at", "Mutual openness, genuine presence, equality, and reciprocal respect between human subjects", "Speaking for two hours without pause", "Avoiding eye contact"],
+"ans": 1,
+"tag": "Philosophy of Communication"
 }
 ],
-"35": [
+"30": [
 {
-"q": "Assertion (A): According to the Elaboration Likelihood Model (ELM), attitude change via the Central Route is more durable than via the Peripheral Route.\nReason (R): Central-route persuasion relies on careful cognitive scrutiny of logical evidence and arguments rather than superficial celebrity cues.",
-"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"q": "In communication research, 'Content Validity' of a classroom communication rubric ensures that:",
+"opts": ["The paper is printed in color", "The rubric comprehensively covers all essential verbal, non-verbal, and interactive dimensions of effective teaching", "The test takes 5 minutes", "Only grammar is graded"],
+"ans": 1,
+"tag": "Communication Assessment"
+},
+{
+"q": "What is 'Interpersonal Synchrony' in effective teacher-student communication?",
+"opts": ["Students repeating sentences like robots", "Natural alignment of attention, pacing, nodding, and mutual responsiveness during engaged learning", "Ringing the school bell", "Wearing identical uniforms"],
+"ans": 1,
+"tag": "Classroom Dynamics"
+},
+{
+"q": "Which communication strategy best helps a teacher explain a highly abstract concept to beginners?",
+"opts": ["Using dense Latin terminology without examples", "Using concrete analogies, visual diagrams, and relatable everyday stories before introducing formal definitions", "Speaking twice as fast", "Reading directly from a dense research paper"],
+"ans": 1,
+"tag": "Instructional Communication"
+},
+{
+"q": "What is 'Digital Storytelling' in modern education?",
+"opts": ["Reading printed fairy tales", "Combining personal narrative, voiceover, images, music, and video to communicate academic or social themes creatively", "Playing commercial video games", "Writing silent code"],
+"ans": 1,
+"tag": "Educational Media"
+},
+{
+"q": "In intercultural communication, 'Face-Negotiation Theory' (Stella Ting-Toomey) examines how people from different cultures:",
+"opts": ["Apply theatrical makeup", "Manage self-image, respect, dignity, and conflict styles ('saving face' vs. 'direct confrontation')", "Draw portraits", "Measure facial symmetry"],
+"ans": 1,
+"tag": "Intercultural Theories"
+},
+{
+"q": "What is 'Asynchronous Collaboration' in academic research teams?",
+"opts": ["Working together in the same room at the same time", "Co-authoring documents, reviewing drafts, and leaving threaded comments across different time zones using cloud tools", "Refusing to share drafts", "Phone calls only"],
+"ans": 1,
+"tag": "Digital Collaboration"
+},
+{
+"q": "Which barrier occurs when physical classroom conditions—such as extreme heat, flickering lights, or echoing acoustics—distract learners?",
+"opts": ["Semantic Barrier", "Physical / Environmental Barrier", "Cultural Barrier", "Hierarchical Barrier"],
+"ans": 1,
+"tag": "Barriers to Communication"
+},
+{
+"q": "In persuasive public speaking, 'Logos' is weakened when a speaker commits:",
+"opts": ["Logical fallacies such as hasty generalization, ad hominem attacks, or false cause", "Citing peer-reviewed evidence", "Using clear visual charts", "Acknowledging counterarguments"],
 "ans": 0,
-"tag": "Assertion-Reason • Persuasion Theory"
+"tag": "Rhetoric & Logic"
 },
 {
-"q": "Assertion (A): Groupthink enhances critical decision-making in academic committees by encouraging vigorous dissent.\nReason (R): Groupthink suppresses critical evaluation of alternatives in favor of premature conformity and harmony, often causing flawed decisions.",
-"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
-"ans": 3,
-"tag": "Assertion-Reason • Group Dynamics"
+"q": "What is 'Citizen Empowerment' in participatory development communication?",
+"opts": ["Treating villagers as passive recipients of top-down slogans", "Equipping local communities with voice, media skills, and decision-making agency to shape their own social progress", "Restricting local radio stations", "Centralizing all media in capital cities"],
+"ans": 1,
+"tag": "Development Communication"
 },
 {
-"q": "Assertion (A): Communication Accommodation Theory (Howard Giles) explains how effective teachers adjust their speech pace and vocabulary to match learners.\nReason (R): Positive convergence reduces social distance and improves mutual comprehension in diverse classrooms.",
-"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
-"ans": 0,
-"tag": "Assertion-Reason • Accommodation Theory"
-},
-{
-"q": "Assertion (A): In journalism, the Inverted Pyramid structure places the most critical facts in the opening lead paragraph.\nReason (R): Readers can immediately grasp the core news summary even if they stop reading halfway through the article.",
-"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
-"ans": 0,
-"tag": "Assertion-Reason • Journalism Structure"
-},
-{
-"q": "Assertion (A): Inoculation Theory builds audience resistance against manipulation by exposing them to weakened counterarguments alongside refutations.\nReason (R): Pre-emptive cognitive defense strengthens critical counter-arguing before encountering stronger persuasive attacks.",
-"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
-"ans": 0,
-"tag": "Assertion-Reason • Inoculation Theory"
-},
-{
-"q": "Assertion (A): Multimodal communication in classrooms impairs learning by confusing students.\nReason (R): Integrating clear spoken explanation with diagrams, gestures, and interactive visuals engages multiple sensory pathways and strengthens retention.",
-"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
-"ans": 3,
-"tag": "Assertion-Reason • Multimodal Learning"
-},
-{
-"q": "Assertion (A): Media and Information Literacy (MIL) is essential for democratic citizenship in the digital age.\nReason (R): MIL equips citizens to verify sources, recognize deepfakes and propaganda, and participate ethically in public discourse.",
-"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
-"ans": 0,
-"tag": "Assertion-Reason • UNESCO MIL"
-},
-{
-"q": "Assertion (A): Using 'I-statements' instead of accusatory 'You-statements' de-escalates interpersonal conflict.\nReason (R): Expressing one's own observations and feelings non-defensively reduces blame and invites constructive dialogue.",
-"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
-"ans": 0,
-"tag": "Assertion-Reason • Conflict Resolution"
-},
-{
-"q": "Assertion (A): Gatekeeping in mass media has disappeared completely in the age of social media.\nReason (R): Algorithmic ranking, platform content moderation, and editorial curation continue to filter which information gains visibility.",
-"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
-"ans": 3,
-"tag": "Assertion-Reason • Digital Gatekeeping"
-},
-{
-"q": "Assertion (A): Ethical communication in academia demands truthfulness, respect for diverse perspectives, and accountability.\nReason (R): Trustworthy scholarly and pedagogical communities thrive on transparent, fair, and empathetic exchange of ideas.",
-"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
-"ans": 0,
-"tag": "Assertion-Reason • Communication Ethics"
+"q": "Which statement best captures the essence of human communication?",
+"opts": ["Communication is merely transferring words from one mouth to another ear", "Communication is the symbolic, relational, and contextual process of co-creating shared meaning and mutual understanding", "Communication succeeds whenever the speaker talks loudest", "Communication requires zero listening"],
+"ans": 1,
+"tag": "Core Concept"
 }
 ]
 }
