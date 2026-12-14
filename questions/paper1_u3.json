@@ -1,395 +1,7 @@
-{
-"app": "RKS study (UGC/NET/JRF)",
-"paperKey": "paper1",
-"unitNumber": 3,
-"unitTitle": "Unit 3: Comprehension",
-"totalSets": 30,
+// ... existing code ...
+"totalSets": 35,
 "sets": {
-"1": [
-{
-"passageTitle": "📖 Passage 1: Digital Education & Academic Equity in India",
-"passage": "The rapid expansion of digital learning platforms in India has transformed higher education by removing traditional geographical boundaries. Students from rural and semi-urban towns can now access curated lectures, mock tests, and open educational resources that were once limited to metropolitan universities. However, technology alone cannot guarantee equitable outcomes. True academic inclusion requires reliable low-bandwidth access, multilingual study materials in regional languages like Odia, Hindi, and Tamil, and active mentorship that helps learners evaluate information critically. When digital tools are paired with empathetic pedagogy and structured assessment, they empower first-generation learners to compete confidently in national examinations.",
-"q": "According to the passage, what is the primary transformation brought by digital learning platforms in India?",
-"opts": [
-"Complete replacement of all university professors",
-"Removal of traditional geographical boundaries in accessing higher education",
-"Elimination of national competitive examinations",
-"Mandatory use of only English-language textbooks"
-],
-"ans": 1,
-"tag": "Reading Comprehension"
-},
-{
-"passageTitle": "📖 Passage 1: Digital Education & Academic Equity in India",
-"passage": "The rapid expansion of digital learning platforms in India has transformed higher education by removing traditional geographical boundaries. Students from rural and semi-urban towns can now access curated lectures, mock tests, and open educational resources that were once limited to metropolitan universities. However, technology alone cannot guarantee equitable outcomes. True academic inclusion requires reliable low-bandwidth access, multilingual study materials in regional languages like Odia, Hindi, and Tamil, and active mentorship that helps learners evaluate information critically. When digital tools are paired with empathetic pedagogy and structured assessment, they empower first-generation learners to compete confidently in national examinations.",
-"q": "Why does the author state that 'technology alone cannot guarantee equitable outcomes'?",
-"opts": [
-"Because rural students do not want to use smartphones",
-"Because inclusion also needs low-bandwidth access, multilingual content, and mentorship",
-"Because digital platforms are banned in metropolitan universities",
-"Because mock tests have no role in competitive exams"
-],
-"ans": 1,
-"tag": "Reading Comprehension"
-},
-{
-"passageTitle": "📖 Passage 1: Digital Education & Academic Equity in India",
-"passage": "The rapid expansion of digital learning platforms in India has transformed higher education by removing traditional geographical boundaries. Students from rural and semi-urban towns can now access curated lectures, mock tests, and open educational resources that were once limited to metropolitan universities. However, technology alone cannot guarantee equitable outcomes. True academic inclusion requires reliable low-bandwidth access, multilingual study materials in regional languages like Odia, Hindi, and Tamil, and active mentorship that helps learners evaluate information critically. When digital tools are paired with empathetic pedagogy and structured assessment, they empower first-generation learners to compete confidently in national examinations.",
-"q": "Which regional languages are explicitly mentioned in the passage for multilingual study materials?",
-"opts": [
-"French, German, and Spanish",
-"Odia, Hindi, and Tamil",
-"Sanskrit, Pali, and Prakrit",
-"Marathi, Gujarati, and Punjabi"
-],
-"ans": 1,
-"tag": "Reading Comprehension"
-},
-{
-"passageTitle": "📖 Passage 1: Digital Education & Academic Equity in India",
-"passage": "The rapid expansion of digital learning platforms in India has transformed higher education by removing traditional geographical boundaries. Students from rural and semi-urban towns can now access curated lectures, mock tests, and open educational resources that were once limited to metropolitan universities. However, technology alone cannot guarantee equitable outcomes. True academic inclusion requires reliable low-bandwidth access, multilingual study materials in regional languages like Odia, Hindi, and Tamil, and active mentorship that helps learners evaluate information critically. When digital tools are paired with empathetic pedagogy and structured assessment, they empower first-generation learners to compete confidently in national examinations.",
-"q": "What is the role of 'active mentorship' as described in the passage?",
-"opts": [
-"To help learners evaluate information critically",
-"To restrict students from using open educational resources",
-"To increase internet subscription prices",
-"To limit education to metropolitan cities"
-],
-"ans": 0,
-"tag": "Reading Comprehension"
-},
-{
-"passageTitle": "📖 Passage 1: Digital Education & Academic Equity in India",
-"passage": "The rapid expansion of digital learning platforms in India has transformed higher education by removing traditional geographical boundaries. Students from rural and semi-urban towns can now access curated lectures, mock tests, and open educational resources that were once limited to metropolitan universities. However, technology alone cannot guarantee equitable outcomes. True academic inclusion requires reliable low-bandwidth access, multilingual study materials in regional languages like Odia, Hindi, and Tamil, and active mentorship that helps learners evaluate information critically. When digital tools are paired with empathetic pedagogy and structured assessment, they empower first-generation learners to compete confidently in national examinations.",
-"q": "Who benefits greatly when digital tools are combined with empathetic pedagogy and structured assessment?",
-"opts": [
-"Only international researchers",
-"First-generation learners competing in national examinations",
-"Hardware manufacturing companies exclusively",
-"Only students living in capital cities"
-],
-"ans": 1,
-"tag": "Reading Comprehension"
-},
-{
-"passageTitle": "📖 Passage 1: Digital Education & Academic Equity in India",
-"passage": "The rapid expansion of digital learning platforms in India has transformed higher education by removing traditional geographical boundaries. Students from rural and semi-urban towns can now access curated lectures, mock tests, and open educational resources that were once limited to metropolitan universities. However, technology alone cannot guarantee equitable outcomes. True academic inclusion requires reliable low-bandwidth access, multilingual study materials in regional languages like Odia, Hindi, and Tamil, and active mentorship that helps learners evaluate information critically. When digital tools are paired with empathetic pedagogy and structured assessment, they empower first-generation learners to compete confidently in national examinations.",
-"q": "In the context of the passage, the word 'equitable' most closely means:",
-"opts": [
-"Expensive and exclusive",
-"Fair and impartial",
-"Temporary and unstable",
-"Purely theoretical"
-],
-"ans": 1,
-"tag": "Vocabulary in Context"
-},
-{
-"passageTitle": "📖 Passage 1: Digital Education & Academic Equity in India",
-"passage": "The rapid expansion of digital learning platforms in India has transformed higher education by removing traditional geographical boundaries. Students from rural and semi-urban towns can now access curated lectures, mock tests, and open educational resources that were once limited to metropolitan universities. However, technology alone cannot guarantee equitable outcomes. True academic inclusion requires reliable low-bandwidth access, multilingual study materials in regional languages like Odia, Hindi, and Tamil, and active mentorship that helps learners evaluate information critically. When digital tools are paired with empathetic pedagogy and structured assessment, they empower first-generation learners to compete confidently in national examinations.",
-"q": "What does the phrase 'empathetic pedagogy' suggest in the passage?",
-"opts": [
-"Strict punishment-based teaching",
-"Understanding and learner-sensitive teaching methods",
-"Automated grading without human feedback",
-"Memorization of unrelated facts"
-],
-"ans": 1,
-"tag": "Inference"
-},
-{
-"passageTitle": "📖 Passage 1: Digital Education & Academic Equity in India",
-"passage": "The rapid expansion of digital learning platforms in India has transformed higher education by removing traditional geographical boundaries. Students from rural and semi-urban towns can now access curated lectures, mock tests, and open educational resources that were once limited to metropolitan universities. However, technology alone cannot guarantee equitable outcomes. True academic inclusion requires reliable low-bandwidth access, multilingual study materials in regional languages like Odia, Hindi, and Tamil, and active mentorship that helps learners evaluate information critically. When digital tools are paired with empathetic pedagogy and structured assessment, they empower first-generation learners to compete confidently in national examinations.",
-"q": "Which of the following is NOT listed as a requirement for true academic inclusion in the passage?",
-"opts": [
-"Reliable low-bandwidth access",
-"Multilingual study materials",
-"Active mentorship",
-"Mandatory foreign university degrees"
-],
-"ans": 3,
-"tag": "Reading Comprehension"
-},
-{
-"passageTitle": "📖 Passage 1: Digital Education & Academic Equity in India",
-"passage": "The rapid expansion of digital learning platforms in India has transformed higher education by removing traditional geographical boundaries. Students from rural and semi-urban towns can now access curated lectures, mock tests, and open educational resources that were once limited to metropolitan universities. However, technology alone cannot guarantee equitable outcomes. True academic inclusion requires reliable low-bandwidth access, multilingual study materials in regional languages like Odia, Hindi, and Tamil, and active mentorship that helps learners evaluate information critically. When digital tools are paired with empathetic pedagogy and structured assessment, they empower first-generation learners to compete confidently in national examinations.",
-"q": "What is the overall tone of the author in this passage?",
-"opts": [
-"Sarcastic and dismissive",
-"Balanced, analytical, and constructive",
-"Fearful and pessimistic",
-"Indifferent and uninterested"
-],
-"ans": 1,
-"tag": "Tone & Attitude"
-},
-{
-"passageTitle": "📖 Passage 1: Digital Education & Academic Equity in India",
-"passage": "The rapid expansion of digital learning platforms in India has transformed higher education by removing traditional geographical boundaries. Students from rural and semi-urban towns can now access curated lectures, mock tests, and open educational resources that were once limited to metropolitan universities. However, technology alone cannot guarantee equitable outcomes. True academic inclusion requires reliable low-bandwidth access, multilingual study materials in regional languages like Odia, Hindi, and Tamil, and active mentorship that helps learners evaluate information critically. When digital tools are paired with empathetic pedagogy and structured assessment, they empower first-generation learners to compete confidently in national examinations.",
-"q": "Which title best summarizes the central idea of the passage?",
-"opts": [
-"The Failure of Rural Internet Networks",
-"Why Metropolitan Universities Should Close",
-"Bridging Educational Divides Through Inclusive Digital Learning",
-"History of Printed Textbooks in India"
-],
-"ans": 2,
-"tag": "Main Idea"
-}
-],
-"2": [
-{
-"passageTitle": "📖 Passage 2: Climate Resilience & Sustainable Agriculture",
-"passage": "Erratic monsoons, prolonged heatwaves, and coastal cyclones have made climate resilience a central priority for Indian agriculture. Traditional monoculture farming leaves smallholders highly vulnerable when a single crop fails due to unexpected weather. In contrast, climate-smart agriculture promotes crop diversification, drought-tolerant native millets, micro-irrigation, and organic soil restoration. Community seed banks managed by local women's self-help groups have emerged as vital safeguards, preserving indigenous crop varieties adapted to regional microclimates. Combining scientific weather advisories with ancestral ecological wisdom offers a practical path toward both food security and farmer prosperity.",
-"q": "According to the passage, why has climate resilience become a central priority for Indian agriculture?",
-"opts": [
-"Because farmers stopped growing food crops",
-"Due to erratic monsoons, prolonged heatwaves, and coastal cyclones",
-"Because international trade completely ended",
-"Due to excessive rainfall every single month"
-],
-"ans": 1,
-"tag": "Reading Comprehension"
-},
-{
-"passageTitle": "📖 Passage 2: Climate Resilience & Sustainable Agriculture",
-"passage": "Erratic monsoons, prolonged heatwaves, and coastal cyclones have made climate resilience a central priority for Indian agriculture. Traditional monoculture farming leaves smallholders highly vulnerable when a single crop fails due to unexpected weather. In contrast, climate-smart agriculture promotes crop diversification, drought-tolerant native millets, micro-irrigation, and organic soil restoration. Community seed banks managed by local women's self-help groups have emerged as vital safeguards, preserving indigenous crop varieties adapted to regional microclimates. Combining scientific weather advisories with ancestral ecological wisdom offers a practical path toward both food security and farmer prosperity.",
-"q": "What major risk of traditional monoculture farming is highlighted in the passage?",
-"opts": [
-"It requires too many different types of seeds",
-"Smallholders become highly vulnerable if that single crop fails",
-"It improves soil fertility too rapidly",
-"It eliminates the need for irrigation"
-],
-"ans": 1,
-"tag": "Reading Comprehension"
-},
-{
-"passageTitle": "📖 Passage 2: Climate Resilience & Sustainable Agriculture",
-"passage": "Erratic monsoons, prolonged heatwaves, and coastal cyclones have made climate resilience a central priority for Indian agriculture. Traditional monoculture farming leaves smallholders highly vulnerable when a single crop fails due to unexpected weather. In contrast, climate-smart agriculture promotes crop diversification, drought-tolerant native millets, micro-irrigation, and organic soil restoration. Community seed banks managed by local women's self-help groups have emerged as vital safeguards, preserving indigenous crop varieties adapted to regional microclimates. Combining scientific weather advisories with ancestral ecological wisdom offers a practical path toward both food security and farmer prosperity.",
-"q": "Which of the following is promoted under climate-smart agriculture?",
-"opts": [
-"Heavy chemical monoculture",
-"Deforestation of coastal areas",
-"Crop diversification, native millets, micro-irrigation, and organic soil restoration",
-"Abandoning weather advisories completely"
-],
-"ans": 2,
-"tag": "Reading Comprehension"
-},
-{
-"passageTitle": "📖 Passage 2: Climate Resilience & Sustainable Agriculture",
-"passage": "Erratic monsoons, prolonged heatwaves, and coastal cyclones have made climate resilience a central priority for Indian agriculture. Traditional monoculture farming leaves smallholders highly vulnerable when a single crop fails due to unexpected weather. In contrast, climate-smart agriculture promotes crop diversification, drought-tolerant native millets, micro-irrigation, and organic soil restoration. Community seed banks managed by local women's self-help groups have emerged as vital safeguards, preserving indigenous crop varieties adapted to regional microclimates. Combining scientific weather advisories with ancestral ecological wisdom offers a practical path toward both food security and farmer prosperity.",
-"q": "Who manages the community seed banks mentioned in the passage?",
-"opts": [
-"Multinational software corporations",
-"Local women's self-help groups",
-"Urban real-estate developers",
-"Foreign import agencies"
-],
-"ans": 1,
-"tag": "Reading Comprehension"
-},
-{
-"passageTitle": "📖 Passage 2: Climate Resilience & Sustainable Agriculture",
-"passage": "Erratic monsoons, prolonged heatwaves, and coastal cyclones have made climate resilience a central priority for Indian agriculture. Traditional monoculture farming leaves smallholders highly vulnerable when a single crop fails due to unexpected weather. In contrast, climate-smart agriculture promotes crop diversification, drought-tolerant native millets, micro-irrigation, and organic soil restoration. Community seed banks managed by local women's self-help groups have emerged as vital safeguards, preserving indigenous crop varieties adapted to regional microclimates. Combining scientific weather advisories with ancestral ecological wisdom offers a practical path toward both food security and farmer prosperity.",
-"q": "Why are indigenous crop varieties valuable according to the passage?",
-"opts": [
-"They are naturally adapted to regional microclimates",
-"They can only grow inside glass laboratories",
-"They require no sunlight at all",
-"They are imported from polar regions"
-],
-"ans": 0,
-"tag": "Reading Comprehension"
-},
-{
-"passageTitle": "📖 Passage 2: Climate Resilience & Sustainable Agriculture",
-"passage": "Erratic monsoons, prolonged heatwaves, and coastal cyclones have made climate resilience a central priority for Indian agriculture. Traditional monoculture farming leaves smallholders highly vulnerable when a single crop fails due to unexpected weather. In contrast, climate-smart agriculture promotes crop diversification, drought-tolerant native millets, micro-irrigation, and organic soil restoration. Community seed banks managed by local women's self-help groups have emerged as vital safeguards, preserving indigenous crop varieties adapted to regional microclimates. Combining scientific weather advisories with ancestral ecological wisdom offers a practical path toward both food security and farmer prosperity.",
-"q": "In the passage, what does the word 'erratic' mean?",
-"opts": [
-"Completely predictable and regular",
-"Unpredictable and irregular",
-"Extremely cold and dry",
-"Beneficial and steady"
-],
-"ans": 1,
-"tag": "Vocabulary in Context"
-},
-{
-"passageTitle": "📖 Passage 2: Climate Resilience & Sustainable Agriculture",
-"passage": "Erratic monsoons, prolonged heatwaves, and coastal cyclones have made climate resilience a central priority for Indian agriculture. Traditional monoculture farming leaves smallholders highly vulnerable when a single crop fails due to unexpected weather. In contrast, climate-smart agriculture promotes crop diversification, drought-tolerant native millets, micro-irrigation, and organic soil restoration. Community seed banks managed by local women's self-help groups have emerged as vital safeguards, preserving indigenous crop varieties adapted to regional microclimates. Combining scientific weather advisories with ancestral ecological wisdom offers a practical path toward both food security and farmer prosperity.",
-"q": "What two elements does the author recommend combining at the end of the passage?",
-"opts": [
-"Industrial mining and urban construction",
-"Scientific weather advisories and ancestral ecological wisdom",
-"Monoculture farming and synthetic pesticides",
-"High-interest loans and export bans"
-],
-"ans": 1,
-"tag": "Reading Comprehension"
-},
-{
-"passageTitle": "📖 Passage 2: Climate Resilience & Sustainable Agriculture",
-"passage": "Erratic monsoons, prolonged heatwaves, and coastal cyclones have made climate resilience a central priority for Indian agriculture. Traditional monoculture farming leaves smallholders highly vulnerable when a single crop fails due to unexpected weather. In contrast, climate-smart agriculture promotes crop diversification, drought-tolerant native millets, micro-irrigation, and organic soil restoration. Community seed banks managed by local women's self-help groups have emerged as vital safeguards, preserving indigenous crop varieties adapted to regional microclimates. Combining scientific weather advisories with ancestral ecological wisdom offers a practical path toward both food security and farmer prosperity.",
-"q": "What can be inferred about native millets from the passage?",
-"opts": [
-"They are well-suited to withstand dry, low-rainfall conditions",
-"They can only be grown during cyclones",
-"They destroy organic soil nutrients",
-"They are banned by women's self-help groups"
-],
-"ans": 0,
-"tag": "Inference"
-},
-{
-"passageTitle": "📖 Passage 2: Climate Resilience & Sustainable Agriculture",
-"passage": "Erratic monsoons, prolonged heatwaves, and coastal cyclones have made climate resilience a central priority for Indian agriculture. Traditional monoculture farming leaves smallholders highly vulnerable when a single crop fails due to unexpected weather. In contrast, climate-smart agriculture promotes crop diversification, drought-tolerant native millets, micro-irrigation, and organic soil restoration. Community seed banks managed by local women's self-help groups have emerged as vital safeguards, preserving indigenous crop varieties adapted to regional microclimates. Combining scientific weather advisories with ancestral ecological wisdom offers a practical path toward both food security and farmer prosperity.",
-"q": "The word 'vulnerable' in the second sentence is opposite in meaning to:",
-"opts": [
-"Exposed",
-"Resilient",
-"Fragile",
-"Defenseless"
-],
-"ans": 1,
-"tag": "Vocabulary in Context"
-},
-{
-"passageTitle": "📖 Passage 2: Climate Resilience & Sustainable Agriculture",
-"passage": "Erratic monsoons, prolonged heatwaves, and coastal cyclones have made climate resilience a central priority for Indian agriculture. Traditional monoculture farming leaves smallholders highly vulnerable when a single crop fails due to unexpected weather. In contrast, climate-smart agriculture promotes crop diversification, drought-tolerant native millets, micro-irrigation, and organic soil restoration. Community seed banks managed by local women's self-help groups have emerged as vital safeguards, preserving indigenous crop varieties adapted to regional microclimates. Combining scientific weather advisories with ancestral ecological wisdom offers a practical path toward both food security and farmer prosperity.",
-"q": "Which of the following is the most appropriate conclusion supported by the passage?",
-"opts": [
-"Farmers should abandon agriculture due to cyclones",
-"Blending modern science with traditional community practices strengthens sustainable farming",
-"Only single-crop farming can ensure food security",
-"Weather forecasting is irrelevant to rural livelihoods"
-],
-"ans": 1,
-"tag": "Main Idea"
-}
-],
-"3": [
-{
-"passageTitle": "📖 Passage 3: Artificial Intelligence Ethics & Human Creativity",
-"passage": "Generative Artificial Intelligence has rapidly entered classrooms, newsrooms, and research laboratories, automating tasks ranging from summarizing documents to drafting code. While AI accelerates productivity, scholars warn against passive over-reliance that can erode original analytical thinking. Ethical deployment demands transparency about AI-assisted content, strict verification of factual claims to prevent 'hallucinations', and protection of intellectual property. Crucially, machines process statistical patterns in past data, whereas human creativity springs from lived emotion, moral responsibility, and cultural memory. Therefore, the healthiest future is not human versus machine, but human-centered collaboration guided by critical judgment.",
-"q": "According to the passage, what risk do scholars warn about regarding Generative AI?",
-"opts": [
-"AI will run out of electricity within a week",
-"Passive over-reliance on AI can erode original analytical thinking",
-"AI cannot summarize any documents",
-"Scholars believe AI should never be used in laboratories"
-],
-"ans": 1,
-"tag": "Reading Comprehension"
-},
-{
-"passageTitle": "📖 Passage 3: Artificial Intelligence Ethics & Human Creativity",
-"passage": "Generative Artificial Intelligence has rapidly entered classrooms, newsrooms, and research laboratories, automating tasks ranging from summarizing documents to drafting code. While AI accelerates productivity, scholars warn against passive over-reliance that can erode original analytical thinking. Ethical deployment demands transparency about AI-assisted content, strict verification of factual claims to prevent 'hallucinations', and protection of intellectual property. Crucially, machines process statistical patterns in past data, whereas human creativity springs from lived emotion, moral responsibility, and cultural memory. Therefore, the healthiest future is not human versus machine, but human-centered collaboration guided by critical judgment.",
-"q": "Why does the passage emphasize 'strict verification of factual claims'?",
-"opts": [
-"To slow down internet speeds",
-"To prevent AI-generated factual errors known as 'hallucinations'",
-"To remove all human editors from newsrooms",
-"To avoid using statistical data altogether"
-],
-"ans": 1,
-"tag": "Reading Comprehension"
-},
-{
-"passageTitle": "📖 Passage 3: Artificial Intelligence Ethics & Human Creativity",
-"passage": "Generative Artificial Intelligence has rapidly entered classrooms, newsrooms, and research laboratories, automating tasks ranging from summarizing documents to drafting code. While AI accelerates productivity, scholars warn against passive over-reliance that can erode original analytical thinking. Ethical deployment demands transparency about AI-assisted content, strict verification of factual claims to prevent 'hallucinations', and protection of intellectual property. Crucially, machines process statistical patterns in past data, whereas human creativity springs from lived emotion, moral responsibility, and cultural memory. Therefore, the healthiest future is not human versus machine, but human-centered collaboration guided by critical judgment.",
-"q": "How does the passage distinguish machine processing from human creativity?",
-"opts": [
-"Machines rely on statistical patterns in past data, while human creativity comes from lived emotion, moral responsibility, and cultural memory",
-"Machines have deeper cultural memory than humans",
-"Humans only process statistical patterns without emotion",
-"There is no difference between the two"
-],
-"ans": 0,
-"tag": "Reading Comprehension"
-},
-{
-"passageTitle": "📖 Passage 3: Artificial Intelligence Ethics & Human Creativity",
-"passage": "Generative Artificial Intelligence has rapidly entered classrooms, newsrooms, and research laboratories, automating tasks ranging from summarizing documents to drafting code. While AI accelerates productivity, scholars warn against passive over-reliance that can erode original analytical thinking. Ethical deployment demands transparency about AI-assisted content, strict verification of factual claims to prevent 'hallucinations', and protection of intellectual property. Crucially, machines process statistical patterns in past data, whereas human creativity springs from lived emotion, moral responsibility, and cultural memory. Therefore, the healthiest future is not human versus machine, but human-centered collaboration guided by critical judgment.",
-"q": "Which of the following is mentioned as a requirement for ethical deployment of AI?",
-"opts": [
-"Hiding the use of AI from readers",
-"Ignoring copyright and intellectual property",
-"Transparency about AI-assisted content",
-"Replacing moral responsibility with automation"
-],
-"ans": 2,
-"tag": "Reading Comprehension"
-},
-{
-"passageTitle": "📖 Passage 3: Artificial Intelligence Ethics & Human Creativity",
-"passage": "Generative Artificial Intelligence has rapidly entered classrooms, newsrooms, and research laboratories, automating tasks ranging from summarizing documents to drafting code. While AI accelerates productivity, scholars warn against passive over-reliance that can erode original analytical thinking. Ethical deployment demands transparency about AI-assisted content, strict verification of factual claims to prevent 'hallucinations', and protection of intellectual property. Crucially, machines process statistical patterns in past data, whereas human creativity springs from lived emotion, moral responsibility, and cultural memory. Therefore, the healthiest future is not human versus machine, but human-centered collaboration guided by critical judgment.",
-"q": "In the context of the passage, the word 'erode' most closely means:",
-"opts": [
-"Gradually weaken or wear away",
-"Rapidly strengthen",
-"Permanently duplicate",
-"Publicly celebrate"
-],
-"ans": 0,
-"tag": "Vocabulary in Context"
-},
-{
-"passageTitle": "📖 Passage 3: Artificial Intelligence Ethics & Human Creativity",
-"passage": "Generative Artificial Intelligence has rapidly entered classrooms, newsrooms, and research laboratories, automating tasks ranging from summarizing documents to drafting code. While AI accelerates productivity, scholars warn against passive over-reliance that can erode original analytical thinking. Ethical deployment demands transparency about AI-assisted content, strict verification of factual claims to prevent 'hallucinations', and protection of intellectual property. Crucially, machines process statistical patterns in past data, whereas human creativity springs from lived emotion, moral responsibility, and cultural memory. Therefore, the healthiest future is not human versus machine, but human-centered collaboration guided by critical judgment.",
-"q": "Which three environments are explicitly mentioned as places where Generative AI has entered?",
-"opts": [
-"Factories, mines, and airports",
-"Classrooms, newsrooms, and research laboratories",
-"Hospitals, courts, and banks",
-"Stadiums, theaters, and farms"
-],
-"ans": 1,
-"tag": "Reading Comprehension"
-},
-{
-"passageTitle": "📖 Passage 3: Artificial Intelligence Ethics & Human Creativity",
-"passage": "Generative Artificial Intelligence has rapidly entered classrooms, newsrooms, and research laboratories, automating tasks ranging from summarizing documents to drafting code. While AI accelerates productivity, scholars warn against passive over-reliance that can erode original analytical thinking. Ethical deployment demands transparency about AI-assisted content, strict verification of factual claims to prevent 'hallucinations', and protection of intellectual property. Crucially, machines process statistical patterns in past data, whereas human creativity springs from lived emotion, moral responsibility, and cultural memory. Therefore, the healthiest future is not human versus machine, but human-centered collaboration guided by critical judgment.",
-"q": "What does the author envision as the 'healthiest future'?",
-"opts": [
-"A fierce conflict of human versus machine",
-"Total ban on computers in education",
-"Human-centered collaboration guided by critical judgment",
-"Allowing machines to make all moral decisions"
-],
-"ans": 2,
-"tag": "Reading Comprehension"
-},
-{
-"passageTitle": "📖 Passage 3: Artificial Intelligence Ethics & Human Creativity",
-"passage": "Generative Artificial Intelligence has rapidly entered classrooms, newsrooms, and research laboratories, automating tasks ranging from summarizing documents to drafting code. While AI accelerates productivity, scholars warn against passive over-reliance that can erode original analytical thinking. Ethical deployment demands transparency about AI-assisted content, strict verification of factual claims to prevent 'hallucinations', and protection of intellectual property. Crucially, machines process statistical patterns in past data, whereas human creativity springs from lived emotion, moral responsibility, and cultural memory. Therefore, the healthiest future is not human versus machine, but human-centered collaboration guided by critical judgment.",
-"q": "What can be inferred about a student who copies AI-generated essays without verifying or thinking?",
-"opts": [
-"They are practicing ideal human-centered collaboration",
-"They risk weakening their own original analytical thinking",
-"They are protecting intellectual property",
-"They are eliminating AI hallucinations automatically"
-],
-"ans": 1,
-"tag": "Inference"
-},
-{
-"passageTitle": "📖 Passage 3: Artificial Intelligence Ethics & Human Creativity",
-"passage": "Generative Artificial Intelligence has rapidly entered classrooms, newsrooms, and research laboratories, automating tasks ranging from summarizing documents to drafting code. While AI accelerates productivity, scholars warn against passive over-reliance that can erode original analytical thinking. Ethical deployment demands transparency about AI-assisted content, strict verification of factual claims to prevent 'hallucinations', and protection of intellectual property. Crucially, machines process statistical patterns in past data, whereas human creativity springs from lived emotion, moral responsibility, and cultural memory. Therefore, the healthiest future is not human versus machine, but human-centered collaboration guided by critical judgment.",
-"q": "Which word in the passage refers to openly disclosing when AI was used to assist in creating work?",
-"opts": [
-"Hallucinations",
-"Productivity",
-"Transparency",
-"Automation"
-],
-"ans": 2,
-"tag": "Vocabulary in Context"
-},
-{
-"passageTitle": "📖 Passage 3: Artificial Intelligence Ethics & Human Creativity",
-"passage": "Generative Artificial Intelligence has rapidly entered classrooms, newsrooms, and research laboratories, automating tasks ranging from summarizing documents to drafting code. While AI accelerates productivity, scholars warn against passive over-reliance that can erode original analytical thinking. Ethical deployment demands transparency about AI-assisted content, strict verification of factual claims to prevent 'hallucinations', and protection of intellectual property. Crucially, machines process statistical patterns in past data, whereas human creativity springs from lived emotion, moral responsibility, and cultural memory. Therefore, the healthiest future is not human versus machine, but human-centered collaboration guided by critical judgment.",
+// ... existing code ...
 "q": "Which best describes the author's perspective on Generative AI?",
 "opts": [
 "Unconditionally optimistic without any caution",
@@ -401,15 +13,1194 @@
 "tag": "Tone & Attitude"
 }
 ],
-"4": [],
-"5": [],
-"6": [],
-"7": [],
-"8": [],
-"9": [],
-"10": [],
-"11": [],
-"12": [],
+"4": [
+{
+"passageTitle": "📖 Passage 4: Odisha's Maritime Heritage & Kalinga Seafarers",
+"passage": "Long before modern shipping routes were charted, ancient Kalinga—corresponding largely to present-day Odisha—was a thriving hub of maritime trade across the Bay of Bengal. Historical inscriptions, Buddhist texts, and archaeological excavations at ports like Tamralipti, Palur, and Manikapatna reveal that Odia mariners, fondly remembered as 'Sadhavas', sailed in sturdy wooden vessels called 'Boitas' to Sri Lanka, Java, Sumatra, and Bali. These voyages carried fine textiles, spices, ivory, and temple craftsmanship while fostering enduring cultural and linguistic exchanges across Southeast Asia. Today, the annual 'Boita Bandana' festival celebrated on Kartika Purnima keeps alive the collective memory of this courageous seafaring spirit.",
+"q": "Who were the 'Sadhavas' mentioned in the passage?",
+"opts": [
+"Ancient royal court astronomers",
+"Odia mariners and sea traders who sailed across the Bay of Bengal",
+"Temple stone sculptors from central India",
+"Agricultural tax collectors"
+],
+"ans": 1,
+"tag": "Reading Comprehension"
+},
+{
+"passageTitle": "📖 Passage 4: Odisha's Maritime Heritage & Kalinga Seafarers",
+"passage": "Long before modern shipping routes were charted, ancient Kalinga—corresponding largely to present-day Odisha—was a thriving hub of maritime trade across the Bay of Bengal. Historical inscriptions, Buddhist texts, and archaeological excavations at ports like Tamralipti, Palur, and Manikapatna reveal that Odia mariners, fondly remembered as 'Sadhavas', sailed in sturdy wooden vessels called 'Boitas' to Sri Lanka, Java, Sumatra, and Bali. These voyages carried fine textiles, spices, ivory, and temple craftsmanship while fostering enduring cultural and linguistic exchanges across Southeast Asia. Today, the annual 'Boita Bandana' festival celebrated on Kartika Purnima keeps alive the collective memory of this courageous seafaring spirit.",
+"q": "What were the sturdy wooden ships used by ancient Kalinga mariners called?",
+"opts": [
+"Viharas",
+"Boitas",
+"Chaitis",
+"Panchasakhas"
+],
+"ans": 1,
+"tag": "Reading Comprehension"
+},
+{
+"passageTitle": "📖 Passage 4: Odisha's Maritime Heritage & Kalinga Seafarers",
+"passage": "Long before modern shipping routes were charted, ancient Kalinga—corresponding largely to present-day Odisha—was a thriving hub of maritime trade across the Bay of Bengal. Historical inscriptions, Buddhist texts, and archaeological excavations at ports like Tamralipti, Palur, and Manikapatna reveal that Odia mariners, fondly remembered as 'Sadhavas', sailed in sturdy wooden vessels called 'Boitas' to Sri Lanka, Java, Sumatra, and Bali. These voyages carried fine textiles, spices, ivory, and temple craftsmanship while fostering enduring cultural and linguistic exchanges across Southeast Asia. Today, the annual 'Boita Bandana' festival celebrated on Kartika Purnima keeps alive the collective memory of this courageous seafaring spirit.",
+"q": "Which of the following ancient ports is explicitly mentioned in the passage?",
+"opts": [
+"Lothal",
+"Palur and Manikapatna",
+"Muziris",
+"Dwaraka"
+],
+"ans": 1,
+"tag": "Reading Comprehension"
+},
+{
+"passageTitle": "📖 Passage 4: Odisha's Maritime Heritage & Kalinga Seafarers",
+"passage": "Long before modern shipping routes were charted, ancient Kalinga—corresponding largely to present-day Odisha—was a thriving hub of maritime trade across the Bay of Bengal. Historical inscriptions, Buddhist texts, and archaeological excavations at ports like Tamralipti, Palur, and Manikapatna reveal that Odia mariners, fondly remembered as 'Sadhavas', sailed in sturdy wooden vessels called 'Boitas' to Sri Lanka, Java, Sumatra, and Bali. These voyages carried fine textiles, spices, ivory, and temple craftsmanship while fostering enduring cultural and linguistic exchanges across Southeast Asia. Today, the annual 'Boita Bandana' festival celebrated on Kartika Purnima keeps alive the collective memory of this courageous seafaring spirit.",
+"q": "Besides commercial goods, what else did Kalinga's maritime voyages foster?",
+"opts": [
+"Military colonization of Europe",
+"Enduring cultural and linguistic exchanges across Southeast Asia",
+"Closure of coastal ports",
+"Isolation from neighboring islands"
+],
+"ans": 1,
+"tag": "Reading Comprehension"
+},
+{
+"passageTitle": "📖 Passage 4: Odisha's Maritime Heritage & Kalinga Seafarers",
+"passage": "Long before modern shipping routes were charted, ancient Kalinga—corresponding largely to present-day Odisha—was a thriving hub of maritime trade across the Bay of Bengal. Historical inscriptions, Buddhist texts, and archaeological excavations at ports like Tamralipti, Palur, and Manikapatna reveal that Odia mariners, fondly remembered as 'Sadhavas', sailed in sturdy wooden vessels called 'Boitas' to Sri Lanka, Java, Sumatra, and Bali. These voyages carried fine textiles, spices, ivory, and temple craftsmanship while fostering enduring cultural and linguistic exchanges across Southeast Asia. Today, the annual 'Boita Bandana' festival celebrated on Kartika Purnima keeps alive the collective memory of this courageous seafaring spirit.",
+"q": "Which festival celebrated on Kartika Purnima commemorates this maritime heritage?",
+"opts": [
+"Raja Parba",
+"Nuakhai",
+"Boita Bandana",
+"Sitalasasthi"
+],
+"ans": 2,
+"tag": "Reading Comprehension"
+},
+{
+"passageTitle": "📖 Passage 4: Odisha's Maritime Heritage & Kalinga Seafarers",
+"passage": "Long before modern shipping routes were charted, ancient Kalinga—corresponding largely to present-day Odisha—was a thriving hub of maritime trade across the Bay of Bengal. Historical inscriptions, Buddhist texts, and archaeological excavations at ports like Tamralipti, Palur, and Manikapatna reveal that Odia mariners, fondly remembered as 'Sadhavas', sailed in sturdy wooden vessels called 'Boitas' to Sri Lanka, Java, Sumatra, and Bali. These voyages carried fine textiles, spices, ivory, and temple craftsmanship while fostering enduring cultural and linguistic exchanges across Southeast Asia. Today, the annual 'Boita Bandana' festival celebrated on Kartika Purnima keeps alive the collective memory of this courageous seafaring spirit.",
+"q": "In the passage, the word 'thriving' most closely means:",
+"opts": [
+"Declining rapidly",
+"Prospering and flourishing",
+"Completely abandoned",
+"Secretive and hidden"
+],
+"ans": 1,
+"tag": "Vocabulary in Context"
+},
+{
+"passageTitle": "📖 Passage 4: Odisha's Maritime Heritage & Kalinga Seafarers",
+"passage": "Long before modern shipping routes were charted, ancient Kalinga—corresponding largely to present-day Odisha—was a thriving hub of maritime trade across the Bay of Bengal. Historical inscriptions, Buddhist texts, and archaeological excavations at ports like Tamralipti, Palur, and Manikapatna reveal that Odia mariners, fondly remembered as 'Sadhavas', sailed in sturdy wooden vessels called 'Boitas' to Sri Lanka, Java, Sumatra, and Bali. These voyages carried fine textiles, spices, ivory, and temple craftsmanship while fostering enduring cultural and linguistic exchanges across Southeast Asia. Today, the annual 'Boita Bandana' festival celebrated on Kartika Purnima keeps alive the collective memory of this courageous seafaring spirit.",
+"q": "Which evidence sources confirm Kalinga's ancient maritime trade according to the passage?",
+"opts": [
+"Satellite weather maps",
+"Historical inscriptions, Buddhist texts, and archaeological excavations",
+"Modern railway timetables",
+"European industrial patents"
+],
+"ans": 1,
+"tag": "Reading Comprehension"
+},
+{
+"passageTitle": "📖 Passage 4: Odisha's Maritime Heritage & Kalinga Seafarers",
+"passage": "Long before modern shipping routes were charted, ancient Kalinga—corresponding largely to present-day Odisha—was a thriving hub of maritime trade across the Bay of Bengal. Historical inscriptions, Buddhist texts, and archaeological excavations at ports like Tamralipti, Palur, and Manikapatna reveal that Odia mariners, fondly remembered as 'Sadhavas', sailed in sturdy wooden vessels called 'Boitas' to Sri Lanka, Java, Sumatra, and Bali. These voyages carried fine textiles, spices, ivory, and temple craftsmanship while fostering enduring cultural and linguistic exchanges across Southeast Asia. Today, the annual 'Boita Bandana' festival celebrated on Kartika Purnima keeps alive the collective memory of this courageous seafaring spirit.",
+"q": "Which of the following items was NOT mentioned as cargo carried on Boitas?",
+"opts": [
+"Fine textiles",
+"Spices",
+"Crude petroleum",
+"Ivory"
+],
+"ans": 2,
+"tag": "Reading Comprehension"
+},
+{
+"passageTitle": "📖 Passage 4: Odisha's Maritime Heritage & Kalinga Seafarers",
+"passage": "Long before modern shipping routes were charted, ancient Kalinga—corresponding largely to present-day Odisha—was a thriving hub of maritime trade across the Bay of Bengal. Historical inscriptions, Buddhist texts, and archaeological excavations at ports like Tamralipti, Palur, and Manikapatna reveal that Odia mariners, fondly remembered as 'Sadhavas', sailed in sturdy wooden vessels called 'Boitas' to Sri Lanka, Java, Sumatra, and Bali. These voyages carried fine textiles, spices, ivory, and temple craftsmanship while fostering enduring cultural and linguistic exchanges across Southeast Asia. Today, the annual 'Boita Bandana' festival celebrated on Kartika Purnima keeps alive the collective memory of this courageous seafaring spirit.",
+"q": "What can be inferred about the relationship between ancient Odisha and Bali?",
+"opts": [
+"They had zero contact until the 20th century",
+"Ancient sea trade linked Odisha with Bali culturally and commercially",
+"Bali was a landlocked desert kingdom",
+"Only military battles occurred between them"
+],
+"ans": 1,
+"tag": "Inference"
+},
+{
+"passageTitle": "📖 Passage 4: Odisha's Maritime Heritage & Kalinga Seafarers",
+"passage": "Long before modern shipping routes were charted, ancient Kalinga—corresponding largely to present-day Odisha—was a thriving hub of maritime trade across the Bay of Bengal. Historical inscriptions, Buddhist texts, and archaeological excavations at ports like Tamralipti, Palur, and Manikapatna reveal that Odia mariners, fondly remembered as 'Sadhavas', sailed in sturdy wooden vessels called 'Boitas' to Sri Lanka, Java, Sumatra, and Bali. These voyages carried fine textiles, spices, ivory, and temple craftsmanship while fostering enduring cultural and linguistic exchanges across Southeast Asia. Today, the annual 'Boita Bandana' festival celebrated on Kartika Purnima keeps alive the collective memory of this courageous seafaring spirit.",
+"q": "What is the central theme of the passage?",
+"opts": [
+"Modern shipbuilding engineering in Europe",
+"The rich maritime trade and cultural legacy of ancient Kalinga",
+"Decline of river fishing in Odisha",
+"Architecture of medieval forts"
+],
+"ans": 1,
+"tag": "Main Idea"
+}
+],
+"5": [
+{
+"passageTitle": "📖 Passage 5: The Value of Deep Reading in an Age of Distraction",
+"passage": "In an era dominated by short-form videos and constant smartphone notifications, the human capacity for sustained, deep reading faces subtle erosion. Skimming headlines trains the brain to scan rapidly for surface keywords, but it rarely nurtures critical inference, empathy, or complex argument synthesis. Cognitive neuroscientists emphasize that deep reading—immersing oneself uninterruptedly in nuanced essays, literature, or scholarly monographs—activates neural circuits linked to analytical reasoning and perspective-taking. Reclaiming even thirty minutes of distraction-free reading each day strengthens mental stamina and equips students to dissect intricate academic texts with clarity.",
+"q": "What modern habit is identified in the passage as eroding deep reading?",
+"opts": [
+"Visiting public libraries",
+"Short-form videos and constant smartphone notifications",
+"Writing handwritten summaries",
+"Discussing books in study groups"
+],
+"ans": 1,
+"tag": "Reading Comprehension"
+},
+{
+"passageTitle": "📖 Passage 5: The Value of Deep Reading in an Age of Distraction",
+"passage": "In an era dominated by short-form videos and constant smartphone notifications, the human capacity for sustained, deep reading faces subtle erosion. Skimming headlines trains the brain to scan rapidly for surface keywords, but it rarely nurtures critical inference, empathy, or complex argument synthesis. Cognitive neuroscientists emphasize that deep reading—immersing oneself uninterruptedly in nuanced essays, literature, or scholarly monographs—activates neural circuits linked to analytical reasoning and perspective-taking. Reclaiming even thirty minutes of distraction-free reading each day strengthens mental stamina and equips students to dissect intricate academic texts with clarity.",
+"q": "What does skimming headlines primarily train the brain to do?",
+"opts": [
+"Synthesize complex philosophical arguments",
+"Scan rapidly for surface keywords",
+"Develop deep emotional empathy",
+"Memorize entire scholarly monographs"
+],
+"ans": 1,
+"tag": "Reading Comprehension"
+},
+{
+"passageTitle": "📖 Passage 5: The Value of Deep Reading in an Age of Distraction",
+"passage": "In an era dominated by short-form videos and constant smartphone notifications, the human capacity for sustained, deep reading faces subtle erosion. Skimming headlines trains the brain to scan rapidly for surface keywords, but it rarely nurtures critical inference, empathy, or complex argument synthesis. Cognitive neuroscientists emphasize that deep reading—immersing oneself uninterruptedly in nuanced essays, literature, or scholarly monographs—activates neural circuits linked to analytical reasoning and perspective-taking. Reclaiming even thirty minutes of distraction-free reading each day strengthens mental stamina and equips students to dissect intricate academic texts with clarity.",
+"q": "According to cognitive neuroscientists, what does uninterrupted deep reading activate?",
+"opts": [
+"Reflexes for video gaming",
+"Neural circuits linked to analytical reasoning and perspective-taking",
+"Impulsive social media scrolling",
+"Short-term visual distraction"
+],
+"ans": 1,
+"tag": "Reading Comprehension"
+},
+{
+"passageTitle": "📖 Passage 5: The Value of Deep Reading in an Age of Distraction",
+"passage": "In an era dominated by short-form videos and constant smartphone notifications, the human capacity for sustained, deep reading faces subtle erosion. Skimming headlines trains the brain to scan rapidly for surface keywords, but it rarely nurtures critical inference, empathy, or complex argument synthesis. Cognitive neuroscientists emphasize that deep reading—immersing oneself uninterruptedly in nuanced essays, literature, or scholarly monographs—activates neural circuits linked to analytical reasoning and perspective-taking. Reclaiming even thirty minutes of distraction-free reading each day strengthens mental stamina and equips students to dissect intricate academic texts with clarity.",
+"q": "How much daily distraction-free reading does the author suggest as a practical starting step?",
+"opts": [
+"Five hours",
+"Thirty minutes",
+"Two minutes",
+"Ten hours"
+],
+"ans": 1,
+"tag": "Reading Comprehension"
+},
+{
+"passageTitle": "📖 Passage 5: The Value of Deep Reading in an Age of Distraction",
+"passage": "In an era dominated by short-form videos and constant smartphone notifications, the human capacity for sustained, deep reading faces subtle erosion. Skimming headlines trains the brain to scan rapidly for surface keywords, but it rarely nurtures critical inference, empathy, or complex argument synthesis. Cognitive neuroscientists emphasize that deep reading—immersing oneself uninterruptedly in nuanced essays, literature, or scholarly monographs—activates neural circuits linked to analytical reasoning and perspective-taking. Reclaiming even thirty minutes of distraction-free reading each day strengthens mental stamina and equips students to dissect intricate academic texts with clarity.",
+"q": "In the context of the passage, the word 'nuanced' means:",
+"opts": [
+"Overly simplistic and loud",
+"Subtle, complex, and rich in shades of meaning",
+"Completely blank",
+"Grammatically incorrect"
+],
+"ans": 1,
+"tag": "Vocabulary in Context"
+},
+{
+"passageTitle": "📖 Passage 5: The Value of Deep Reading in an Age of Distraction",
+"passage": "In an era dominated by short-form videos and constant smartphone notifications, the human capacity for sustained, deep reading faces subtle erosion. Skimming headlines trains the brain to scan rapidly for surface keywords, but it rarely nurtures critical inference, empathy, or complex argument synthesis. Cognitive neuroscientists emphasize that deep reading—immersing oneself uninterruptedly in nuanced essays, literature, or scholarly monographs—activates neural circuits linked to analytical reasoning and perspective-taking. Reclaiming even thirty minutes of distraction-free reading each day strengthens mental stamina and equips students to dissect intricate academic texts with clarity.",
+"q": "What benefit does daily deep reading provide to students?",
+"opts": [
+"It eliminates the need to attend exams",
+"It strengthens mental stamina and helps dissect intricate academic texts",
+"It increases smartphone battery life",
+"It teaches rapid keyword skimming only"
+],
+"ans": 1,
+"tag": "Reading Comprehension"
+},
+{
+"passageTitle": "📖 Passage 5: The Value of Deep Reading in an Age of Distraction",
+"passage": "In an era dominated by short-form videos and constant smartphone notifications, the human capacity for sustained, deep reading faces subtle erosion. Skimming headlines trains the brain to scan rapidly for surface keywords, but it rarely nurtures critical inference, empathy, or complex argument synthesis. Cognitive neuroscientists emphasize that deep reading—immersing oneself uninterruptedly in nuanced essays, literature, or scholarly monographs—activates neural circuits linked to analytical reasoning and perspective-taking. Reclaiming even thirty minutes of distraction-free reading each day strengthens mental stamina and equips students to dissect intricate academic texts with clarity.",
+"q": "Which of the following is NOT nurtured by mere headline skimming?",
+"opts": [
+"Critical inference",
+"Empathy",
+"Complex argument synthesis",
+"Rapid keyword scanning"
+],
+"ans": 3,
+"tag": "Reading Comprehension"
+},
+{
+"passageTitle": "📖 Passage 5: The Value of Deep Reading in an Age of Distraction",
+"passage": "In an era dominated by short-form videos and constant smartphone notifications, the human capacity for sustained, deep reading faces subtle erosion. Skimming headlines trains the brain to scan rapidly for surface keywords, but it rarely nurtures critical inference, empathy, or complex argument synthesis. Cognitive neuroscientists emphasize that deep reading—immersing oneself uninterruptedly in nuanced essays, literature, or scholarly monographs—activates neural circuits linked to analytical reasoning and perspective-taking. Reclaiming even thirty minutes of distraction-free reading each day strengthens mental stamina and equips students to dissect intricate academic texts with clarity.",
+"q": "What does 'dissect' mean in the final sentence of the passage?",
+"opts": [
+"Physically tear apart books",
+"Analyze carefully and break down into key components",
+"Ignore completely",
+"Hide from classmates"
+],
+"ans": 1,
+"tag": "Vocabulary in Context"
+},
+{
+"passageTitle": "📖 Passage 5: The Value of Deep Reading in an Age of Distraction",
+"passage": "In an era dominated by short-form videos and constant smartphone notifications, the human capacity for sustained, deep reading faces subtle erosion. Skimming headlines trains the brain to scan rapidly for surface keywords, but it rarely nurtures critical inference, empathy, or complex argument synthesis. Cognitive neuroscientists emphasize that deep reading—immersing oneself uninterruptedly in nuanced essays, literature, or scholarly monographs—activates neural circuits linked to analytical reasoning and perspective-taking. Reclaiming even thirty minutes of distraction-free reading each day strengthens mental stamina and equips students to dissect intricate academic texts with clarity.",
+"q": "What can be inferred about reading comprehension exams like UGC NET from this passage?",
+"opts": [
+"Skimming headlines is sufficient to answer inference questions",
+"Practicing deep, uninterrupted reading directly improves analytical comprehension performance",
+"Neuroscientists discourage reading scholarly essays",
+"Notifications improve reading concentration"
+],
+"ans": 1,
+"tag": "Inference"
+},
+{
+"passageTitle": "📖 Passage 5: The Value of Deep Reading in an Age of Distraction",
+"passage": "In an era dominated by short-form videos and constant smartphone notifications, the human capacity for sustained, deep reading faces subtle erosion. Skimming headlines trains the brain to scan rapidly for surface keywords, but it rarely nurtures critical inference, empathy, or complex argument synthesis. Cognitive neuroscientists emphasize that deep reading—immersing oneself uninterruptedly in nuanced essays, literature, or scholarly monographs—activates neural circuits linked to analytical reasoning and perspective-taking. Reclaiming even thirty minutes of distraction-free reading each day strengthens mental stamina and equips students to dissect intricate academic texts with clarity.",
+"q": "Which title best fits this passage?",
+"opts": [
+"Why Smartphones Should Be Banned Globally",
+"The Cognitive Power of Deep Reading in a Distracted World",
+"How to Make Viral Short Videos",
+"History of Printing Presses"
+],
+"ans": 1,
+"tag": "Main Idea"
+}
+],
+"6": [
+{
+"passageTitle": "📖 Passage 6: Circular Economy & Electronic Waste Management",
+"passage": "Rapid upgrades in smartphones, laptops, and household appliances have made electronic waste (e-waste) one of the fastest-growing waste streams worldwide. Discarded circuit boards and batteries contain toxic heavy metals like lead, mercury, and cadmium that contaminate soil and groundwater when dumped in open landfills. At the same time, e-waste holds valuable recoverable resources including gold, copper, and rare-earth elements. Transitioning from a linear 'take-make-dispose' model to a circular economy emphasizes modular repairable product design, extended producer responsibility, and certified urban mining facilities that safely extract precious metals while protecting informal recycling workers.",
+"q": "Why has electronic waste become one of the fastest-growing waste streams globally?",
+"opts": [
+"Because people stopped using electricity",
+"Due to rapid upgrades in smartphones, laptops, and household appliances",
+"Because landfills were closed permanently",
+"Due to a shortage of copper mines"
+],
+"ans": 1,
+"tag": "Reading Comprehension"
+},
+{
+"passageTitle": "📖 Passage 6: Circular Economy & Electronic Waste Management",
+"passage": "Rapid upgrades in smartphones, laptops, and household appliances have made electronic waste (e-waste) one of the fastest-growing waste streams worldwide. Discarded circuit boards and batteries contain toxic heavy metals like lead, mercury, and cadmium that contaminate soil and groundwater when dumped in open landfills. At the same time, e-waste holds valuable recoverable resources including gold, copper, and rare-earth elements. Transitioning from a linear 'take-make-dispose' model to a circular economy emphasizes modular repairable product design, extended producer responsibility, and certified urban mining facilities that safely extract precious metals while protecting informal recycling workers.",
+"q": "Which toxic heavy metals are mentioned as contaminating soil and groundwater from e-waste?",
+"opts": [
+"Iron, calcium, and sodium",
+"Lead, mercury, and cadmium",
+"Gold, silver, and platinum",
+"Zinc, magnesium, and potassium"
+],
+"ans": 1,
+"tag": "Reading Comprehension"
+},
+{
+"passageTitle": "📖 Passage 6: Circular Economy & Electronic Waste Management",
+"passage": "Rapid upgrades in smartphones, laptops, and household appliances have made electronic waste (e-waste) one of the fastest-growing waste streams worldwide. Discarded circuit boards and batteries contain toxic heavy metals like lead, mercury, and cadmium that contaminate soil and groundwater when dumped in open landfills. At the same time, e-waste holds valuable recoverable resources including gold, copper, and rare-earth elements. Transitioning from a linear 'take-make-dispose' model to a circular economy emphasizes modular repairable product design, extended producer responsibility, and certified urban mining facilities that safely extract precious metals while protecting informal recycling workers.",
+"q": "What valuable recoverable resources are found inside e-waste according to the passage?",
+"opts": [
+"Coal and petroleum",
+"Gold, copper, and rare-earth elements",
+"Timber and natural rubber",
+"Limestone and granite"
+],
+"ans": 1,
+"tag": "Reading Comprehension"
+},
+{
+"passageTitle": "📖 Passage 6: Circular Economy & Electronic Waste Management",
+"passage": "Rapid upgrades in smartphones, laptops, and household appliances have made electronic waste (e-waste) one of the fastest-growing waste streams worldwide. Discarded circuit boards and batteries contain toxic heavy metals like lead, mercury, and cadmium that contaminate soil and groundwater when dumped in open landfills. At the same time, e-waste holds valuable recoverable resources including gold, copper, and rare-earth elements. Transitioning from a linear 'take-make-dispose' model to a circular economy emphasizes modular repairable product design, extended producer responsibility, and certified urban mining facilities that safely extract precious metals while protecting informal recycling workers.",
+"q": "What does the 'linear model' mentioned in the passage refer to?",
+"opts": [
+"Repair-reuse-recycle",
+"Take-make-dispose",
+"Reduce-refuse-recover",
+"Design-certify-protect"
+],
+"ans": 1,
+"tag": "Reading Comprehension"
+},
+{
+"passageTitle": "📖 Passage 6: Circular Economy & Electronic Waste Management",
+"passage": "Rapid upgrades in smartphones, laptops, and household appliances have made electronic waste (e-waste) one of the fastest-growing waste streams worldwide. Discarded circuit boards and batteries contain toxic heavy metals like lead, mercury, and cadmium that contaminate soil and groundwater when dumped in open landfills. At the same time, e-waste holds valuable recoverable resources including gold, copper, and rare-earth elements. Transitioning from a linear 'take-make-dispose' model to a circular economy emphasizes modular repairable product design, extended producer responsibility, and certified urban mining facilities that safely extract precious metals while protecting informal recycling workers.",
+"q": "What does 'urban mining' refer to in the context of the passage?",
+"opts": [
+"Digging coal tunnels under city roads",
+"Recovering precious metals from discarded electronic waste in certified facilities",
+"Building underground metro stations",
+"Extracting groundwater for factories"
+],
+"ans": 1,
+"tag": "Vocabulary in Context"
+},
+{
+"passageTitle": "📖 Passage 6: Circular Economy & Electronic Waste Management",
+"passage": "Rapid upgrades in smartphones, laptops, and household appliances have made electronic waste (e-waste) one of the fastest-growing waste streams worldwide. Discarded circuit boards and batteries contain toxic heavy metals like lead, mercury, and cadmium that contaminate soil and groundwater when dumped in open landfills. At the same time, e-waste holds valuable recoverable resources including gold, copper, and rare-earth elements. Transitioning from a linear 'take-make-dispose' model to a circular economy emphasizes modular repairable product design, extended producer responsibility, and certified urban mining facilities that safely extract precious metals while protecting informal recycling workers.",
+"q": "Which of the following is emphasized by a circular economy approach to electronics?",
+"opts": [
+"Making devices impossible to repair",
+"Modular repairable product design and extended producer responsibility",
+"Dumping batteries into open rivers",
+"Increasing toxic landfill waste"
+],
+"ans": 1,
+"tag": "Reading Comprehension"
+},
+{
+"passageTitle": "📖 Passage 6: Circular Economy & Electronic Waste Management",
+"passage": "Rapid upgrades in smartphones, laptops, and household appliances have made electronic waste (e-waste) one of the fastest-growing waste streams worldwide. Discarded circuit boards and batteries contain toxic heavy metals like lead, mercury, and cadmium that contaminate soil and groundwater when dumped in open landfills. At the same time, e-waste holds valuable recoverable resources including gold, copper, and rare-earth elements. Transitioning from a linear 'take-make-dispose' model to a circular economy emphasizes modular repairable product design, extended producer responsibility, and certified urban mining facilities that safely extract precious metals while protecting informal recycling workers.",
+"q": "Who else is protected when certified recycling facilities are used instead of unsafe open dumping?",
+"opts": [
+"Informal recycling workers",
+"Offshore oil drillers",
+"Deep-sea fishermen",
+"Commercial airline pilots"
+],
+"ans": 0,
+"tag": "Reading Comprehension"
+},
+{
+"passageTitle": "📖 Passage 6: Circular Economy & Electronic Waste Management",
+"passage": "Rapid upgrades in smartphones, laptops, and household appliances have made electronic waste (e-waste) one of the fastest-growing waste streams worldwide. Discarded circuit boards and batteries contain toxic heavy metals like lead, mercury, and cadmium that contaminate soil and groundwater when dumped in open landfills. At the same time, e-waste holds valuable recoverable resources including gold, copper, and rare-earth elements. Transitioning from a linear 'take-make-dispose' model to a circular economy emphasizes modular repairable product design, extended producer responsibility, and certified urban mining facilities that safely extract precious metals while protecting informal recycling workers.",
+"q": "What dual nature of e-waste is highlighted in the passage?",
+"opts": [
+"It is both lightweight and invisible",
+"It poses severe environmental toxicity while simultaneously containing valuable recoverable metals",
+"It is biodegradable and edible",
+"It is expensive to buy and impossible to transport"
+],
+"ans": 1,
+"tag": "Inference"
+},
+{
+"passageTitle": "📖 Passage 6: Circular Economy & Electronic Waste Management",
+"passage": "Rapid upgrades in smartphones, laptops, and household appliances have made electronic waste (e-waste) one of the fastest-growing waste streams worldwide. Discarded circuit boards and batteries contain toxic heavy metals like lead, mercury, and cadmium that contaminate soil and groundwater when dumped in open landfills. At the same time, e-waste holds valuable recoverable resources including gold, copper, and rare-earth elements. Transitioning from a linear 'take-make-dispose' model to a circular economy emphasizes modular repairable product design, extended producer responsibility, and certified urban mining facilities that safely extract precious metals while protecting informal recycling workers.",
+"q": "What does 'modular' design imply in the passage?",
+"opts": [
+"Devices built from easily replaceable and repairable individual parts",
+"Devices sealed permanently with glue",
+"Devices made entirely of paper",
+"Devices that work only for one week"
+],
+"ans": 0,
+"tag": "Vocabulary in Context"
+},
+{
+"passageTitle": "📖 Passage 6: Circular Economy & Electronic Waste Management",
+"passage": "Rapid upgrades in smartphones, laptops, and household appliances have made electronic waste (e-waste) one of the fastest-growing waste streams worldwide. Discarded circuit boards and batteries contain toxic heavy metals like lead, mercury, and cadmium that contaminate soil and groundwater when dumped in open landfills. At the same time, e-waste holds valuable recoverable resources including gold, copper, and rare-earth elements. Transitioning from a linear 'take-make-dispose' model to a circular economy emphasizes modular repairable product design, extended producer responsibility, and certified urban mining facilities that safely extract precious metals while protecting informal recycling workers.",
+"q": "What is the main purpose of this passage?",
+"opts": [
+"To advertise new smartphone brands",
+"To explain the hazards of e-waste and advocate a circular economy solution",
+"To discourage people from using laptops",
+"To describe traditional gold jewelry making"
+],
+"ans": 1,
+"tag": "Main Idea"
+}
+],
+"7": [
+{
+"passageTitle": "📖 Passage 7: The Role of Public Libraries in Democratic Societies",
+"passage": "Public libraries have long served as quiet cornerstones of democratic citizenship, offering free and equal access to books, periodicals, digital archives, and community learning spaces regardless of a person's income or social background. Beyond lending printed volumes, contemporary libraries function as civic hubs where job seekers access internet terminals, senior citizens attend health literacy workshops, and students collaborate in safe study rooms. By curating reliable, peer-reviewed knowledge and hosting open public lectures, libraries counter misinformation and nurture an informed electorate capable of thoughtful civic participation.",
+"q": "According to the passage, who can access resources in a public library?",
+"opts": [
+"Only wealthy taxpayers",
+"Everyone, regardless of income or social background",
+"Only university professors",
+"Only government officials"
+],
+"ans": 1,
+"tag": "Reading Comprehension"
+},
+{
+"passageTitle": "📖 Passage 7: The Role of Public Libraries in Democratic Societies",
+"passage": "Public libraries have long served as quiet cornerstones of democratic citizenship, offering free and equal access to books, periodicals, digital archives, and community learning spaces regardless of a person's income or social background. Beyond lending printed volumes, contemporary libraries function as civic hubs where job seekers access internet terminals, senior citizens attend health literacy workshops, and students collaborate in safe study rooms. By curating reliable, peer-reviewed knowledge and hosting open public lectures, libraries counter misinformation and nurture an informed electorate capable of thoughtful civic participation.",
+"q": "Which of the following is mentioned as a modern function of contemporary libraries?",
+"opts": [
+"Selling commercial electronics",
+"Providing internet terminals for job seekers and health literacy workshops for senior citizens",
+"Conducting political election campaigns",
+"Charging high membership fees for study rooms"
+],
+"ans": 1,
+"tag": "Reading Comprehension"
+},
+{
+"passageTitle": "📖 Passage 7: The Role of Public Libraries in Democratic Societies",
+"passage": "Public libraries have long served as quiet cornerstones of democratic citizenship, offering free and equal access to books, periodicals, digital archives, and community learning spaces regardless of a person's income or social background. Beyond lending printed volumes, contemporary libraries function as civic hubs where job seekers access internet terminals, senior citizens attend health literacy workshops, and students collaborate in safe study rooms. By curating reliable, peer-reviewed knowledge and hosting open public lectures, libraries counter misinformation and nurture an informed electorate capable of thoughtful civic participation.",
+"q": "How do libraries help counter misinformation according to the passage?",
+"opts": [
+"By banning all digital technology",
+"By curating reliable, peer-reviewed knowledge and hosting open public lectures",
+"By restricting entry to children",
+"By locking away periodicals"
+],
+"ans": 1,
+"tag": "Reading Comprehension"
+},
+{
+"passageTitle": "📖 Passage 7: The Role of Public Libraries in Democratic Societies",
+"passage": "Public libraries have long served as quiet cornerstones of democratic citizenship, offering free and equal access to books, periodicals, digital archives, and community learning spaces regardless of a person's income or social background. Beyond lending printed volumes, contemporary libraries function as civic hubs where job seekers access internet terminals, senior citizens attend health literacy workshops, and students collaborate in safe study rooms. By curating reliable, peer-reviewed knowledge and hosting open public lectures, libraries counter misinformation and nurture an informed electorate capable of thoughtful civic participation.",
+"q": "In the context of the passage, the word 'electorate' refers to:",
+"opts": [
+"Electronic appliances",
+"The body of citizens entitled to vote in a democracy",
+"Library catalog software",
+"School examination boards"
+],
+"ans": 1,
+"tag": "Vocabulary in Context"
+},
+{
+"passageTitle": "📖 Passage 7: The Role of Public Libraries in Democratic Societies",
+"passage": "Public libraries have long served as quiet cornerstones of democratic citizenship, offering free and equal access to books, periodicals, digital archives, and community learning spaces regardless of a person's income or social background. Beyond lending printed volumes, contemporary libraries function as civic hubs where job seekers access internet terminals, senior citizens attend health literacy workshops, and students collaborate in safe study rooms. By curating reliable, peer-reviewed knowledge and hosting open public lectures, libraries counter misinformation and nurture an informed electorate capable of thoughtful civic participation.",
+"q": "What does the metaphor 'cornerstones of democratic citizenship' imply?",
+"opts": [
+"Libraries are built only at street corners",
+"Libraries form a vital, foundational support for an equitable and informed democracy",
+"Libraries are outdated stone buildings",
+"Libraries exist only in ancient Greece"
+],
+"ans": 1,
+"tag": "Inference"
+},
+{
+"passageTitle": "📖 Passage 7: The Role of Public Libraries in Democratic Societies",
+"passage": "Public libraries have long served as quiet cornerstones of democratic citizenship, offering free and equal access to books, periodicals, digital archives, and community learning spaces regardless of a person's income or social background. Beyond lending printed volumes, contemporary libraries function as civic hubs where job seekers access internet terminals, senior citizens attend health literacy workshops, and students collaborate in safe study rooms. By curating reliable, peer-reviewed knowledge and hosting open public lectures, libraries counter misinformation and nurture an informed electorate capable of thoughtful civic participation.",
+"q": "Which group uses public libraries to collaborate in safe study rooms according to the text?",
+"opts": [
+"Tourists",
+"Students",
+"Bank auditors",
+"Factory managers"
+],
+"ans": 1,
+"tag": "Reading Comprehension"
+},
+{
+"passageTitle": "📖 Passage 7: The Role of Public Libraries in Democratic Societies",
+"passage": "Public libraries have long served as quiet cornerstones of democratic citizenship, offering free and equal access to books, periodicals, digital archives, and community learning spaces regardless of a person's income or social background. Beyond lending printed volumes, contemporary libraries function as civic hubs where job seekers access internet terminals, senior citizens attend health literacy workshops, and students collaborate in safe study rooms. By curating reliable, peer-reviewed knowledge and hosting open public lectures, libraries counter misinformation and nurture an informed electorate capable of thoughtful civic participation.",
+"q": "The word 'curating' in the passage most closely means:",
+"opts": [
+"Destroying old records",
+"Carefully selecting, organizing, and maintaining",
+"Hiding books from readers",
+"Selling rare manuscripts"
+],
+"ans": 1,
+"tag": "Vocabulary in Context"
+},
+{
+"passageTitle": "📖 Passage 7: The Role of Public Libraries in Democratic Societies",
+"passage": "Public libraries have long served as quiet cornerstones of democratic citizenship, offering free and equal access to books, periodicals, digital archives, and community learning spaces regardless of a person's income or social background. Beyond lending printed volumes, contemporary libraries function as civic hubs where job seekers access internet terminals, senior citizens attend health literacy workshops, and students collaborate in safe study rooms. By curating reliable, peer-reviewed knowledge and hosting open public lectures, libraries counter misinformation and nurture an informed electorate capable of thoughtful civic participation.",
+"q": "What can be inferred about the evolution of public libraries from this passage?",
+"opts": [
+"They have shrunk into pure book-storage warehouses",
+"They have evolved into multifaceted community centers combining print and digital services",
+"They no longer lend printed books",
+"They serve only senior citizens"
+],
+"ans": 1,
+"tag": "Inference"
+},
+{
+"passageTitle": "📖 Passage 7: The Role of Public Libraries in Democratic Societies",
+"passage": "Public libraries have long served as quiet cornerstones of democratic citizenship, offering free and equal access to books, periodicals, digital archives, and community learning spaces regardless of a person's income or social background. Beyond lending printed volumes, contemporary libraries function as civic hubs where job seekers access internet terminals, senior citizens attend health literacy workshops, and students collaborate in safe study rooms. By curating reliable, peer-reviewed knowledge and hosting open public lectures, libraries counter misinformation and nurture an informed electorate capable of thoughtful civic participation.",
+"q": "What is the tone of the author toward public libraries?",
+"opts": [
+"Critical and dismissive",
+"Appreciative and supportive",
+"Humorous and satirical",
+"Doubtful and hesitant"
+],
+"ans": 1,
+"tag": "Tone & Attitude"
+},
+{
+"passageTitle": "📖 Passage 7: The Role of Public Libraries in Democratic Societies",
+"passage": "Public libraries have long served as quiet cornerstones of democratic citizenship, offering free and equal access to books, periodicals, digital archives, and community learning spaces regardless of a person's income or social background. Beyond lending printed volumes, contemporary libraries function as civic hubs where job seekers access internet terminals, senior citizens attend health literacy workshops, and students collaborate in safe study rooms. By curating reliable, peer-reviewed knowledge and hosting open public lectures, libraries counter misinformation and nurture an informed electorate capable of thoughtful civic participation.",
+"q": "Which of the following best summarizes the passage?",
+"opts": [
+"Why printed books are disappearing",
+"How public libraries promote social equality, lifelong learning, and healthy democracy",
+"How to apply for jobs online",
+"Rules for maintaining silence in reading halls"
+],
+"ans": 1,
+"tag": "Main Idea"
+}
+],
+"8": [
+{
+"passageTitle": "📖 Passage 8: Emotional Intelligence in Educational Leadership",
+"passage": "Technical expertise and administrative efficiency alone do not make an inspiring educational leader. Research in organizational psychology increasingly highlights Emotional Intelligence (EI)—the ability to recognize, understand, and manage one's own emotions while empathizing with the emotions of others—as a decisive factor in institutional harmony. Principals and department heads with high emotional intelligence listen actively to faculty concerns, resolve student conflicts calmly, and foster a psychologically safe climate where innovation thrives. Conversely, leaders who lack emotional self-regulation often trigger stress, high staff turnover, and defensive communication across campuses.",
+"q": "How is Emotional Intelligence (EI) defined in the passage?",
+"opts": [
+"Having the highest IQ score in mathematics",
+"The ability to recognize, understand, and manage one's own emotions while empathizing with others",
+"Strict enforcement of bureaucratic rules without emotion",
+"Memorizing institutional budgets"
+],
+"ans": 1,
+"tag": "Reading Comprehension"
+},
+{
+"passageTitle": "📖 Passage 8: Emotional Intelligence in Educational Leadership",
+"passage": "Technical expertise and administrative efficiency alone do not make an inspiring educational leader. Research in organizational psychology increasingly highlights Emotional Intelligence (EI)—the ability to recognize, understand, and manage one's own emotions while empathizing with the emotions of others—as a decisive factor in institutional harmony. Principals and department heads with high emotional intelligence listen actively to faculty concerns, resolve student conflicts calmly, and foster a psychologically safe climate where innovation thrives. Conversely, leaders who lack emotional self-regulation often trigger stress, high staff turnover, and defensive communication across campuses.",
+"q": "What positive institutional outcomes are associated with leaders who possess high Emotional Intelligence?",
+"opts": [
+"High staff turnover and defensive communication",
+"Active listening, calm conflict resolution, and a psychologically safe climate for innovation",
+"Strict silence and fear among faculty",
+"Elimination of all academic research"
+],
+"ans": 1,
+"tag": "Reading Comprehension"
+},
+{
+"passageTitle": "📖 Passage 8: Emotional Intelligence in Educational Leadership",
+"passage": "Technical expertise and administrative efficiency alone do not make an inspiring educational leader. Research in organizational psychology increasingly highlights Emotional Intelligence (EI)—the ability to recognize, understand, and manage one's own emotions while empathizing with the emotions of others—as a decisive factor in institutional harmony. Principals and department heads with high emotional intelligence listen actively to faculty concerns, resolve student conflicts calmly, and foster a psychologically safe climate where innovation thrives. Conversely, leaders who lack emotional self-regulation often trigger stress, high staff turnover, and defensive communication across campuses.",
+"q": "What happens when educational leaders lack emotional self-regulation?",
+"opts": [
+"Innovation flourishes rapidly",
+"They trigger stress, high staff turnover, and defensive communication",
+"Students stop taking examinations",
+"Administrative efficiency doubles"
+],
+"ans": 1,
+"tag": "Reading Comprehension"
+},
+{
+"passageTitle": "📖 Passage 8: Emotional Intelligence in Educational Leadership",
+"passage": "Technical expertise and administrative efficiency alone do not make an inspiring educational leader. Research in organizational psychology increasingly highlights Emotional Intelligence (EI)—the ability to recognize, understand, and manage one's own emotions while empathizing with the emotions of others—as a decisive factor in institutional harmony. Principals and department heads with high emotional intelligence listen actively to faculty concerns, resolve student conflicts calmly, and foster a psychologically safe climate where innovation thrives. Conversely, leaders who lack emotional self-regulation often trigger stress, high staff turnover, and defensive communication across campuses.",
+"q": "Which field of study is cited as highlighting Emotional Intelligence in leadership?",
+"opts": [
+"Astrophysics",
+"Organizational psychology",
+"Marine biology",
+"Civil engineering"
+],
+"ans": 1,
+"tag": "Reading Comprehension"
+},
+{
+"passageTitle": "📖 Passage 8: Emotional Intelligence in Educational Leadership",
+"passage": "Technical expertise and administrative efficiency alone do not make an inspiring educational leader. Research in organizational psychology increasingly highlights Emotional Intelligence (EI)—the ability to recognize, understand, and manage one's own emotions while empathizing with the emotions of others—as a decisive factor in institutional harmony. Principals and department heads with high emotional intelligence listen actively to faculty concerns, resolve student conflicts calmly, and foster a psychologically safe climate where innovation thrives. Conversely, leaders who lack emotional self-regulation often trigger stress, high staff turnover, and defensive communication across campuses.",
+"q": "In the context of the passage, 'staff turnover' refers to:",
+"opts": [
+"Teachers rotating classrooms every hour",
+"Employees leaving an institution and needing to be replaced",
+"Annual financial profit",
+"Faculty promotion ceremonies"
+],
+"ans": 1,
+"tag": "Vocabulary in Context"
+},
+{
+"passageTitle": "📖 Passage 8: Emotional Intelligence in Educational Leadership",
+"passage": "Technical expertise and administrative efficiency alone do not make an inspiring educational leader. Research in organizational psychology increasingly highlights Emotional Intelligence (EI)—the ability to recognize, understand, and manage one's own emotions while empathizing with the emotions of others—as a decisive factor in institutional harmony. Principals and department heads with high emotional intelligence listen actively to faculty concerns, resolve student conflicts calmly, and foster a psychologically safe climate where innovation thrives. Conversely, leaders who lack emotional self-regulation often trigger stress, high staff turnover, and defensive communication across campuses.",
+"q": "What does the opening sentence suggest about technical expertise and administrative efficiency?",
+"opts": [
+"They are completely useless for principals",
+"They are necessary but not sufficient by themselves to create an inspiring leader",
+"They replace the need for empathy",
+"They guarantee institutional harmony automatically"
+],
+"ans": 1,
+"tag": "Inference"
+},
+{
+"passageTitle": "📖 Passage 8: Emotional Intelligence in Educational Leadership",
+"passage": "Technical expertise and administrative efficiency alone do not make an inspiring educational leader. Research in organizational psychology increasingly highlights Emotional Intelligence (EI)—the ability to recognize, understand, and manage one's own emotions while empathizing with the emotions of others—as a decisive factor in institutional harmony. Principals and department heads with high emotional intelligence listen actively to faculty concerns, resolve student conflicts calmly, and foster a psychologically safe climate where innovation thrives. Conversely, leaders who lack emotional self-regulation often trigger stress, high staff turnover, and defensive communication across campuses.",
+"q": "What does 'psychologically safe climate' mean in a college or school?",
+"opts": [
+"A campus surrounded by high security walls",
+"An environment where teachers and students feel respected and free to share ideas without fear of humiliation",
+"A campus with zero academic standards",
+"A building protected against earthquakes"
+],
+"ans": 1,
+"tag": "Inference"
+},
+{
+"passageTitle": "📖 Passage 8: Emotional Intelligence in Educational Leadership",
+"passage": "Technical expertise and administrative efficiency alone do not make an inspiring educational leader. Research in organizational psychology increasingly highlights Emotional Intelligence (EI)—the ability to recognize, understand, and manage one's own emotions while empathizing with the emotions of others—as a decisive factor in institutional harmony. Principals and department heads with high emotional intelligence listen actively to faculty concerns, resolve student conflicts calmly, and foster a psychologically safe climate where innovation thrives. Conversely, leaders who lack emotional self-regulation often trigger stress, high staff turnover, and defensive communication across campuses.",
+"q": "The word 'decisive' in the second sentence most closely means:",
+"opts": [
+"Trivial and minor",
+"Crucial and determining",
+"Uncertain and vague",
+"Temporary"
+],
+"ans": 1,
+"tag": "Vocabulary in Context"
+},
+{
+"passageTitle": "📖 Passage 8: Emotional Intelligence in Educational Leadership",
+"passage": "Technical expertise and administrative efficiency alone do not make an inspiring educational leader. Research in organizational psychology increasingly highlights Emotional Intelligence (EI)—the ability to recognize, understand, and manage one's own emotions while empathizing with the emotions of others—as a decisive factor in institutional harmony. Principals and department heads with high emotional intelligence listen actively to faculty concerns, resolve student conflicts calmly, and foster a psychologically safe climate where innovation thrives. Conversely, leaders who lack emotional self-regulation often trigger stress, high staff turnover, and defensive communication across campuses.",
+"q": "Which contrast is drawn by the word 'Conversely' in the final sentence?",
+"opts": [
+"Between urban and rural universities",
+"Between emotionally intelligent leaders and leaders lacking emotional self-regulation",
+"Between science and humanities departments",
+"Between online and offline classes"
+],
+"ans": 1,
+"tag": "Text Structure"
+},
+{
+"passageTitle": "📖 Passage 8: Emotional Intelligence in Educational Leadership",
+"passage": "Technical expertise and administrative efficiency alone do not make an inspiring educational leader. Research in organizational psychology increasingly highlights Emotional Intelligence (EI)—the ability to recognize, understand, and manage one's own emotions while empathizing with the emotions of others—as a decisive factor in institutional harmony. Principals and department heads with high emotional intelligence listen actively to faculty concerns, resolve student conflicts calmly, and foster a psychologically safe climate where innovation thrives. Conversely, leaders who lack emotional self-regulation often trigger stress, high staff turnover, and defensive communication across campuses.",
+"q": "What is the main takeaway of the passage?",
+"opts": [
+"Educational leaders should focus only on accounting",
+"Emotional intelligence is vital for harmonious, innovative, and supportive educational institutions",
+"Faculty conflicts should always be ignored",
+"Technical skills are harmful to principals"
+],
+"ans": 1,
+"tag": "Main Idea"
+}
+],
+"9": [
+{
+"passageTitle": "📖 Passage 9: Biodiversity Conservation & Sacred Groves of India",
+"passage": "Across rural and tribal regions of India, patches of virgin forest known as 'Sacred Groves'—called 'Jahera' or 'Thakurani Bana' in Odisha, 'Kavus' in Kerala, and 'Devrais' in Maharashtra—have been protected for centuries by local communities out of spiritual reverence. Taboos against felling trees or hunting wildlife inside these groves have preserved rare medicinal plants, ancient trees, and endemic fauna that have vanished from surrounding agricultural lands. Ecologists today recognize sacred groves as remarkable models of community-led 'in-situ' biodiversity conservation, demonstrating how cultural traditions and ecological stewardship can reinforce one another.",
+"q": "What are 'Sacred Groves' according to the passage?",
+"opts": [
+"Commercial timber plantations",
+"Patches of virgin forest protected for centuries by local communities out of spiritual reverence",
+"Urban botanical parks built by city corporations",
+"Irrigated rice fields"
+],
+"ans": 1,
+"tag": "Reading Comprehension"
+},
+{
+"passageTitle": "📖 Passage 9: Biodiversity Conservation & Sacred Groves of India",
+"passage": "Across rural and tribal regions of India, patches of virgin forest known as 'Sacred Groves'—called 'Jahera' or 'Thakurani Bana' in Odisha, 'Kavus' in Kerala, and 'Devrais' in Maharashtra—have been protected for centuries by local communities out of spiritual reverence. Taboos against felling trees or hunting wildlife inside these groves have preserved rare medicinal plants, ancient trees, and endemic fauna that have vanished from surrounding agricultural lands. Ecologists today recognize sacred groves as remarkable models of community-led 'in-situ' biodiversity conservation, demonstrating how cultural traditions and ecological stewardship can reinforce one another.",
+"q": "By what local names are sacred groves known in Odisha according to the passage?",
+"opts": [
+"Kavus",
+"Devrais",
+"Jahera or Thakurani Bana",
+"Orans"
+],
+"ans": 2,
+"tag": "Reading Comprehension"
+},
+{
+"passageTitle": "📖 Passage 9: Biodiversity Conservation & Sacred Groves of India",
+"passage": "Across rural and tribal regions of India, patches of virgin forest known as 'Sacred Groves'—called 'Jahera' or 'Thakurani Bana' in Odisha, 'Kavus' in Kerala, and 'Devrais' in Maharashtra—have been protected for centuries by local communities out of spiritual reverence. Taboos against felling trees or hunting wildlife inside these groves have preserved rare medicinal plants, ancient trees, and endemic fauna that have vanished from surrounding agricultural lands. Ecologists today recognize sacred groves as remarkable models of community-led 'in-situ' biodiversity conservation, demonstrating how cultural traditions and ecological stewardship can reinforce one another.",
+"q": "How have local communities protected sacred groves over the centuries?",
+"opts": [
+"Through high electric fences and armed guards",
+"Through cultural taboos against felling trees or hunting wildlife inside them",
+"By charging tourist entry tickets",
+"By replacing native trees with exotic crops"
+],
+"ans": 1,
+"tag": "Reading Comprehension"
+},
+{
+"passageTitle": "📖 Passage 9: Biodiversity Conservation & Sacred Groves of India",
+"passage": "Across rural and tribal regions of India, patches of virgin forest known as 'Sacred Groves'—called 'Jahera' or 'Thakurani Bana' in Odisha, 'Kavus' in Kerala, and 'Devrais' in Maharashtra—have been protected for centuries by local communities out of spiritual reverence. Taboos against felling trees or hunting wildlife inside these groves have preserved rare medicinal plants, ancient trees, and endemic fauna that have vanished from surrounding agricultural lands. Ecologists today recognize sacred groves as remarkable models of community-led 'in-situ' biodiversity conservation, demonstrating how cultural traditions and ecological stewardship can reinforce one another.",
+"q": "What have sacred groves successfully preserved that vanished from surrounding agricultural lands?",
+"opts": [
+"Coal deposits",
+"Rare medicinal plants, ancient trees, and endemic fauna",
+"Ancient stone coins",
+"Industrial factories"
+],
+"ans": 1,
+"tag": "Reading Comprehension"
+},
+{
+"passageTitle": "📖 Passage 9: Biodiversity Conservation & Sacred Groves of India",
+"passage": "Across rural and tribal regions of India, patches of virgin forest known as 'Sacred Groves'—called 'Jahera' or 'Thakurani Bana' in Odisha, 'Kavus' in Kerala, and 'Devrais' in Maharashtra—have been protected for centuries by local communities out of spiritual reverence. Taboos against felling trees or hunting wildlife inside these groves have preserved rare medicinal plants, ancient trees, and endemic fauna that have vanished from surrounding agricultural lands. Ecologists today recognize sacred groves as remarkable models of community-led 'in-situ' biodiversity conservation, demonstrating how cultural traditions and ecological stewardship can reinforce one another.",
+"q": "In the context of ecology, what does 'in-situ' conservation mean?",
+"opts": [
+"Conserving species inside artificial zoos and seed freezers",
+"Conserving species in their natural habitat where they naturally occur",
+"Exporting plants to foreign laboratories",
+"Growing plants only in flowerpots"
+],
+"ans": 1,
+"tag": "Vocabulary in Context"
+},
+{
+"passageTitle": "📖 Passage 9: Biodiversity Conservation & Sacred Groves of India",
+"passage": "Across rural and tribal regions of India, patches of virgin forest known as 'Sacred Groves'—called 'Jahera' or 'Thakurani Bana' in Odisha, 'Kavus' in Kerala, and 'Devrais' in Maharashtra—have been protected for centuries by local communities out of spiritual reverence. Taboos against felling trees or hunting wildlife inside these groves have preserved rare medicinal plants, ancient trees, and endemic fauna that have vanished from surrounding agricultural lands. Ecologists today recognize sacred groves as remarkable models of community-led 'in-situ' biodiversity conservation, demonstrating how cultural traditions and ecological stewardship can reinforce one another.",
+"q": "What are sacred groves called in Kerala and Maharashtra respectively?",
+"opts": [
+"Devrais and Kavus",
+"Kavus and Devrais",
+"Jahera and Kavus",
+"Thakurani Bana and Devrais"
+],
+"ans": 1,
+"tag": "Reading Comprehension"
+},
+{
+"passageTitle": "📖 Passage 9: Biodiversity Conservation & Sacred Groves of India",
+"passage": "Across rural and tribal regions of India, patches of virgin forest known as 'Sacred Groves'—called 'Jahera' or 'Thakurani Bana' in Odisha, 'Kavus' in Kerala, and 'Devrais' in Maharashtra—have been protected for centuries by local communities out of spiritual reverence. Taboos against felling trees or hunting wildlife inside these groves have preserved rare medicinal plants, ancient trees, and endemic fauna that have vanished from surrounding agricultural lands. Ecologists today recognize sacred groves as remarkable models of community-led 'in-situ' biodiversity conservation, demonstrating how cultural traditions and ecological stewardship can reinforce one another.",
+"q": "What does 'endemic fauna' mean?",
+"opts": [
+"Domestic farm cattle",
+"Animal species native and restricted to a specific geographical region",
+"Migratory birds from Antarctica",
+"Extinct dinosaurs"
+],
+"ans": 1,
+"tag": "Vocabulary in Context"
+},
+{
+"passageTitle": "📖 Passage 9: Biodiversity Conservation & Sacred Groves of India",
+"passage": "Across rural and tribal regions of India, patches of virgin forest known as 'Sacred Groves'—called 'Jahera' or 'Thakurani Bana' in Odisha, 'Kavus' in Kerala, and 'Devrais' in Maharashtra—have been protected for centuries by local communities out of spiritual reverence. Taboos against felling trees or hunting wildlife inside these groves have preserved rare medicinal plants, ancient trees, and endemic fauna that have vanished from surrounding agricultural lands. Ecologists today recognize sacred groves as remarkable models of community-led 'in-situ' biodiversity conservation, demonstrating how cultural traditions and ecological stewardship can reinforce one another.",
+"q": "What broader lesson do ecologists draw from sacred groves?",
+"opts": [
+"Local communities are incapable of protecting forests",
+"Cultural traditions and ecological stewardship can mutually reinforce biodiversity conservation",
+"Only strict policing can save medicinal plants",
+"Agriculture and forests cannot coexist in India"
+],
+"ans": 1,
+"tag": "Inference"
+},
+{
+"passageTitle": "📖 Passage 9: Biodiversity Conservation & Sacred Groves of India",
+"passage": "Across rural and tribal regions of India, patches of virgin forest known as 'Sacred Groves'—called 'Jahera' or 'Thakurani Bana' in Odisha, 'Kavus' in Kerala, and 'Devrais' in Maharashtra—have been protected for centuries by local communities out of spiritual reverence. Taboos against felling trees or hunting wildlife inside these groves have preserved rare medicinal plants, ancient trees, and endemic fauna that have vanished from surrounding agricultural lands. Ecologists today recognize sacred groves as remarkable models of community-led 'in-situ' biodiversity conservation, demonstrating how cultural traditions and ecological stewardship can reinforce one another.",
+"q": "The word 'reverence' in the first sentence most closely means:",
+"opts": [
+"Deep respect and veneration",
+"Fear and hatred",
+"Commercial greed",
+"Careless neglect"
+],
+"ans": 0,
+"tag": "Vocabulary in Context"
+},
+{
+"passageTitle": "📖 Passage 9: Biodiversity Conservation & Sacred Groves of India",
+"passage": "Across rural and tribal regions of India, patches of virgin forest known as 'Sacred Groves'—called 'Jahera' or 'Thakurani Bana' in Odisha, 'Kavus' in Kerala, and 'Devrais' in Maharashtra—have been protected for centuries by local communities out of spiritual reverence. Taboos against felling trees or hunting wildlife inside these groves have preserved rare medicinal plants, ancient trees, and endemic fauna that have vanished from surrounding agricultural lands. Ecologists today recognize sacred groves as remarkable models of community-led 'in-situ' biodiversity conservation, demonstrating how cultural traditions and ecological stewardship can reinforce one another.",
+"q": "Which title best captures the essence of this passage?",
+"opts": [
+"Commercial Timber Harvesting in Rural India",
+"Sacred Groves: India's Community-Led Sanctuaries of Biodiversity",
+"Modern Urban Park Architecture",
+"History of Indian Agricultural Taxation"
+],
+"ans": 1,
+"tag": "Main Idea"
+}
+],
+"10": [
+{
+"passageTitle": "📖 Passage 10: Sleep, Memory Consolidation & Academic Performance",
+"passage": "Many students sacrifice sleep during examination weeks, believing that all-night cramming maximizes study output. However, sleep neuroscience reveals that sleep is not passive downtime; rather, it is an active biological phase essential for memory consolidation. During deep slow-wave sleep and Rapid Eye Movement (REM) cycles, the brain replays newly learned neural patterns, transfers fragile short-term information from the hippocampus to the neocortex for permanent storage, and clears metabolic waste toxins. Chronic sleep deprivation impairs attention, weakens logical reasoning, and increases anxiety, proving that consistent seven-to-eight-hour sleep is a strategic asset for academic excellence.",
+"q": "Why do many students sacrifice sleep during exam weeks according to the passage?",
+"opts": [
+"Because doctors advise staying awake all night",
+"Because they mistakenly believe all-night cramming maximizes study output",
+"Because libraries are open only at midnight",
+"Because sleep causes memory loss"
+],
+"ans": 1,
+"tag": "Reading Comprehension"
+},
+{
+"passageTitle": "📖 Passage 10: Sleep, Memory Consolidation & Academic Performance",
+"passage": "Many students sacrifice sleep during examination weeks, believing that all-night cramming maximizes study output. However, sleep neuroscience reveals that sleep is not passive downtime; rather, it is an active biological phase essential for memory consolidation. During deep slow-wave sleep and Rapid Eye Movement (REM) cycles, the brain replays newly learned neural patterns, transfers fragile short-term information from the hippocampus to the neocortex for permanent storage, and clears metabolic waste toxins. Chronic sleep deprivation impairs attention, weakens logical reasoning, and increases anxiety, proving that consistent seven-to-eight-hour sleep is a strategic asset for academic excellence.",
+"q": "How does sleep neuroscience characterize sleep?",
+"opts": [
+"As completely useless passive downtime",
+"As an active biological phase essential for memory consolidation",
+"As a barrier to long-term learning",
+"As an optional habit only for athletes"
+],
+"ans": 1,
+"tag": "Reading Comprehension"
+},
+{
+"passageTitle": "📖 Passage 10: Sleep, Memory Consolidation & Academic Performance",
+"passage": "Many students sacrifice sleep during examination weeks, believing that all-night cramming maximizes study output. However, sleep neuroscience reveals that sleep is not passive downtime; rather, it is an active biological phase essential for memory consolidation. During deep slow-wave sleep and Rapid Eye Movement (REM) cycles, the brain replays newly learned neural patterns, transfers fragile short-term information from the hippocampus to the neocortex for permanent storage, and clears metabolic waste toxins. Chronic sleep deprivation impairs attention, weakens logical reasoning, and increases anxiety, proving that consistent seven-to-eight-hour sleep is a strategic asset for academic excellence.",
+"q": "Where does the brain transfer short-term information for permanent storage during sleep?",
+"opts": [
+"From the neocortex to the spinal cord",
+"From the hippocampus to the neocortex",
+"From the lungs to the heart",
+"From the eyes to the retina"
+],
+"ans": 1,
+"tag": "Reading Comprehension"
+},
+{
+"passageTitle": "📖 Passage 10: Sleep, Memory Consolidation & Academic Performance",
+"passage": "Many students sacrifice sleep during examination weeks, believing that all-night cramming maximizes study output. However, sleep neuroscience reveals that sleep is not passive downtime; rather, it is an active biological phase essential for memory consolidation. During deep slow-wave sleep and Rapid Eye Movement (REM) cycles, the brain replays newly learned neural patterns, transfers fragile short-term information from the hippocampus to the neocortex for permanent storage, and clears metabolic waste toxins. Chronic sleep deprivation impairs attention, weakens logical reasoning, and increases anxiety, proving that consistent seven-to-eight-hour sleep is a strategic asset for academic excellence.",
+"q": "Which two sleep stages are explicitly mentioned as facilitating memory processing?",
+"opts": [
+"Daydreaming and snoring",
+"Deep slow-wave sleep and Rapid Eye Movement (REM) cycles",
+"Micro-naps and insomnia",
+"Hypnosis and meditation"
+],
+"ans": 1,
+"tag": "Reading Comprehension"
+},
+{
+"passageTitle": "📖 Passage 10: Sleep, Memory Consolidation & Academic Performance",
+"passage": "Many students sacrifice sleep during examination weeks, believing that all-night cramming maximizes study output. However, sleep neuroscience reveals that sleep is not passive downtime; rather, it is an active biological phase essential for memory consolidation. During deep slow-wave sleep and Rapid Eye Movement (REM) cycles, the brain replays newly learned neural patterns, transfers fragile short-term information from the hippocampus to the neocortex for permanent storage, and clears metabolic waste toxins. Chronic sleep deprivation impairs attention, weakens logical reasoning, and increases anxiety, proving that consistent seven-to-eight-hour sleep is a strategic asset for academic excellence.",
+"q": "What are the negative consequences of chronic sleep deprivation listed in the passage?",
+"opts": [
+"Faster reading speed and higher creativity",
+"Impaired attention, weakened logical reasoning, and increased anxiety",
+"Stronger hippocampal memory transfer",
+"Reduced metabolic waste in the brain"
+],
+"ans": 1,
+"tag": "Reading Comprehension"
+},
+{
+"passageTitle": "📖 Passage 10: Sleep, Memory Consolidation & Academic Performance",
+"passage": "Many students sacrifice sleep during examination weeks, believing that all-night cramming maximizes study output. However, sleep neuroscience reveals that sleep is not passive downtime; rather, it is an active biological phase essential for memory consolidation. During deep slow-wave sleep and Rapid Eye Movement (REM) cycles, the brain replays newly learned neural patterns, transfers fragile short-term information from the hippocampus to the neocortex for permanent storage, and clears metabolic waste toxins. Chronic sleep deprivation impairs attention, weakens logical reasoning, and increases anxiety, proving that consistent seven-to-eight-hour sleep is a strategic asset for academic excellence.",
+"q": "How many hours of consistent sleep does the passage describe as a strategic asset for students?",
+"opts": [
+"Two to three hours",
+"Four to five hours",
+"Seven to eight hours",
+"Twelve to fourteen hours"
+],
+"ans": 2,
+"tag": "Reading Comprehension"
+},
+{
+"passageTitle": "📖 Passage 10: Sleep, Memory Consolidation & Academic Performance",
+"passage": "Many students sacrifice sleep during examination weeks, believing that all-night cramming maximizes study output. However, sleep neuroscience reveals that sleep is not passive downtime; rather, it is an active biological phase essential for memory consolidation. During deep slow-wave sleep and Rapid Eye Movement (REM) cycles, the brain replays newly learned neural patterns, transfers fragile short-term information from the hippocampus to the neocortex for permanent storage, and clears metabolic waste toxins. Chronic sleep deprivation impairs attention, weakens logical reasoning, and increases anxiety, proving that consistent seven-to-eight-hour sleep is a strategic asset for academic excellence.",
+"q": "In the passage, 'consolidation' most closely means:",
+"opts": [
+"Erasing and forgetting",
+"Strengthening and stabilizing into permanent form",
+"Dividing into tiny fragments",
+"Delaying indefinitely"
+],
+"ans": 1,
+"tag": "Vocabulary in Context"
+},
+{
+"passageTitle": "📖 Passage 10: Sleep, Memory Consolidation & Academic Performance",
+"passage": "Many students sacrifice sleep during examination weeks, believing that all-night cramming maximizes study output. However, sleep neuroscience reveals that sleep is not passive downtime; rather, it is an active biological phase essential for memory consolidation. During deep slow-wave sleep and Rapid Eye Movement (REM) cycles, the brain replays newly learned neural patterns, transfers fragile short-term information from the hippocampus to the neocortex for permanent storage, and clears metabolic waste toxins. Chronic sleep deprivation impairs attention, weakens logical reasoning, and increases anxiety, proving that consistent seven-to-eight-hour sleep is a strategic asset for academic excellence.",
+"q": "What can be inferred about a student who studies for 14 hours and sleeps only 2 hours before an analytical reasoning exam?",
+"opts": [
+"They will outperform well-rested peers easily",
+"Their logical reasoning and memory recall are likely to suffer despite long study hours",
+"Their brain will clear toxins twice as fast",
+"Their hippocampus needs no sleep to store facts"
+],
+"ans": 1,
+"tag": "Inference"
+},
+{
+"passageTitle": "📖 Passage 10: Sleep, Memory Consolidation & Academic Performance",
+"passage": "Many students sacrifice sleep during examination weeks, believing that all-night cramming maximizes study output. However, sleep neuroscience reveals that sleep is not passive downtime; rather, it is an active biological phase essential for memory consolidation. During deep slow-wave sleep and Rapid Eye Movement (REM) cycles, the brain replays newly learned neural patterns, transfers fragile short-term information from the hippocampus to the neocortex for permanent storage, and clears metabolic waste toxins. Chronic sleep deprivation impairs attention, weakens logical reasoning, and increases anxiety, proving that consistent seven-to-eight-hour sleep is a strategic asset for academic excellence.",
+"q": "Besides memory transfer, what other biological housekeeping task does the brain perform during sleep?",
+"opts": [
+"Produces digestive enzymes",
+"Clears metabolic waste toxins",
+"Grows new skull bones",
+"Stops all neural activity completely"
+],
+"ans": 1,
+"tag": "Reading Comprehension"
+},
+{
+"passageTitle": "📖 Passage 10: Sleep, Memory Consolidation & Academic Performance",
+"passage": "Many students sacrifice sleep during examination weeks, believing that all-night cramming maximizes study output. However, sleep neuroscience reveals that sleep is not passive downtime; rather, it is an active biological phase essential for memory consolidation. During deep slow-wave sleep and Rapid Eye Movement (REM) cycles, the brain replays newly learned neural patterns, transfers fragile short-term information from the hippocampus to the neocortex for permanent storage, and clears metabolic waste toxins. Chronic sleep deprivation impairs attention, weakens logical reasoning, and increases anxiety, proving that consistent seven-to-eight-hour sleep is a strategic asset for academic excellence.",
+"q": "What is the central message of the passage?",
+"opts": [
+"Cramming all night is the secret to topping exams",
+"Adequate sleep is scientifically essential for memory consolidation and exam performance",
+"Neuroscience has little to offer students",
+"Anxiety improves logical reasoning"
+],
+"ans": 1,
+"tag": "Main Idea"
+}
+],
+"11": [
+{
+"passageTitle": "📖 Passage 11: Multilingualism & Mother-Tongue Education",
+"passage": "Linguistic diversity is one of India's richest cultural treasures, yet for decades many learners struggled when thrust abruptly into an unfamiliar medium of instruction during early schooling. Educational research consistently demonstrates that children grasp foundational literacy, numeracy, and abstract concepts far more deeply when taught initially in their mother tongue or home language. Strong proficiency in a first language builds a cognitive scaffold that actually accelerates the subsequent learning of additional national and international languages. Multilingual education, therefore, does not isolate students from global opportunities; rather, it anchors their identity while expanding their cognitive flexibility.",
+"q": "Why did many learners struggle during early schooling according to the passage?",
+"opts": [
+"Because schools had too many holidays",
+"Because they were thrust abruptly into an unfamiliar medium of instruction",
+"Because they learned too many folk songs",
+"Because mother-tongue textbooks were too colorful"
+],
+"ans": 1,
+"tag": "Reading Comprehension"
+},
+{
+"passageTitle": "📖 Passage 11: Multilingualism & Mother-Tongue Education",
+"passage": "Linguistic diversity is one of India's richest cultural treasures, yet for decades many learners struggled when thrust abruptly into an unfamiliar medium of instruction during early schooling. Educational research consistently demonstrates that children grasp foundational literacy, numeracy, and abstract concepts far more deeply when taught initially in their mother tongue or home language. Strong proficiency in a first language builds a cognitive scaffold that actually accelerates the subsequent learning of additional national and international languages. Multilingual education, therefore, does not isolate students from global opportunities; rather, it anchors their identity while expanding their cognitive flexibility.",
+"q": "What does educational research demonstrate about initial instruction in the mother tongue?",
+"opts": [
+"It prevents children from ever learning English",
+"Children grasp foundational literacy, numeracy, and abstract concepts far more deeply",
+"It slows down brain development",
+"It is useful only for music classes"
+],
+"ans": 1,
+"tag": "Reading Comprehension"
+},
+{
+"passageTitle": "📖 Passage 11: Multilingualism & Mother-Tongue Education",
+"passage": "Linguistic diversity is one of India's richest cultural treasures, yet for decades many learners struggled when thrust abruptly into an unfamiliar medium of instruction during early schooling. Educational research consistently demonstrates that children grasp foundational literacy, numeracy, and abstract concepts far more deeply when taught initially in their mother tongue or home language. Strong proficiency in a first language builds a cognitive scaffold that actually accelerates the subsequent learning of additional national and international languages. Multilingual education, therefore, does not isolate students from global opportunities; rather, it anchors their identity while expanding their cognitive flexibility.",
+"q": "How does strong proficiency in a first language affect the learning of additional languages?",
+"opts": [
+"It blocks the learning of second languages",
+"It builds a cognitive scaffold that accelerates learning additional languages",
+"It confuses grammar rules permanently",
+"It has zero relationship with other languages"
+],
+"ans": 1,
+"tag": "Reading Comprehension"
+},
+{
+"passageTitle": "📖 Passage 11: Multilingualism & Mother-Tongue Education",
+"passage": "Linguistic diversity is one of India's richest cultural treasures, yet for decades many learners struggled when thrust abruptly into an unfamiliar medium of instruction during early schooling. Educational research consistently demonstrates that children grasp foundational literacy, numeracy, and abstract concepts far more deeply when taught initially in their mother tongue or home language. Strong proficiency in a first language builds a cognitive scaffold that actually accelerates the subsequent learning of additional national and international languages. Multilingual education, therefore, does not isolate students from global opportunities; rather, it anchors their identity while expanding their cognitive flexibility.",
+"q": "What dual benefit of multilingual education is highlighted in the final sentence?",
+"opts": [
+"It reduces school fees and shortens degrees",
+"It anchors learners' cultural identity while expanding their cognitive flexibility",
+"It eliminates examinations and homework",
+"It replaces regional languages with a single dialect"
+],
+"ans": 1,
+"tag": "Reading Comprehension"
+},
+{
+"passageTitle": "📖 Passage 11: Multilingualism & Mother-Tongue Education",
+"passage": "Linguistic diversity is one of India's richest cultural treasures, yet for decades many learners struggled when thrust abruptly into an unfamiliar medium of instruction during early schooling. Educational research consistently demonstrates that children grasp foundational literacy, numeracy, and abstract concepts far more deeply when taught initially in their mother tongue or home language. Strong proficiency in a first language builds a cognitive scaffold that actually accelerates the subsequent learning of additional national and international languages. Multilingual education, therefore, does not isolate students from global opportunities; rather, it anchors their identity while expanding their cognitive flexibility.",
+"q": "In the context of the passage, 'cognitive scaffold' means:",
+"opts": [
+"A metal ladder used by painters",
+"A supportive mental framework that helps build higher understanding",
+"A strict punishment system",
+"A list of spelling errors"
+],
+"ans": 1,
+"tag": "Vocabulary in Context"
+},
+{
+"passageTitle": "📖 Passage 11: Multilingualism & Mother-Tongue Education",
+"passage": "Linguistic diversity is one of India's richest cultural treasures, yet for decades many learners struggled when thrust abruptly into an unfamiliar medium of instruction during early schooling. Educational research consistently demonstrates that children grasp foundational literacy, numeracy, and abstract concepts far more deeply when taught initially in their mother tongue or home language. Strong proficiency in a first language builds a cognitive scaffold that actually accelerates the subsequent learning of additional national and international languages. Multilingual education, therefore, does not isolate students from global opportunities; rather, it anchors their identity while expanding their cognitive flexibility.",
+"q": "Which misconception about multilingual education does the author explicitly refute?",
+"opts": [
+"That it is expensive to print books",
+"That it isolates students from global opportunities",
+"That children enjoy speaking their home language",
+"That India has many languages"
+],
+"ans": 1,
+"tag": "Reading Comprehension"
+},
+{
+"passageTitle": "📖 Passage 11: Multilingualism & Mother-Tongue Education",
+"passage": "Linguistic diversity is one of India's richest cultural treasures, yet for decades many learners struggled when thrust abruptly into an unfamiliar medium of instruction during early schooling. Educational research consistently demonstrates that children grasp foundational literacy, numeracy, and abstract concepts far more deeply when taught initially in their mother tongue or home language. Strong proficiency in a first language builds a cognitive scaffold that actually accelerates the subsequent learning of additional national and international languages. Multilingual education, therefore, does not isolate students from global opportunities; rather, it anchors their identity while expanding their cognitive flexibility.",
+"q": "The word 'subsequent' in the passage most closely means:",
+"opts": [
+"Previous or earlier",
+"Following or coming after",
+"Impossible",
+"Accidental"
+],
+"ans": 1,
+"tag": "Vocabulary in Context"
+},
+{
+"passageTitle": "📖 Passage 11: Multilingualism & Mother-Tongue Education",
+"passage": "Linguistic diversity is one of India's richest cultural treasures, yet for decades many learners struggled when thrust abruptly into an unfamiliar medium of instruction during early schooling. Educational research consistently demonstrates that children grasp foundational literacy, numeracy, and abstract concepts far more deeply when taught initially in their mother tongue or home language. Strong proficiency in a first language builds a cognitive scaffold that actually accelerates the subsequent learning of additional national and international languages. Multilingual education, therefore, does not isolate students from global opportunities; rather, it anchors their identity while expanding their cognitive flexibility.",
+"q": "Which policy direction aligns most closely with the argument of this passage?",
+"opts": [
+"Banning home languages inside school campuses",
+"Teaching early grades in the mother tongue while gradually introducing other languages",
+"Teaching exclusively in foreign languages from kindergarten",
+"Abolishing regional literature departments"
+],
+"ans": 1,
+"tag": "Inference"
+},
+{
+"passageTitle": "📖 Passage 11: Multilingualism & Mother-Tongue Education",
+"passage": "Linguistic diversity is one of India's richest cultural treasures, yet for decades many learners struggled when thrust abruptly into an unfamiliar medium of instruction during early schooling. Educational research consistently demonstrates that children grasp foundational literacy, numeracy, and abstract concepts far more deeply when taught initially in their mother tongue or home language. Strong proficiency in a first language builds a cognitive scaffold that actually accelerates the subsequent learning of additional national and international languages. Multilingual education, therefore, does not isolate students from global opportunities; rather, it anchors their identity while expanding their cognitive flexibility.",
+"q": "How does the author describe India's linguistic diversity in the opening sentence?",
+"opts": [
+"As an administrative burden",
+"As one of India's richest cultural treasures",
+"As an obstacle to national unity",
+"As a recent phenomenon"
+],
+"ans": 1,
+"tag": "Reading Comprehension"
+},
+{
+"passageTitle": "📖 Passage 11: Multilingualism & Mother-Tongue Education",
+"passage": "Linguistic diversity is one of India's richest cultural treasures, yet for decades many learners struggled when thrust abruptly into an unfamiliar medium of instruction during early schooling. Educational research consistently demonstrates that children grasp foundational literacy, numeracy, and abstract concepts far more deeply when taught initially in their mother tongue or home language. Strong proficiency in a first language builds a cognitive scaffold that actually accelerates the subsequent learning of additional national and international languages. Multilingual education, therefore, does not isolate students from global opportunities; rather, it anchors their identity while expanding their cognitive flexibility.",
+"q": "What is the primary purpose of this passage?",
+"opts": [
+"To compare grammar rules of Sanskrit and Latin",
+"To highlight the cognitive and cultural benefits of mother-tongue-based multilingual education",
+"To discourage learning international languages",
+"To criticize rural school teachers"
+],
+"ans": 1,
+"tag": "Main Idea"
+}
+],
+"12": [
+{
+"passageTitle": "📖 Passage 12: Citizen Science & Crowdsourced Environmental Monitoring",
+"passage": "Monitoring biodiversity across vast mountain ranges, coastlines, and river basins requires far more data than any small team of university scientists could ever collect alone. Enter 'Citizen Science'—collaborative research projects in which everyday volunteers, students, birdwatchers, and farmers record local observations using mobile applications and low-cost sensors. Platforms tracking seasonal bird migrations, butterfly populations, and local rainfall patterns have generated millions of verified data points that inform conservation policy. When guided by clear protocols and digital validation tools, citizen science democratizes scientific discovery while turning ordinary citizens into active stewards of their local ecosystems.",
+"q": "What problem in environmental research does 'Citizen Science' help solve?",
+"opts": [
+"Lack of interest in mobile phones",
+"The inability of small teams of university scientists alone to collect data across vast geographical areas",
+"Excessive funding for mountain expeditions",
+"Too many satellites orbiting Earth"
+],
+"ans": 1,
+"tag": "Reading Comprehension"
+},
+{
+"passageTitle": "📖 Passage 12: Citizen Science & Crowdsourced Environmental Monitoring",
+"passage": "Monitoring biodiversity across vast mountain ranges, coastlines, and river basins requires far more data than any small team of university scientists could ever collect alone. Enter 'Citizen Science'—collaborative research projects in which everyday volunteers, students, birdwatchers, and farmers record local observations using mobile applications and low-cost sensors. Platforms tracking seasonal bird migrations, butterfly populations, and local rainfall patterns have generated millions of verified data points that inform conservation policy. When guided by clear protocols and digital validation tools, citizen science democratizes scientific discovery while turning ordinary citizens into active stewards of their local ecosystems.",
+"q": "Who participates in Citizen Science projects according to the passage?",
+"opts": [
+"Only Nobel laureates",
+"Everyday volunteers, students, birdwatchers, and farmers",
+"Only government cabinet ministers",
+"Only laboratory chemists"
+],
+"ans": 1,
+"tag": "Reading Comprehension"
+},
+{
+"passageTitle": "📖 Passage 12: Citizen Science & Crowdsourced Environmental Monitoring",
+"passage": "Monitoring biodiversity across vast mountain ranges, coastlines, and river basins requires far more data than any small team of university scientists could ever collect alone. Enter 'Citizen Science'—collaborative research projects in which everyday volunteers, students, birdwatchers, and farmers record local observations using mobile applications and low-cost sensors. Platforms tracking seasonal bird migrations, butterfly populations, and local rainfall patterns have generated millions of verified data points that inform conservation policy. When guided by clear protocols and digital validation tools, citizen science democratizes scientific discovery while turning ordinary citizens into active stewards of their local ecosystems.",
+"q": "What tools do citizen scientists use to record local environmental observations?",
+"opts": [
+"Heavy space telescopes",
+"Mobile applications and low-cost sensors",
+"Submarine sonar radars",
+"Industrial bulldozers"
+],
+"ans": 1,
+"tag": "Reading Comprehension"
+},
+{
+"passageTitle": "📖 Passage 12: Citizen Science & Crowdsourced Environmental Monitoring",
+"passage": "Monitoring biodiversity across vast mountain ranges, coastlines, and river basins requires far more data than any small team of university scientists could ever collect alone. Enter 'Citizen Science'—collaborative research projects in which everyday volunteers, students, birdwatchers, and farmers record local observations using mobile applications and low-cost sensors. Platforms tracking seasonal bird migrations, butterfly populations, and local rainfall patterns have generated millions of verified data points that inform conservation policy. When guided by clear protocols and digital validation tools, citizen science democratizes scientific discovery while turning ordinary citizens into active stewards of their local ecosystems.",
+"q": "Which ecological phenomena are mentioned as being tracked by citizen science platforms?",
+"opts": [
+"Deep-ocean volcanic eruptions",
+"Seasonal bird migrations, butterfly populations, and local rainfall patterns",
+"Solar flares and eclipses",
+"Urban traffic jams"
+],
+"ans": 1,
+"tag": "Reading Comprehension"
+},
+{
+"passageTitle": "📖 Passage 12: Citizen Science & Crowdsourced Environmental Monitoring",
+"passage": "Monitoring biodiversity across vast mountain ranges, coastlines, and river basins requires far more data than any small team of university scientists could ever collect alone. Enter 'Citizen Science'—collaborative research projects in which everyday volunteers, students, birdwatchers, and farmers record local observations using mobile applications and low-cost sensors. Platforms tracking seasonal bird migrations, butterfly populations, and local rainfall patterns have generated millions of verified data points that inform conservation policy. When guided by clear protocols and digital validation tools, citizen science democratizes scientific discovery while turning ordinary citizens into active stewards of their local ecosystems.",
+"q": "How is the reliability of volunteer-collected data ensured according to the passage?",
+"opts": [
+"By accepting every unverified rumor",
+"Through clear protocols and digital validation tools",
+"By deleting half the observations randomly",
+"By banning farmers from participating"
+],
+"ans": 1,
+"tag": "Reading Comprehension"
+},
+{
+"passageTitle": "📖 Passage 12: Citizen Science & Crowdsourced Environmental Monitoring",
+"passage": "Monitoring biodiversity across vast mountain ranges, coastlines, and river basins requires far more data than any small team of university scientists could ever collect alone. Enter 'Citizen Science'—collaborative research projects in which everyday volunteers, students, birdwatchers, and farmers record local observations using mobile applications and low-cost sensors. Platforms tracking seasonal bird migrations, butterfly populations, and local rainfall patterns have generated millions of verified data points that inform conservation policy. When guided by clear protocols and digital validation tools, citizen science democratizes scientific discovery while turning ordinary citizens into active stewards of their local ecosystems.",
+"q": "What does 'democratizes scientific discovery' mean in the context of the passage?",
+"opts": [
+"Conducting elections inside science labs",
+"Making participation in scientific research open and accessible to ordinary people",
+"Abolishing university science degrees",
+"Voting on the laws of physics"
+],
+"ans": 1,
+"tag": "Vocabulary in Context"
+},
+{
+"passageTitle": "📖 Passage 12: Citizen Science & Crowdsourced Environmental Monitoring",
+"passage": "Monitoring biodiversity across vast mountain ranges, coastlines, and river basins requires far more data than any small team of university scientists could ever collect alone. Enter 'Citizen Science'—collaborative research projects in which everyday volunteers, students, birdwatchers, and farmers record local observations using mobile applications and low-cost sensors. Platforms tracking seasonal bird migrations, butterfly populations, and local rainfall patterns have generated millions of verified data points that inform conservation policy. When guided by clear protocols and digital validation tools, citizen science democratizes scientific discovery while turning ordinary citizens into active stewards of their local ecosystems.",
+"q": "In the final sentence, the word 'stewards' most closely means:",
+"opts": [
+"Airline flight attendants",
+"Responsible caretakers and protectors",
+"Commercial timber merchants",
+"Passive spectators"
+],
+"ans": 1,
+"tag": "Vocabulary in Context"
+},
+{
+"passageTitle": "📖 Passage 12: Citizen Science & Crowdsourced Environmental Monitoring",
+"passage": "Monitoring biodiversity across vast mountain ranges, coastlines, and river basins requires far more data than any small team of university scientists could ever collect alone. Enter 'Citizen Science'—collaborative research projects in which everyday volunteers, students, birdwatchers, and farmers record local observations using mobile applications and low-cost sensors. Platforms tracking seasonal bird migrations, butterfly populations, and local rainfall patterns have generated millions of verified data points that inform conservation policy. When guided by clear protocols and digital validation tools, citizen science democratizes scientific discovery while turning ordinary citizens into active stewards of their local ecosystems.",
+"q": "How do the millions of verified data points collected by citizen scientists create real-world impact?",
+"opts": [
+"They are sold to video game companies",
+"They inform conservation policy",
+"They are locked in private vaults forever",
+"They replace school textbooks"
+],
+"ans": 1,
+"tag": "Reading Comprehension"
+},
+{
+"passageTitle": "📖 Passage 12: Citizen Science & Crowdsourced Environmental Monitoring",
+"passage": "Monitoring biodiversity across vast mountain ranges, coastlines, and river basins requires far more data than any small team of university scientists could ever collect alone. Enter 'Citizen Science'—collaborative research projects in which everyday volunteers, students, birdwatchers, and farmers record local observations using mobile applications and low-cost sensors. Platforms tracking seasonal bird migrations, butterfly populations, and local rainfall patterns have generated millions of verified data points that inform conservation policy. When guided by clear protocols and digital validation tools, citizen science democratizes scientific discovery while turning ordinary citizens into active stewards of their local ecosystems.",
+"q": "What can be inferred about the relationship between technology and citizen science?",
+"opts": [
+"Accessible mobile technology has enabled large-scale public participation in ecological research",
+"Technology prevents volunteers from observing nature",
+"Sensors can only be operated by astronauts",
+"Mobile apps have made birdwatching obsolete"
+],
+"ans": 0,
+"tag": "Inference"
+},
+{
+"passageTitle": "📖 Passage 12: Citizen Science & Crowdsourced Environmental Monitoring",
+"passage": "Monitoring biodiversity across vast mountain ranges, coastlines, and river basins requires far more data than any small team of university scientists could ever collect alone. Enter 'Citizen Science'—collaborative research projects in which everyday volunteers, students, birdwatchers, and farmers record local observations using mobile applications and low-cost sensors. Platforms tracking seasonal bird migrations, butterfly populations, and local rainfall patterns have generated millions of verified data points that inform conservation policy. When guided by clear protocols and digital validation tools, citizen science democratizes scientific discovery while turning ordinary citizens into active stewards of their local ecosystems.",
+"q": "Which title best summarizes the main idea of the passage?",
+"opts": [
+"Why University Scientists Are Obsolete",
+"Empowering Everyday Citizens to Advance Biodiversity Research",
+"How to Build Mobile Sensors at Home",
+"Patterns of Global Rainfall"
+],
+"ans": 1,
+"tag": "Main Idea"
+}
+],
 "13": [],
 "14": [],
 "15": [],
@@ -427,6 +1218,11 @@
 "27": [],
 "28": [],
 "29": [],
-"30": []
+"30": [],
+"31": [],
+"32": [],
+"33": [],
+"34": [],
+"35": []
 }
 }
