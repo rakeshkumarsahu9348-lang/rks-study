@@ -86,21 +86,9 @@
   <!-- Firebase v11 Modular SDK -->
   <script type="module">
     import { initializeApp, getApps, getApp } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-app.js";
-    import {
-      getAuth, signInAnonymously, signInWithCustomToken,
-      createUserWithEmailAndPassword, signInWithEmailAndPassword,
-      sendEmailVerification, updateProfile, signOut,
-      GoogleAuthProvider, signInWithPopup, signInWithRedirect,
-      getRedirectResult, onAuthStateChanged, setPersistence, browserLocalPersistence
-    } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-auth.js";
+    import { getAuth, signInAnonymously, signInWithCustomToken } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-auth.js";
     import { getFirestore, doc, getDoc, setDoc, deleteDoc, collection, getDocs, onSnapshot } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-firestore.js";
-    window._FB_SDK = {
-      initializeApp, getApps, getApp, getAuth, signInAnonymously, signInWithCustomToken,
-      createUserWithEmailAndPassword, signInWithEmailAndPassword, sendEmailVerification,
-      updateProfile, signOut, GoogleAuthProvider, signInWithPopup, signInWithRedirect,
-      getRedirectResult, onAuthStateChanged, setPersistence, browserLocalPersistence,
-      getFirestore, doc, getDoc, setDoc, deleteDoc, collection, getDocs, onSnapshot
-    };
+    window._FB_SDK = { initializeApp, getApps, getApp, getAuth, signInAnonymously, signInWithCustomToken, getFirestore, doc, getDoc, setDoc, deleteDoc, collection, getDocs, onSnapshot };
     window.dispatchEvent(new Event("rks-fb-ready"));
   </script>
 </head>
@@ -903,14 +891,6 @@
         </div>
         <button id="auth-submit-btn" type="submit" class="btn-3d w-full bg-gradient-to-r from-sky-600 to-indigo-600 text-white font-black text-sm py-3 rounded-xl">Login Now &rarr;</button>
       </form>
-      <div class="relative py-1">
-        <div class="border-t border-slate-200"></div>
-        <span class="absolute left-1/2 -translate-x-1/2 -top-2.5 bg-white px-3 text-[10px] font-bold text-slate-400">OR</span>
-      </div>
-      <button id="google-auth-btn" type="button" onclick="handleGoogleSignIn()" class="w-full flex items-center justify-center gap-3 border border-slate-300 hover:bg-slate-50 text-slate-800 font-bold text-sm py-3 rounded-xl transition">
-        <span class="text-lg font-black">G</span> Continue with Google
-      </button>
-      <p class="text-[10px] text-slate-500 text-center">Email accounts must verify their email before using premium features.</p>
     </div>
   </div>
 
@@ -1008,7 +988,7 @@
     // 1. CORE CONFIGURATION
     const APP_ID = typeof __app_id !== "undefined" ? __app_id : "rks-study-ugc-net";
     const ADMIN_EMAIL = "rakeshkumarsahu9348@gmail.com";
-    // Admin identity is verified by Firebase Authentication; never store admin passwords in frontend code.
+    const ADMIN_PASS = "Rks@8456";
     const SETS_PER_UNIT = 35;
 
     let HOSTING_CONFIG = {
@@ -1302,30 +1282,14 @@
         return;
       }
       try {
-        const {
-          initializeApp, getApps, getApp, getAuth, signInAnonymously,
-          signInWithCustomToken, getFirestore, setPersistence,
-          browserLocalPersistence, getRedirectResult, onAuthStateChanged
-        } = window._FB_SDK;
+        const { initializeApp, getApps, getApp, getAuth, signInAnonymously, signInWithCustomToken, getFirestore } = window._FB_SDK;
         const app = getApps().length ? getApp() : initializeApp(cfg);
         auth = getAuth(app);
-        try { await setPersistence(auth, browserLocalPersistence); } catch {}
         db = getFirestore(app);
-        try { await getRedirectResult(auth); } catch (redirectError) {
-          console.warn("Google redirect sign-in:", redirectError?.code || redirectError);
-        }
         if (typeof __initial_auth_token !== "undefined" && __initial_auth_token) {
           await signInWithCustomToken(auth, __initial_auth_token);
         } else if (!auth.currentUser) {
           await signInAnonymously(auth);
-        }
-        if (!window._rksAuthObserverAttached) {
-          window._rksAuthObserverAttached = true;
-          onAuthStateChanged(auth, async firebaseUser => {
-            if (!firebaseUser || firebaseUser.isAnonymous) return;
-            if (!firebaseUser.emailVerified && firebaseUser.providerData?.some(p => p.providerId === "password")) return;
-            await hydrateSignedInUser(firebaseUser);
-          });
         }
         isCloudReady = true;
         if (pill) pill.textContent = "☁️ Cloud Synced Live";
@@ -1364,11 +1328,7 @@
         const uSnap = await getDocs(cloudColRef("users"));
         uSnap.forEach(docSnap => {
           const d = docSnap.data();
-          if (d && d.email) {
-            const safeRecord = { ...d };
-            delete safeRecord.pass; // Legacy plaintext passwords are never used by the updated login flow.
-            allUsersMap[d.email.toLowerCase()] = safeRecord;
-          }
+          if (d && d.email) allUsersMap[d.email.toLowerCase()] = d;
         });
         const p2Snap = await getDocs(cloudColRef("plus2_content"));
         p2Snap.forEach(docSnap => { plus2CloudContent[docSnap.id] = docSnap.data(); });
@@ -1433,9 +1393,6 @@
 
     // 7. NAVIGATION & VIEWS
     function showView(viewId) {
-      if (window.history && window.history.pushState && activeViewId !== viewId) {
-        window.history.pushState({ rksStudy: true, viewId }, "", window.location.href.split("#")[0]);
-      }
       ["view-dashboard", "view-plus2-hub", "view-plus3-hub", "view-pg-hub", "view-bed-hub", "view-paper-hub", "view-unit-sets", "view-quiz", "view-result", "view-admin"].forEach(id => {
         const el = document.getElementById(id);
         if (el) el.classList.toggle("hidden", id !== viewId);
@@ -1490,184 +1447,72 @@
       document.getElementById("auth-error-box").classList.add("hidden");
     }
 
-    function showAuthError(message) {
-      const box = document.getElementById("auth-error-box");
-      box.textContent = message;
-      box.classList.remove("hidden");
-    }
-
-    async function loadOrCreateProfile(firebaseUser, providerName = "") {
-      const email = (firebaseUser.email || "").trim().toLowerCase();
-      if (!email) throw new Error("Your account does not provide an email address.");
-      const snap = await window._FB_SDK.getDoc(cloudDocRef("users", email));
-      const existing = snap.exists() ? snap.data() : {};
-      const safeExisting = { ...existing };
-      delete safeExisting.pass;
-      const isAdmin = email === ADMIN_EMAIL.toLowerCase();
-      const profile = mergeUserRecords(safeExisting, {
-        email,
-        name: firebaseUser.displayName || existing.name || email.split("@")[0],
-        isAdmin,
-        authUid: firebaseUser.uid,
-        emailVerified: !!firebaseUser.emailVerified,
-        authProvider: providerName || (firebaseUser.providerData?.[0]?.providerId || "password"),
-        lastLoginAt: Date.now(),
-        unlocks: existing.unlocks || {},
-        setHistory: existing.setHistory || {}
-      });
-      delete profile.pass;
-      await window._FB_SDK.setDoc(cloudDocRef("users", email), profile);
-      allUsersMap[email] = profile;
-      return profile;
-    }
-
-    async function hydrateSignedInUser(firebaseUser) {
-      if (!isCloudReady || !firebaseUser || firebaseUser.isAnonymous) return;
-      try {
-        const provider = firebaseUser.providerData?.[0]?.providerId || "password";
-        const profile = await loadOrCreateProfile(firebaseUser, provider);
-        currentUser = profile;
-        setHistoryMap = profile.setHistory || {};
-        updateAuthUI();
-      } catch (err) {
-        console.error("Could not load account profile:", err);
-      }
-    }
-
     async function handleAuthSubmit(e) {
       e.preventDefault();
       const email = (document.getElementById("auth-email").value || "").trim().toLowerCase();
-      const pass = document.getElementById("auth-pass").value || "";
+      const pass = (document.getElementById("auth-pass").value || "").trim();
       const name = (document.getElementById("auth-name").value || "").trim();
-      const btn = document.getElementById("auth-submit-btn");
       const errBox = document.getElementById("auth-error-box");
       errBox.classList.add("hidden");
 
-      if (!isCloudReady || !auth || !window._FB_SDK) {
-        showAuthError("Authentication service is not connected. Please try again after Firebase connects.");
-        return;
-      }
-      if (!email || !pass) {
-        showAuthError("Please enter your email and password.");
-        return;
-      }
-      if (authMode === "register" && pass.length < 6) {
-        showAuthError("Password must contain at least 6 characters.");
+      if (email === ADMIN_EMAIL && pass === ADMIN_PASS) {
+        currentUser = { email, name: "Rakesh Kumar Sahu", isAdmin: true, unlocks: { lifetime_combo: Date.now() + 9e12 }, setHistory: setHistoryMap };
+        updateAuthUI();
+        closeAuthModal();
+        showToast("Welcome back, Rakesh Sir (Admin)!", "🛡️");
         return;
       }
 
-      btn.disabled = true;
-      const oldLabel = btn.textContent;
-      btn.textContent = "Please wait...";
-      try {
-        const { signOut, createUserWithEmailAndPassword, signInWithEmailAndPassword,
-          sendEmailVerification, updateProfile } = window._FB_SDK;
-
-        // Firebase Auth enforces unique email addresses; no email/password is stored in Firestore.
-        if (authMode === "register") {
-          if (auth.currentUser?.isAnonymous) await signOut(auth);
-          const credential = await createUserWithEmailAndPassword(auth, email, pass);
-          if (name) await updateProfile(credential.user, { displayName: name });
-          await sendEmailVerification(credential.user);
-          const oldSnap = await window._FB_SDK.getDoc(cloudDocRef("users", email));
-          const oldData = oldSnap.exists() ? oldSnap.data() : {};
-          const preserved = { ...oldData };
-          delete preserved.pass;
-          const pendingProfile = mergeUserRecords(preserved, {
-            email,
-            name: name || oldData.name || email.split("@")[0],
-            isAdmin: email === ADMIN_EMAIL.toLowerCase(),
-            authUid: credential.user.uid,
-            emailVerified: false,
-            createdAt: oldData.createdAt || Date.now(),
-            unlocks: oldData.unlocks || {},
-            setHistory: oldData.setHistory || {}
-          });
-          delete pendingProfile.pass;
-          await window._FB_SDK.setDoc(cloudDocRef("users", email), pendingProfile);
-          allUsersMap[email] = pendingProfile;
-          await signOut(auth);
-          currentUser = null;
-          updateAuthUI();
-          closeAuthModal();
-          showToast("Verification email sent. Verify your email, then log in.", "✉️");
-        } else {
-          if (auth.currentUser?.isAnonymous) await signOut(auth);
-          const credential = await signInWithEmailAndPassword(auth, email, pass);
-          if (!credential.user.emailVerified) {
-            try { await sendEmailVerification(credential.user); } catch {}
-            await signOut(auth);
-            showAuthError("Please verify your email first. A verification link has been sent again.");
-            return;
-          }
-          const profile = await loadOrCreateProfile(credential.user, "password");
-          currentUser = profile;
-          setHistoryMap = profile.setHistory || {};
-          updateAuthUI();
-          closeAuthModal();
-          showToast(`Welcome back, ${profile.name}!`, profile.isAdmin ? "🛡️" : "✅");
-        }
-      } catch (err) {
-        const messages = {
-          "auth/email-already-in-use": "This email is already registered. Please log in.",
-          "auth/invalid-email": "Please enter a valid email address.",
-          "auth/weak-password": "Password must contain at least 6 characters.",
-          "auth/invalid-credential": "Incorrect email or password.",
-          "auth/user-not-found": "Account not found. Please create an account first.",
-          "auth/wrong-password": "Incorrect email or password.",
-          "auth/network-request-failed": "Network error. Check your internet connection."
-        };
-        showAuthError(messages[err.code] || err.message || "Authentication failed. Please try again.");
-      } finally {
-        btn.disabled = false;
-        btn.textContent = oldLabel;
-      }
-    }
-
-    async function handleGoogleSignIn() {
-      const btn = document.getElementById("google-auth-btn");
-      if (!isCloudReady || !auth) {
-        showAuthError("Firebase is still connecting. Please try again.");
-        return;
-      }
-      btn.disabled = true;
-      try {
-        const { GoogleAuthProvider, signInWithPopup, signInWithRedirect } = window._FB_SDK;
-        const provider = new GoogleAuthProvider();
-        provider.setCustomParameters({ prompt: "select_account" });
-        if (auth.currentUser?.isAnonymous) await window._FB_SDK.signOut(auth);
+      if (isCloudReady) {
         try {
-          const result = await signInWithPopup(auth, provider);
-          const profile = await loadOrCreateProfile(result.user, "google.com");
-          currentUser = profile;
-          setHistoryMap = profile.setHistory || {};
-          updateAuthUI();
-          closeAuthModal();
-          showToast(`Welcome, ${profile.name}!`, profile.isAdmin ? "🛡️" : "✅");
-        } catch (err) {
-          if (["auth/popup-blocked", "auth/popup-closed-by-user", "auth/cancelled-popup-request"].includes(err.code)) {
-            await signInWithRedirect(auth, provider);
-          } else {
-            throw err;
-          }
+          const snap = await window._FB_SDK.getDoc(cloudDocRef("users", email));
+          if (snap.exists()) allUsersMap[email] = snap.data();
+        } catch {}
+      }
+
+      const existing = allUsersMap[email];
+      if (authMode === "register") {
+        if (existing && existing.pass) {
+          errBox.textContent = "This email is already registered. Please Login.";
+          errBox.classList.remove("hidden");
+          return;
         }
-      } catch (err) {
-        showAuthError(err.message || "Google sign-in failed. Check Firebase Authorized Domains.");
-      } finally {
-        btn.disabled = false;
+        const userObj = mergeUserRecords(existing || {}, { email, name: name || email.split("@")[0], pass, isAdmin: false, createdAt: Date.now(), unlocks: existing?.unlocks || {}, setHistory: existing?.setHistory || {} });
+        allUsersMap[email] = userObj;
+        currentUser = userObj;
+        setHistoryMap = userObj.setHistory || {};
+        if (isCloudReady) {
+          try {
+            await window._FB_SDK.setDoc(cloudDocRef("users", email), userObj);
+            await window._FB_SDK.setDoc(cloudDocRef("notifs", "reg_" + Date.now()), { text: `New Student Registered: ${userObj.name} (${email})`, createdAt: Date.now(), read: false });
+          } catch {}
+        }
+        updateAuthUI();
+        closeAuthModal();
+        showToast(`Account created! Welcome, ${userObj.name}!`, "🎉");
+      } else {
+        if (!existing || !existing.pass) {
+          errBox.textContent = "Account not found. Tap 'Create Account' first.";
+          errBox.classList.remove("hidden");
+          return;
+        }
+        if (existing.pass !== pass) {
+          errBox.textContent = "Incorrect password. Please try again.";
+          errBox.classList.remove("hidden");
+          return;
+        }
+        currentUser = existing;
+        setHistoryMap = existing.setHistory || {};
+        updateAuthUI();
+        closeAuthModal();
+        showToast(`Welcome back, ${existing.name}!`, "✅");
       }
     }
 
-    async function logoutUser() {
-      try {
-        if (auth?.currentUser && !auth.currentUser.isAnonymous) await window._FB_SDK.signOut(auth);
-      } catch (e) { console.warn("Sign out:", e); }
+    function logoutUser() {
       currentUser = null;
       setHistoryMap = {};
       updateAuthUI();
-      if (isCloudReady && auth && !auth.currentUser) {
-        try { await window._FB_SDK.signInAnonymously(auth); } catch {}
-      }
       goHome();
       showToast("Logged out cleanly.", "👋");
     }
@@ -1684,7 +1529,7 @@
       if (logged) {
         document.getElementById("nav-user-name").textContent = currentUser.name || currentUser.email;
         document.getElementById("nav-user-role").textContent = isAdmin ? "ADMIN" : "STUDENT";
-        const cnt = Object.keys(currentUser.unlocks || {}).filter(k => isMembershipActive(currentUser.unlocks[k])).length;
+        const cnt = Object.keys(currentUser.unlocks || {}).filter(k => (currentUser.unlocks[k] || 0) > Date.now()).length;
         document.getElementById("dashboard-unlocked-count").textContent = isAdmin ? "👑 ADMIN FULL" : (cnt > 0 ? `✅ ${cnt} Active Plan(s)` : "Set 1 FREE");
       } else {
         document.getElementById("dashboard-unlocked-count").textContent = "Set 1 FREE";
@@ -1692,22 +1537,18 @@
       checkAdminLivePayments();
     }
 
-    function isMembershipActive(expiry) {
-      return expiry === "lifetime" || expiry === -1 || (typeof expiry === "number" && expiry > Date.now());
-    }
-
     function isUnitUnlocked(paperKey, unitIdx) {
       if (currentUser && currentUser.isAdmin) return true;
       const u = (currentUser && currentUser.unlocks) || {};
       const now = Date.now();
-      if (isMembershipActive(u.lifetime_combo)) return true;
-      if (paperKey.startsWith("pg_")) return ["pg_1m","pg_6m","pg_1y","pg_life"].some(k => isMembershipActive(u[k]));
-      if (paperKey === "bed_odisha") return ["bed_1m","bed_6m","bed_1y"].some(k => isMembershipActive(u[k]));
-      if (isMembershipActive(u.pro_yearly_combo)) return true;
-      if (paperKey === "paper1" && isMembershipActive(u.paper1_full)) return true;
-      if (paperKey === "paper2_odia" && isMembershipActive(u.paper2_full)) return true;
-      if (isMembershipActive(u[`${paperKey}_full`])) return true;
-      if (isMembershipActive(u[`unit_${paperKey}_${unitIdx}`])) return true;
+      if ((u.lifetime_combo || 0) > now) return true;
+      if (paperKey.startsWith("pg_")) return (u.pg_1m || 0) > now || (u.pg_6m || 0) > now || (u.pg_1y || 0) > now || (u.pg_life || 0) > now;
+      if (paperKey === "bed_odisha") return (u.bed_1m || 0) > now || (u.bed_6m || 0) > now || (u.bed_1y || 0) > now;
+      if ((u.pro_yearly_combo || 0) > now) return true;
+      if (paperKey === "paper1" && (u.paper1_full || 0) > now) return true;
+      if (paperKey === "paper2_odia" && (u.paper2_full || 0) > now) return true;
+      if ((u[`${paperKey}_full`] || 0) > now) return true;
+      if ((u[`unit_${paperKey}_${unitIdx}`] || 0) > now) return true;
       return false;
     }
 
@@ -1715,7 +1556,7 @@
       if (currentUser && currentUser.isAdmin) return true;
       const u = (currentUser && currentUser.unlocks) || {};
       const now = Date.now();
-      return ["plus3_1m","plus3_6m","plus3_1y","plus3_life"].some(k => isMembershipActive(u[k]));
+      return (u.plus3_1m || 0) > now || (u.plus3_6m || 0) > now || (u.plus3_1y || 0) > now || (u.plus3_life || 0) > now;
     }
 
     // 9. PERMANENT MULTI-PART EXTERNAL JSON LOADER (NEVER OVERWRITES OLD SETS!)
@@ -2003,7 +1844,6 @@
       setHistoryMap[histKey] = record;
       if (currentUser) {
         currentUser.setHistory = setHistoryMap;
-        delete currentUser.pass;
         allUsersMap[currentUser.email] = currentUser;
         if (isCloudReady && !currentUser.isAdmin) {
           try { await window._FB_SDK.setDoc(cloudDocRef("users", currentUser.email), currentUser); } catch {}
@@ -2386,17 +2226,9 @@
     async function approvePaymentById(payId) {
       const p = allPaymentsList.find(x => x.id === payId);
       if (!p) return;
-      if (p.status === "approved" || p.approvedAt) {
-        showToast("This payment has already been approved. Membership dates were not changed.", "ℹ️");
-        return;
-      }
-      const plan = PRICING_PLANS[p.planKey] || PRICING_PLANS.unit;
-      const approvedAt = Date.now();
-      const isLifetime = /life|lifetime/i.test(p.planKey || "");
-      const expiry = isLifetime ? "lifetime" : approvedAt + (plan.days || 30) * 86400000;
       p.status = "approved";
-      p.approvedAt = approvedAt;
-      p.membershipExpiry = expiry;
+      const plan = PRICING_PLANS[p.planKey] || PRICING_PLANS.unit;
+      const expiry = Date.now() + (plan.days || 30) * 86400000;
       const unlockKey = p.planKey === "unit" ? `unit_${p.paperKey}_${p.unitIndex || 0}` : p.planKey;
       const email = p.email.toLowerCase();
       const userRec = allUsersMap[email] || { email, name: p.studentName, unlocks: {}, setHistory: {} };
@@ -2418,7 +2250,7 @@
       const planKey = document.getElementById("manual-unlock-plan").value;
       if (!email) { showToast("Enter student email!", "⚠️"); return; }
       const plan = PRICING_PLANS[planKey] || { days: 180 };
-      const expiry = /life|lifetime/i.test(planKey) ? "lifetime" : Date.now() + (plan.days || 30) * 86400000;
+      const expiry = Date.now() + plan.days * 86400000;
       const userRec = allUsersMap[email] || { email, name: email.split("@")[0], unlocks: {}, setHistory: {} };
       userRec.unlocks = { ...(userRec.unlocks || {}), [planKey]: expiry };
       allUsersMap[email] = userRec;
@@ -2426,7 +2258,7 @@
         try { await window._FB_SDK.setDoc(cloudDocRef("users", email), userRec); } catch {}
       }
       renderAdminUsers();
-      showToast(`Membership updated for ${email}.`, "⚡");
+      showToast(`Unlocked ${planKey} permanently for ${email}!`, "⚡");
     }
 
     function renderAdminUsers() {
@@ -2868,16 +2700,7 @@
 
     // 17. BOOTSTRAP
     window.addEventListener("rks-fb-ready", () => initFirebaseCloud());
-    window.addEventListener("popstate", () => {
-      if (activeViewId !== "view-dashboard") handleSmartBack();
-      // Keep browser-back inside the app instead of unexpectedly navigating to Google or another site.
-      window.history.pushState({ rksStudy: true, viewId: activeViewId }, "", window.location.href.split("#")[0]);
-    });
     window.onload = function () {
-      if (window.history?.replaceState && window.history?.pushState) {
-        window.history.replaceState({ rksStudy: true, viewId: "view-dashboard" }, "", window.location.href);
-        window.history.pushState({ rksStudy: true, viewId: "view-dashboard" }, "", window.location.href);
-      }
       renderPgDashboardCards();
       updateExtractorPaperOptions();
       populateAdminPlus2Subjects();
