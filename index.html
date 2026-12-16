@@ -104,6 +104,7 @@
   <div id="admin-payment-alert-bar" class="hidden relative z-40 bg-gradient-to-r from-rose-600 via-red-600 to-rose-700 text-white text-xs sm:text-sm py-2.5 px-4 font-bold flex flex-wrap items-center justify-center gap-3 shadow-lg">
     <span class="animate-pulse">🚨 <span id="admin-alert-text">New student payment proof received!</span></span>
     <button onclick="openAdminDashboard('payments')" class="bg-white text-rose-700 font-black px-3.5 py-1 rounded-lg text-xs shadow">Verify &amp; Approve &rarr;</button>
+    <button onclick="openLatestPendingPaymentPopup()" class="bg-amber-300 text-slate-950 font-black px-3 py-1 rounded-lg text-xs shadow">👁️ View Proof</button>
     <button onclick="playPaymentAlertSound(true)" class="bg-amber-400 text-slate-950 font-black px-3 py-1 rounded-lg text-xs shadow">🔔 Test Sound</button>
     <button onclick="refreshPaymentsFromCloud(true)" class="bg-rose-900/60 text-white font-bold px-3 py-1 rounded-lg text-xs border border-white/30">🔄 Sync Now</button>
   </div>
@@ -188,7 +189,7 @@
               Crack <span class="text-sky-300">UGC NET / JRF</span>, <span class="text-amber-300">+2 / +3 Arts</span> &amp; <span class="text-emerald-300">PG CPET / B.Ed</span>
             </h1>
             <p class="text-xs sm:text-sm text-sky-100/90 max-w-2xl leading-relaxed">
-              Founded by <strong>Rakesh Kumar Sahu</strong>. Permanent Multi-Part <code>questions/*.json</code> &amp; Cloud Question Bank architecture (35 Sets per Unit, 0% repetition, zero overwrite risk), permanent set history, official CHSE +2, +3 (6 Semesters), PG CPET &amp; Odisha B.Ed portals, plus 24/7 <strong>Universal AI Tutor</strong>.
+              Founded by <strong>Rakesh Kumar Sahu</strong>. Permanent Multi-Part <code>questions/*.json</code> &amp; Cloud Question Bank architecture (50 Sets per Unit, 0% repetition, zero overwrite risk), permanent set history, official CHSE +2, +3 (6 Semesters), PG CPET &amp; Odisha B.Ed portals, plus 24/7 <strong>Universal AI Tutor</strong>.
             </p>
             <div class="flex flex-wrap gap-2.5 pt-1">
               <button onclick="openPaperHub('paper1')" class="btn-3d bg-white text-slate-900 font-black text-xs sm:text-sm px-4 py-2.5 rounded-xl">📘 UGC NET Paper 1</button>
@@ -221,10 +222,10 @@
           <div class="space-y-2.5">
             <div class="flex items-center justify-between">
               <div class="w-14 h-14 rounded-2xl bg-gradient-to-br from-blue-600 to-sky-500 text-white text-3xl flex items-center justify-center shadow-lg">📘</div>
-              <span class="bg-sky-100 text-sky-900 text-xs font-black px-3 py-1 rounded-full">10 Units &bull; 35 Sets/Unit</span>
+              <span class="bg-sky-100 text-sky-900 text-xs font-black px-3 py-1 rounded-full">10 Units &bull; 50 Sets/Unit</span>
             </div>
             <h2 class="text-xl font-black text-slate-900">1. UGC NET Paper 1 (General Paper)</h2>
-            <p class="text-xs sm:text-sm text-slate-600">Teaching Aptitude, Research, Comprehension, Communication, Math, Logical Reasoning, DI, ICT, Environment &amp; Higher Education — <strong>35 Sets/Unit</strong> (Multi-Part JSON &amp; Cloud Ready).</p>
+            <p class="text-xs sm:text-sm text-slate-600">Teaching Aptitude, Research, Comprehension, Communication, Math, Logical Reasoning, DI, ICT, Environment &amp; Higher Education — <strong>50 Sets/Unit</strong> (Multi-Part JSON &amp; Cloud Ready).</p>
           </div>
           <div class="flex items-center justify-between pt-3 border-t border-sky-200/70">
             <span class="text-xs font-extrabold text-emerald-700">✅ Set 1 FREE in Every Unit</span>
@@ -239,7 +240,7 @@
               <span class="bg-emerald-100 text-emerald-900 text-xs font-black px-3 py-1 rounded-full">Code 23 &bull; ଓଡ଼ିଆ</span>
             </div>
             <h2 class="text-xl font-black text-slate-900">2A. UGC NET Paper 2 — Odia (ଓଡ଼ିଆ)</h2>
-            <p class="text-xs sm:text-sm text-slate-600">ଭାଷାତତ୍ତ୍ୱ, ପ୍ରାଚୀନ ଓ ମଧ୍ୟଯୁଗୀୟ ସାହିତ୍ୟ, ରୀତିସାହିତ୍ୟ, ଆଧୁନିକ କବିତା, ଉପନ୍ୟାସ, ଗଳ୍ପ, ନାଟକ, ପ୍ରବନ୍ଧ, ସାହିତ୍ୟତତ୍ତ୍ୱ ଓ ଲୋକସାହିତ୍ୟ — <strong>35 Sets/Unit</strong>.</p>
+            <p class="text-xs sm:text-sm text-slate-600">ଭାଷାତତ୍ତ୍ୱ, ପ୍ରାଚୀନ ଓ ମଧ୍ୟଯୁଗୀୟ ସାହିତ୍ୟ, ରୀତିସାହିତ୍ୟ, ଆଧୁନିକ କବିତା, ଉପନ୍ୟାସ, ଗଳ୍ପ, ନାଟକ, ପ୍ରବନ୍ଧ, ସାହିତ୍ୟତତ୍ତ୍ୱ ଓ ଲୋକସାହିତ୍ୟ — <strong>50 Sets/Unit</strong>.</p>
           </div>
           <div class="flex items-center justify-between pt-3 border-t border-sky-200/70">
             <span class="text-xs font-extrabold text-emerald-700">✅ Set 1 FREE in Every Unit</span>
@@ -252,27 +253,27 @@
       <div class="grid sm:grid-cols-3 gap-4">
         <div onclick="openPaperHub('paper2_education')" class="card-3d cursor-pointer rounded-3xl p-5 flex flex-col justify-between gap-3">
           <div class="space-y-1.5">
-            <div class="flex items-center justify-between"><span class="text-3xl">🎓</span><span class="bg-indigo-100 text-indigo-800 text-[10px] font-black px-2.5 py-0.5 rounded-full">Code 09 &bull; 35 Sets/Unit</span></div>
+            <div class="flex items-center justify-between"><span class="text-3xl">🎓</span><span class="bg-indigo-100 text-indigo-800 text-[10px] font-black px-2.5 py-0.5 rounded-full">Code 09 &bull; 50 Sets/Unit</span></div>
             <h3 class="text-base font-black text-slate-900">2B. UGC NET Paper 2 — Education</h3>
-            <p class="text-xs text-slate-600">All 10 NTA Units (35 Sets/Unit) &bull; ₹15/Unit &bull; ₹140/6M &bull; ₹220 Combo &bull; ₹500 Lifetime.</p>
+            <p class="text-xs text-slate-600">All 10 NTA Units (50 Sets/Unit) &bull; ₹15/Unit &bull; ₹140/6M &bull; ₹220 Combo &bull; ₹500 Lifetime.</p>
           </div>
           <span class="text-xs font-black text-indigo-700">Open Education Units &rarr;</span>
         </div>
 
         <div onclick="openPaperHub('paper2_polsci')" class="card-3d cursor-pointer rounded-3xl p-5 flex flex-col justify-between gap-3">
           <div class="space-y-1.5">
-            <div class="flex items-center justify-between"><span class="text-3xl">⚖️</span><span class="bg-sky-100 text-sky-900 text-[10px] font-black px-2.5 py-0.5 rounded-full">Code 02 &bull; 35 Sets/Unit</span></div>
+            <div class="flex items-center justify-between"><span class="text-3xl">⚖️</span><span class="bg-sky-100 text-sky-900 text-[10px] font-black px-2.5 py-0.5 rounded-full">Code 02 &bull; 50 Sets/Unit</span></div>
             <h3 class="text-base font-black text-slate-900">2C. UGC NET Paper 2 — Political Science</h3>
-            <p class="text-xs text-slate-600">All 10 NTA Units (35 Sets/Unit) &bull; ₹15/Unit &bull; ₹140/6M &bull; ₹220 Combo &bull; ₹500 Lifetime.</p>
+            <p class="text-xs text-slate-600">All 10 NTA Units (50 Sets/Unit) &bull; ₹15/Unit &bull; ₹140/6M &bull; ₹220 Combo &bull; ₹500 Lifetime.</p>
           </div>
           <span class="text-xs font-black text-sky-700">Open Pol. Science Units &rarr;</span>
         </div>
 
         <div onclick="openPaperHub('paper2_history')" class="card-3d cursor-pointer rounded-3xl p-5 flex flex-col justify-between gap-3">
           <div class="space-y-1.5">
-            <div class="flex items-center justify-between"><span class="text-3xl">🏛️</span><span class="bg-amber-100 text-amber-900 text-[10px] font-black px-2.5 py-0.5 rounded-full">Code 06 &bull; 35 Sets/Unit</span></div>
+            <div class="flex items-center justify-between"><span class="text-3xl">🏛️</span><span class="bg-amber-100 text-amber-900 text-[10px] font-black px-2.5 py-0.5 rounded-full">Code 06 &bull; 50 Sets/Unit</span></div>
             <h3 class="text-base font-black text-slate-900">2D. UGC NET Paper 2 — History</h3>
-            <p class="text-xs text-slate-600">All 10 NTA Units (35 Sets/Unit) &bull; ₹15/Unit &bull; ₹140/6M &bull; ₹220 Combo &bull; ₹500 Lifetime.</p>
+            <p class="text-xs text-slate-600">All 10 NTA Units (50 Sets/Unit) &bull; ₹15/Unit &bull; ₹140/6M &bull; ₹220 Combo &bull; ₹500 Lifetime.</p>
           </div>
           <span class="text-xs font-black text-amber-800">Open History Units &rarr;</span>
         </div>
@@ -312,8 +313,8 @@
               <span class="bg-purple-700 text-white text-[11px] font-black px-3 py-1 rounded-full uppercase">🎯 CPET ODISHA PG ENTRANCE</span>
               <span class="bg-amber-100 text-amber-900 border border-amber-300 text-[11px] font-black px-3 py-1 rounded-full">₹100/1M &bull; ₹200/6M &bull; ₹300/1Y &bull; ₹499 Lifetime</span>
             </div>
-            <h2 class="text-xl sm:text-2xl font-black text-slate-900 mt-2">🏛️ 5. PG Entrance (CPET Odisha) — 35 Sets/Unit, Notes &amp; PDFs</h2>
-            <p class="text-xs sm:text-sm text-slate-700 mt-0.5">Entrance Syllabus, 35 Practice Sets per Unit, Study Notes &amp; PDFs for <strong>Odia (ଓଡ଼ିଆ), Political Science (PSC), Education &amp; History</strong>.</p>
+            <h2 class="text-xl sm:text-2xl font-black text-slate-900 mt-2">🏛️ 5. PG Entrance (CPET Odisha) — 50 Sets/Unit, Notes &amp; PDFs</h2>
+            <p class="text-xs sm:text-sm text-slate-700 mt-0.5">Entrance Syllabus, 50 Practice Sets per Unit, Study Notes &amp; PDFs for <strong>Odia (ଓଡ଼ିଆ), Political Science (PSC), Education &amp; History</strong>.</p>
           </div>
           <button onclick="openPaymentModal('pg_1m', 'pg_odia')" class="btn-3d bg-purple-700 hover:bg-purple-800 text-white font-black text-xs px-4 py-2.5 rounded-xl shrink-0">🔓 Unlock PG Entrance</button>
         </div>
@@ -455,7 +456,7 @@
         <div>
           <span class="bg-purple-700 text-white text-[11px] font-black px-3 py-1 rounded-full uppercase">🎯 CPET ODISHA PG ENTRANCE</span>
           <h2 id="pg-hub-title" class="text-xl sm:text-2xl font-black text-slate-900 mt-1.5">PG Entrance (CPET)</h2>
-          <p class="text-xs sm:text-sm text-slate-600">₹100/1M &bull; ₹200/6M &bull; ₹300/1Y &bull; ₹499 Lifetime &bull; 35 Practice Sets/Unit + Notes &amp; PDFs.</p>
+          <p class="text-xs sm:text-sm text-slate-600">₹100/1M &bull; ₹200/6M &bull; ₹300/1Y &bull; ₹499 Lifetime &bull; 50 Practice Sets/Unit + Notes &amp; PDFs.</p>
         </div>
         <div class="flex flex-wrap gap-2">
           <button onclick="openPaymentModal('pg_1m', activePaperKey)" class="btn-3d bg-purple-700 text-white font-black text-xs px-4 py-2.5 rounded-xl">🔓 Unlock PG Entrance</button>
@@ -470,7 +471,7 @@
         <div id="pg-notes-pdf-box" class="grid md:grid-cols-2 gap-4"></div>
       </div>
       <div class="space-y-3">
-        <h3 class="text-base sm:text-lg font-black text-slate-900">📝 Entrance Syllabus Units &amp; 35 Practice Sets / Unit</h3>
+        <h3 class="text-base sm:text-lg font-black text-slate-900">📝 Entrance Syllabus Units &amp; 50 Practice Sets / Unit</h3>
         <div id="pg-units-grid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4"></div>
       </div>
     </section>
@@ -497,7 +498,7 @@
         <div>
           <span id="hub-paper-badge" class="bg-sky-600 text-white text-[11px] font-black px-3 py-1 rounded-full uppercase">PAPER 1</span>
           <h2 id="hub-paper-title" class="text-xl sm:text-2xl font-black text-slate-900 mt-1.5">UGC NET Paper 1 Units</h2>
-          <p class="text-xs sm:text-sm text-slate-600">Select any unit to open its 35 practice sets (auto-merges <code>questions/*.json</code> + <code>_part2..part7.json</code> &amp; Cloud).</p>
+          <p class="text-xs sm:text-sm text-slate-600">Select any unit to open its 50 practice sets (auto-merges <code>questions/*.json</code> + <code>_part2..part15.json</code> &amp; Cloud).</p>
         </div>
         <div class="flex flex-wrap gap-2">
           <button id="hub-unlock-paper-btn" class="btn-3d bg-indigo-600 text-white font-black text-xs px-4 py-2.5 rounded-xl">🔓 Unlock Full Paper (₹140/6M)</button>
@@ -507,15 +508,15 @@
       <div id="hub-units-grid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4"></div>
     </section>
 
-    <!-- ==================== VIEW 3: UNIT SETS LIST (35 SETS) ==================== -->
+    <!-- ==================== VIEW 3: UNIT SETS LIST (50 SETS) ==================== -->
     <section id="view-unit-sets" class="hidden space-y-5">
       <div class="glass-water rounded-3xl p-5 sm:p-6 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
         <div>
           <button onclick="backToPaperHub()" class="text-xs font-extrabold text-sky-700 hover:underline mb-1">&larr; Back to Units</button>
           <h2 id="sets-unit-title" class="text-xl sm:text-2xl font-black text-slate-900">Unit 1</h2>
-          <p id="sets-unit-sub" class="text-xs sm:text-sm text-slate-600">35 Sets &bull; Permanent Multi-Part JSON &amp; Cloud</p>
+          <p id="sets-unit-sub" class="text-xs sm:text-sm text-slate-600">50 Sets &bull; Permanent Multi-Part JSON &amp; Cloud</p>
         </div>
-        <button id="sets-unlock-unit-btn" class="btn-3d bg-amber-400 hover:bg-amber-300 text-slate-950 font-black text-xs sm:text-sm px-4 py-2.5 rounded-xl">🔓 Unlock All 35 Sets (₹15 / 1M)</button>
+        <button id="sets-unlock-unit-btn" class="btn-3d bg-amber-400 hover:bg-amber-300 text-slate-950 font-black text-xs sm:text-sm px-4 py-2.5 rounded-xl">🔓 Unlock All 50 Sets (₹15 / 1M)</button>
       </div>
       <div id="sets-grid" class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 lg:grid-cols-7 gap-3"></div>
     </section>
@@ -701,7 +702,7 @@
       <div id="admin-panel-extractor" class="hidden space-y-5">
         <div class="bg-gradient-to-r from-rose-50 to-amber-50 border-2 border-rose-400 rounded-3xl p-4 sm:p-5 flex flex-col md:flex-row md:items-center justify-between gap-3 shadow-sm">
           <div>
-            <span class="bg-rose-600 text-white text-[10px] font-black px-2.5 py-0.5 rounded-full uppercase">🧹 1-CLICK CLOUD CLEANER (ALL 35 SETS = 0 Qs)</span>
+            <span class="bg-rose-600 text-white text-[10px] font-black px-2.5 py-0.5 rounded-full uppercase">🧹 1-CLICK CLOUD CLEANER (ALL 50 SETS = 0 Qs)</span>
             <h3 class="text-sm sm:text-base font-black text-rose-950 mt-1">Clear Old Firebase Cloud Questions (Student Accounts &amp; Memberships 100% Safe)</h3>
             <p class="text-[11px] text-rose-800 font-semibold">Built-in questions are ALREADY 0 in this file! Tap below once to also wipe old Firebase Cloud questions so every set is 100% EMPTY.</p>
           </div>
@@ -715,7 +716,7 @@
           <div class="flex flex-wrap items-center justify-between gap-2">
             <div>
               <h3 class="text-lg font-black text-slate-900">📂 Permanent Multi-Part <code>questions/</code> JSON Folder &amp; Question Upgrader</h3>
-              <p class="text-xs text-slate-600">Auto-Merges: <code id="ext-json-path-preview" class="bg-sky-100 text-sky-900 font-black px-2 py-0.5 rounded">questions/paper1_u1.json + _part2..part7.json</code></p>
+              <p class="text-xs text-slate-600">Auto-Merges: <code id="ext-json-path-preview" class="bg-sky-100 text-sky-900 font-black px-2 py-0.5 rounded">questions/paper1_u1.json + _part2..part15.json</code></p>
             </div>
             <button type="button" onclick="testLoadExternalJsonForSelectedUnit()" class="btn-3d bg-white border border-sky-300 text-sky-900 font-black text-xs px-3.5 py-2 rounded-xl">🔄 Test Load GitHub JSON Parts</button>
           </div>
@@ -734,12 +735,12 @@
               <option value="bed_odisha">Odisha State B.Ed Entrance</option>
             </select>
             <select id="ext-unit-select" onchange="updateExternalJsonPathPreview()" class="px-3 py-2.5 rounded-xl border border-slate-300 bg-white text-xs font-bold"></select>
-            <button type="button" onclick="downloadSelectedUnitJsonFile()" class="btn-3d bg-sky-600 text-white font-black text-xs px-3 py-2.5 rounded-xl">⬇️ Download Unit JSON (35 Sets)</button>
+            <button type="button" onclick="downloadSelectedUnitJsonFile()" class="btn-3d bg-sky-600 text-white font-black text-xs px-3 py-2.5 rounded-xl">⬇️ Download Unit JSON (50 Sets)</button>
             <button type="button" onclick="downloadSelectedCourseAllUnitsJson()" class="btn-3d bg-indigo-600 text-white font-black text-xs px-3 py-2.5 rounded-xl">📦 Download Course JSON</button>
           </div>
 
           <div id="ext-status-log" class="text-xs font-semibold text-slate-700 bg-sky-50 border border-sky-200 rounded-xl p-3">
-            Permanent Multi-Part Loader Active — automatically merges <code>_uX.json</code> + <code>_uX_part2.json</code> ... <code>_uX_part7.json</code> so old sets NEVER get overwritten!
+            Permanent Multi-Part Loader Active — automatically merges <code>_uX.json</code> + <code>_uX_part2.json</code> ... <code>_uX_part15.json</code> (up to 50 Sets = 500 Qs) so old sets NEVER get overwritten!
           </div>
 
           <div class="flex flex-wrap items-center gap-3 pt-1">
@@ -882,11 +883,15 @@
           <input id="auth-name" type="text" placeholder="Enter your full name" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm" />
         </div>
         <div class="space-y-1">
-          <label class="text-xs font-bold text-slate-700">Gmail / Email ID</label>
-          <input id="auth-email" type="email" required placeholder="yourname@gmail.com" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm" />
+          <label class="text-xs font-bold text-slate-700">Valid Email / Gmail ID</label>
+          <input id="auth-email" type="email" required placeholder="yourname@gmail.com" oninput="checkEmailTypoSuggestion(this.value)" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm" />
+          <div id="auth-email-suggestion" class="hidden text-[11px] font-bold text-amber-800 bg-amber-50 border border-amber-200 rounded-xl px-3 py-1.5 flex items-center justify-between gap-2">
+            <span id="auth-email-suggestion-text"></span>
+            <button type="button" onclick="applyEmailTypoFix()" class="bg-amber-400 text-slate-950 font-black px-2.5 py-0.5 rounded-lg text-[10px] shrink-0">Use Fix</button>
+          </div>
         </div>
         <div class="space-y-1">
-          <label class="text-xs font-bold text-slate-700">Password</label>
+          <label class="text-xs font-bold text-slate-700">Password <span class="text-[10px] font-semibold text-slate-500">(Min 6 chars for new account)</span></label>
           <input id="auth-pass" type="password" required placeholder="Enter password" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm" />
         </div>
         <button id="auth-submit-btn" type="submit" class="btn-3d w-full bg-gradient-to-r from-sky-600 to-indigo-600 text-white font-black text-sm py-3 rounded-xl">Login Now &rarr;</button>
@@ -989,7 +994,7 @@
     const APP_ID = typeof __app_id !== "undefined" ? __app_id : "rks-study-ugc-net";
     const ADMIN_EMAIL = "rakeshkumarsahu9348@gmail.com";
     const ADMIN_PASS = "Rks@8456";
-    const SETS_PER_UNIT = 35;
+    const SETS_PER_UNIT = 50;
 
     let HOSTING_CONFIG = {
       firebaseConfig: null,
@@ -1146,16 +1151,16 @@
     ];
 
     const PRICING_PLANS = {
-      unit: { title: "Single Unit Unlock (All 35 Sets)", amount: 15, validity: "Valid for 1 Month", days: 30, group: "ugc", desc: "Unlocks all 35 Sets in this Unit for 30 days." },
-      paper1_full: { title: "UGC NET Paper 1 Full (All 10 Units)", amount: 140, validity: "Valid for 6 Months", days: 180, group: "ugc", desc: "All 10 Units × 35 Sets of Paper 1 for 6 months." },
-      paper2_full: { title: "UGC NET Paper 2 Full (All 10 Units)", amount: 140, validity: "Valid for 6 Months", days: 180, group: "ugc", desc: "All 10 Units × 35 Sets of your chosen Paper 2 subject for 6 months." },
-      pro_yearly_combo: { title: "Pro 1-Year Combo (Paper 1 + Paper 2)", amount: 220, validity: "Valid for 1 Full Year", days: 365, group: "ugc", desc: "Complete Paper 1 + Paper 2 (All 20 Units × 35 Sets) for 1 year." },
+      unit: { title: "Single Unit Unlock (All 50 Sets)", amount: 15, validity: "Valid for 1 Month", days: 30, group: "ugc", desc: "Unlocks all 50 Sets in this Unit for 30 days." },
+      paper1_full: { title: "UGC NET Paper 1 Full (All 10 Units)", amount: 140, validity: "Valid for 6 Months", days: 180, group: "ugc", desc: "All 10 Units × 50 Sets of Paper 1 for 6 months." },
+      paper2_full: { title: "UGC NET Paper 2 Full (All 10 Units)", amount: 140, validity: "Valid for 6 Months", days: 180, group: "ugc", desc: "All 10 Units × 50 Sets of your chosen Paper 2 subject for 6 months." },
+      pro_yearly_combo: { title: "Pro 1-Year Combo (Paper 1 + Paper 2)", amount: 220, validity: "Valid for 1 Full Year", days: 365, group: "ugc", desc: "Complete Paper 1 + Paper 2 (All 20 Units × 50 Sets) for 1 year." },
       lifetime_combo: { title: "Lifetime VIP Combo (All UGC NET Updates)", amount: 500, validity: "Lifetime Validity", days: 36500, group: "ugc", desc: "Lifetime access to Paper 1 + All Paper 2 subjects & all future questions!" },
       plus3_1m: { title: "+3 Graduation (6 Semesters) — 1 Month", amount: 50, validity: "Valid for 1 Month", days: 30, group: "plus3", desc: "All 5 Subjects × 6 Semesters Notes, Q&A & PDFs." },
       plus3_6m: { title: "+3 Graduation (6 Semesters) — 6 Months", amount: 180, validity: "Valid for 6 Months", days: 180, group: "plus3", desc: "All 5 Subjects × 6 Semesters for 6 months." },
       plus3_1y: { title: "+3 Graduation (6 Semesters) — 1 Year", amount: 250, validity: "Valid for 1 Year", days: 365, group: "plus3", desc: "All 5 Subjects × 6 Semesters for 1 year." },
       plus3_life: { title: "+3 Graduation (6 Semesters) — Lifetime", amount: 400, validity: "Lifetime Validity", days: 36500, group: "plus3", desc: "Permanent Lifetime access to all +3 courses & updates!" },
-      pg_1m: { title: "PG Entrance (CPET Odisha) — 1 Month", amount: 100, validity: "Valid for 1 Month", days: 30, group: "pg", desc: "All 4 PG Entrance Subjects (35 Sets/Unit + Notes & PDFs)." },
+      pg_1m: { title: "PG Entrance (CPET Odisha) — 1 Month", amount: 100, validity: "Valid for 1 Month", days: 30, group: "pg", desc: "All 4 PG Entrance Subjects (50 Sets/Unit + Notes & PDFs)." },
       pg_6m: { title: "PG Entrance (CPET Odisha) — 6 Months", amount: 200, validity: "Valid for 6 Months", days: 180, group: "pg", desc: "6 Months complete PG Entrance CPET preparation." },
       pg_1y: { title: "PG Entrance (CPET Odisha) — 1 Year", amount: 300, validity: "Valid for 1 Year", days: 365, group: "pg", desc: "1 Year complete PG Entrance CPET preparation." },
       pg_life: { title: "PG Entrance (CPET Odisha) — Lifetime", amount: 499, validity: "Lifetime Validity", days: 36500, group: "pg", desc: "Lifetime access to all PG CPET subjects, sets & PDFs!" },
@@ -1191,7 +1196,8 @@
     let setHistoryMap = {};
     let shownPopupIds = new Set();
     let livePopupPaymentId = null;
-
+    let failedLoginAttempts = {};
+    let pendingEmailFix = "";
     let activeViewId = "view-dashboard";
     let activePaperKey = "paper1";
     let activeUnitIndex = 0;
@@ -1241,6 +1247,7 @@
       try {
         const AudioCtx = window.AudioContext || window.webkitAudioContext;
         const ctx = new AudioCtx();
+        if (ctx.state === "suspended") ctx.resume();
         const notes = [880, 1174.66, 1318.51];
         notes.forEach((freq, i) => {
           const osc = ctx.createOscillator();
@@ -1257,6 +1264,81 @@
         if (isTest) showToast("🔔 Payment alert sound is active!", "🔔");
       } catch {
         if (isTest) showToast("Sound ready after screen tap.", "🔔");
+      }
+    }
+
+    function triggerBrowserPaymentNotification(title, body) {
+      try {
+        if (!("Notification" in window)) return;
+        if (Notification.permission === "granted") {
+          new Notification(title, { body, icon: "https://rakeshkumarsahu9348-lang.github.io/rks-study/logo.png" });
+        } else if (Notification.permission === "default") {
+          Notification.requestPermission().then(perm => {
+            if (perm === "granted") {
+              new Notification(title, { body, icon: "https://rakeshkumarsahu9348-lang.github.io/rks-study/logo.png" });
+            }
+          }).catch(() => {});
+        }
+      } catch {}
+    }
+
+    // Email validation, disposable domain blocking & typo suggestion helper
+    const DISPOSABLE_DOMAINS = new Set([
+      "tempmail.com", "10minutemail.com", "mailinator.com", "guerrillamail.com",
+      "yopmail.com", "trashmail.com", "temp-mail.org", "fakeinbox.com", "sharklasers.com"
+    ]);
+    const COMMON_DOMAIN_TYPOS = {
+      "gmial.com": "gmail.com",
+      "gamil.com": "gmail.com",
+      "gmai.com": "gmail.com",
+      "gmail.co": "gmail.com",
+      "gmail.con": "gmail.com",
+      "gmaill.com": "gmail.com",
+      "yaho.com": "yahoo.com",
+      "yahooo.com": "yahoo.com",
+      "outlok.com": "outlook.com",
+      "hotmal.com": "hotmail.com"
+    };
+
+    function validateStrictEmail(email) {
+      const clean = String(email || "").trim().toLowerCase();
+      const emailRegex = /^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$/;
+      if (!emailRegex.test(clean)) {
+        return { ok: false, reason: "Please enter a valid email address (e.g. name@gmail.com)." };
+      }
+      const [localPart, domain] = clean.split("@");
+      if (!localPart || localPart.length < 2 || localPart.startsWith(".") || localPart.endsWith(".") || localPart.includes("..")) {
+        return { ok: false, reason: "Invalid email username format. Please check your email ID." };
+      }
+      if (DISPOSABLE_DOMAINS.has(domain)) {
+        return { ok: false, reason: `Temporary/disposable email (${domain}) is not allowed. Please use a valid personal or institutional email.` };
+      }
+      return { ok: true, email: clean };
+    }
+
+    function checkEmailTypoSuggestion(rawVal) {
+      const box = document.getElementById("auth-email-suggestion");
+      const txt = document.getElementById("auth-email-suggestion-text");
+      if (!box || !txt) return;
+      const val = String(rawVal || "").trim().toLowerCase();
+      const parts = val.split("@");
+      if (parts.length === 2 && COMMON_DOMAIN_TYPOS[parts[1]]) {
+        const fixed = `${parts[0]}@${COMMON_DOMAIN_TYPOS[parts[1]]}`;
+        pendingEmailFix = fixed;
+        txt.textContent = `Did you mean ${fixed}?`;
+        box.classList.remove("hidden");
+      } else {
+        pendingEmailFix = "";
+        box.classList.add("hidden");
+      }
+    }
+
+    function applyEmailTypoFix() {
+      if (!pendingEmailFix) return;
+      const inp = document.getElementById("auth-email");
+      if (inp) {
+        inp.value = pendingEmailFix;
+        checkEmailTypoSuggestion(pendingEmailFix);
       }
     }
 
@@ -1449,13 +1531,31 @@
 
     async function handleAuthSubmit(e) {
       e.preventDefault();
-      const email = (document.getElementById("auth-email").value || "").trim().toLowerCase();
+      const rawEmail = (document.getElementById("auth-email").value || "").trim().toLowerCase();
       const pass = (document.getElementById("auth-pass").value || "").trim();
       const name = (document.getElementById("auth-name").value || "").trim();
       const errBox = document.getElementById("auth-error-box");
       errBox.classList.add("hidden");
 
+      const emailCheck = validateStrictEmail(rawEmail);
+      if (!emailCheck.ok) {
+        errBox.textContent = emailCheck.reason;
+        errBox.classList.remove("hidden");
+        return;
+      }
+      const email = emailCheck.email;
+
+      // Rate-limit / cooldown guard after repeated wrong passwords
+      const lockInfo = failedLoginAttempts[email];
+      if (lockInfo && lockInfo.lockedUntil && Date.now() < lockInfo.lockedUntil) {
+        const secLeft = Math.ceil((lockInfo.lockedUntil - Date.now()) / 1000);
+        errBox.textContent = `Too many failed login attempts. Please wait ${secLeft}s before trying again.`;
+        errBox.classList.remove("hidden");
+        return;
+      }
+
       if (email === ADMIN_EMAIL && pass === ADMIN_PASS) {
+        delete failedLoginAttempts[email];
         currentUser = { email, name: "Rakesh Kumar Sahu", isAdmin: true, unlocks: { lifetime_combo: Date.now() + 9e12 }, setHistory: setHistoryMap };
         updateAuthUI();
         closeAuthModal();
@@ -1472,12 +1572,22 @@
 
       const existing = allUsersMap[email];
       if (authMode === "register") {
+        if (!name || name.length < 2) {
+          errBox.textContent = "Please enter your full name (at least 2 characters).";
+          errBox.classList.remove("hidden");
+          return;
+        }
+        if (pass.length < 6) {
+          errBox.textContent = "Password must be at least 6 characters long for account security.";
+          errBox.classList.remove("hidden");
+          return;
+        }
         if (existing && existing.pass) {
           errBox.textContent = "This email is already registered. Please Login.";
           errBox.classList.remove("hidden");
           return;
         }
-        const userObj = mergeUserRecords(existing || {}, { email, name: name || email.split("@")[0], pass, isAdmin: false, createdAt: Date.now(), unlocks: existing?.unlocks || {}, setHistory: existing?.setHistory || {} });
+        const userObj = mergeUserRecords(existing || {}, { email, name, pass, isAdmin: false, createdAt: Date.now(), unlocks: existing?.unlocks || {}, setHistory: existing?.setHistory || {} });
         allUsersMap[email] = userObj;
         currentUser = userObj;
         setHistoryMap = userObj.setHistory || {};
@@ -1492,15 +1602,21 @@
         showToast(`Account created! Welcome, ${userObj.name}!`, "🎉");
       } else {
         if (!existing || !existing.pass) {
-          errBox.textContent = "Account not found. Tap 'Create Account' first.";
+          errBox.textContent = "Account not found. Tap 'Create Account' first with a valid email.";
           errBox.classList.remove("hidden");
           return;
         }
         if (existing.pass !== pass) {
-          errBox.textContent = "Incorrect password. Please try again.";
+          const curCount = ((failedLoginAttempts[email] && failedLoginAttempts[email].count) || 0) + 1;
+          const lockedUntil = curCount >= 5 ? Date.now() + 30000 : 0;
+          failedLoginAttempts[email] = { count: curCount, lockedUntil };
+          errBox.textContent = lockedUntil
+            ? "Incorrect password (5 attempts). Please wait 30 seconds and try again."
+            : `Incorrect password (Attempt ${curCount}/5). Please try again.`;
           errBox.classList.remove("hidden");
           return;
         }
+        delete failedLoginAttempts[email];
         currentUser = existing;
         setHistoryMap = existing.setHistory || {};
         updateAuthUI();
@@ -1559,7 +1675,7 @@
       return (u.plus3_1m || 0) > now || (u.plus3_6m || 0) > now || (u.plus3_1y || 0) > now || (u.plus3_life || 0) > now;
     }
 
-    // 9. PERMANENT MULTI-PART EXTERNAL JSON LOADER (NEVER OVERWRITES OLD SETS!)
+    // 9. PERMANENT MULTI-PART EXTERNAL JSON LOADER (SUPPORTS UP TO 50 SETS = 500 Qs!)
     function getExternalJsonPath(paperKey, unitIdx) {
       return `questions/${paperKey}_u${unitIdx + 1}.json`;
     }
@@ -1576,7 +1692,12 @@
         `${base}_part7.json`,
         `${base}_part8.json`,
         `${base}_part9.json`,
-        `${base}_part10.json`
+        `${base}_part10.json`,
+        `${base}_part11.json`,
+        `${base}_part12.json`,
+        `${base}_part13.json`,
+        `${base}_part14.json`,
+        `${base}_part15.json`
       ];
     }
 
@@ -1637,7 +1758,7 @@
       return combined.length;
     }
 
-    // 10. PAPER HUB & 35-SET VIEW
+    // 10. PAPER HUB & 50-SET VIEW
     function openPaperHub(paperKey) {
       activePaperKey = paperKey;
       const meta = PAPER_META[paperKey] || { badge: paperKey, title: paperKey, fullPlan: "paper1_full" };
@@ -1653,7 +1774,7 @@
           <div onclick="openUnitSets('${paperKey}', ${idx})" class="card-3d cursor-pointer rounded-3xl p-5 flex flex-col justify-between gap-3">
             <div class="space-y-1.5">
               <div class="flex items-center justify-between">
-                <span class="bg-sky-100 text-sky-900 text-[10px] font-black px-2.5 py-0.5 rounded-full">35 Sets Ready</span>
+                <span class="bg-sky-100 text-sky-900 text-[10px] font-black px-2.5 py-0.5 rounded-full">50 Sets Ready</span>
                 <span class="text-[11px] font-black ${count > 0 ? 'text-emerald-700' : 'text-slate-500'}">${count > 0 ? `${count} Qs Loaded` : '📭 0 Qs (Empty)'}</span>
               </div>
               <h3 class="text-base font-black text-slate-900">${escapeHtml(u.title)}</h3>
@@ -1661,7 +1782,7 @@
             </div>
             <div class="flex items-center justify-between pt-2 border-t border-sky-200/70">
               <span class="text-[11px] font-extrabold ${unlocked ? 'text-emerald-700' : 'text-amber-700'}">${unlocked ? '✅ Unlocked' : '🆓 Set 1 Free'}</span>
-              <span class="text-xs font-black text-sky-700">Open 35 Sets &rarr;</span>
+              <span class="text-xs font-black text-sky-700">Open 50 Sets &rarr;</span>
             </div>
           </div>
         `;
@@ -1697,7 +1818,7 @@
       } else {
         unlockBtn.classList.remove("hidden");
         const pKey = paperKey.startsWith("pg_") ? "pg_1m" : (paperKey === "bed_odisha" ? "bed_1m" : "unit");
-        unlockBtn.textContent = pKey === "unit" ? "🔓 Unlock All 35 Sets (₹15 / 1M)" : "🔓 Unlock Full Course";
+        unlockBtn.textContent = pKey === "unit" ? "🔓 Unlock All 50 Sets (₹15 / 1M)" : "🔓 Unlock Full Course";
         unlockBtn.onclick = () => openPaymentModal(pKey, paperKey, unitIdx);
       }
 
@@ -1980,10 +2101,10 @@
 
     function renderPgDashboardCards() {
       const items = [
-        { key: "pg_odia", icon: "📗", title: "PG Entrance — Odia (ଓଡ଼ିଆ)", desc: "6 Entrance Units • 35 Sets/Unit + Notes & PDFs" },
-        { key: "pg_polsci", icon: "⚖️", title: "PG Entrance — Political Science", desc: "5 Entrance Units • 35 Sets/Unit + Notes & PDFs" },
-        { key: "pg_education", icon: "🎓", title: "PG Entrance — Education", desc: "5 Entrance Units • 35 Sets/Unit + Notes & PDFs" },
-        { key: "pg_history", icon: "🏛️", title: "PG Entrance — History", desc: "5 Entrance Units • 35 Sets/Unit + Notes & PDFs" }
+        { key: "pg_odia", icon: "📗", title: "PG Entrance — Odia (ଓଡ଼ିଆ)", desc: "6 Entrance Units • 50 Sets/Unit + Notes & PDFs" },
+        { key: "pg_polsci", icon: "⚖️", title: "PG Entrance — Political Science", desc: "5 Entrance Units • 50 Sets/Unit + Notes & PDFs" },
+        { key: "pg_education", icon: "🎓", title: "PG Entrance — Education", desc: "5 Entrance Units • 50 Sets/Unit + Notes & PDFs" },
+        { key: "pg_history", icon: "🏛️", title: "PG Entrance — History", desc: "5 Entrance Units • 50 Sets/Unit + Notes & PDFs" }
       ];
       document.getElementById("pg-subjects-grid").innerHTML = items.map(it => `
         <div onclick="openPgHub('${it.key}')" class="card-3d cursor-pointer rounded-3xl p-4 space-y-2">
@@ -2013,7 +2134,7 @@
       `;
       document.getElementById("pg-units-grid").innerHTML = (PAPER_UNITS[paperKey] || []).map((u, idx) => `
         <div onclick="openUnitSets('${paperKey}', ${idx})" class="card-3d cursor-pointer rounded-3xl p-5 space-y-2">
-          <div class="flex justify-between text-[10px] font-black"><span class="bg-purple-100 text-purple-900 px-2 py-0.5 rounded-full">35 Sets</span><span class="text-slate-500">${getMergedUnitPool(paperKey, idx).length} Qs</span></div>
+          <div class="flex justify-between text-[10px] font-black"><span class="bg-purple-100 text-purple-900 px-2 py-0.5 rounded-full">50 Sets</span><span class="text-slate-500">${getMergedUnitPool(paperKey, idx).length} Qs</span></div>
           <h4 class="text-sm font-black text-slate-900">${escapeHtml(u.title)}</h4>
           <p class="text-xs text-slate-600">${escapeHtml(u.desc)}</p>
         </div>
@@ -2036,7 +2157,7 @@
             </div>
             <div class="flex gap-2 pt-2 border-t border-teal-100">
               <button onclick="${(idx === 0 || unlocked) ? `openCourseUnitModal('${docKey}', '${escapeHtml(u.title)}', 'ODISHA STATE B.ED')` : `openPaymentModal('bed_1m', 'bed_odisha')`}" class="btn-3d flex-1 bg-teal-600 text-white font-black text-[11px] py-2 rounded-xl">📝 Short Q&amp;A &amp; PDFs</button>
-              <button onclick="openUnitSets('bed_odisha', ${idx})" class="btn-3d flex-1 bg-sky-600 text-white font-black text-[11px] py-2 rounded-xl">🎯 35 Practice Sets</button>
+              <button onclick="openUnitSets('bed_odisha', ${idx})" class="btn-3d flex-1 bg-sky-600 text-white font-black text-[11px] py-2 rounded-xl">🎯 50 Practice Sets</button>
             </div>
           </div>
         `;
@@ -2093,15 +2214,31 @@
     async function submitPaymentProof() {
       const fileInput = document.getElementById("pay-screenshot-input");
       const utr = (document.getElementById("pay-utr-input").value || "").trim();
+      const submitBtn = document.getElementById("pay-submit-btn");
       const plan = PRICING_PLANS[currentPayContext.planKey] || PRICING_PLANS.unit;
+
+      if (!fileInput.files || !fileInput.files[0]) {
+        showToast("Please attach your payment screenshot first!", "⚠️");
+        return;
+      }
+
+      if (submitBtn) {
+        submitBtn.disabled = true;
+        submitBtn.textContent = "⏳ Recording Proof...";
+      }
+
       let imgData = "";
-      if (fileInput.files && fileInput.files[0]) {
-        imgData = await new Promise(res => {
+      try {
+        imgData = await new Promise((res, rej) => {
           const r = new FileReader();
           r.onload = () => res(r.result);
+          r.onerror = () => rej(new Error("File read failed"));
           r.readAsDataURL(fileInput.files[0]);
         });
+      } catch {
+        imgData = "";
       }
+
       const payId = "pay_" + Date.now();
       const payObj = {
         id: payId,
@@ -2113,17 +2250,39 @@
         planTitle: plan.title,
         amount: plan.amount,
         utr: utr || "Screenshot Attached",
-        screenshot: imgData.length < 700000 ? imgData : "",
+        screenshot: imgData.length < 750000 ? imgData : "",
         status: "pending",
         createdAt: Date.now()
       };
+
       allPaymentsList.unshift(payObj);
+      allNotifsList.unshift({
+        id: "notif_" + Date.now(),
+        text: `💳 Payment Received: ${payObj.studentName} (${payObj.email}) — ₹${payObj.amount} for ${payObj.planTitle} [UTR: ${payObj.utr}]`,
+        createdAt: Date.now(),
+        read: false
+      });
+
       if (isCloudReady) {
-        try { await window._FB_SDK.setDoc(cloudDocRef("payments", payId), payObj); } catch {}
+        try {
+          await window._FB_SDK.setDoc(cloudDocRef("payments", payId), payObj);
+          await window._FB_SDK.setDoc(cloudDocRef("notifs", "pay_" + Date.now()), {
+            text: `Payment proof received from ${payObj.studentName} (${payObj.email}) — ₹${payObj.amount} (${payObj.planTitle})`,
+            createdAt: Date.now(),
+            read: false
+          });
+        } catch {}
       }
+
+      if (submitBtn) {
+        submitBtn.disabled = false;
+        submitBtn.textContent = "✅ Submit Screenshot for Unlock";
+      }
+
       document.getElementById("pay-form-body").classList.add("hidden");
       document.getElementById("pay-success-box").classList.remove("hidden");
-      showToast("Payment proof submitted! Sent to Rakesh Sir.", "✅");
+      checkAdminLivePayments();
+      showToast("Payment proof submitted! Live alert sent to Admin.", "✅");
     }
 
     function sendPaymentWhatsAppAlert() {
@@ -2135,62 +2294,113 @@
 
     // 14. ADMIN DASHBOARD, LIVE ALERTS, 1-CLICK CLOUD CLEANER & JSON EXPORTER
     function openAdminDashboard(tab = "payments") {
-      if (!currentUser || !currentUser.isAdmin) { showToast("Admin login required!", "🔒"); return; }
+      if (!currentUser || !currentUser.isAdmin) {
+        showToast("Admin login required!", "🔒");
+        return;
+      }
       showView("view-admin");
       switchAdminTab(tab);
-      updateExtractorPaperOptions();
-      populateAdminPlus2Subjects();
-      populateAdminUnivTargets();
-      renderAdminPayments();
-      renderAdminNotifs();
-      renderAdminUsers();
-    }
-
-    function openAdminForCourseManager(course, target) {
-      openAdminDashboard("extractor");
-      document.getElementById("admin-univ-course").value = course;
-      populateAdminUnivTargets();
-      if (target) document.getElementById("admin-univ-target").value = target;
-      populateAdminUnivSubUnits();
     }
 
     function switchAdminTab(tab) {
-      ["payments", "users", "cloud", "extractor"].forEach(t => {
-        document.getElementById(`admin-panel-${t}`).classList.toggle("hidden", t !== tab);
-        document.getElementById(`admin-tab-${t}`).className = t === tab
-          ? "btn-3d bg-indigo-600 text-white font-black text-xs sm:text-sm px-4 py-2.5 rounded-xl"
-          : "bg-white border border-sky-200 text-slate-700 font-bold text-xs sm:text-sm px-4 py-2.5 rounded-xl";
+      const tabs = ["payments", "users", "cloud", "extractor"];
+      tabs.forEach(t => {
+        const panel = document.getElementById(`admin-panel-${t}`);
+        const btn = document.getElementById(`admin-tab-${t}`);
+        if (panel) panel.classList.toggle("hidden", t !== tab);
+        if (btn) {
+          btn.className = t === tab
+            ? "btn-3d bg-indigo-600 text-white font-black text-xs sm:text-sm px-4 py-2.5 rounded-xl"
+            : "bg-white border border-sky-200 text-slate-700 font-bold text-xs sm:text-sm px-4 py-2.5 rounded-xl";
+        }
       });
-      if (tab === "extractor") renderExtStatsGrid();
-      if (tab === "users") renderAdminUsers();
+      if (tab === "payments") {
+        renderAdminNotifs();
+        renderAdminPayments();
+      } else if (tab === "users") {
+        renderAdminUsers();
+      } else if (tab === "cloud") {
+        applyBrandingFromConfig();
+      } else if (tab === "extractor") {
+        updateExtractorPaperOptions();
+        populateAdminPlus2Subjects();
+        populateAdminUnivTargets();
+      }
+    }
+
+    function openAdminForCourseManager(courseType, targetKey) {
+      if (!currentUser || !currentUser.isAdmin) {
+        showToast("Admin login required!", "🔒");
+        return;
+      }
+      openAdminDashboard("extractor");
+      const cSel = document.getElementById("admin-univ-course");
+      if (cSel) {
+        cSel.value = courseType;
+        populateAdminUnivTargets();
+        const tSel = document.getElementById("admin-univ-target");
+        if (tSel && targetKey) {
+          tSel.value = targetKey;
+          populateAdminUnivSubUnits();
+        }
+      }
+    }
+
+    function showPaymentPopupForRecord(p) {
+      if (!p) return;
+      livePopupPaymentId = p.id;
+      playPaymentAlertSound(false);
+      triggerBrowserPaymentNotification(
+        `🚨 Payment Received: ₹${p.amount} — ${p.studentName}`,
+        `${p.planTitle} | Email: ${p.email} | UTR: ${p.utr}`
+      );
+      document.getElementById("live-pay-title").textContent = p.planTitle || "New Payment";
+      document.getElementById("live-pay-meta").textContent = `Received: ${new Date(p.createdAt || Date.now()).toLocaleString()}`;
+      document.getElementById("live-pay-student").textContent = p.studentName;
+      document.getElementById("live-pay-email").textContent = p.email;
+      document.getElementById("live-pay-amount").textContent = `₹${p.amount}`;
+      document.getElementById("live-pay-utr").textContent = p.utr;
+      const wrap = document.getElementById("live-pay-img-wrap");
+      if (p.screenshot) {
+        document.getElementById("live-pay-img").src = p.screenshot;
+        wrap.classList.remove("hidden");
+      } else {
+        wrap.classList.add("hidden");
+      }
+      const pop = document.getElementById("live-payment-popup");
+      pop.classList.remove("hidden");
+      pop.classList.add("flex");
+    }
+
+    function openLatestPendingPaymentPopup() {
+      const pending = allPaymentsList.filter(p => p.status === "pending");
+      if (!pending.length) { showToast("No pending payments right now.", "ℹ️"); return; }
+      showPaymentPopupForRecord(pending[0]);
     }
 
     function checkAdminLivePayments() {
+      const alertBar = document.getElementById("admin-payment-alert-bar");
       if (!currentUser || !currentUser.isAdmin) {
-        document.getElementById("admin-payment-alert-bar").classList.add("hidden");
+        if (alertBar) alertBar.classList.add("hidden");
         return;
       }
       const pending = allPaymentsList.filter(p => p.status === "pending");
       const badge = document.getElementById("nav-admin-badge");
-      badge.textContent = pending.length;
-      badge.classList.toggle("hidden", pending.length === 0);
-      document.getElementById("admin-payment-alert-bar").classList.toggle("hidden", pending.length === 0);
+      if (badge) {
+        badge.textContent = pending.length;
+        badge.classList.toggle("hidden", pending.length === 0);
+      }
+      if (alertBar) {
+        alertBar.classList.toggle("hidden", pending.length === 0);
+        const alertText = document.getElementById("admin-alert-text");
+        if (alertText && pending.length > 0) {
+          const latest = pending[0];
+          alertText.textContent = `${pending.length} Pending Payment(s) — Latest: ${latest.studentName} (₹${latest.amount} • ${latest.planTitle})`;
+        }
+      }
       if (pending.length > 0 && !shownPopupIds.has(pending[0].id)) {
         shownPopupIds.add(pending[0].id);
-        livePopupPaymentId = pending[0].id;
-        playPaymentAlertSound(false);
-        const p = pending[0];
-        document.getElementById("live-pay-title").textContent = p.planTitle || "New Payment";
-        document.getElementById("live-pay-student").textContent = p.studentName;
-        document.getElementById("live-pay-email").textContent = p.email;
-        document.getElementById("live-pay-amount").textContent = `₹${p.amount}`;
-        document.getElementById("live-pay-utr").textContent = p.utr;
-        const wrap = document.getElementById("live-pay-img-wrap");
-        if (p.screenshot) { document.getElementById("live-pay-img").src = p.screenshot; wrap.classList.remove("hidden"); }
-        else wrap.classList.add("hidden");
-        const pop = document.getElementById("live-payment-popup");
-        pop.classList.remove("hidden");
-        pop.classList.add("flex");
+        showPaymentPopupForRecord(pending[0]);
       }
     }
 
@@ -2346,7 +2556,7 @@
     function updateExternalJsonPathPreview() {
       const p = document.getElementById("ext-paper-select").value;
       const u = Number(document.getElementById("ext-unit-select").value) || 0;
-      document.getElementById("ext-json-path-preview").textContent = `${getExternalJsonPath(p, u)} + _part2..part7.json`;
+      document.getElementById("ext-json-path-preview").textContent = `${getExternalJsonPath(p, u)} + _part2..part15.json`;
     }
 
     function renderExtStatsGrid() {
@@ -2371,7 +2581,7 @@
         try { await window._FB_SDK.setDoc(cloudDocRef("custom_qbank", `${p}_u${uIdx}`), { paperKey: p, unitIdx: uIdx, questions: [], updatedAt: Date.now() }); } catch {}
       }
       renderExtStatsGrid();
-      document.getElementById("ext-status-log").textContent = `🧹 Cleared ${p} Unit ${uIdx + 1}! All 35 sets are now 0 Qs (100% Empty).`;
+      document.getElementById("ext-status-log").textContent = `🧹 Cleared ${p} Unit ${uIdx + 1}! All 50 sets are now 0 Qs (100% Empty).`;
       showToast(`🧹 ${p} Unit ${uIdx + 1} cleared (0 Qs)!`, "✅");
     }
 
@@ -2401,7 +2611,7 @@
       }
       btn.textContent = "🗑️ Clear ALL Units (0 Qs Everywhere)";
       renderExtStatsGrid();
-      document.getElementById("ext-status-log").textContent = "🧹 ALL units cleared! Every unit & all 35 sets are now 100% EMPTY (0 Qs). Student accounts & memberships are 100% safe.";
+      document.getElementById("ext-status-log").textContent = "🧹 ALL units cleared! Every unit & all 50 sets are now 100% EMPTY (0 Qs). Student accounts & memberships are 100% safe.";
       showToast("🧹 All questions cleared everywhere (0 Qs)!", "✅");
     }
 
@@ -2436,8 +2646,8 @@
       const p = document.getElementById("ext-paper-select").value;
       const obj = { app: "RKS study", paperKey: p, units: {} };
       (PAPER_UNITS[p] || []).forEach((_, idx) => { obj.units[`u${idx + 1}`] = build30SetJsonObject(p, idx); });
-      triggerJsonDownload(`${p}_all_units_35sets.json`, obj);
-      showToast(`Downloaded ${p}_all_units_35sets.json!`, "📦");
+      triggerJsonDownload(`${p}_all_units_50sets.json`, obj);
+      showToast(`Downloaded ${p}_all_units_50sets.json!`, "📦");
     }
 
     async function testLoadExternalJsonForSelectedUnit() {
