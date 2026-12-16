@@ -2,936 +2,1060 @@
 "app": "RKS study (UGC/NET/JRF)",
 "paperKey": "paper1",
 "unitNumber": 9,
-"unitTitle": "Unit 9: People, Development & Environment (Part 2: Sets 21-35 = 150 Unique MCQs)",
+"unitTitle": "Unit 9: People, Development & Environment (Part 2: 170 Unique MCQs)",
 "sets": {
+"19": [
+{
+"q": "Which international convention adopted in 1979 focuses on the conservation of migratory species of wild animals across national boundaries?",
+"opts": ["Bonn Convention (CMS)", "Basel Convention", "Vienna Convention", "Stockholm Convention"],
+"ans": 0,
+"tag": "International Conventions"
+},
+{
+"q": "The Stockholm Convention (2001) is a global treaty aimed at eliminating or restricting the production and use of:",
+"opts": ["Persistent Organic Pollutants (POPs)", "Solar Photovoltaic Cells", "Organic Compost", "Biodegradable Paper"],
+"ans": 0,
+"tag": "Chemical Treaties"
+},
+{
+"q": "Which UN protocol adopted in 2010 governs access to genetic resources and the fair and equitable sharing of benefits arising from their utilization?",
+"opts": ["Nagoya Protocol", "Kyoto Protocol", "Montreal Protocol", "Geneva Protocol"],
+"ans": 0,
+"tag": "Biodiversity Governance"
+},
+{
+"q": "The Cartagena Protocol on Biosafety (2000) is a supplementary agreement to the Convention on Biological Diversity dealing primarily with:",
+"opts": ["Safe transboundary handling and use of Living Modified Organisms (LMOs / GMOs)", "Marine oil spills", "Nuclear disarmament", "Aviation carbon taxes"],
+"ans": 0,
+"tag": "Biosafety"
+},
+{
+"q": "Which global treaty adopted in 2013 is named after a Japanese city and aims to protect human health and the environment from anthropogenic emissions of Mercury?",
+"opts": ["Minamata Convention on Mercury", "Kyoto Protocol", "Osaka Accord", "Sendai Framework"],
+"ans": 0,
+"tag": "Heavy Metal Treaties"
+},
+{
+"q": "What is 'REDD+' in global climate change negotiations under the UNFCCC?",
+"opts": ["Reducing Emissions from Deforestation and Forest Degradation in developing countries, plus conservation and sustainable forest management", "Renewable Energy Development Directive", "Regional Environmental Disaster Database", "Rural Electrification and Dam Design"],
+"ans": 0,
+"tag": "Climate & Forests"
+},
+{
+"q": "What does 'IPCC' stand for in global climate science?",
+"opts": ["Intergovernmental Panel on Climate Change", "International Program for Carbon Control", "Indian Pollution Control Commission", "Institute of Planetary Climate Studies"],
+"ans": 0,
+"tag": "Climate Institutions"
+},
+{
+"q": "Which UN agency serves as the leading global environmental authority setting the global environmental agenda (headquartered in Nairobi, Kenya)?",
+"opts": ["UNEP (United Nations Environment Programme)", "UNESCO", "UNICEF", "UNIDO"],
+"ans": 0,
+"tag": "Global Institutions"
+},
+{
+"q": "What is 'Green Climate Fund' (GCF) established within the framework of the UNFCCC?",
+"opts": ["A global fund assisting developing countries in adaptation and mitigation practices to counter climate change", "A commercial stock market mutual fund", "A coal mining subsidy", "A highway toll fund"],
+"ans": 0,
+"tag": "Climate Finance"
+},
+{
+"q": "Which 1972 UN conference in Sweden marked the first major global summit on the human environment and led to the creation of UNEP?",
+"opts": ["United Nations Conference on the Human Environment (Stockholm Conference, 1972)", "Rio Earth Summit (1992)", "Johannesburg Summit (2002)", "Paris COP21 (2015)"],
+"ans": 0,
+"tag": "Environmental History"
+}
+],
+"20": [
+{
+"q": "In India's National Action Plan on Climate Change (NAPCC), which mission aims to achieve ecological restoration of degraded forest lands and expand forest/tree cover?",
+"opts": ["National Mission for a Green India (GIM)", "National Solar Mission", "National Water Mission", "National Mission on Sustainable Habitat"],
+"ans": 0,
+"tag": "NAPCC Missions"
+},
+{
+"q": "Which NAPCC mission focuses on enhancing energy efficiency in energy-intensive industries through the PAT (Perform, Achieve and Trade) scheme?",
+"opts": ["National Mission for Enhanced Energy Efficiency (NMEEE)", "National Solar Mission", "National Mission on Sustainable Agriculture", "National Mission for Sustaining the Himalayan Ecosystem"],
+"ans": 0,
+"tag": "NAPCC Missions"
+},
+{
+"q": "Under India's National Ambient Air Quality Standards (NAAQS) and Air Quality Index (AQI), how many major pollutants are included in the AQI calculation?",
+"opts": ["8 pollutants (PM10, PM2.5, NO2, SO2, CO, O3, NH3, and Pb)", "2 pollutants only", "4 pollutants only", "15 pollutants"],
+"ans": 0,
+"tag": "Air Quality India"
+},
+{
+"q": "In India's Air Quality Index (AQI), which color code and category represent the healthiest air quality (0–50 range)?",
+"opts": ["Dark Green — Good", "Red — Very Poor", "Maroon — Severe", "Orange — Poor"],
+"ans": 0,
+"tag": "AQI Categories"
+},
+{
+"q": "Which statutory body in India was constituted under the Water (Prevention and Control of Pollution) Act, 1974 to monitor air and water quality nationwide?",
+"opts": ["Central Pollution Control Board (CPCB)", "NITI Aayog", "UGC", "TRAI"],
+"ans": 0,
+"tag": "Environmental Bodies India"
+},
+{
+"q": "Under the Biological Diversity Act, 2002 of India, what is the three-tier institutional structure established for biodiversity governance?",
+"opts": ["National Biodiversity Authority (NBA), State Biodiversity Boards (SBBs), and Biodiversity Management Committees (BMCs)", "Supreme Court, High Court, and District Court", "UGC, AICTE, and NCTE", "RBI, SEBI, and IRDAI"],
+"ans": 0,
+"tag": "Biodiversity Act India"
+},
+{
+"q": "What is a 'People's Biodiversity Register' (PBR) prepared by local Biodiversity Management Committees (BMCs) in India?",
+"opts": ["A comprehensive local record of biological resources, medicinal plants, crop varieties, and traditional ecological knowledge", "A voter list for panchayat elections", "A land tax receipt register", "A school attendance book"],
+"ans": 0,
+"tag": "Local Biodiversity"
+},
+{
+"q": "Which Indian legislation enacted in 2006 recognizes the customary forest rights of forest-dwelling Scheduled Tribes and other traditional forest dwellers?",
+"opts": ["Scheduled Tribes and Other Traditional Forest Dwellers (Recognition of Forest Rights) Act, 2006 (FRA)", "Air Act, 1981", "Factories Act, 1948", "Motor Vehicles Act, 1988"],
+"ans": 0,
+"tag": "Forest Governance"
+},
+{
+"q": "What is 'CAMPA' in Indian forestry and environmental management?",
+"opts": ["Compensatory Afforestation Fund Management and Planning Authority", "Central Agricultural Marketing and Price Agency", "Coastal Area Marine Protection Act", "Clean Air Monitoring and Planning Association"],
+"ans": 0,
+"tag": "Forestry India"
+},
+{
+"q": "Which coastal zone notification in India regulates developmental activities along the coastline to protect fragile marine and coastal ecosystems?",
+"opts": ["Coastal Regulation Zone (CRZ) Notification", "Special Economic Zone (SEZ) Act", "Inland Waterways Act", "Mines and Minerals Act"],
+"ans": 0,
+"tag": "Coastal Governance"
+}
+],
 "21": [
 {
-"q": "Which of the following is the primary greenhouse gas emitted by flooded rice paddies, livestock digestive processes, and anaerobic wetlands?",
-"opts": ["Methane (CH4)", "Neon (Ne)", "Argon (Ar)", "Helium (He)"],
+"q": "Which greenhouse gas is released primarily from flooded paddy fields, enteric fermentation in cattle, and organic decay in wetlands?",
+"opts": ["Methane (CH4)", "Argon (Ar)", "Neon (Ne)", "Krypton (Kr)"],
 "ans": 0,
 "tag": "Greenhouse Gases"
 },
 {
-"q": "Which greenhouse gas has a very high Global Warming Potential (GWP) and is widely emitted from electrical insulation equipment and industrial processes?",
-"opts": ["Sulphur Hexafluoride (SF6)", "Nitrogen (N2)", "Oxygen (O2)", "Water Vapor alone"],
+"q": "Which synthetic gas used in high-voltage electrical switchgear has the highest Global Warming Potential (GWP) among major Kyoto greenhouse gases?",
+"opts": ["Sulphur Hexafluoride (SF6)", "Carbon Monoxide (CO)", "Oxygen (O2)", "Helium (He)"],
 "ans": 0,
 "tag": "Climate Pollutants"
 },
 {
-"q": "What is 'Black Carbon' (soot) and how does it affect climate and glaciers?",
-"opts": ["Fine dark aerosol particles from incomplete combustion that absorb solar heat, warm the atmosphere, and darken snow/ice so glaciers melt faster", "A clean renewable fuel gas", "A beneficial ozone-building chemical", "A type of underground limestone"],
+"q": "How does 'Black Carbon' (soot) accelerate Himalayan glacier melting?",
+"opts": ["Dark soot particles settle on bright snow, lowering surface albedo and absorbing more solar heat", "It freezes mountain rivers solid", "It reflects 100% of sunlight back to space", "It increases snowfall depth"],
 "ans": 0,
-"tag": "Short-Lived Climate Pollutants"
+"tag": "Glacier & Climate"
 },
 {
-"q": "In climate policy, what does 'NDC' stand for under the Paris Agreement?",
-"opts": ["Nationally Determined Contributions", "National Development Council", "New Delhi Convention", "Natural Disaster Committee"],
+"q": "Under the Paris Agreement, what are 'NDCs' submitted by every participating country?",
+"opts": ["Nationally Determined Contributions (national climate mitigation and adaptation pledges)", "National Disaster Committees", "Nuclear Development Councils", "New Delhi Charters"],
 "ans": 0,
 "tag": "Paris Agreement"
 },
 {
-"q": "What is 'Carbon Sequestration'?",
-"opts": ["Capturing and storing atmospheric carbon dioxide in natural sinks (like forests, soils, and wetlands) or geological reservoirs", "Increasing coal mining in protected forests", "Burning crop stubble openly", "Releasing extra methane into the air"],
+"q": "What is 'Geological Carbon Sequestration'?",
+"opts": ["Capturing CO2 from industrial sources and injecting it deep into underground porous rock formations for long-term storage", "Burning coal in open pits", "Cutting down mangrove forests", "Draining village lakes"],
 "ans": 0,
-"tag": "Climate Mitigation"
+"tag": "Carbon Capture"
 },
 {
-"q": "What does 'Net Zero Emissions' mean for a country or organization?",
-"opts": ["Balancing any remaining greenhouse gas emissions released into the atmosphere with an equivalent amount removed or offset", "Stopping all human breathing", "Eliminating all electricity forever", "Doubling fossil fuel subsidies"],
+"q": "What does achieving 'Net Zero' greenhouse gas emissions signify?",
+"opts": ["Balancing residual anthropogenic emissions with an equivalent amount of carbon removal or sequestration", "Stopping all plant photosynthesis", "Eliminating water vapor from clouds", "Doubling diesel consumption"],
 "ans": 0,
 "tag": "Climate Targets"
 },
 {
-"q": "Which term refers to adjusting ecological, economic, and social systems in response to actual or expected climate impacts (such as drought-tolerant crops or cyclone shelters)?",
-"opts": ["Climate Adaptation", "Ozone Depletion", "Biomagnification", "Eutrophication"],
+"q": "Building cyclone-resilient housing and developing drought-resistant crop varieties are examples of:",
+"opts": ["Climate Change Adaptation", "Ozone Depletion", "Biomagnification", "Eutrophication"],
 "ans": 0,
 "tag": "Climate Adaptation"
 },
 {
-"q": "Which term refers to human interventions to reduce greenhouse gas emissions or enhance carbon sinks?",
-"opts": ["Climate Mitigation", "Desertification", "Deforestation", "Salinization"],
+"q": "Replacing coal-fired thermal power plants with utility-scale solar and wind farms is an example of:",
+"opts": ["Climate Change Mitigation", "Desertification", "Salinization", "Deforestation"],
 "ans": 0,
 "tag": "Climate Mitigation"
 },
 {
-"q": "What is 'Albedo' in Earth's energy balance?",
-"opts": ["The fraction of incoming solar radiation reflected back into space by a surface (snow and ice have high albedo, dark oceans have low albedo)", "The depth of an ocean trench", "The speed of wind", "The weight of rainwater"],
+"q": "Which Earth surface has the highest 'Albedo' (solar reflectivity)?",
+"opts": ["Fresh clean snow and sea ice", "Dark deep ocean water", "Black asphalt road", "Dense tropical forest canopy"],
 "ans": 0,
-"tag": "Earth Radiation Balance"
+"tag": "Earth Energy Budget"
 },
 {
-"q": "Why does rapid melting of Arctic sea ice accelerate global warming further ('Ice-Albedo Feedback')?",
-"opts": ["Replacing bright reflective ice with dark ocean water increases absorption of solar heat, causing even more warming and ice melt", "Because dark water freezes faster", "Because ice blocks wind", "Because oceans produce oxygen only at night"],
+"q": "Why is the 'Ice-Albedo Feedback' called a positive (self-reinforcing) climate feedback loop?",
+"opts": ["Warming melts reflective ice, exposing dark ocean/land that absorbs more heat and causes further warming", "Because it stops global warming completely", "Because ice cools the sun", "Because oceans freeze faster in summer"],
 "ans": 0,
 "tag": "Climate Feedback"
 }
 ],
 "22": [
 {
-"q": "In air pollution monitoring, which secondary pollutant is formed when nitrogen oxides (NOx) and volatile organic compounds (VOCs) react in the presence of sunlight?",
-"opts": ["Photochemical Smog (including ground-level Ozone)", "Pure Oxygen", "Liquid Nitrogen", "Dry Ice"],
+"q": "Photochemical smog in sunny urban areas is formed primarily when sunlight triggers reactions between:",
+"opts": ["Nitrogen Oxides (NOx) and Volatile Organic Compounds (VOCs)", "Helium and Neon", "Pure Oxygen and Argon", "Water vapor and Nitrogen gas"],
 "ans": 0,
-"tag": "Air Pollution"
+"tag": "Urban Air Pollution"
 },
 {
-"q": "Unlike stratospheric ozone (which protects life from UV rays), ground-level (tropospheric) ozone is harmful because it:",
-"opts": ["Damages human respiratory airways, irritates eyes, and reduces agricultural crop yields", "Creates a hole in the Moon", "Stops earthquakes", "Increases soil fertility"],
+"q": "Why is tropospheric (ground-level) ozone classified as a harmful secondary air pollutant?",
+"opts": ["It damages lung tissue, aggravates asthma, and reduces agricultural crop yields", "It blocks all radio signals", "It causes earthquakes", "It turns rainwater into crude oil"],
 "ans": 0,
 "tag": "Ground-Level Ozone"
 },
 {
-"q": "Which colorless, odorless, toxic gas is produced by incomplete combustion of carbon fuels (such as faulty heaters, traffic exhaust, or biomass burning) and binds to hemoglobin?",
-"opts": ["Carbon Monoxide (CO)", "Helium (He)", "Argon (Ar)", "Nitrous Oxide"],
+"q": "Why is Carbon Monoxide (CO) dangerous when inhaled in poorly ventilated rooms?",
+"opts": ["It binds strongly to hemoglobin forming carboxyhemoglobin, starving vital organs of oxygen", "It increases oxygen delivery to the brain", "It smells like sweet perfume", "It strengthens lung alveoli"],
 "ans": 0,
-"tag": "Indoor & Outdoor Air"
+"tag": "Toxic Air Pollutants"
 },
 {
-"q": "Why are 'PM 2.5' particles (particulate matter with diameter <= 2.5 micrometers) more hazardous to human health than coarse dust particles?",
-"opts": ["Because their microscopic size allows them to penetrate deep into lung alveoli and enter the bloodstream", "Because they are visible only on Mars", "Because they dissolve immediately in rain", "Because they cannot enter the nose"],
+"q": "What is the maximum aerodynamic diameter of 'PM 2.5' fine particulate matter?",
+"opts": ["2.5 micrometers (microns) or less", "25 millimeters", "2.5 centimeters", "250 micrometers"],
 "ans": 0,
-"tag": "Particulate Matter"
+"tag": "Particulate Pollution"
 },
 {
-"q": "What is 'Fly Ash' in thermal power generation?",
-"opts": ["Fine inorganic residue captured from flue gases of coal-fired thermal power plants", "Ash from burning dry leaves in a garden", "Volcanic lava rock", "Wood charcoal"],
+"q": "How can 'Fly Ash' generated by coal thermal power plants be utilized sustainably instead of polluting land and water?",
+"opts": ["In manufacturing eco-friendly fly-ash bricks, Portland pozzolana cement, and road embankments", "By dumping it into rivers", "By burning it again", "By spraying it into the air"],
 "ans": 0,
-"tag": "Industrial Ash"
+"tag": "Waste Utilization"
 },
 {
-"q": "Which pollution control device uses high-voltage electrostatic charges to collect fine suspended particulate matter from industrial exhaust gases?",
-"opts": ["Electrostatic Precipitator (ESP)", "Barometer", "Anemometer", "Hygrometer"],
+"q": "Which industrial air-pollution control device removes fine dust and ash particles from flue gas using high-voltage electrical charges?",
+"opts": ["Electrostatic Precipitator (ESP)", "Seismograph", "Barometer", "Hygrometer"],
 "ans": 0,
-"tag": "Pollution Control"
+"tag": "Emission Control"
 },
 {
-"q": "What is 'Acid Rain' and how does it impact soil and aquatic ecosystems?",
-"opts": ["Rain with pH below ~5.6 (due to SO2 and NOx emissions) that leaches soil nutrients, mobilizes toxic aluminum, and harms aquatic life", "Rain containing lemon juice only", "Warm tropical drizzle", "Rain falling only in deserts"],
+"q": "What is the approximate pH threshold below which rainfall is classified as 'Acid Rain'?",
+"opts": ["Below pH 5.6", "Above pH 9.5", "Exactly pH 12.0", "Above pH 8.5"],
 "ans": 0,
-"tag": "Acid Deposition"
+"tag": "Acid Rain"
 },
 {
-"q": "In India, what is the 'GRAP' (Graded Response Action Plan) primarily used for?",
-"opts": ["Emergency and graded air-pollution control measures in the Delhi-NCR region as Air Quality Index (AQI) worsens", "Deep-sea oil drilling", "Railway ticket pricing", "Cotton export licensing"],
+"q": "Which iconic Indian monument suffered yellowing and pitting ('Marble Cancer') due to sulphur dioxide and acid deposition from nearby industries?",
+"opts": ["Taj Mahal (Agra)", "Konark Sun Temple", "Gateway of India", "Charminar"],
 "ans": 0,
-"tag": "Air Quality Governance"
+"tag": "Air Pollution Impact"
 },
 {
-"q": "What is 'Sick Building Syndrome' (SBS)?",
-"opts": ["Acute health and comfort symptoms (headaches, fatigue, throat irritation) experienced by occupants linked to poor indoor ventilation, chemical off-gassing, or dampness", "A building collapsing in an earthquake", "A hospital bankruptcy", "A solar panel installation"],
+"q": "What is 'Radon' as an indoor air pollutant?",
+"opts": ["A naturally occurring radioactive noble gas seeping from soil and rocks into poorly ventilated basements", "A synthetic plastic bag", "A kitchen cooking spice", "A solar battery acid"],
 "ans": 0,
-"tag": "Indoor Environment"
+"tag": "Indoor Air Quality"
 },
 {
-"q": "Which clean-cooking initiative in India aimed to provide LPG connections to poor households to reduce household air pollution from solid biomass fuels?",
-"opts": ["Pradhan Mantri Ujjwala Yojana (PMUY)", "PM KISAN", "Ayushman Bharat", "Smart Cities Mission"],
+"q": "What is 'Carbon Monoxide' primarily produced by in urban transport?",
+"opts": ["Incomplete combustion of petrol and diesel in internal combustion engines", "Photosynthesis in roadside trees", "Solar panels on rooftops", "Wind turbines"],
 "ans": 0,
-"tag": "Clean Energy & Health"
+"tag": "Vehicular Emissions"
 }
 ],
 "23": [
 {
-"q": "In water pollution ecology, what happens to 'Dissolved Oxygen' (DO) in a water body when excessive untreated sewage or fertilizer runoff causes severe eutrophication?",
-"opts": ["Dissolved Oxygen drops sharply (hypoxia/dead zones) as aerobic microbes decompose dense dying algal blooms", "Dissolved Oxygen increases to 100%", "Water turns into solid ice", "Fish grow larger automatically"],
+"q": "When untreated organic sewage enters a river, what happens immediately downstream at the point of discharge?",
+"opts": ["Biochemical Oxygen Demand (BOD) spikes sharply and Dissolved Oxygen (DO) drops (forming an oxygen sag curve)", "Dissolved Oxygen reaches saturation", "Water becomes completely sterile", "Fish populations double overnight"],
 "ans": 0,
-"tag": "Water Ecology"
+"tag": "River Ecology"
 },
 {
-"q": "A higher 'BOD' (Biochemical Oxygen Demand) value in a river sample generally indicates:",
-"opts": ["Higher organic pollution and greater oxygen demand by microorganisms decomposing organic waste", "Completely pure distilled drinking water", "Zero bacterial activity", "High mineral hardness only"],
+"q": "What does a very low 'Dissolved Oxygen' (DO) level (below 4 mg/L) in a lake indicate?",
+"opts": ["Severe hypoxic stress that can suffocate fish and sensitive aquatic organisms", "Pristine mountain spring water", "Excessive snowfall", "High salinity only"],
 "ans": 0,
 "tag": "Water Quality"
 },
 {
-"q": "What does 'COD' (Chemical Oxygen Demand) measure in wastewater analysis?",
-"opts": ["The total amount of oxygen required to chemically oxidize both organic and inorganic oxidizable matter in water", "The temperature of tap water", "The depth of a well", "Water color"],
+"q": "Why is 'Chemical Oxygen Demand' (COD) almost always numerically higher than 'Biochemical Oxygen Demand' (BOD) for the same wastewater sample?",
+"opts": ["Because COD oxidizes both biologically degradable and chemically oxidizable non-biodegradable matter, whereas BOD measures only biodegradable organic matter", "Because COD is measured in liters", "Because BOD uses strong sulphuric acid", "Because COD ignores organic matter"],
 "ans": 0,
-"tag": "Water Quality"
+"tag": "Wastewater Testing"
 },
 {
-"q": "Chronic consumption of groundwater contaminated with high levels of 'Arsenic' is associated with:",
-"opts": ["Skin lesions, keratosis, vascular diseases, and elevated cancer risks", "Stronger teeth", "Improved vision", "Faster wound healing"],
+"q": "Chronic exposure to 'Arsenic' in contaminated tube-well drinking water causes:",
+"opts": ["Arsenicosis (hyperpigmentation, keratosis on palms/soles, and elevated skin/internal cancer risk)", "Stronger enamel", "Improved night vision", "Faster muscle growth"],
 "ans": 0,
-"tag": "Groundwater Contaminants"
+"tag": "Waterborne Toxicity"
 },
 {
-"q": "Excessive 'Fluoride' in drinking water above permissible limits causes:",
-"opts": ["Dental and skeletal fluorosis (mottling of teeth and stiffness/deformity of bones and joints)", "Night blindness", "Common cold", "Hearing loss"],
+"q": "Excess 'Fluoride' (> 1.5 mg/L) in drinking water causes which debilitating condition?",
+"opts": ["Dental and Skeletal Fluorosis", "Scurvy", "Beriberi", "Goiter"],
 "ans": 0,
-"tag": "Groundwater Contaminants"
+"tag": "Groundwater Quality"
 },
 {
-"q": "High 'Nitrate' concentration in drinking water (often from excessive nitrogen fertilizers or sewage) poses a specific acute risk to infants known as:",
-"opts": ["Methemoglobinemia ('Blue Baby Syndrome')", "Rickets", "Scurvy", "Malaria"],
+"q": "Elevated 'Nitrate' (> 45 mg/L) in drinking water impairs oxygen transport in infants' blood, a condition termed:",
+"opts": ["Methemoglobinemia (Blue Baby Syndrome)", "Rickets", "Typhoid", "Cholera"],
 "ans": 0,
-"tag": "Water Health Risks"
+"tag": "Water Health"
 },
 {
-"q": "What is 'Greywater' in sustainable water management?",
-"opts": ["Relatively clean wastewater from baths, showers, handbasins, and washing machines (excluding toilet blackwater) that can be treated and reused for gardening/flushing", "Toxic industrial acid", "Crude petroleum oil", "Rainwater on a roof"],
+"q": "What is 'Blackwater' vs 'Greywater' in household sanitation?",
+"opts": ["Blackwater contains fecal/toilet waste requiring full biological/chemical treatment, whereas Greywater comes from bathing/laundry and is easier to recycle", "Both are pure rainwater", "Greywater is toxic industrial acid", "Blackwater is clean tap water"],
 "ans": 0,
-"tag": "Water Recycling"
+"tag": "Sanitation & Reuse"
 },
 {
-"q": "What is 'Thermal Pollution' of aquatic ecosystems?",
-"opts": ["Discharging heated cooling water from power plants or factories into rivers/lakes, raising water temperature and lowering dissolved oxygen solubility", "Freezing lakes in winter", "Sunlight warming surface water naturally", "Boiling water in a kettle"],
+"q": "How does 'Thermal Pollution' from power-plant cooling discharge harm aquatic fish?",
+"opts": ["Warmer water holds less dissolved oxygen while simultaneously raising fish metabolic oxygen demand", "It freezes fish in ice", "It increases ocean tides", "It adds vitamins to water"],
 "ans": 0,
-"tag": "Aquatic Pollution"
+"tag": "Thermal Pollution"
 },
 {
-"q": "What is 'Rainwater Harvesting' primarily designed to achieve?",
-"opts": ["Capturing rainwater from rooftops or land surfaces for storage and groundwater aquifer recharge", "Draining ponds into sewers", "Increasing evaporation losses", "Salinizing farmland"],
+"q": "Which microorganism group is used as a standard biological indicator of fecal contamination in drinking water?",
+"opts": ["Coliform bacteria (such as Escherichia coli / E. coli)", "Rhizobium", "Lactobacillus", "Yeast"],
 "ans": 0,
-"tag": "Water Conservation"
+"tag": "Water Microbiology"
 },
 {
-"q": "Which Indian river conservation mission launched in 2014 integrates sewage treatment, river-front management, biodiversity, and public participation?",
-"opts": ["Namami Gange Programme", "Project Tiger", "Operation Flood", "Green Revolution"],
+"q": "What is 'Desalination' in coastal water supply?",
+"opts": ["Removing dissolved salts and minerals from seawater or brackish water (e.g., via Reverse Osmosis) to produce fresh potable water", "Adding salt to river water", "Freezing lakes", "Draining wetlands"],
 "ans": 0,
-"tag": "River Conservation"
+"tag": "Water Technology"
 }
 ],
 "24": [
 {
-"q": "Under India's 'Solid Waste Management Rules', which color-coded bin is typically designated for biodegradable / wet kitchen and garden waste in municipal segregation?",
-"opts": ["Green Bin", "Blue Bin", "Black Bin only", "Yellow Hospital Bin"],
+"q": "Under India's Solid Waste Management Rules, which color bin is designated for wet biodegradable kitchen and food waste?",
+"opts": ["Green Bin", "Blue Bin", "Red Bin", "White Bin"],
 "ans": 0,
-"tag": "Waste Segregation"
+"tag": "Solid Waste Rules"
 },
 {
-"q": "In municipal waste segregation, which color-coded bin is typically used for dry recyclable waste (such as clean paper, cardboard, glass, and metals)?",
-"opts": ["Blue Bin", "Green Bin", "Red Bio-Hazard Bin", "Brown Soil Bin"],
+"q": "Which color bin is designated for dry recyclable waste (paper, clean plastic, glass, metal)?",
+"opts": ["Blue Bin", "Green Bin", "Yellow Bin", "Black Bin"],
 "ans": 0,
-"tag": "Waste Segregation"
+"tag": "Solid Waste Rules"
 },
 {
-"q": "What is 'E-Waste' (Electronic Waste) and why does improper informal disposal pose hazards?",
-"opts": ["Discarded electrical/electronic equipment containing hazardous heavy metals (lead, mercury, cadmium) and flame retardants that pollute soil and water if burned or dumped informally", "Expired food grains", "Dry wooden branches", "Clean rainwater"],
+"q": "Which toxic heavy metals are commonly found in improperly discarded E-Waste (printed circuit boards, CRT monitors, batteries)?",
+"opts": ["Lead, Mercury, Cadmium, and Hexavalent Chromium", "Sodium and Potassium only", "Calcium and Magnesium only", "Helium and Argon"],
 "ans": 0,
-"tag": "Hazardous Waste"
+"tag": "E-Waste Hazards"
 },
 {
-"q": "What does 'EPR' (Extended Producer Responsibility) mean in waste management policy?",
-"opts": ["Making producers/manufacturers financially and physically responsible for collecting, recycling, and safe end-of-life management of their products/packaging", "Extending factory working hours", "Exporting all waste abroad", "Eliminating product warranties"],
+"q": "Under India's E-Waste Management Rules, 'Extended Producer Responsibility' (EPR) obligates electronics manufacturers to:",
+"opts": ["Meet annual e-waste collection and environmentally sound recycling targets", "Dump old phones in municipal landfills", "Stop manufacturing batteries", "Export all e-waste to villages"],
 "ans": 0,
-"tag": "Waste Governance"
+"tag": "EPR Policy"
 },
 {
-"q": "What is 'Composting' vs 'Vermicomposting'?",
-"opts": ["Both decompose organic waste into nutrient-rich manure, while Vermicomposting specifically uses earthworms to accelerate decomposition and enrich humus", "Both burn plastic waste", "Both use chemical pesticides", "Both produce nuclear energy"],
+"q": "What is 'Vermicomposting'?",
+"opts": ["Using earthworms (such as Eisenia fetida) to convert biodegradable organic waste into nutrient-rich worm castings", "Burning agricultural stubble", "Melting scrap iron", "Filtering seawater"],
 "ans": 0,
 "tag": "Organic Waste"
 },
 {
-"q": "Which harmful gas is generated in municipal solid waste landfills when organic waste decomposes anaerobically (without oxygen)?",
-"opts": ["Methane (CH4) along with landfill gas", "Pure Helium", "Pure Ozone", "Chlorine gas"],
+"q": "What is 'Sanitary Landfill' as distinct from an open garbage dump?",
+"opts": ["An engineered disposal site with impermeable bottom liners, leachate collection/treatment, and landfill-gas capture systems", "An unlined pit next to a river", "Open burning of plastics", "Dumping waste in forests"],
 "ans": 0,
-"tag": "Landfill Emissions"
+"tag": "Waste Engineering"
 },
 {
-"q": "What is 'Leachate' in a landfill site?",
-"opts": ["Liquid that percolates through waste layers and extracts dissolved or suspended toxic and organic contaminants, threatening groundwater if unlined", "Clean drinking water", "Solar panel glass", "Fresh mountain air"],
+"q": "Why is 'Leachate' from unlined landfills a serious environmental hazard?",
+"opts": ["It carries dissolved heavy metals and toxic organic pollutants into underlying groundwater aquifers", "It turns into pure mineral water", "It increases soil fertility safely", "It prevents floods"],
 "ans": 0,
-"tag": "Landfill Hazards"
+"tag": "Groundwater Protection"
 },
 {
-"q": "In the waste management hierarchy ('5 Rs'), which priority comes FIRST (most preferred)?",
-"opts": ["Refuse / Reduce (preventing waste generation at the source)", "Landfill disposal", "Open burning", "Dumping in rivers"],
+"q": "In the waste management hierarchy, which option is the LEAST preferred (last resort)?",
+"opts": ["Landfill disposal / Incineration without energy recovery", "Source Reduction / Prevention", "Reuse", "Recycling"],
 "ans": 0,
 "tag": "Waste Hierarchy"
 },
 {
-"q": "What is 'Biomedical Waste' and why does it require strict specialized handling?",
-"opts": ["Infectious, pathological, sharps, and pharmaceutical waste from hospitals/labs that can transmit pathogens or cause injuries if mixed with household trash", "Dry leaves and grass", "Old newspapers", "Cardboard boxes"],
+"q": "Under India's Bio-Medical Waste Management Rules, sharp objects like needles and scalpels are placed in which puncture-proof container?",
+"opts": ["White (Translucent) puncture-proof container", "Green kitchen bin", "Blue cardboard box", "Open paper bag"],
 "ans": 0,
 "tag": "Biomedical Waste"
 },
 {
-"q": "What is 'Microplastic' pollution?",
-"opts": ["Plastic fragments smaller than 5 mm resulting from breakdown of larger plastics or manufactured microbeads that persist in soil, water, and food chains", "Tiny natural sea shells", "Organic plant pollen", "Rainwater droplets"],
+"q": "Why are 'Single-Use Plastics' banned or phased out across India?",
+"opts": ["They persist for centuries, clog urban storm drains, harm cattle/marine wildlife, and fragment into microplastics", "They dissolve in rain within 5 minutes", "They are made of pure cotton", "They enrich soil nutrients"],
 "ans": 0,
-"tag": "Plastic Pollution"
+"tag": "Plastic Governance"
 }
 ],
 "25": [
 {
-"q": "Which renewable energy technology converts sunlight directly into electricity using the photovoltaic effect in semiconductor cells?",
-"opts": ["Solar Photovoltaic (PV) Panels", "Coal Steam Turbine", "Diesel Generator", "Geothermal Well"],
+"q": "What material is most widely used as the semiconductor wafer in commercial Solar Photovoltaic (PV) cells?",
+"opts": ["Crystalline Silicon", "Copper wire", "Limestone", "Aluminum foil"],
 "ans": 0,
-"tag": "Solar PV"
+"tag": "Solar Technology"
 },
 {
-"q": "How does a 'Solar Thermal Concentrator' generate power compared to a Solar PV cell?",
-"opts": ["It uses mirrors/lenses to concentrate sunlight and produce high-temperature heat/steam to drive a turbine", "It burns firewood", "It uses wind blades", "It works only underground"],
+"q": "What is the main advantage of 'Concentrated Solar Power' (CSP) with molten-salt thermal storage?",
+"opts": ["It can store high-temperature solar heat during the day and continue generating electricity after sunset", "It works without sunlight for 10 years", "It burns coal at night", "It requires zero mirrors"],
 "ans": 0,
 "tag": "Solar Thermal"
 },
 {
-"q": "What is 'Biogas' primarily composed of, and how is it produced?",
-"opts": ["Methane and carbon dioxide produced by anaerobic digestion of cattle dung, agricultural residues, or organic waste in a biodigester", "Pure hydrogen gas from petroleum", "Liquid mercury", "Coal dust"],
+"q": "Which gas constitutes the largest combustible fraction (around 55–65%) of 'Biogas'?",
+"opts": ["Methane (CH4)", "Nitrogen (N2)", "Oxygen (O2)", "Argon (Ar)"],
 "ans": 0,
-"tag": "Bioenergy"
+"tag": "Biogas"
 },
 {
-"q": "What is 'Green Hydrogen'?",
-"opts": ["Hydrogen produced by splitting water (electrolysis) using electricity generated from renewable sources like solar or wind power", "Hydrogen dyed with green paint", "Hydrogen made from coal gasification", "Natural gas"],
+"q": "What is 'Grey Hydrogen' vs 'Green Hydrogen'?",
+"opts": ["Grey hydrogen is produced from natural gas/fossil fuels emitting CO2, whereas Green hydrogen is produced via water electrolysis powered by renewable electricity", "Grey hydrogen is painted grey", "Green hydrogen comes from coal mining", "Both are identical"],
 "ans": 0,
-"tag": "Clean Fuels"
+"tag": "Hydrogen Economy"
 },
 {
-"q": "Which renewable energy source relies on temperature gradients or heat from Earth's interior?",
-"opts": ["Geothermal Energy", "Solar PV", "Wind Turbine", "Biomass Stove"],
+"q": "Which Indian region (such as Puga Valley in Ladakh) has significant potential for 'Geothermal Energy'?",
+"opts": ["Puga Valley, Ladakh", "Thar Sand Dunes", "Sundarbans Delta", "Chilika Lagoon"],
 "ans": 0,
-"tag": "Geothermal Energy"
+"tag": "Geothermal India"
 },
 {
-"q": "Which renewable energy harnesses the rise and fall of ocean tides caused by gravitational forces of the Moon and Sun?",
-"opts": ["Tidal Energy", "Solar Thermal", "Biogas", "Coal Gasification"],
+"q": "Which coastal region in India has the highest theoretical 'Tidal Energy' potential due to high tidal ranges?",
+"opts": ["Gulf of Khambhat and Gulf of Kutch (Gujarat)", "Thar Desert", "Gangetic Plains", "Ladakh Plateau"],
 "ans": 0,
-"tag": "Ocean Energy"
+"tag": "Ocean Energy India"
 },
 {
-"q": "In India, what is the 'PM Surya Ghar: Muft Bijli Yojana' aimed at promoting?",
-"opts": ["Rooftop solar power installations in households along with clean electricity access", "Diesel car subsidies", "Coal mine expansion", "Plastic bag manufacturing"],
+"q": "What is 'Pumped Hydro Storage' in renewable energy grids?",
+"opts": ["Using surplus solar/wind electricity to pump water to an upper reservoir and releasing it through turbines to generate power when demand peaks", "Draining rivers permanently", "Burning diesel in water pumps", "Desalinating ocean water"],
 "ans": 0,
-"tag": "Solar Schemes India"
+"tag": "Energy Storage"
 },
 {
-"q": "Why is 'Energy Efficiency' (such as LED lighting and star-rated appliances) often called the 'first fuel' in sustainability?",
-"opts": ["Because using less energy to deliver the same service immediately cuts emissions, grid load, and energy bills cleanly and cost-effectively", "Because LEDs burn crude oil", "Because bulbs replace solar farms", "Because efficiency increases waste"],
+"q": "In India, the 'BEE Star Rating' label on refrigerators and air conditioners helps consumers identify:",
+"opts": ["Appliance energy efficiency (more stars mean lower electricity consumption for the same performance)", "The country of manufacture", "The weight of the appliance", "The warranty period"],
 "ans": 0,
 "tag": "Energy Efficiency"
 },
 {
-"q": "What is a major grid challenge associated with high shares of variable solar and wind energy?",
-"opts": ["Intermittency (fluctuation with sunlight/wind availability), requiring battery storage, pumped hydro, and smart grid balancing", "Excessive coal smoke", "Absence of sunlight", "Lack of gravity"],
+"q": "What is 'Offshore Wind Energy'?",
+"opts": ["Wind turbines installed in shallow coastal ocean waters where winds are stronger and steadier than on land", "Wind turbines inside underground caves", "Solar panels on mountain tops", "Biogas plants in villages"],
 "ans": 0,
-"tag": "Grid Integration"
+"tag": "Wind Energy"
 },
 {
-"q": "Which Indian state/region hosts major wind energy corridors alongside solar potential in peninsular and western India?",
-"opts": ["Tamil Nadu and Gujarat (among leading wind-energy states)", "Ladakh glaciers alone", "Andaman coral reefs", "Sunderban mangroves"],
+"q": "What is 'Bioethanol' blending in petrol (such as India's E20 target) primarily produced from?",
+"opts": ["Sugarcane molasses, maize, and surplus agricultural biomass", "Crude petroleum refining", "Coal tar", "Plastic waste"],
 "ans": 0,
-"tag": "Renewable Geography"
+"tag": "Biofuels"
 }
 ],
 "26": [
 {
-"q": "Which major Indian environmental legislation was enacted in 1972 to protect wild animals, birds, plants, and designated protected areas (National Parks & Wildlife Sanctuaries)?",
-"opts": ["Wild Life (Protection) Act, 1972", "Air (Prevention and Control of Pollution) Act, 1981", "Environment (Protection) Act, 1986", "Biological Diversity Act, 2002"],
+"q": "Under which Indian Act was the 'National Board for Wildlife' (NBWL), chaired by the Prime Minister, constituted?",
+"opts": ["Wild Life (Protection) Act, 1972", "Environment (Protection) Act, 1986", "Water Act, 1974", "Air Act, 1981"],
 "ans": 0,
-"tag": "Environmental Acts India"
+"tag": "Wildlife Law India"
 },
 {
-"q": "In which year was the 'Water (Prevention and Control of Pollution) Act' enacted in India?",
-"opts": ["1974", "1972", "1986", "2010"],
+"q": "Which Indian environmental legislation was enacted in 1980 to restrict the de-reservation of forests or use of forest land for non-forest purposes without Central Government approval?",
+"opts": ["Forest (Conservation) Act, 1980", "Wild Life (Protection) Act, 1972", "Air Act, 1981", "Public Liability Insurance Act, 1991"],
 "ans": 0,
-"tag": "Environmental Acts India"
+"tag": "Forest Law India"
 },
 {
-"q": "In which year was the 'Air (Prevention and Control of Pollution) Act' enacted in India?",
-"opts": ["1981", "1974", "1986", "2002"],
+"q": "What is the 'Polluter Pays Principle' frequently applied by the Supreme Court of India and the National Green Tribunal (NGT)?",
+"opts": ["The party responsible for producing pollution must bear the financial cost of preventing, controlling, and remedying environmental damage", "Taxpayers pay factories to pollute", "Polluters receive tax exemptions", "Only consumers pay fines while factories pay nothing"],
 "ans": 0,
-"tag": "Environmental Acts India"
+"tag": "Environmental Jurisprudence"
 },
 {
-"q": "Which statutory tribunal was established under an Act of 2010 in India for effective and expeditious disposal of cases relating to environmental protection and conservation of forests/natural resources?",
-"opts": ["National Green Tribunal (NGT)", "Election Commission of India", "Finance Commission", "Comptroller and Auditor General"],
+"q": "What is the 'Precautionary Principle' in environmental policy?",
+"opts": ["Where there are threats of serious or irreversible environmental damage, lack of full scientific certainty shall not be used as a reason to postpone preventive measures", "Wait until an ecosystem collapses before acting", "Ignore early pollution warnings", "Approve every project without review"],
 "ans": 0,
-"tag": "Environmental Institutions"
+"tag": "Environmental Principles"
 },
 {
-"q": "What is 'EIA' (Environmental Impact Assessment) in development planning?",
-"opts": ["A systematic process to evaluate likely environmental, social, and health impacts of a proposed project before granting approval", "An examination for bank clerks", "A weather forecast map", "A soil fertilizer brand"],
+"q": "What is 'Public Hearing' (Public Consultation) in India's Environmental Impact Assessment (EIA) process?",
+"opts": ["A mandatory forum allowing local affected communities and stakeholders to voice environmental and livelihood concerns before clearance is granted", "A secret boardroom meeting", "A press conference after project completion", "A court trial"],
 "ans": 0,
-"tag": "Environmental Governance"
+"tag": "EIA Process"
 },
 {
-"q": "In India, what is a 'Biosphere Reserve' under UNESCO's Man and the Biosphere (MAB) programme?",
-"opts": ["A protected ecosystem combining a strictly protected Core zone, a Buffer zone, and a Transition zone supporting sustainable human livelihoods", "A closed military base", "A commercial shopping mall", "A coal mining pit"],
+"q": "In a UNESCO Biosphere Reserve, which zone allows zero human interference except non-destructive scientific monitoring?",
+"opts": ["Core Zone", "Buffer Zone", "Transition Zone", "Commercial Zone"],
 "ans": 0,
-"tag": "Protected Areas"
+"tag": "Biosphere Reserves"
 },
 {
-"q": "Which Biosphere Reserve in Odisha is recognized under UNESCO's World Network of Biosphere Reserves?",
-"opts": ["Similipal Biosphere Reserve", "Gir Forest", "Kaziranga", "Jim Corbett"],
+"q": "Which National Park and Ramsar wetland in Odisha's Kendrapara district is famous for saltwater crocodiles and Gahirmatha Olive Ridley turtle nesting beaches?",
+"opts": ["Bhitarkanika National Park", "Similipal National Park", "Satkosia Gorge", "Debrigarh Sanctuary"],
 "ans": 0,
-"tag": "Odisha Ecology"
+"tag": "Odisha Biodiversity"
 },
 {
-"q": "Which coastal wetland ecosystem in Odisha is a famous Ramsar site and wintering ground for migratory birds?",
-"opts": ["Chilika Lake", "Dal Lake", "Pushkar Lake", "Wular Lake"],
+"q": "Which convention of 1973 is also known as the Washington Convention and regulates international trade in endangered wildlife?",
+"opts": ["CITES", "Ramsar Convention", "Basel Convention", "Vienna Convention"],
 "ans": 0,
-"tag": "Ramsar Wetlands"
+"tag": "Wildlife Trade"
 },
 {
-"q": "Which global convention regulates international trade in endangered species of wild fauna and flora to prevent over-exploitation?",
-"opts": ["CITES", "Montreal Protocol", "Basel Convention", "Stockholm Convention"],
+"q": "What is the 'IUCN Red List'?",
+"opts": ["The world's most comprehensive inventory of the global conservation status of biological species (Extinct, Critically Endangered, Endangered, Vulnerable, etc.)", "A list of banned websites", "A list of polluted cities", "A list of nuclear power plants"],
 "ans": 0,
-"tag": "International Conventions"
+"tag": "Conservation Status"
 },
 {
-"q": "Which international treaty focuses on protecting biological diversity, fair and equitable sharing of genetic resources, and sustainable use?",
-"opts": ["Convention on Biological Diversity (CBD)", "Kyoto Protocol", "Basel Convention", "Vienna Convention"],
+"q": "What does 'Endemic Species' mean in biogeography?",
+"opts": ["A species native to and restricted exclusively to a specific geographic region (such as the Lion-tailed Macaque in the Western Ghats)", "A species found on every continent", "A domesticated farm animal", "An invasive weed"],
 "ans": 0,
-"tag": "Biodiversity Convention"
+"tag": "Biogeography"
 }
 ],
 "27": [
 {
-"q": "What is a 'Biodiversity Hotspot' (a concept popularized by Norman Myers)?",
-"opts": ["A biogeographic region with high levels of endemic plant/animal species that has experienced severe habitat loss", "A hot desert with zero plants", "A nuclear power plant", "A city bus stand"],
-"ans": 0,
-"tag": "Biodiversity"
-},
-{
-"q": "Which of the following is a recognized Biodiversity Hotspot in India?",
-"opts": ["The Western Ghats (and Himalaya / Indo-Burma)", "Thar Desert", "Gangetic Plains", "Deccan Plateau"],
+"q": "Which two strict criteria must a region meet to qualify as a global 'Biodiversity Hotspot' (Norman Myers)?",
+"opts": ["At least 1,500 endemic vascular plant species AND having lost at least 70% of its original primary vegetation", "Zero human population AND cold climate", "100% desert cover AND no rainfall", "At least 50 volcanoes"],
 "ans": 0,
 "tag": "Biodiversity Hotspots"
 },
 {
-"q": "What is 'In-Situ Conservation' of biodiversity?",
-"opts": ["Conserving species and ecosystems in their natural habitats (such as National Parks, Wildlife Sanctuaries, and Biosphere Reserves)", "Keeping animals only in artificial zoos or seed banks", "Importing exotic species", "Clearing forests for farms"],
+"q": "Which of the following is an 'Ex-Situ' conservation method?",
+"opts": ["Cryopreservation of seeds and gametes in a Gene Bank", "Declaring a forest as a National Park", "Establishing a Biosphere Reserve", "Protecting a sacred grove"],
 "ans": 0,
-"tag": "Conservation Methods"
+"tag": "Ex-Situ Conservation"
 },
 {
-"q": "What is 'Ex-Situ Conservation' of biodiversity?",
-"opts": ["Conserving threatened species outside their natural habitat (such as botanical gardens, zoological parks, gene/seed banks, and cryobanks)", "Protecting a national park forest", "Building a dam across a river", "Mining minerals"],
+"q": "Which of the following is an 'In-Situ' conservation method?",
+"opts": ["Wildlife Sanctuary and National Park", "Botanical Garden", "Zoological Park", "Seed Vault"],
 "ans": 0,
-"tag": "Conservation Methods"
+"tag": "In-Situ Conservation"
 },
 {
-"q": "What is a 'Keystone Species' in an ecosystem?",
-"opts": ["A species whose ecological role and impact on community structure are disproportionately large relative to its abundance", "The largest animal by weight only", "An invasive weed", "A non-living rock"],
-"ans": 0,
-"tag": "Ecological Concepts"
-},
-{
-"q": "What is an 'Invasive Alien Species'?",
-"opts": ["A non-native species introduced outside its natural range that spreads rapidly and harms native biodiversity, habitats, or agriculture", "A native forest tree", "A domesticated pet", "A migratory bird following seasonal routes"],
-"ans": 0,
-"tag": "Biodiversity Threats"
-},
-{
-"q": "In an ecosystem food chain, why is energy transfer from one trophic level to the next typically around 10% ('Lindeman's 10% Law')?",
-"opts": ["Because most energy is used in respiration, movement, and metabolic heat, leaving roughly 10% available as biomass to the next level", "Because plants destroy 90% of sunlight", "Because animals do not eat", "Because energy increases tenfold at every step"],
-"ans": 0,
-"tag": "Energy Flow"
-},
-{
-"q": "In most healthy terrestrial ecosystems, the pyramid of 'Energy' is ALWAYS:",
-"opts": ["Upright (broadest at primary producers and narrowing upward)", "Inverted", "Circular", "Flat"],
+"q": "In an aquatic pond ecosystem, the 'Pyramid of Biomass' can sometimes be INVERTED because:",
+"opts": ["Microscopic phytoplankton reproduce very rapidly so a small standing biomass supports a larger biomass of zooplankton and fish", "Fish weigh less than water", "Sunlight cannot enter ponds", "Plants eat whales"],
 "ans": 0,
 "tag": "Ecological Pyramids"
 },
 {
-"q": "What is 'Ecological Succession'?",
-"opts": ["The gradual, directional process by which species composition and community structure change over time in an ecosystem", "Sudden volcanic explosion alone", "A political election", "A seasonal weather report"],
-"ans": 0,
-"tag": "Community Ecology"
-},
-{
-"q": "What is a 'Climax Community' in ecological succession?",
-"opts": ["A relatively stable, self-sustaining ecological community in equilibrium with its climate and environment", "A barren rock with zero life", "A temporary puddle", "A polluted drain"],
+"q": "What is 'Primary Ecological Succession'?",
+"opts": ["Ecological colonization occurring on a newly exposed, lifeless substrate with no preexisting soil (such as cooled volcanic lava or bare rock)", "Regrowth after a forest fire where soil remains intact", "Seasonal leaf fall in autumn", "Planting crops in a plowed field"],
 "ans": 0,
 "tag": "Ecological Succession"
+},
+{
+"q": "What is 'Secondary Ecological Succession'?",
+"opts": ["Ecosystem recovery in an area where an existing community was disturbed (e.g., by fire or abandoned farming) while intact soil remains", "Life starting on bare ocean floor", "Melting of polar glaciers", "Mining granite rock"],
+"ans": 0,
+"tag": "Ecological Succession"
+},
+{
+"q": "Which organisms typically act as 'Pioneer Species' in primary succession on bare rock?",
+"opts": ["Lichens and mosses (which secrete acids that weather rock into early soil)", "Large banyan trees", "Elephants and tigers", "Deep-sea whales"],
+"ans": 0,
+"tag": "Pioneer Species"
+},
+{
+"q": "What is an 'Ecotone' in ecology?",
+"opts": ["A transition zone where two distinct ecosystems meet and integrate (such as a mangrove estuary between land and sea), often showing high species diversity ('Edge Effect')", "The deepest ocean trench", "A single tree trunk", "A desert sand dune"],
+"ans": 0,
+"tag": "Ecosystem Structure"
+},
+{
+"q": "What is 'Eutrophication' vs 'Oligotrophic' lakes?",
+"opts": ["Oligotrophic lakes are nutrient-poor, clear, and oxygen-rich, whereas Eutrophic lakes are nutrient-enriched with high algal productivity and lower deep oxygen", "Both terms mean dry desert", "Oligotrophic lakes are polluted with sewage", "Eutrophic lakes have zero nutrients"],
+"ans": 0,
+"tag": "Limnology"
+},
+{
+"q": "What is 'Biological Control' of agricultural pests?",
+"opts": ["Using natural predators, parasites, or pathogens (such as ladybird beetles against aphids) instead of toxic synthetic chemical pesticides", "Spraying DDT heavily", "Burning entire fields", "Flooding farms with salt water"],
+"ans": 0,
+"tag": "Sustainable Agriculture"
 }
 ],
 "28": [
 {
-"q": "Which natural hazard is characterized by intense rotating low-pressure weather systems with strong winds and heavy rainfall over tropical/coastal oceans?",
-"opts": ["Tropical Cyclone", "Tectonic Earthquake", "Volcanic Eruption", "Glacial Avalanche"],
+"q": "What is the calm, low-pressure center of a mature tropical cyclone called?",
+"opts": ["The Eye of the cyclone", "The Epicenter", "The Focus", "The Fault Line"],
 "ans": 0,
-"tag": "Natural Hazards"
+"tag": "Cyclone Structure"
 },
 {
-"q": "What is a 'Tsunami' primarily triggered by?",
-"opts": ["Undersea earthquakes, submarine volcanic eruptions, or underwater landslides displacing large volumes of ocean water", "Heavy winter fog", "Forest fires", "Sandstorms in deserts"],
+"q": "In seismology, the point inside the Earth's crust where an earthquake rupture originates is called the 'Focus' (Hypocenter), while the point directly above it on Earth's surface is the:",
+"opts": ["Epicenter", "Eye", "Crater", "Delta"],
 "ans": 0,
-"tag": "Marine Disasters"
+"tag": "Earthquake Terminology"
 },
 {
-"q": "Which instrument/scale is commonly used to measure the 'Magnitude' (energy released) of an earthquake?",
-"opts": ["Moment Magnitude Scale / Richter Scale (measured via Seismograph)", "Barometer", "Anemometer", "Rain Gauge"],
+"q": "Why do Tsunami waves grow dramatically taller and more destructive as they approach shallow coastal shorelines?",
+"opts": ["Because shallow water slows the front of the wave, compressing its wavelength and forcing wave energy upward into towering walls of water", "Because wind blows them backward", "Because fish push them", "Because ocean water boils"],
 "ans": 0,
-"tag": "Seismology"
+"tag": "Tsunami Dynamics"
 },
 {
-"q": "What is 'Landslide' vulnerability especially heightened by in hilly regions?",
-"opts": ["Deforestation on steep slopes, heavy/prolonged rainfall, seismic tremors, and improper slope cutting or road construction", "Planting deep-rooted native trees", "Terrace drainage maintenance", "Mild spring weather"],
+"q": "Which UN convention adopted in 1994 specifically addresses combating desertification and mitigating drought effects in drylands?",
+"opts": ["UNCCD (United Nations Convention to Combat Desertification)", "Montreal Protocol", "CITES", "Ramsar Convention"],
 "ans": 0,
-"tag": "Geological Hazards"
+"tag": "Land Degradation Treaties"
 },
 {
-"q": "What is 'Desertification'?",
-"opts": ["Land degradation in arid, semi-arid, and dry sub-humid areas resulting from climatic variations and human activities like overgrazing, deforestation, and poor irrigation", "Building sand castles on beaches", "Melting polar ice caps", "Creating oasis gardens"],
+"q": "In India's disaster management structure, what is 'NDRF'?",
+"opts": ["National Disaster Response Force — a specialized multi-disciplinary force for rapid disaster rescue and relief", "National Development Research Fund", "Northern Delhi Railway Force", "National Dairy Regulatory Federation"],
 "ans": 0,
-"tag": "Land Degradation"
+"tag": "Disaster Response India"
 },
 {
-"q": "In disaster management, what does 'Preparedness' and 'Early Warning Systems' achieve?",
-"opts": ["Reduces loss of life, injuries, and economic damage by alerting communities and mobilizing evacuation/response ahead of hazards", "Prevents earthquakes from ever occurring", "Eliminates monsoons", "Replaces emergency shelters"],
+"q": "What is 'Urban Flooding' primarily aggravated by in rapidly growing Indian cities?",
+"opts": ["Encroachment on natural wetlands/lakes, concretization reducing infiltration, and clogged storm-water drains", "Excessive urban parks", "Rainwater harvesting pits", "Planting roadside trees"],
 "ans": 0,
-"tag": "Disaster Risk Reduction"
+"tag": "Urban Disasters"
 },
 {
-"q": "Which UN framework (2015-2030) guides global efforts to reduce disaster risk and build resilience?",
-"opts": ["Sendai Framework for Disaster Risk Reduction", "Kyoto Protocol", "Basel Convention", "Vienna Convention"],
+"q": "What is 'Drought' in hydrological and agricultural terms?",
+"opts": ["A prolonged period of abnormally low precipitation leading to water shortage, soil moisture deficit, and crop failure", "A sudden coastal cyclone", "An underwater earthquake", "Heavy monsoon flooding"],
 "ans": 0,
-"tag": "Global DRR"
+"tag": "Climatic Hazards"
 },
 {
-"q": "In India, which statutory body heads disaster management policy formulation at the national level (chaired by the Prime Minister)?",
-"opts": ["National Disaster Management Authority (NDMA)", "University Grants Commission", "Reserve Bank of India", "Election Commission"],
+"q": "How does 'Watershed Management' help prevent both floods and droughts in rural landscapes?",
+"opts": ["By building check dams, contour bunds, farm ponds, and vegetative cover that slow runoff, trap silt, and recharge groundwater across the entire catchment", "By paving entire hillsides with concrete", "By cutting all hilltop trees", "By draining village tanks"],
 "ans": 0,
-"tag": "Disaster Governance India"
+"tag": "Watershed Management"
 },
 {
-"q": "How do coastal 'Mangrove Forests' reduce disaster vulnerability during cyclones?",
-"opts": ["Their dense root networks and canopy dampen wave energy, reduce storm-surge height, stabilize coastal soil, and prevent erosion", "They increase wind speed", "They block all rainfall", "They cause saltwater intrusion"],
+"q": "What is 'Disaster Mitigation' (pre-disaster phase) as distinct from 'Post-Disaster Relief'?",
+"opts": ["Long-term structural and non-structural measures (such as seismic building codes, mangrove restoration, and embankment strengthening) taken BEFORE a disaster to reduce future damage", "Distributing food packets after a flood", "Counting casualties after an earthquake", "Rebuilding identical weak houses"],
 "ans": 0,
-"tag": "Coastal Resilience"
+"tag": "Disaster Cycle"
 },
 {
-"q": "What is a 'Heatwave' in public health and climate terms?",
-"opts": ["A prolonged period of abnormally high temperatures relative to local climate norms, posing severe heat stress and heatstroke risks", "A sudden cold snowstorm", "Heavy monsoon rain", "A mild ocean breeze"],
+"q": "What is 'Wet-Bulb Temperature' in climate and human health studies?",
+"opts": ["A combined measure of heat and humidity; when wet-bulb temperature approaches 35°C, sweat can no longer evaporate to cool the human body, creating lethal heat stress", "The temperature of an LED light bulb", "Freezing point of seawater", "Temperature inside a refrigerator"],
 "ans": 0,
-"tag": "Climate & Health"
+"tag": "Extreme Heat & Health"
 }
 ],
 "29": [
 {
-"q": "Which Sustainable Development Goal (SDG) focuses on 'Clean Water and Sanitation' for all?",
-"opts": ["SDG 6", "SDG 2", "SDG 9", "SDG 15"],
+"q": "Which Sustainable Development Goal (SDG) aims to 'End poverty in all its forms everywhere'?",
+"opts": ["SDG 1", "SDG 4", "SDG 7", "SDG 13"],
 "ans": 0,
-"tag": "SDG Mapping"
+"tag": "SDGs"
 },
 {
-"q": "Which Sustainable Development Goal (SDG) focuses on 'Affordable and Clean Energy'?",
-"opts": ["SDG 7", "SDG 3", "SDG 8", "SDG 14"],
+"q": "Which Sustainable Development Goal (SDG) aims to 'End hunger, achieve food security and improved nutrition and promote sustainable agriculture'?",
+"opts": ["SDG 2", "SDG 5", "SDG 9", "SDG 14"],
 "ans": 0,
-"tag": "SDG Mapping"
+"tag": "SDGs"
 },
 {
-"q": "Which Sustainable Development Goal (SDG) focuses on 'Life Below Water' (marine and coastal ecosystems)?",
-"opts": ["SDG 14", "SDG 5", "SDG 10", "SDG 16"],
+"q": "Which Sustainable Development Goal (SDG) focuses on 'Good Health and Well-being' for all at all ages?",
+"opts": ["SDG 3", "SDG 6", "SDG 10", "SDG 15"],
 "ans": 0,
-"tag": "SDG Mapping"
+"tag": "SDGs"
 },
 {
-"q": "Which Sustainable Development Goal (SDG) focuses on 'Life on Land' (terrestrial ecosystems, forests, and halting biodiversity loss)?",
-"opts": ["SDG 15", "SDG 1", "SDG 4", "SDG 11"],
+"q": "Which Sustainable Development Goal (SDG) focuses on 'Industry, Innovation and Infrastructure'?",
+"opts": ["SDG 9", "SDG 2", "SDG 5", "SDG 12"],
 "ans": 0,
-"tag": "SDG Mapping"
+"tag": "SDGs"
 },
 {
-"q": "Which Sustainable Development Goal (SDG) focuses on 'Sustainable Cities and Communities'?",
-"opts": ["SDG 11", "SDG 3", "SDG 6", "SDG 13"],
+"q": "Which Sustainable Development Goal (SDG) aims to 'Reduce inequality within and among countries'?",
+"opts": ["SDG 10", "SDG 3", "SDG 7", "SDG 13"],
 "ans": 0,
-"tag": "SDG Mapping"
+"tag": "SDGs"
 },
 {
-"q": "Which Sustainable Development Goal (SDG) focuses on 'Responsible Consumption and Production'?",
-"opts": ["SDG 12", "SDG 2", "SDG 5", "SDG 8"],
+"q": "Which Sustainable Development Goal (SDG) promotes 'Peace, Justice and Strong Institutions'?",
+"opts": ["SDG 16", "SDG 4", "SDG 8", "SDG 11"],
 "ans": 0,
-"tag": "SDG Mapping"
+"tag": "SDGs"
 },
 {
-"q": "Which Sustainable Development Goal (SDG) focuses on 'Gender Equality'?",
-"opts": ["SDG 5", "SDG 7", "SDG 12", "SDG 15"],
+"q": "How do the 17 Sustainable Development Goals (SDGs) differ fundamentally from the earlier 8 Millennium Development Goals (MDGs)?",
+"opts": ["SDGs apply universally to ALL countries (developed and developing alike) and integrate environmental, social, and economic sustainability deeply", "SDGs apply only to island nations", "MDGs had 50 goals while SDGs have 3", "SDGs ignore climate change completely"],
 "ans": 0,
-"tag": "SDG Mapping"
+"tag": "MDGs vs SDGs"
 },
 {
-"q": "Which Sustainable Development Goal (SDG) focuses on 'Decent Work and Economic Growth'?",
-"opts": ["SDG 8", "SDG 4", "SDG 13", "SDG 17"],
+"q": "What is the 'Triple Bottom Line' (3 Ps) framework of corporate and institutional sustainability?",
+"opts": ["People (Social), Planet (Environmental), and Profit (Economic)", "Paper, Plastic, and Petroleum", "Price, Promotion, and Packaging", "Power, Politics, and Publicity"],
 "ans": 0,
-"tag": "SDG Mapping"
+"tag": "Sustainability Frameworks"
 },
 {
-"q": "Which Sustainable Development Goal (SDG) focuses on 'Partnerships for the Goals'?",
-"opts": ["SDG 17", "SDG 6", "SDG 11", "SDG 14"],
+"q": "What does 'ESG' stand for in sustainable finance and corporate governance?",
+"opts": ["Environmental, Social, and Governance", "Energy, Solar, and Geothermal", "Economic Survey of Government", "Ecological Science Group"],
 "ans": 0,
-"tag": "SDG Mapping"
+"tag": "ESG & Sustainability"
 },
 {
-"q": "What is the target deadline year for achieving the UN Sustainable Development Goals (2030 Agenda)?",
-"opts": ["2030", "2025", "2040", "2050"],
+"q": "In India, which national think tank monitors and publishes the 'SDG India Index' ranking states and union territories on SDG progress?",
+"opts": ["NITI Aayog", "Reserve Bank of India", "Election Commission", "UGC"],
 "ans": 0,
-"tag": "2030 Agenda"
+"tag": "SDG India Index"
 }
 ],
 "30": [
 {
-"q": "What is 'Mission LiFE' (Lifestyle for Environment), championed by India globally?",
-"opts": ["A mass movement promoting mindful and deliberate individual and community lifestyle choices toward sustainable living", "A space mission to Mars", "A coal mining project", "A commercial airline"],
+"q": "Under 'Mission LiFE' (Lifestyle for Environment), citizens who adopt eco-friendly daily practices are referred to as:",
+"opts": ["Pro-Planet People (P3)", "Carbon Traders", "Urban Developers", "Industrial Auditors"],
 "ans": 0,
 "tag": "Mission LiFE"
 },
 {
-"q": "Which of the following is an everyday action aligned with 'Mission LiFE' and sustainable living?",
-"opts": ["Saving electricity and water, reducing single-use plastics, avoiding food waste, and using public transport or cycling when practical", "Leaving lights and taps running all day", "Burning plastic waste in open yards", "Discarding usable food needlessly"],
+"q": "In India, which green building rating system was developed by TERI and the Ministry of New and Renewable Energy (MNRE)?",
+"opts": ["GRIHA (Green Rating for Integrated Habitat Assessment)", "SARTHAQ", "SWAYAM", "NAAC"],
 "ans": 0,
-"tag": "Sustainable Habits"
+"tag": "Green Building Rating"
 },
 {
-"q": "What is 'Green Building' design primarily aimed at?",
-"opts": ["Minimizing energy, water, and material consumption across a building's lifecycle while improving indoor air quality and occupant comfort", "Maximizing electricity waste", "Paving over all open green space", "Using toxic paints indoors"],
+"q": "What is 'Earth Overshoot Day'?",
+"opts": ["The illustrative calendar date each year when humanity's demand for ecological resources and services exceeds what Earth can regenerate in that entire year", "A space rocket launch holiday", "The longest summer day", "A lunar eclipse"],
 "ans": 0,
-"tag": "Green Buildings"
+"tag": "Ecological Footprint"
 },
 {
-"q": "What is 'Ecological Footprint'?",
-"opts": ["A measure of the biologically productive land and water area required to produce the resources a population consumes and absorb its wastes", "A footprint left by a deer in mud", "A weather satellite image", "A river depth gauge"],
+"q": "What is 'Biocapacity' of a region or country?",
+"opts": ["The capacity of its ecosystems (cropland, grazing land, forests, fishing grounds) to regenerate biological resources and absorb carbon waste", "The number of factories in a city", "The height of office skyscrapers", "The speed of internet cables"],
 "ans": 0,
-"tag": "Sustainability Metrics"
+"tag": "Ecological Accounting"
 },
 {
-"q": "What is 'Carrying Capacity' of an ecosystem?",
-"opts": ["The maximum population size of a species that a given environment can sustain indefinitely without degrading its habitat and resources", "The weight limit of a truck", "The height of a mountain", "The number of classrooms in a college"],
+"q": "What is 'Greenwashing' in corporate marketing?",
+"opts": ["Deceptively exaggerating or fabricating a company's environmental friendliness through misleading labels or PR without genuine ecological action", "Washing solar panels with rainwater", "Planting native trees on campus", "Recycling aluminum cans"],
 "ans": 0,
-"tag": "Population & Ecology"
+"tag": "Environmental Ethics"
 },
 {
-"q": "Why is 'Intergenerational Equity' central to sustainable development?",
-"opts": ["Because present generations have an ethical duty to steward natural resources and climate stability so future generations can also meet their needs", "Because only elderly people should vote", "Because future generations need no clean water", "Because resources are infinite"],
+"q": "What is 'Carbon Footprint' of an individual, event, or product?",
+"opts": ["The total greenhouse gas emissions (expressed in CO2-equivalent) caused directly and indirectly across its activities or lifecycle", "A black shoe mark on floor tiles", "The weight of coal in a truck", "A forest walking trail"],
 "ans": 0,
-"tag": "Sustainable Development Ethics"
+"tag": "Carbon Accounting"
 },
 {
-"q": "Why is 'Intragenerational Equity' important within sustainable development?",
-"opts": ["Because poverty reduction, fair access to clean water, healthcare, education, and climate resilience must reach vulnerable and marginalized communities within the present generation too", "Because wealth should be concentrated in one city", "Because rural areas need no healthcare", "Because gender equality is optional"],
+"q": "What is 'Water Footprint' (Virtual Water) of an agricultural or industrial product?",
+"opts": ["The total volume of freshwater consumed and polluted across the entire production supply chain of that product", "The size of a swimming pool", "Rainwater on a car windshield", "Ocean wave height"],
 "ans": 0,
-"tag": "Social Equity"
+"tag": "Water Sustainability"
 },
 {
-"q": "What does 'Circular Economy' encourage for everyday consumer goods?",
-"opts": ["Reuse, repair, refurbishment, sharing, and recycling materials in closed loops instead of throwaway disposal", "Single-use throwaway culture", "Burying all metals in landfills", "Wasting raw materials"],
+"q": "Why does shifting diets toward locally grown millets, pulses, and seasonal plant foods reduce environmental footprints?",
+"opts": ["Plant-based local foods generally require far less water, land, and greenhouse emissions per unit of nutrition than resource-intensive supply chains", "Because plants need no water at all", "Because millets grow in outer space", "Because transportation uses zero fuel worldwide"],
 "ans": 0,
-"tag": "Circular Economy"
+"tag": "Sustainable Consumption"
 },
 {
-"q": "How do higher education institutions contribute meaningfully to 'People, Development & Environment'?",
-"opts": ["Through sustainability research, green campus practices, environmental education, community outreach, and training ethical problem-solvers", "By ignoring environmental laws", "By encouraging wasteful consumption", "By isolating campus from society"],
+"q": "What is 'Environmental Justice'?",
+"opts": ["Fair treatment and meaningful involvement of all people regardless of income, caste, gender, or geography in environmental laws, clean air/water access, and protection from disproportionate pollution burdens", "Building factories exclusively near poor neighborhoods", "Restricting clean water to rich districts", "Ignoring rural flood victims"],
 "ans": 0,
-"tag": "Higher Ed & Sustainability"
+"tag": "Environmental Justice"
 },
 {
-"q": "Which core principle unites environmental protection and human development?",
-"opts": ["Meeting human well-being and poverty-eradication needs while respecting planetary ecological boundaries and biodiversity", "Exploiting nature without limits", "Halting all human progress", "Ignoring pollution until crises hit"],
+"q": "Which synthesis best captures the overarching message of UGC NET Unit 9 (People, Development & Environment)?",
+"opts": ["Human development, scientific innovation, and ecological stewardship must advance together within Earth's planetary boundaries", "Economic growth must ignore all ecological limits", "Environmental protection requires abandoning human well-being", "Pollution problems solve themselves without policy or action"],
 "ans": 0,
 "tag": "Unit 9 Synthesis"
 }
 ],
 "31": [
 {
-"q": "Assertion (A): Sustainable development seeks to balance economic growth, social inclusion, and environmental protection.\nReason (R): Pursuing short-term economic gain while degrading ecosystems and aquifers undermines long-term human well-being and future livelihoods.",
+"q": "Assertion (A): The Stockholm Convention (2001) targets Persistent Organic Pollutants (POPs) because they resist environmental degradation.\nReason (R): POPs travel long distances via air and water, bioaccumulate in fatty tissues, and pose long-term toxic risks to wildlife and humans.",
 "opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
 "ans": 0,
-"tag": "Assertion-Reason • Sustainable Development"
+"tag": "Assertion-Reason • Stockholm Convention"
 },
 {
-"q": "Assertion (A): Carbon dioxide is the only greenhouse gas responsible for global warming.\nReason (R): Other greenhouse gases such as methane (CH4), nitrous oxide (N2O), and fluorinated gases also trap outgoing infrared radiation.",
+"q": "Assertion (A): The Nagoya Protocol governs fair and equitable benefit-sharing from genetic resources.\nReason (R): Recognizing sovereign rights and traditional knowledge of local communities prevents biopiracy and promotes biodiversity conservation.",
+"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"ans": 0,
+"tag": "Assertion-Reason • Nagoya Protocol"
+},
+{
+"q": "Assertion (A): Central Pollution Control Board (CPCB) in India was established under the Air Act of 1981.\nReason (R): CPCB was originally constituted in September 1974 under the Water (Prevention and Control of Pollution) Act, 1974, and later entrusted with powers under the Air Act, 1981.",
 "opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
 "ans": 3,
-"tag": "Assertion-Reason • Greenhouse Gases"
+"tag": "Assertion-Reason • CPCB History"
 },
 {
-"q": "Assertion (A): The Montreal Protocol (1987) has been widely recognized as a landmark treaty for phasing out ozone-depleting substances.\nReason (R): Global cooperation to phase down CFCs and halons helped arrest stratospheric ozone layer depletion.",
+"q": "Assertion (A): The Polluter Pays Principle requires industries to internalize the environmental costs of their pollution.\nReason (R): Making polluters financially liable for remediation and prevention deters reckless waste discharge.",
 "opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
 "ans": 0,
-"tag": "Assertion-Reason • Montreal Protocol"
+"tag": "Assertion-Reason • Polluter Pays"
 },
 {
-"q": "Assertion (A): Biomagnification increases the concentration of persistent non-degradable pollutants along a food chain.\nReason (R): Predators at higher trophic levels consume many lower-trophic organisms whose accumulated toxins remain stored in body tissues.",
-"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
-"ans": 0,
-"tag": "Assertion-Reason • Biomagnification"
-},
-{
-"q": "Assertion (A): Eutrophication in lakes typically increases dissolved oxygen levels throughout the deep water column.\nReason (R): Excessive nutrients trigger algal blooms whose eventual microbial decomposition consumes dissolved oxygen, harming aquatic life.",
+"q": "Assertion (A): The Precautionary Principle advises delaying environmental safeguards until irreversible ecological damage is proven beyond doubt.\nReason (R): Proactive preventive action is essential when activities threaten serious or irreversible environmental harm.",
 "opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
 "ans": 3,
-"tag": "Assertion-Reason • Eutrophication"
+"tag": "Assertion-Reason • Precautionary Principle"
 },
 {
-"q": "Assertion (A): Decomposers play an indispensable role in nutrient cycling within ecosystems.\nReason (R): Bacteria and fungi break down dead organic matter into inorganic nutrients that primary producers can reuse.",
+"q": "Assertion (A): People's Biodiversity Registers (PBRs) document local biological resources and traditional ecological knowledge.\nReason (R): Participatory documentation at the panchayat/municipal level strengthens conservation and protects community rights under the Biological Diversity Act, 2002.",
 "opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
 "ans": 0,
-"tag": "Assertion-Reason • Nutrient Cycling"
+"tag": "Assertion-Reason • Biodiversity Governance"
 },
 {
-"q": "Assertion (A): The Paris Agreement aims to keep global average temperature rise well below 2°C above pre-industrial levels while pursuing efforts toward 1.5°C.\nReason (R): Limiting temperature rise reduces severe climate risks such as extreme heatwaves, sea-level rise, and agricultural disruptions.",
+"q": "Assertion (A): Black carbon (soot) deposits accelerate the melting of Himalayan glaciers.\nReason (R): Dark soot particles lower the albedo of snow surfaces, causing them to absorb more incoming solar radiation.",
 "opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
 "ans": 0,
-"tag": "Assertion-Reason • Paris Agreement"
+"tag": "Assertion-Reason • Black Carbon"
 },
 {
-"q": "Assertion (A): Acid rain is caused primarily by emissions of sulphur dioxide (SO2) and nitrogen oxides (NOx).\nReason (R): These gases react with atmospheric moisture and oxygen to form sulphuric and nitric acids that fall in precipitation.",
-"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
-"ans": 0,
-"tag": "Assertion-Reason • Acid Rain"
-},
-{
-"q": "Assertion (A): Noise pollution is measured in Hertz (Hz), whereas sound frequency is measured in Decibels (dB).\nReason (R): Decibel (dB) measures sound pressure/intensity level, while Hertz (Hz) measures frequency (cycles per second).",
+"q": "Assertion (A): Fly ash from thermal power plants is completely unusable waste that must always be dumped in rivers.\nReason (R): Fly ash can be safely recycled into eco-friendly bricks, cement, and road embankments, reducing soil and water pollution.",
 "opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
 "ans": 3,
-"tag": "Assertion-Reason • Noise Units"
+"tag": "Assertion-Reason • Fly Ash"
 },
 {
-"q": "Assertion (A): Renewable energy sources like solar, wind, and small hydro help reduce fossil-fuel carbon emissions.\nReason (R): Generating electricity from renewable resources avoids burning coal, oil, or natural gas at the point of generation.",
+"q": "Assertion (A): Electrostatic Precipitators (ESPs) capture fine particulate emissions from industrial exhaust stacks.\nReason (R): Applying electrostatic charges causes suspended dust particles to migrate toward oppositely charged collector plates.",
 "opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
 "ans": 0,
-"tag": "Assertion-Reason • Renewable Energy"
+"tag": "Assertion-Reason • ESP Control"
+},
+{
+"q": "Assertion (A): Taj Mahal experienced surface yellowing ('Marble Cancer') due to industrial air pollution.\nReason (R): Acidic deposition from sulphur dioxide and nitrogen oxide emissions reacts chemically with calcium carbonate in marble.",
+"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"ans": 0,
+"tag": "Assertion-Reason • Marble Cancer"
 }
 ],
 "32": [
 {
-"q": "Assertion (A): Fine particulate matter PM 2.5 poses serious respiratory and cardiovascular health risks.\nReason (R): Particles <= 2.5 micrometers can travel deep into the lungs and enter circulation.",
+"q": "Assertion (A): Chemical Oxygen Demand (COD) of a polluted wastewater sample is typically higher than its Biochemical Oxygen Demand (BOD).\nReason (R): COD chemically oxidizes both biodegradable and non-biodegradable organic compounds, whereas BOD measures only biologically oxidizable matter.",
 "opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
 "ans": 0,
-"tag": "Assertion-Reason • PM 2.5"
+"tag": "Assertion-Reason • BOD vs COD"
 },
 {
-"q": "Assertion (A): High BOD in a river sample indicates abundant clean dissolved oxygen and zero organic waste.\nReason (R): High BOD reflects greater oxygen demand by aerobic microbes decomposing organic pollutants.",
+"q": "Assertion (A): Thermal discharge of hot industrial cooling water into rivers benefits fish by increasing dissolved oxygen.\nReason (R): Higher water temperature decreases the solubility of dissolved oxygen while raising the metabolic oxygen demand of aquatic organisms.",
 "opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
 "ans": 3,
-"tag": "Assertion-Reason • BOD"
+"tag": "Assertion-Reason • Thermal Pollution"
 },
 {
-"q": "Assertion (A): Minamata disease and Itai-itai disease are classic examples of heavy-metal environmental toxicity.\nReason (R): Minamata is linked to mercury poisoning and Itai-itai is linked to chronic cadmium exposure.",
+"q": "Assertion (A): High nitrate levels in drinking water pose a severe risk of Methemoglobinemia ('Blue Baby Syndrome') in infants.\nReason (R): Nitrates convert to nitrites in the infant gut and oxidize hemoglobin, impairing oxygen delivery to body tissues.",
 "opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
 "ans": 0,
-"tag": "Assertion-Reason • Heavy Metals"
+"tag": "Assertion-Reason • Nitrate Toxicity"
 },
 {
-"q": "Assertion (A): Wetlands like Chilika and coastal mangroves act as natural buffers against floods and storm surges.\nReason (R): Wetlands absorb excess water, attenuate wave energy, and filter sediment and pollutants.",
+"q": "Assertion (A): Separating greywater from toilet blackwater facilitates decentralized water recycling in buildings.\nReason (R): Greywater from showers and washbasins has far lower pathogen and organic loads, making treatment for gardening and flushing cost-effective.",
 "opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
 "ans": 0,
-"tag": "Assertion-Reason • Wetlands"
+"tag": "Assertion-Reason • Greywater Reuse"
 },
 {
-"q": "Assertion (A): In-situ conservation protects species within their natural ecosystems.\nReason (R): National Parks, Wildlife Sanctuaries, and Biosphere Reserves preserve natural habitats and evolutionary processes in place.",
+"q": "Assertion (A): Vermicomposting uses earthworms to accelerate the conversion of organic waste into nutrient-rich humus.\nReason (R): Earthworms fragment organic matter and enrich microbial activity, producing high-grade bio-fertilizer.",
 "opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
 "ans": 0,
-"tag": "Assertion-Reason • In-Situ Conservation"
+"tag": "Assertion-Reason • Vermicomposting"
 },
 {
-"q": "Assertion (A): Ex-situ conservation includes botanical gardens, zoos, and seed/gene banks.\nReason (R): These facilities help safeguard threatened germplasm and species outside their wild habitats when natural habitats face acute pressure.",
+"q": "Assertion (A): Sanitary landfills require impermeable bottom liners and leachate collection systems.\nReason (R): Without containment, toxic liquid leachate percolating through waste contaminates underlying soil and groundwater aquifers.",
 "opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
 "ans": 0,
-"tag": "Assertion-Reason • Ex-Situ Conservation"
+"tag": "Assertion-Reason • Sanitary Landfills"
 },
 {
-"q": "Assertion (A): Ecological energy pyramids in nature are typically upright.\nReason (R): Energy decreases progressively from producers to higher trophic levels due to metabolic heat loss and incomplete transfer.",
+"q": "Assertion (A): Concentrated Solar Power (CSP) plants with thermal storage can generate electricity even after sunset.\nReason (R): Molten salt reservoirs store high-temperature solar thermal energy collected during daytime to produce steam at night.",
 "opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
 "ans": 0,
-"tag": "Assertion-Reason • Energy Pyramid"
+"tag": "Assertion-Reason • Solar Thermal"
 },
 {
-"q": "Assertion (A): Invasive alien species have no impact on native biodiversity.\nReason (R): Fast-spreading invasive species can outcompete native flora and fauna and disrupt local food webs.",
+"q": "Assertion (A): Grey hydrogen and Green hydrogen have identical carbon footprints during production.\nReason (R): Grey hydrogen is produced from fossil natural gas releasing CO2, whereas Green hydrogen uses renewable electricity to split water cleanly.",
 "opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
 "ans": 3,
-"tag": "Assertion-Reason • Invasive Species"
+"tag": "Assertion-Reason • Hydrogen Types"
 },
 {
-"q": "Assertion (A): Source segregation of municipal solid waste (wet, dry, hazardous/e-waste) improves recycling and composting efficiency.\nReason (R): Keeping organic waste separate from plastics and hazardous items prevents contamination and recovers clean recyclable materials.",
+"q": "Assertion (A): Pumped hydro storage helps balance intermittent solar and wind electricity on power grids.\nReason (R): Excess renewable generation pumps water uphill during peak supply, which is released through turbines during peak demand.",
 "opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
 "ans": 0,
-"tag": "Assertion-Reason • Waste Segregation"
+"tag": "Assertion-Reason • Pumped Hydro"
 },
 {
-"q": "Assertion (A): Extended Producer Responsibility (EPR) holds manufacturers accountable for post-consumer waste management.\nReason (R): Placing collection and recycling responsibility on producers incentivizes circular, recyclable product and packaging design.",
+"q": "Assertion (A): Offshore wind turbines often achieve higher capacity factors than onshore wind turbines.\nReason (R): Over open coastal waters, wind speeds are generally stronger, steadier, and less obstructed by terrain.",
 "opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
 "ans": 0,
-"tag": "Assertion-Reason • EPR"
+"tag": "Assertion-Reason • Offshore Wind"
 }
 ],
 "33": [
 {
-"q": "Assertion (A): Environmental Impact Assessment (EIA) evaluates potential environmental effects before a major project proceeds.\nReason (R): Anticipating ecological and social impacts early allows project design modifications, safeguards, or alternatives.",
+"q": "Assertion (A): In aquatic pond ecosystems, the pyramid of biomass can appear inverted.\nReason (R): Rapidly reproducing microscopic phytoplankton maintain a small standing biomass that supports a larger consumer biomass.",
 "opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
 "ans": 0,
-"tag": "Assertion-Reason • EIA"
+"tag": "Assertion-Reason • Biomass Pyramid"
 },
 {
-"q": "Assertion (A): The 1992 Rio Earth Summit (UNCED) produced foundational outcomes including Agenda 21 and the Convention on Biological Diversity.\nReason (R): The summit brought nations together to integrate environment and sustainable development into global policy.",
-"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
-"ans": 0,
-"tag": "Assertion-Reason • Rio Summit"
-},
-{
-"q": "Assertion (A): The Basel Convention governs transboundary movement of hazardous wastes.\nReason (R): International rules aim to minimize hazardous waste generation and prevent unsafe dumping across borders.",
-"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
-"ans": 0,
-"tag": "Assertion-Reason • Basel Convention"
-},
-{
-"q": "Assertion (A): India's National Action Plan on Climate Change (NAPCC) comprises eight national missions.\nReason (R): These missions address solar energy, energy efficiency, sustainable habitat, water, Himalayan ecosystem, Green India, sustainable agriculture, and strategic knowledge for climate change.",
-"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
-"ans": 0,
-"tag": "Assertion-Reason • NAPCC"
-},
-{
-"q": "Assertion (A): The International Solar Alliance (ISA) was initiated to promote solar energy deployment, especially in solar-resource-rich countries.\nReason (R): Expanding solar power helps meet energy demand cleanly while reducing reliance on fossil fuels.",
-"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
-"ans": 0,
-"tag": "Assertion-Reason • ISA"
-},
-{
-"q": "Assertion (A): Arsenic and excess fluoride in groundwater have zero health effects on human populations.\nReason (R): Chronic exposure to elevated arsenic or fluoride in drinking water can cause severe systemic and skeletal/skin health harms.",
+"q": "Assertion (A): Primary ecological succession occurs faster than secondary succession because bare rock already contains rich topsoil.\nReason (R): Primary succession begins on lifeless substrates lacking soil, requiring pioneer species like lichens to slowly weather rock into soil first.",
 "opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
 "ans": 3,
-"tag": "Assertion-Reason • Water Health"
+"tag": "Assertion-Reason • Succession Speed"
 },
 {
-"q": "Assertion (A): Early warning systems and community preparedness reduce disaster casualties.\nReason (R): Timely alerts and evacuation plans help people move to safety before cyclones, floods, or heatwaves peak.",
+"q": "Assertion (A): Ecotones often exhibit higher species richness than adjacent uniform habitats ('Edge Effect').\nReason (R): Transition zones between two ecosystems harbor species from both communities alongside specialized edge-adapted species.",
 "opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
 "ans": 0,
-"tag": "Assertion-Reason • Disaster Preparedness"
+"tag": "Assertion-Reason • Ecotone & Edge Effect"
 },
 {
-"q": "Assertion (A): Mission LiFE emphasizes mindful, sustainable everyday consumption alongside systemic policy shifts.\nReason (R): Individual habits like saving energy/water and cutting waste complement clean technology and regulations in protecting the environment.",
-"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
-"ans": 0,
-"tag": "Assertion-Reason • Mission LiFE"
-},
-{
-"q": "Assertion (A): Desertification is caused solely by natural solar cycles with zero human influence.\nReason (R): Overgrazing, deforestation, unsustainable land use, and climate stress all accelerate dryland degradation.",
+"q": "Assertion (A): Oligotrophic lakes are heavily polluted with sewage and choked by toxic algal blooms.\nReason (R): Oligotrophic lakes are nutrient-poor, clear, deep water bodies with high dissolved oxygen levels.",
 "opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
 "ans": 3,
-"tag": "Assertion-Reason • Desertification"
+"tag": "Assertion-Reason • Lake Typology"
 },
 {
-"q": "Assertion (A): SDG 4 and SDG 13 are interconnected in building a sustainable future.\nReason (R): Quality education equips citizens with environmental awareness, scientific skills, and climate action capacity.",
+"q": "Assertion (A): Urban flooding is worsened by paving over wetlands and blocking natural drainage channels.\nReason (R): Impervious concrete surfaces prevent rainwater infiltration and accelerate rapid surface runoff into low-lying neighborhoods.",
 "opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
 "ans": 0,
-"tag": "Assertion-Reason • SDGs"
+"tag": "Assertion-Reason • Urban Floods"
+},
+{
+"q": "Assertion (A): Watershed management mitigates both flood peaks and dry-season drought stress.\nReason (R): Check dams, contour bunds, and forest cover slow runoff, reduce soil erosion, and replenish groundwater aquifers.",
+"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"ans": 0,
+"tag": "Assertion-Reason • Watersheds"
+},
+{
+"q": "Assertion (A): High humidity combined with extreme heat makes heatwaves far more dangerous to human physiology.\nReason (R): High ambient humidity slows sweat evaporation from the skin, impairing the body's primary evaporative cooling mechanism.",
+"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"ans": 0,
+"tag": "Assertion-Reason • Wet-Bulb Heat"
+},
+{
+"q": "Assertion (A): The 17 Sustainable Development Goals (SDGs) apply universally to both developed and developing nations.\nReason (R): Unlike the MDGs, the 2030 Agenda recognizes that climate change, inequality, and unsustainable consumption require global action by every country.",
+"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"ans": 0,
+"tag": "Assertion-Reason • Universal SDGs"
+},
+{
+"q": "Assertion (A): Greenwashing builds genuine long-term environmental sustainability.\nReason (R): Greenwashing misleads consumers with unsubstantiated eco-friendly claims while avoiding real emission or waste reductions.",
+"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"ans": 3,
+"tag": "Assertion-Reason • Greenwashing"
+},
+{
+"q": "Assertion (A): Environmental justice demands protecting marginalized communities from disproportionate exposure to industrial pollution and climate hazards.\nReason (R): Low-income and vulnerable populations often face the highest ecological risks despite contributing the least to global emissions.",
+"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"ans": 0,
+"tag": "Assertion-Reason • Environmental Justice"
 }
 ],
 "34": [
 {
-"q": "Assertion (A): Higher ice-albedo on snow and ice surfaces reflects more incoming solar radiation back to space.\nReason (R): High-reflectance surfaces absorb less solar heat than dark surfaces like open ocean water.",
+"q": "Assertion (A): The Sendai Framework (2015–2030) emphasizes proactive disaster risk reduction rather than merely post-disaster relief.\nReason (R): Investing in risk governance, early warning systems, and resilient infrastructure saves lives and lowers long-term recovery costs.",
 "opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
 "ans": 0,
-"tag": "Assertion-Reason • Albedo"
+"tag": "Assertion-Reason • Sendai Framework"
 },
 {
-"q": "Assertion (A): Rainwater harvesting helps recharge depleted groundwater aquifers.\nReason (R): Capturing and infiltrating rainwater into the ground replenishes subsurface water tables instead of losing all runoff to drains.",
-"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
-"ans": 0,
-"tag": "Assertion-Reason • Rainwater Harvesting"
-},
-{
-"q": "Assertion (A): Landfill leachate poses zero threat to nearby soil or groundwater even in unlined dumps.\nReason (R): Liquid seeping through decomposing waste can carry dissolved pollutants downward into soil and aquifers if not properly contained.",
+"q": "Assertion (A): Coastal mangrove forests increase cyclonic storm-surge damage to inland villages.\nReason (R): Dense mangrove root systems and canopies dissipate wave energy and stabilize coastal sediments against erosion.",
 "opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
 "ans": 3,
-"tag": "Assertion-Reason • Leachate"
+"tag": "Assertion-Reason • Mangrove Resilience"
 },
 {
-"q": "Assertion (A): Keystone species maintain ecological balance out of proportion to their population size.\nReason (R): Removing a keystone species can trigger cascading shifts in species composition and ecosystem functioning.",
+"q": "Assertion (A): Biological pest control reduces chemical pesticide runoff into rivers and soil.\nReason (R): Utilizing natural predators and biopesticides manages agricultural pests without persistent synthetic toxins.",
 "opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
 "ans": 0,
-"tag": "Assertion-Reason • Keystone Species"
+"tag": "Assertion-Reason • Biocontrol"
 },
 {
-"q": "Assertion (A): Geothermal energy relies on heat stored within the Earth.\nReason (R): Subsurface thermal energy can be tapped for direct heating or electricity generation in geothermally active regions.",
+"q": "Assertion (A): GRIHA is India's national rating system for green buildings.\nReason (R): Evaluating energy efficiency, water conservation, waste management, and sustainable materials promotes low-impact habitats.",
 "opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
 "ans": 0,
-"tag": "Assertion-Reason • Geothermal"
+"tag": "Assertion-Reason • GRIHA"
 },
 {
-"q": "Assertion (A): Green hydrogen produced via renewable-powered water electrolysis has lower lifecycle emissions than fossil-derived hydrogen.\nReason (R): Using solar or wind electricity to split water avoids fossil-fuel combustion and carbon emissions during production.",
+"q": "Assertion (A): Earth Overshoot Day advancing earlier in the calendar year signals unsustainable resource consumption.\nReason (R): Consuming ecological resources faster than ecosystems can regenerate depletes natural capital reserves.",
 "opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
 "ans": 0,
-"tag": "Assertion-Reason • Green Hydrogen"
+"tag": "Assertion-Reason • Earth Overshoot"
 },
 {
-"q": "Assertion (A): Intergenerational equity requires leaving a degraded environment for future generations.\nReason (R): Sustainable development requires safeguarding ecological life-support systems so future generations can fulfill their needs.",
+"q": "Assertion (A): Virtual water accounting reveals the hidden freshwater required to produce food and industrial goods.\nReason (R): Considering water consumed across the entire supply chain guides smarter agricultural and trade water policies.",
+"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"ans": 0,
+"tag": "Assertion-Reason • Virtual Water"
+},
+{
+"q": "Assertion (A): Triple Bottom Line accounting evaluates institutional success solely by short-term financial profit.\nReason (R): Triple Bottom Line integrates social equity (People), ecological stewardship (Planet), and economic viability (Profit).",
 "opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
 "ans": 3,
-"tag": "Assertion-Reason • Intergenerational Equity"
+"tag": "Assertion-Reason • Triple Bottom Line"
 },
 {
-"q": "Assertion (A): The Kigali Amendment to the Montreal Protocol addresses hydrofluorocarbons (HFCs).\nReason (R): HFCs were widely adopted as ozone-friendly substitutes for CFCs but are potent greenhouse gases requiring phased reduction.",
+"q": "Assertion (A): Public consultation in Environmental Impact Assessment (EIA) enhances democratic environmental governance.\nReason (R): Affected local communities contribute valuable ground-level ecological knowledge and voice livelihood concerns before project approval.",
 "opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
 "ans": 0,
-"tag": "Assertion-Reason • Kigali Amendment"
+"tag": "Assertion-Reason • EIA Public Hearing"
 },
 {
-"q": "Assertion (A): Tsunami waves are typically caused by underwater earthquakes, submarine landslides, or volcanic activity.\nReason (R): Sudden vertical displacement of large ocean water volumes generates long-wavelength waves that can grow dangerous near shallow coasts.",
+"q": "Assertion (A): Bioethanol blending in petrol can help lower net fossil carbon emissions and support rural farm incomes.\nReason (R): Plant-derived ethanol recycles atmospheric CO2 absorbed during crop growth while reducing crude oil imports.",
 "opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
 "ans": 0,
-"tag": "Assertion-Reason • Tsunami"
+"tag": "Assertion-Reason • Biofuels"
 },
 {
-"q": "Assertion (A): Energy storage and grid flexibility support higher integration of variable solar and wind power.\nReason (R): Because solar and wind output varies with weather and time of day, storage helps match supply with demand reliably.",
+"q": "Assertion (A): Bhitarkanika National Park in Odisha is a vital mangrove and estuarine biodiversity hotspot.\nReason (R): Its brackish mangrove creeks support estuarine crocodiles, migratory birds, and adjacent Olive Ridley sea turtle mass nesting beaches.",
 "opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
 "ans": 0,
-"tag": "Assertion-Reason • Grid Storage"
+"tag": "Assertion-Reason • Bhitarkanika"
 }
 ],
 "35": [
 {
-"q": "Assertion (A): Climate mitigation and climate adaptation are complementary pillars of climate response.\nReason (R): Mitigation reduces future warming by cutting emissions, while adaptation builds resilience against climate impacts already occurring.",
+"q": "Assertion (A): Biogas digesters simultaneously provide clean cooking fuel and nutrient-rich organic slurry for farms.\nReason (R): Anaerobic digestion converts cattle dung and organic waste into methane-rich gas while preserving nitrogen and minerals in the digested residue.",
 "opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
 "ans": 0,
-"tag": "Assertion-Reason • Mitigation & Adaptation"
+"tag": "Assertion-Reason • Biogas Benefits"
 },
 {
-"q": "Assertion (A): Ground-level ozone is a beneficial protective shield in the lower atmosphere that prevents global warming.\nReason (R): Ground-level ozone is a secondary air pollutant that harms human lungs and crops, whereas the protective ozone layer resides in the stratosphere.",
+"q": "Assertion (A): Single-use plastics pose minimal ecological harm because they biodegrade completely within two weeks.\nReason (R): Conventional plastics resist microbial breakdown for centuries, clogging drains, harming wildlife, and forming persistent microplastics.",
 "opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
 "ans": 3,
-"tag": "Assertion-Reason • Tropospheric Ozone"
+"tag": "Assertion-Reason • Plastic Persistence"
 },
 {
-"q": "Assertion (A): Carrying capacity defines the maximum population size an ecosystem can sustain indefinitely without habitat degradation.\nReason (R): Exceeding carrying capacity strains finite food, water, and space resources, leading to environmental degradation or population decline.",
+"q": "Assertion (A): Coliform bacteria serve as a standard indicator of fecal contamination in drinking water quality testing.\nReason (R): Detecting coliforms signals that water has come into contact with sewage or animal waste and may harbor waterborne pathogens.",
 "opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
 "ans": 0,
-"tag": "Assertion-Reason • Carrying Capacity"
+"tag": "Assertion-Reason • Water Quality"
 },
 {
-"q": "Assertion (A): Biodiversity hotspots are characterized by high endemism combined with significant habitat threat.\nReason (R): Prioritizing regions rich in endemic species facing high habitat loss maximizes conservation impact per unit of effort.",
+"q": "Assertion (A): BEE Star-rated appliances help reduce peak power demand and household carbon emissions.\nReason (R): Higher efficiency appliances deliver identical cooling or lighting output while consuming significantly less electricity.",
 "opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
 "ans": 0,
-"tag": "Assertion-Reason • Hotspots"
+"tag": "Assertion-Reason • Energy Efficiency"
 },
 {
-"q": "Assertion (A): Ecological succession moves ecosystems through developmental stages over time.\nReason (R): Pioneer organisms modify habitats and pave the way for subsequent species toward a relatively stable climax community.",
+"q": "Assertion (A): The Cartagena Protocol addresses biosafety in the transboundary movement of Living Modified Organisms (LMOs).\nReason (R): Precautionary risk assessment ensures biotechnology innovations do not adversely affect biological diversity or human health.",
 "opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
 "ans": 0,
-"tag": "Assertion-Reason • Succession"
+"tag": "Assertion-Reason • Cartagena Protocol"
 },
 {
-"q": "Assertion (A): Improper e-waste recycling poses toxic risks to workers and local environments.\nReason (R): Electronic devices contain heavy metals and hazardous substances that can contaminate soil, air, and water if handled without safe controls.",
+"q": "Assertion (A):REDD+ incentivizes developing nations to conserve and sustainably manage forest carbon stocks.\nReason (R): Protecting standing forests prevents massive carbon release from deforestation while safeguarding biodiversity and watershed services.",
 "opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
 "ans": 0,
-"tag": "Assertion-Reason • E-Waste"
+"tag": "Assertion-Reason • REDD+"
 },
 {
-"q": "Assertion (A): Green buildings typically use more energy and water than conventional unoptimized buildings.\nReason (R): Green building practices incorporate energy-efficient lighting/appliances, insulation, daylighting, and water conservation to lower resource use.",
+"q": "Assertion (A): Carbon monoxide is harmless when inhaled indoors because it has a strong pungent odor that warns occupants immediately.\nReason (R): Carbon monoxide is colorless and odorless, binding tightly to hemoglobin and causing silent asphyxiation in poorly ventilated spaces.",
 "opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
 "ans": 3,
-"tag": "Assertion-Reason • Green Buildings"
+"tag": "Assertion-Reason • Carbon Monoxide"
 },
 {
-"q": "Assertion (A): The Ramsar Convention promotes international cooperation for wetland conservation and wise use.\nReason (R): Wetlands support rich biodiversity, flood regulation, water purification, and livelihoods requiring coordinated protection.",
+"q": "Assertion (A): NITI Aayog's SDG India Index fosters healthy competitive federalism among Indian states.\nReason (R): Tracking state-level indicators across health, education, clean energy, and climate action highlights best practices and policy gaps.",
 "opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
 "ans": 0,
-"tag": "Assertion-Reason • Ramsar"
+"tag": "Assertion-Reason • SDG Monitoring"
 },
 {
-"q": "Assertion (A): Net zero emissions means reducing gross emissions to zero without any carbon removal or offsetting.\nReason (R): Net zero balances residual emissions with equivalent carbon removal or absorption so net atmospheric addition is zero.",
-"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
-"ans": 3,
-"tag": "Assertion-Reason • Net Zero"
-},
-{
-"q": "Assertion (A): Mastering Unit 9 (People, Development & Environment) equips UGC NET aspirants to analyze sustainability, pollution, energy, biodiversity, and environmental governance.\nReason (R): Contemporary exam questions test conceptual clarity across SDGs, climate agreements, ecological principles, and environmental laws.",
+"q": "Assertion (A): Intragenerational equity and intergenerational equity are twin pillars of sustainable development.\nReason (R): Sustainability requires lifting present-day vulnerable populations out of poverty while preserving ecological life-support systems for future generations.",
 "opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
 "ans": 0,
-"tag": "Assertion-Reason • Unit 9 Mastery"
+"tag": "Assertion-Reason • Equity Pillars"
+},
+{
+"q": "Assertion (A): Completing all 35 sets of Unit 9 builds comprehensive readiness for UGC NET Paper 1.\nReason (R): Integrating ecological science, pollution control, renewable energy, SDGs, and environmental treaties prepares aspirants for both factual and analytical questions.",
+"opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
+"ans": 0,
+"tag": "Assertion-Reason • Unit 9 Complete"
 }
 ]
 }
