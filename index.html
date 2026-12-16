@@ -188,8 +188,8 @@
             <h1 class="text-2xl sm:text-4xl font-black tracking-tight leading-tight">
               Crack <span class="text-sky-300">UGC NET / JRF</span>, <span class="text-amber-300">+2 / +3 Arts</span> &amp; <span class="text-emerald-300">PG CPET / B.Ed</span>
             </h1>
-            <p class="text-xs sm:text-sm text-sky-100/90 max-w-2xl leading-relaxed">
-              Founded by <strong>Rakesh Kumar Sahu</strong>. Permanent Multi-Part <code>questions/*.json</code> &amp; Cloud Question Bank architecture (50 Sets per Unit, 0% repetition, zero overwrite risk), permanent set history, official CHSE +2, +3 (6 Semesters), PG CPET &amp; Odisha B.Ed portals, plus 24/7 <strong>Universal AI Tutor</strong>.
+            <p class="text-xs sm:text-sm text-sky-100/95 max-w-2xl leading-relaxed font-medium">
+              Founded by <strong>Rakesh Kumar Sahu</strong>. ଧୈର୍ଯ୍ୟ, ନିଷ୍ଠା ଓ ନିୟମିତ ଅଭ୍ୟାସ ହିଁ ସଫଳତାର ପ୍ରକୃତ ଚାବିକାଠି — <strong>Consistent practice and unwavering faith turn every aspiration into achievement.</strong>
             </p>
             <div class="flex flex-wrap gap-2.5 pt-1">
               <button onclick="openPaperHub('paper1')" class="btn-3d bg-white text-slate-900 font-black text-xs sm:text-sm px-4 py-2.5 rounded-xl">📘 UGC NET Paper 1</button>
@@ -203,6 +203,9 @@
               <div class="flex items-center justify-between">
                 <span class="text-xs font-black uppercase tracking-wider text-sky-200">Your Access Status</span>
                 <span id="dashboard-unlocked-count" class="bg-amber-400 text-slate-950 text-[11px] font-black px-3 py-1 rounded-full">Set 1 FREE</span>
+              </div>
+              <div class="bg-emerald-500/20 border border-emerald-300/40 rounded-2xl px-3.5 py-2.5 text-xs text-emerald-50 leading-snug">
+                <div class="font-extrabold">🌟 ସଫଳତାର ପଥରେ ଆଗକୁ ବଢ଼ନ୍ତୁ — Step closer to your dream rank every single day!</div>
               </div>
               <div class="grid grid-cols-2 gap-2 text-xs">
                 <div class="bg-white/10 rounded-2xl p-2.5 border border-white/15"><div class="text-sky-200 text-[10px] font-bold">UGC NET P1 + P2</div><div class="font-black text-sm">₹15 / ₹140 / ₹220</div></div>
@@ -498,7 +501,7 @@
         <div>
           <span id="hub-paper-badge" class="bg-sky-600 text-white text-[11px] font-black px-3 py-1 rounded-full uppercase">PAPER 1</span>
           <h2 id="hub-paper-title" class="text-xl sm:text-2xl font-black text-slate-900 mt-1.5">UGC NET Paper 1 Units</h2>
-          <p class="text-xs sm:text-sm text-slate-600">Select any unit to open its 50 practice sets (auto-merges <code>questions/*.json</code> + <code>_part2..part15.json</code> &amp; Cloud).</p>
+          <p class="text-xs sm:text-sm text-slate-600">ନିରନ୍ତର ଅଭ୍ୟାସ ଜାରି ରଖନ୍ତୁ — Select any unit to begin your practice sets.</p>
         </div>
         <div class="flex flex-wrap gap-2">
           <button id="hub-unlock-paper-btn" class="btn-3d bg-indigo-600 text-white font-black text-xs px-4 py-2.5 rounded-xl">🔓 Unlock Full Paper (₹140/6M)</button>
@@ -514,9 +517,9 @@
         <div>
           <button onclick="backToPaperHub()" class="text-xs font-extrabold text-sky-700 hover:underline mb-1">&larr; Back to Units</button>
           <h2 id="sets-unit-title" class="text-xl sm:text-2xl font-black text-slate-900">Unit 1</h2>
-          <p id="sets-unit-sub" class="text-xs sm:text-sm text-slate-600">50 Sets &bull; Permanent Multi-Part JSON &amp; Cloud</p>
+          <p id="sets-unit-sub" class="text-xs sm:text-sm text-slate-600">50 Sets • ସଫଳତା ଆପଣଙ୍କ ଅପେକ୍ଷାରେ — Stay consistent &amp; shine!</p>
         </div>
-        <button id="sets-unlock-unit-btn" class="btn-3d bg-amber-400 hover:bg-amber-300 text-slate-950 font-black text-xs sm:text-sm px-4 py-2.5 rounded-xl">🔓 Unlock All 50 Sets (₹15 / 1M)</button>
+        <button id="sets-unlock-unit-btn" class="btn-3d bg-amber-400 hover:bg-amber-300 text-slate-950 font-black text-xs sm:text-sm px-4 py-2.5 rounded-xl">🔓 ₹15 / Month</button>
       </div>
       <div id="sets-grid" class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 lg:grid-cols-7 gap-3"></div>
     </section>
@@ -1834,36 +1837,31 @@
 
       const units = PAPER_UNITS[paperKey] || [];
       document.getElementById("hub-units-grid").innerHTML = units.map((u, idx) => {
-        const count = getMergedUnitPool(paperKey, idx).length;
         const unlocked = isUnitUnlocked(paperKey, idx);
         return `
           <div onclick="openUnitSets('${paperKey}', ${idx})" class="card-3d cursor-pointer rounded-3xl p-5 flex flex-col justify-between gap-3">
             <div class="space-y-1.5">
               <div class="flex items-center justify-between">
-                <span class="bg-sky-100 text-sky-900 text-[10px] font-black px-2.5 py-0.5 rounded-full">50 Sets Ready</span>
-                <span class="text-[11px] font-black ${count > 0 ? 'text-emerald-700' : 'text-slate-500'}">${count > 0 ? `${count} Qs Loaded` : '📭 0 Qs (Empty)'}</span>
+                <span class="bg-sky-100 text-sky-900 text-[10px] font-black px-2.5 py-0.5 rounded-full">50 Sets</span>
+                <span class="text-[11px] font-extrabold ${unlocked ? 'text-emerald-700' : 'text-amber-700'}">${unlocked ? '✅ Unlocked' : '🆓 Set 1 Free'}</span>
               </div>
               <h3 class="text-base font-black text-slate-900">${escapeHtml(u.title)}</h3>
               <p class="text-xs text-slate-600">${escapeHtml(u.desc)}</p>
             </div>
             <div class="flex items-center justify-between pt-2 border-t border-sky-200/70">
-              <span class="text-[11px] font-extrabold ${unlocked ? 'text-emerald-700' : 'text-amber-700'}">${unlocked ? '✅ Unlocked' : '🆓 Set 1 Free'}</span>
-              <span class="text-xs font-black text-sky-700">Open 50 Sets &rarr;</span>
+              <span class="text-[11px] font-bold text-slate-500">ଲକ୍ଷ୍ୟ ଦିଗରେ ଅଗ୍ରସର — Keep going!</span>
+              <span class="text-xs font-black text-sky-700">Open Sets &rarr;</span>
             </div>
           </div>
         `;
       }).join("");
       showView("view-paper-hub");
 
-      // Preload external multi-part JSONs for all units in background so counts show immediately
+      // Preload external multi-part JSONs in background without cluttering student UI
       units.forEach((_, idx) => {
         const cacheKey = `${paperKey}_u${idx}`;
         if (!externalLoadedKeys.has(cacheKey)) {
-          loadExternalUnitJson(paperKey, idx, false).then(cnt => {
-            if (cnt > 0 && activeViewId === "view-paper-hub" && activePaperKey === paperKey) {
-              openPaperHub(paperKey);
-            }
-          });
+          loadExternalUnitJson(paperKey, idx, false);
         }
       });
     }
@@ -1877,14 +1875,14 @@
       const unlocked = isUnitUnlocked(paperKey, unitIdx);
 
       document.getElementById("sets-unit-title").textContent = u.title;
-      document.getElementById("sets-unit-sub").textContent = `${SETS_PER_UNIT} Sets • ${pool.length} Unique Qs Loaded • Multi-Part JSON: ${getExternalJsonPath(paperKey, unitIdx)}`;
+      document.getElementById("sets-unit-sub").textContent = "50 Sets • ସଫଳତା ନିଶ୍ଚିତ — Practice steadily every day!";
       const unlockBtn = document.getElementById("sets-unlock-unit-btn");
       if (unlocked) {
         unlockBtn.classList.add("hidden");
       } else {
         unlockBtn.classList.remove("hidden");
         const pKey = paperKey.startsWith("pg_") ? "pg_1m" : (paperKey === "bed_odisha" ? "bed_1m" : "unit");
-        unlockBtn.textContent = pKey === "unit" ? "🔓 ₹15 / Month" : "🔓 Unlock Full Course";
+        unlockBtn.textContent = "🔓 ₹15 / Month";
         unlockBtn.onclick = () => openPaymentModal(pKey, paperKey, unitIdx);
       }
 
@@ -1909,18 +1907,18 @@
           const pKey = paperKey.startsWith("pg_") ? "pg_1m" : (paperKey === "bed_odisha" ? "bed_1m" : "unit");
           html += `
             <button onclick="openPaymentModal('${pKey}', '${paperKey}', ${unitIdx})" class="rounded-2xl p-3 text-center border border-slate-200 bg-white/60 hover:bg-amber-50 space-y-1">
-              <div class="text-[10px] font-black text-amber-700">🔒 Locked</div>
+              <div class="text-[10px] font-black text-amber-700">🔒 ₹15 / Month</div>
               <div class="text-sm font-black text-slate-700">Set ${s}</div>
-              <div class="text-[10px] font-bold text-slate-500">${hasQs ? `${qsInSet.length} Qs` : "0 Qs (Empty)"}</div>
+              <div class="text-[10px] font-bold text-slate-500">Locked</div>
             </button>
           `;
         } else {
           html += `
-            <button onclick="${hasQs ? `startQuizSet('${paperKey}', ${unitIdx}, ${s})` : `showToast('📭 Set ${s} is empty (0 Qs). Upload JSON in questions/ folder or Admin Tab 4!', '📁')`}"
+            <button onclick="${hasQs ? `startQuizSet('${paperKey}', ${unitIdx}, ${s})` : `showToast('Set ${s} will be available soon.', '✨')`}"
               class="card-3d rounded-2xl p-3 text-center border-2 ${hasQs ? 'border-sky-300 bg-white' : 'border-dashed border-slate-300 bg-slate-50/80'} space-y-1">
-              <div class="text-[10px] font-black ${isFree ? 'text-emerald-700' : (hasQs ? 'text-sky-700' : 'text-slate-500')}">${isFree ? '🆓 FREE' : (hasQs ? '🔓 Open' : '📭 Empty')}</div>
+              <div class="text-[10px] font-black ${isFree ? 'text-emerald-700' : (hasQs ? 'text-sky-700' : 'text-slate-500')}">${isFree ? '🆓 FREE' : '🔓 Open'}</div>
               <div class="text-sm font-black text-slate-900">Set ${s}</div>
-              <div class="text-[10px] font-bold ${hasQs ? 'text-indigo-700' : 'text-slate-500'}">${hasQs ? `${qsInSet.length} Unique Qs` : '0 Qs (Empty)'}</div>
+              <div class="text-[10px] font-bold text-indigo-700">Practice Set</div>
             </button>
           `;
         }
@@ -1930,11 +1928,7 @@
 
       const cacheKey = `${paperKey}_u${unitIdx}`;
       if (!externalLoadedKeys.has(cacheKey)) {
-        loadExternalUnitJson(paperKey, unitIdx, false).then(cnt => {
-          if (cnt > 0 && activeViewId === "view-unit-sets" && activePaperKey === paperKey && activeUnitIndex === unitIdx) {
-            openUnitSets(paperKey, unitIdx);
-          }
-        });
+        loadExternalUnitJson(paperKey, unitIdx, false);
       }
     }
 
@@ -2201,7 +2195,7 @@
       `;
       document.getElementById("pg-units-grid").innerHTML = (PAPER_UNITS[paperKey] || []).map((u, idx) => `
         <div onclick="openUnitSets('${paperKey}', ${idx})" class="card-3d cursor-pointer rounded-3xl p-5 space-y-2">
-          <div class="flex justify-between text-[10px] font-black"><span class="bg-purple-100 text-purple-900 px-2 py-0.5 rounded-full">50 Sets</span><span class="text-slate-500">${getMergedUnitPool(paperKey, idx).length} Qs</span></div>
+          <div class="flex justify-between text-[10px] font-black"><span class="bg-purple-100 text-purple-900 px-2 py-0.5 rounded-full">50 Sets</span><span class="text-emerald-700">Practice Ready</span></div>
           <h4 class="text-sm font-black text-slate-900">${escapeHtml(u.title)}</h4>
           <p class="text-xs text-slate-600">${escapeHtml(u.desc)}</p>
         </div>
@@ -2307,10 +2301,12 @@
       }
 
       const payId = "pay_" + Date.now();
+      const studentEmail = (currentUser.email || "").trim().toLowerCase();
+      const studentName = currentUser.name || studentEmail;
       const payObj = {
         id: payId,
-        email: currentUser.email,
-        studentName: currentUser.name || currentUser.email,
+        email: studentEmail,
+        studentName,
         planKey: currentPayContext.planKey,
         paperKey: currentPayContext.paperKey,
         unitIndex: currentPayContext.unitIndex,
@@ -2322,23 +2318,30 @@
         createdAt: Date.now()
       };
 
-      allPaymentsList.unshift(payObj);
-      allNotifsList.unshift({
-        id: "notif_" + Date.now(),
-        text: `💳 Payment Received: ${payObj.studentName} (${payObj.email}) — ₹${payObj.amount} for ${payObj.planTitle} [UTR: ${payObj.utr}]`,
+      const notifId = "notif_pay_" + Date.now();
+      const notifObj = {
+        id: notifId,
+        text: `💳 Payment Received: ${studentName} (${studentEmail}) — ₹${plan.amount} for ${plan.title} [UTR: ${payObj.utr}]`,
         createdAt: Date.now(),
         read: false
-      });
+      };
 
-      if (isCloudReady) {
+      // Upsert into local lists cleanly without duplicates
+      allPaymentsList = [payObj, ...allPaymentsList.filter(x => x.id !== payId)];
+      allNotifsList = [notifObj, ...allNotifsList.filter(x => x.id !== notifId)];
+
+      // Ensure Firebase is initialized if config is available
+      if (!isCloudReady && window._FB_SDK) {
+        try { await initFirebaseCloud(); } catch {}
+      }
+
+      if (isCloudReady && db && window._FB_SDK) {
         try {
           await window._FB_SDK.setDoc(cloudDocRef("payments", payId), payObj);
-          await window._FB_SDK.setDoc(cloudDocRef("notifs", "pay_" + Date.now()), {
-            text: `Payment proof received from ${payObj.studentName} (${payObj.email}) — ₹${payObj.amount} (${payObj.planTitle})`,
-            createdAt: Date.now(),
-            read: false
-          });
-        } catch {}
+          await window._FB_SDK.setDoc(cloudDocRef("notifs", notifId), notifObj);
+        } catch (err) {
+          console.warn("Cloud payment write issue:", err);
+        }
       }
 
       if (submitBtn) {
@@ -2355,12 +2358,14 @@
       if (currentUser && currentUser.isAdmin) {
         shownPopupIds.add(payId);
         showPaymentPopupForRecord(payObj);
+        renderAdminPayments();
+        renderAdminNotifs();
       }
 
       document.getElementById("pay-form-body").classList.add("hidden");
       document.getElementById("pay-success-box").classList.remove("hidden");
       checkAdminLivePayments();
-      showToast("Payment proof submitted! Live alert sent immediately.", "✅");
+      showToast("Payment confirmation sent to Admin Panel!", "✅");
     }
 
     function sendPaymentWhatsAppAlert() {
@@ -2371,12 +2376,15 @@
     }
 
     // 14. ADMIN DASHBOARD, LIVE ALERTS, 1-CLICK CLOUD CLEANER & JSON EXPORTER
-    function openAdminDashboard(tab = "payments") {
+    async function openAdminDashboard(tab = "payments") {
       if (!currentUser || !currentUser.isAdmin) {
         showToast("Admin login required!", "🔒");
         return;
       }
       showView("view-admin");
+      if (tab === "payments") {
+        await refreshPaymentsFromCloud(false);
+      }
       switchAdminTab(tab);
     }
 
