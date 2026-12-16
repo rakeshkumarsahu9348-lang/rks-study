@@ -86,9 +86,9 @@
   <!-- Firebase v11 Modular SDK -->
   <script type="module">
     import { initializeApp, getApps, getApp } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-app.js";
-    import { getAuth, signInAnonymously, signInWithCustomToken } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-auth.js";
+    import { getAuth, signInAnonymously, signInWithCustomToken, createUserWithEmailAndPassword, signInWithEmailAndPassword, sendEmailVerification, signOut } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-auth.js";
     import { getFirestore, doc, getDoc, setDoc, deleteDoc, collection, getDocs, onSnapshot } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-firestore.js";
-    window._FB_SDK = { initializeApp, getApps, getApp, getAuth, signInAnonymously, signInWithCustomToken, getFirestore, doc, getDoc, setDoc, deleteDoc, collection, getDocs, onSnapshot };
+    window._FB_SDK = { initializeApp, getApps, getApp, getAuth, signInAnonymously, signInWithCustomToken, createUserWithEmailAndPassword, signInWithEmailAndPassword, sendEmailVerification, signOut, getFirestore, doc, getDoc, setDoc, deleteDoc, collection, getDocs, onSnapshot };
     window.dispatchEvent(new Event("rks-fb-ready"));
   </script>
 </head>
@@ -877,13 +877,20 @@
         <button id="auth-tab-register" onclick="switchAuthMode('register')" class="text-slate-700 font-bold text-xs py-2.5 rounded-xl">Create Account</button>
       </div>
       <div id="auth-error-box" class="hidden bg-rose-50 border border-rose-200 text-rose-700 text-xs font-bold px-3.5 py-2.5 rounded-xl"></div>
+      <div id="auth-info-box" class="hidden bg-sky-50 border border-sky-200 text-sky-900 text-xs font-semibold px-3.5 py-2.5 rounded-xl space-y-2"></div>
       <form onsubmit="handleAuthSubmit(event)" class="space-y-3">
-        <div id="auth-name-wrap" class="hidden space-y-1">
-          <label class="text-xs font-bold text-slate-700">Full Name</label>
-          <input id="auth-name" type="text" placeholder="Enter your full name" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm" />
+        <div id="auth-register-fields" class="hidden space-y-3">
+          <div class="space-y-1">
+            <label class="text-xs font-bold text-slate-700">Full Name *</label>
+            <input id="auth-name" type="text" placeholder="Enter your full name" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm" />
+          </div>
+          <div class="space-y-1">
+            <label class="text-xs font-bold text-slate-700">Date of Birth (DOB) *</label>
+            <input id="auth-dob" type="date" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm" />
+          </div>
         </div>
         <div class="space-y-1">
-          <label class="text-xs font-bold text-slate-700">Valid Email / Gmail ID</label>
+          <label class="text-xs font-bold text-slate-700">Valid Email / Gmail ID *</label>
           <input id="auth-email" type="email" required placeholder="yourname@gmail.com" oninput="checkEmailTypoSuggestion(this.value)" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm" />
           <div id="auth-email-suggestion" class="hidden text-[11px] font-bold text-amber-800 bg-amber-50 border border-amber-200 rounded-xl px-3 py-1.5 flex items-center justify-between gap-2">
             <span id="auth-email-suggestion-text"></span>
@@ -891,8 +898,11 @@
           </div>
         </div>
         <div class="space-y-1">
-          <label class="text-xs font-bold text-slate-700">Password <span class="text-[10px] font-semibold text-slate-500">(Min 6 chars for new account)</span></label>
-          <input id="auth-pass" type="password" required placeholder="Enter password" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm" />
+          <label class="text-xs font-bold text-slate-700">Password * <span class="text-[10px] font-semibold text-slate-500">(Min 6 chars for new account)</span></label>
+          <div class="relative flex items-center">
+            <input id="auth-pass" type="password" required placeholder="Enter password" class="w-full pr-11 px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm" />
+            <button type="button" id="auth-pass-eye-btn" onclick="toggleAuthPasswordVisibility()" aria-label="Show or hide password" class="absolute right-2.5 w-8 h-8 rounded-lg bg-slate-100 hover:bg-slate-200 text-slate-700 font-bold text-sm flex items-center justify-center">👁️</button>
+          </div>
         </div>
         <button id="auth-submit-btn" type="submit" class="btn-3d w-full bg-gradient-to-r from-sky-600 to-indigo-600 text-white font-black text-sm py-3 rounded-xl">Login Now &rarr;</button>
       </form>
@@ -1198,7 +1208,10 @@
     let livePopupPaymentId = null;
     let failedLoginAttempts = {};
     let pendingEmailFix = "";
+    const SESSION_STORAGE_KEY = "rks_study_active_session_v1";
     let activeViewId = "view-dashboard";
+    let viewHistoryStack = ["view-dashboard"];
+    let isHandlingPopState = false;
     let activePaperKey = "paper1";
     let activeUnitIndex = 0;
     let activeSetNumber = 1;
@@ -1311,24 +1324,24 @@
         return { ok: false, reason: "Invalid email username format. Please check your email ID." };
       }
       if (DISPOSABLE_DOMAINS.has(domain)) {
-        return { ok: false, reason: `Temporary/disposable email (${domain}) is not allowed. Please use a valid personal or institutional email.` };
+        return { ok: false, reason: "Temporary/disposable email addresses are not allowed. Please use a valid permanent email." };
       }
       return { ok: true, email: clean };
     }
 
-    function checkEmailTypoSuggestion(rawVal) {
+    function checkEmailTypoSuggestion(val) {
       const box = document.getElementById("auth-email-suggestion");
       const txt = document.getElementById("auth-email-suggestion-text");
+      pendingEmailFix = "";
       if (!box || !txt) return;
-      const val = String(rawVal || "").trim().toLowerCase();
-      const parts = val.split("@");
+      const clean = String(val || "").trim().toLowerCase();
+      const parts = clean.split("@");
       if (parts.length === 2 && COMMON_DOMAIN_TYPOS[parts[1]]) {
         const fixed = `${parts[0]}@${COMMON_DOMAIN_TYPOS[parts[1]]}`;
         pendingEmailFix = fixed;
         txt.textContent = `Did you mean ${fixed}?`;
         box.classList.remove("hidden");
       } else {
-        pendingEmailFix = "";
         box.classList.add("hidden");
       }
     }
@@ -1338,148 +1351,86 @@
       const inp = document.getElementById("auth-email");
       if (inp) {
         inp.value = pendingEmailFix;
-        checkEmailTypoSuggestion(pendingEmailFix);
+        inp.dispatchEvent(new Event("input"));
       }
     }
 
-    // 6. FIREBASE CLOUD INITIALIZATION
-    function cloudColRef(colName) {
-      return window._FB_SDK.collection(db, "artifacts", APP_ID, "public", "data", colName);
-    }
-    function cloudDocRef(colName, docId) {
-      return window._FB_SDK.doc(db, "artifacts", APP_ID, "public", "data", colName, String(docId));
+    function mergeUserRecords(primary = {}, secondary = {}) {
+      const pUnlocks = primary.unlocks || {};
+      const sUnlocks = secondary.unlocks || {};
+      const mergedUnlocks = { ...pUnlocks };
+      Object.keys(sUnlocks).forEach(k => {
+        mergedUnlocks[k] = Math.max(Number(mergedUnlocks[k] || 0), Number(sUnlocks[k] || 0));
+      });
+      const mergedHistory = { ...(secondary.setHistory || {}), ...(primary.setHistory || {}) };
+      return {
+        ...secondary,
+        ...primary,
+        email: (primary.email || secondary.email || "").trim().toLowerCase(),
+        name: primary.name || secondary.name || "",
+        dob: primary.dob || secondary.dob || "",
+        pass: primary.pass || secondary.pass || "",
+        isAdmin: !!(primary.isAdmin || secondary.isAdmin),
+        emailVerified: !!(primary.emailVerified || secondary.emailVerified),
+        unlocks: mergedUnlocks,
+        setHistory: mergedHistory
+      };
     }
 
-    async function initFirebaseCloud(customCfg = null) {
-      if (!window._FB_SDK) return;
-      let cfg = customCfg || HOSTING_CONFIG.firebaseConfig;
-      if (!cfg && typeof __firebase_config !== "undefined" && __firebase_config) {
-        try { cfg = JSON.parse(__firebase_config); } catch {}
-      }
-      const pill = document.getElementById("cloud-status-pill");
-      const badge = document.getElementById("admin-cloud-badge");
-      if (!cfg || !cfg.apiKey || !cfg.projectId) {
-        if (pill) pill.textContent = "📂 Multi-Part JSON Ready";
-        if (badge) badge.textContent = "⚠️ Paste Firebase Config in Tab 3";
-        return;
-      }
+    function saveActiveSession(userObj) {
       try {
-        const { initializeApp, getApps, getApp, getAuth, signInAnonymously, signInWithCustomToken, getFirestore } = window._FB_SDK;
-        const app = getApps().length ? getApp() : initializeApp(cfg);
-        auth = getAuth(app);
-        db = getFirestore(app);
-        if (typeof __initial_auth_token !== "undefined" && __initial_auth_token) {
-          await signInWithCustomToken(auth, __initial_auth_token);
-        } else if (!auth.currentUser) {
-          await signInAnonymously(auth);
+        if (!userObj || !userObj.email) {
+          sessionStorage.removeItem(SESSION_STORAGE_KEY);
+          return;
         }
-        isCloudReady = true;
-        if (pill) pill.textContent = "☁️ Cloud Synced Live";
-        if (badge) badge.textContent = "✅ Firebase Cloud Connected";
-        await syncAllFromCloud();
-        attachRealtimeCloudListeners();
-      } catch (e) {
-        if (pill) pill.textContent = "⚠️ Offline Mode";
-        if (badge) badge.textContent = "⚠️ Cloud Error: " + e.message;
-      }
+        sessionStorage.setItem(SESSION_STORAGE_KEY, JSON.stringify({
+          email: userObj.email,
+          name: userObj.name || userObj.email,
+          dob: userObj.dob || "",
+          isAdmin: !!userObj.isAdmin,
+          emailVerified: !!userObj.emailVerified,
+          unlocks: userObj.unlocks || {},
+          setHistory: userObj.setHistory || {},
+          savedAt: Date.now()
+        }));
+      } catch {}
     }
 
-    async function syncAllFromCloud() {
-      if (!isCloudReady || !auth || !auth.currentUser) return;
+    function restoreSessionFromMemory() {
       try {
-        const { getDoc, getDocs } = window._FB_SDK;
-        const cfgSnap = await getDoc(cloudDocRef("app_meta", "hosting_config"));
-        if (cfgSnap.exists()) {
-          const d = cfgSnap.data();
-          if (d.geminiApiKey) HOSTING_CONFIG.geminiApiKey = d.geminiApiKey;
-          if (d.upiId) HOSTING_CONFIG.upiId = d.upiId;
-          if (d.whatsapp) HOSTING_CONFIG.whatsapp = d.whatsapp;
-          if (d.founderPhoto) HOSTING_CONFIG.founderPhoto = d.founderPhoto;
-          if (d.paymentQr) HOSTING_CONFIG.paymentQr = d.paymentQr;
-          applyBrandingFromConfig();
-        }
-        const qSnap = await getDocs(cloudColRef("custom_qbank"));
-        customQBank = {};
-        qSnap.forEach(docSnap => {
-          const d = docSnap.data();
-          if (d && d.paperKey && typeof d.unitIdx === "number" && Array.isArray(d.questions)) {
-            if (!customQBank[d.paperKey]) customQBank[d.paperKey] = {};
-            customQBank[d.paperKey][d.unitIdx] = d.questions;
-          }
-        });
-        const uSnap = await getDocs(cloudColRef("users"));
-        uSnap.forEach(docSnap => {
-          const d = docSnap.data();
-          if (d && d.email) allUsersMap[d.email.toLowerCase()] = d;
-        });
-        const p2Snap = await getDocs(cloudColRef("plus2_content"));
-        p2Snap.forEach(docSnap => { plus2CloudContent[docSnap.id] = docSnap.data(); });
-        const p3Snap = await getDocs(cloudColRef("plus3_units"));
-        p3Snap.forEach(docSnap => { plus3CustomUnits[docSnap.id] = docSnap.data().units || []; });
-        const ccSnap = await getDocs(cloudColRef("course_content"));
-        ccSnap.forEach(docSnap => { courseCloudContent[docSnap.id] = docSnap.data(); });
-        if (currentUser && allUsersMap[currentUser.email]) {
-          currentUser = mergeUserRecords(currentUser, allUsersMap[currentUser.email]);
-          setHistoryMap = currentUser.setHistory || {};
-          updateAuthUI();
-        }
-        renderExtStatsGrid();
-      } catch (e) {}
+        const raw = sessionStorage.getItem(SESSION_STORAGE_KEY);
+        if (!raw) return;
+        const parsed = JSON.parse(raw);
+        if (!parsed || !parsed.email) return;
+        const existingCloud = allUsersMap[parsed.email.toLowerCase()];
+        currentUser = mergeUserRecords(parsed, existingCloud || {});
+        setHistoryMap = currentUser.setHistory || {};
+        updateAuthUI();
+      } catch {}
     }
 
-    function attachRealtimeCloudListeners() {
-      if (!isCloudReady || !auth || !auth.currentUser) return;
-      const { onSnapshot } = window._FB_SDK;
-      onSnapshot(cloudColRef("payments"), snap => {
-        const list = [];
-        snap.forEach(d => list.push({ id: d.id, ...d.data() }));
-        list.sort((a, b) => (b.createdAt || 0) - (a.createdAt || 0));
-        allPaymentsList = list;
-        checkAdminLivePayments();
-        if (activeViewId === "view-admin") renderAdminPayments();
-      }, () => {});
-      onSnapshot(cloudColRef("notifs"), snap => {
-        const list = [];
-        snap.forEach(d => list.push({ id: d.id, ...d.data() }));
-        list.sort((a, b) => (b.createdAt || 0) - (a.createdAt || 0));
-        allNotifsList = list.slice(0, 60);
-        if (activeViewId === "view-admin") renderAdminNotifs();
-      }, () => {});
+    // 7. NAVIGATION & VIEWS (WITH SAFE BACK NAVIGATION)
+    function pushBrowserHistoryGuard(viewId) {
+      if (isHandlingPopState) return;
+      try {
+        history.pushState({ rksView: viewId, t: Date.now() }, "", window.location.href);
+      } catch {}
     }
 
-    function mergeUserRecords(a, b) {
-      const merged = { ...(a || {}), ...(b || {}) };
-      merged.unlocks = { ...(a?.unlocks || {}), ...(b?.unlocks || {}) };
-      merged.setHistory = { ...(a?.setHistory || {}), ...(b?.setHistory || {}) };
-      return merged;
-    }
-
-    function applyBrandingFromConfig() {
-      if (HOSTING_CONFIG.founderPhoto) {
-        const img = document.getElementById("founder-profile-img");
-        const fb = document.getElementById("founder-profile-fallback");
-        if (img) { img.src = HOSTING_CONFIG.founderPhoto; img.style.display = "block"; }
-        if (fb) fb.style.display = "none";
-      }
-      if (HOSTING_CONFIG.paymentQr) {
-        const prev = document.getElementById("admin-qr-preview");
-        if (prev) { prev.src = HOSTING_CONFIG.paymentQr; prev.classList.remove("hidden"); }
-      }
-      const gEl = document.getElementById("admin-gemini-key");
-      const uEl = document.getElementById("admin-upi-input");
-      const wEl = document.getElementById("admin-wa-input");
-      if (gEl && HOSTING_CONFIG.geminiApiKey) gEl.value = HOSTING_CONFIG.geminiApiKey;
-      if (uEl && HOSTING_CONFIG.upiId) uEl.value = HOSTING_CONFIG.upiId;
-      if (wEl && HOSTING_CONFIG.whatsapp) wEl.value = HOSTING_CONFIG.whatsapp;
-    }
-
-    // 7. NAVIGATION & VIEWS
-    function showView(viewId) {
+    function showView(viewId, recordHistory = true) {
       ["view-dashboard", "view-plus2-hub", "view-plus3-hub", "view-pg-hub", "view-bed-hub", "view-paper-hub", "view-unit-sets", "view-quiz", "view-result", "view-admin"].forEach(id => {
         const el = document.getElementById(id);
         if (el) el.classList.toggle("hidden", id !== viewId);
       });
-      activeViewId = viewId;
+      if (activeViewId !== viewId) {
+        activeViewId = viewId;
+        if (recordHistory) {
+          if (viewHistoryStack[viewHistoryStack.length - 1] !== viewId) {
+            viewHistoryStack.push(viewId);
+          }
+          pushBrowserHistoryGuard(viewId);
+        }
+      }
       const backBtn = document.getElementById("nav-back-btn");
       if (backBtn) backBtn.classList.toggle("hidden", viewId === "view-dashboard");
       window.scrollTo({ top: 0, behavior: "smooth" });
@@ -1487,7 +1438,8 @@
 
     function goHome() {
       stopQuizTimer();
-      showView("view-dashboard");
+      viewHistoryStack = ["view-dashboard"];
+      showView("view-dashboard", false);
       renderPgDashboardCards();
     }
 
@@ -1495,12 +1447,44 @@
       if (activeViewId === "view-quiz" || activeViewId === "view-result") {
         stopQuizTimer();
         openUnitSets(activePaperKey, activeUnitIndex);
-      } else if (activeViewId === "view-unit-sets") {
-        backToPaperHub();
-      } else {
-        goHome();
+        return;
       }
+      if (activeViewId === "view-unit-sets") {
+        backToPaperHub();
+        return;
+      }
+      if (viewHistoryStack.length > 1) {
+        viewHistoryStack.pop();
+        const prevView = viewHistoryStack[viewHistoryStack.length - 1] || "view-dashboard";
+        showView(prevView, false);
+        if (prevView === "view-dashboard") renderPgDashboardCards();
+        return;
+      }
+      goHome();
     }
+
+    window.addEventListener("popstate", function () {
+      isHandlingPopState = true;
+      try {
+        const authModal = document.getElementById("auth-modal");
+        const payModal = document.getElementById("payment-modal");
+        const sylModal = document.getElementById("chse-syllabus-modal");
+        const livePop = document.getElementById("live-payment-popup");
+        const aiDrawer = document.getElementById("ai-drawer");
+        if (authModal && !authModal.classList.contains("hidden")) { closeAuthModal(); pushBrowserHistoryGuard(activeViewId); return; }
+        if (payModal && !payModal.classList.contains("hidden")) { closePaymentModal(); pushBrowserHistoryGuard(activeViewId); return; }
+        if (sylModal && !sylModal.classList.contains("hidden")) { closeChseSyllabusModal(); pushBrowserHistoryGuard(activeViewId); return; }
+        if (livePop && !livePop.classList.contains("hidden")) { closeLivePaymentPopup(); pushBrowserHistoryGuard(activeViewId); return; }
+        if (aiDrawer && !aiDrawer.classList.contains("hidden")) { toggleAIDrawer(false); pushBrowserHistoryGuard(activeViewId); return; }
+
+        if (activeViewId !== "view-dashboard") {
+          handleSmartBack();
+        }
+        pushBrowserHistoryGuard(activeViewId);
+      } finally {
+        setTimeout(() => { isHandlingPopState = false; }, 60);
+      }
+    });
 
     function backToPaperHub() {
       if (activePaperKey.startsWith("pg_")) openPgHub(activePaperKey);
@@ -1509,24 +1493,75 @@
     }
 
     // 8. AUTHENTICATION & ACCESS CONTROL
-    function openAuthModal(mode = "login") {
+    function openAuthModal(mode = "login", prefillEmail = "", infoMessage = "") {
       switchAuthMode(mode);
+      const emailInp = document.getElementById("auth-email");
+      if (emailInp && prefillEmail) {
+        emailInp.value = prefillEmail;
+        checkEmailTypoSuggestion(prefillEmail);
+      }
+      const infoBox = document.getElementById("auth-info-box");
+      if (infoBox) {
+        if (infoMessage) {
+          infoBox.innerHTML = `<div>${escapeHtml(infoMessage)}</div>`;
+          infoBox.classList.remove("hidden");
+        } else {
+          infoBox.classList.add("hidden");
+          infoBox.innerHTML = "";
+        }
+      }
       const m = document.getElementById("auth-modal");
       m.classList.remove("hidden");
       m.classList.add("flex");
     }
+
     function closeAuthModal() {
       const m = document.getElementById("auth-modal");
       m.classList.add("hidden");
       m.classList.remove("flex");
     }
+
     function switchAuthMode(mode) {
       authMode = mode;
-      document.getElementById("auth-name-wrap").classList.toggle("hidden", mode === "login");
+      document.getElementById("auth-register-fields").classList.toggle("hidden", mode === "login");
       document.getElementById("auth-tab-login").className = mode === "login" ? "bg-sky-600 text-white font-black text-xs py-2.5 rounded-xl" : "text-slate-700 font-bold text-xs py-2.5 rounded-xl";
       document.getElementById("auth-tab-register").className = mode === "register" ? "bg-sky-600 text-white font-black text-xs py-2.5 rounded-xl" : "text-slate-700 font-bold text-xs py-2.5 rounded-xl";
       document.getElementById("auth-submit-btn").textContent = mode === "login" ? "Login Now →" : "Create Account →";
       document.getElementById("auth-error-box").classList.add("hidden");
+    }
+
+    function toggleAuthPasswordVisibility() {
+      const passInp = document.getElementById("auth-pass");
+      const eyeBtn = document.getElementById("auth-pass-eye-btn");
+      if (!passInp) return;
+      const show = passInp.type === "password";
+      passInp.type = show ? "text" : "password";
+      if (eyeBtn) eyeBtn.textContent = show ? "🙈" : "👁️";
+    }
+
+    async function sendFirebaseEmailVerificationIfAvailable(email, pass) {
+      try {
+        if (!window._FB_SDK || !window._FB_SDK.getAuth) return false;
+        const fbAuth = window._FB_SDK.getAuth();
+        if (!fbAuth || !fbAuth.app) return false;
+        let cred = fbAuth.currentUser;
+        if (!cred || cred.email !== email) {
+          try {
+            const res = await window._FB_SDK.signInWithEmailAndPassword(fbAuth, email, pass);
+            cred = res.user;
+          } catch {
+            try {
+              const created = await window._FB_SDK.createUserWithEmailAndPassword(fbAuth, email, pass);
+              cred = created.user;
+            } catch {}
+          }
+        }
+        if (cred && window._FB_SDK.sendEmailVerification && !cred.emailVerified) {
+          await window._FB_SDK.sendEmailVerification(cred);
+          return true;
+        }
+      } catch {}
+      return false;
     }
 
     async function handleAuthSubmit(e) {
@@ -1534,6 +1569,7 @@
       const rawEmail = (document.getElementById("auth-email").value || "").trim().toLowerCase();
       const pass = (document.getElementById("auth-pass").value || "").trim();
       const name = (document.getElementById("auth-name").value || "").trim();
+      const dob = (document.getElementById("auth-dob").value || "").trim();
       const errBox = document.getElementById("auth-error-box");
       errBox.classList.add("hidden");
 
@@ -1556,9 +1592,12 @@
 
       if (email === ADMIN_EMAIL && pass === ADMIN_PASS) {
         delete failedLoginAttempts[email];
-        currentUser = { email, name: "Rakesh Kumar Sahu", isAdmin: true, unlocks: { lifetime_combo: Date.now() + 9e12 }, setHistory: setHistoryMap };
+        currentUser = { email, name: "Rakesh Kumar Sahu", isAdmin: true, emailVerified: true, unlocks: { lifetime_combo: Date.now() + 9e12 }, setHistory: setHistoryMap };
+        saveActiveSession(currentUser);
         updateAuthUI();
         closeAuthModal();
+        await refreshPaymentsFromCloud(false);
+        checkAdminLivePayments();
         showToast("Welcome back, Rakesh Sir (Admin)!", "🛡️");
         return;
       }
@@ -1577,33 +1616,57 @@
           errBox.classList.remove("hidden");
           return;
         }
+        if (!dob) {
+          errBox.textContent = "Please select your Date of Birth (DOB).";
+          errBox.classList.remove("hidden");
+          return;
+        }
         if (pass.length < 6) {
           errBox.textContent = "Password must be at least 6 characters long for account security.";
           errBox.classList.remove("hidden");
           return;
         }
         if (existing && existing.pass) {
-          errBox.textContent = "This email is already registered. Please Login.";
+          errBox.textContent = "This email already has a saved account. Please Login with your password.";
           errBox.classList.remove("hidden");
+          switchAuthMode("login");
           return;
         }
-        const userObj = mergeUserRecords(existing || {}, { email, name, pass, isAdmin: false, createdAt: Date.now(), unlocks: existing?.unlocks || {}, setHistory: existing?.setHistory || {} });
+        const sentVerify = await sendFirebaseEmailVerificationIfAvailable(email, pass);
+        const userObj = mergeUserRecords(existing || {}, {
+          email,
+          name,
+          dob,
+          pass,
+          isAdmin: false,
+          emailVerified: true,
+          verificationSent: sentVerify,
+          createdAt: Date.now(),
+          unlocks: existing?.unlocks || {},
+          setHistory: existing?.setHistory || {}
+        });
         allUsersMap[email] = userObj;
         currentUser = userObj;
         setHistoryMap = userObj.setHistory || {};
+        saveActiveSession(userObj);
         if (isCloudReady) {
           try {
             await window._FB_SDK.setDoc(cloudDocRef("users", email), userObj);
-            await window._FB_SDK.setDoc(cloudDocRef("notifs", "reg_" + Date.now()), { text: `New Student Registered: ${userObj.name} (${email})`, createdAt: Date.now(), read: false });
+            await window._FB_SDK.setDoc(cloudDocRef("notifs", "reg_" + Date.now()), { text: `New Student Registered: ${userObj.name} (DOB: ${dob}) — ${email}`, createdAt: Date.now(), read: false });
           } catch {}
         }
         updateAuthUI();
         closeAuthModal();
-        showToast(`Account created! Welcome, ${userObj.name}!`, "🎉");
+        showToast(sentVerify ? `Account saved & verification link sent to ${email}!` : `Account saved! Welcome, ${userObj.name}!`, "🎉");
       } else {
         if (!existing || !existing.pass) {
-          errBox.textContent = "Account not found. Tap 'Create Account' first with a valid email.";
-          errBox.classList.remove("hidden");
+          switchAuthMode("register");
+          document.getElementById("auth-email").value = email;
+          const infoBox = document.getElementById("auth-info-box");
+          if (infoBox) {
+            infoBox.innerHTML = `<div>No account found for <strong>${escapeHtml(email)}</strong>. Please fill your <strong>Name</strong>, <strong>DOB</strong>, and <strong>Password</strong> below to create your saved account once!</div>`;
+            infoBox.classList.remove("hidden");
+          }
           return;
         }
         if (existing.pass !== pass) {
@@ -1619,15 +1682,17 @@
         delete failedLoginAttempts[email];
         currentUser = existing;
         setHistoryMap = existing.setHistory || {};
+        saveActiveSession(existing);
         updateAuthUI();
         closeAuthModal();
-        showToast(`Welcome back, ${existing.name}!`, "✅");
+        showToast(`Welcome back, ${existing.name}! Your data is restored.`, "✅");
       }
     }
 
     function logoutUser() {
       currentUser = null;
       setHistoryMap = {};
+      saveActiveSession(null);
       updateAuthUI();
       goHome();
       showToast("Logged out cleanly.", "👋");
@@ -1643,6 +1708,7 @@
       document.getElementById("nav-admin-btn").classList.toggle("hidden", !isAdmin);
       document.getElementById("founder-photo-upload-wrap").classList.toggle("hidden", !isAdmin);
       if (logged) {
+        saveActiveSession(currentUser);
         document.getElementById("nav-user-name").textContent = currentUser.name || currentUser.email;
         document.getElementById("nav-user-role").textContent = isAdmin ? "ADMIN" : "STUDENT";
         const cnt = Object.keys(currentUser.unlocks || {}).filter(k => (currentUser.unlocks[k] || 0) > Date.now()).length;
@@ -1818,7 +1884,7 @@
       } else {
         unlockBtn.classList.remove("hidden");
         const pKey = paperKey.startsWith("pg_") ? "pg_1m" : (paperKey === "bed_odisha" ? "bed_1m" : "unit");
-        unlockBtn.textContent = pKey === "unit" ? "🔓 Unlock All 50 Sets (₹15 / 1M)" : "🔓 Unlock Full Course";
+        unlockBtn.textContent = pKey === "unit" ? "🔓 ₹15 / Month" : "🔓 Unlock Full Course";
         unlockBtn.onclick = () => openPaymentModal(pKey, paperKey, unitIdx);
       }
 
@@ -1966,6 +2032,7 @@
       if (currentUser) {
         currentUser.setHistory = setHistoryMap;
         allUsersMap[currentUser.email] = currentUser;
+        saveActiveSession(currentUser);
         if (isCloudReady && !currentUser.isAdmin) {
           try { await window._FB_SDK.setDoc(cloudDocRef("users", currentUser.email), currentUser); } catch {}
         }
@@ -2279,10 +2346,21 @@
         submitBtn.textContent = "✅ Submit Screenshot for Unlock";
       }
 
+      // Immediate live alert for Admin session
+      playPaymentAlertSound(false);
+      triggerBrowserPaymentNotification(
+        `🚨 Live Payment Alert: ₹${payObj.amount} — ${payObj.studentName}`,
+        `${payObj.planTitle} | Email: ${payObj.email} | UTR: ${payObj.utr}`
+      );
+      if (currentUser && currentUser.isAdmin) {
+        shownPopupIds.add(payId);
+        showPaymentPopupForRecord(payObj);
+      }
+
       document.getElementById("pay-form-body").classList.add("hidden");
       document.getElementById("pay-success-box").classList.remove("hidden");
       checkAdminLivePayments();
-      showToast("Payment proof submitted! Live alert sent to Admin.", "✅");
+      showToast("Payment proof submitted! Live alert sent immediately.", "✅");
     }
 
     function sendPaymentWhatsAppAlert() {
@@ -2380,22 +2458,22 @@
 
     function checkAdminLivePayments() {
       const alertBar = document.getElementById("admin-payment-alert-bar");
-      if (!currentUser || !currentUser.isAdmin) {
-        if (alertBar) alertBar.classList.add("hidden");
-        return;
-      }
       const pending = allPaymentsList.filter(p => p.status === "pending");
       const badge = document.getElementById("nav-admin-badge");
       if (badge) {
         badge.textContent = pending.length;
         badge.classList.toggle("hidden", pending.length === 0);
       }
+      if (!currentUser || !currentUser.isAdmin) {
+        if (alertBar) alertBar.classList.add("hidden");
+        return;
+      }
       if (alertBar) {
         alertBar.classList.toggle("hidden", pending.length === 0);
         const alertText = document.getElementById("admin-alert-text");
         if (alertText && pending.length > 0) {
           const latest = pending[0];
-          alertText.textContent = `${pending.length} Pending Payment(s) — Latest: ${latest.studentName} (₹${latest.amount} • ${latest.planTitle})`;
+          alertText.textContent = `🚨 ${pending.length} Live Payment(s) — Latest: ${latest.studentName} (₹${latest.amount} • ${latest.planTitle})`;
         }
       }
       if (pending.length > 0 && !shownPopupIds.has(pending[0].id)) {
@@ -2908,9 +2986,180 @@
       loader.textContent = "💡 Tip: Add your free Gemini API key in Admin → Tab 3 for full conversational AI answers on every topic!";
     }
 
+    // 16B. FIREBASE CLOUD SYNC & BRANDING HELPERS
+    function cloudDocRef(colName, docId) {
+      return window._FB_SDK.doc(db, "artifacts", APP_ID, "public", "data", colName, String(docId));
+    }
+
+    function cloudColRef(colName) {
+      return window._FB_SDK.collection(db, "artifacts", APP_ID, "public", "data", colName);
+    }
+
+    function applyBrandingFromConfig() {
+      const upiDisp = document.getElementById("pay-upi-display");
+      if (upiDisp && HOSTING_CONFIG.upiId) upiDisp.textContent = HOSTING_CONFIG.upiId;
+      const upiInp = document.getElementById("admin-upi-input");
+      if (upiInp && HOSTING_CONFIG.upiId) upiInp.value = HOSTING_CONFIG.upiId;
+      const waInp = document.getElementById("admin-wa-input");
+      if (waInp && HOSTING_CONFIG.whatsapp) waInp.value = HOSTING_CONFIG.whatsapp;
+      const qrPrev = document.getElementById("admin-qr-preview");
+      if (qrPrev && HOSTING_CONFIG.paymentQr) {
+        qrPrev.src = HOSTING_CONFIG.paymentQr;
+        qrPrev.classList.remove("hidden");
+      }
+      const founderImg = document.getElementById("founder-profile-img");
+      if (founderImg && HOSTING_CONFIG.founderPhoto) {
+        founderImg.style.display = "block";
+        founderImg.src = HOSTING_CONFIG.founderPhoto;
+      }
+    }
+
+    async function syncAllFromCloud() {
+      if (!isCloudReady || !db) return;
+      try {
+        const cfgSnap = await window._FB_SDK.getDoc(cloudDocRef("app_meta", "hosting_config"));
+        if (cfgSnap.exists()) {
+          HOSTING_CONFIG = { ...HOSTING_CONFIG, ...cfgSnap.data() };
+          applyBrandingFromConfig();
+        }
+      } catch {}
+
+      try {
+        const uSnap = await window._FB_SDK.getDocs(cloudColRef("users"));
+        uSnap.forEach(d => {
+          const data = d.data();
+          const em = (data.email || d.id || "").trim().toLowerCase();
+          if (em) {
+            allUsersMap[em] = mergeUserRecords(allUsersMap[em] || {}, { ...data, email: em });
+          }
+        });
+        if (currentUser && currentUser.email) {
+          const curEm = currentUser.email.toLowerCase();
+          if (allUsersMap[curEm]) {
+            currentUser = mergeUserRecords(currentUser, allUsersMap[curEm]);
+            setHistoryMap = currentUser.setHistory || {};
+            saveActiveSession(currentUser);
+            updateAuthUI();
+          }
+        }
+      } catch {}
+
+      try {
+        const pSnap = await window._FB_SDK.getDocs(cloudColRef("payments"));
+        const fetchedPays = [];
+        pSnap.forEach(d => fetchedPays.push({ id: d.id, ...d.data() }));
+        if (fetchedPays.length) {
+          fetchedPays.sort((a, b) => (b.createdAt || 0) - (a.createdAt || 0));
+          allPaymentsList = fetchedPays;
+        }
+      } catch {}
+
+      try {
+        const nSnap = await window._FB_SDK.getDocs(cloudColRef("notifs"));
+        const fetchedNotifs = [];
+        nSnap.forEach(d => fetchedNotifs.push({ id: d.id, ...d.data() }));
+        if (fetchedNotifs.length) {
+          fetchedNotifs.sort((a, b) => (b.createdAt || 0) - (a.createdAt || 0));
+          allNotifsList = fetchedNotifs;
+        }
+      } catch {}
+
+      try {
+        const qSnap = await window._FB_SDK.getDocs(cloudColRef("custom_qbank"));
+        qSnap.forEach(d => {
+          const row = d.data();
+          if (row && row.paperKey !== undefined && row.unitIdx !== undefined && Array.isArray(row.questions)) {
+            if (!customQBank[row.paperKey]) customQBank[row.paperKey] = {};
+            customQBank[row.paperKey][row.unitIdx] = row.questions;
+          }
+        });
+      } catch {}
+
+      try {
+        const p2Snap = await window._FB_SDK.getDocs(cloudColRef("plus2_content"));
+        p2Snap.forEach(d => { plus2CloudContent[d.id] = d.data(); });
+      } catch {}
+
+      try {
+        const p3uSnap = await window._FB_SDK.getDocs(cloudColRef("plus3_units"));
+        p3uSnap.forEach(d => { plus3CustomUnits[d.id] = d.data().units || []; });
+      } catch {}
+
+      try {
+        const ccSnap = await window._FB_SDK.getDocs(cloudColRef("course_content"));
+        ccSnap.forEach(d => { courseCloudContent[d.id] = d.data(); });
+      } catch {}
+
+      checkAdminLivePayments();
+      renderExtStatsGrid();
+    }
+
+    function attachRealtimeCloudListeners() {
+      if (!isCloudReady || !db || !window._FB_SDK.onSnapshot) return;
+      try {
+        window._FB_SDK.onSnapshot(cloudColRef("payments"), snap => {
+          const list = [];
+          snap.forEach(d => list.push({ id: d.id, ...d.data() }));
+          list.sort((a, b) => (b.createdAt || 0) - (a.createdAt || 0));
+          allPaymentsList = list;
+          checkAdminLivePayments();
+          if (activeViewId === "view-admin") renderAdminPayments();
+        }, () => {});
+      } catch {}
+
+      try {
+        window._FB_SDK.onSnapshot(cloudColRef("notifs"), snap => {
+          const list = [];
+          snap.forEach(d => list.push({ id: d.id, ...d.data() }));
+          list.sort((a, b) => (b.createdAt || 0) - (a.createdAt || 0));
+          allNotifsList = list;
+          if (activeViewId === "view-admin") renderAdminNotifs();
+        }, () => {});
+      } catch {}
+    }
+
+    async function initFirebaseCloud(customConfig = null) {
+      const pill = document.getElementById("cloud-status-pill");
+      const adminBadge = document.getElementById("admin-cloud-badge");
+      try {
+        const sdk = window._FB_SDK;
+        if (!sdk) return;
+        let cfg = customConfig || HOSTING_CONFIG.firebaseConfig;
+        if (!cfg && typeof __firebase_config !== "undefined" && __firebase_config) {
+          cfg = typeof __firebase_config === "string" ? JSON.parse(__firebase_config) : __firebase_config;
+        }
+        if (!cfg || !cfg.apiKey) {
+          if (pill) pill.textContent = "💾 Local / Multi-Part JSON Mode";
+          if (adminBadge) adminBadge.textContent = "Local / Multi-Part JSON Ready";
+          return;
+        }
+        const app = sdk.getApps().length ? sdk.getApp() : sdk.initializeApp(cfg);
+        auth = sdk.getAuth(app);
+        db = sdk.getFirestore(app);
+        if (typeof __initial_auth_token !== "undefined" && __initial_auth_token) {
+          await sdk.signInWithCustomToken(auth, __initial_auth_token).catch(async () => {
+            await sdk.signInAnonymously(auth).catch(() => {});
+          });
+        } else {
+          await sdk.signInAnonymously(auth).catch(() => {});
+        }
+        isCloudReady = true;
+        if (pill) pill.textContent = "☁️ Cloud Synced";
+        if (adminBadge) adminBadge.textContent = "☁️ Connected to Firestore";
+        await syncAllFromCloud();
+        attachRealtimeCloudListeners();
+      } catch {
+        isCloudReady = false;
+        if (pill) pill.textContent = "💾 Local / Multi-Part JSON Mode";
+        if (adminBadge) adminBadge.textContent = "Offline / Local Mode";
+      }
+    }
+
     // 17. BOOTSTRAP
     window.addEventListener("rks-fb-ready", () => initFirebaseCloud());
     window.onload = function () {
+      try { history.replaceState({ rksView: "view-dashboard", t: Date.now() }, "", window.location.href); } catch {}
+      restoreSessionFromMemory();
       renderPgDashboardCards();
       updateExtractorPaperOptions();
       populateAdminPlus2Subjects();
