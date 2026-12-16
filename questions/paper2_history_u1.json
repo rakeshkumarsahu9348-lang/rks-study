@@ -1,0 +1,1128 @@
+{
+  "app": "RKS study (UGC/NET/JRF)",
+  "paperKey": "paper2_history",
+  "unitNumber": 1,
+  "unitTitle": "Unit 1: Negotiating the Sources",
+  "sets": {
+    "1": [
+      {
+        "q": "Which of the following is a primary literary source in Sanskrit that provides insight into early Indian historical traditions and genealogies?",
+        "opts": [
+          "Puranas",
+          "Periplus of the Erythraean Sea",
+          "Indica of Megasthenes",
+          "Rajatarangini of Jonaraja"
+        ],
+        "ans": 0,
+        "tag": "Literary Sources"
+      },
+      {
+        "q": "Who authored the 'Rajatarangini', a 12th-century verse chronicle of the kings of Kashmir?",
+        "opts": [
+          "Bilhana",
+          "Kalhana",
+          "Sandhyakaranandi",
+          "Vakpati"
+        ],
+        "ans": 1,
+        "tag": "Historical Chronicles"
+      },
+      {
+        "q": "The 'Gaudavaho' of Vakpati primarily celebrates the victory of Yashovarman of Kannauj over which ruler?",
+        "opts": [
+          "King of Gauda",
+          "King of Kamarupa",
+          "Chalukya Pulakeshin II",
+          "Pallava Narasimhavarman I"
+        ],
+        "ans": 0,
+        "tag": "Court Literature"
+      },
+      {
+        "q": "Which foreign account describes the maritime trade along the Red Sea, Persian Gulf, and Indian Ocean in the 1st century CE?",
+        "opts": [
+          "Accounts of Fa-Hien",
+          "Periplus of the Erythraean Sea",
+          "Si-Yu-Ki of Xuanzang",
+          "Kitab-ul-Hind of Al-Biruni"
+        ],
+        "ans": 1,
+        "tag": "Foreign Accounts"
+      },
+      {
+        "q": "In numismatic studies, which dynasty issued the earliest die-struck gold coins in India on a large scale?",
+        "opts": [
+          "Indo-Greeks",
+          "Kushanas",
+          "Guptas",
+          "Satavahanas"
+        ],
+        "ans": 1,
+        "tag": "Numismatics"
+      },
+      {
+        "q": "Which script was deciphered by James Prinsep in 1837, unlocking the edicts of Ashoka?",
+        "opts": [
+          "Kharosthi",
+          "Brahmi",
+          "Grantha",
+          "Modi"
+        ],
+        "ans": 1,
+        "tag": "Epigraphy"
+      },
+      {
+        "q": "The Hathigumpha inscription at Udayagiri near Bhubaneswar records the achievements of which ruler?",
+        "opts": [
+          "Kharavela",
+          "Rudradaman I",
+          "Gautamiputra Satakarni",
+          "Samudragupta"
+        ],
+        "ans": 0,
+        "tag": "Inscriptions"
+      },
+      {
+        "q": "Which archaeological dating method is most commonly applied to organic remains such as charcoal, bone, and wood up to roughly 50,000 years ago?",
+        "opts": [
+          "Thermoluminescence dating",
+          "Radiocarbon (C-14) dating",
+          "Potassium-Argon dating",
+          "Dendrochronology"
+        ],
+        "ans": 1,
+        "tag": "Archaeological Methods"
+      },
+      {
+        "q": "Al-Biruni's 'Tahqiq-ma-lil-Hind' (Kitab-ul-Hind) was originally composed in which language?",
+        "opts": [
+          "Persian",
+          "Arabic",
+          "Turkish",
+          "Sanskrit"
+        ],
+        "ans": 1,
+        "tag": "Medieval Sources"
+      },
+      {
+        "q": "Which text by Sandhyakaranandi is composed using 'shlesha' (double entendre) to narrate both the Ramayana and the Kaivarta rebellion under Ramapala?",
+        "opts": [
+          "Ramacharitam",
+          "Vikramankadevacharita",
+          "Harshacharita",
+          "Prithviraja Raso"
+        ],
+        "ans": 0,
+        "tag": "Literary Sources"
+      }
+    ],
+    "2": [
+      {
+        "q": "The Junagadh rock inscription of Rudradaman I (150 CE) is notable in Indian epigraphy for being the earliest lengthy inscription written in which language?",
+        "opts": [
+          "Prakrit",
+          "Sanskrit",
+          "Pali",
+          "Apabhramsha"
+        ],
+        "ans": 1,
+        "tag": "Epigraphy"
+      },
+      {
+        "q": "Which Chinese pilgrim visited India during the reign of Harshavardhana and recorded detailed observations on Nalanda Mahavihara?",
+        "opts": [
+          "Fa-Hien",
+          "Xuanzang",
+          "Yijing",
+          "Song Yun"
+        ],
+        "ans": 1,
+        "tag": "Foreign Accounts"
+      },
+      {
+        "q": "Punch-marked coins ('Karshapanas') in ancient India typically bear symbols stamped using which technique?",
+        "opts": [
+          "Die-striking from both sides with portraits",
+          "Punching individual symbols with metal punches on silver or copper blanks",
+          "Casting in wax moulds with Greek legends",
+          "Engraving raised Arabic calligraphy"
+        ],
+        "ans": 1,
+        "tag": "Numismatics"
+      },
+      {
+        "q": "Which branch of archaeology focuses on studying human-plant relationships through ancient seed, pollen, and charcoal remains?",
+        "opts": [
+          "Zooarchaeology",
+          "Paleoethnobotany",
+          "Geoarchaeology",
+          "Maritime archaeology"
+        ],
+        "ans": 1,
+        "tag": "Archaeological Methods"
+      },
+      {
+        "q": "Bana's 'Harshacharita' belongs to which literary genre?",
+        "opts": [
+          "Akhyayika (historical biographical prose)",
+          "Nataka (sanskrit drama)",
+          "Smriti (dharmashastra digest)",
+          "Sutra (ritual aphorisms)"
+        ],
+        "ans": 0,
+        "tag": "Literary Sources"
+      },
+      {
+        "q": "The Aihole Prasasti of Pulakeshin II was composed by which court poet?",
+        "opts": [
+          "Harishena",
+          "Ravikirti",
+          "Dandin",
+          "Bharavi"
+        ],
+        "ans": 1,
+        "tag": "Inscriptions"
+      },
+      {
+        "q": "Which 14th-century Moroccan traveler served as Qadi of Delhi under Muhammad bin Tughluq and composed the 'Rihla'?",
+        "opts": [
+          "Ibn Battuta",
+          "Abdur Razzaq",
+          "Niccolo Conti",
+          "Domingo Paes"
+        ],
+        "ans": 0,
+        "tag": "Foreign Accounts"
+      },
+      {
+        "q": "In historical methodology, what is 'internal criticism' (heuristics vs. hermeneutics)?",
+        "opts": [
+          "Excavating lower stratigraphic trenches",
+          "Evaluating the credibility, bias, and intent of a source's author and content",
+          "Cataloguing coins by metallic weight standard",
+          "Translating palm-leaf manuscripts"
+        ],
+        "ans": 1,
+        "tag": "Historiography"
+      },
+      {
+        "q": "The Allahabad Pillar Inscription (Prayag Prashasti) of Samudragupta is engraved on a pillar that also carries edicts of which earlier ruler?",
+        "opts": [
+          "Chandragupta Maurya",
+          "Ashoka",
+          "Kanishka",
+          "Pushyamitra Shunga"
+        ],
+        "ans": 1,
+        "tag": "Epigraphy"
+      },
+      {
+        "q": "Which Sangam anthology is a collection of 400 poems dealing with 'Akam' (inner/love) themes composed by various poets?",
+        "opts": [
+          "Purananuru",
+          "Agananuru",
+          "Silappatikaram",
+          "Manimekalai"
+        ],
+        "ans": 1,
+        "tag": "Sangam Literature"
+      }
+    ],
+    "3": [
+      {
+        "q": "Thermoluminescence (TL) dating is especially useful for dating which type of archaeological material?",
+        "opts": [
+          "Fired pottery and burnt clay",
+          "Iron weapons",
+          "Gold ornaments",
+          "Living trees"
+        ],
+        "ans": 0,
+        "tag": "Archaeological Methods"
+      },
+      {
+        "q": "Who wrote the 'Tarikh-i-Firuz Shahi' during the reign of Firuz Shah Tughluq, contrasting sharply with Ziauddin Barani's work of the same title?",
+        "opts": [
+          "Shams-i-Siraj Afif",
+          "Minhaj-us-Siraj",
+          "Isami",
+          "Amir Khusrau"
+        ],
+        "ans": 0,
+        "tag": "Medieval Sources"
+      },
+      {
+        "q": "Which Indo-Greek ruler is famously associated with the Buddhist text 'Milinda Panha'?",
+        "opts": [
+          "Demetrius",
+          "Menander",
+          "Antialcidas",
+          "Eucratides"
+        ],
+        "ans": 1,
+        "tag": "Literary Sources"
+      },
+      {
+        "q": "Copper-plate grants ('Tamrapatras') issued by early medieval Indian rulers most frequently record:",
+        "opts": [
+          "Royal decrees granting land or revenue rights to brahmanas, temples, or institutions",
+          "Naval battle tactics",
+          "Merchant guild interest rates",
+          "Astronomical planetary tables"
+        ],
+        "ans": 0,
+        "tag": "Epigraphy"
+      },
+      {
+        "q": "Which principle in archaeological stratigraphy states that in undisturbed layers, lower strata were deposited before upper strata?",
+        "opts": [
+          "Law of Superposition",
+          "Principle of Uniformitarianism",
+          "Law of Association",
+          "Index Fossil Rule"
+        ],
+        "ans": 0,
+        "tag": "Archaeological Methods"
+      },
+      {
+        "q": "Ziauddin Barani's 'Fatawa-i-Jahandari' primarily expounds theories on:",
+        "opts": [
+          "Statecraft, kingship, and political governance",
+          "Hindustani classical music",
+          "Sufi poetic meters",
+          "Revenue survey measurements"
+        ],
+        "ans": 0,
+        "tag": "Medieval Sources"
+      },
+      {
+        "q": "Megasthenes' 'Indica' survives today primarily through:",
+        "opts": [
+          "A single complete birch-bark manuscript found in Taxila",
+          "Quotations and summaries preserved in later classical Greek and Latin writers like Arrian and Strabo",
+          "Persian translations made in the Mughal court",
+          "Rock edicts in Kandahar"
+        ],
+        "ans": 1,
+        "tag": "Foreign Accounts"
+      },
+      {
+        "q": "Which numismatic feature of Gupta gold coins ('Dinars') helps historians trace economic shifts in the late Gupta period?",
+        "opts": [
+          "Increasing weight and purity of gold in later issues",
+          "Debasement of gold content and decline in artistic refinement in post-Skandagupta issues",
+          "Exclusive use of Kharosthi script",
+          "Absence of royal epithets"
+        ],
+        "ans": 1,
+        "tag": "Numismatics"
+      },
+      {
+        "q": "Abul Fazl's 'Ain-i-Akbari' forms the third volume of which monumental Mughal chronicle?",
+        "opts": [
+          "Muntakhab-ut-Tawarikh",
+          "Akbarnama",
+          "Tuzuk-i-Jahangiri",
+          "Padshahnama"
+        ],
+        "ans": 1,
+        "tag": "Mughal Sources"
+      },
+      {
+        "q": "The Besnagar Garuda Pillar inscription of Heliodorus (near Vidisha) is an important source for studying:",
+        "opts": [
+          "Adoption of Bhagavatism (Vaishnavism) by an Indo-Greek ambassador",
+          "Chola maritime expeditions to Srivijaya",
+          "Harappan urban drainage",
+          "Vedic yajna geometry"
+        ],
+        "ans": 0,
+        "tag": "Epigraphy"
+      }
+    ],
+    "4": [
+      {
+        "q": "Which Buddhist text preserved in Pali provides a detailed narrative of the Mauryan dynasty and Ashoka's conversion?",
+        "opts": [
+          "Mahavamsa",
+          "Abhidharmakosha",
+          "Lalitavistara",
+          "Saundarananda"
+        ],
+        "ans": 0,
+        "tag": "Literary Sources"
+      },
+      {
+        "q": "Inscriptions in the Kharosthi script were written predominantly from:",
+        "opts": [
+          "Left to right",
+          "Right to left",
+          "Top to bottom",
+          "Boustrophedon (alternating directions)"
+        ],
+        "ans": 1,
+        "tag": "Epigraphy"
+      },
+      {
+        "q": "Which Persian chronicler authored the 'Tabaqat-i-Nasiri', dedicated to Sultan Nasiruddin Mahmud?",
+        "opts": [
+          "Minhaj-us-Siraj Juzjani",
+          "Hasan Nizami",
+          "Yahya bin Ahmad Sirhindi",
+          "Nizamuddin Ahmad"
+        ],
+        "ans": 0,
+        "tag": "Medieval Sources"
+      },
+      {
+        "q": "What does 'numismatics' as a historical discipline examine beyond coin metal and weight?",
+        "opts": [
+          "Coin legends, iconography, findspots, hoards, and circulation patterns",
+          "Stone tool flaking angles",
+          "Temple architectural mouldings",
+          "Palm-leaf ink recipes"
+        ],
+        "ans": 0,
+        "tag": "Numismatics"
+      },
+      {
+        "q": "Which archaeological survey method uses electrical resistivity or magnetometry to detect subsurface features without excavation?",
+        "opts": [
+          "Geophysical prospection / remote sensing",
+          "Carbon-14 accelerator mass spectrometry",
+          "Typological seriation",
+          "Petrographic thin-sectioning"
+        ],
+        "ans": 0,
+        "tag": "Archaeological Methods"
+      },
+      {
+        "q": "Amir Khusrau's 'Khazain-ul-Futuh' (Tarikh-i-Alai) primarily chronicles the military campaigns of which Sultan?",
+        "opts": [
+          "Iltutmish",
+          "Alauddin Khalji",
+          "Sikandar Lodi",
+          "Bahlul Lodi"
+        ],
+        "ans": 1,
+        "tag": "Medieval Sources"
+      },
+      {
+        "q": "Which Jaina canonical or semi-canonical text is frequently cited for information on the Mahajanapadas and trade routes of northern India?",
+        "opts": [
+          "Bhagavati Sutra",
+          "Nirukta",
+          "Natyashastra",
+          "Surya Siddhanta"
+        ],
+        "ans": 0,
+        "tag": "Literary Sources"
+      },
+      {
+        "q": "The Sohgaura copper-plate inscription and Mahasthan Brahmi inscription are significant because they:",
+        "opts": [
+          "Are among the earliest pre-Ashokan or early Mauryan Brahmi inscriptions referring to famine relief granaries",
+          "Record Chola village assemblies",
+          "Contain bilingual Greek and Aramaic text",
+          "Belong to the Vijayanagara empire"
+        ],
+        "ans": 0,
+        "tag": "Epigraphy"
+      },
+      {
+        "q": "Which Italian traveler visited the Vijayanagara empire during the reign of Deva Raya II in the 15th century?",
+        "opts": [
+          "Niccolo Conti",
+          "Marco Polo",
+          "Jean-Baptiste Tavernier",
+          "Francois Bernier"
+        ],
+        "ans": 0,
+        "tag": "Foreign Accounts"
+      },
+      {
+        "q": "In historiographical debates, what is meant by 'source criticism'?",
+        "opts": [
+          "Accepting chronicles at face value when corroborated by a single text",
+          "Systematically verifying authenticity, provenance, dating, authorship, and bias of historical evidence",
+          "Excavating only monumental palaces",
+          "Translating texts without historical context"
+        ],
+        "ans": 1,
+        "tag": "Historiography"
+      }
+    ],
+    "5": [
+      {
+        "q": "Which 12th-century biographical poem by Bilhana recounts the life and accession of Western Chalukya ruler Vikramaditya VI?",
+        "opts": [
+          "Vikramankadevacharita",
+          "Prabandha Chintamani",
+          "Hammira Mahakavya",
+          "Navasahasankacharita"
+        ],
+        "ans": 0,
+        "tag": "Literary Sources"
+      },
+      {
+        "q": "Satavahana lead and potin coins are especially concentrated in which regions?",
+        "opts": [
+          "Deccan and western/central India",
+          "Upper Gangetic plain and Kashmir",
+          "Assam and Bengal delta",
+          "Punjab and Khyber pass"
+        ],
+        "ans": 0,
+        "tag": "Numismatics"
+      },
+      {
+        "q": "Which French physician and traveler at the Mughal court wrote 'Travels in the Mogul Empire', offering vivid accounts of Delhi, Agra, and Bernier's observations on land ownership?",
+        "opts": [
+          "Francois Bernier",
+          "Niccolao Manucci",
+          "Peter Mundy",
+          "William Hawkins"
+        ],
+        "ans": 0,
+        "tag": "Foreign Accounts"
+      },
+      {
+        "q": "In archaeology, what does 'assemblage' refer to?",
+        "opts": [
+          "All artifacts, ecofacts, and features found together within a specific context, site, or phase",
+          "A single polished stone axe",
+          "A list of kings in a Puranic geneaology",
+          "The topmost disturbed plough zone of a trench"
+        ],
+        "ans": 0,
+        "tag": "Archaeological Methods"
+      },
+      {
+        "q": "The Uttaramerur inscriptions of Parantaka I Chola are famous as a primary source for:",
+        "opts": [
+          "Local self-government and election rules of the 'Sabha' (village assembly)",
+          "Harappan dockyard engineering",
+          "Ashokan Dhamma Mahamattas",
+          "Maratha sardeshmukhi accounts"
+        ],
+        "ans": 0,
+        "tag": "Epigraphy"
+      },
+      {
+        "q": "Who composed the 'Futuh-us-Salatin', a poetic history of Muslim rule in India up to the Bahmani kingdom's rise?",
+        "opts": [
+          "Isami",
+          "Abdul Qadir Badauni",
+          "Khafi Khan",
+          "Gulbadan Begum"
+        ],
+        "ans": 0,
+        "tag": "Medieval Sources"
+      },
+      {
+        "q": "Which Arthashastra book or topic is traditionally associated with Kautilya's treatise on statecraft, administration, and law?",
+        "opts": [
+          "A classical Sanskrit treatise on polity, economics, and military strategy attributed to Kautilya/Vishnugupta",
+          "A Tamil Sangam grammatical work",
+          "A Prakrit Jaina agama text",
+          "A Mughal revenue manual compiled by Todar Mal"
+        ],
+        "ans": 0,
+        "tag": "Literary Sources"
+      },
+      {
+        "q": "Bilingual Greek and Aramaic edicts of Ashoka were discovered at which location?",
+        "opts": [
+          "Kandahar",
+          "Sanchi",
+          "Dhauli",
+          "Maski"
+        ],
+        "ans": 0,
+        "tag": "Epigraphy"
+      },
+      {
+        "q": "Which Persian envoy of Shah Rukh visited Vijayanagara in the 1440s and left a detailed account of its city walls, markets, and festivals?",
+        "opts": [
+          "Abdur Razzaq",
+          "Afanasy Nikitin",
+          "Duarte Barbosa",
+          "Fernao Nuniz"
+        ],
+        "ans": 0,
+        "tag": "Foreign Accounts"
+      },
+      {
+        "q": "What is 'paleography' in historical source studies?",
+        "opts": [
+          "The study of ancient writing systems, scripts, and their historical development",
+          "The study of ancient human teeth and bones",
+          "The analysis of ancient climate through ice cores",
+          "The classification of ancient fortifications"
+        ],
+        "ans": 0,
+        "tag": "Epigraphy"
+      }
+    ],
+    "6": [
+      {
+        "q": "Which of the following is an 'ecofact' rather than an 'artifact' in archaeological terminology?",
+        "opts": [
+          "Charred plant seeds or animal bones used by humans",
+          "A wheel-thrown painted greyware bowl",
+          "A copper-plate land grant",
+          "A terracotta female figurine"
+        ],
+        "ans": 0,
+        "tag": "Archaeological Methods"
+      },
+      {
+        "q": "Abdul Qadir Badauni's 'Muntakhab-ut-Tawarikh' is notable for:",
+        "opts": [
+          "Offering a critical orthodox perspective on Akbar's religious policies alongside general history",
+          "Being an official court chronicle commissioned by Akbar",
+          "Describing only the Deccan Sultanates in Sanskrit",
+          "Serving as a Portuguese maritime logbook"
+        ],
+        "ans": 0,
+        "tag": "Mughal Sources"
+      },
+      {
+        "q": "Which Ashokan rock edict is the first one where the personal name 'Ashoka' explicitly appears?",
+        "opts": [
+          "Maski minor rock edict",
+          "Rummindei pillar edict",
+          "Bhabru rock edict",
+          "Kalinga rock edict I"
+        ],
+        "ans": 0,
+        "tag": "Epigraphy"
+      },
+      {
+        "q": "Kautilya's 'Arthashastra' refers to various types of revenue, tolls, and royal dues using technical terms such as:",
+        "opts": [
+          "Sita, Bhaga, and Sulka",
+          "Chauth and Sardeshmukhi",
+          "Jagir and Mansab",
+          "Amaram and Ayagar"
+        ],
+        "ans": 0,
+        "tag": "Literary Sources"
+      },
+      {
+        "q": "In numismatics, 'die-striking' differs from 'casting' primarily because die-striking:",
+        "opts": [
+          "Uses engraved metal dies struck with a hammer on a heated or soft blank, leaving sharp impressions",
+          "Pours molten metal into a clay or stone mould",
+          "Uses paper and watermarked security threads",
+          "Relies exclusively on uninscribed cowrie shells"
+        ],
+        "ans": 0,
+        "tag": "Numismatics"
+      },
+      {
+        "q": "Gulbadan Begum's 'Humayun Nama' is a valuable source because it:",
+        "opts": [
+          "Provides a family and courtly insider's account of Babur and Humayun from a royal woman's perspective",
+          "Is an administrative gazetteer of Aurangzeb's Deccan provinces",
+          "Was written in Arabic during the Delhi Sultanate",
+          "Focuses solely on Chola bronze metallurgy"
+        ],
+        "ans": 0,
+        "tag": "Mughal Sources"
+      },
+      {
+        "q": "Which early medieval Sanskrit text by Kalhana's predecessors or contemporaries on history/biography is Nayachandra Suri's 'Hammira Mahakavya'?",
+        "opts": [
+          "A 15th-century Sanskrit kavya chronicling Hammira Chauhan of Ranthambore and his conflict with Alauddin Khalji",
+          "A Buddhist Vinaya commentary",
+          "A Tamil Bhakti devotional collection",
+          "A Maratha bakhar written in Marathi"
+        ],
+        "ans": 0,
+        "tag": "Literary Sources"
+      },
+      {
+        "q": "What does 'excavation in natural/cultural layers' mean compared to arbitrary equal-depth spits?",
+        "opts": [
+          "Following actual geological and occupational deposits/strata as they appear in the trench",
+          "Digging strictly in 10 cm horizontal buckets regardless of soil changes",
+          "Using bulldozers to clear overburden rapidly",
+          "Excavating only on Sundays"
+        ],
+        "ans": 0,
+        "tag": "Archaeological Methods"
+      },
+      {
+        "q": "Which Portuguese traveler wrote a detailed account of Vijayanagara under Krishnadeva Raya and Achyuta Raya, including the Mahanavami festival?",
+        "opts": [
+          "Domingo Paes",
+          "Fa-Hien",
+          "Ibn Battuta",
+          "Al-Masudi"
+        ],
+        "ans": 0,
+        "tag": "Foreign Accounts"
+      },
+      {
+        "q": "Why do modern historians urge caution when using court 'prashastis' (eulogies) as literal historical records?",
+        "opts": [
+          "They tend to exaggerate royal victories, conceal defeats, and idealize rulers for patronage",
+          "They are always written in undeciphered scripts",
+          "They never mention contemporary rulers or dates",
+          "They were carved exclusively on perishable leaves"
+        ],
+        "ans": 0,
+        "tag": "Historiography"
+      }
+    ],
+    "7": [
+      {
+        "q": "Which Chinese Buddhist monk visited India in the late 7th century (c. 671–695 CE) and documented monastic rules and scholars at Nalanda and Vikramashila?",
+        "opts": [
+          "Yijing (I-tsing)",
+          "Fa-Hien",
+          "Hiuen Tsang",
+          "Wang Xuance"
+        ],
+        "ans": 0,
+        "tag": "Foreign Accounts"
+      },
+      {
+        "q": "The Nanaghat inscription of Naganika is a significant source for which dynasty?",
+        "opts": [
+          "Satavahanas",
+          "Palas",
+          "Pratiharas",
+          "Kakatiyas"
+        ],
+        "ans": 0,
+        "tag": "Epigraphy"
+      },
+      {
+        "q": "What is 'seriation' in archaeological dating and typology?",
+        "opts": [
+          "Arranging artifacts or styles in a chronological sequence based on gradual changes in form or decoration",
+          "Measuring radioactive decay of uranium in zircons",
+          "Counting coins inside a single pot",
+          "Mapping river meanders using satellite radar"
+        ],
+        "ans": 0,
+        "tag": "Archaeological Methods"
+      },
+      {
+        "q": "Jahangir's autobiography 'Tuzuk-i-Jahangiri' (Jahangirnama) is particularly noteworthy for:",
+        "opts": [
+          "Candid observations on politics, art, flora, fauna, and personal reflections",
+          "Strict adherence to courtly anonymity without first-person voice",
+          "Composition in classical Tamil",
+          "Accounts limited strictly to the Sultanate period"
+        ],
+        "ans": 0,
+        "tag": "Mughal Sources"
+      },
+      {
+        "q": "Which Tamil epic along with 'Manimekalai' forms one of the 'Twin Epics' of early South Indian literature?",
+        "opts": [
+          "Silappatikaram",
+          "Tolkappiyam",
+          "Tirukkural",
+          "Periya Puranam"
+        ],
+        "ans": 0,
+        "tag": "Sangam Literature"
+      },
+      {
+        "q": "In numismatics, what is a 'hoard'?",
+        "opts": [
+          "A group of coins deposited or buried together in the past and later discovered at one spot",
+          "A single coin found on a modern beach",
+          "A royal minting press",
+          "An inscription carved on a temple pillar"
+        ],
+        "ans": 0,
+        "tag": "Numismatics"
+      },
+      {
+        "q": "Which medieval chronicler wrote the 'Tarikh-i-Mubarak Shahi', an important source for the Sayyid dynasty?",
+        "opts": [
+          "Yahya bin Ahmad Sirhindi",
+          "Ziauddin Barani",
+          "Firishta",
+          "Badauni"
+        ],
+        "ans": 0,
+        "tag": "Medieval Sources"
+      },
+      {
+        "q": "The Rummindei pillar inscription of Ashoka is historically crucial because it:",
+        "opts": [
+          "Identifies Lumbini as the Buddha's birthplace and records a reduction in land revenue/bali",
+          "Describes the Kalinga war casualties",
+          "Mentions Alexander's campaign in the northwest",
+          "Records land grants to Shaiva mathas"
+        ],
+        "ans": 0,
+        "tag": "Epigraphy"
+      },
+      {
+        "q": "Which branch of archaeology deals with underwater shipwrecks, submerged ports, and coastal structures?",
+        "opts": [
+          "Maritime / Underwater archaeology",
+          "Palynology",
+          "Epigraphy",
+          "Numismatics"
+        ],
+        "ans": 0,
+        "tag": "Archaeological Methods"
+      },
+      {
+        "q": "When using oral traditions and folklore as historical sources, historians typically:",
+        "opts": [
+          "Examine memory, social function, and structural patterns alongside written and material evidence",
+          "Treat oral ballads as exact verbatim transcripts of ancient speeches",
+          "Reject all oral narratives as wholly fictional",
+          "Use them only to date geological epochs"
+        ],
+        "ans": 0,
+        "tag": "Historiography"
+      }
+    ],
+    "8": [
+      {
+        "q": "Which early medieval historical chronicle in Sanskrit was written by Merutunga in Gujarat around the 14th century?",
+        "opts": [
+          "Prabandha Chintamani",
+          "Mudrarakshasa",
+          "Malavikagnimitra",
+          "Swapnavasavadatta"
+        ],
+        "ans": 0,
+        "tag": "Literary Sources"
+      },
+      {
+        "q": "Kushana coins in north India are notable for carrying deities from diverse traditions, including:",
+        "opts": [
+          "Shiva (Oesho), Buddha, Greek, and Iranian deities",
+          "Only Mughal emperors and Persian couplets",
+          "Only Maratha Peshwas",
+          "Only Harappan unicorn motifs"
+        ],
+        "ans": 0,
+        "tag": "Numismatics"
+      },
+      {
+        "q": "Which 17th-century Venetian traveler spent decades in India, served in various capacities, and authored 'Storia do Mogor'?",
+        "opts": [
+          "Niccolao Manucci",
+          "Fa-Hien",
+          "Marco Polo",
+          "Xuanzang"
+        ],
+        "ans": 0,
+        "tag": "Foreign Accounts"
+      },
+      {
+        "q": "What is 'context' (or 'provenience') in archaeology?",
+        "opts": [
+          "The exact three-dimensional position and matrix/association of an artifact within a deposit",
+          "The modern museum shelf where a pot is stored",
+          "The dictionary meaning of a Sanskrit word",
+          "The reigning king's name on a coin"
+        ],
+        "ans": 0,
+        "tag": "Archaeological Methods"
+      },
+      {
+        "q": "The Mehrauli iron pillar inscription in Delhi is renowned in source studies for:",
+        "opts": [
+          "Remarkable rust resistance of the iron and reference to a king named 'Chandra'",
+          "Containing Ashoka's fourteen major rock edicts",
+          "Recording Akbar's Mansabdari ranks",
+          "Being written in Tamil and Malayalam"
+        ],
+        "ans": 0,
+        "tag": "Epigraphy"
+      },
+      {
+        "q": "Which 16th-17th century historian composed the 'Gulshan-i-Ibrahimi' (Tarikh-i-Firishta) at the Adil Shahi court of Bijapur?",
+        "opts": [
+          "Muhammad Qasim Firishta",
+          "Abul Fazl",
+          "Mirza Haider Dughlat",
+          "Sujan Rai Bhandari"
+        ],
+        "ans": 0,
+        "tag": "Medieval Sources"
+      },
+      {
+        "q": "Vishakhadatta's Sanskrit play 'Mudrarakshasa' provides valuable indirect historical information regarding:",
+        "opts": [
+          "Political intrigue and statecraft surrounding Chandragupta Maurya's rise and Chanakya's diplomacy",
+          "Vedic sacrificial rituals",
+          "Chola temple architecture",
+          "Sufi silsilas in Bengal"
+        ],
+        "ans": 0,
+        "tag": "Literary Sources"
+      },
+      {
+        "q": "In epigraphy, what is a 'charter' or 'prasasti' distinction generally understood to be?",
+        "opts": [
+          "A charter records legal/administrative grants or rights, whereas a prashasti is an eulogistic panegyric",
+          "A charter is always on stone and a prashasti is always on paper",
+          "A charter has no dates and a prashasti is only a tax receipt",
+          "Both terms refer exclusively to Mughal farmans"
+        ],
+        "ans": 0,
+        "tag": "Epigraphy"
+      },
+      {
+        "q": "Which dating technique relies on annual growth rings of trees to cross-date timber and environmental shifts?",
+        "opts": [
+          "Dendrochronology",
+          "Radiocarbon dating",
+          "Pottery seriation",
+          "Fission-track dating"
+        ],
+        "ans": 0,
+        "tag": "Archaeological Methods"
+      },
+      {
+        "q": "Why do historians cross-check literary texts against archaeological and epigraphic evidence?",
+        "opts": [
+          "To test chronologies, verify spatial distributions, identify interpolations, and overcome textual bias",
+          "Because literary texts never contain historical names",
+          "Because inscriptions are always free of political framing",
+          "To replace reading texts altogether"
+        ],
+        "ans": 0,
+        "tag": "Historiography"
+      }
+    ],
+    "9": [
+      {
+        "q": "Which 14th-century Sanskrit work by Gangadevi narrates the Vijayanagara campaign of Kumara Kampana against the Madurai Sultanate?",
+        "opts": [
+          "Madhura Vijayam (Kamparaya Charitam)",
+          "Manucharitam",
+          "Amuktamalyada",
+          "Parijatapaharanam"
+        ],
+        "ans": 0,
+        "tag": "Literary Sources"
+      },
+      {
+        "q": "The term 'Tanka' and 'Jital' in Delhi Sultanate numismatics refer to:",
+        "opts": [
+          "Silver and billon/copper coins introduced/standardized during the Sultanate period",
+          "Gold coins of the Sangam chieftains",
+          "Harappan steatite seals",
+          "Maratha land revenue assessments"
+        ],
+        "ans": 0,
+        "tag": "Numismatics"
+      },
+      {
+        "q": "Which 13th-century Venetian traveler visited southern India (including Pandya territory) and described pearl fisheries, horses, and trade?",
+        "opts": [
+          "Marco Polo",
+          "Jean Chardin",
+          "Thomas Roe",
+          "Ralph Fitch"
+        ],
+        "ans": 0,
+        "tag": "Foreign Accounts"
+      },
+      {
+        "q": "What does 'survey archaeology' (or surface survey) primarily involve?",
+        "opts": [
+          "Systematic fieldwalking, recording site distribution, surface scatters, and settlement landscapes",
+          "Deep vertical trenching inside a single room",
+          "Chemical analysis of medieval ink",
+          "Translating Persian court diaries"
+        ],
+        "ans": 0,
+        "tag": "Archaeological Methods"
+      },
+      {
+        "q": "The Nasik (Nashik) cave inscription of Gautami Balashri is famous for praising which Satavahana king?",
+        "opts": [
+          "Gautamiputra Satakarni",
+          "Simuka",
+          "Hala",
+          "Yajna Sri Satakarni"
+        ],
+        "ans": 0,
+        "tag": "Epigraphy"
+      },
+      {
+        "q": "Which work by Babur was originally composed in Chagatai Turkish and later translated into Persian (such as by Abdur Rahim Khan-i-Khanan)?",
+        "opts": [
+          "Baburnama (Tuzuk-i-Baburi)",
+          "Alamgirnama",
+          "Padshahnama",
+          "Tarikh-i-Sher Shahi"
+        ],
+        "ans": 0,
+        "tag": "Mughal Sources"
+      },
+      {
+        "q": "Which ancient Indian text is a foundational work on Tamil grammar and poetics?",
+        "opts": [
+          "Tolkappiyam",
+          "Brihatkatha",
+          "Kavyadarsha",
+          "Sarasvati Kanthabharana"
+        ],
+        "ans": 0,
+        "tag": "Sangam Literature"
+      },
+      {
+        "q": "What does 'palimpsest' mean in manuscript and textual studies?",
+        "opts": [
+          "A manuscript or writing surface from which earlier text was scraped/washed off to write anew, leaving faint traces",
+          "A royal seal stamped in molten wax",
+          "A stone inscription carved on four sides",
+          "An index of rulers arranged alphabetically"
+        ],
+        "ans": 0,
+        "tag": "Literary Sources"
+      },
+      {
+        "q": "In Indian epigraphy, 'Brahmadeya' grants recorded on copper plates refer to:",
+        "opts": [
+          "Tax-free or revenue-assigned land granted to brahmanas (individually or collectively)",
+          "Grants of warships to naval commanders",
+          "Fines imposed on defaulting guilds",
+          "Royal passports for foreign envoys"
+        ],
+        "ans": 0,
+        "tag": "Epigraphy"
+      },
+      {
+        "q": "What is 'historiography'?",
+        "opts": [
+          "The study of how history has been written, interpreted, and debated across different periods and schools of thought",
+          "The carbon dating of ancient bones",
+          "A list of battle dates in chronological order",
+          "The minting of commemorative coins"
+        ],
+        "ans": 0,
+        "tag": "Historiography"
+      }
+    ],
+    "10": [
+      {
+        "q": "Which Sanskrit drama attributed to Harsha (or composed in his court) portrays the Bodhisattva Jimutavahana?",
+        "opts": [
+          "Nagananda",
+          "Abhijnanashakuntalam",
+          "Mrichchhakatika",
+          "Kiratarjuniya"
+        ],
+        "ans": 0,
+        "tag": "Literary Sources"
+      },
+      {
+        "q": "Sher Shah Suri's silver coin, the 'Rupiya', became a benchmark in Indian currency history largely because of its:",
+        "opts": [
+          "Standardized weight (around 178 grains) and high purity",
+          "Exclusive use of Greek legends",
+          "Circulation only in coastal ports",
+          "Square lead alloy composition"
+        ],
+        "ans": 0,
+        "tag": "Numismatics"
+      },
+      {
+        "q": "Which 15th-century Russian merchant traveled to the Deccan and Bahmani kingdom and recorded observations in 'The Journey Beyond Three Seas'?",
+        "opts": [
+          "Afanasy Nikitin",
+          "Al-Idrisi",
+          "Bernier",
+          "Tavernier"
+        ],
+        "ans": 0,
+        "tag": "Foreign Accounts"
+      },
+      {
+        "q": "What does 'zooarchaeology' investigate?",
+        "opts": [
+          "Animal remains from archaeological sites to understand diet, domestication, hunting, and environment",
+          "Ancient animal paintings on temple ceilings",
+          "Fables like the Panchatantra",
+          "Modern wildlife sanctuaries"
+        ],
+        "ans": 0,
+        "tag": "Archaeological Methods"
+      },
+      {
+        "q": "The Mandasor inscription of Kumaragupta I and Bandhuvarman is notable for recording:",
+        "opts": [
+          "A guild of silk weavers ('Pattavayakas') migrating from Lata to Dashapura and repairing a Sun temple",
+          "The conquest of Sri Lanka by Rajaraja I",
+          "Ashoka's visit to Bodh Gaya",
+          "Sher Shah's Grand Trunk Road milestones"
+        ],
+        "ans": 0,
+        "tag": "Epigraphy"
+      },
+      {
+        "q": "Which Persian chronicle by Abdul Hamid Lahori is an important official history of Shah Jahan's reign?",
+        "opts": [
+          "Badshahnama (Padshahnama)",
+          "Tarikh-i-Yamini",
+          "Chachnama",
+          "Rajatarangini"
+        ],
+        "ans": 0,
+        "tag": "Mughal Sources"
+      },
+      {
+        "q": "The 'Chachnama' is a Persian work translated from an earlier Arabic account that serves as a key narrative source for:",
+        "opts": [
+          "The Arab conquest of Sindh and pre-Islamic Rai/Chach rule",
+          "The rise of the Vijayanagara empire",
+          "The Third Battle of Panipat",
+          "The Sangam chieftains"
+        ],
+        "ans": 0,
+        "tag": "Medieval Sources"
+      },
+      {
+        "q": "Why is 'provenance' critical when analyzing coins or inscriptions?",
+        "opts": [
+          "Knowing where a coin or inscription was found helps reconstruct trade networks, political control, and cultural zones",
+          "It determines the exact birth date of the engraver",
+          "It converts silver coins into gold",
+          "It removes the need to read the script"
+        ],
+        "ans": 0,
+        "tag": "Numismatics"
+      },
+      {
+        "q": "In Marathi historiography, what are 'Bakhars'?",
+        "opts": [
+          "Prose historical chronicles and biographical narratives written mainly in the 17th–18th centuries",
+          "Copper-plate grants of the Pallavas",
+          "Sanskrit grammar commentaries",
+          "Portuguese customs registers"
+        ],
+        "ans": 0,
+        "tag": "Medieval Sources"
+      },
+      {
+        "q": "A balanced approach to 'negotiating the sources' in historical research requires historians to:",
+        "opts": [
+          "Triangulate texts, epigraphs, coins, material culture, and historiography while questioning silences and biases",
+          "Rely on a single chronicle when it sounds dramatic",
+          "Ignore material evidence whenever a text exists",
+          "Treat modern assumptions as ancient facts"
+        ],
+        "ans": 0,
+        "tag": "Historiography"
+      }
+    ]
+  }
+}
