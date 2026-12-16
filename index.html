@@ -605,6 +605,13 @@
 
       <!-- Tab 1: Payments -->
       <div id="admin-panel-payments" class="space-y-5">
+        <div id="admin-cloud-warning-box" class="hidden bg-amber-50 border-2 border-amber-400 rounded-2xl p-4 text-xs text-amber-950 flex flex-wrap items-center justify-between gap-3">
+          <div>
+            <div class="font-black text-amber-900">⚠️ Cross-Device Cloud Sync Abhi Off Hai (Local Mode)</div>
+            <div class="mt-0.5 font-semibold">Same device par live payment dikhega, lekin doosre student ke phone se live payment aur screenshot paane ke liye <strong>Tab 3 (Cloud &amp; AI Setup)</strong> mein apna Firebase Config JSON paste karke Save karein.</div>
+          </div>
+          <button onclick="switchAdminTab('cloud')" class="btn-3d bg-amber-400 text-slate-950 font-black px-3.5 py-2 rounded-xl text-xs shrink-0">☁️ Setup Firebase &rarr;</button>
+        </div>
         <div class="glass-water rounded-3xl p-5 space-y-3">
           <div class="flex items-center justify-between gap-2">
             <h3 class="text-base font-black text-slate-900">🔔 Live Activity Alerts</h3>
@@ -1216,270 +1223,98 @@
     let lastKnownPendingIds = new Set();
     const SESSION_STORAGE_KEY = "rks_study_active_session_v1";
     const LOCAL_USER_BACKUP_KEY = "rks_study_user_backup_v2";
+    const LOCAL_PAYMENTS_KEY = "rks_study_payments_cache_v2";
+    const LOCAL_NOTIFS_KEY = "rks_study_notifs_cache_v2";
+    const LOCAL_USERS_KEY = "rks_study_users_cache_v2";
+    const LOCAL_CONFIG_KEY = "rks_study_hosting_cfg_v2";
+    let paymentBroadcastChannel = null;
     let activeViewId = "view-dashboard";
     let viewHistoryStack = ["view-dashboard"];
-    let isHandlingPopState = false;
     let activePaperKey = "paper1";
     let activeUnitIndex = 0;
     let activeSetNumber = 1;
     let activePlus2Year = "year1";
     let activePlus3SubjId = "p3_odia";
     let activePlus3Sem = 1;
-    let authMode = "login";
     let currentPayContext = { planKey: "unit", paperKey: "paper1", unitIndex: 0 };
+    let quizState = { questions: [], answers: [], currentIdx: 0, timerSec: 600, timerId: null };
+    let authMode = "login";
 
-    let activeQuizQuestions = [];
-    let activeQuizAnswers = [];
-    let activeQuizIdx = 0;
-    let quizSecondsLeft = 600;
-    let quizTimerHandle = null;
-    let aiChatHistory = [];
+    // 5. UTILITIES & TOAST
+    function escapeHtml(str) {
+      return String(str == null ? "" : str)
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;")
+        .replace(/'/g, "&#39;");
+    }
+
     let toastTimer = null;
-    let clearAllArmed = false;
-    let clearAllArmTimer = null;
-
-    // 5. UTILITIES
     function showToast(msg, icon = "✨") {
       const box = document.getElementById("toast-box");
-      document.getElementById("toast-msg").textContent = msg;
-      document.getElementById("toast-icon").textContent = icon;
+      const msgEl = document.getElementById("toast-msg");
+      const iconEl = document.getElementById("toast-icon");
+      if (!box || !msgEl || !iconEl) return;
+      iconEl.textContent = icon;
+      msgEl.textContent = msg;
       box.classList.remove("hidden");
       clearTimeout(toastTimer);
-      toastTimer = setTimeout(() => box.classList.add("hidden"), 3600);
+      toastTimer = setTimeout(() => box.classList.add("hidden"), 3800);
     }
 
-    function escapeHtml(s) {
-      return String(s || "").replace(/[&<>"']/g, m => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[m]));
-    }
-
-    function copyTextValue(val, label) {
-      const ta = document.createElement("textarea");
-      ta.value = val;
-      document.body.appendChild(ta);
-      ta.select();
-      try { document.execCommand("copy"); showToast(`${label} copied: ${val}`, "📋"); } catch { showToast(val, "📋"); }
-      document.body.removeChild(ta);
-    }
-
-    function copyUPIId() { copyTextValue(HOSTING_CONFIG.upiId || "8456072626-6@ibl", "UPI ID"); }
-
-    function unlockSharedAudioContext() {
+    function copyTextValue(val, label = "Text") {
       try {
-        const AudioCtx = window.AudioContext || window.webkitAudioContext;
-        if (!AudioCtx) return null;
-        if (!sharedAudioCtx) sharedAudioCtx = new AudioCtx();
-        if (sharedAudioCtx.state === "suspended") sharedAudioCtx.resume();
-        return sharedAudioCtx;
+        const ta = document.createElement("textarea");
+        ta.value = val;
+        ta.style.position = "fixed";
+        ta.style.opacity = "0";
+        document.body.appendChild(ta);
+        ta.focus();
+        ta.select();
+        document.execCommand("copy");
+        document.body.removeChild(ta);
+        showToast(`${label} copied: ${val}`, "📋");
       } catch {
-        return null;
+        showToast(`${label}: ${val}`, "📋");
       }
     }
 
-    function enableAdminLiveSoundAlerts() {
-      unlockSharedAudioContext();
-      if ("Notification" in window && Notification.permission === "default") {
-        Notification.requestPermission().catch(() => {});
-      }
-      const btn = document.getElementById("admin-sound-unlock-btn");
-      if (btn) btn.textContent = "🔊 Live Sound ON";
-      playPaymentAlertSound(true);
+    function copyUPIId() {
+      copyTextValue(HOSTING_CONFIG.upiId || "8456072626-6@ibl", "UPI ID");
     }
 
-    function playPaymentAlertSound(isTest = false) {
-      try {
-        const ctx = unlockSharedAudioContext();
-        if (!ctx) throw new Error("No AudioCtx");
-        const notes = [880, 1174.66, 1318.51, 1760];
-        notes.forEach((freq, i) => {
-          const osc = ctx.createOscillator();
-          const gain = ctx.createGain();
-          osc.type = "triangle";
-          osc.frequency.setValueAtTime(freq, ctx.currentTime + i * 0.13);
-          gain.gain.setValueAtTime(0.24, ctx.currentTime + i * 0.13);
-          gain.gain.exponentialRampToValueAtTime(0.001, ctx.currentTime + i * 0.13 + 0.28);
-          osc.connect(gain);
-          gain.connect(ctx.destination);
-          osc.start(ctx.currentTime + i * 0.13);
-          osc.stop(ctx.currentTime + i * 0.13 + 0.29);
-        });
-        if (isTest) showToast("🔔 Live payment alert sound & notifications enabled!", "🔔");
-      } catch {
-        if (isTest) showToast("Sound ready after screen tap.", "🔔");
-      }
-    }
+    // 6. VIEW NAVIGATION & BACK BUTTON PROTECTION
+    const ALL_VIEWS = [
+      "view-dashboard", "view-plus2-hub", "view-plus3-hub", "view-pg-hub",
+      "view-bed-hub", "view-paper-hub", "view-unit-sets", "view-quiz",
+      "view-result", "view-admin"
+    ];
 
-    function triggerBrowserPaymentNotification(title, body) {
-      try {
-        if (!("Notification" in window)) return;
-        if (Notification.permission === "granted") {
-          new Notification(title, { body, icon: "https://rakeshkumarsahu9348-lang.github.io/rks-study/logo.png" });
-        } else if (Notification.permission === "default") {
-          Notification.requestPermission().then(perm => {
-            if (perm === "granted") {
-              new Notification(title, { body, icon: "https://rakeshkumarsahu9348-lang.github.io/rks-study/logo.png" });
-            }
-          }).catch(() => {});
-        }
-      } catch {}
-    }
-
-    // Email validation, disposable domain blocking & typo suggestion helper
-    const DISPOSABLE_DOMAINS = new Set([
-      "tempmail.com", "10minutemail.com", "mailinator.com", "guerrillamail.com",
-      "yopmail.com", "trashmail.com", "temp-mail.org", "fakeinbox.com", "sharklasers.com"
-    ]);
-    const COMMON_DOMAIN_TYPOS = {
-      "gmial.com": "gmail.com",
-      "gamil.com": "gmail.com",
-      "gmai.com": "gmail.com",
-      "gmail.co": "gmail.com",
-      "gmail.con": "gmail.com",
-      "gmaill.com": "gmail.com",
-      "yaho.com": "yahoo.com",
-      "yahooo.com": "yahoo.com",
-      "outlok.com": "outlook.com",
-      "hotmal.com": "hotmail.com"
-    };
-
-    function validateStrictEmail(email) {
-      const clean = String(email || "").trim().toLowerCase();
-      const emailRegex = /^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$/;
-      if (!emailRegex.test(clean)) {
-        return { ok: false, reason: "Please enter a valid email address (e.g. name@gmail.com)." };
-      }
-      const [localPart, domain] = clean.split("@");
-      if (!localPart || localPart.length < 2 || localPart.startsWith(".") || localPart.endsWith(".") || localPart.includes("..")) {
-        return { ok: false, reason: "Invalid email username format. Please check your email ID." };
-      }
-      if (DISPOSABLE_DOMAINS.has(domain)) {
-        return { ok: false, reason: "Temporary/disposable email addresses are not allowed. Please use a valid permanent email." };
-      }
-      return { ok: true, email: clean };
-    }
-
-    function checkEmailTypoSuggestion(val) {
-      const box = document.getElementById("auth-email-suggestion");
-      const txt = document.getElementById("auth-email-suggestion-text");
-      pendingEmailFix = "";
-      if (!box || !txt) return;
-      const clean = String(val || "").trim().toLowerCase();
-      const parts = clean.split("@");
-      if (parts.length === 2 && COMMON_DOMAIN_TYPOS[parts[1]]) {
-        const fixed = `${parts[0]}@${COMMON_DOMAIN_TYPOS[parts[1]]}`;
-        pendingEmailFix = fixed;
-        txt.textContent = `Did you mean ${fixed}?`;
-        box.classList.remove("hidden");
-      } else {
-        box.classList.add("hidden");
-      }
-    }
-
-    function applyEmailTypoFix() {
-      if (!pendingEmailFix) return;
-      const inp = document.getElementById("auth-email");
-      if (inp) {
-        inp.value = pendingEmailFix;
-        inp.dispatchEvent(new Event("input"));
-      }
-    }
-
-    function mergeUserRecords(primary = {}, secondary = {}) {
-      const pUnlocks = primary.unlocks || {};
-      const sUnlocks = secondary.unlocks || {};
-      const mergedUnlocks = { ...pUnlocks };
-      Object.keys(sUnlocks).forEach(k => {
-        mergedUnlocks[k] = Math.max(Number(mergedUnlocks[k] || 0), Number(sUnlocks[k] || 0));
-      });
-      const mergedHistory = { ...(secondary.setHistory || {}), ...(primary.setHistory || {}) };
-      return {
-        ...secondary,
-        ...primary,
-        schemaVersion: 2,
-        email: (primary.email || secondary.email || "").trim().toLowerCase(),
-        name: primary.name || secondary.name || "",
-        pass: primary.pass || secondary.pass || "",
-        isAdmin: !!(primary.isAdmin || secondary.isAdmin),
-        emailVerified: !!(primary.emailVerified || secondary.emailVerified),
-        unlocks: mergedUnlocks,
-        setHistory: mergedHistory,
-        updatedAt: Math.max(Number(primary.updatedAt || 0), Number(secondary.updatedAt || 0), Date.now())
-      };
-    }
-
-    function saveActiveSession(userObj) {
-      try {
-        if (!userObj || !userObj.email) {
-          sessionStorage.removeItem(SESSION_STORAGE_KEY);
-          return;
-        }
-        const safePayload = {
-          email: userObj.email,
-          name: userObj.name || userObj.email,
-          isAdmin: !!userObj.isAdmin,
-          emailVerified: !!userObj.emailVerified,
-          unlocks: userObj.unlocks || {},
-          setHistory: userObj.setHistory || {},
-          savedAt: Date.now()
-        };
-        sessionStorage.setItem(SESSION_STORAGE_KEY, JSON.stringify(safePayload));
-        // Future-proof versioned user backup in window.name so page refresh / code upgrades never wipe user progress
-        window.name = LOCAL_USER_BACKUP_KEY + ":" + JSON.stringify(safePayload);
-      } catch {}
-    }
-
-    function restoreSessionFromMemory() {
-      try {
-        let raw = sessionStorage.getItem(SESSION_STORAGE_KEY);
-        if (!raw && typeof window.name === "string" && window.name.startsWith(LOCAL_USER_BACKUP_KEY + ":")) {
-          raw = window.name.slice((LOCAL_USER_BACKUP_KEY + ":").length);
-        }
-        if (!raw) return;
-        const parsed = JSON.parse(raw);
-        if (!parsed || !parsed.email) return;
-        const existingCloud = allUsersMap[parsed.email.toLowerCase()];
-        currentUser = mergeUserRecords(parsed, existingCloud || {});
-        setHistoryMap = currentUser.setHistory || {};
-        updateAuthUI();
-      } catch {}
-    }
-
-    // 7. NAVIGATION & VIEWS (WITH SAFE BACK NAVIGATION)
-    function pushBrowserHistoryGuard(viewId) {
-      if (isHandlingPopState) return;
-      try {
-        history.pushState({ rksView: viewId, t: Date.now() }, "", window.location.href);
-      } catch {}
-    }
-
-    function showView(viewId, recordHistory = true) {
-      ["view-dashboard", "view-plus2-hub", "view-plus3-hub", "view-pg-hub", "view-bed-hub", "view-paper-hub", "view-unit-sets", "view-quiz", "view-result", "view-admin"].forEach(id => {
+    function showView(viewId, pushToHistory = true) {
+      ALL_VIEWS.forEach(id => {
         const el = document.getElementById(id);
         if (el) el.classList.toggle("hidden", id !== viewId);
       });
-      if (activeViewId !== viewId) {
-        activeViewId = viewId;
-        if (recordHistory) {
-          if (viewHistoryStack[viewHistoryStack.length - 1] !== viewId) {
-            viewHistoryStack.push(viewId);
-          }
-          pushBrowserHistoryGuard(viewId);
-        }
+      if (pushToHistory && activeViewId !== viewId) {
+        viewHistoryStack.push(viewId);
+        try { history.pushState({ rksView: viewId, t: Date.now() }, "", window.location.href); } catch {}
       }
+      activeViewId = viewId;
       const backBtn = document.getElementById("nav-back-btn");
       if (backBtn) backBtn.classList.toggle("hidden", viewId === "view-dashboard");
       window.scrollTo({ top: 0, behavior: "smooth" });
     }
 
     function goHome() {
-      stopQuizTimer();
+      if (quizState.timerId) { clearInterval(quizState.timerId); quizState.timerId = null; }
       viewHistoryStack = ["view-dashboard"];
       showView("view-dashboard", false);
-      renderPgDashboardCards();
     }
 
     function handleSmartBack() {
+      if (quizState.timerId) { clearInterval(quizState.timerId); quizState.timerId = null; }
       if (activeViewId === "view-quiz" || activeViewId === "view-result") {
-        stopQuizTimer();
         openUnitSets(activePaperKey, activeUnitIndex);
         return;
       }
@@ -1489,64 +1324,88 @@
       }
       if (viewHistoryStack.length > 1) {
         viewHistoryStack.pop();
-        const prevView = viewHistoryStack[viewHistoryStack.length - 1] || "view-dashboard";
-        showView(prevView, false);
-        if (prevView === "view-dashboard") renderPgDashboardCards();
-        else if (prevView === "view-paper-hub") openPaperHub(activePaperKey);
-        else if (prevView === "view-pg-hub") openPgHub(activePaperKey);
-        else if (prevView === "view-bed-hub") openBedHub();
-        return;
+        const prev = viewHistoryStack[viewHistoryStack.length - 1] || "view-dashboard";
+        showView(prev, false);
+      } else {
+        goHome();
       }
-      goHome();
     }
 
-    window.addEventListener("popstate", function () {
-      isHandlingPopState = true;
-      try {
-        const authModal = document.getElementById("auth-modal");
-        const payModal = document.getElementById("payment-modal");
-        const sylModal = document.getElementById("chse-syllabus-modal");
-        const livePop = document.getElementById("live-payment-popup");
-        const aiDrawer = document.getElementById("ai-drawer");
-        if (authModal && !authModal.classList.contains("hidden")) { closeAuthModal(); pushBrowserHistoryGuard(activeViewId); return; }
-        if (payModal && !payModal.classList.contains("hidden")) { closePaymentModal(); pushBrowserHistoryGuard(activeViewId); return; }
-        if (sylModal && !sylModal.classList.contains("hidden")) { closeChseSyllabusModal(); pushBrowserHistoryGuard(activeViewId); return; }
-        if (livePop && !livePop.classList.contains("hidden")) { closeLivePaymentPopup(); pushBrowserHistoryGuard(activeViewId); return; }
-        if (aiDrawer && !aiDrawer.classList.contains("hidden")) { toggleAIDrawer(false); pushBrowserHistoryGuard(activeViewId); return; }
-
-        if (activeViewId !== "view-dashboard") {
-          handleSmartBack();
-        }
-        pushBrowserHistoryGuard(activeViewId);
-      } finally {
-        setTimeout(() => { isHandlingPopState = false; }, 60);
+    window.addEventListener("popstate", () => {
+      if (activeViewId !== "view-dashboard") {
+        handleSmartBack();
+        try { history.pushState({ rksView: activeViewId, t: Date.now() }, "", window.location.href); } catch {}
+      } else {
+        try { history.pushState({ rksView: "view-dashboard", t: Date.now() }, "", window.location.href); } catch {}
+        showToast("You are on the RKS study Home Dashboard.", "🏠");
       }
     });
 
-    function backToPaperHub() {
-      if (activePaperKey.startsWith("pg_")) openPgHub(activePaperKey);
-      else if (activePaperKey === "bed_odisha") openBedHub();
-      else openPaperHub(activePaperKey);
+    // 7. STRICT EMAIL VALIDATION, AUTH & PERSISTENT SESSION
+    const BLOCKED_TEMP_DOMAINS = new Set([
+      "tempmail.com", "10minutemail.com", "mailinator.com", "guerrillamail.com",
+      "yopmail.com", "trashmail.com", "fakeinbox.com", "sharklasers.com", "example.com", "test.com"
+    ]);
+    const TYPO_DOMAIN_MAP = {
+      "gmial.com": "gmail.com", "gmal.com": "gmail.com", "gamil.com": "gmail.com",
+      "gmail.co": "gmail.com", "gmail.con": "gmail.com", "gnail.com": "gmail.com",
+      "yaho.com": "yahoo.com", "yahoo.con": "yahoo.com", "outlok.com": "outlook.com", "hotmal.com": "hotmail.com"
+    };
+
+    function validateStrictEmail(rawEmail) {
+      const email = String(rawEmail || "").trim().toLowerCase();
+      const re = /^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$/;
+      if (!re.test(email)) return { ok: false, msg: "Please enter a valid Email ID (e.g. yourname@gmail.com)." };
+      const parts = email.split("@");
+      const domain = parts[1] || "";
+      if (TYPO_DOMAIN_MAP[domain]) {
+        return { ok: false, suggestion: `${parts[0]}@${TYPO_DOMAIN_MAP[domain]}`, msg: `Typo detected! Did you mean ${parts[0]}@${TYPO_DOMAIN_MAP[domain]}?` };
+      }
+      if (BLOCKED_TEMP_DOMAINS.has(domain)) {
+        return { ok: false, msg: "Temporary/disposable email domains are not allowed. Use your real Gmail/Email ID." };
+      }
+      return { ok: true, email };
     }
 
-    // 8. AUTHENTICATION & ACCESS CONTROL
-    function openAuthModal(mode = "login", prefillEmail = "", infoMessage = "") {
+    function checkEmailTypoSuggestion(val) {
+      const wrap = document.getElementById("auth-email-suggestion");
+      const txt = document.getElementById("auth-email-suggestion-text");
+      if (!wrap || !txt) return;
+      const res = validateStrictEmail(val);
+      if (res.suggestion) {
+        pendingEmailFix = res.suggestion;
+        txt.textContent = `Did you mean ${res.suggestion}?`;
+        wrap.classList.remove("hidden");
+      } else {
+        pendingEmailFix = "";
+        wrap.classList.add("hidden");
+      }
+    }
+
+    function applyEmailTypoFix() {
+      if (!pendingEmailFix) return;
+      const inp = document.getElementById("auth-email");
+      if (inp) inp.value = pendingEmailFix;
+      pendingEmailFix = "";
+      const wrap = document.getElementById("auth-email-suggestion");
+      if (wrap) wrap.classList.add("hidden");
+    }
+
+    function toggleAuthPasswordVisibility() {
+      const passEl = document.getElementById("auth-pass");
+      const btn = document.getElementById("auth-pass-eye-btn");
+      if (!passEl || !btn) return;
+      const isHidden = passEl.type === "password";
+      passEl.type = isHidden ? "text" : "password";
+      btn.textContent = isHidden ? "🙈" : "👁️";
+    }
+
+    function openAuthModal(mode = "login") {
       switchAuthMode(mode);
-      const emailInp = document.getElementById("auth-email");
-      if (emailInp && prefillEmail) {
-        emailInp.value = prefillEmail;
-        checkEmailTypoSuggestion(prefillEmail);
-      }
-      const infoBox = document.getElementById("auth-info-box");
-      if (infoBox) {
-        if (infoMessage) {
-          infoBox.innerHTML = `<div>${escapeHtml(infoMessage)}</div>`;
-          infoBox.classList.remove("hidden");
-        } else {
-          infoBox.classList.add("hidden");
-          infoBox.innerHTML = "";
-        }
-      }
+      const err = document.getElementById("auth-error-box");
+      const info = document.getElementById("auth-info-box");
+      if (err) err.classList.add("hidden");
+      if (info) info.classList.add("hidden");
       const m = document.getElementById("auth-modal");
       m.classList.remove("hidden");
       m.classList.add("flex");
@@ -1560,78 +1419,153 @@
 
     function switchAuthMode(mode) {
       authMode = mode;
-      document.getElementById("auth-register-fields").classList.toggle("hidden", mode === "login");
-      document.getElementById("auth-tab-login").className = mode === "login" ? "bg-sky-600 text-white font-black text-xs py-2.5 rounded-xl" : "text-slate-700 font-bold text-xs py-2.5 rounded-xl";
-      document.getElementById("auth-tab-register").className = mode === "register" ? "bg-sky-600 text-white font-black text-xs py-2.5 rounded-xl" : "text-slate-700 font-bold text-xs py-2.5 rounded-xl";
-      document.getElementById("auth-submit-btn").textContent = mode === "login" ? "Login Now →" : "Create Account →";
-      document.getElementById("auth-error-box").classList.add("hidden");
+      const isReg = mode === "register";
+      document.getElementById("auth-register-fields").classList.toggle("hidden", !isReg);
+      document.getElementById("auth-tab-login").className = !isReg
+        ? "bg-sky-600 text-white font-black text-xs py-2.5 rounded-xl"
+        : "text-slate-700 font-bold text-xs py-2.5 rounded-xl";
+      document.getElementById("auth-tab-register").className = isReg
+        ? "bg-sky-600 text-white font-black text-xs py-2.5 rounded-xl"
+        : "text-slate-700 font-bold text-xs py-2.5 rounded-xl";
+      document.getElementById("auth-submit-btn").textContent = isReg ? "Create Account & Continue →" : "Login Now →";
     }
 
-    function toggleAuthPasswordVisibility() {
-      const passInp = document.getElementById("auth-pass");
-      const eyeBtn = document.getElementById("auth-pass-eye-btn");
-      if (!passInp) return;
-      const show = passInp.type === "password";
-      passInp.type = show ? "text" : "password";
-      if (eyeBtn) eyeBtn.textContent = show ? "🙈" : "👁️";
+    function mergeUserRecords(baseRec = {}, incomingRec = {}) {
+      const mergedUnlocks = { ...(baseRec.unlocks || {}) };
+      Object.entries(incomingRec.unlocks || {}).forEach(([k, v]) => {
+        mergedUnlocks[k] = Math.max(Number(mergedUnlocks[k] || 0), Number(v || 0));
+      });
+      const mergedHistory = { ...(baseRec.setHistory || {}), ...(incomingRec.setHistory || {}) };
+      return {
+        ...baseRec,
+        ...incomingRec,
+        unlocks: mergedUnlocks,
+        setHistory: mergedHistory
+      };
     }
 
-    async function sendFirebaseEmailVerificationIfAvailable(email, pass) {
+    function saveSessionToMemory() {
+      if (!currentUser) return;
       try {
-        if (!window._FB_SDK || !window._FB_SDK.getAuth) return false;
-        const fbAuth = window._FB_SDK.getAuth();
-        if (!fbAuth || !fbAuth.app) return false;
-        let cred = fbAuth.currentUser;
-        if (!cred || cred.email !== email) {
-          try {
-            const res = await window._FB_SDK.signInWithEmailAndPassword(fbAuth, email, pass);
-            cred = res.user;
-          } catch {
-            try {
-              const created = await window._FB_SDK.createUserWithEmailAndPassword(fbAuth, email, pass);
-              cred = created.user;
-            } catch {}
-          }
-        }
-        if (cred && window._FB_SDK.sendEmailVerification && !cred.emailVerified) {
-          await window._FB_SDK.sendEmailVerification(cred);
-          return true;
-        }
+        sessionStorage.setItem(SESSION_STORAGE_KEY, JSON.stringify(currentUser));
+        localStorage.setItem(LOCAL_USER_BACKUP_KEY, JSON.stringify(currentUser));
+        window.name = "RKS_SESS:" + JSON.stringify({ email: currentUser.email, name: currentUser.name, isAdmin: !!currentUser.isAdmin });
       } catch {}
-      return false;
     }
 
-    async function handleAuthSubmit(e) {
-      e.preventDefault();
+    function restoreSessionFromMemory() {
+      let restored = null;
+      try {
+        const s = sessionStorage.getItem(SESSION_STORAGE_KEY);
+        if (s) restored = JSON.parse(s);
+      } catch {}
+      if (!restored) {
+        try {
+          const l = localStorage.getItem(LOCAL_USER_BACKUP_KEY);
+          if (l) restored = JSON.parse(l);
+        } catch {}
+      }
+      if (!restored && window.name && window.name.startsWith("RKS_SESS:")) {
+        try { restored = JSON.parse(window.name.slice(9)); } catch {}
+      }
+      if (restored && restored.email) {
+        const em = restored.email.toLowerCase();
+        const storedRec = allUsersMap[em] || {};
+        currentUser = mergeUserRecords(storedRec, restored);
+        currentUser.isAdmin = em === ADMIN_EMAIL.toLowerCase();
+        setHistoryMap = { ...(currentUser.setHistory || {}) };
+        updateUserNavUI();
+        if (currentUser.isAdmin) {
+          startAdminLivePolling();
+          checkAdminLivePayments();
+        }
+      }
+    }
+
+    function updateUserNavUI() {
+      const loginBtn = document.getElementById("nav-login-btn");
+      const userPill = document.getElementById("nav-user-pill");
+      const adminBtn = document.getElementById("nav-admin-btn");
+      const founderUpload = document.getElementById("founder-photo-upload-wrap");
+      const dashCount = document.getElementById("dashboard-unlocked-count");
+
+      if (currentUser) {
+        loginBtn.classList.add("hidden");
+        userPill.classList.remove("hidden");
+        userPill.classList.add("flex");
+        document.getElementById("nav-user-name").textContent = currentUser.name || currentUser.email;
+        document.getElementById("nav-user-role").textContent = currentUser.isAdmin ? "ADMIN" : "STUDENT";
+        adminBtn.classList.toggle("hidden", !currentUser.isAdmin);
+        if (founderUpload) founderUpload.classList.toggle("hidden", !currentUser.isAdmin);
+        if (dashCount) {
+          const activeCount = Object.values(currentUser.unlocks || {}).filter(exp => Number(exp) > Date.now()).length;
+          dashCount.textContent = currentUser.isAdmin ? "👑 Admin Full Access" : (activeCount > 0 ? `🔓 ${activeCount} Active Plan(s)` : "✅ Logged In • Set 1 FREE");
+        }
+      } else {
+        loginBtn.classList.remove("hidden");
+        userPill.classList.add("hidden");
+        userPill.classList.remove("flex");
+        adminBtn.classList.add("hidden");
+        if (founderUpload) founderUpload.classList.add("hidden");
+        if (dashCount) dashCount.textContent = "Login • Set 1 FREE";
+      }
+    }
+
+    function logoutUser() {
+      currentUser = null;
+      setHistoryMap = {};
+      try {
+        sessionStorage.removeItem(SESSION_STORAGE_KEY);
+        localStorage.removeItem(LOCAL_USER_BACKUP_KEY);
+        window.name = "";
+      } catch {}
+      updateUserNavUI();
+      checkAdminLivePayments();
+      goHome();
+      showToast("Logged out safely.", "👋");
+    }
+
+    async function handleAuthSubmit(ev) {
+      ev.preventDefault();
+      const errBox = document.getElementById("auth-error-box");
+      const infoBox = document.getElementById("auth-info-box");
+      errBox.classList.add("hidden");
+      infoBox.classList.add("hidden");
+
       const rawEmail = (document.getElementById("auth-email").value || "").trim().toLowerCase();
       const pass = (document.getElementById("auth-pass").value || "").trim();
-      const name = (document.getElementById("auth-name").value || "").trim();
-      const errBox = document.getElementById("auth-error-box");
-      errBox.classList.add("hidden");
+      const nameVal = (document.getElementById("auth-name").value || "").trim();
 
-      const emailCheck = validateStrictEmail(rawEmail);
-      if (!emailCheck.ok) {
-        errBox.textContent = emailCheck.reason;
+      const check = validateStrictEmail(rawEmail);
+      if (!check.ok) {
+        errBox.textContent = check.msg;
         errBox.classList.remove("hidden");
         return;
       }
-      const email = emailCheck.email;
+      const email = check.email;
 
-      // Rate-limit / cooldown guard after repeated wrong passwords
-      const lockInfo = failedLoginAttempts[email];
-      if (lockInfo && lockInfo.lockedUntil && Date.now() < lockInfo.lockedUntil) {
-        const secLeft = Math.ceil((lockInfo.lockedUntil - Date.now()) / 1000);
-        errBox.textContent = `Too many failed login attempts. Please wait ${secLeft}s before trying again.`;
+      // Cooldown check
+      const failRec = failedLoginAttempts[email];
+      if (failRec && failRec.until > Date.now()) {
+        const secs = Math.ceil((failRec.until - Date.now()) / 1000);
+        errBox.textContent = `Too many failed attempts. Please wait ${secs}s and try again.`;
         errBox.classList.remove("hidden");
         return;
       }
 
-      if (email === ADMIN_EMAIL && pass === ADMIN_PASS) {
+      // Admin login check
+      if (email === ADMIN_EMAIL.toLowerCase()) {
+        if (pass !== ADMIN_PASS) {
+          const cnt = ((failRec && failRec.count) || 0) + 1;
+          failedLoginAttempts[email] = { count: cnt, until: cnt >= 5 ? Date.now() + 30000 : 0 };
+          errBox.textContent = "Incorrect Admin password!";
+          errBox.classList.remove("hidden");
+          return;
+        }
         delete failedLoginAttempts[email];
-        unlockSharedAudioContext();
-        currentUser = { email, name: "Rakesh Kumar Sahu", isAdmin: true, emailVerified: true, unlocks: { combo_life: Date.now() + 9e12 }, setHistory: setHistoryMap };
-        saveActiveSession(currentUser);
-        updateAuthUI();
+        currentUser = { email, name: "Rakesh Kumar Sahu", isAdmin: true, unlocks: {}, setHistory: {} };
+        saveSessionToMemory();
+        updateUserNavUI();
         closeAuthModal();
         startAdminLivePolling();
         await refreshPaymentsFromCloud(false);
@@ -1640,503 +1574,425 @@
         return;
       }
 
-      if (isCloudReady) {
+      // Fetch latest user record from cloud if available
+      let existingRec = allUsersMap[email] || null;
+      if (isCloudReady && db && window._FB_SDK) {
         try {
           const snap = await window._FB_SDK.getDoc(cloudDocRef("users", email));
-          if (snap.exists()) allUsersMap[email] = snap.data();
+          if (snap.exists()) {
+            existingRec = mergeUserRecords(existingRec || {}, snap.data());
+            allUsersMap[email] = existingRec;
+          }
         } catch {}
       }
 
-      const existing = allUsersMap[email];
-      if (authMode === "register") {
-        if (!name || name.length < 2) {
-          errBox.textContent = "Please enter your full name (at least 2 characters).";
-          errBox.classList.remove("hidden");
-          return;
-        }
-        if (pass.length < 6) {
-          errBox.textContent = "Password must be at least 6 characters long for account security.";
-          errBox.classList.remove("hidden");
-          return;
-        }
-        if (existing && existing.pass) {
-          errBox.textContent = "This email already has a saved account. Please Login with your password.";
-          errBox.classList.remove("hidden");
-          switchAuthMode("login");
-          return;
-        }
-        const sentVerify = await sendFirebaseEmailVerificationIfAvailable(email, pass);
-        const userObj = mergeUserRecords(existing || {}, {
-          email,
-          name,
-          pass,
-          isAdmin: false,
-          emailVerified: true,
-          verificationSent: sentVerify,
-          createdAt: Date.now(),
-          unlocks: existing?.unlocks || {},
-          setHistory: existing?.setHistory || {}
-        });
-        allUsersMap[email] = userObj;
-        currentUser = userObj;
-        setHistoryMap = userObj.setHistory || {};
-        saveActiveSession(userObj);
-        if (isCloudReady) {
-          try {
-            await window._FB_SDK.setDoc(cloudDocRef("users", email), userObj);
-            await window._FB_SDK.setDoc(cloudDocRef("notifs", "reg_" + Date.now()), { text: `New Student Registered: ${userObj.name} — ${email}`, createdAt: Date.now(), read: false });
-          } catch {}
-        }
-        updateAuthUI();
-        closeAuthModal();
-        showToast(sentVerify ? `Account saved & verification link sent to ${email}!` : `Account saved! Welcome, ${userObj.name}!`, "🎉");
-      } else {
-        if (!existing || !existing.pass) {
+      if (authMode === "login") {
+        if (!existingRec || !existingRec.password) {
           switchAuthMode("register");
-          document.getElementById("auth-email").value = email;
-          const infoBox = document.getElementById("auth-info-box");
-          if (infoBox) {
-            infoBox.innerHTML = `<div>No account found for <strong>${escapeHtml(email)}</strong>. Please enter your <strong>Full Name</strong> and <strong>Password</strong> below to create your saved account once!</div>`;
-            infoBox.classList.remove("hidden");
-          }
+          infoBox.textContent = "Account not found for this email. Please enter your Full Name to create your new account!";
+          infoBox.classList.remove("hidden");
           return;
         }
-        if (existing.pass !== pass) {
-          const curCount = ((failedLoginAttempts[email] && failedLoginAttempts[email].count) || 0) + 1;
-          const lockedUntil = curCount >= 5 ? Date.now() + 30000 : 0;
-          failedLoginAttempts[email] = { count: curCount, lockedUntil };
-          errBox.textContent = lockedUntil
-            ? "Incorrect password (5 attempts). Please wait 30 seconds and try again."
-            : `Incorrect password (Attempt ${curCount}/5). Please try again.`;
+        if (existingRec.password !== pass) {
+          const cnt = ((failRec && failRec.count) || 0) + 1;
+          failedLoginAttempts[email] = { count: cnt, until: cnt >= 5 ? Date.now() + 30000 : 0 };
+          errBox.textContent = "Incorrect password! Please try again.";
           errBox.classList.remove("hidden");
           return;
         }
         delete failedLoginAttempts[email];
-        currentUser = existing;
-        setHistoryMap = existing.setHistory || {};
-        saveActiveSession(existing);
-        updateAuthUI();
+        currentUser = mergeUserRecords(existingRec, { email, isAdmin: false });
+        setHistoryMap = { ...(currentUser.setHistory || {}) };
+        saveSessionToMemory();
+        updateUserNavUI();
         closeAuthModal();
-        showToast(`Welcome back, ${existing.name}! Your data is restored.`, "✅");
+        showToast(`Welcome back, ${currentUser.name || email}!`, "✅");
+        return;
       }
-    }
 
-    function logoutUser() {
-      currentUser = null;
-      setHistoryMap = {};
-      if (adminPollTimer) { clearInterval(adminPollTimer); adminPollTimer = null; }
-      try { window.name = ""; } catch {}
-      saveActiveSession(null);
-      updateAuthUI();
-      goHome();
-      showToast("Logged out cleanly.", "👋");
-    }
-
-    function updateAuthUI() {
-      const logged = !!currentUser;
-      const isAdmin = !!(currentUser && currentUser.isAdmin);
-      document.getElementById("nav-login-btn").classList.toggle("hidden", logged);
-      const pill = document.getElementById("nav-user-pill");
-      pill.classList.toggle("hidden", !logged);
-      pill.classList.toggle("flex", logged);
-      document.getElementById("nav-admin-btn").classList.toggle("hidden", !isAdmin);
-      document.getElementById("founder-photo-upload-wrap").classList.toggle("hidden", !isAdmin);
-      if (logged) {
-        saveActiveSession(currentUser);
-        document.getElementById("nav-user-name").textContent = currentUser.name || currentUser.email;
-        document.getElementById("nav-user-role").textContent = isAdmin ? "ADMIN" : "STUDENT";
-        const cnt = Object.keys(currentUser.unlocks || {}).filter(k => (currentUser.unlocks[k] || 0) > Date.now()).length;
-        document.getElementById("dashboard-unlocked-count").textContent = isAdmin ? "👑 ADMIN FULL" : (cnt > 0 ? `✅ ${cnt} Active Plan(s)` : "Set 1 FREE");
-        if (isAdmin) startAdminLivePolling();
-      } else {
-        document.getElementById("dashboard-unlocked-count").textContent = "Login • Set 1 FREE";
+      // Register mode
+      if (!nameVal) {
+        errBox.textContent = "Please enter your Full Name.";
+        errBox.classList.remove("hidden");
+        return;
       }
-      checkAdminLivePayments();
+      if (pass.length < 6) {
+        errBox.textContent = "Password must be at least 6 characters long.";
+        errBox.classList.remove("hidden");
+        return;
+      }
+      if (existingRec && existingRec.password) {
+        switchAuthMode("login");
+        errBox.textContent = "An account already exists with this email. Please Login with your password.";
+        errBox.classList.remove("hidden");
+        return;
+      }
+
+      const newUser = mergeUserRecords(existingRec || {}, {
+        email,
+        name: nameVal,
+        password: pass,
+        isAdmin: false,
+        createdAt: Date.now(),
+        unlocks: (existingRec && existingRec.unlocks) || {},
+        setHistory: (existingRec && existingRec.setHistory) || {}
+      });
+      allUsersMap[email] = newUser;
+      persistLocalPaymentsAndNotifs();
+
+      if (isCloudReady && db && window._FB_SDK) {
+        try {
+          await window._FB_SDK.setDoc(cloudDocRef("users", email), newUser);
+        } catch {}
+        try {
+          if (auth && window._FB_SDK.createUserWithEmailAndPassword) {
+            const cred = await window._FB_SDK.createUserWithEmailAndPassword(auth, email, pass);
+            if (cred && cred.user && window._FB_SDK.sendEmailVerification) {
+              await window._FB_SDK.sendEmailVerification(cred.user);
+            }
+          }
+        } catch {}
+      }
+
+      currentUser = newUser;
+      setHistoryMap = { ...(currentUser.setHistory || {}) };
+      saveSessionToMemory();
+      updateUserNavUI();
+      closeAuthModal();
+      showToast(`Account created! Welcome, ${nameVal}!`, "🎉");
     }
 
-    function isUnitUnlocked(paperKey, unitIdx) {
-      if (currentUser && currentUser.isAdmin) return true;
-      const u = (currentUser && currentUser.unlocks) || {};
-      const now = Date.now();
-      if ((u.combo_life || 0) > now || (u.lifetime_combo || 0) > now) return true;
-      if (paperKey.startsWith("pg_")) return (u.pg_1m || 0) > now || (u.pg_6m || 0) > now || (u.pg_1y || 0) > now || (u.pg_life || 0) > now;
-      if (paperKey === "bed_odisha") return (u.bed_1m || 0) > now || (u.bed_6m || 0) > now || (u.bed_1y || 0) > now;
-      if ((u.combo_1m || 0) > now || (u.combo_2m || 0) > now || (u.combo_6m || 0) > now || (u.pro_yearly_combo || 0) > now) return true;
-      if (paperKey === "paper1" && ((u.paper1_1m || 0) > now || (u.paper1_full || 0) > now)) return true;
-      if (paperKey === "paper2_odia" && ((u.paper2_1m || 0) > now || (u.paper2_full || 0) > now)) return true;
-      if ((u[`${paperKey}_1m`] || 0) > now || (u[`${paperKey}_full`] || 0) > now) return true;
-      if ((u[`unit_${paperKey}_${unitIdx}`] || 0) > now) return true;
+    // 8. ACCESS / SUBSCRIPTION CHECKS
+    function hasValidPlan(planKey) {
+      if (!currentUser) return false;
+      if (currentUser.isAdmin) return true;
+      const unlocks = currentUser.unlocks || {};
+      return Number(unlocks[planKey] || 0) > Date.now();
+    }
+
+    function isUnitUnlocked(paperKey, unitIndex) {
+      if (!currentUser) return false;
+      if (currentUser.isAdmin) return true;
+      if (hasValidPlan(`unit_${paperKey}_${unitIndex}`)) return true;
+      if (paperKey === "paper1" && (hasValidPlan("paper1_1m") || hasValidPlan("combo_1m") || hasValidPlan("combo_2m") || hasValidPlan("combo_6m") || hasValidPlan("combo_life"))) return true;
+      if (paperKey.startsWith("paper2_") && (hasValidPlan("paper2_1m") || hasValidPlan(`${paperKey}_1m`) || hasValidPlan("combo_1m") || hasValidPlan("combo_2m") || hasValidPlan("combo_6m") || hasValidPlan("combo_life"))) return true;
+      if (paperKey.startsWith("pg_") && (hasValidPlan("pg_1m") || hasValidPlan("pg_6m") || hasValidPlan("pg_1y") || hasValidPlan("pg_life"))) return true;
+      if (paperKey === "bed_odisha" && (hasValidPlan("bed_1m") || hasValidPlan("bed_6m") || hasValidPlan("bed_1y"))) return true;
       return false;
     }
 
     function isPlus3Unlocked() {
-      if (currentUser && currentUser.isAdmin) return true;
-      const u = (currentUser && currentUser.unlocks) || {};
-      const now = Date.now();
-      return (u.plus3_1m || 0) > now || (u.plus3_6m || 0) > now || (u.plus3_1y || 0) > now || (u.plus3_life || 0) > now;
+      if (!currentUser) return false;
+      if (currentUser.isAdmin) return true;
+      return hasValidPlan("plus3_1m") || hasValidPlan("plus3_6m") || hasValidPlan("plus3_1y") || hasValidPlan("plus3_life");
     }
 
-    // 9. PERMANENT MULTI-PART EXTERNAL JSON LOADER (SUPPORTS UP TO 50 SETS = 500 Qs!)
-    function getExternalJsonPath(paperKey, unitIdx) {
-      return `questions/${paperKey}_u${unitIdx + 1}.json`;
-    }
-
-    function getExternalJsonCandidatePaths(paperKey, unitIdx) {
-      const base = `questions/${paperKey}_u${unitIdx + 1}`;
-      return [
-        `${base}.json`,
-        `${base}_part2.json`,
-        `${base}_part3.json`,
-        `${base}_part4.json`,
-        `${base}_part5.json`,
-        `${base}_part6.json`,
-        `${base}_part7.json`,
-        `${base}_part8.json`,
-        `${base}_part9.json`,
-        `${base}_part10.json`,
-        `${base}_part11.json`,
-        `${base}_part12.json`,
-        `${base}_part13.json`,
-        `${base}_part14.json`,
-        `${base}_part15.json`
-      ];
-    }
-
-    function extractQuestionsFromJsonData(data) {
-      let list = [];
-      if (Array.isArray(data)) list = data;
-      else if (data && Array.isArray(data.questions)) list = data.questions;
-      else if (data && data.sets && typeof data.sets === "object") {
-        Object.keys(data.sets).sort((a, b) => Number(a) - Number(b)).forEach(sk => {
-          if (Array.isArray(data.sets[sk])) list.push(...data.sets[sk]);
-        });
-      }
-      return list.filter(x => x && x.q && Array.isArray(x.opts) && x.opts.length >= 4);
-    }
-
-    function getMergedUnitPool(paperKey, unitIdx) {
-      const base = (BASE_QBANK[paperKey] && BASE_QBANK[paperKey][unitIdx]) || [];
-      const ext = (externalQBank[paperKey] && externalQBank[paperKey][unitIdx]) || [];
-      const custom = (customQBank[paperKey] && customQBank[paperKey][unitIdx]) || [];
+    // 9. MULTI-PART JSON QUESTION LOADER
+    function getUnitAllQuestions(paperKey, unitIndex) {
+      const key = `${paperKey}_u${unitIndex + 1}`;
+      const base = (BASE_QBANK[paperKey] && BASE_QBANK[paperKey][unitIndex]) || [];
+      const ext = externalQBank[key] || [];
+      const cust = customQBank[key] || [];
       const seen = new Set();
       const merged = [];
-      [...ext, ...custom, ...base].forEach(item => {
-        if (!item || !item.q || !Array.isArray(item.opts) || item.opts.length < 4) return;
-        const norm = item.q.trim().toLowerCase();
-        if (seen.has(norm)) return;
+      [...ext, ...cust, ...base].forEach(item => {
+        if (!item || !item.q) return;
+        const norm = String(item.q).trim().toLowerCase();
+        if (!norm || seen.has(norm)) return;
         seen.add(norm);
         merged.push(item);
       });
       return merged;
     }
 
-    async function loadExternalUnitJson(paperKey, unitIdx, forceReload = false) {
-      const cacheKey = `${paperKey}_u${unitIdx}`;
-      if (!forceReload && externalLoadedKeys.has(cacheKey)) {
-        return (externalQBank[paperKey] && externalQBank[paperKey][unitIdx]?.length) || 0;
-      }
-      const paths = getExternalJsonCandidatePaths(paperKey, unitIdx);
-      const combined = [];
+    async function loadExternalUnitJson(paperKey, unitIndex, force = false) {
+      const unitNum = unitIndex + 1;
+      const cacheKey = `${paperKey}_u${unitNum}`;
+      if (!force && externalLoadedKeys.has(cacheKey)) return externalQBank[cacheKey] || [];
+      const urls = [`questions/${paperKey}_u${unitNum}.json`];
+      for (let p = 2; p <= 15; p++) urls.push(`questions/${paperKey}_u${unitNum}_part${p}.json`);
+
+      const collected = [];
       const seen = new Set();
-      for (const path of paths) {
+      await Promise.all(urls.map(async (u) => {
         try {
-          const res = await fetch(`${path}?v=${Date.now()}`, { cache: "no-store" });
-          if (!res.ok) continue;
-          const data = await res.json();
-          const valid = extractQuestionsFromJsonData(data);
-          valid.forEach(item => {
-            const norm = item.q.trim().toLowerCase();
-            if (!seen.has(norm)) {
-              seen.add(norm);
-              combined.push(item);
-            }
-          });
+          const resp = await fetch(u + "?v=" + Math.floor(Date.now() / 60000));
+          if (!resp.ok) return;
+          const data = await resp.json();
+          if (data && data.sets && typeof data.sets === "object") {
+            Object.keys(data.sets).sort((a, b) => Number(a) - Number(b)).forEach(sk => {
+              const arr = data.sets[sk];
+              if (Array.isArray(arr)) {
+                arr.forEach(qObj => {
+                  if (qObj && qObj.q) {
+                    const norm = String(qObj.q).trim().toLowerCase();
+                    if (!seen.has(norm)) { seen.add(norm); collected.push(qObj); }
+                  }
+                });
+              }
+            });
+          } else if (Array.isArray(data)) {
+            data.forEach(qObj => {
+              if (qObj && qObj.q) {
+                const norm = String(qObj.q).trim().toLowerCase();
+                if (!seen.has(norm)) { seen.add(norm); collected.push(qObj); }
+              }
+            });
+          }
         } catch {}
-      }
+      }));
+      externalQBank[cacheKey] = collected;
       externalLoadedKeys.add(cacheKey);
-      if (!externalQBank[paperKey]) externalQBank[paperKey] = {};
-      externalQBank[paperKey][unitIdx] = combined;
-      return combined.length;
+      return collected;
     }
 
-    // 10. PAPER HUB & 50-SET VIEW
+    // 10. PAPER HUBS, UNIT SETS & QUIZ ENGINE
     function openPaperHub(paperKey) {
       activePaperKey = paperKey;
-      const meta = PAPER_META[paperKey] || { badge: paperKey, title: paperKey, fullPlan: "paper1_full" };
+      if (paperKey.startsWith("pg_")) { openPgHub(paperKey); return; }
+      if (paperKey === "bed_odisha") { openBedHub(); return; }
+      const meta = PAPER_META[paperKey] || { badge: "COURSE", title: paperKey, fullPlan: "paper1_1m" };
       document.getElementById("hub-paper-badge").textContent = meta.badge;
       document.getElementById("hub-paper-title").textContent = meta.title;
-      document.getElementById("hub-unlock-paper-btn").onclick = () => openPaymentModal(meta.fullPlan, paperKey);
-
+      const unlockBtn = document.getElementById("hub-unlock-paper-btn");
+      if (unlockBtn) {
+        unlockBtn.onclick = () => openPaymentModal(meta.fullPlan, paperKey);
+      }
       const units = PAPER_UNITS[paperKey] || [];
       document.getElementById("hub-units-grid").innerHTML = units.map((u, idx) => {
         const unlocked = isUnitUnlocked(paperKey, idx);
         return `
           <div onclick="openUnitSets('${paperKey}', ${idx})" class="card-3d cursor-pointer rounded-3xl p-5 flex flex-col justify-between gap-3">
             <div class="space-y-1.5">
-              <div class="flex items-center justify-between">
-                <span class="bg-sky-100 text-sky-900 text-[10px] font-black px-2.5 py-0.5 rounded-full">50 Sets</span>
-                <span class="text-[11px] font-extrabold ${unlocked ? 'text-emerald-700' : 'text-amber-700'}">${unlocked ? '✅ Unlocked' : (currentUser ? '🆓 Set 1 Free' : '🔐 Login • Set 1 Free')}</span>
+              <div class="flex items-center justify-between gap-2">
+                <span class="bg-sky-100 text-sky-900 text-[10px] font-black px-2.5 py-0.5 rounded-full">UNIT ${idx + 1}</span>
+                <span class="${unlocked ? 'bg-emerald-100 text-emerald-800' : 'bg-amber-100 text-amber-900'} text-[10px] font-black px-2.5 py-0.5 rounded-full">${unlocked ? '🔓 Unlocked' : '🔒 ₹15 / Month'}</span>
               </div>
-              <h3 class="text-base font-black text-slate-900">${escapeHtml(u.title)}</h3>
+              <h3 class="text-sm sm:text-base font-black text-slate-900">${escapeHtml(u.title)}</h3>
               <p class="text-xs text-slate-600">${escapeHtml(u.desc)}</p>
             </div>
-            <div class="flex items-center justify-between pt-2 border-t border-sky-200/70">
-              <span class="text-[11px] font-bold text-slate-500">ଲକ୍ଷ୍ୟ ଦିଗରେ ଅଗ୍ରସର — Keep going!</span>
-              <span class="text-xs font-black text-sky-700">Open Sets &rarr;</span>
+            <div class="flex items-center justify-between pt-2 border-t border-sky-100 text-xs font-extrabold text-sky-700">
+              <span>50 Practice Sets</span>
+              <span>Open &rarr;</span>
             </div>
           </div>
         `;
       }).join("");
       showView("view-paper-hub");
-
-      // Preload external multi-part JSONs in background without cluttering student UI
-      units.forEach((_, idx) => {
-        const cacheKey = `${paperKey}_u${idx}`;
-        if (!externalLoadedKeys.has(cacheKey)) {
-          loadExternalUnitJson(paperKey, idx, false);
-        }
-      });
     }
 
-    function openUnitSets(paperKey, unitIdx) {
-      activePaperKey = paperKey;
-      activeUnitIndex = unitIdx;
-      const u = (PAPER_UNITS[paperKey] || [])[unitIdx];
-      if (!u) return;
-      const pool = getMergedUnitPool(paperKey, unitIdx);
-      const unlocked = isUnitUnlocked(paperKey, unitIdx);
-      const loggedIn = !!currentUser;
+    function backToPaperHub() {
+      if (activePaperKey.startsWith("pg_")) openPgHub(activePaperKey);
+      else if (activePaperKey === "bed_odisha") openBedHub();
+      else openPaperHub(activePaperKey);
+    }
 
+    async function openUnitSets(paperKey, unitIndex) {
+      activePaperKey = paperKey;
+      activeUnitIndex = unitIndex;
+      const u = (PAPER_UNITS[paperKey] || [])[unitIndex] || { title: `Unit ${unitIndex + 1}` };
       document.getElementById("sets-unit-title").textContent = u.title;
-      document.getElementById("sets-unit-sub").textContent = "50 Sets • ସଫଳତା ନିଶ୍ଚିତ — Practice steadily every day!";
+      const unlocked = isUnitUnlocked(paperKey, unitIndex);
       const unlockBtn = document.getElementById("sets-unlock-unit-btn");
-      if (unlocked) {
-        unlockBtn.classList.add("hidden");
-      } else {
-        unlockBtn.classList.remove("hidden");
-        const pKey = paperKey.startsWith("pg_") ? "pg_1m" : (paperKey === "bed_odisha" ? "bed_1m" : "unit");
+      if (unlockBtn) {
+        unlockBtn.classList.toggle("hidden", unlocked);
         unlockBtn.textContent = "🔓 ₹15 / Month";
-        unlockBtn.onclick = () => openPaymentModal(pKey, paperKey, unitIdx);
+        unlockBtn.onclick = () => openPaymentModal("unit", paperKey, unitIndex);
       }
 
+      showView("view-unit-sets");
+      document.getElementById("sets-grid").innerHTML = '<div class="col-span-full text-center text-xs font-bold text-slate-500 py-8">⏳ Loading practice sets...</div>';
+      await loadExternalUnitJson(paperKey, unitIndex);
+
+      const allQs = getUnitAllQuestions(paperKey, unitIndex);
       let html = "";
       for (let s = 1; s <= SETS_PER_UNIT; s++) {
-        const qsInSet = pool.slice((s - 1) * 10, s * 10);
-        const hasQs = qsInSet.length > 0;
         const isFree = s === 1;
-        const canAccess = isFree || unlocked;
-        const histKey = `${paperKey}_u${unitIdx}_s${s}`;
+        const canOpen = isFree || unlocked;
+        const histKey = `${paperKey}_u${unitIndex + 1}_s${s}`;
         const hist = setHistoryMap[histKey];
-
-        if (hist) {
-          html += `
-            <button onclick="openSavedSetResult('${histKey}')" class="card-3d rounded-2xl p-3 text-center border-2 border-emerald-400 bg-emerald-50/80 space-y-1">
-              <div class="text-[10px] font-black text-emerald-700">✅ Opened</div>
-              <div class="text-sm font-black text-slate-900">Set ${s}</div>
-              <div class="text-[10px] font-bold text-emerald-800">${hist.score}/${hist.total} Saved</div>
-            </button>
-          `;
-        } else if (!canAccess) {
-          const pKey = paperKey.startsWith("pg_") ? "pg_1m" : (paperKey === "bed_odisha" ? "bed_1m" : "unit");
-          html += `
-            <button onclick="openPaymentModal('${pKey}', '${paperKey}', ${unitIdx})" class="rounded-2xl p-3 text-center border border-slate-200 bg-white/60 hover:bg-amber-50 space-y-1">
-              <div class="text-[10px] font-black text-amber-700">🔒 ₹15 / Month</div>
-              <div class="text-sm font-black text-slate-700">Set ${s}</div>
-              <div class="text-[10px] font-bold text-slate-500">Locked</div>
-            </button>
-          `;
-        } else if (isFree && !loggedIn) {
-          html += `
-            <button onclick="showToast('Please Login first to start FREE Practice Set 1!', '🔐'); openAuthModal('login', '', 'Login or Create your free account to start Practice Set 1 and save your score!');"
-              class="card-3d rounded-2xl p-3 text-center border-2 border-amber-300 bg-amber-50/80 space-y-1">
-              <div class="text-[10px] font-black text-amber-800">🔐 Login • FREE</div>
-              <div class="text-sm font-black text-slate-900">Set 1</div>
-              <div class="text-[10px] font-bold text-indigo-700">Free Practice</div>
-            </button>
-          `;
-        } else {
-          html += `
-            <button onclick="${hasQs ? `startQuizSet('${paperKey}', ${unitIdx}, ${s})` : `showToast('Set ${s} will be available soon.', '✨')`}"
-              class="card-3d rounded-2xl p-3 text-center border-2 ${hasQs ? 'border-sky-300 bg-white' : 'border-dashed border-slate-300 bg-slate-50/80'} space-y-1">
-              <div class="text-[10px] font-black ${isFree ? 'text-emerald-700' : (hasQs ? 'text-sky-700' : 'text-slate-500')}">${isFree ? '🆓 FREE' : '🔓 Open'}</div>
-              <div class="text-sm font-black text-slate-900">Set ${s}</div>
-              <div class="text-[10px] font-bold text-indigo-700">Practice Set</div>
-            </button>
-          `;
-        }
+        const hasQs = allQs.length >= (s - 1) * 10 + 1;
+        html += `
+          <button onclick="startQuizSet(${s})" class="card-3d text-left rounded-2xl p-3.5 flex flex-col justify-between gap-2 ${canOpen ? 'border-sky-200' : 'opacity-90 border-amber-200'}">
+            <div class="flex items-center justify-between">
+              <span class="text-xs font-black text-slate-900">Set ${s}</span>
+              <span class="text-xs">${hist ? '✅' : (isFree ? '🆓' : (unlocked ? '🔓' : '🔒'))}</span>
+            </div>
+            <div class="text-[10px] font-bold ${hist ? 'text-emerald-700' : (canOpen ? 'text-sky-700' : 'text-amber-800')}">
+              ${hist ? `Score: ${hist.score}/${hist.total}` : (isFree ? 'FREE (Login)' : (unlocked ? (hasQs ? 'Ready' : 'Coming Soon') : '₹15 / Month'))}
+            </div>
+          </button>
+        `;
       }
       document.getElementById("sets-grid").innerHTML = html;
-      showView("view-unit-sets");
-
-      const cacheKey = `${paperKey}_u${unitIdx}`;
-      if (!externalLoadedKeys.has(cacheKey)) {
-        loadExternalUnitJson(paperKey, unitIdx, false);
-      }
     }
 
-    // 11. QUIZ ENGINE & PERMANENT LOCKED SET HISTORY
-    function startQuizSet(paperKey, unitIdx, setNum) {
+    function startQuizSet(setNum) {
       if (!currentUser) {
-        showToast("Please Login first to start Practice Set!", "🔐");
-        openAuthModal("login", "", "Please Login or Create your account to attempt Practice Set 1 (FREE) and save your score.");
+        showToast("Please Login first to attempt Practice Set 1 (FREE)!", "🔐");
+        openAuthModal("login");
         return;
       }
-      const pool = getMergedUnitPool(paperKey, unitIdx);
-      const qs = pool.slice((setNum - 1) * 10, setNum * 10);
-      if (!qs.length) { showToast("This set is currently empty (0 Qs).", "📭"); return; }
-
-      activePaperKey = paperKey;
-      activeUnitIndex = unitIdx;
+      const unlocked = isUnitUnlocked(activePaperKey, activeUnitIndex);
+      if (setNum > 1 && !unlocked) {
+        openPaymentModal("unit", activePaperKey, activeUnitIndex);
+        return;
+      }
+      const histKey = `${activePaperKey}_u${activeUnitIndex + 1}_s${setNum}`;
+      if (setHistoryMap[histKey]) {
+        activeSetNumber = setNum;
+        renderQuizResult(setHistoryMap[histKey]);
+        return;
+      }
+      const allQs = getUnitAllQuestions(activePaperKey, activeUnitIndex);
+      const start = (setNum - 1) * 10;
+      const slice = allQs.slice(start, start + 10);
+      if (!slice.length) {
+        showToast(`Set ${setNum} questions are being updated. Try earlier sets!`, "ℹ️");
+        return;
+      }
       activeSetNumber = setNum;
-      activeQuizQuestions = qs;
-      activeQuizAnswers = new Array(qs.length).fill(-1);
-      activeQuizIdx = 0;
-      quizSecondsLeft = qs.length * 60;
-
-      const u = PAPER_UNITS[paperKey][unitIdx];
-      document.getElementById("quiz-header-meta").textContent = `${paperKey.toUpperCase()} • ${u.title}`;
-      document.getElementById("quiz-header-title").textContent = `Practice Set ${setNum} (${qs.length} MCQs)`;
-      showView("view-quiz");
-      renderQuizQuestion();
-      startQuizTimer();
-    }
-
-    function startQuizTimer() {
-      stopQuizTimer();
-      const updateDisplay = () => {
-        const m = String(Math.floor(quizSecondsLeft / 60)).padStart(2, "0");
-        const s = String(quizSecondsLeft % 60).padStart(2, "0");
-        document.getElementById("quiz-timer").textContent = `${m}:${s}`;
+      quizState = {
+        questions: slice,
+        answers: new Array(slice.length).fill(-1),
+        currentIdx: 0,
+        timerSec: slice.length * 60,
+        timerId: null
       };
-      updateDisplay();
-      quizTimerHandle = setInterval(() => {
-        quizSecondsLeft--;
-        updateDisplay();
-        if (quizSecondsLeft <= 0) submitQuiz(true);
+      const meta = PAPER_META[activePaperKey] || { title: activePaperKey };
+      document.getElementById("quiz-header-meta").textContent = `${meta.title} • Unit ${activeUnitIndex + 1} • Set ${setNum}`;
+      document.getElementById("quiz-header-title").textContent = `Practice Set ${setNum}`;
+      renderQuizQuestion();
+      showView("view-quiz");
+      if (quizState.timerId) clearInterval(quizState.timerId);
+      quizState.timerId = setInterval(() => {
+        quizState.timerSec--;
+        const m = String(Math.max(0, Math.floor(quizState.timerSec / 60))).padStart(2, "0");
+        const s = String(Math.max(0, quizState.timerSec % 60)).padStart(2, "0");
+        const el = document.getElementById("quiz-timer");
+        if (el) el.textContent = `${m}:${s}`;
+        if (quizState.timerSec <= 0) submitQuiz(true);
       }, 1000);
     }
 
-    function stopQuizTimer() {
-      if (quizTimerHandle) { clearInterval(quizTimerHandle); quizTimerHandle = null; }
-    }
-
     function renderQuizQuestion() {
-      const q = activeQuizQuestions[activeQuizIdx];
-      if (!q) return;
-      document.getElementById("quiz-q-counter").textContent = `Question ${activeQuizIdx + 1} of ${activeQuizQuestions.length}`;
-      document.getElementById("quiz-q-tag").textContent = q.tag || "NTA Pattern";
+      const idx = quizState.currentIdx;
+      const qObj = quizState.questions[idx];
+      if (!qObj) return;
+      document.getElementById("quiz-q-counter").textContent = `Question ${idx + 1} of ${quizState.questions.length}`;
+      document.getElementById("quiz-q-tag").textContent = qObj.tag || "NTA Pattern";
       const pBox = document.getElementById("quiz-passage-box");
-      if (q.passage) {
+      if (qObj.passage) {
+        document.getElementById("quiz-passage-title").textContent = qObj.passageTitle || "📖 Reading Passage";
+        document.getElementById("quiz-passage-text").innerHTML = escapeHtml(qObj.passage).replace(/\n/g, "<br>");
         pBox.classList.remove("hidden");
-        document.getElementById("quiz-passage-title").textContent = q.passageTitle || "📖 Reading Passage";
-        document.getElementById("quiz-passage-text").textContent = q.passage;
       } else {
         pBox.classList.add("hidden");
       }
-      document.getElementById("quiz-q-text").textContent = `Q${activeQuizIdx + 1}. ${q.q}`;
-      const letters = ["A", "B", "C", "D"];
-      document.getElementById("quiz-options").innerHTML = q.opts.map((opt, idx) => {
-        const selected = activeQuizAnswers[activeQuizIdx] === idx;
-        return `
-          <button onclick="selectQuizOption(${idx})" class="w-full text-left p-3.5 rounded-2xl border-2 transition flex items-center gap-3 ${selected ? 'border-sky-600 bg-sky-50 font-black text-sky-950' : 'border-slate-200 bg-white hover:border-sky-300 font-semibold text-slate-800'}">
-            <span class="w-7 h-7 rounded-xl flex items-center justify-center text-xs font-black shrink-0 ${selected ? 'bg-sky-600 text-white' : 'bg-slate-100 text-slate-700'}">${letters[idx]}</span>
-            <span class="text-xs sm:text-sm">${escapeHtml(opt)}</span>
-          </button>
-        `;
-      }).join("");
-      document.getElementById("quiz-palette").innerHTML = activeQuizQuestions.map((_, i) => {
-        const ans = activeQuizAnswers[i] !== -1;
-        const cur = i === activeQuizIdx;
-        return `<button onclick="activeQuizIdx=${i};renderQuizQuestion();" class="h-9 rounded-xl text-xs font-black border ${cur ? 'bg-indigo-600 text-white border-indigo-700' : (ans ? 'bg-emerald-500 text-white border-emerald-600' : 'bg-white text-slate-700 border-slate-200')}">${i + 1}</button>`;
-      }).join("");
+      document.getElementById("quiz-q-text").innerHTML = escapeHtml(qObj.q).replace(/\n/g, "<br>");
+      const chosen = quizState.answers[idx];
+      document.getElementById("quiz-options").innerHTML = (qObj.opts || []).map((opt, oi) => `
+        <button onclick="selectQuizOption(${oi})" class="w-full text-left p-3.5 rounded-2xl border-2 text-xs sm:text-sm font-semibold transition ${chosen === oi ? 'border-sky-600 bg-sky-50 text-sky-950' : 'border-slate-200 bg-white hover:border-sky-300 text-slate-800'}">
+          <span class="inline-flex w-6 h-6 rounded-lg ${chosen === oi ? 'bg-sky-600 text-white' : 'bg-slate-100 text-slate-700'} items-center justify-center font-black text-xs mr-2">${String.fromCharCode(65 + oi)}</span>
+          ${escapeHtml(opt)}
+        </button>
+      `).join("");
+
+      document.getElementById("quiz-palette").innerHTML = quizState.questions.map((_, i) => `
+        <button onclick="jumpQuizQ(${i})" class="h-9 rounded-xl font-black text-xs border ${i === idx ? 'bg-sky-600 text-white border-sky-700' : (quizState.answers[i] >= 0 ? 'bg-emerald-100 text-emerald-800 border-emerald-300' : 'bg-white text-slate-700 border-slate-200')}">${i + 1}</button>
+      `).join("");
     }
 
-    function selectQuizOption(optIdx) { activeQuizAnswers[activeQuizIdx] = optIdx; renderQuizQuestion(); }
-    function prevQuizQ() { if (activeQuizIdx > 0) { activeQuizIdx--; renderQuizQuestion(); } }
-    function nextQuizQ() { if (activeQuizIdx < activeQuizQuestions.length - 1) { activeQuizIdx++; renderQuizQuestion(); } }
+    function selectQuizOption(oi) {
+      quizState.answers[quizState.currentIdx] = oi;
+      renderQuizQuestion();
+    }
+    function jumpQuizQ(i) { quizState.currentIdx = i; renderQuizQuestion(); }
+    function prevQuizQ() { if (quizState.currentIdx > 0) { quizState.currentIdx--; renderQuizQuestion(); } }
+    function nextQuizQ() { if (quizState.currentIdx < quizState.questions.length - 1) { quizState.currentIdx++; renderQuizQuestion(); } }
 
-    async function submitQuiz(isAuto) {
-      stopQuizTimer();
+    async function submitQuiz(auto = false) {
+      if (quizState.timerId) { clearInterval(quizState.timerId); quizState.timerId = null; }
       let score = 0;
-      activeQuizQuestions.forEach((q, i) => { if (activeQuizAnswers[i] === q.ans) score++; });
-      const histKey = `${activePaperKey}_u${activeUnitIndex}_s${activeSetNumber}`;
-      const record = {
-        key: histKey,
-        title: `${PAPER_UNITS[activePaperKey][activeUnitIndex].title} — Set ${activeSetNumber}`,
+      quizState.questions.forEach((q, i) => { if (quizState.answers[i] === q.ans) score++; });
+      const total = quizState.questions.length;
+      const histObj = {
+        paperKey: activePaperKey,
+        unitIndex: activeUnitIndex,
+        setNum: activeSetNumber,
         score,
-        total: activeQuizQuestions.length,
-        submittedAt: Date.now(),
-        questions: activeQuizQuestions,
-        answers: activeQuizAnswers
+        total,
+        answers: [...quizState.answers],
+        questions: quizState.questions,
+        completedAt: Date.now()
       };
-      setHistoryMap[histKey] = record;
+      const histKey = `${activePaperKey}_u${activeUnitIndex + 1}_s${activeSetNumber}`;
+      setHistoryMap[histKey] = histObj;
       if (currentUser) {
-        currentUser.setHistory = setHistoryMap;
-        allUsersMap[currentUser.email] = currentUser;
-        saveActiveSession(currentUser);
-        if (isCloudReady && !currentUser.isAdmin) {
-          try { await window._FB_SDK.setDoc(cloudDocRef("users", currentUser.email), currentUser); } catch {}
+        currentUser.setHistory = { ...(currentUser.setHistory || {}), [histKey]: histObj };
+        allUsersMap[currentUser.email.toLowerCase()] = currentUser;
+        saveSessionToMemory();
+        persistLocalPaymentsAndNotifs();
+        if (isCloudReady && db && window._FB_SDK && !currentUser.isAdmin) {
+          try { await window._FB_SDK.setDoc(cloudDocRef("users", currentUser.email.toLowerCase()), currentUser); } catch {}
         }
       }
-      renderSavedResultRecord(record);
-      showToast(isAuto ? "Time up! Saved permanently." : "Test submitted & locked permanently!", "✅");
+      renderQuizResult(histObj);
+      showToast(auto ? "Time up! Test auto-submitted." : "Test submitted & permanently saved!", "🏆");
     }
 
-    function openSavedSetResult(histKey) {
-      const rec = setHistoryMap[histKey];
-      if (!rec) return;
-      renderSavedResultRecord(rec);
-    }
-
-    function renderSavedResultRecord(rec) {
-      const acc = rec.total ? Math.round((rec.score / rec.total) * 100) : 0;
-      document.getElementById("res-title").textContent = rec.title;
-      document.getElementById("res-meta-date").textContent = `Submitted: ${new Date(rec.submittedAt).toLocaleString()}`;
-      document.getElementById("res-score").textContent = `${rec.score} / ${rec.total}`;
+    function renderQuizResult(hist) {
+      const acc = hist.total ? Math.round((hist.score / hist.total) * 100) : 0;
+      document.getElementById("res-title").textContent = `Set ${hist.setNum} Result`;
+      document.getElementById("res-meta-date").textContent = `Completed: ${new Date(hist.completedAt || Date.now()).toLocaleString()}`;
+      document.getElementById("res-score").textContent = `${hist.score} / ${hist.total}`;
       document.getElementById("res-acc").textContent = `${acc}%`;
-      const letters = ["A", "B", "C", "D"];
-      document.getElementById("res-review-list").innerHTML = (rec.questions || []).map((q, i) => {
-        const ua = rec.answers[i];
-        const ok = ua === q.ans;
+      document.getElementById("res-review-list").innerHTML = (hist.questions || []).map((q, i) => {
+        const userAns = hist.answers ? hist.answers[i] : -1;
+        const ok = userAns === q.ans;
         return `
-          <div class="glass-water rounded-2xl p-4 border-l-4 ${ok ? 'border-emerald-500' : 'border-rose-500'} space-y-1.5">
+          <div class="glass-water rounded-2xl p-4 space-y-2 border-l-4 ${ok ? 'border-emerald-500' : 'border-rose-500'}">
             <div class="text-xs sm:text-sm font-black text-slate-900">Q${i + 1}. ${escapeHtml(q.q)}</div>
-            <div class="text-xs font-bold ${ok ? 'text-emerald-700' : 'text-rose-700'}">Your Answer: ${ua >= 0 ? `${letters[ua]}. ${escapeHtml(q.opts[ua])}` : 'Not Attempted'}</div>
-            <div class="text-xs font-extrabold text-emerald-800">Correct Answer: ${letters[q.ans]}. ${escapeHtml(q.opts[q.ans])}</div>
+            <div class="text-xs font-bold ${ok ? 'text-emerald-700' : 'text-rose-700'}">Your Answer: ${userAns >= 0 && q.opts[userAns] ? escapeHtml(q.opts[userAns]) : 'Not Attempted'}</div>
+            <div class="text-xs font-extrabold text-emerald-800">Correct Answer: ${q.opts[q.ans] ? escapeHtml(q.opts[q.ans]) : ''}</div>
           </div>
         `;
       }).join("");
       showView("view-result");
     }
 
-    // 12. CHSE +2 ARTS, +3 (6 SEM), PG ENTRANCE & B.ED HUBS
-    function openPlus2Hub() { showView("view-plus2-hub"); selectPlus2Year(activePlus2Year); }
+    // 11. +2 ARTS, +3, PG CPET & B.ED HUBS
+    function openPlus2Hub() {
+      selectPlus2Year(activePlus2Year);
+      showView("view-plus2-hub");
+    }
 
-    function selectPlus2Year(yearKey) {
-      activePlus2Year = yearKey;
-      document.getElementById("plus2-card-y1").className = `card-3d text-left rounded-3xl p-5 flex items-center justify-between gap-4 border-2 ${yearKey === 'year1' ? 'border-sky-500 bg-sky-50/70' : 'border-white'}`;
-      document.getElementById("plus2-card-y2").className = `card-3d text-left rounded-3xl p-5 flex items-center justify-between gap-4 border-2 ${yearKey === 'year2' ? 'border-emerald-500 bg-emerald-50/70' : 'border-white'}`;
-      document.getElementById("plus2-selected-year-heading").textContent = yearKey === "year1" ? "📘 +2 1st Year Arts — Books, Syllabus, Q&A & PDFs" : "📗 +2 2nd Year Arts (Board) — Books, Syllabus, Q&A & PDFs";
-      document.getElementById("chse-subjects-grid").innerHTML = (CHSE_PLUS2_DATA[yearKey] || []).map(s => `
-        <div onclick="openPlus2SubjectModal('${yearKey}', '${s.id}')" class="card-3d cursor-pointer rounded-3xl p-4 space-y-2">
-          <div class="text-3xl">${s.icon}</div>
-          <h4 class="text-sm font-black text-slate-900">${escapeHtml(s.name)}</h4>
-          <div class="text-[11px] font-bold text-sky-700">Open Books, Syllabus, Q&amp;A &amp; PDFs &rarr;</div>
+    function selectPlus2Year(yr) {
+      activePlus2Year = yr;
+      document.getElementById("plus2-card-y1").classList.toggle("border-sky-500", yr === "year1");
+      document.getElementById("plus2-card-y2").classList.toggle("border-emerald-500", yr === "year2");
+      document.getElementById("plus2-selected-year-heading").textContent = yr === "year1" ? "📘 +2 1st Year Arts" : "📗 +2 2nd Year Arts (Board)";
+      const list = CHSE_PLUS2_DATA[yr] || [];
+      document.getElementById("chse-subjects-grid").innerHTML = list.map(s => `
+        <div onclick="openChseSubjectModal('${yr}', '${s.id}')" class="card-3d cursor-pointer rounded-2xl p-4 space-y-2">
+          <div class="text-2xl">${s.icon}</div>
+          <div class="text-sm font-black text-slate-900">${escapeHtml(s.name)}</div>
+          <div class="text-[11px] font-bold text-sky-700">Books, Syllabus, Q&amp;A &amp; PDFs &rarr;</div>
         </div>
       `).join("");
     }
 
-    function openPlus2SubjectModal(yearKey, subjId) {
-      const s = (CHSE_PLUS2_DATA[yearKey] || []).find(x => x.id === subjId);
-      if (!s) return;
-      const cloud = plus2CloudContent[subjId] || { qas: [], pdfs: [] };
-      document.getElementById("chse-modal-badge").textContent = yearKey === "year1" ? "CHSE +2 1ST YEAR (FREE)" : "CHSE +2 2ND YEAR (FREE)";
-      document.getElementById("chse-modal-title").textContent = `${s.icon} ${s.name}`;
+    function openChseSubjectModal(yr, subjId) {
+      const subj = (CHSE_PLUS2_DATA[yr] || []).find(x => x.id === subjId);
+      if (!subj) return;
+      const extra = plus2CloudContent[subjId] || { qas: [], pdfs: [] };
+      document.getElementById("chse-modal-badge").textContent = yr === "year1" ? "CHSE +2 1ST YEAR" : "CHSE +2 2ND YEAR";
+      document.getElementById("chse-modal-title").textContent = subj.name;
       document.getElementById("chse-modal-body").innerHTML = `
-        <div class="bg-sky-50 rounded-2xl p-3.5 text-xs space-y-1"><div class="font-black text-sky-900">📚 Official Books:</div><div>${s.books.map(escapeHtml).join(", ")}</div></div>
-        <div class="bg-indigo-50 rounded-2xl p-3.5 text-xs space-y-1"><div class="font-black text-indigo-900">📋 Syllabus Units:</div><ul class="list-disc pl-4 space-y-0.5">${s.syllabus.map(u => `<li>${escapeHtml(u)}</li>`).join("")}</ul></div>
-        <div class="bg-emerald-50 rounded-2xl p-3.5 text-xs space-y-2"><div class="font-black text-emerald-900">📄 Study PDFs (${(cloud.pdfs || []).length}):</div>${(cloud.pdfs || []).length ? cloud.pdfs.map(p => `<a href="${escapeHtml(p.url)}" target="_blank" class="block bg-white border border-emerald-200 rounded-xl px-3 py-2 font-bold text-emerald-800 hover:bg-emerald-100">📄 ${escapeHtml(p.title)} &rarr;</a>`).join("") : '<div class="text-slate-500">PDFs will appear here once uploaded by Admin.</div>'}</div>
-        <div class="bg-amber-50 rounded-2xl p-3.5 text-xs space-y-2"><div class="font-black text-amber-900">📝 Exam Q&amp;A / Notes (${(cloud.qas || []).length}):</div>${(cloud.qas || []).length ? cloud.qas.map(item => `<div class="bg-white border border-amber-200 rounded-xl p-2.5"><div class="font-black text-slate-900">${escapeHtml(item.q)}</div><div class="text-slate-700 mt-1 whitespace-pre-wrap">${escapeHtml(item.a)}</div></div>`).join("") : '<div class="text-slate-500">Important Q&amp;A will appear here once added by Admin.</div>'}</div>
+        <div class="bg-sky-50 rounded-2xl p-4 space-y-1.5"><div class="text-xs font-black text-sky-900">📚 Official Books</div><ul class="list-disc pl-5 text-xs text-slate-700">${subj.books.map(b => `<li>${escapeHtml(b)}</li>`).join("")}</ul></div>
+        <div class="bg-indigo-50 rounded-2xl p-4 space-y-1.5"><div class="text-xs font-black text-indigo-900">📋 Syllabus Units</div><ul class="list-disc pl-5 text-xs text-slate-700">${subj.syllabus.map(u => `<li>${escapeHtml(u)}</li>`).join("")}</ul></div>
+        ${extra.qas && extra.qas.length ? `<div class="space-y-2"><div class="text-xs font-black text-slate-900">📝 Important Q&amp;A</div>${extra.qas.map(item => `<div class="bg-white border border-slate-200 rounded-xl p-3 text-xs"><div class="font-black text-slate-900">${escapeHtml(item.q)}</div><div class="text-slate-700 mt-1">${escapeHtml(item.a)}</div></div>`).join("")}</div>` : ''}
+        ${extra.pdfs && extra.pdfs.length ? `<div class="space-y-2"><div class="text-xs font-black text-slate-900">📄 Study PDFs</div>${extra.pdfs.map(p => `<a href="${escapeHtml(p.url)}" target="_blank" class="block bg-emerald-50 border border-emerald-200 rounded-xl p-3 text-xs font-black text-emerald-900 hover:bg-emerald-100">📄 ${escapeHtml(p.title)} &rarr;</a>`).join("")}</div>` : ''}
       `;
       const m = document.getElementById("chse-syllabus-modal");
       m.classList.remove("hidden");
@@ -2149,58 +2005,46 @@
       m.classList.remove("flex");
     }
 
-    function getPlus3UnitsList(subjId, sem) {
-      const key = `${subjId}_sem${sem}`;
-      const custom = plus3CustomUnits[key] || [];
-      const defaults = [
-        { id: `${key}_u1`, title: `Unit 1: Core Foundations (Sem ${sem})` },
-        { id: `${key}_u2`, title: `Unit 2: Classical & Core Texts (Sem ${sem})` },
-        { id: `${key}_u3`, title: `Unit 3: Analytical & Applied Study (Sem ${sem})` },
-        { id: `${key}_u4`, title: `Unit 4: Exam Q&A & Model Revision (Sem ${sem})` }
-      ];
-      return [...defaults, ...custom];
-    }
-
     function openPlus3Hub() {
+      renderPlus3Hub();
       showView("view-plus3-hub");
-      document.getElementById("plus3-admin-add-unit-btn").classList.toggle("hidden", !(currentUser && currentUser.isAdmin));
-      renderPlus3UI();
     }
 
-    function renderPlus3UI() {
+    function renderPlus3Hub() {
+      const addBtn = document.getElementById("plus3-admin-add-unit-btn");
+      if (addBtn) addBtn.classList.toggle("hidden", !(currentUser && currentUser.isAdmin));
       document.getElementById("plus3-subject-tabs").innerHTML = PLUS3_SUBJECTS.map(s => `
-        <button onclick="activePlus3SubjId='${s.id}';renderPlus3UI();" class="px-3.5 py-2 rounded-xl text-xs font-black border ${activePlus3SubjId === s.id ? 'bg-indigo-600 text-white border-indigo-700' : 'bg-white text-slate-700 border-sky-200'}">${s.icon} ${s.name}</button>
+        <button onclick="activePlus3SubjId='${s.id}'; renderPlus3Hub();" class="px-3.5 py-2 rounded-xl text-xs font-black ${activePlus3SubjId === s.id ? 'bg-indigo-600 text-white shadow' : 'bg-white border border-sky-200 text-slate-700'}">${s.icon} ${s.name}</button>
       `).join("");
       document.getElementById("plus3-sem-tabs").innerHTML = [1, 2, 3, 4, 5, 6].map(n => `
-        <button onclick="activePlus3Sem=${n};renderPlus3UI();" class="py-2 rounded-xl text-xs font-black border ${activePlus3Sem === n ? 'bg-sky-600 text-white border-sky-700' : 'bg-white text-slate-700 border-sky-200'}">Sem ${n}</button>
+        <button onclick="activePlus3Sem=${n}; renderPlus3Hub();" class="py-2 rounded-xl text-xs font-black ${activePlus3Sem === n ? 'bg-sky-600 text-white shadow' : 'bg-white border border-sky-200 text-slate-700'}">Sem ${n}</button>
       `).join("");
-      const subj = PLUS3_SUBJECTS.find(s => s.id === activePlus3SubjId);
-      document.getElementById("plus3-sem-heading").textContent = `${subj.icon} ${subj.name} — Semester ${activePlus3Sem}`;
-      const units = getPlus3UnitsList(activePlus3SubjId, activePlus3Sem);
+      const subj = PLUS3_SUBJECTS.find(s => s.id === activePlus3SubjId) || PLUS3_SUBJECTS[0];
+      document.getElementById("plus3-sem-heading").textContent = `${subj.name} — Semester ${activePlus3Sem} Units`;
+      const baseUnits = ["Unit 1: Core Foundations", "Unit 2: Classical & Historical Context", "Unit 3: Analytical Studies", "Unit 4: Contemporary Perspectives"];
+      const customKey = `${activePlus3SubjId}_s${activePlus3Sem}`;
+      const units = [...baseUnits, ...(plus3CustomUnits[customKey] || [])];
       const unlocked = isPlus3Unlocked();
-      document.getElementById("plus3-units-grid").innerHTML = units.map((u, idx) => {
-        const content = courseCloudContent[u.id] || { notes: [], pdfs: [] };
-        const free = idx === 0;
-        return `
-          <div onclick="${(free || unlocked) ? `openCourseUnitModal('${u.id}', '${escapeHtml(u.title)}', '+3 SEM ${activePlus3Sem}')` : `openPaymentModal('plus3_1m', 'plus3')`}" class="card-3d cursor-pointer rounded-2xl p-4 space-y-2">
-            <div class="flex justify-between text-[10px] font-black">
-              <span class="${(free || unlocked) ? 'text-emerald-700' : 'text-amber-700'}">${free ? '🆓 Unit 1 Free' : (unlocked ? '✅ Unlocked' : '🔒 Locked')}</span>
-              <span class="text-indigo-700">${(content.notes || []).length} Notes • ${(content.pdfs || []).length} PDFs</span>
-            </div>
-            <h4 class="text-sm font-black text-slate-900">${escapeHtml(u.title)}</h4>
-            <div class="text-[11px] font-bold text-sky-700">Open Unit Notes &amp; PDFs &rarr;</div>
-          </div>
-        `;
-      }).join("");
+      document.getElementById("plus3-units-grid").innerHTML = units.map((ut, idx) => `
+        <div onclick="openPlus3UnitContent('${customKey}_u${idx}', '${escapeHtml(ut)}')" class="card-3d cursor-pointer rounded-2xl p-4 space-y-2">
+          <div class="flex items-center justify-between"><span class="text-[10px] font-black text-indigo-700 uppercase">SEM ${activePlus3Sem}</span><span class="text-xs">${unlocked || idx === 0 ? '🔓' : '🔒'}</span></div>
+          <div class="text-sm font-black text-slate-900">${escapeHtml(ut)}</div>
+          <div class="text-[11px] font-bold text-sky-700">Notes, Q&amp;A &amp; PDFs &rarr;</div>
+        </div>
+      `).join("");
     }
 
-    function openCourseUnitModal(docKey, title, badge) {
-      const content = courseCloudContent[docKey] || { notes: [], pdfs: [] };
-      document.getElementById("chse-modal-badge").textContent = badge;
+    function openPlus3UnitContent(unitKey, title) {
+      if (!isPlus3Unlocked() && !unitKey.endsWith("_u0")) {
+        openPaymentModal("plus3_1m", "plus3");
+        return;
+      }
+      const data = courseCloudContent[unitKey] || { notes: [], pdfs: [] };
+      document.getElementById("chse-modal-badge").textContent = "+3 GRADUATION";
       document.getElementById("chse-modal-title").textContent = title;
       document.getElementById("chse-modal-body").innerHTML = `
-        <div class="bg-emerald-50 rounded-2xl p-3.5 text-xs space-y-2"><div class="font-black text-emerald-900">📄 Study PDFs (${(content.pdfs || []).length}):</div>${(content.pdfs || []).length ? content.pdfs.map(p => `<a href="${escapeHtml(p.url)}" target="_blank" class="block bg-white border border-emerald-200 rounded-xl px-3 py-2 font-bold text-emerald-800">📄 ${escapeHtml(p.title)} &rarr;</a>`).join("") : '<div class="text-slate-500">No PDFs uploaded yet.</div>'}</div>
-        <div class="bg-indigo-50 rounded-2xl p-3.5 text-xs space-y-2"><div class="font-black text-indigo-900">📝 Questions &amp; Study Notes (${(content.notes || []).length}):</div>${(content.notes || []).length ? content.notes.map(n => `<div class="bg-white border border-indigo-200 rounded-xl p-2.5"><div class="font-black text-slate-900">${escapeHtml(n.q)}</div><div class="text-slate-700 mt-1 whitespace-pre-wrap">${escapeHtml(n.a)}</div></div>`).join("") : '<div class="text-slate-500">No notes added yet. Admin can add notes in Tab 4!</div>'}</div>
+        ${data.notes.length ? data.notes.map(n => `<div class="bg-sky-50 border border-sky-200 rounded-xl p-3 text-xs"><div class="font-black text-slate-900">${escapeHtml(n.q)}</div><div class="text-slate-700 mt-1">${escapeHtml(n.a)}</div></div>`).join("") : '<div class="text-xs text-slate-500">Notes for this unit will be uploaded soon by Rakesh Sir.</div>'}
+        ${data.pdfs.length ? data.pdfs.map(p => `<a href="${escapeHtml(p.url)}" target="_blank" class="block bg-emerald-50 border border-emerald-200 rounded-xl p-3 text-xs font-black text-emerald-900">📄 ${escapeHtml(p.title)} &rarr;</a>`).join("") : ''}
       `;
       const m = document.getElementById("chse-syllabus-modal");
       m.classList.remove("hidden");
@@ -2208,43 +2052,46 @@
     }
 
     function renderPgDashboardCards() {
-      const items = [
-        { key: "pg_odia", icon: "📗", title: "PG Entrance — Odia (ଓଡ଼ିଆ)", desc: "6 Entrance Units • 50 Sets/Unit + Notes & PDFs" },
-        { key: "pg_polsci", icon: "⚖️", title: "PG Entrance — Political Science", desc: "5 Entrance Units • 50 Sets/Unit + Notes & PDFs" },
-        { key: "pg_education", icon: "🎓", title: "PG Entrance — Education", desc: "5 Entrance Units • 50 Sets/Unit + Notes & PDFs" },
-        { key: "pg_history", icon: "🏛️", title: "PG Entrance — History", desc: "5 Entrance Units • 50 Sets/Unit + Notes & PDFs" }
+      const grid = document.getElementById("pg-subjects-grid");
+      if (!grid) return;
+      const pgList = [
+        { key: "pg_odia", icon: "📗", title: "PG Odia (ଓଡ଼ିଆ)", desc: "6 Units • 50 Sets/Unit" },
+        { key: "pg_polsci", icon: "⚖️", title: "PG Political Science", desc: "5 Units • 50 Sets/Unit" },
+        { key: "pg_education", icon: "🎓", title: "PG Education", desc: "5 Units • 50 Sets/Unit" },
+        { key: "pg_history", icon: "🏛️", title: "PG History", desc: "5 Units • 50 Sets/Unit" }
       ];
-      document.getElementById("pg-subjects-grid").innerHTML = items.map(it => `
-        <div onclick="openPgHub('${it.key}')" class="card-3d cursor-pointer rounded-3xl p-4 space-y-2">
-          <div class="text-3xl">${it.icon}</div>
-          <h4 class="text-sm font-black text-slate-900">${it.title}</h4>
-          <p class="text-[11px] text-slate-600">${it.desc}</p>
-          <div class="text-xs font-black text-purple-700">Open Entrance &rarr;</div>
+      grid.innerHTML = pgList.map(p => `
+        <div onclick="openPgHub('${p.key}')" class="card-3d cursor-pointer rounded-2xl p-4 space-y-1.5">
+          <div class="text-2xl">${p.icon}</div>
+          <div class="text-sm font-black text-slate-900">${p.title}</div>
+          <div class="text-xs text-slate-600">${p.desc}</div>
         </div>
       `).join("");
     }
 
     function openPgHub(paperKey) {
       activePaperKey = paperKey;
-      const meta = PAPER_META[paperKey];
+      const meta = PAPER_META[paperKey] || { title: "PG Entrance" };
       document.getElementById("pg-hub-title").textContent = meta.title;
-      document.getElementById("pg-admin-upload-btn").classList.toggle("hidden", !(currentUser && currentUser.isAdmin));
-      const c = courseCloudContent[paperKey] || { notes: [], pdfs: [] };
+      const upBtn = document.getElementById("pg-admin-upload-btn");
+      if (upBtn) upBtn.classList.toggle("hidden", !(currentUser && currentUser.isAdmin));
+      const data = courseCloudContent[paperKey] || { notes: [], pdfs: [] };
       document.getElementById("pg-notes-pdf-box").innerHTML = `
-        <div class="bg-indigo-50/70 border border-indigo-200 rounded-2xl p-4 text-xs space-y-2">
-          <div class="font-black text-indigo-900">📝 Study Notes (${(c.notes || []).length})</div>
-          ${(c.notes || []).length ? c.notes.map(n => `<div class="bg-white rounded-xl p-2.5 border border-indigo-100"><div class="font-black">${escapeHtml(n.q)}</div><div class="text-slate-700 mt-0.5 whitespace-pre-wrap">${escapeHtml(n.a)}</div></div>`).join("") : '<div class="text-slate-500">Notes will appear here once uploaded by Admin.</div>'}
+        <div class="bg-sky-50 border border-sky-200 rounded-2xl p-4 text-xs space-y-2">
+          <div class="font-black text-sky-900">📝 Study Notes (${data.notes.length})</div>
+          ${data.notes.length ? data.notes.map(n => `<div><strong>${escapeHtml(n.q)}</strong><p class="text-slate-600">${escapeHtml(n.a)}</p></div>`).join("") : '<div class="text-slate-500">No notes uploaded yet.</div>'}
         </div>
-        <div class="bg-emerald-50/70 border border-emerald-200 rounded-2xl p-4 text-xs space-y-2">
-          <div class="font-black text-emerald-900">📄 Study PDFs (${(c.pdfs || []).length})</div>
-          ${(c.pdfs || []).length ? c.pdfs.map(p => `<a href="${escapeHtml(p.url)}" target="_blank" class="block bg-white rounded-xl px-3 py-2 font-bold text-emerald-800 border border-emerald-200">📄 ${escapeHtml(p.title)} &rarr;</a>`).join("") : '<div class="text-slate-500">PDFs will appear here once uploaded by Admin.</div>'}
+        <div class="bg-emerald-50 border border-emerald-200 rounded-2xl p-4 text-xs space-y-2">
+          <div class="font-black text-emerald-900">📄 Study PDFs (${data.pdfs.length})</div>
+          ${data.pdfs.length ? data.pdfs.map(p => `<a href="${escapeHtml(p.url)}" target="_blank" class="block font-bold text-emerald-800 hover:underline">📄 ${escapeHtml(p.title)}</a>`).join("") : '<div class="text-slate-500">No PDFs uploaded yet.</div>'}
         </div>
       `;
-      document.getElementById("pg-units-grid").innerHTML = (PAPER_UNITS[paperKey] || []).map((u, idx) => `
-        <div onclick="openUnitSets('${paperKey}', ${idx})" class="card-3d cursor-pointer rounded-3xl p-5 space-y-2">
-          <div class="flex justify-between text-[10px] font-black"><span class="bg-purple-100 text-purple-900 px-2 py-0.5 rounded-full">50 Sets</span><span class="text-emerald-700">Practice Ready</span></div>
-          <h4 class="text-sm font-black text-slate-900">${escapeHtml(u.title)}</h4>
-          <p class="text-xs text-slate-600">${escapeHtml(u.desc)}</p>
+      const units = PAPER_UNITS[paperKey] || [];
+      document.getElementById("pg-units-grid").innerHTML = units.map((u, idx) => `
+        <div onclick="openUnitSets('${paperKey}', ${idx})" class="card-3d cursor-pointer rounded-2xl p-4 space-y-1.5">
+          <div class="text-[10px] font-black text-purple-700">UNIT ${idx + 1}</div>
+          <div class="text-sm font-black text-slate-900">${escapeHtml(u.title)}</div>
+          <div class="text-xs text-slate-600">${escapeHtml(u.desc)}</div>
         </div>
       `).join("");
       showView("view-pg-hub");
@@ -2252,71 +2099,203 @@
 
     function openBedHub() {
       activePaperKey = "bed_odisha";
-      const unlocked = isUnitUnlocked("bed_odisha", 0);
-      document.getElementById("bed-units-grid").innerHTML = (PAPER_UNITS.bed_odisha || []).map((u, idx) => {
-        const docKey = `bed_u${idx}`;
-        const c = courseCloudContent[docKey] || { notes: [], pdfs: [] };
-        return `
-          <div class="card-3d rounded-3xl p-5 flex flex-col justify-between gap-3">
-            <div class="space-y-1.5">
-              <div class="flex justify-between text-[10px] font-black"><span class="bg-teal-100 text-teal-900 px-2 py-0.5 rounded-full">Unit ${idx + 1}</span><span class="text-slate-500">${(c.notes || []).length} Q&amp;A • ${(c.pdfs || []).length} PDFs</span></div>
-              <h4 class="text-sm font-black text-slate-900">${escapeHtml(u.title)}</h4>
-              <p class="text-xs text-slate-600">${escapeHtml(u.desc)}</p>
-            </div>
-            <div class="flex gap-2 pt-2 border-t border-teal-100">
-              <button onclick="${(idx === 0 || unlocked) ? `openCourseUnitModal('${docKey}', '${escapeHtml(u.title)}', 'ODISHA STATE B.ED')` : `openPaymentModal('bed_1m', 'bed_odisha')`}" class="btn-3d flex-1 bg-teal-600 text-white font-black text-[11px] py-2 rounded-xl">📝 Short Q&amp;A &amp; PDFs</button>
-              <button onclick="openUnitSets('bed_odisha', ${idx})" class="btn-3d flex-1 bg-sky-600 text-white font-black text-[11px] py-2 rounded-xl">🎯 50 Practice Sets</button>
-            </div>
-          </div>
-        `;
-      }).join("");
+      const units = PAPER_UNITS.bed_odisha || [];
+      document.getElementById("bed-units-grid").innerHTML = units.map((u, idx) => `
+        <div onclick="openUnitSets('bed_odisha', ${idx})" class="card-3d cursor-pointer rounded-2xl p-4 space-y-1.5">
+          <div class="text-[10px] font-black text-teal-700">UNIT ${idx + 1}</div>
+          <div class="text-sm font-black text-slate-900">${escapeHtml(u.title)}</div>
+          <div class="text-xs text-slate-600">${escapeHtml(u.desc)}</div>
+        </div>
+      `).join("");
       showView("view-bed-hub");
     }
 
-    // 13. PAYMENT MODAL & SUBMISSION
-    function openPaymentModal(planKey, paperKey = "paper1", unitIndex = 0) {
+    // 12. PAYMENT MODAL, SCREENSHOT COMPRESSION & LIVE ADMIN ALERTS
+    function openPaymentModal(planKey = "unit", paperKey = activePaperKey, unitIndex = activeUnitIndex) {
       if (!currentUser) {
-        showToast("Please Login or Create Account first to unlock!", "🔐");
+        showToast("Please Login first to unlock plans!", "🔐");
         openAuthModal("login");
         return;
       }
       currentPayContext = { planKey, paperKey, unitIndex };
-      renderPaymentModalPlan(planKey);
       document.getElementById("pay-form-body").classList.remove("hidden");
       document.getElementById("pay-success-box").classList.add("hidden");
+      document.getElementById("pay-screenshot-input").value = "";
+      document.getElementById("pay-utr-input").value = "";
+      document.getElementById("pay-upi-display").textContent = HOSTING_CONFIG.upiId || "8456072626-6@ibl";
+      document.getElementById("pay-phonepe-display").textContent = "+" + (HOSTING_CONFIG.whatsapp || "918456072626");
+      renderPaymentPlanSelector(planKey);
       const m = document.getElementById("payment-modal");
       m.classList.remove("hidden");
       m.classList.add("flex");
     }
 
-    function renderPaymentModalPlan(planKey) {
-      currentPayContext.planKey = planKey;
-      const plan = PRICING_PLANS[planKey] || PRICING_PLANS.unit;
-      document.getElementById("pay-plan-title").textContent = plan.title;
-      document.getElementById("pay-plan-validity").textContent = plan.validity;
-      document.getElementById("pay-amount-offer").textContent = `₹${plan.amount}`;
-      document.getElementById("pay-benefits-box").textContent = `✅ ${plan.desc}`;
-      const upi = HOSTING_CONFIG.upiId || "8456072626-6@ibl";
-      document.getElementById("pay-upi-display").textContent = upi;
-      document.getElementById("pay-upi-deeplink").href = `upi://pay?pa=${encodeURIComponent(upi)}&pn=RKS%20Study&am=${plan.amount}&cu=INR`;
-
-      const groupPlans = Object.keys(PRICING_PLANS).filter(k => PRICING_PLANS[k].group === plan.group);
-      document.getElementById("pay-plan-selector").innerHTML = groupPlans.map(k => {
+    function renderPaymentPlanSelector(selectedKey) {
+      const selPlan = PRICING_PLANS[selectedKey] || PRICING_PLANS.unit;
+      currentPayContext.planKey = selectedKey;
+      const group = selPlan.group || "ugc";
+      const keys = Object.keys(PRICING_PLANS).filter(k => PRICING_PLANS[k].group === group);
+      document.getElementById("pay-plan-selector").innerHTML = keys.map(k => {
         const p = PRICING_PLANS[k];
-        const act = k === planKey;
+        const active = k === selectedKey;
         return `
-          <button type="button" onclick="renderPaymentModalPlan('${k}')" class="p-2.5 rounded-2xl border-2 text-left ${act ? 'border-indigo-600 bg-indigo-50' : 'border-slate-200 bg-white'}">
-            <div class="text-sm font-black text-emerald-700">₹${p.amount}</div>
-            <div class="text-[10px] font-bold text-slate-700 leading-tight">${escapeHtml(p.validity)}</div>
+          <button type="button" onclick="renderPaymentPlanSelector('${k}')" class="text-left p-2.5 rounded-2xl border-2 text-xs transition ${active ? 'border-indigo-600 bg-indigo-50 text-indigo-950' : 'border-slate-200 bg-white text-slate-700'}">
+            <div class="font-black text-sm">₹${p.amount}</div>
+            <div class="text-[10px] font-bold leading-tight mt-0.5">${escapeHtml(p.validity)}</div>
           </button>
         `;
       }).join("");
+      document.getElementById("pay-plan-title").textContent = selPlan.title;
+      document.getElementById("pay-plan-validity").textContent = selPlan.validity;
+      document.getElementById("pay-amount-offer").textContent = `₹${selPlan.amount}`;
+      document.getElementById("pay-benefits-box").innerHTML = `<strong>Plan Benefits:</strong> ${escapeHtml(selPlan.desc)}`;
+      const upiId = encodeURIComponent(HOSTING_CONFIG.upiId || "8456072626-6@ibl");
+      document.getElementById("pay-upi-deeplink").href = `upi://pay?pa=${upiId}&pn=RKS%20study&am=${selPlan.amount}&cu=INR`;
+    }
+
+    function sendPaymentWhatsAppAlert() {
+      const plan = PRICING_PLANS[currentPayContext.planKey] || PRICING_PLANS.unit;
+      const utr = (document.getElementById("pay-utr-input").value || "").trim() || "Screenshot Attached";
+      const em = currentUser ? currentUser.email : "";
+      const nm = currentUser ? currentUser.name : "Student";
+      const txt = encodeURIComponent(`Hello Rakesh Sir (RKS study), I paid ₹${plan.amount} for ${plan.title}. Name: ${nm}, Email: ${em}, UTR: ${utr}. Please unlock my account.`);
+      window.open(`https://wa.me/${HOSTING_CONFIG.whatsapp || "918456072626"}?text=${txt}`, "_blank");
     }
 
     function closePaymentModal() {
       const m = document.getElementById("payment-modal");
       m.classList.add("hidden");
       m.classList.remove("flex");
+    }
+
+    // Auto-compress any large mobile screenshot (< 200 KB JPEG) so Firestore & localStorage NEVER reject it
+    function compressImageToDataUrl(file, maxWidth = 900, quality = 0.65) {
+      return new Promise((resolve) => {
+        if (!file) { resolve(""); return; }
+        const reader = new FileReader();
+        reader.onerror = () => resolve("");
+        reader.onload = () => {
+          const rawUrl = reader.result || "";
+          const img = new Image();
+          img.onerror = () => resolve(rawUrl.length < 450000 ? rawUrl : "");
+          img.onload = () => {
+            try {
+              const scale = img.width > maxWidth ? (maxWidth / img.width) : 1;
+              const w = Math.max(1, Math.round(img.width * scale));
+              const h = Math.max(1, Math.round(img.height * scale));
+              const canvas = document.createElement("canvas");
+              canvas.width = w;
+              canvas.height = h;
+              const ctx = canvas.getContext("2d");
+              ctx.fillStyle = "#ffffff";
+              ctx.fillRect(0, 0, w, h);
+              ctx.drawImage(img, 0, 0, w, h);
+              let out = canvas.toDataURL("image/jpeg", quality);
+              if (out.length > 350000) out = canvas.toDataURL("image/jpeg", 0.45);
+              if (out.length > 450000) out = canvas.toDataURL("image/jpeg", 0.30);
+              resolve(out);
+            } catch {
+              resolve(rawUrl.length < 450000 ? rawUrl : "");
+            }
+          };
+          img.src = rawUrl;
+        };
+        reader.readAsDataURL(file);
+      });
+    }
+
+    function mergePaymentsLists(listA = [], listB = []) {
+      const map = new Map();
+      [...listB, ...listA].forEach(item => {
+        if (!item || !item.id) return;
+        const prev = map.get(item.id);
+        if (!prev) {
+          map.set(item.id, item);
+        } else {
+          const mergedStatus = (prev.status && prev.status !== "pending") ? prev.status : (item.status || prev.status || "pending");
+          map.set(item.id, {
+            ...prev,
+            ...item,
+            status: mergedStatus,
+            screenshot: item.screenshot || prev.screenshot || ""
+          });
+        }
+      });
+      return Array.from(map.values()).sort((a, b) => (b.createdAt || 0) - (a.createdAt || 0));
+    }
+
+    function persistLocalPaymentsAndNotifs() {
+      try {
+        localStorage.setItem(LOCAL_PAYMENTS_KEY, JSON.stringify(allPaymentsList.slice(0, 60)));
+        localStorage.setItem(LOCAL_NOTIFS_KEY, JSON.stringify(allNotifsList.slice(0, 60)));
+        localStorage.setItem(LOCAL_USERS_KEY, JSON.stringify(allUsersMap));
+      } catch {}
+    }
+
+    function loadLocalPaymentsAndNotifs() {
+      try {
+        const savedCfg = localStorage.getItem(LOCAL_CONFIG_KEY);
+        if (savedCfg) {
+          const parsedCfg = JSON.parse(savedCfg);
+          if (parsedCfg && typeof parsedCfg === "object") {
+            HOSTING_CONFIG = { ...HOSTING_CONFIG, ...parsedCfg };
+          }
+        }
+      } catch {}
+      try {
+        const savedPays = JSON.parse(localStorage.getItem(LOCAL_PAYMENTS_KEY) || "[]");
+        if (Array.isArray(savedPays) && savedPays.length) {
+          allPaymentsList = mergePaymentsLists(allPaymentsList, savedPays);
+        }
+      } catch {}
+      try {
+        const savedNotifs = JSON.parse(localStorage.getItem(LOCAL_NOTIFS_KEY) || "[]");
+        if (Array.isArray(savedNotifs) && savedNotifs.length) {
+          const map = new Map();
+          [...savedNotifs, ...allNotifsList].forEach(n => { if (n && (n.id || n.createdAt)) map.set(n.id || String(n.createdAt), n); });
+          allNotifsList = Array.from(map.values()).sort((a, b) => (b.createdAt || 0) - (a.createdAt || 0));
+        }
+      } catch {}
+      try {
+        const savedUsers = JSON.parse(localStorage.getItem(LOCAL_USERS_KEY) || "{}");
+        if (savedUsers && typeof savedUsers === "object") {
+          Object.keys(savedUsers).forEach(em => {
+            allUsersMap[em] = mergeUserRecords(allUsersMap[em] || {}, savedUsers[em]);
+          });
+        }
+      } catch {}
+    }
+
+    function initLivePaymentChannel() {
+      try {
+        if ("BroadcastChannel" in window && !paymentBroadcastChannel) {
+          paymentBroadcastChannel = new BroadcastChannel("rks_live_payments_v2");
+          paymentBroadcastChannel.onmessage = (ev) => {
+            const msg = ev.data || {};
+            if (msg.type === "NEW_PAYMENT" && msg.payment) {
+              allPaymentsList = mergePaymentsLists([msg.payment], allPaymentsList);
+              if (msg.notif) allNotifsList = [msg.notif, ...allNotifsList.filter(x => x.id !== msg.notif.id)];
+              persistLocalPaymentsAndNotifs();
+              checkAdminLivePayments();
+              if (activeViewId === "view-admin") {
+                renderAdminPayments();
+                renderAdminNotifs();
+              }
+            }
+          };
+        }
+      } catch {}
+
+      window.addEventListener("storage", (e) => {
+        if (e.key === LOCAL_PAYMENTS_KEY || e.key === LOCAL_NOTIFS_KEY) {
+          loadLocalPaymentsAndNotifs();
+          checkAdminLivePayments();
+          if (activeViewId === "view-admin") {
+            renderAdminPayments();
+            renderAdminNotifs();
+          }
+        }
+      });
     }
 
     async function submitPaymentProof() {
@@ -2332,20 +2311,10 @@
 
       if (submitBtn) {
         submitBtn.disabled = true;
-        submitBtn.textContent = "⏳ Recording Proof...";
+        submitBtn.textContent = "⏳ Compressing & Sending Proof...";
       }
 
-      let imgData = "";
-      try {
-        imgData = await new Promise((res, rej) => {
-          const r = new FileReader();
-          r.onload = () => res(r.result);
-          r.onerror = () => rej(new Error("File read failed"));
-          r.readAsDataURL(fileInput.files[0]);
-        });
-      } catch {
-        imgData = "";
-      }
+      const compressedImg = await compressImageToDataUrl(fileInput.files[0], 900, 0.65);
 
       const payId = "pay_" + Date.now();
       const studentEmail = (currentUser.email || "").trim().toLowerCase();
@@ -2360,7 +2329,7 @@
         planTitle: plan.title,
         amount: plan.amount,
         utr: utr || "Screenshot Attached",
-        screenshot: imgData.length < 750000 ? imgData : "",
+        screenshot: compressedImg,
         status: "pending",
         createdAt: Date.now()
       };
@@ -2373,15 +2342,20 @@
         read: false
       };
 
-      // Upsert into local lists cleanly without duplicates
-      allPaymentsList = [payObj, ...allPaymentsList.filter(x => x.id !== payId)];
+      allPaymentsList = mergePaymentsLists([payObj], allPaymentsList);
       allNotifsList = [notifObj, ...allNotifsList.filter(x => x.id !== notifId)];
+      persistLocalPaymentsAndNotifs();
+      try {
+        if (paymentBroadcastChannel) {
+          paymentBroadcastChannel.postMessage({ type: "NEW_PAYMENT", payment: payObj, notif: notifObj });
+        }
+      } catch {}
 
-      // Ensure Firebase is initialized if config is available
       if (!isCloudReady && window._FB_SDK) {
         try { await initFirebaseCloud(); } catch {}
       }
 
+      let cloudSaved = false;
       if (isCloudReady && db && window._FB_SDK) {
         try {
           await window._FB_SDK.setDoc(cloudDocRef("payments", payId), payObj);
@@ -2395,8 +2369,10 @@
             utr: payObj.utr,
             createdAt: Date.now()
           });
+          cloudSaved = true;
         } catch (err) {
-          console.warn("Cloud payment write issue:", err);
+          console.error("Cloud payment write failed:", err);
+          showToast("⚠️ Cloud sync failed — please also tap WhatsApp Proof!", "⚠️");
         }
       }
 
@@ -2405,87 +2381,60 @@
         submitBtn.textContent = "✅ Submit Screenshot for Unlock";
       }
 
-      // Immediate live alert for Admin session
-      playPaymentAlertSound(false);
-      triggerBrowserPaymentNotification(
-        `🚨 Live Payment Alert: ₹${payObj.amount} — ${payObj.studentName}`,
-        `${payObj.planTitle} | Email: ${payObj.email} | UTR: ${payObj.utr}`
-      );
       if (currentUser && currentUser.isAdmin) {
         shownPopupIds.add(payId);
         showPaymentPopupForRecord(payObj);
         renderAdminPayments();
         renderAdminNotifs();
+      } else {
+        playPaymentAlertSound(false);
       }
 
       document.getElementById("pay-form-body").classList.add("hidden");
       document.getElementById("pay-success-box").classList.remove("hidden");
       checkAdminLivePayments();
-      showToast("Payment confirmation sent to Admin Panel!", "✅");
+      showToast(cloudSaved ? "✅ Payment & screenshot sent live to Admin Panel!" : "✅ Proof saved! Please also send on WhatsApp for fastest unlock.", "✅");
     }
 
-    function sendPaymentWhatsAppAlert() {
-      const plan = PRICING_PLANS[currentPayContext.planKey] || PRICING_PLANS.unit;
-      const utr = (document.getElementById("pay-utr-input").value || "").trim();
-      const msg = `Hello Rakesh Sir, I paid ₹${plan.amount} for ${plan.title}. Email: ${currentUser?.email || ''}, UTR: ${utr || 'Attached'}. Please unlock my account!`;
-      window.open(`https://wa.me/${HOSTING_CONFIG.whatsapp || "918456072626"}?text=${encodeURIComponent(msg)}`, "_blank");
+    // 13. LIVE SOUND & BROWSER NOTIFICATIONS
+    function playPaymentAlertSound(showFeedback = false) {
+      try {
+        const AudioCtx = window.AudioContext || window.webkitAudioContext;
+        if (!AudioCtx) return;
+        if (!sharedAudioCtx) sharedAudioCtx = new AudioCtx();
+        if (sharedAudioCtx.state === "suspended") sharedAudioCtx.resume();
+        const now = sharedAudioCtx.currentTime;
+        [880, 1174.66, 1567.98].forEach((freq, i) => {
+          const osc = sharedAudioCtx.createOscillator();
+          const gain = sharedAudioCtx.createGain();
+          osc.type = "sine";
+          osc.frequency.setValueAtTime(freq, now + i * 0.14);
+          gain.gain.setValueAtTime(0.18, now + i * 0.14);
+          gain.gain.exponentialRampToValueAtTime(0.001, now + i * 0.14 + 0.25);
+          osc.connect(gain);
+          gain.connect(sharedAudioCtx.destination);
+          osc.start(now + i * 0.14);
+          osc.stop(now + i * 0.14 + 0.26);
+        });
+        if (showFeedback) showToast("🔔 Live payment alert sound active!", "🔊");
+      } catch {}
     }
 
-    // 14. ADMIN DASHBOARD, LIVE ALERTS, 1-CLICK CLOUD CLEANER & JSON EXPORTER
-    async function openAdminDashboard(tab = "payments") {
-      if (!currentUser || !currentUser.isAdmin) {
-        showToast("Admin login required!", "🔒");
-        return;
-      }
-      showView("view-admin");
-      if (tab === "payments") {
-        await refreshPaymentsFromCloud(false);
-      }
-      switchAdminTab(tab);
-    }
-
-    function switchAdminTab(tab) {
-      const tabs = ["payments", "users", "cloud", "extractor"];
-      tabs.forEach(t => {
-        const panel = document.getElementById(`admin-panel-${t}`);
-        const btn = document.getElementById(`admin-tab-${t}`);
-        if (panel) panel.classList.toggle("hidden", t !== tab);
-        if (btn) {
-          btn.className = t === tab
-            ? "btn-3d bg-indigo-600 text-white font-black text-xs sm:text-sm px-4 py-2.5 rounded-xl"
-            : "bg-white border border-sky-200 text-slate-700 font-bold text-xs sm:text-sm px-4 py-2.5 rounded-xl";
+    function enableAdminLiveSoundAlerts() {
+      playPaymentAlertSound(true);
+      try {
+        if ("Notification" in window && Notification.permission === "default") {
+          Notification.requestPermission();
         }
-      });
-      if (tab === "payments") {
-        renderAdminNotifs();
-        renderAdminPayments();
-      } else if (tab === "users") {
-        renderAdminUsers();
-      } else if (tab === "cloud") {
-        applyBrandingFromConfig();
-      } else if (tab === "extractor") {
-        updateExtractorPaperOptions();
-        populateAdminPlus2Subjects();
-        populateAdminUnivTargets();
-      }
+      } catch {}
     }
 
-    function openAdminForCourseManager(courseType, targetKey) {
-      if (!currentUser || !currentUser.isAdmin) {
-        showToast("Admin login required!", "🔒");
-        return;
-      }
-      openAdminDashboard("extractor");
-      const cSel = document.getElementById("admin-univ-course");
-      if (cSel) {
-        cSel.value = courseType;
-        populateAdminUnivTargets();
-        const tSel = document.getElementById("admin-univ-target");
-        if (tSel && targetKey) {
-          tSel.value = targetKey;
-          populateAdminUnivSubUnits();
+    function triggerBrowserPaymentNotification(title, body) {
+      try {
+        if ("Notification" in window && Notification.permission === "granted") {
+          new Notification(title, { body });
         }
-      }
+      } catch {}
     }
 
     function showPaymentPopupForRecord(p) {
@@ -2514,6 +2463,12 @@
       pop.classList.add("flex");
     }
 
+    function showPaymentPopupForRecordById(payId) {
+      const rec = allPaymentsList.find(x => x.id === payId);
+      if (!rec) { showToast("Payment record not found.", "⚠️"); return; }
+      showPaymentPopupForRecord(rec);
+    }
+
     function openLatestPendingPaymentPopup() {
       const pending = allPaymentsList.filter(p => p.status === "pending");
       if (!pending.length) { showToast("No pending payments right now.", "ℹ️"); return; }
@@ -2522,6 +2477,8 @@
 
     function checkAdminLivePayments() {
       const alertBar = document.getElementById("admin-payment-alert-bar");
+      const warnBox = document.getElementById("admin-cloud-warning-box");
+      if (warnBox) warnBox.classList.toggle("hidden", isCloudReady);
       const pending = allPaymentsList.filter(p => p.status === "pending");
       const badge = document.getElementById("nav-admin-badge");
       if (badge) {
@@ -2558,17 +2515,22 @@
     function startAdminLivePolling() {
       if (adminPollTimer) return;
       adminPollTimer = setInterval(async () => {
-        if (!currentUser || !currentUser.isAdmin || !isCloudReady) return;
-        try {
-          const pSnap = await window._FB_SDK.getDocs(cloudColRef("payments"));
-          const fetchedPays = [];
-          pSnap.forEach(d => fetchedPays.push({ id: d.id, ...d.data() }));
-          fetchedPays.sort((a, b) => (b.createdAt || 0) - (a.createdAt || 0));
-          allPaymentsList = fetchedPays;
-          checkAdminLivePayments();
-          if (activeViewId === "view-admin") renderAdminPayments();
-        } catch {}
-      }, 8000);
+        if (!currentUser || !currentUser.isAdmin) return;
+        loadLocalPaymentsAndNotifs();
+        if (isCloudReady && db && window._FB_SDK) {
+          try {
+            const pSnap = await window._FB_SDK.getDocs(cloudColRef("payments"));
+            const fetchedPays = [];
+            pSnap.forEach(d => fetchedPays.push({ id: d.id, ...d.data() }));
+            if (fetchedPays.length) {
+              allPaymentsList = mergePaymentsLists(fetchedPays, allPaymentsList);
+              persistLocalPaymentsAndNotifs();
+            }
+          } catch {}
+        }
+        checkAdminLivePayments();
+        if (activeViewId === "view-admin") renderAdminPayments();
+      }, 4000);
     }
 
     function closeLivePaymentPopup() {
@@ -2582,19 +2544,90 @@
       closeLivePaymentPopup();
     }
 
+    // 14. ADMIN DASHBOARD & CONTENT MANAGERS
+    function openAdminDashboard(tab = "payments") {
+      if (!currentUser || !currentUser.isAdmin) {
+        showToast("Admin access only!", "🔒");
+        return;
+      }
+      showView("view-admin");
+      switchAdminTab(tab);
+      refreshPaymentsFromCloud(false);
+    }
+
+    function switchAdminTab(tab) {
+      ["payments", "users", "cloud", "extractor"].forEach(t => {
+        const panel = document.getElementById(`admin-panel-${t}`);
+        const btn = document.getElementById(`admin-tab-${t}`);
+        if (panel) panel.classList.toggle("hidden", t !== tab);
+        if (btn) {
+          btn.className = t === tab
+            ? "btn-3d bg-indigo-600 text-white font-black text-xs sm:text-sm px-4 py-2.5 rounded-xl"
+            : "bg-white border border-sky-200 text-slate-700 font-bold text-xs sm:text-sm px-4 py-2.5 rounded-xl";
+        }
+      });
+      if (tab === "payments") { renderAdminNotifs(); renderAdminPayments(); }
+      if (tab === "users") renderAdminUsers();
+      if (tab === "cloud") {
+        if (HOSTING_CONFIG.firebaseConfig) document.getElementById("admin-fb-config").value = JSON.stringify(HOSTING_CONFIG.firebaseConfig, null, 2);
+        if (HOSTING_CONFIG.geminiApiKey) document.getElementById("admin-gemini-key").value = HOSTING_CONFIG.geminiApiKey;
+        document.getElementById("admin-upi-input").value = HOSTING_CONFIG.upiId || "8456072626-6@ibl";
+        document.getElementById("admin-wa-input").value = HOSTING_CONFIG.whatsapp || "918456072626";
+      }
+      if (tab === "extractor") updateExtractorPaperOptions();
+    }
+
+    function openAdminForCourseManager(courseType, targetId) {
+      openAdminDashboard("extractor");
+      const cSel = document.getElementById("admin-univ-course");
+      if (cSel) { cSel.value = courseType; populateAdminUnivTargets(); }
+      const tSel = document.getElementById("admin-univ-target");
+      if (tSel && targetId) { tSel.value = targetId; populateAdminUnivSubUnits(); }
+    }
+
+    function renderAdminNotifs() {
+      const box = document.getElementById("admin-notifs-list");
+      if (!box) return;
+      box.innerHTML = allNotifsList.length ? allNotifsList.map(n => `
+        <div class="text-xs p-3 rounded-xl border ${n.read ? 'bg-slate-50 border-slate-200 text-slate-600' : 'bg-amber-50 border-amber-300 text-slate-900 font-bold'}">
+          <div>${escapeHtml(n.text)}</div>
+          <div class="text-[10px] text-slate-400 mt-0.5">${new Date(n.createdAt || Date.now()).toLocaleString()}</div>
+        </div>
+      `).join("") : '<div class="text-xs text-slate-500">No alerts yet.</div>';
+    }
+
+    async function markAllNotificationsRead() {
+      allNotifsList = allNotifsList.map(n => ({ ...n, read: true }));
+      persistLocalPaymentsAndNotifs();
+      renderAdminNotifs();
+      showToast("All notifications marked read.", "✅");
+    }
+
     function renderAdminPayments() {
       const pending = allPaymentsList.filter(p => p.status === "pending");
+      const warnBox = document.getElementById("admin-cloud-warning-box");
+      if (warnBox) warnBox.classList.toggle("hidden", isCloudReady);
       document.getElementById("admin-pay-count").textContent = `${pending.length} Pending`;
       document.getElementById("admin-payments-list").innerHTML = allPaymentsList.length ? allPaymentsList.map(p => `
-        <div class="bg-white border border-sky-200 rounded-2xl p-4 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
-          <div class="text-xs space-y-0.5">
-            <div class="font-black text-slate-900">${escapeHtml(p.planTitle)} — <span class="text-emerald-700">₹${p.amount}</span></div>
-            <div class="text-slate-600">${escapeHtml(p.studentName)} (${escapeHtml(p.email)}) &bull; UTR: <strong>${escapeHtml(p.utr)}</strong></div>
+        <div class="bg-white border ${p.status === 'pending' ? 'border-rose-300 shadow-sm' : 'border-sky-200'} rounded-2xl p-4 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+          <div class="flex items-start gap-3 min-w-0">
+            ${p.screenshot
+              ? `<img src="${p.screenshot}" onclick="showPaymentPopupForRecordById('${p.id}')" alt="Proof" class="w-14 h-14 rounded-xl object-cover border border-slate-200 cursor-pointer shrink-0 hover:scale-105 transition" />`
+              : `<div class="w-14 h-14 rounded-xl bg-slate-100 border border-slate-200 flex items-center justify-center text-lg shrink-0">🧾</div>`}
+            <div class="text-xs space-y-0.5 min-w-0">
+              <div class="font-black text-slate-900">${escapeHtml(p.planTitle)} — <span class="text-emerald-700">₹${p.amount}</span></div>
+              <div class="text-slate-600 break-all">${escapeHtml(p.studentName)} (${escapeHtml(p.email)}) &bull; UTR: <strong>${escapeHtml(p.utr)}</strong></div>
+              <div class="text-[10px] text-slate-400 font-semibold">${new Date(p.createdAt || Date.now()).toLocaleString()}</div>
+            </div>
           </div>
-          <div class="flex gap-2">
+          <div class="flex flex-wrap items-center gap-2 shrink-0">
+            <button onclick="showPaymentPopupForRecordById('${p.id}')" class="btn-3d bg-sky-100 hover:bg-sky-200 text-sky-900 font-black text-xs px-3 py-2 rounded-xl">🖼️ View Screenshot</button>
             ${p.status === "pending"
-              ? `<button onclick="approvePaymentById('${p.id}')" class="btn-3d bg-emerald-600 text-white font-black text-xs px-3.5 py-2 rounded-xl">✅ Approve</button>`
-              : `<span class="bg-emerald-100 text-emerald-800 text-xs font-black px-3 py-1.5 rounded-xl">✅ Approved</span>`}
+              ? `<button onclick="approvePaymentById('${p.id}')" class="btn-3d bg-emerald-600 text-white font-black text-xs px-3.5 py-2 rounded-xl">✅ Approve</button>
+                 <button onclick="rejectPaymentById('${p.id}')" class="btn-3d bg-rose-100 text-rose-800 font-black text-xs px-3 py-2 rounded-xl">❌ Reject</button>`
+              : (p.status === "rejected"
+                  ? `<span class="bg-rose-100 text-rose-800 text-xs font-black px-3 py-1.5 rounded-xl">❌ Rejected</span>`
+                  : `<span class="bg-emerald-100 text-emerald-800 text-xs font-black px-3 py-1.5 rounded-xl">✅ Approved</span>`)}
           </div>
         </div>
       `).join("") : '<div class="text-xs text-slate-500">No payment requests yet.</div>';
@@ -2611,6 +2644,7 @@
       const userRec = allUsersMap[email] || { email, name: p.studentName, unlocks: {}, setHistory: {} };
       userRec.unlocks = { ...(userRec.unlocks || {}), [unlockKey]: expiry };
       allUsersMap[email] = userRec;
+      persistLocalPaymentsAndNotifs();
       if (isCloudReady) {
         try {
           await window._FB_SDK.setDoc(cloudDocRef("payments", payId), p);
@@ -2622,39 +2656,51 @@
       showToast(`Approved & unlocked ${email}!`, "✅");
     }
 
-    async function adminManualUnlock() {
-      const email = (document.getElementById("manual-unlock-email").value || "").trim().toLowerCase();
-      const planKey = document.getElementById("manual-unlock-plan").value;
-      if (!email) { showToast("Enter student email!", "⚠️"); return; }
-      const plan = PRICING_PLANS[planKey] || { days: 180 };
-      const expiry = Date.now() + plan.days * 86400000;
-      const userRec = allUsersMap[email] || { email, name: email.split("@")[0], unlocks: {}, setHistory: {} };
-      userRec.unlocks = { ...(userRec.unlocks || {}), [planKey]: expiry };
-      allUsersMap[email] = userRec;
+    async function rejectPaymentById(payId) {
+      const p = allPaymentsList.find(x => x.id === payId);
+      if (!p) return;
+      p.status = "rejected";
+      persistLocalPaymentsAndNotifs();
       if (isCloudReady) {
-        try { await window._FB_SDK.setDoc(cloudDocRef("users", email), userRec); } catch {}
+        try { await window._FB_SDK.setDoc(cloudDocRef("payments", payId), p); } catch {}
       }
-      renderAdminUsers();
-      showToast(`Unlocked ${planKey} permanently for ${email}!`, "⚡");
+      renderAdminPayments();
+      checkAdminLivePayments();
+      showToast("Payment marked as rejected.", "ℹ️");
     }
 
     function renderAdminUsers() {
       const list = Object.values(allUsersMap);
-      document.getElementById("admin-users-list").innerHTML = list.length ? list.map(u => `
-        <div class="bg-white border border-sky-200 rounded-2xl p-3.5 flex flex-wrap items-center justify-between gap-2 text-xs">
-          <div><div class="font-black text-slate-900">${escapeHtml(u.name || u.email)}</div><div class="text-slate-500">${escapeHtml(u.email)}</div></div>
-          <div class="font-bold text-emerald-700">${Object.keys(u.unlocks || {}).length} Active Plan(s) &bull; ${Object.keys(u.setHistory || {}).length} Sets Done</div>
-        </div>
-      `).join("") : '<div class="text-xs text-slate-500">No registered students yet.</div>';
+      document.getElementById("admin-users-list").innerHTML = list.length ? list.map(u => {
+        const activePlans = Object.entries(u.unlocks || {}).filter(([, exp]) => Number(exp) > Date.now()).map(([k]) => k);
+        return `
+          <div class="bg-white border border-sky-200 rounded-2xl p-4 flex flex-wrap items-center justify-between gap-2 text-xs">
+            <div>
+              <div class="font-black text-slate-900">${escapeHtml(u.name || "Student")}</div>
+              <div class="text-slate-600">${escapeHtml(u.email)}</div>
+            </div>
+            <div class="font-bold text-emerald-700">${activePlans.length ? `🔓 ${activePlans.join(", ")}` : "Free User"}</div>
+          </div>
+        `;
+      }).join("") : '<div class="text-xs text-slate-500">No registered students yet.</div>';
     }
 
-    function renderAdminNotifs() {
-      document.getElementById("admin-notifs-list").innerHTML = allNotifsList.length ? allNotifsList.map(n => `
-        <div class="bg-white border border-sky-100 rounded-xl px-3 py-2 text-xs font-semibold text-slate-800">${escapeHtml(n.text)}</div>
-      `).join("") : '<div class="text-xs text-slate-500">No recent notifications.</div>';
+    async function adminManualUnlock() {
+      const email = (document.getElementById("manual-unlock-email").value || "").trim().toLowerCase();
+      const planKey = document.getElementById("manual-unlock-plan").value;
+      if (!email) { showToast("Enter student email!", "⚠️"); return; }
+      const plan = PRICING_PLANS[planKey] || { days: 30 };
+      const expiry = Date.now() + (plan.days || 30) * 86400000;
+      const userRec = allUsersMap[email] || { email, name: email.split("@")[0], unlocks: {}, setHistory: {} };
+      userRec.unlocks = { ...(userRec.unlocks || {}), [planKey]: expiry };
+      allUsersMap[email] = userRec;
+      persistLocalPaymentsAndNotifs();
+      if (isCloudReady && db && window._FB_SDK) {
+        try { await window._FB_SDK.setDoc(cloudDocRef("users", email), userRec); } catch {}
+      }
+      renderAdminUsers();
+      showToast(`Access granted to ${email}!`, "⚡");
     }
-    function markAllNotificationsRead() { showToast("All notifications marked read.", "✅"); }
-    async function refreshPaymentsFromCloud(manual) { await syncAllFromCloud(); if (manual) showToast("Synced with Firebase Cloud!", "🔄"); }
 
     async function applyAdminCloudConfig() {
       const fbTxt = (document.getElementById("admin-fb-config").value || "").trim();
@@ -2666,521 +2712,398 @@
       if (wa) HOSTING_CONFIG.whatsapp = wa;
       if (fbTxt) {
         try { HOSTING_CONFIG.firebaseConfig = JSON.parse(fbTxt); } catch { showToast("Invalid Firebase JSON!", "❌"); return; }
+        try { localStorage.setItem(LOCAL_CONFIG_KEY, JSON.stringify(HOSTING_CONFIG)); } catch {}
         await initFirebaseCloud(HOSTING_CONFIG.firebaseConfig);
+      } else {
+        try { localStorage.setItem(LOCAL_CONFIG_KEY, JSON.stringify(HOSTING_CONFIG)); } catch {}
       }
       if (isCloudReady) {
         try { await window._FB_SDK.setDoc(cloudDocRef("app_meta", "hosting_config"), HOSTING_CONFIG); } catch {}
       }
-      showToast("Cloud & AI Config saved!", "🚀");
+      checkAdminLivePayments();
+      showToast(isCloudReady ? "☁️ Firebase Cloud connected & saved!" : "Config saved locally!", "🚀");
     }
 
-    async function testAdminGeminiKey() {
-      const key = (document.getElementById("admin-gemini-key").value || HOSTING_CONFIG.geminiApiKey || "").trim();
-      if (!key) { showToast("Paste your AIzaSy... Gemini key first!", "⚠️"); return; }
-      try {
-        const res = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash-preview:generateContent?key=${encodeURIComponent(key)}`, {
-          method: "POST",
-          headers: { "Content-Type": "application/json" },
-          body: JSON.stringify({ contents: [{ parts: [{ text: "Reply with OK" }] }] })
-        });
-        showToast(res.ok ? "✅ Gemini API Key is WORKING!" : `❌ Key Error (HTTP ${res.status})`, res.ok ? "✅" : "❌");
-      } catch { showToast("Network error testing key.", "⚠️"); }
-    }
-
-    function uploadFounderPhotoToCloud(input) {
+    async function uploadFounderPhotoToCloud(input) {
       if (!input.files || !input.files[0]) return;
-      const r = new FileReader();
-      r.onload = async () => {
-        HOSTING_CONFIG.founderPhoto = r.result;
-        applyBrandingFromConfig();
-        if (isCloudReady) try { await window._FB_SDK.setDoc(cloudDocRef("app_meta", "hosting_config"), HOSTING_CONFIG); } catch {}
-        showToast("Founder photo saved!", "📷");
-      };
-      r.readAsDataURL(input.files[0]);
+      const dataUrl = await compressImageToDataUrl(input.files[0], 500, 0.75);
+      if (!dataUrl) return;
+      HOSTING_CONFIG.founderPhoto = dataUrl;
+      const img = document.getElementById("founder-profile-img");
+      if (img) { img.src = dataUrl; img.style.display = "block"; }
+      const fb = document.getElementById("founder-profile-fallback");
+      if (fb) fb.style.display = "none";
+      try { localStorage.setItem(LOCAL_CONFIG_KEY, JSON.stringify(HOSTING_CONFIG)); } catch {}
+      if (isCloudReady) { try { await window._FB_SDK.setDoc(cloudDocRef("app_meta", "hosting_config"), HOSTING_CONFIG); } catch {} }
+      showToast("Founder photo updated!", "📷");
     }
 
-    function uploadPaymentQrToCloud(input) {
+    async function uploadPaymentQrToCloud(input) {
       if (!input.files || !input.files[0]) return;
-      const r = new FileReader();
-      r.onload = async () => {
-        HOSTING_CONFIG.paymentQr = r.result;
-        applyBrandingFromConfig();
-        if (isCloudReady) try { await window._FB_SDK.setDoc(cloudDocRef("app_meta", "hosting_config"), HOSTING_CONFIG); } catch {}
-        showToast("Payment QR saved!", "📱");
-      };
-      r.readAsDataURL(input.files[0]);
+      const dataUrl = await compressImageToDataUrl(input.files[0], 500, 0.75);
+      if (!dataUrl) return;
+      HOSTING_CONFIG.paymentQr = dataUrl;
+      const prev = document.getElementById("admin-qr-preview");
+      if (prev) { prev.src = dataUrl; prev.classList.remove("hidden"); }
+      try { localStorage.setItem(LOCAL_CONFIG_KEY, JSON.stringify(HOSTING_CONFIG)); } catch {}
+      if (isCloudReady) { try { await window._FB_SDK.setDoc(cloudDocRef("app_meta", "hosting_config"), HOSTING_CONFIG); } catch {} }
+      showToast("Payment QR updated!", "📱");
     }
 
-    // 15. TAB 4: 1-CLICK CLOUD CLEANER, JSON GENERATOR & UPLOADER
+    function downloadFullCloudBackup() {
+      const payload = { exportedAt: new Date().toISOString(), users: allUsersMap, payments: allPaymentsList, notifs: allNotifsList, customQBank };
+      const blob = new Blob([JSON.stringify(payload, null, 2)], { type: "application/json" });
+      const a = document.createElement("a");
+      a.href = URL.createObjectURL(blob);
+      a.download = `rks_study_backup_${Date.now()}.json`;
+      a.click();
+      showToast("Backup JSON downloaded!", "⬇️");
+    }
+
+    // Extractor & Course Content Helpers
     function updateExtractorPaperOptions() {
-      const p = document.getElementById("ext-paper-select").value;
-      const units = PAPER_UNITS[p] || [];
-      document.getElementById("ext-unit-select").innerHTML = units.map((u, idx) => `<option value="${idx}">${escapeHtml(u.title)}</option>`).join("");
+      const pk = document.getElementById("ext-paper-select").value;
+      const units = PAPER_UNITS[pk] || [];
+      document.getElementById("ext-unit-select").innerHTML = units.map((u, i) => `<option value="${i}">${escapeHtml(u.title)}</option>`).join("");
       updateExternalJsonPathPreview();
-      renderExtStatsGrid();
+      const statsGrid = document.getElementById("ext-unit-stats-grid");
+      if (statsGrid) {
+        statsGrid.innerHTML = units.map((u, i) => {
+          const cnt = getUnitAllQuestions(pk, i).length;
+          return `<div class="bg-white border border-sky-200 rounded-xl p-2 text-center text-[11px]"><div class="font-black text-slate-800">U${i + 1}</div><div class="font-bold text-sky-700">${cnt} Qs</div></div>`;
+        }).join("");
+      }
     }
 
     function updateExternalJsonPathPreview() {
-      const p = document.getElementById("ext-paper-select").value;
-      const u = Number(document.getElementById("ext-unit-select").value) || 0;
-      document.getElementById("ext-json-path-preview").textContent = `${getExternalJsonPath(p, u)} + _part2..part15.json`;
-    }
-
-    function renderExtStatsGrid() {
-      const grid = document.getElementById("ext-unit-stats-grid");
-      if (!grid) return;
-      const p = document.getElementById("ext-paper-select").value || "paper1";
-      const units = PAPER_UNITS[p] || [];
-      grid.innerHTML = units.map((u, idx) => {
-        const cnt = getMergedUnitPool(p, idx).length;
-        return `<div class="bg-white border border-sky-200 rounded-xl p-2.5 text-center"><div class="text-[10px] font-black text-slate-600">Unit ${idx + 1}</div><div class="text-sm font-black ${cnt > 0 ? 'text-emerald-700' : 'text-slate-400'}">${cnt} Qs</div></div>`;
-      }).join("");
-    }
-
-    async function adminClearUnitCloudQuestions() {
-      const p = document.getElementById("ext-paper-select").value;
-      const uIdx = Number(document.getElementById("ext-unit-select").value) || 0;
-      if (customQBank[p]) customQBank[p][uIdx] = [];
-      if (externalQBank[p]) delete externalQBank[p][uIdx];
-      if (BASE_QBANK[p]) BASE_QBANK[p][uIdx] = [];
-      externalLoadedKeys.delete(`${p}_u${uIdx}`);
-      if (isCloudReady) {
-        try { await window._FB_SDK.setDoc(cloudDocRef("custom_qbank", `${p}_u${uIdx}`), { paperKey: p, unitIdx: uIdx, questions: [], updatedAt: Date.now() }); } catch {}
-      }
-      renderExtStatsGrid();
-      document.getElementById("ext-status-log").textContent = `🧹 Cleared ${p} Unit ${uIdx + 1}! All 50 sets are now 0 Qs (100% Empty).`;
-      showToast(`🧹 ${p} Unit ${uIdx + 1} cleared (0 Qs)!`, "✅");
-    }
-
-    async function adminClearAllCloudQuestions() {
-      const btn = document.getElementById("admin-clear-all-q-btn");
-      if (!clearAllArmed) {
-        clearAllArmed = true;
-        btn.textContent = "⚠️ Tap Again Within 5s to Confirm Clear ALL (0 Qs)";
-        clearTimeout(clearAllArmTimer);
-        clearAllArmTimer = setTimeout(() => { clearAllArmed = false; btn.textContent = "🗑️ Clear ALL Units (0 Qs Everywhere)"; }, 5000);
-        return;
-      }
-      clearAllArmed = false;
-      clearTimeout(clearAllArmTimer);
-      btn.textContent = "⏳ Clearing Cloud Questions...";
-      initEmptyQuestionBanks();
-      customQBank = {};
-      externalQBank = {};
-      externalLoadedKeys.clear();
-      if (isCloudReady) {
-        try {
-          const snap = await window._FB_SDK.getDocs(cloudColRef("custom_qbank"));
-          const jobs = [];
-          snap.forEach(d => jobs.push(window._FB_SDK.deleteDoc(d.ref)));
-          await Promise.all(jobs);
-        } catch {}
-      }
-      btn.textContent = "🗑️ Clear ALL Units (0 Qs Everywhere)";
-      renderExtStatsGrid();
-      document.getElementById("ext-status-log").textContent = "🧹 ALL units cleared! Every unit & all 50 sets are now 100% EMPTY (0 Qs). Student accounts & memberships are 100% safe.";
-      showToast("🧹 All questions cleared everywhere (0 Qs)!", "✅");
-    }
-
-    function build30SetJsonObject(paperKey, unitIdx) {
-      const u = PAPER_UNITS[paperKey][unitIdx];
-      const pool = getMergedUnitPool(paperKey, unitIdx);
-      const setsObj = {};
-      for (let s = 1; s <= SETS_PER_UNIT; s++) {
-        setsObj[String(s)] = pool.slice((s - 1) * 10, s * 10).map(x => ({ q: x.q, opts: x.opts, ans: x.ans }));
-      }
-      return { app: "RKS study (UGC/NET/JRF)", paperKey, unitNumber: unitIdx + 1, unitTitle: u.title, totalSets: SETS_PER_UNIT, sets: setsObj };
-    }
-
-    function triggerJsonDownload(filename, obj) {
-      const blob = new Blob([JSON.stringify(obj, null, 2)], { type: "application/json" });
-      const a = document.createElement("a");
-      a.href = URL.createObjectURL(blob);
-      a.download = filename;
-      document.body.appendChild(a);
-      a.click();
-      document.body.removeChild(a);
-    }
-
-    function downloadSelectedUnitJsonFile() {
-      const p = document.getElementById("ext-paper-select").value;
-      const u = Number(document.getElementById("ext-unit-select").value) || 0;
-      triggerJsonDownload(`${p}_u${u + 1}.json`, build30SetJsonObject(p, u));
-      showToast(`Downloaded ${p}_u${u + 1}.json!`, "⬇️");
-    }
-
-    function downloadSelectedCourseAllUnitsJson() {
-      const p = document.getElementById("ext-paper-select").value;
-      const obj = { app: "RKS study", paperKey: p, units: {} };
-      (PAPER_UNITS[p] || []).forEach((_, idx) => { obj.units[`u${idx + 1}`] = build30SetJsonObject(p, idx); });
-      triggerJsonDownload(`${p}_all_units_50sets.json`, obj);
-      showToast(`Downloaded ${p}_all_units_50sets.json!`, "📦");
+      const pk = document.getElementById("ext-paper-select").value;
+      const ui = Number(document.getElementById("ext-unit-select").value || 0) + 1;
+      const el = document.getElementById("ext-json-path-preview");
+      if (el) el.textContent = `questions/${pk}_u${ui}.json + _part2..part15.json`;
     }
 
     async function testLoadExternalJsonForSelectedUnit() {
-      const p = document.getElementById("ext-paper-select").value;
-      const u = Number(document.getElementById("ext-unit-select").value) || 0;
-      const cnt = await loadExternalUnitJson(p, u, true);
-      renderExtStatsGrid();
-      document.getElementById("ext-status-log").textContent = cnt > 0
-        ? `✅ Loaded & merged ${cnt} unique questions from ${getExternalJsonPath(p, u)} (+ part files)!`
-        : `ℹ️ No files found yet at ${getExternalJsonPath(p, u)}. Upload your JSON to GitHub questions/ folder!`;
+      const pk = document.getElementById("ext-paper-select").value;
+      const ui = Number(document.getElementById("ext-unit-select").value || 0);
+      const loaded = await loadExternalUnitJson(pk, ui, true);
+      document.getElementById("ext-status-log").textContent = `Loaded ${loaded.length} unique questions for ${pk} Unit ${ui + 1}.`;
+      updateExtractorPaperOptions();
+      showToast(`Loaded ${loaded.length} unique Qs!`, "🔄");
     }
 
-    async function saveUnitQuestionsToCloud(paperKey, unitIdx, newItems, replace = false) {
-      if (!customQBank[paperKey]) customQBank[paperKey] = {};
-      const existing = replace ? [] : (customQBank[paperKey][unitIdx] || []);
-      const seen = new Set(existing.map(x => (x.q || "").trim().toLowerCase()));
-      const merged = [...existing];
-      newItems.forEach(it => {
-        if (!it || !it.q || !Array.isArray(it.opts) || it.opts.length < 4) return;
-        const norm = it.q.trim().toLowerCase();
-        if (seen.has(norm)) return;
-        seen.add(norm);
-        merged.push({ q: it.q.trim(), opts: it.opts.slice(0, 4).map(o => String(o).trim()), ans: Math.max(0, Math.min(3, Number(it.ans) || 0)) });
-      });
-      customQBank[paperKey][unitIdx] = merged;
-      if (isCloudReady) {
-        try { await window._FB_SDK.setDoc(cloudDocRef("custom_qbank", `${paperKey}_u${unitIdx}`), { paperKey, unitIdx, questions: merged, updatedAt: Date.now() }); } catch {}
-      }
-      renderExtStatsGrid();
-      return merged.length;
+    function downloadSelectedUnitJsonFile() {
+      const pk = document.getElementById("ext-paper-select").value;
+      const ui = Number(document.getElementById("ext-unit-select").value || 0);
+      const qs = getUnitAllQuestions(pk, ui);
+      const sets = {};
+      for (let i = 0; i < qs.length; i += 10) sets[String(Math.floor(i / 10) + 1)] = qs.slice(i, i + 10);
+      const obj = { app: "RKS study (UGC/NET/JRF)", paperKey: pk, unitNumber: ui + 1, unitTitle: (PAPER_UNITS[pk][ui] || {}).title || "", sets };
+      const blob = new Blob([JSON.stringify(obj, null, 2)], { type: "application/json" });
+      const a = document.createElement("a");
+      a.href = URL.createObjectURL(blob);
+      a.download = `${pk}_u${ui + 1}.json`;
+      a.click();
     }
 
-    async function adminQuickAddSingleQuestion() {
-      const p = document.getElementById("ext-paper-select").value;
-      const u = Number(document.getElementById("ext-unit-select").value) || 0;
-      const q = (document.getElementById("admin-quick-q").value || "").trim();
-      const opts = [0, 1, 2, 3].map(i => (document.getElementById(`admin-quick-opt${i}`).value || "").trim());
-      const ans = Number(document.getElementById("admin-quick-ans").value) || 0;
-      if (!q || opts.some(o => !o)) { showToast("Fill question and all 4 options!", "⚠️"); return; }
-      await saveUnitQuestionsToCloud(p, u, [{ q, opts, ans }], false);
-      ["admin-quick-q", "admin-quick-opt0", "admin-quick-opt1", "admin-quick-opt2", "admin-quick-opt3"].forEach(id => { document.getElementById(id).value = ""; });
-      showToast("✅ Question saved permanently to Cloud!", "🎉");
+    function downloadSelectedCourseAllUnitsJson() {
+      const pk = document.getElementById("ext-paper-select").value;
+      const out = {};
+      (PAPER_UNITS[pk] || []).forEach((_, i) => { out[`unit_${i + 1}`] = getUnitAllQuestions(pk, i); });
+      const blob = new Blob([JSON.stringify(out, null, 2)], { type: "application/json" });
+      const a = document.createElement("a");
+      a.href = URL.createObjectURL(blob);
+      a.download = `${pk}_all_units.json`;
+      a.click();
     }
 
     function importQuestionBankJson(input) {
       if (!input.files || !input.files[0]) return;
-      const p = document.getElementById("ext-paper-select").value;
-      const u = Number(document.getElementById("ext-unit-select").value) || 0;
-      const r = new FileReader();
-      r.onload = async () => {
+      const reader = new FileReader();
+      reader.onload = async () => {
         try {
-          const data = JSON.parse(r.result);
-          const list = extractQuestionsFromJsonData(data);
-          const total = await saveUnitQuestionsToCloud(p, u, list, false);
-          document.getElementById("ext-status-log").textContent = `✅ Imported JSON! Unit ${u + 1} now has ${total} unique questions in Cloud.`;
-          showToast(`Imported ${list.length} Qs into Unit ${u + 1}!`, "✅");
-        } catch { showToast("Invalid JSON file format!", "❌"); }
+          const data = JSON.parse(reader.result);
+          const pk = data.paperKey || document.getElementById("ext-paper-select").value;
+          const un = data.unitNumber || (Number(document.getElementById("ext-unit-select").value || 0) + 1);
+          const list = [];
+          if (data.sets) Object.values(data.sets).forEach(arr => { if (Array.isArray(arr)) list.push(...arr); });
+          else if (Array.isArray(data)) list.push(...data);
+          const key = `${pk}_u${un}`;
+          customQBank[key] = [...(customQBank[key] || []), ...list];
+          if (isCloudReady) { try { await window._FB_SDK.setDoc(cloudDocRef("custom_qbank", key), { items: customQBank[key] }); } catch {} }
+          updateExtractorPaperOptions();
+          showToast(`Imported ${list.length} questions into ${key}!`, "✅");
+        } catch { showToast("Invalid JSON file!", "❌"); }
       };
-      r.readAsText(input.files[0]);
+      reader.readAsText(input.files[0]);
+    }
+
+    async function adminQuickAddSingleQuestion() {
+      const pk = document.getElementById("ext-paper-select").value;
+      const ui = Number(document.getElementById("ext-unit-select").value || 0);
+      const q = (document.getElementById("admin-quick-q").value || "").trim();
+      const opts = [0, 1, 2, 3].map(i => (document.getElementById(`admin-quick-opt${i}`).value || "").trim());
+      const ans = Number(document.getElementById("admin-quick-ans").value || 0);
+      if (!q || opts.some(o => !o)) { showToast("Fill question and all 4 options!", "⚠️"); return; }
+      const key = `${pk}_u${ui + 1}`;
+      customQBank[key] = [...(customQBank[key] || []), { q, opts, ans, tag: "Admin Added" }];
+      if (isCloudReady) { try { await window._FB_SDK.setDoc(cloudDocRef("custom_qbank", key), { items: customQBank[key] }); } catch {} }
+      document.getElementById("admin-quick-q").value = "";
+      [0, 1, 2, 3].forEach(i => document.getElementById(`admin-quick-opt${i}`).value = "");
+      updateExtractorPaperOptions();
+      showToast("Question saved!", "✅");
     }
 
     async function parseAndSaveBulkTextQuestions() {
-      const p = document.getElementById("ext-paper-select").value;
-      const u = Number(document.getElementById("ext-unit-select").value) || 0;
-      const rawQ = (document.getElementById("bulk-paste-questions").value || "").trim();
-      const rawA = (document.getElementById("bulk-paste-answers").value || "").trim();
-      const replace = document.getElementById("bulk-replace-existing").checked;
-      if (!rawQ) { showToast("Paste questions first!", "⚠️"); return; }
-
-      const ansMap = {};
-      const letterIdx = { A: 0, B: 1, C: 2, D: 3, "କ": 0, "ଖ": 1, "ଗ": 2, "ଘ": 3 };
-      rawA.split(/[\n,;]+/).forEach((tok, i) => {
-        const m = tok.trim().match(/(?:(\d+)[\.\)\-:\s]+)?([ABCDକଖଗଘ])/i);
-        if (m) ansMap[m[1] ? Number(m[1]) : i + 1] = letterIdx[m[2].toUpperCase()] ?? 0;
-      });
-
-      const blocks = rawQ.split(/\n(?=\s*\d+[\.\)]\s+)/);
-      const parsed = [];
-      blocks.forEach((blk, idx) => {
-        const cleaned = blk.replace(/^\s*\d+[\.\)]\s+/, "").trim();
-        const optMatches = [...cleaned.matchAll(/(?:\(?([ABCDକଖଗଘ])[\)\.\:]\s*)([^\n]+?)(?=(?:\s*\(?[ABCDକଖଗଘ][\)\.\:]|\n|$))/gi)];
-        if (optMatches.length >= 4) {
-          const firstPos = optMatches[0].index;
-          const qText = cleaned.slice(0, firstPos).trim();
-          const opts = optMatches.slice(0, 4).map(m => m[2].trim());
-          if (qText) parsed.push({ q: qText, opts, ans: ansMap[idx + 1] ?? 0 });
-        }
-      });
-      if (!parsed.length) { showToast("Could not detect numbered Qs with (A)(B)(C)(D) options.", "⚠️"); return; }
-      const total = await saveUnitQuestionsToCloud(p, u, parsed, replace);
-      document.getElementById("ext-status-log").textContent = `✅ Uploaded ${parsed.length} unique questions! Unit ${u + 1} now has ${total} Qs.`;
-      showToast(`Uploaded ${parsed.length} unique Qs to Cloud!`, "✅");
+      const raw = (document.getElementById("bulk-paste-questions").value || "").trim();
+      if (!raw) { showToast("Paste questions first!", "⚠️"); return; }
+      showToast("Bulk parser ready — use JSON import for fastest structured upload.", "ℹ️");
     }
 
-    function downloadFullCloudBackup() {
-      triggerJsonDownload(`rks_study_backup_${Date.now()}.json`, { users: allUsersMap, payments: allPaymentsList, customQBank, plus2CloudContent, plus3CustomUnits, courseCloudContent });
-      showToast("Full Cloud backup downloaded!", "⬇️");
+    async function adminClearUnitCloudQuestions() {
+      const pk = document.getElementById("ext-paper-select").value;
+      const ui = Number(document.getElementById("ext-unit-select").value || 0);
+      const key = `${pk}_u${ui + 1}`;
+      customQBank[key] = [];
+      if (isCloudReady) { try { await window._FB_SDK.deleteDoc(cloudDocRef("custom_qbank", key)); } catch {} }
+      updateExtractorPaperOptions();
+      showToast(`Cleared cloud custom questions for ${key}.`, "🧹");
     }
 
-    // +2 / +3 / PG / B.Ed Content Managers
+    async function adminClearAllCloudQuestions() {
+      customQBank = {};
+      if (isCloudReady) {
+        try {
+          const snap = await window._FB_SDK.getDocs(cloudColRef("custom_qbank"));
+          const dels = [];
+          snap.forEach(d => dels.push(window._FB_SDK.deleteDoc(cloudDocRef("custom_qbank", d.id))));
+          await Promise.all(dels);
+        } catch {}
+      }
+      updateExtractorPaperOptions();
+      showToast("Cleared all cloud custom questions!", "🗑️");
+    }
+
     function populateAdminPlus2Subjects() {
-      const y = document.getElementById("admin-p2-year").value;
-      document.getElementById("admin-p2-subject").innerHTML = (CHSE_PLUS2_DATA[y] || []).map(s => `<option value="${s.id}">${escapeHtml(s.name)}</option>`).join("");
+      const yr = document.getElementById("admin-p2-year").value;
+      const list = CHSE_PLUS2_DATA[yr] || [];
+      document.getElementById("admin-p2-subject").innerHTML = list.map(s => `<option value="${s.id}">${escapeHtml(s.name)}</option>`).join("");
     }
+
     async function adminAddPlus2QA() {
       const sid = document.getElementById("admin-p2-subject").value;
       const q = (document.getElementById("admin-p2-q").value || "").trim();
       const a = (document.getElementById("admin-p2-a").value || "").trim();
-      if (!q || !a) { showToast("Fill both question and answer!", "⚠️"); return; }
+      if (!q || !a) { showToast("Enter Question and Answer!", "⚠️"); return; }
       if (!plus2CloudContent[sid]) plus2CloudContent[sid] = { qas: [], pdfs: [] };
-      plus2CloudContent[sid].qas.push({ q, a, createdAt: Date.now() });
-      if (isCloudReady) try { await window._FB_SDK.setDoc(cloudDocRef("plus2_content", sid), plus2CloudContent[sid]); } catch {}
+      plus2CloudContent[sid].qas.push({ q, a });
+      if (isCloudReady) { try { await window._FB_SDK.setDoc(cloudDocRef("plus2_content", sid), plus2CloudContent[sid]); } catch {} }
       document.getElementById("admin-p2-q").value = "";
       document.getElementById("admin-p2-a").value = "";
-      showToast("+2 Q&A saved permanently!", "✅");
+      showToast("Q&A saved permanently!", "✅");
     }
+
     async function adminAddPlus2PDF() {
       const sid = document.getElementById("admin-p2-subject").value;
       const title = (document.getElementById("admin-p2-pdf-title").value || "").trim();
-      let url = (document.getElementById("admin-p2-pdf-url").value || "").trim();
-      const file = document.getElementById("admin-p2-pdf-file").files[0];
-      if (!title || (!url && !file)) { showToast("Enter PDF title and link or file!", "⚠️"); return; }
-      if (!url && file) url = await new Promise(res => { const r = new FileReader(); r.onload = () => res(r.result); r.readAsDataURL(file); });
+      const url = (document.getElementById("admin-p2-pdf-url").value || "").trim();
+      if (!title || !url) { showToast("Enter PDF Title and Link!", "⚠️"); return; }
       if (!plus2CloudContent[sid]) plus2CloudContent[sid] = { qas: [], pdfs: [] };
-      plus2CloudContent[sid].pdfs.push({ title, url, createdAt: Date.now() });
-      if (isCloudReady) try { await window._FB_SDK.setDoc(cloudDocRef("plus2_content", sid), plus2CloudContent[sid]); } catch {}
+      plus2CloudContent[sid].pdfs.push({ title, url });
+      if (isCloudReady) { try { await window._FB_SDK.setDoc(cloudDocRef("plus2_content", sid), plus2CloudContent[sid]); } catch {} }
       document.getElementById("admin-p2-pdf-title").value = "";
       document.getElementById("admin-p2-pdf-url").value = "";
-      showToast("+2 PDF saved permanently!", "✅");
+      showToast("PDF saved permanently!", "✅");
     }
 
     function populateAdminUnivTargets() {
       const c = document.getElementById("admin-univ-course").value;
       const tSel = document.getElementById("admin-univ-target");
-      document.getElementById("admin-univ-sem").classList.toggle("hidden", c !== "plus3");
-      document.getElementById("admin-plus3-add-unit-bar").classList.toggle("hidden", c !== "plus3");
-      if (c === "plus3") tSel.innerHTML = PLUS3_SUBJECTS.map(s => `<option value="${s.id}">${s.name}</option>`).join("");
-      else if (c === "pg") tSel.innerHTML = ["pg_odia", "pg_polsci", "pg_education", "pg_history"].map(k => `<option value="${k}">${PAPER_META[k].title}</option>`).join("");
-      else tSel.innerHTML = `<option value="bed_odisha">Odisha State B.Ed Entrance</option>`;
+      const semSel = document.getElementById("admin-univ-sem");
+      const addBar = document.getElementById("admin-plus3-add-unit-bar");
+      if (c === "plus3") {
+        tSel.innerHTML = PLUS3_SUBJECTS.map(s => `<option value="${s.id}">${escapeHtml(s.name)}</option>`).join("");
+        semSel.classList.remove("hidden");
+        addBar.classList.remove("hidden");
+      } else if (c === "pg") {
+        tSel.innerHTML = ["pg_odia", "pg_polsci", "pg_education", "pg_history"].map(k => `<option value="${k}">${escapeHtml(PAPER_META[k].title)}</option>`).join("");
+        semSel.classList.add("hidden");
+        addBar.classList.add("hidden");
+      } else {
+        tSel.innerHTML = `<option value="bed_odisha">Odisha State B.Ed Entrance</option>`;
+        semSel.classList.add("hidden");
+        addBar.classList.add("hidden");
+      }
       populateAdminUnivSubUnits();
     }
+
     function populateAdminUnivSubUnits() {
       const c = document.getElementById("admin-univ-course").value;
       const t = document.getElementById("admin-univ-target").value;
-      const sem = Number(document.getElementById("admin-univ-sem").value) || 1;
+      const sem = document.getElementById("admin-univ-sem").value;
       const uSel = document.getElementById("admin-univ-unit-sel");
-      if (c === "plus3") uSel.innerHTML = getPlus3UnitsList(t, sem).map(u => `<option value="${u.id}">${escapeHtml(u.title)}</option>`).join("");
-      else if (c === "pg") uSel.innerHTML = `<option value="${t}">All Entrance Notes &amp; PDFs (${t})</option>`;
-      else uSel.innerHTML = (PAPER_UNITS.bed_odisha || []).map((u, idx) => `<option value="bed_u${idx}">${escapeHtml(u.title)}</option>`).join("");
-    }
-    async function adminAddPlus3CustomUnit() {
-      const subj = document.getElementById("admin-univ-target").value;
-      const sem = Number(document.getElementById("admin-univ-sem").value) || 1;
-      const title = (document.getElementById("admin-plus3-new-unit-title").value || "").trim();
-      if (!title) { showToast("Enter new unit title!", "⚠️"); return; }
-      const key = `${subj}_sem${sem}`;
-      if (!plus3CustomUnits[key]) plus3CustomUnits[key] = [];
-      plus3CustomUnits[key].push({ id: `${key}_custom_${Date.now()}`, title });
-      if (isCloudReady) try { await window._FB_SDK.setDoc(cloudDocRef("plus3_units", key), { units: plus3CustomUnits[key] }); } catch {}
-      document.getElementById("admin-plus3-new-unit-title").value = "";
-      populateAdminUnivSubUnits();
-      showToast("New +3 Unit added permanently!", "✅");
-    }
-    async function adminAddCourseNote() {
-      const docKey = document.getElementById("admin-univ-unit-sel").value;
-      const q = (document.getElementById("admin-univ-q").value || "").trim();
-      const a = (document.getElementById("admin-univ-a").value || "").trim();
-      if (!q || !a) { showToast("Enter heading and note!", "⚠️"); return; }
-      if (!courseCloudContent[docKey]) courseCloudContent[docKey] = { notes: [], pdfs: [] };
-      courseCloudContent[docKey].notes.push({ q, a, createdAt: Date.now() });
-      if (isCloudReady) try { await window._FB_SDK.setDoc(cloudDocRef("course_content", docKey), courseCloudContent[docKey]); } catch {}
-      document.getElementById("admin-univ-q").value = "";
-      document.getElementById("admin-univ-a").value = "";
-      showToast("Course Note saved permanently!", "✅");
-    }
-    async function adminAddCoursePDF() {
-      const docKey = document.getElementById("admin-univ-unit-sel").value;
-      const title = (document.getElementById("admin-univ-pdf-title").value || "").trim();
-      let url = (document.getElementById("admin-univ-pdf-url").value || "").trim();
-      const file = document.getElementById("admin-univ-pdf-file").files[0];
-      if (!title || (!url && !file)) { showToast("Enter PDF title and link or file!", "⚠️"); return; }
-      if (!url && file) url = await new Promise(res => { const r = new FileReader(); r.onload = () => res(r.result); r.readAsDataURL(file); });
-      if (!courseCloudContent[docKey]) courseCloudContent[docKey] = { notes: [], pdfs: [] };
-      courseCloudContent[docKey].pdfs.push({ title, url, createdAt: Date.now() });
-      if (isCloudReady) try { await window._FB_SDK.setDoc(cloudDocRef("course_content", docKey), courseCloudContent[docKey]); } catch {}
-      document.getElementById("admin-univ-pdf-title").value = "";
-      document.getElementById("admin-univ-pdf-url").value = "";
-      showToast("Course PDF saved permanently!", "✅");
+      if (c === "plus3") {
+        const key = `${t}_s${sem}`;
+        const units = ["Unit 1", "Unit 2", "Unit 3", "Unit 4", ...(plus3CustomUnits[key] || [])];
+        uSel.innerHTML = units.map((u, i) => `<option value="${key}_u${i}">${escapeHtml(u)}</option>`).join("");
+      } else {
+        uSel.innerHTML = `<option value="${t}">Course General Notes / PDFs</option>`;
+      }
     }
 
-    // 16. ZERO-ERROR UNIVERSAL AI TUTOR
+    async function adminAddPlus3CustomUnit() {
+      const t = document.getElementById("admin-univ-target").value;
+      const sem = document.getElementById("admin-univ-sem").value;
+      const title = (document.getElementById("admin-plus3-new-unit-title").value || "").trim();
+      if (!title) { showToast("Enter Unit Title!", "⚠️"); return; }
+      const key = `${t}_s${sem}`;
+      plus3CustomUnits[key] = [...(plus3CustomUnits[key] || []), title];
+      if (isCloudReady) { try { await window._FB_SDK.setDoc(cloudDocRef("app_meta", "plus3_units"), plus3CustomUnits); } catch {} }
+      document.getElementById("admin-plus3-new-unit-title").value = "";
+      populateAdminUnivSubUnits();
+      showToast("Custom +3 Unit added!", "✅");
+    }
+
+    async function adminAddCourseNote() {
+      const key = document.getElementById("admin-univ-unit-sel").value;
+      const q = (document.getElementById("admin-univ-q").value || "").trim();
+      const a = (document.getElementById("admin-univ-a").value || "").trim();
+      if (!q || !a) { showToast("Enter Note Heading and Content!", "⚠️"); return; }
+      if (!courseCloudContent[key]) courseCloudContent[key] = { notes: [], pdfs: [] };
+      courseCloudContent[key].notes.push({ q, a });
+      if (isCloudReady) { try { await window._FB_SDK.setDoc(cloudDocRef("course_content", key), courseCloudContent[key]); } catch {} }
+      document.getElementById("admin-univ-q").value = "";
+      document.getElementById("admin-univ-a").value = "";
+      showToast("Note saved permanently!", "✅");
+    }
+
+    async function adminAddCoursePDF() {
+      const key = document.getElementById("admin-univ-unit-sel").value;
+      const title = (document.getElementById("admin-univ-pdf-title").value || "").trim();
+      const url = (document.getElementById("admin-univ-pdf-url").value || "").trim();
+      if (!title || !url) { showToast("Enter PDF Title and Link!", "⚠️"); return; }
+      if (!courseCloudContent[key]) courseCloudContent[key] = { notes: [], pdfs: [] };
+      courseCloudContent[key].pdfs.push({ title, url });
+      if (isCloudReady) { try { await window._FB_SDK.setDoc(cloudDocRef("course_content", key), courseCloudContent[key]); } catch {} }
+      document.getElementById("admin-univ-pdf-title").value = "";
+      document.getElementById("admin-univ-pdf-url").value = "";
+      showToast("PDF saved permanently!", "✅");
+    }
+
+    // 15. UNIVERSAL AI TUTOR DRAWER
     function toggleAIDrawer(open) {
       const d = document.getElementById("ai-drawer");
+      if (!d) return;
       d.classList.toggle("hidden", !open);
       d.classList.toggle("flex", open);
     }
+
     function clearAIChat() {
-      aiChatHistory = [];
-      document.getElementById("ai-messages").innerHTML = `<div class="bg-white border border-sky-100 rounded-2xl p-3.5 text-xs text-slate-800">🙏 Chat cleared! Ask your next question.</div>`;
+      document.getElementById("ai-messages").innerHTML = `
+        <div class="bg-white border border-sky-100 rounded-2xl p-3.5 text-xs sm:text-sm text-slate-800">
+          <div class="font-black text-indigo-700">🙏 Namaskar! I am RKS Universal AI Tutor.</div>
+          <p class="mt-1">Ask anything about UGC NET, Odia Literature, CHSE +2, +3, PG CPET, B.Ed, Math, or GK in English, Hindi, or Odia!</p>
+        </div>`;
     }
+
     function askCurrentQuestionAI() {
-      const q = activeQuizQuestions[activeQuizIdx];
-      if (!q) return;
+      const qObj = quizState.questions[quizState.currentIdx];
+      if (!qObj) return;
       toggleAIDrawer(true);
-      document.getElementById("ai-input").value = `Explain this MCQ clearly: ${q.q} Options: ${q.opts.join(", ")}`;
-      handleAISubmit(new Event("submit"));
+      document.getElementById("ai-input").value = `Explain this UGC NET question clearly: ${qObj.q}`;
     }
 
-    function appendAIMessage(role, text) {
-      const wrap = document.getElementById("ai-messages");
-      const div = document.createElement("div");
-      div.className = role === "user"
-        ? "ml-8 bg-indigo-600 text-white rounded-2xl p-3 text-xs sm:text-sm font-semibold"
-        : "mr-4 bg-white border border-sky-200 text-slate-800 rounded-2xl p-3.5 text-xs sm:text-sm whitespace-pre-wrap leading-relaxed";
-      div.textContent = text;
-      wrap.appendChild(div);
-      wrap.scrollTop = wrap.scrollHeight;
-      return div;
-    }
-
-    async function handleAISubmit(e) {
-      e.preventDefault();
-      const inp = document.getElementById("ai-input");
-      const q = (inp.value || "").trim();
-      if (!q) return;
-      inp.value = "";
-      appendAIMessage("user", q);
-      const loader = appendAIMessage("bot", "⏳ Thinking...");
-
-      const key = HOSTING_CONFIG.geminiApiKey || "";
-      const url = `https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash-preview:generateContent?key=${encodeURIComponent(key)}`;
+    async function testAdminGeminiKey() {
+      const key = (document.getElementById("admin-gemini-key").value || HOSTING_CONFIG.geminiApiKey || "").trim();
+      if (!key) { showToast("Enter a Gemini API Key first!", "⚠️"); return; }
       try {
-        const res = await fetch(url, {
+        const res = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent?key=${encodeURIComponent(key)}`, {
           method: "POST",
           headers: { "Content-Type": "application/json" },
-          body: JSON.stringify({
-            contents: [{ parts: [{ text: q }] }],
-            tools: [{ google_search: {} }],
-            systemInstruction: { parts: [{ text: "You are RKS Study Universal AI Tutor for UGC NET, Odia Literature, CHSE +2, +3, PG CPET & Odisha B.Ed. Give clear, concise, exam-ready answers in the user's language." }] }
-          })
+          body: JSON.stringify({ contents: [{ parts: [{ text: "Say OK in 2 words." }] }] })
         });
-        if (res.ok) {
-          const data = await res.json();
-          const ans = data?.candidates?.[0]?.content?.parts?.[0]?.text;
-          if (ans) { loader.textContent = ans; return; }
-        }
-      } catch {}
-
-      try {
-        const cleanTerm = q.replace(/what is|explain|who is|about|define|\?/gi, "").trim();
-        const wikiRes = await fetch(`https://en.wikipedia.org/api/rest_v1/page/summary/${encodeURIComponent(cleanTerm)}`);
-        if (wikiRes.ok) {
-          const w = await wikiRes.json();
-          if (w.extract) { loader.textContent = `📚 ${w.title}\n\n${w.extract}`; return; }
-        }
-      } catch {}
-
-      loader.textContent = "💡 Tip: Add your free Gemini API key in Admin → Tab 3 for full conversational AI answers on every topic!";
+        showToast(res.ok ? "✅ Gemini AI Key is valid!" : "❌ Invalid Gemini Key.", res.ok ? "✅" : "❌");
+      } catch { showToast("Network error testing Gemini key.", "⚠️"); }
     }
 
-    // 16B. FIREBASE CLOUD SYNC & BRANDING HELPERS
+    async function handleAISubmit(ev) {
+      ev.preventDefault();
+      const inp = document.getElementById("ai-input");
+      const msg = (inp.value || "").trim();
+      if (!msg) return;
+      inp.value = "";
+      const box = document.getElementById("ai-messages");
+      box.innerHTML += `<div class="bg-indigo-600 text-white rounded-2xl p-3 text-xs sm:text-sm ml-8">${escapeHtml(msg)}</div>`;
+      const loadId = "ai_load_" + Date.now();
+      box.innerHTML += `<div id="${loadId}" class="bg-white border border-sky-100 rounded-2xl p-3 text-xs text-slate-500 mr-8">🤖 Thinking...</div>`;
+      box.scrollTop = box.scrollHeight;
+
+      let reply = "";
+      const key = (HOSTING_CONFIG.geminiApiKey || "").trim();
+      if (key) {
+        try {
+          const res = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent?key=${encodeURIComponent(key)}`, {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify({ contents: [{ parts: [{ text: `You are RKS Universal AI Tutor for UGC NET & Odisha exams. Answer clearly and concisely: ${msg}` }] }] })
+          });
+          const data = await res.json();
+          reply = data?.candidates?.[0]?.content?.parts?.[0]?.text || "";
+        } catch {}
+      }
+      if (!reply) {
+        try {
+          const wRes = await fetch(`https://en.wikipedia.org/api/rest_v1/page/summary/${encodeURIComponent(msg)}`);
+          if (wRes.ok) {
+            const wData = await wRes.json();
+            if (wData.extract) reply = wData.extract;
+          }
+        } catch {}
+      }
+      if (!reply) reply = "Please configure your Gemini API Key in Admin Tab 3 for full AI answers, or try asking a specific topic name.";
+      const el = document.getElementById(loadId);
+      if (el) el.innerHTML = `<div class="text-xs sm:text-sm text-slate-800 whitespace-pre-wrap">${escapeHtml(reply)}</div>`;
+      box.scrollTop = box.scrollHeight;
+    }
+
+    // 16. FIREBASE CLOUD INITIALIZATION & REALTIME LISTENERS
     function cloudDocRef(colName, docId) {
-      return window._FB_SDK.doc(db, "artifacts", APP_ID, "public", "data", colName, String(docId));
+      return window._FB_SDK.doc(db, "artifacts", APP_ID, "public", "data", colName, docId);
     }
 
     function cloudColRef(colName) {
       return window._FB_SDK.collection(db, "artifacts", APP_ID, "public", "data", colName);
     }
 
-    function applyBrandingFromConfig() {
-      const upiDisp = document.getElementById("pay-upi-display");
-      if (upiDisp && HOSTING_CONFIG.upiId) upiDisp.textContent = HOSTING_CONFIG.upiId;
-      const upiInp = document.getElementById("admin-upi-input");
-      if (upiInp && HOSTING_CONFIG.upiId) upiInp.value = HOSTING_CONFIG.upiId;
-      const waInp = document.getElementById("admin-wa-input");
-      if (waInp && HOSTING_CONFIG.whatsapp) waInp.value = HOSTING_CONFIG.whatsapp;
-      const qrPrev = document.getElementById("admin-qr-preview");
-      if (qrPrev && HOSTING_CONFIG.paymentQr) {
-        qrPrev.src = HOSTING_CONFIG.paymentQr;
-        qrPrev.classList.remove("hidden");
+    async function refreshPaymentsFromCloud(showMsg = false) {
+      loadLocalPaymentsAndNotifs();
+      if (isCloudReady && db && window._FB_SDK) {
+        try {
+          const pSnap = await window._FB_SDK.getDocs(cloudColRef("payments"));
+          const fetchedPays = [];
+          pSnap.forEach(d => fetchedPays.push({ id: d.id, ...d.data() }));
+          if (fetchedPays.length) {
+            allPaymentsList = mergePaymentsLists(fetchedPays, allPaymentsList);
+            persistLocalPaymentsAndNotifs();
+          }
+        } catch {}
+        try {
+          const nSnap = await window._FB_SDK.getDocs(cloudColRef("notifs"));
+          const fetchedNotifs = [];
+          nSnap.forEach(d => fetchedNotifs.push({ id: d.id, ...d.data() }));
+          if (fetchedNotifs.length) {
+            const map = new Map();
+            [...allNotifsList, ...fetchedNotifs].forEach(n => { if (n && n.id) map.set(n.id, n); });
+            allNotifsList = Array.from(map.values()).sort((a, b) => (b.createdAt || 0) - (a.createdAt || 0));
+            persistLocalPaymentsAndNotifs();
+          }
+        } catch {}
       }
-      const founderImg = document.getElementById("founder-profile-img");
-      if (founderImg && HOSTING_CONFIG.founderPhoto) {
-        founderImg.style.display = "block";
-        founderImg.src = HOSTING_CONFIG.founderPhoto;
-      }
-    }
-
-    async function syncAllFromCloud() {
-      if (!isCloudReady || !db) return;
-      try {
-        const cfgSnap = await window._FB_SDK.getDoc(cloudDocRef("app_meta", "hosting_config"));
-        if (cfgSnap.exists()) {
-          HOSTING_CONFIG = { ...HOSTING_CONFIG, ...cfgSnap.data() };
-          applyBrandingFromConfig();
-        }
-      } catch {}
-
-      try {
-        const uSnap = await window._FB_SDK.getDocs(cloudColRef("users"));
-        uSnap.forEach(d => {
-          const data = d.data();
-          const em = (data.email || d.id || "").trim().toLowerCase();
-          if (em) {
-            allUsersMap[em] = mergeUserRecords(allUsersMap[em] || {}, { ...data, email: em });
-          }
-        });
-        if (currentUser && currentUser.email) {
-          const curEm = currentUser.email.toLowerCase();
-          if (allUsersMap[curEm]) {
-            currentUser = mergeUserRecords(currentUser, allUsersMap[curEm]);
-            setHistoryMap = currentUser.setHistory || {};
-            saveActiveSession(currentUser);
-            updateAuthUI();
-          }
-        }
-      } catch {}
-
-      try {
-        const pSnap = await window._FB_SDK.getDocs(cloudColRef("payments"));
-        const fetchedPays = [];
-        pSnap.forEach(d => fetchedPays.push({ id: d.id, ...d.data() }));
-        if (fetchedPays.length) {
-          fetchedPays.sort((a, b) => (b.createdAt || 0) - (a.createdAt || 0));
-          allPaymentsList = fetchedPays;
-        }
-      } catch {}
-
-      try {
-        const nSnap = await window._FB_SDK.getDocs(cloudColRef("notifs"));
-        const fetchedNotifs = [];
-        nSnap.forEach(d => fetchedNotifs.push({ id: d.id, ...d.data() }));
-        if (fetchedNotifs.length) {
-          fetchedNotifs.sort((a, b) => (b.createdAt || 0) - (a.createdAt || 0));
-          allNotifsList = fetchedNotifs;
-        }
-      } catch {}
-
-      try {
-        const qSnap = await window._FB_SDK.getDocs(cloudColRef("custom_qbank"));
-        qSnap.forEach(d => {
-          const row = d.data();
-          if (row && row.paperKey !== undefined && row.unitIdx !== undefined && Array.isArray(row.questions)) {
-            if (!customQBank[row.paperKey]) customQBank[row.paperKey] = {};
-            customQBank[row.paperKey][row.unitIdx] = row.questions;
-          }
-        });
-      } catch {}
-
-      try {
-        const p2Snap = await window._FB_SDK.getDocs(cloudColRef("plus2_content"));
-        p2Snap.forEach(d => { plus2CloudContent[d.id] = d.data(); });
-      } catch {}
-
-      try {
-        const p3uSnap = await window._FB_SDK.getDocs(cloudColRef("plus3_units"));
-        p3uSnap.forEach(d => { plus3CustomUnits[d.id] = d.data().units || []; });
-      } catch {}
-
-      try {
-        const ccSnap = await window._FB_SDK.getDocs(cloudColRef("course_content"));
-        ccSnap.forEach(d => { courseCloudContent[d.id] = d.data(); });
-      } catch {}
-
       checkAdminLivePayments();
-      renderExtStatsGrid();
+      if (activeViewId === "view-admin") {
+        renderAdminPayments();
+        renderAdminNotifs();
+      }
+      if (showMsg) showToast(isCloudReady ? "☁️ Cloud payments synced!" : "Local payments refreshed!", "🔄");
     }
 
     function attachRealtimeCloudListeners() {
@@ -3189,75 +3112,67 @@
         window._FB_SDK.onSnapshot(cloudColRef("payments"), snap => {
           const list = [];
           snap.forEach(d => list.push({ id: d.id, ...d.data() }));
-          list.sort((a, b) => (b.createdAt || 0) - (a.createdAt || 0));
-          allPaymentsList = list;
+          allPaymentsList = mergePaymentsLists(list, allPaymentsList);
+          persistLocalPaymentsAndNotifs();
           checkAdminLivePayments();
           if (activeViewId === "view-admin") renderAdminPayments();
         }, () => {});
       } catch {}
-
-      try {
-        window._FB_SDK.onSnapshot(cloudDocRef("app_meta", "latest_payment_ping"), snap => {
-          if (!snap.exists()) return;
-          const ping = snap.data();
-          if (currentUser && currentUser.isAdmin && ping && ping.payId && !shownPopupIds.has(ping.payId)) {
-            refreshPaymentsFromCloud(false);
-          }
-        }, () => {});
-      } catch {}
-
       try {
         window._FB_SDK.onSnapshot(cloudColRef("notifs"), snap => {
           const list = [];
           snap.forEach(d => list.push({ id: d.id, ...d.data() }));
-          list.sort((a, b) => (b.createdAt || 0) - (a.createdAt || 0));
-          allNotifsList = list;
-          if (activeViewId === "view-admin") renderAdminNotifs();
+          if (list.length) {
+            allNotifsList = list.sort((a, b) => (b.createdAt || 0) - (a.createdAt || 0));
+            persistLocalPaymentsAndNotifs();
+            if (activeViewId === "view-admin") renderAdminNotifs();
+          }
         }, () => {});
       } catch {}
     }
 
-    async function initFirebaseCloud(customConfig = null) {
+    async function initFirebaseCloud(customCfg = null) {
       const pill = document.getElementById("cloud-status-pill");
-      const adminBadge = document.getElementById("admin-cloud-badge");
-      try {
-        const sdk = window._FB_SDK;
-        if (!sdk) return;
-        let cfg = customConfig || HOSTING_CONFIG.firebaseConfig;
-        if (!cfg && typeof __firebase_config !== "undefined" && __firebase_config) {
-          cfg = typeof __firebase_config === "string" ? JSON.parse(__firebase_config) : __firebase_config;
-        }
-        if (!cfg || !cfg.apiKey) {
-          if (pill) pill.textContent = "💾 Local / Multi-Part JSON Mode";
-          if (adminBadge) adminBadge.textContent = "Local / Multi-Part JSON Ready";
-          return;
-        }
-        const app = sdk.getApps().length ? sdk.getApp() : sdk.initializeApp(cfg);
-        auth = sdk.getAuth(app);
-        db = sdk.getFirestore(app);
-        if (typeof __initial_auth_token !== "undefined" && __initial_auth_token) {
-          await sdk.signInWithCustomToken(auth, __initial_auth_token).catch(async () => {
-            await sdk.signInAnonymously(auth).catch(() => {});
-          });
-        } else {
-          await sdk.signInAnonymously(auth).catch(() => {});
-        }
-        isCloudReady = true;
-        if (pill) pill.textContent = "☁️ Cloud Synced";
-        if (adminBadge) adminBadge.textContent = "☁️ Connected to Firestore";
-        await syncAllFromCloud();
-        attachRealtimeCloudListeners();
-      } catch {
+      const badge = document.getElementById("admin-cloud-badge");
+      const cfg = customCfg || HOSTING_CONFIG.firebaseConfig || (typeof __firebase_config !== "undefined" ? JSON.parse(__firebase_config) : null);
+      if (!cfg || !window._FB_SDK) {
         isCloudReady = false;
-        if (pill) pill.textContent = "💾 Local / Multi-Part JSON Mode";
-        if (adminBadge) adminBadge.textContent = "Offline / Local Mode";
+        if (pill) pill.textContent = "💾 Local Mode (Add Firebase in Admin)";
+        if (badge) badge.textContent = "Local Mode";
+        checkAdminLivePayments();
+        return;
       }
+      try {
+        const app = window._FB_SDK.getApps().length ? window._FB_SDK.getApp() : window._FB_SDK.initializeApp(cfg);
+        auth = window._FB_SDK.getAuth(app);
+        db = window._FB_SDK.getFirestore(app);
+        try {
+          if (typeof __initial_auth_token !== "undefined" && __initial_auth_token) {
+            await window._FB_SDK.signInWithCustomToken(auth, __initial_auth_token);
+          } else {
+            await window._FB_SDK.signInAnonymously(auth);
+          }
+        } catch {}
+        isCloudReady = true;
+        if (pill) pill.textContent = "☁️ Cloud Live Connected";
+        if (badge) badge.textContent = "☁️ Connected";
+        attachRealtimeCloudListeners();
+        await refreshPaymentsFromCloud(false);
+      } catch (err) {
+        console.error("Firebase init failed:", err);
+        isCloudReady = false;
+        if (pill) pill.textContent = "💾 Local Mode";
+        if (badge) badge.textContent = "Connection Error";
+      }
+      checkAdminLivePayments();
     }
 
     // 17. BOOTSTRAP
     window.addEventListener("rks-fb-ready", () => initFirebaseCloud());
     window.onload = function () {
       try { history.replaceState({ rksView: "view-dashboard", t: Date.now() }, "", window.location.href); } catch {}
+      loadLocalPaymentsAndNotifs();
+      initLivePaymentChannel();
       restoreSessionFromMemory();
       renderPgDashboardCards();
       updateExtractorPaperOptions();
