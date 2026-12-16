@@ -86,7 +86,7 @@
 "tag": "Indoor & Outdoor Air"
 },
 {
-"q": "Why are 'PM 2.5' particles (particulate matter with diameter ≤ 2.5 micrometers) more hazardous to human health than coarse dust particles?",
+"q": "Why are 'PM 2.5' particles (particulate matter with diameter <= 2.5 micrometers) more hazardous to human health than coarse dust particles?",
 "opts": ["Because their microscopic size allows them to penetrate deep into lung alveoli and enter the bloodstream", "Because they are visible only on Mars", "Because they dissolve immediately in rain", "Because they cannot enter the nose"],
 "ans": 0,
 "tag": "Particulate Matter"
@@ -240,7 +240,7 @@
 "tag": "Waste Hierarchy"
 },
 {
-"q": "What is 'Biomedical Waste' and why requires strict specialized handling?",
+"q": "What is 'Biomedical Waste' and why does it require strict specialized handling?",
 "opts": ["Infectious, pathological, sharps, and pharmaceutical waste from hospitals/labs that can transmit pathogens or cause injuries if mixed with household trash", "Dry leaves and grass", "Old newspapers", "Cardboard boxes"],
 "ans": 0,
 "tag": "Biomedical Waste"
@@ -476,7 +476,7 @@
 "tag": "Disaster Risk Reduction"
 },
 {
-"q": "Which UN framework (2015–2030) guides global efforts to reduce disaster risk and build resilience?",
+"q": "Which UN framework (2015-2030) guides global efforts to reduce disaster risk and build resilience?",
 "opts": ["Sendai Framework for Disaster Risk Reduction", "Kyoto Protocol", "Basel Convention", "Vienna Convention"],
 "ans": 0,
 "tag": "Global DRR"
@@ -688,7 +688,7 @@
 ],
 "32": [
 {
-"q": "Assertion (A): Fine particulate matter PM 2.5 poses serious respiratory and cardiovascular health risks.\nReason (R): Particles ≤ 2.5 micrometers can travel deep into the lungs and enter circulation.",
+"q": "Assertion (A): Fine particulate matter PM 2.5 poses serious respiratory and cardiovascular health risks.\nReason (R): Particles <= 2.5 micrometers can travel deep into the lungs and enter circulation.",
 "opts": ["Both (A) and (R) are true and (R) is the correct explanation of (A)", "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)", "(A) is true but (R) is false", "(A) is false but (R) is true"],
 "ans": 0,
 "tag": "Assertion-Reason • PM 2.5"
