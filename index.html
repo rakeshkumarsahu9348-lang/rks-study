@@ -105,7 +105,7 @@
     <span class="animate-pulse">🚨 <span id="admin-alert-text">New student payment proof received!</span></span>
     <button onclick="openAdminDashboard('payments')" class="bg-white text-rose-700 font-black px-3.5 py-1 rounded-lg text-xs shadow">Verify &amp; Approve &rarr;</button>
     <button onclick="openLatestPendingPaymentPopup()" class="bg-amber-300 text-slate-950 font-black px-3 py-1 rounded-lg text-xs shadow">👁️ View Proof</button>
-    <button onclick="playPaymentAlertSound(true)" class="bg-amber-400 text-slate-950 font-black px-3 py-1 rounded-lg text-xs shadow">🔔 Test Sound</button>
+    <button id="admin-sound-unlock-btn" onclick="enableAdminLiveSoundAlerts()" class="bg-emerald-300 text-slate-950 font-black px-3 py-1 rounded-lg text-xs shadow">🔊 Enable Live Sound</button>
     <button onclick="refreshPaymentsFromCloud(true)" class="bg-rose-900/60 text-white font-bold px-3 py-1 rounded-lg text-xs border border-white/30">🔄 Sync Now</button>
   </div>
 
@@ -202,18 +202,18 @@
             <div class="bg-white/15 backdrop-blur-md border border-white/25 rounded-3xl p-4 sm:p-5 space-y-3 shadow-xl">
               <div class="flex items-center justify-between">
                 <span class="text-xs font-black uppercase tracking-wider text-sky-200">Your Access Status</span>
-                <span id="dashboard-unlocked-count" class="bg-amber-400 text-slate-950 text-[11px] font-black px-3 py-1 rounded-full">Set 1 FREE</span>
+                <span id="dashboard-unlocked-count" class="bg-amber-400 text-slate-950 text-[11px] font-black px-3 py-1 rounded-full">Login &bull; Set 1 FREE</span>
               </div>
               <div class="bg-emerald-500/20 border border-emerald-300/40 rounded-2xl px-3.5 py-2.5 text-xs text-emerald-50 leading-snug">
                 <div class="font-extrabold">🌟 ସଫଳତାର ପଥରେ ଆଗକୁ ବଢ଼ନ୍ତୁ — Step closer to your dream rank every single day!</div>
               </div>
               <div class="grid grid-cols-2 gap-2 text-xs">
-                <div class="bg-white/10 rounded-2xl p-2.5 border border-white/15"><div class="text-sky-200 text-[10px] font-bold">UGC NET P1 + P2</div><div class="font-black text-sm">₹15 / ₹140 / ₹220</div></div>
-                <div class="bg-white/10 rounded-2xl p-2.5 border border-white/15"><div class="text-amber-200 text-[10px] font-bold">Lifetime Combo</div><div class="font-black text-sm">₹500 (All Updates)</div></div>
+                <div class="bg-white/10 rounded-2xl p-2.5 border border-white/15"><div class="text-sky-200 text-[10px] font-bold">Unit / Single Paper (1M)</div><div class="font-black text-sm">₹15 / Unit &bull; ₹100 / Paper</div></div>
+                <div class="bg-white/10 rounded-2xl p-2.5 border border-white/15"><div class="text-amber-200 text-[10px] font-bold">P1 + P2 Combo Plans</div><div class="font-black text-sm">₹150 &bull; ₹200 &bull; ₹400 &bull; ₹499</div></div>
                 <div class="bg-white/10 rounded-2xl p-2.5 border border-white/15"><div class="text-emerald-200 text-[10px] font-bold">+3 (6 Semesters)</div><div class="font-black text-sm">From ₹50 / Month</div></div>
                 <div class="bg-white/10 rounded-2xl p-2.5 border border-white/15"><div class="text-purple-200 text-[10px] font-bold">PG CPET &amp; B.Ed</div><div class="font-black text-sm">From ₹100 / Month</div></div>
               </div>
-              <button onclick="openPaymentModal('pro_yearly_combo', 'paper2_odia')" class="btn-3d w-full bg-gradient-to-r from-amber-400 to-yellow-300 text-slate-950 font-black text-xs py-2.5 rounded-xl">⭐ Unlock Pro 1-Year Combo (₹220)</button>
+              <button onclick="openPaymentModal('combo_life', 'paper2_odia')" class="btn-3d w-full bg-gradient-to-r from-amber-400 to-yellow-300 text-slate-950 font-black text-xs py-2.5 rounded-xl">👑 Unlock Lifetime Combo — Updates, Notes &amp; PDFs (₹499)</button>
             </div>
           </div>
         </div>
@@ -258,7 +258,7 @@
           <div class="space-y-1.5">
             <div class="flex items-center justify-between"><span class="text-3xl">🎓</span><span class="bg-indigo-100 text-indigo-800 text-[10px] font-black px-2.5 py-0.5 rounded-full">Code 09 &bull; 50 Sets/Unit</span></div>
             <h3 class="text-base font-black text-slate-900">2B. UGC NET Paper 2 — Education</h3>
-            <p class="text-xs text-slate-600">All 10 NTA Units (50 Sets/Unit) &bull; ₹15/Unit &bull; ₹140/6M &bull; ₹220 Combo &bull; ₹500 Lifetime.</p>
+            <p class="text-xs text-slate-600">All 10 NTA Units (50 Sets/Unit) &bull; ₹15/Unit &bull; ₹100/1M &bull; Combo ₹150–₹499.</p>
           </div>
           <span class="text-xs font-black text-indigo-700">Open Education Units &rarr;</span>
         </div>
@@ -267,7 +267,7 @@
           <div class="space-y-1.5">
             <div class="flex items-center justify-between"><span class="text-3xl">⚖️</span><span class="bg-sky-100 text-sky-900 text-[10px] font-black px-2.5 py-0.5 rounded-full">Code 02 &bull; 50 Sets/Unit</span></div>
             <h3 class="text-base font-black text-slate-900">2C. UGC NET Paper 2 — Political Science</h3>
-            <p class="text-xs text-slate-600">All 10 NTA Units (50 Sets/Unit) &bull; ₹15/Unit &bull; ₹140/6M &bull; ₹220 Combo &bull; ₹500 Lifetime.</p>
+            <p class="text-xs text-slate-600">All 10 NTA Units (50 Sets/Unit) &bull; ₹15/Unit &bull; ₹100/1M &bull; Combo ₹150–₹499.</p>
           </div>
           <span class="text-xs font-black text-sky-700">Open Pol. Science Units &rarr;</span>
         </div>
@@ -276,7 +276,7 @@
           <div class="space-y-1.5">
             <div class="flex items-center justify-between"><span class="text-3xl">🏛️</span><span class="bg-amber-100 text-amber-900 text-[10px] font-black px-2.5 py-0.5 rounded-full">Code 06 &bull; 50 Sets/Unit</span></div>
             <h3 class="text-base font-black text-slate-900">2D. UGC NET Paper 2 — History</h3>
-            <p class="text-xs text-slate-600">All 10 NTA Units (50 Sets/Unit) &bull; ₹15/Unit &bull; ₹140/6M &bull; ₹220 Combo &bull; ₹500 Lifetime.</p>
+            <p class="text-xs text-slate-600">All 10 NTA Units (50 Sets/Unit) &bull; ₹15/Unit &bull; ₹100/1M &bull; Combo ₹150–₹499.</p>
           </div>
           <span class="text-xs font-black text-amber-800">Open History Units &rarr;</span>
         </div>
@@ -504,8 +504,8 @@
           <p class="text-xs sm:text-sm text-slate-600">ନିରନ୍ତର ଅଭ୍ୟାସ ଜାରି ରଖନ୍ତୁ — Select any unit to begin your practice sets.</p>
         </div>
         <div class="flex flex-wrap gap-2">
-          <button id="hub-unlock-paper-btn" class="btn-3d bg-indigo-600 text-white font-black text-xs px-4 py-2.5 rounded-xl">🔓 Unlock Full Paper (₹140/6M)</button>
-          <button onclick="openPaymentModal('pro_yearly_combo', activePaperKey)" class="btn-3d bg-emerald-600 text-white font-black text-xs px-4 py-2.5 rounded-xl">⭐ Pro 1-Year Combo (₹220)</button>
+          <button id="hub-unlock-paper-btn" class="btn-3d bg-indigo-600 text-white font-black text-xs px-4 py-2.5 rounded-xl">🔓 Only This Paper (₹100/1M)</button>
+          <button onclick="openPaymentModal('combo_1m', activePaperKey)" class="btn-3d bg-emerald-600 text-white font-black text-xs px-4 py-2.5 rounded-xl">⭐ P1+P2 Combo (₹150–₹499)</button>
         </div>
       </div>
       <div id="hub-units-grid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4"></div>
@@ -628,14 +628,16 @@
           <div class="grid sm:grid-cols-4 gap-3">
             <input id="manual-unlock-email" type="email" placeholder="student@gmail.com" class="px-3.5 py-2.5 rounded-xl border border-slate-300 bg-white text-sm" />
             <select id="manual-unlock-plan" class="px-3.5 py-2.5 rounded-xl border border-slate-300 bg-white text-sm">
-              <option value="pro_yearly_combo">⭐ Pro 1-Year Combo (₹220)</option>
-              <option value="lifetime_combo">👑 Lifetime Combo (₹500)</option>
-              <option value="paper1_full">📘 Paper 1 Full (6M • ₹140)</option>
-              <option value="paper2_full">📗 Paper 2 Odia Full (6M • ₹140)</option>
-              <option value="paper2_education_full">🎓 Paper 2 Education (6M • ₹140)</option>
-              <option value="paper2_polsci_full">⚖️ Paper 2 Pol.Sci (6M • ₹140)</option>
-              <option value="paper2_history_full">🏛️ Paper 2 History (6M • ₹140)</option>
-              <option value="unit_p1_0">📙 Paper 1 Unit 1 (1M • ₹15)</option>
+              <option value="combo_life">👑 P1+P2 Lifetime — Updates, Notes &amp; PDFs (₹499)</option>
+              <option value="combo_6m">⭐ P1+P2 6 Months — Next Updates &amp; PDFs (₹400)</option>
+              <option value="combo_2m">🌟 P1+P2 2 Months — Next Updates (₹200)</option>
+              <option value="combo_1m">🔥 P1+P2 1 Month Combo (₹150)</option>
+              <option value="paper1_1m">📘 Only Paper 1 — 1 Month (₹100)</option>
+              <option value="paper2_1m">📗 Only Paper 2 Odia — 1 Month (₹100)</option>
+              <option value="paper2_education_1m">🎓 Only Paper 2 Education — 1 Month (₹100)</option>
+              <option value="paper2_polsci_1m">⚖️ Only Paper 2 Pol.Sci — 1 Month (₹100)</option>
+              <option value="paper2_history_1m">🏛️ Only Paper 2 History — 1 Month (₹100)</option>
+              <option value="unit_paper1_0">📙 Paper 1 Unit 1 — 1 Month (₹15)</option>
               <option value="plus3_1m">📚 +3 Graduation (1M • ₹50)</option>
               <option value="plus3_6m">📚 +3 Graduation (6M • ₹180)</option>
               <option value="plus3_1y">📚 +3 Graduation (1Y • ₹250)</option>
@@ -887,10 +889,6 @@
             <label class="text-xs font-bold text-slate-700">Full Name *</label>
             <input id="auth-name" type="text" placeholder="Enter your full name" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm" />
           </div>
-          <div class="space-y-1">
-            <label class="text-xs font-bold text-slate-700">Date of Birth (DOB) *</label>
-            <input id="auth-dob" type="date" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm" />
-          </div>
         </div>
         <div class="space-y-1">
           <label class="text-xs font-bold text-slate-700">Valid Email / Gmail ID *</label>
@@ -1020,11 +1018,11 @@
 
     // 2. COURSE & SYLLABUS STRUCTURE (0 HARDCODED QUESTIONS!)
     const PAPER_META = {
-      paper1: { badge: "UGC NET PAPER 1", title: "UGC NET Paper 1 (General Paper)", fullPlan: "paper1_full" },
-      paper2_odia: { badge: "PAPER 2 • CODE 23", title: "UGC NET Paper 2 — Odia (ଓଡ଼ିଆ)", fullPlan: "paper2_full" },
-      paper2_education: { badge: "PAPER 2 • CODE 09", title: "UGC NET Paper 2 — Education", fullPlan: "paper2_education_full" },
-      paper2_polsci: { badge: "PAPER 2 • CODE 02", title: "UGC NET Paper 2 — Political Science", fullPlan: "paper2_polsci_full" },
-      paper2_history: { badge: "PAPER 2 • CODE 06", title: "UGC NET Paper 2 — History", fullPlan: "paper2_history_full" },
+      paper1: { badge: "UGC NET PAPER 1", title: "UGC NET Paper 1 (General Paper)", fullPlan: "paper1_1m" },
+      paper2_odia: { badge: "PAPER 2 • CODE 23", title: "UGC NET Paper 2 — Odia (ଓଡ଼ିଆ)", fullPlan: "paper2_1m" },
+      paper2_education: { badge: "PAPER 2 • CODE 09", title: "UGC NET Paper 2 — Education", fullPlan: "paper2_education_1m" },
+      paper2_polsci: { badge: "PAPER 2 • CODE 02", title: "UGC NET Paper 2 — Political Science", fullPlan: "paper2_polsci_1m" },
+      paper2_history: { badge: "PAPER 2 • CODE 06", title: "UGC NET Paper 2 — History", fullPlan: "paper2_history_1m" },
       pg_odia: { badge: "CPET PG ENTRANCE", title: "PG Entrance (CPET) — Odia (ଓଡ଼ିଆ)", fullPlan: "pg_1m" },
       pg_polsci: { badge: "CPET PG ENTRANCE", title: "PG Entrance (CPET) — Political Science", fullPlan: "pg_1m" },
       pg_education: { badge: "CPET PG ENTRANCE", title: "PG Entrance (CPET) — Education", fullPlan: "pg_1m" },
@@ -1164,11 +1162,13 @@
     ];
 
     const PRICING_PLANS = {
-      unit: { title: "Single Unit Unlock (All 50 Sets)", amount: 15, validity: "Valid for 1 Month", days: 30, group: "ugc", desc: "Unlocks all 50 Sets in this Unit for 30 days." },
-      paper1_full: { title: "UGC NET Paper 1 Full (All 10 Units)", amount: 140, validity: "Valid for 6 Months", days: 180, group: "ugc", desc: "All 10 Units × 50 Sets of Paper 1 for 6 months." },
-      paper2_full: { title: "UGC NET Paper 2 Full (All 10 Units)", amount: 140, validity: "Valid for 6 Months", days: 180, group: "ugc", desc: "All 10 Units × 50 Sets of your chosen Paper 2 subject for 6 months." },
-      pro_yearly_combo: { title: "Pro 1-Year Combo (Paper 1 + Paper 2)", amount: 220, validity: "Valid for 1 Full Year", days: 365, group: "ugc", desc: "Complete Paper 1 + Paper 2 (All 20 Units × 50 Sets) for 1 year." },
-      lifetime_combo: { title: "Lifetime VIP Combo (All UGC NET Updates)", amount: 500, validity: "Lifetime Validity", days: 36500, group: "ugc", desc: "Lifetime access to Paper 1 + All Paper 2 subjects & all future questions!" },
+      unit: { title: "Single Unit Unlock (Paper 1 or Paper 2 • All 50 Sets)", amount: 15, validity: "Valid for 1 Month", days: 30, group: "ugc", desc: "Unlocks all 50 Sets in this selected Unit (Paper 1 or Paper 2) for 1 Month (30 days)." },
+      paper1_1m: { title: "Only UGC NET Paper 1 (All 10 Units)", amount: 100, validity: "Valid for 1 Month", days: 30, group: "ugc", desc: "Unlocks all 10 Units × 50 Sets of Paper 1 only for 1 Month." },
+      paper2_1m: { title: "Only UGC NET Paper 2 (All 10 Units)", amount: 100, validity: "Valid for 1 Month", days: 30, group: "ugc", desc: "Unlocks all 10 Units × 50 Sets of your chosen Paper 2 subject only for 1 Month." },
+      combo_1m: { title: "Paper 1 + Paper 2 Combo — 1 Month", amount: 150, validity: "Valid for 1 Month", days: 30, group: "ugc", desc: "Complete Paper 1 + Paper 2 (All 20 Units × 50 Sets) for 1 Month." },
+      combo_2m: { title: "Paper 1 + Paper 2 Combo — 2 Months (+ Next Updates)", amount: 200, validity: "Valid for 2 Months", days: 60, group: "ugc", desc: "Paper 1 + Paper 2 for 2 Months + Access to Next Question Updates!" },
+      combo_6m: { title: "Paper 1 + Paper 2 Combo — 6 Months (+ Updates & PDFs)", amount: 400, validity: "Valid for 6 Months", days: 180, group: "ugc", desc: "Paper 1 + Paper 2 for 6 Months + Access to Next Updates & Study PDFs!" },
+      combo_life: { title: "Paper 1 + Paper 2 Lifetime VIP (Latest Updates, Notes & PDFs)", amount: 499, validity: "Lifetime Validity", days: 36500, group: "ugc", desc: "Lifetime access to Paper 1 + All Paper 2 subjects, Latest Updates, Notes & PDFs forever!" },
       plus3_1m: { title: "+3 Graduation (6 Semesters) — 1 Month", amount: 50, validity: "Valid for 1 Month", days: 30, group: "plus3", desc: "All 5 Subjects × 6 Semesters Notes, Q&A & PDFs." },
       plus3_6m: { title: "+3 Graduation (6 Semesters) — 6 Months", amount: 180, validity: "Valid for 6 Months", days: 180, group: "plus3", desc: "All 5 Subjects × 6 Semesters for 6 months." },
       plus3_1y: { title: "+3 Graduation (6 Semesters) — 1 Year", amount: 250, validity: "Valid for 1 Year", days: 365, group: "plus3", desc: "All 5 Subjects × 6 Semesters for 1 year." },
@@ -1211,7 +1211,11 @@
     let livePopupPaymentId = null;
     let failedLoginAttempts = {};
     let pendingEmailFix = "";
+    let sharedAudioCtx = null;
+    let adminPollTimer = null;
+    let lastKnownPendingIds = new Set();
     const SESSION_STORAGE_KEY = "rks_study_active_session_v1";
+    const LOCAL_USER_BACKUP_KEY = "rks_study_user_backup_v2";
     let activeViewId = "view-dashboard";
     let viewHistoryStack = ["view-dashboard"];
     let isHandlingPopState = false;
@@ -1259,25 +1263,46 @@
 
     function copyUPIId() { copyTextValue(HOSTING_CONFIG.upiId || "8456072626-6@ibl", "UPI ID"); }
 
-    function playPaymentAlertSound(isTest = false) {
+    function unlockSharedAudioContext() {
       try {
         const AudioCtx = window.AudioContext || window.webkitAudioContext;
-        const ctx = new AudioCtx();
-        if (ctx.state === "suspended") ctx.resume();
-        const notes = [880, 1174.66, 1318.51];
+        if (!AudioCtx) return null;
+        if (!sharedAudioCtx) sharedAudioCtx = new AudioCtx();
+        if (sharedAudioCtx.state === "suspended") sharedAudioCtx.resume();
+        return sharedAudioCtx;
+      } catch {
+        return null;
+      }
+    }
+
+    function enableAdminLiveSoundAlerts() {
+      unlockSharedAudioContext();
+      if ("Notification" in window && Notification.permission === "default") {
+        Notification.requestPermission().catch(() => {});
+      }
+      const btn = document.getElementById("admin-sound-unlock-btn");
+      if (btn) btn.textContent = "🔊 Live Sound ON";
+      playPaymentAlertSound(true);
+    }
+
+    function playPaymentAlertSound(isTest = false) {
+      try {
+        const ctx = unlockSharedAudioContext();
+        if (!ctx) throw new Error("No AudioCtx");
+        const notes = [880, 1174.66, 1318.51, 1760];
         notes.forEach((freq, i) => {
           const osc = ctx.createOscillator();
           const gain = ctx.createGain();
           osc.type = "triangle";
-          osc.frequency.setValueAtTime(freq, ctx.currentTime + i * 0.14);
-          gain.gain.setValueAtTime(0.18, ctx.currentTime + i * 0.14);
-          gain.gain.exponentialRampToValueAtTime(0.001, ctx.currentTime + i * 0.14 + 0.25);
+          osc.frequency.setValueAtTime(freq, ctx.currentTime + i * 0.13);
+          gain.gain.setValueAtTime(0.24, ctx.currentTime + i * 0.13);
+          gain.gain.exponentialRampToValueAtTime(0.001, ctx.currentTime + i * 0.13 + 0.28);
           osc.connect(gain);
           gain.connect(ctx.destination);
-          osc.start(ctx.currentTime + i * 0.14);
-          osc.stop(ctx.currentTime + i * 0.14 + 0.26);
+          osc.start(ctx.currentTime + i * 0.13);
+          osc.stop(ctx.currentTime + i * 0.13 + 0.29);
         });
-        if (isTest) showToast("🔔 Payment alert sound is active!", "🔔");
+        if (isTest) showToast("🔔 Live payment alert sound & notifications enabled!", "🔔");
       } catch {
         if (isTest) showToast("Sound ready after screen tap.", "🔔");
       }
@@ -1369,14 +1394,15 @@
       return {
         ...secondary,
         ...primary,
+        schemaVersion: 2,
         email: (primary.email || secondary.email || "").trim().toLowerCase(),
         name: primary.name || secondary.name || "",
-        dob: primary.dob || secondary.dob || "",
         pass: primary.pass || secondary.pass || "",
         isAdmin: !!(primary.isAdmin || secondary.isAdmin),
         emailVerified: !!(primary.emailVerified || secondary.emailVerified),
         unlocks: mergedUnlocks,
-        setHistory: mergedHistory
+        setHistory: mergedHistory,
+        updatedAt: Math.max(Number(primary.updatedAt || 0), Number(secondary.updatedAt || 0), Date.now())
       };
     }
 
@@ -1386,22 +1412,27 @@
           sessionStorage.removeItem(SESSION_STORAGE_KEY);
           return;
         }
-        sessionStorage.setItem(SESSION_STORAGE_KEY, JSON.stringify({
+        const safePayload = {
           email: userObj.email,
           name: userObj.name || userObj.email,
-          dob: userObj.dob || "",
           isAdmin: !!userObj.isAdmin,
           emailVerified: !!userObj.emailVerified,
           unlocks: userObj.unlocks || {},
           setHistory: userObj.setHistory || {},
           savedAt: Date.now()
-        }));
+        };
+        sessionStorage.setItem(SESSION_STORAGE_KEY, JSON.stringify(safePayload));
+        // Future-proof versioned user backup in window.name so page refresh / code upgrades never wipe user progress
+        window.name = LOCAL_USER_BACKUP_KEY + ":" + JSON.stringify(safePayload);
       } catch {}
     }
 
     function restoreSessionFromMemory() {
       try {
-        const raw = sessionStorage.getItem(SESSION_STORAGE_KEY);
+        let raw = sessionStorage.getItem(SESSION_STORAGE_KEY);
+        if (!raw && typeof window.name === "string" && window.name.startsWith(LOCAL_USER_BACKUP_KEY + ":")) {
+          raw = window.name.slice((LOCAL_USER_BACKUP_KEY + ":").length);
+        }
         if (!raw) return;
         const parsed = JSON.parse(raw);
         if (!parsed || !parsed.email) return;
@@ -1461,6 +1492,9 @@
         const prevView = viewHistoryStack[viewHistoryStack.length - 1] || "view-dashboard";
         showView(prevView, false);
         if (prevView === "view-dashboard") renderPgDashboardCards();
+        else if (prevView === "view-paper-hub") openPaperHub(activePaperKey);
+        else if (prevView === "view-pg-hub") openPgHub(activePaperKey);
+        else if (prevView === "view-bed-hub") openBedHub();
         return;
       }
       goHome();
@@ -1572,7 +1606,6 @@
       const rawEmail = (document.getElementById("auth-email").value || "").trim().toLowerCase();
       const pass = (document.getElementById("auth-pass").value || "").trim();
       const name = (document.getElementById("auth-name").value || "").trim();
-      const dob = (document.getElementById("auth-dob").value || "").trim();
       const errBox = document.getElementById("auth-error-box");
       errBox.classList.add("hidden");
 
@@ -1595,10 +1628,12 @@
 
       if (email === ADMIN_EMAIL && pass === ADMIN_PASS) {
         delete failedLoginAttempts[email];
-        currentUser = { email, name: "Rakesh Kumar Sahu", isAdmin: true, emailVerified: true, unlocks: { lifetime_combo: Date.now() + 9e12 }, setHistory: setHistoryMap };
+        unlockSharedAudioContext();
+        currentUser = { email, name: "Rakesh Kumar Sahu", isAdmin: true, emailVerified: true, unlocks: { combo_life: Date.now() + 9e12 }, setHistory: setHistoryMap };
         saveActiveSession(currentUser);
         updateAuthUI();
         closeAuthModal();
+        startAdminLivePolling();
         await refreshPaymentsFromCloud(false);
         checkAdminLivePayments();
         showToast("Welcome back, Rakesh Sir (Admin)!", "🛡️");
@@ -1619,11 +1654,6 @@
           errBox.classList.remove("hidden");
           return;
         }
-        if (!dob) {
-          errBox.textContent = "Please select your Date of Birth (DOB).";
-          errBox.classList.remove("hidden");
-          return;
-        }
         if (pass.length < 6) {
           errBox.textContent = "Password must be at least 6 characters long for account security.";
           errBox.classList.remove("hidden");
@@ -1639,7 +1669,6 @@
         const userObj = mergeUserRecords(existing || {}, {
           email,
           name,
-          dob,
           pass,
           isAdmin: false,
           emailVerified: true,
@@ -1655,7 +1684,7 @@
         if (isCloudReady) {
           try {
             await window._FB_SDK.setDoc(cloudDocRef("users", email), userObj);
-            await window._FB_SDK.setDoc(cloudDocRef("notifs", "reg_" + Date.now()), { text: `New Student Registered: ${userObj.name} (DOB: ${dob}) — ${email}`, createdAt: Date.now(), read: false });
+            await window._FB_SDK.setDoc(cloudDocRef("notifs", "reg_" + Date.now()), { text: `New Student Registered: ${userObj.name} — ${email}`, createdAt: Date.now(), read: false });
           } catch {}
         }
         updateAuthUI();
@@ -1667,7 +1696,7 @@
           document.getElementById("auth-email").value = email;
           const infoBox = document.getElementById("auth-info-box");
           if (infoBox) {
-            infoBox.innerHTML = `<div>No account found for <strong>${escapeHtml(email)}</strong>. Please fill your <strong>Name</strong>, <strong>DOB</strong>, and <strong>Password</strong> below to create your saved account once!</div>`;
+            infoBox.innerHTML = `<div>No account found for <strong>${escapeHtml(email)}</strong>. Please enter your <strong>Full Name</strong> and <strong>Password</strong> below to create your saved account once!</div>`;
             infoBox.classList.remove("hidden");
           }
           return;
@@ -1695,6 +1724,8 @@
     function logoutUser() {
       currentUser = null;
       setHistoryMap = {};
+      if (adminPollTimer) { clearInterval(adminPollTimer); adminPollTimer = null; }
+      try { window.name = ""; } catch {}
       saveActiveSession(null);
       updateAuthUI();
       goHome();
@@ -1716,8 +1747,9 @@
         document.getElementById("nav-user-role").textContent = isAdmin ? "ADMIN" : "STUDENT";
         const cnt = Object.keys(currentUser.unlocks || {}).filter(k => (currentUser.unlocks[k] || 0) > Date.now()).length;
         document.getElementById("dashboard-unlocked-count").textContent = isAdmin ? "👑 ADMIN FULL" : (cnt > 0 ? `✅ ${cnt} Active Plan(s)` : "Set 1 FREE");
+        if (isAdmin) startAdminLivePolling();
       } else {
-        document.getElementById("dashboard-unlocked-count").textContent = "Set 1 FREE";
+        document.getElementById("dashboard-unlocked-count").textContent = "Login • Set 1 FREE";
       }
       checkAdminLivePayments();
     }
@@ -1726,13 +1758,13 @@
       if (currentUser && currentUser.isAdmin) return true;
       const u = (currentUser && currentUser.unlocks) || {};
       const now = Date.now();
-      if ((u.lifetime_combo || 0) > now) return true;
+      if ((u.combo_life || 0) > now || (u.lifetime_combo || 0) > now) return true;
       if (paperKey.startsWith("pg_")) return (u.pg_1m || 0) > now || (u.pg_6m || 0) > now || (u.pg_1y || 0) > now || (u.pg_life || 0) > now;
       if (paperKey === "bed_odisha") return (u.bed_1m || 0) > now || (u.bed_6m || 0) > now || (u.bed_1y || 0) > now;
-      if ((u.pro_yearly_combo || 0) > now) return true;
-      if (paperKey === "paper1" && (u.paper1_full || 0) > now) return true;
-      if (paperKey === "paper2_odia" && (u.paper2_full || 0) > now) return true;
-      if ((u[`${paperKey}_full`] || 0) > now) return true;
+      if ((u.combo_1m || 0) > now || (u.combo_2m || 0) > now || (u.combo_6m || 0) > now || (u.pro_yearly_combo || 0) > now) return true;
+      if (paperKey === "paper1" && ((u.paper1_1m || 0) > now || (u.paper1_full || 0) > now)) return true;
+      if (paperKey === "paper2_odia" && ((u.paper2_1m || 0) > now || (u.paper2_full || 0) > now)) return true;
+      if ((u[`${paperKey}_1m`] || 0) > now || (u[`${paperKey}_full`] || 0) > now) return true;
       if ((u[`unit_${paperKey}_${unitIdx}`] || 0) > now) return true;
       return false;
     }
@@ -1843,7 +1875,7 @@
             <div class="space-y-1.5">
               <div class="flex items-center justify-between">
                 <span class="bg-sky-100 text-sky-900 text-[10px] font-black px-2.5 py-0.5 rounded-full">50 Sets</span>
-                <span class="text-[11px] font-extrabold ${unlocked ? 'text-emerald-700' : 'text-amber-700'}">${unlocked ? '✅ Unlocked' : '🆓 Set 1 Free'}</span>
+                <span class="text-[11px] font-extrabold ${unlocked ? 'text-emerald-700' : 'text-amber-700'}">${unlocked ? '✅ Unlocked' : (currentUser ? '🆓 Set 1 Free' : '🔐 Login • Set 1 Free')}</span>
               </div>
               <h3 class="text-base font-black text-slate-900">${escapeHtml(u.title)}</h3>
               <p class="text-xs text-slate-600">${escapeHtml(u.desc)}</p>
@@ -1873,6 +1905,7 @@
       if (!u) return;
       const pool = getMergedUnitPool(paperKey, unitIdx);
       const unlocked = isUnitUnlocked(paperKey, unitIdx);
+      const loggedIn = !!currentUser;
 
       document.getElementById("sets-unit-title").textContent = u.title;
       document.getElementById("sets-unit-sub").textContent = "50 Sets • ସଫଳତା ନିଶ୍ଚିତ — Practice steadily every day!";
@@ -1912,6 +1945,15 @@
               <div class="text-[10px] font-bold text-slate-500">Locked</div>
             </button>
           `;
+        } else if (isFree && !loggedIn) {
+          html += `
+            <button onclick="showToast('Please Login first to start FREE Practice Set 1!', '🔐'); openAuthModal('login', '', 'Login or Create your free account to start Practice Set 1 and save your score!');"
+              class="card-3d rounded-2xl p-3 text-center border-2 border-amber-300 bg-amber-50/80 space-y-1">
+              <div class="text-[10px] font-black text-amber-800">🔐 Login • FREE</div>
+              <div class="text-sm font-black text-slate-900">Set 1</div>
+              <div class="text-[10px] font-bold text-indigo-700">Free Practice</div>
+            </button>
+          `;
         } else {
           html += `
             <button onclick="${hasQs ? `startQuizSet('${paperKey}', ${unitIdx}, ${s})` : `showToast('Set ${s} will be available soon.', '✨')`}"
@@ -1934,6 +1976,11 @@
 
     // 11. QUIZ ENGINE & PERMANENT LOCKED SET HISTORY
     function startQuizSet(paperKey, unitIdx, setNum) {
+      if (!currentUser) {
+        showToast("Please Login first to start Practice Set!", "🔐");
+        openAuthModal("login", "", "Please Login or Create your account to attempt Practice Set 1 (FREE) and save your score.");
+        return;
+      }
       const pool = getMergedUnitPool(paperKey, unitIdx);
       const qs = pool.slice((setNum - 1) * 10, setNum * 10);
       if (!qs.length) { showToast("This set is currently empty (0 Qs).", "📭"); return; }
@@ -2339,6 +2386,15 @@
         try {
           await window._FB_SDK.setDoc(cloudDocRef("payments", payId), payObj);
           await window._FB_SDK.setDoc(cloudDocRef("notifs", notifId), notifObj);
+          await window._FB_SDK.setDoc(cloudDocRef("app_meta", "latest_payment_ping"), {
+            payId,
+            studentName,
+            email: studentEmail,
+            amount: plan.amount,
+            planTitle: plan.title,
+            utr: payObj.utr,
+            createdAt: Date.now()
+          });
         } catch (err) {
           console.warn("Cloud payment write issue:", err);
         }
@@ -2484,10 +2540,35 @@
           alertText.textContent = `🚨 ${pending.length} Live Payment(s) — Latest: ${latest.studentName} (₹${latest.amount} • ${latest.planTitle})`;
         }
       }
+      const hasBrandNewPending = pending.some(p => !lastKnownPendingIds.has(p.id));
+      pending.forEach(p => lastKnownPendingIds.add(p.id));
+      if (hasBrandNewPending && pending.length > 0) {
+        playPaymentAlertSound(false);
+        triggerBrowserPaymentNotification(
+          `🚨 Live Payment Alert: ₹${pending[0].amount} — ${pending[0].studentName}`,
+          `${pending[0].planTitle} | Email: ${pending[0].email} | UTR: ${pending[0].utr}`
+        );
+      }
       if (pending.length > 0 && !shownPopupIds.has(pending[0].id)) {
         shownPopupIds.add(pending[0].id);
         showPaymentPopupForRecord(pending[0]);
       }
+    }
+
+    function startAdminLivePolling() {
+      if (adminPollTimer) return;
+      adminPollTimer = setInterval(async () => {
+        if (!currentUser || !currentUser.isAdmin || !isCloudReady) return;
+        try {
+          const pSnap = await window._FB_SDK.getDocs(cloudColRef("payments"));
+          const fetchedPays = [];
+          pSnap.forEach(d => fetchedPays.push({ id: d.id, ...d.data() }));
+          fetchedPays.sort((a, b) => (b.createdAt || 0) - (a.createdAt || 0));
+          allPaymentsList = fetchedPays;
+          checkAdminLivePayments();
+          if (activeViewId === "view-admin") renderAdminPayments();
+        } catch {}
+      }, 8000);
     }
 
     function closeLivePaymentPopup() {
@@ -3112,6 +3193,16 @@
           allPaymentsList = list;
           checkAdminLivePayments();
           if (activeViewId === "view-admin") renderAdminPayments();
+        }, () => {});
+      } catch {}
+
+      try {
+        window._FB_SDK.onSnapshot(cloudDocRef("app_meta", "latest_payment_ping"), snap => {
+          if (!snap.exists()) return;
+          const ping = snap.data();
+          if (currentUser && currentUser.isAdmin && ping && ping.payId && !shownPopupIds.has(ping.payId)) {
+            refreshPaymentsFromCloud(false);
+          }
         }, () => {});
       } catch {}
 
