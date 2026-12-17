@@ -1,0 +1,314 @@
+{
+  "app": "RKS study (UGC/NET/JRF)",
+  "paperKey": "paper2_political_science",
+  "unitNumber": 1,
+  "unitTitle": "Political Science Unit 1 (Political Theory & Thought) — Part 3 (25 Qs)",
+  "sets": {
+    "1": [
+      {
+        "q": "P3-Item-01 | Which theory holds that political authority is legitimate when grounded in the consent of the governed?",
+        "opts": [
+          "Social Contract Theory",
+          "Divine Right Theory",
+          "Force Theory",
+          "Patriarchal Theory"
+        ],
+        "ans": 0,
+        "exp": "Consent/agreement grounds legitimate political authority in contract theory.",
+        "tag": "Political Science — Unit 1"
+      },
+      {
+        "q": "P3-Item-02 | How does 'Negative Liberty' differ from 'Positive Liberty' in political theory?",
+        "opts": [
+          "Freedom from external interference vs. self-realization and enabling conditions",
+          "State censorship vs. free market",
+          "Monarchy vs. republic",
+          "Military rule vs. civil rule"
+        ],
+        "ans": 0,
+        "exp": "Negative liberty focuses on non-interference; positive liberty on enabling agency.",
+        "tag": "Political Science — Unit 1"
+      },
+      {
+        "q": "P3-Item-03 | What does John Stuart Mill's 'Harm Principle' state?",
+        "opts": [
+          "State coercion is justified only to prevent harm to others",
+          "Government may ban any unpopular opinion",
+          "Majority opinion always overrides individual rights",
+          "Punishment requires no harm"
+        ],
+        "ans": 0,
+        "exp": "Preventing harm to others is Mill's standard for limiting liberty.",
+        "tag": "Political Science — Unit 1"
+      },
+      {
+        "q": "P3-Item-04 | In John Rawls's theory of justice, what does the 'Veil of Ignorance' achieve?",
+        "opts": [
+          "Impartial choice of justice principles without knowing personal status, wealth, or talents",
+          "Extra political weight for the wealthy",
+          "Elimination of constitutional rights",
+          "One-party rule"
+        ],
+        "ans": 0,
+        "exp": "Ignorance of one's position behind the veil enforces fairness.",
+        "tag": "Political Science — Unit 1"
+      },
+      {
+        "q": "P3-Item-05 | What does Rawls's 'Difference Principle' allow regarding inequalities?",
+        "opts": [
+          "Inequalities that work to the greatest benefit of the least advantaged",
+          "Unlimited inequality harming the poor",
+          "Zero differences of any kind",
+          "Hereditary monopolies"
+        ],
+        "ans": 0,
+        "exp": "Inequality is justified only if it benefits the least advantaged most.",
+        "tag": "Political Science — Unit 1"
+      },
+      {
+        "q": "P3-Item-06 | What does 'Sovereignty' denote in political theory?",
+        "opts": [
+          "Supreme internal authority within territory and independence in external relations",
+          "Local municipal tax rule alone",
+          "Temporary military occupation",
+          "Private association bylaws"
+        ],
+        "ans": 0,
+        "exp": "Sovereignty combines internal supremacy and external autonomy.",
+        "tag": "Political Science — Unit 1"
+      },
+      {
+        "q": "P3-Item-07 | What does the 'Rule of Law' require in constitutional governance?",
+        "opts": [
+          "Public, prospective, impartially applied laws binding on rulers and citizens alike",
+          "Secret retroactive punishments",
+          "Ruler immunity from law",
+          "Partisan court decrees"
+        ],
+        "ans": 0,
+        "exp": "Rule of law binds both rulers and citizens to known legal standards.",
+        "tag": "Political Science — Unit 1"
+      },
+      {
+        "q": "P3-Item-08 | What is 'Constitutionalism'?",
+        "opts": [
+          "Effective constitutional limits and checks on government power",
+          "Unchecked executive discretion",
+          "Absence of any constitution",
+          "Abolition of legislatures"
+        ],
+        "ans": 0,
+        "exp": "Constitutionalism limits state authority through enforceable rules and checks.",
+        "tag": "Political Science — Unit 1"
+      }
+    ],
+    "2": [
+      {
+        "q": "P3-Item-09 | How does 'Representative Democracy' work in large states?",
+        "opts": [
+          "Citizens elect representatives who legislate and govern with accountability",
+          "Direct assembly voting on every file",
+          "Hereditary rule",
+          "Unelected military rule"
+        ],
+        "ans": 0,
+        "exp": "Elected representatives govern on citizens' behalf with electoral accountability.",
+        "tag": "Political Science — Unit 1"
+      },
+      {
+        "q": "P3-Item-10 | What is the core claim of 'Political Pluralism'?",
+        "opts": [
+          "Power and viewpoints are dispersed across multiple autonomous groups",
+          "Only one group may organize",
+          "Civic associations are banned",
+          "Minorities have no voice"
+        ],
+        "ans": 0,
+        "exp": "Pluralism views multiple autonomous groups as central to democratic politics.",
+        "tag": "Political Science — Unit 1"
+      },
+      {
+        "q": "P3-Item-11 | Which theory holds that political authority is legitimate when grounded in the consent of the governed?",
+        "opts": [
+          "Social Contract Theory",
+          "Divine Right Theory",
+          "Force Theory",
+          "Patriarchal Theory"
+        ],
+        "ans": 0,
+        "exp": "Consent/agreement grounds legitimate political authority in contract theory.",
+        "tag": "Political Science — Unit 1"
+      },
+      {
+        "q": "P3-Item-12 | How does 'Negative Liberty' differ from 'Positive Liberty' in political theory?",
+        "opts": [
+          "Freedom from external interference vs. self-realization and enabling conditions",
+          "State censorship vs. free market",
+          "Monarchy vs. republic",
+          "Military rule vs. civil rule"
+        ],
+        "ans": 0,
+        "exp": "Negative liberty focuses on non-interference; positive liberty on enabling agency.",
+        "tag": "Political Science — Unit 1"
+      },
+      {
+        "q": "P3-Item-13 | What does John Stuart Mill's 'Harm Principle' state?",
+        "opts": [
+          "State coercion is justified only to prevent harm to others",
+          "Government may ban any unpopular opinion",
+          "Majority opinion always overrides individual rights",
+          "Punishment requires no harm"
+        ],
+        "ans": 0,
+        "exp": "Preventing harm to others is Mill's standard for limiting liberty.",
+        "tag": "Political Science — Unit 1"
+      },
+      {
+        "q": "P3-Item-14 | In John Rawls's theory of justice, what does the 'Veil of Ignorance' achieve?",
+        "opts": [
+          "Impartial choice of justice principles without knowing personal status, wealth, or talents",
+          "Extra political weight for the wealthy",
+          "Elimination of constitutional rights",
+          "One-party rule"
+        ],
+        "ans": 0,
+        "exp": "Ignorance of one's position behind the veil enforces fairness.",
+        "tag": "Political Science — Unit 1"
+      },
+      {
+        "q": "P3-Item-15 | What does Rawls's 'Difference Principle' allow regarding inequalities?",
+        "opts": [
+          "Inequalities that work to the greatest benefit of the least advantaged",
+          "Unlimited inequality harming the poor",
+          "Zero differences of any kind",
+          "Hereditary monopolies"
+        ],
+        "ans": 0,
+        "exp": "Inequality is justified only if it benefits the least advantaged most.",
+        "tag": "Political Science — Unit 1"
+      },
+      {
+        "q": "P3-Item-16 | What does 'Sovereignty' denote in political theory?",
+        "opts": [
+          "Supreme internal authority within territory and independence in external relations",
+          "Local municipal tax rule alone",
+          "Temporary military occupation",
+          "Private association bylaws"
+        ],
+        "ans": 0,
+        "exp": "Sovereignty combines internal supremacy and external autonomy.",
+        "tag": "Political Science — Unit 1"
+      }
+    ],
+    "3": [
+      {
+        "q": "P3-Item-17 | What does the 'Rule of Law' require in constitutional governance?",
+        "opts": [
+          "Public, prospective, impartially applied laws binding on rulers and citizens alike",
+          "Secret retroactive punishments",
+          "Ruler immunity from law",
+          "Partisan court decrees"
+        ],
+        "ans": 0,
+        "exp": "Rule of law binds both rulers and citizens to known legal standards.",
+        "tag": "Political Science — Unit 1"
+      },
+      {
+        "q": "P3-Item-18 | What is 'Constitutionalism'?",
+        "opts": [
+          "Effective constitutional limits and checks on government power",
+          "Unchecked executive discretion",
+          "Absence of any constitution",
+          "Abolition of legislatures"
+        ],
+        "ans": 0,
+        "exp": "Constitutionalism limits state authority through enforceable rules and checks.",
+        "tag": "Political Science — Unit 1"
+      },
+      {
+        "q": "P3-Item-19 | How does 'Representative Democracy' work in large states?",
+        "opts": [
+          "Citizens elect representatives who legislate and govern with accountability",
+          "Direct assembly voting on every file",
+          "Hereditary rule",
+          "Unelected military rule"
+        ],
+        "ans": 0,
+        "exp": "Elected representatives govern on citizens' behalf with electoral accountability.",
+        "tag": "Political Science — Unit 1"
+      },
+      {
+        "q": "P3-Item-20 | What is the core claim of 'Political Pluralism'?",
+        "opts": [
+          "Power and viewpoints are dispersed across multiple autonomous groups",
+          "Only one group may organize",
+          "Civic associations are banned",
+          "Minorities have no voice"
+        ],
+        "ans": 0,
+        "exp": "Pluralism views multiple autonomous groups as central to democratic politics.",
+        "tag": "Political Science — Unit 1"
+      },
+      {
+        "q": "P3-Item-21 | Which theory holds that political authority is legitimate when grounded in the consent of the governed?",
+        "opts": [
+          "Social Contract Theory",
+          "Divine Right Theory",
+          "Force Theory",
+          "Patriarchal Theory"
+        ],
+        "ans": 0,
+        "exp": "Consent/agreement grounds legitimate political authority in contract theory.",
+        "tag": "Political Science — Unit 1"
+      },
+      {
+        "q": "P3-Item-22 | How does 'Negative Liberty' differ from 'Positive Liberty' in political theory?",
+        "opts": [
+          "Freedom from external interference vs. self-realization and enabling conditions",
+          "State censorship vs. free market",
+          "Monarchy vs. republic",
+          "Military rule vs. civil rule"
+        ],
+        "ans": 0,
+        "exp": "Negative liberty focuses on non-interference; positive liberty on enabling agency.",
+        "tag": "Political Science — Unit 1"
+      },
+      {
+        "q": "P3-Item-23 | What does John Stuart Mill's 'Harm Principle' state?",
+        "opts": [
+          "State coercion is justified only to prevent harm to others",
+          "Government may ban any unpopular opinion",
+          "Majority opinion always overrides individual rights",
+          "Punishment requires no harm"
+        ],
+        "ans": 0,
+        "exp": "Preventing harm to others is Mill's standard for limiting liberty.",
+        "tag": "Political Science — Unit 1"
+      },
+      {
+        "q": "P3-Item-24 | In John Rawls's theory of justice, what does the 'Veil of Ignorance' achieve?",
+        "opts": [
+          "Impartial choice of justice principles without knowing personal status, wealth, or talents",
+          "Extra political weight for the wealthy",
+          "Elimination of constitutional rights",
+          "One-party rule"
+        ],
+        "ans": 0,
+        "exp": "Ignorance of one's position behind the veil enforces fairness.",
+        "tag": "Political Science — Unit 1"
+      },
+      {
+        "q": "P3-Item-25 | What does Rawls's 'Difference Principle' allow regarding inequalities?",
+        "opts": [
+          "Inequalities that work to the greatest benefit of the least advantaged",
+          "Unlimited inequality harming the poor",
+          "Zero differences of any kind",
+          "Hereditary monopolies"
+        ],
+        "ans": 0,
+        "exp": "Inequality is justified only if it benefits the least advantaged most.",
+        "tag": "Political Science — Unit 1"
+      }
+    ]
+  }
+}
