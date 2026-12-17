@@ -1,0 +1,2808 @@
+{
+  "app": "RKS study (UGC/NET/JRF)",
+  "paperKey": "paper2_history",
+  "unitNumber": 6,
+  "unitTitle": "Unit 6: Society & Culture (Medieval) (Part 1: Sets 1–25)",
+  "sets": {
+    "1": [
+      {
+        "q": "Which Sufi silsila (order) in medieval India is especially associated with non-involvement in state service/wealth and holding 'Sama' (musical assemblies)?",
+        "opts": [
+          "Chishti silsila",
+          "Naqshbandi silsila",
+          "Suhrawardy silsila (typically more open to state patronage)",
+          "Qadiri silsila"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "Which Sufi silsila in medieval India often accepted state grants/offices and played a prominent role in Sindh and Multan?",
+        "opts": [
+          "Suhrawardy silsila (e.g., Bahauddin Zakariya)",
+          "Chishti silsila",
+          "Nayanar tradition",
+          "Alvar tradition"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "Which Sufi silsila became prominent in the late 16th and 17th centuries with figures like Shaikh Ahmad Sirhindi?",
+        "opts": [
+          "Naqshbandi silsila",
+          "Chishti silsila",
+          "Virashaiva silsila",
+          "Vaishnava Sahajiya"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "What was a 'Khanqah' in medieval Sufi tradition?",
+        "opts": [
+          "A hospice or spiritual center where a Sufi shaikh lived, taught, and met disciples/visitors",
+          "A royal mint for silver tankas",
+          "A cavalry training ground",
+          "A coastal customs house"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "In Sufi terminology, what was a 'Dargah'?",
+        "opts": [
+          "The tomb or shrine of a revered Sufi saint that became a site of pilgrimage ('Ziyarat')",
+          "A revenue assessment register",
+          "A Persian grammar book",
+          "A siege engine"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "What did the term 'Ziyarat' signify in Sufi devotional practice?",
+        "opts": [
+          "Pilgrimage to the shrine/tomb of a Sufi saint",
+          "Collection of land revenue",
+          "Branding of war horses",
+          "Recitation of Vedic hymns"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "Which Sufi saint is widely known as 'Gharib Nawaz' (Benefactor of the Poor) with his dargah at Ajmer?",
+        "opts": [
+          "Khwaja Muinuddin Chishti",
+          "Shaikh Nizamuddin Auliya",
+          "Baba Farid",
+          "Gesu Daraz"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "Which Chishti saint's verses are preserved in the 'Adi Granth' (Guru Granth Sahib)?",
+        "opts": [
+          "Baba Fariduddin Ganj-i-Shakar",
+          "Shaikh Salim Chishti",
+          "Mir Saiyid Ali Hamadani",
+          "Shah Alam"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "Who was the prominent Chishti saint in the Deccan (Gulbarga) known as 'Bandanawaz'?",
+        "opts": [
+          "Sayyid Muhammad Gesu Daraz",
+          "Shaikh Ahmad Sirhindi",
+          "Mian Mir",
+          "Hamiduddin Nagauri"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "Which Sufi silsila was introduced/popularized in parts of India by saints like Shah Niamatullah Wali and later Miyan Mir?",
+        "opts": [
+          "Qadiri silsila",
+          "Digambara silsila",
+          "Hinayana silsila",
+          "Mimamsa silsila"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      }
+    ],
+    "2": [
+      {
+        "q": "Which Nirguna Bhakti saint-poet composed dohas and padas criticizing empty rituals, idol worship, and caste hierarchy while emphasizing inner devotion?",
+        "opts": [
+          "Kabir",
+          "Tulsidas",
+          "Surdas",
+          "Chaitanya Mahaprabhu"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "What is the major compilation of verses and teachings attributed to Kabir?",
+        "opts": [
+          "Bijak",
+          "Ramcharitmanas",
+          "Sursagar",
+          "Gitagovinda"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "Who was the founder of Sikhism and the first of the ten Sikh Gurus?",
+        "opts": [
+          "Guru Nanak Dev",
+          "Guru Angad",
+          "Guru Arjan",
+          "Guru Gobind Singh"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "Which three core principles are famously summarized in Guru Nanak's teachings?",
+        "opts": [
+          "Kirat Karo, Nam Japo, Vand Chhako (honest livelihood, remembrance of God, sharing with others)",
+          "Tapasya, Sannyasa, Ahimsa",
+          "Dharma, Artha, Kama",
+          "Sama, Dana, Danda"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "Which Sikh Guru compiled the 'Adi Granth' in 1604 CE?",
+        "opts": [
+          "Guru Arjan Dev (5th Guru)",
+          "Guru Nanak Dev",
+          "Guru Hargobind",
+          "Guru Tegh Bahadur"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "Which Sikh Guru instituted the 'Khalsa' in 1699 CE?",
+        "opts": [
+          "Guru Gobind Singh (10th Guru)",
+          "Guru Nanak Dev",
+          "Guru Har Krishan",
+          "Guru Ram Das"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "Which Bhakti poet-saint of Rajasthan composed devotional songs ('Bhajans' / 'Padas') centered on Lord Krishna (Giridhar Gopal)?",
+        "opts": [
+          "Mirabai",
+          "Karaikkal Ammaiyar",
+          "Akka Mahadevi",
+          "Gargi"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "Which Braj/Hindi poet is celebrated for devotional poetry on Krishna's childhood and love in 'Sursagar'?",
+        "opts": [
+          "Surdas",
+          "Tulsidas",
+          "Kabir",
+          "Malukdas"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "Who composed the Awadhi epic 'Ramcharitmanas' in the 16th century?",
+        "opts": [
+          "Tulsidas",
+          "Surdas",
+          "Kabir",
+          "Nabhadas"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "Who led the Gaudiya Vaishnava movement in eastern India and Odisha, popularizing congregational devotional singing ('Sankirtana')?",
+        "opts": [
+          "Chaitanya Mahaprabhu",
+          "Ramananda",
+          "Vallabhacharya",
+          "Namdev"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      }
+    ],
+    "3": [
+      {
+        "q": "Which medieval Bhakti saint of Maharashtra belonged to the Varkari tradition and composed 'Abhangas'?",
+        "opts": [
+          "Namdev / Jnaneshvara / Tukaram (all key Varkari figures; Namdev & Tukaram are especially noted for Abhangas)",
+          "Andal",
+          "Nammalvar",
+          "Basavanna"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "Who was the influential Bhakti saint who carried devotional ideas across northern India and had disciples from diverse social backgrounds including Kabir and Raidas?",
+        "opts": [
+          "Ramananda",
+          "Adi Shankara",
+          "Madhva",
+          "Vallabha"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "Which Bhakti saint of the leather-working/artisan background composed devotional songs emphasizing equality and inner purity?",
+        "opts": [
+          "Ravidas (Raidas)",
+          "Chaitanya Mahaprabhu",
+          "Tulsidas",
+          "Ballalasena"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "Who propounded the 'Pushtimarg' (Path of Grace) within Vaishnava Bhakti in the 16th century?",
+        "opts": [
+          "Vallabhacharya",
+          "Ramananda",
+          "Basavanna",
+          "Kabir"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "In medieval Odisha, which group of five saint-poets ('Panchasakha') enriched Odia devotional and philosophical literature?",
+        "opts": [
+          "Balarama Das, Jagannatha Das, Achyutananda Das, Ananta Das, and Yashobanta Das",
+          "Kalidasa, Bhasa, Shudraka, Bhavabhuti, and Dandin",
+          "Pampa, Ponna, Ranna, Basavanna, and Allama Prabhu",
+          "Appar, Sambandar, Sundarar, Manikkavacakar, and Tirumular"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "Who composed the celebrated Odia 'Bhagabata' in the 16th century, making Bhagavata devotion widely accessible in Odia households?",
+        "opts": [
+          "Jagannatha Das",
+          "Sarala Das",
+          "Upendra Bhanja",
+          "Fakir Mohan Senapati"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "Who composed the Odia 'Ramayana' (Dandi Ramayana) among the Panchasakha of Odisha?",
+        "opts": [
+          "Balarama Das",
+          "Achyutananda Das",
+          "Yashobanta Das",
+          "Ananta Das"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "How did Bhakti and Sufi movements in medieval India contribute to social and cultural life?",
+        "opts": [
+          "By fostering vernacular languages, encouraging devotional accessibility, bridging diverse communities, and enriching music, poetry, and ethics",
+          "By banning all poetry and music",
+          "By isolating regions from one another",
+          "By ending all vernacular writing"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "What is the distinction often made by historians between 'Saguna' and 'Nirguna' Bhakti?",
+        "opts": [
+          "Saguna Bhakti conceives of God with form/attributes (like Rama or Krishna), while Nirguna Bhakti conceives of a formless supreme reality beyond attributes",
+          "Saguna is in Persian and Nirguna is in Greek",
+          "Nirguna requires temple idols and Saguna forbids them",
+          "Both refer only to Mughal revenue"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "Which medieval mystic poet of Kashmir composed 'Vakhs' reflecting Shaiva and spiritual synthesis?",
+        "opts": [
+          "Lalleshvari (Lal Ded)",
+          "Mirabai",
+          "Andal",
+          "Jana Bai"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      }
+    ],
+    "4": [
+      {
+        "q": "Which architectural monument in Delhi was initiated by Qutbuddin Aibak and completed/expanded by later Sultans like Iltutmish and Firuz Shah Tughlaq?",
+        "opts": [
+          "Qutb Minar",
+          "Taj Mahal",
+          "Buland Darwaza",
+          "Charminar"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "What architectural feature became prominent in Indo-Islamic buildings in medieval India alongside trabeate traditions?",
+        "opts": [
+          "True arches, domes, vaults, minars, and arabesque/calligraphic ornamentation",
+          "Rock-cut monolithic chariots alone",
+          "Harappan grid drains",
+          "Microlithic shelters"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "Which Sultanate ruler built the city/fortress of Siri and the Alai Darwaza near the Qutb complex?",
+        "opts": [
+          "Alauddin Khalji",
+          "Qutbuddin Aibak",
+          "Balban",
+          "Bahlul Lodi"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "Which Sultanate ruler founded the fortified city of Tughlaqabad in Delhi?",
+        "opts": [
+          "Ghiyasuddin Tughlaq",
+          "Alauddin Khalji",
+          "Firuz Shah Tughlaq",
+          "Ibrahim Lodi"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "Which Sultanate ruler founded Firuzabad (Kotla Firuz Shah) and Hisar/Jaunpur?",
+        "opts": [
+          "Firuz Shah Tughlaq",
+          "Iltutmish",
+          "Raziya",
+          "Bahram Shah"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "Which Sultanate dynasty's architecture is noted for octagonal tombs, double-domed/sloping structures, and garden/mosque complexes in Delhi/Agra?",
+        "opts": [
+          "Sayyid and Lodi dynasties (e.g., Sikandar Lodi / Bara Gumbad / Shish Gumbad)",
+          "Haryanka dynasty",
+          "Shishunaga dynasty",
+          "Nanda dynasty"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "Which regional sultanate in eastern India developed a distinct brick-and-terracotta mosque/monument tradition with curved cornices?",
+        "opts": [
+          "Bengal Sultanate (e.g., Adina Mosque at Pandua / Gaur)",
+          "Vijayanagara Empire",
+          "Mewar Kingdom",
+          "Amber Kingdom"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "Which regional sultanate in western India (Gujarat) blended Islamic structural forms with skilled western Indian stone-carving traditions?",
+        "opts": [
+          "Sultanate of Gujarat (e.g., Ahmedabad monuments under Ahmad Shah / Mahmud Begada)",
+          "Chola Empire",
+          "Pala Empire",
+          "Ganga Empire"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "Which city in the Deccan is famous for the 'Charminar' and Qutb Shahi architectural heritage?",
+        "opts": [
+          "Hyderabad (Golconda / Qutb Shahis)",
+          "Jaipur",
+          "Lucknow",
+          "Amritsar"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "Which Deccan sultanate center is renowned for the 'Gol Gumbaz' (with a massive dome and whispering gallery)?",
+        "opts": [
+          "Bijapur (Adil Shahis)",
+          "Thanjavur",
+          "Madurai",
+          "Bhubaneswar"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      }
+    ],
+    "5": [
+      {
+        "q": "In Vijayanagara architecture, what was the 'Hazara Rama Temple' noted for?",
+        "opts": [
+          "Detailed sculptural reliefs narrating the Ramayana on its walls",
+          "Being a Buddhist stupa",
+          "Having an Islamic dome",
+          "Being carved out of a single boulder like Ellora"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "Which Vijayanagara temple complex is famous for its musical pillars and ornate 'Kalyana Mandapa' (marriage hall)?",
+        "opts": [
+          "Vitthala Temple (Vijaya Vitthala Temple) at Hampi",
+          "Konark Sun Temple",
+          "Dilwara Temple",
+          "Lingaraja Temple"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "In Vijayanagara temple architecture, what was a 'Kalyana Mandapa'?",
+        "opts": [
+          "A ceremonial pillared hall used for divine marriage celebrations and festivals",
+          "A royal treasury vault",
+          "A cavalry stable",
+          "A prison cell"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "In Vijayanagara urban layout, what was the 'Mahanavami Dibba' (House of Victory)?",
+        "opts": [
+          "A grand stepped platform/structure associated with royal ceremonies and the Mahanavami festival",
+          "A Buddhist monastery",
+          "A coastal lighthouse",
+          "A water reservoir"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "Which Mughal emperor initiated the 'Hamzanama' painting project and established a royal painting studio ('Tasvir Khana')?",
+        "opts": [
+          "Akbar",
+          "Aurangzeb",
+          "Alamgir II",
+          "Bahadur Shah I"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "Which Mughal emperor is especially celebrated by art historians for patronage of refined naturalistic portraiture, flora/fauna studies, and margins in miniature painting?",
+        "opts": [
+          "Jahangir",
+          "Babur",
+          "Humayun",
+          "Aurangzeb"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "Which Mughal emperor is known for grand architectural works in white marble such as the Taj Mahal, Agra Fort structures, and Jama Masjid of Delhi?",
+        "opts": [
+          "Shah Jahan",
+          "Babur",
+          "Humayun",
+          "Akbar"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "Which Persian-influenced musical tradition and instrument synthesis flourished in medieval North India, associated in tradition with Amir Khusrau and later court/gharana developments?",
+        "opts": [
+          "Qawwali, Tarana, and sitar/tabla/raga-ragini synthesis",
+          "Vedic Sama chanting alone",
+          "Western symphonic opera",
+          "Harappan clay flutes alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "Which classical Indian dance forms draw deeply on medieval Bhakti, temple, and regional court traditions (including in Odisha)?",
+        "opts": [
+          "Odissi (rooted in Mahari/Gotipua and Jagannatha temple traditions), Bharatanatyam, Kathak, and Kuchipudi",
+          "Modern hip-hop",
+          "Ballet alone",
+          "Flamenco"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "In Odisha's performing arts tradition, what were 'Maharis' and 'Gotipuas'?",
+        "opts": [
+          "Temple ritual dancers ('Maharis') and young boys dressed as female dancers ('Gotipuas') who kept alive devotional dance and music traditions",
+          "Mughal revenue clerks",
+          "Portuguese ship captains",
+          "Roman gladiators"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      }
+    ],
+    "6": [
+      {
+        "q": "In medieval Indian society, how did 'Jati' (caste groups) function alongside the classical four-fold 'Varna' scheme?",
+        "opts": [
+          "Jatis operated as localized endogamous social/occupational groups with their own customs, panchayats, and regional hierarchies",
+          "Jatis did not exist anywhere in medieval India",
+          "Varna and Jati were identical everywhere with zero variation",
+          "Jatis were European guilds"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "What was a 'Jati Panchayat' in medieval rural and urban society?",
+        "opts": [
+          "A caste/community council resolving internal disputes, enforcing social norms, and regulating marriage/conduct",
+          "A Mughal imperial court of appeal",
+          "A royal mint",
+          "A naval fleet"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "In medieval Indian society, how did position and agency of women vary?",
+        "opts": [
+          "They varied significantly across class, caste, region, and family context—ranging from queens, poets, and property holders to constraints under patriarchal norms like purdah or sati in certain circles",
+          "All women in medieval India had identical lives and rights",
+          "No women ever composed poetry or ruled regions",
+          "Purdah was universal across every village and tribe"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "Which medieval Indian ruler or regional tradition saw notable queens or royal women exercising political/administrative influence?",
+        "opts": [
+          "Regional and Deccan/North Indian contexts (such as Rudrama Devi in Kakatiya times, Didda in Kashmir, or royal women in Rajput/Mughal/Deccan courts)",
+          "None at any time",
+          "Only in the 21st century",
+          "Only in ancient Greece"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "In medieval India, what was 'Purdah' (seclusion of women)?",
+        "opts": [
+          "A social practice of veiling or segregating women's spaces, practiced unevenly across regions, religions, and social strata",
+          "A silver coin of Delhi",
+          "A type of rice",
+          "A siege cannon"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "How did Bhakti and Sufi movements engage with caste and social hierarchy in medieval India?",
+        "opts": [
+          "Many Bhakti and Sufi saints challenged rigid caste exclusion and preached spiritual equality, though caste practices often persisted in broader society",
+          "They all legally abolished caste across all kingdoms",
+          "They all defended untouchability as divine law",
+          "They had no interaction with ordinary people"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "In medieval Indian literature, who composed 'Padmavat' in Awadhi (Perso-Arabic script) blending Sufi allegory with Indian romance?",
+        "opts": [
+          "Malik Muhammad Jayasi",
+          "Tulsidas",
+          "Surdas",
+          "Kabir"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "Which 16th-century Hindi/Braj poet composed 'Sursagar' and 'Sur Saravali'?",
+        "opts": [
+          "Surdas",
+          "Kabir",
+          "Nanak",
+          "Chaitanya"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "Which 16th-century Awadhi poet composed 'Ramcharitmanas' and 'Vinaya Patrika'?",
+        "opts": [
+          "Tulsidas",
+          "Jayasi",
+          "Raskhan",
+          "Bihari"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "Who was 'Raskhan' in medieval Hindi/Braj devotional literature?",
+        "opts": [
+          "A Muslim Krishna-bhakta poet whose verses celebrate Krishna and Vrindavan",
+          "A Delhi Sultan",
+          "A Portuguese viceroy",
+          "A Chola general"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      }
+    ],
+    "7": [
+      {
+        "q": "Which medieval Odisha poet wrote 'Labanyabati', 'Koti Brahmanda Sundari', and 'Baidehisha Bilasa' in ornate Riti/Kavyalankara style?",
+        "opts": [
+          "Upendra Bhanja",
+          "Sarala Das",
+          "Fakir Mohan Senapati",
+          "Gangadhar Meher"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "Which medieval Odisha poet is celebrated as 'Kabi Samrat' (Emperor of Poets)?",
+        "opts": [
+          "Upendra Bhanja",
+          "Jagannatha Das",
+          "Balarama Das",
+          "Achyutananda Das"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "In medieval Odisha, what was 'Champu' literature (such as 'Bidagdha Chintamani' by Abhimanyu Samantasinghara)?",
+        "opts": [
+          "A poetic form blending prose and verse with alliterative/literary artistry",
+          "A revenue survey register",
+          "A copper coin",
+          "A stone fort"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "Who composed 'Bidagdha Chintamani' in Odia literature?",
+        "opts": [
+          "Abhimanyu Samantasinghara",
+          "Sarala Das",
+          "Madhusudan Das",
+          "Gopabandhu Das"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "Who composed 'Kishore Chandrananda Champu' in Odia?",
+        "opts": [
+          "Balarama Das (of Kantapada / Kavisurya tradition — Kavisurya Baladeva Rath composed Kishore Chandrananda Champu)",
+          "Kavisurya Baladeva Rath",
+          "Sarala Das",
+          "Jagannatha Das"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "In medieval India, what is meant by 'Composite Culture' or 'Ganga-Jamuni Tehzeeb' / shared cultural synthesis?",
+        "opts": [
+          "Interaction and mutual enrichment across religious, linguistic, artistic, and social traditions in everyday life, music, architecture, and literature",
+          "Complete uniformity where every tradition disappeared",
+          "Absence of any cultural exchange",
+          "Only military conquest"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "How did Persian influence interact with Indian languages during the medieval period?",
+        "opts": [
+          "It enriched vocabulary, administrative terms, courtly prose/poetry, and gave rise to hybrid/regional literary idioms like Urdu/Rekhta alongside Persian chronicles",
+          "It erased Sanskrit, Prakrit, Tamil, Odia, and Hindi",
+          "It was used only on stone stupas",
+          "It stopped all translation"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "In medieval India, what were 'Madrasas' and 'Maktabs'?",
+        "opts": [
+          "Islamic educational institutions—Maktabs typically for elementary reading/writing/Quran and Madrasas for higher learning in theology, law, logic, and literature",
+          "Cavalry barracks",
+          "Grain silos",
+          "Naval shipyards"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "In medieval India, what were 'Pathshalas' and 'Tols'?",
+        "opts": [
+          "Traditional Hindu/Sanskrit and vernacular educational centers teaching scriptures, grammar, logic, literature, and arithmetic",
+          "Mughal mints",
+          "Portuguese forts",
+          "Royal gardens"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "How did medieval Indian architecture reflect synthesis of regional and Islamic traditions?",
+        "opts": [
+          "By combining arches, domes, and vaults with Indian corbel brackets, lotus motifs, jali screens, and regional stonework",
+          "By using only imported European marble without local craft",
+          "By building only underground tunnels",
+          "By avoiding all ornament"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      }
+    ],
+    "8": [
+      {
+        "q": "Which Sufi silsila in medieval India is especially associated with non-involvement in state service/wealth and holding 'Sama' (musical assemblies)?",
+        "opts": [
+          "Chishti silsila",
+          "Naqshbandi silsila",
+          "Suhrawardy silsila",
+          "Qadiri silsila"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Society & Culture Set 8 • Q1] Which Sufi silsila in medieval India often accepted state grants/offices and played a prominent role in Sindh and Multan?",
+        "opts": [
+          "Suhrawardy silsila",
+          "Chishti silsila",
+          "Nayanar tradition",
+          "Alvar tradition"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Society & Culture Set 8 • Q2] Which Sufi silsila became prominent in the late 16th and 17th centuries with figures like Shaikh Ahmad Sirhindi?",
+        "opts": [
+          "Naqshbandi silsila",
+          "Chishti silsila",
+          "Virashaiva silsila",
+          "Vaishnava Sahajiya"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Society & Culture Set 8 • Q3] What was a 'Khanqah' in medieval Sufi tradition?",
+        "opts": [
+          "A hospice or spiritual center where a Sufi shaikh lived, taught, and met disciples/visitors",
+          "A royal mint for silver tankas",
+          "A cavalry training ground",
+          "A coastal customs house"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Society & Culture Set 8 • Q4] In Sufi terminology, what was a 'Dargah'?",
+        "opts": [
+          "The tomb or shrine of a revered Sufi saint that became a site of pilgrimage ('Ziyarat')",
+          "A revenue assessment register",
+          "A Persian grammar book",
+          "A siege engine"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Society & Culture Set 8 • Q5] What did the term 'Ziyarat' signify in Sufi devotional practice?",
+        "opts": [
+          "Pilgrimage to the shrine/tomb of a Sufi saint",
+          "Collection of land revenue",
+          "Branding of war horses",
+          "Recitation of Vedic hymns"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Society & Culture Set 8 • Q6] Which Sufi saint is widely known as 'Gharib Nawaz' (Benefactor of the Poor) with his dargah at Ajmer?",
+        "opts": [
+          "Khwaja Muinuddin Chishti",
+          "Shaikh Nizamuddin Auliya",
+          "Baba Farid",
+          "Gesu Daraz"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Society & Culture Set 8 • Q7] Which Chishti saint's verses are preserved in the 'Adi Granth' (Guru Granth Sahib)?",
+        "opts": [
+          "Baba Fariduddin Ganj-i-Shakar",
+          "Shaikh Salim Chishti",
+          "Mir Saiyid Ali Hamadani",
+          "Shah Alam"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Society & Culture Set 8 • Q8] Who was the prominent Chishti saint in the Deccan (Gulbarga) known as 'Bandanawaz'?",
+        "opts": [
+          "Sayyid Muhammad Gesu Daraz",
+          "Shaikh Ahmad Sirhindi",
+          "Mian Mir",
+          "Hamiduddin Nagauri"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Society & Culture Set 8 • Q9] Which Sufi silsila was introduced/popularized in parts of India by saints like Shah Niamatullah Wali and later Miyan Mir?",
+        "opts": [
+          "Qadiri silsila",
+          "Digambara silsila",
+          "Hinayana silsila",
+          "Mimamsa silsila"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      }
+    ],
+    "9": [
+      {
+        "q": "[Med. Society & Culture Set 9 • Q10] Which Nirguna Bhakti saint-poet composed dohas and padas criticizing empty rituals, idol worship, and caste hierarchy while emphasizing inner devotion?",
+        "opts": [
+          "Kabir",
+          "Tulsidas",
+          "Surdas",
+          "Chaitanya Mahaprabhu"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Society & Culture Set 9 • Q11] What is the major compilation of verses and teachings attributed to Kabir?",
+        "opts": [
+          "Bijak",
+          "Ramcharitmanas",
+          "Sursagar",
+          "Gitagovinda"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Society & Culture Set 9 • Q12] Who was the founder of Sikhism and the first of the ten Sikh Gurus?",
+        "opts": [
+          "Guru Nanak Dev",
+          "Guru Angad",
+          "Guru Arjan",
+          "Guru Gobind Singh"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Society & Culture Set 9 • Q13] Which three core principles are famously summarized in Guru Nanak's teachings?",
+        "opts": [
+          "Kirat Karo, Nam Japo, Vand Chhako",
+          "Tapasya, Sannyasa, Ahimsa",
+          "Dharma, Artha, Kama",
+          "Sama, Dana, Danda"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Society & Culture Set 9 • Q14] Which Sikh Guru compiled the 'Adi Granth' in 1604 CE?",
+        "opts": [
+          "Guru Arjan Dev",
+          "Guru Nanak Dev",
+          "Guru Hargobind",
+          "Guru Tegh Bahadur"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Society & Culture Set 9 • Q15] Which Sikh Guru instituted the 'Khalsa' in 1699 CE?",
+        "opts": [
+          "Guru Gobind Singh",
+          "Guru Nanak Dev",
+          "Guru Har Krishan",
+          "Guru Ram Das"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "Which Bhakti poet-saint of Rajasthan composed devotional songs ('Bhajans' / 'Padas') centered on Lord Krishna?",
+        "opts": [
+          "Mirabai",
+          "Karaikkal Ammaiyar",
+          "Akka Mahadevi",
+          "Gargi"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "Which Braj/Hindi poet is celebrated for devotional poetry on Krishna in 'Sursagar'?",
+        "opts": [
+          "Surdas",
+          "Tulsidas",
+          "Kabir",
+          "Malukdas"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Society & Culture Set 9 • Q16] Who composed the Awadhi epic 'Ramcharitmanas' in the 16th century?",
+        "opts": [
+          "Tulsidas",
+          "Surdas",
+          "Kabir",
+          "Nabhadas"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "Who led the Gaudiya Vaishnava movement in eastern India and Odisha, popularizing 'Sankirtana'?",
+        "opts": [
+          "Chaitanya Mahaprabhu",
+          "Ramananda",
+          "Vallabhacharya",
+          "Namdev"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      }
+    ],
+    "10": [
+      {
+        "q": "[Med. Society & Culture Set 10 • Q17] Which medieval Bhakti saint of Maharashtra belonged to the Varkari tradition and composed 'Abhangas'?",
+        "opts": [
+          "Namdev / Tukaram",
+          "Andal",
+          "Nammalvar",
+          "Basavanna"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "Who was the influential Bhakti saint who carried devotional ideas across northern India and had disciples from diverse social backgrounds?",
+        "opts": [
+          "Ramananda",
+          "Adi Shankara",
+          "Madhva",
+          "Vallabha"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "Which Bhakti saint of an artisan/leather-working background composed devotional songs emphasizing equality and inner purity?",
+        "opts": [
+          "Ravidas (Raidas)",
+          "Chaitanya Mahaprabhu",
+          "Tulsidas",
+          "Ballalasena"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Society & Culture Set 10 • Q18] Who propounded the 'Pushtimarg' (Path of Grace) within Vaishnava Bhakti in the 16th century?",
+        "opts": [
+          "Vallabhacharya",
+          "Ramananda",
+          "Basavanna",
+          "Kabir"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Society & Culture Set 10 • Q19] In medieval Odisha, which group of five saint-poets ('Panchasakha') enriched Odia devotional and philosophical literature?",
+        "opts": [
+          "Balarama Das, Jagannatha Das, Achyutananda Das, Ananta Das, and Yashobanta Das",
+          "Kalidasa, Bhasa, Shudraka, Bhavabhuti, and Dandin",
+          "Pampa, Ponna, Ranna, Basavanna, and Allama Prabhu",
+          "Appar, Sambandar, Sundarar, Manikkavacakar, and Tirumular"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "Who composed the celebrated Odia 'Bhagabata' in the 16th century?",
+        "opts": [
+          "Jagannatha Das",
+          "Sarala Das",
+          "Upendra Bhanja",
+          "Fakir Mohan Senapati"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Society & Culture Set 10 • Q20] Who composed the Odia 'Ramayana' (Dandi Ramayana) among the Panchasakha of Odisha?",
+        "opts": [
+          "Balarama Das",
+          "Achyutananda Das",
+          "Yashobanta Das",
+          "Ananta Das"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Society & Culture Set 10 • Q21] How did Bhakti and Sufi movements in medieval India contribute to social and cultural life?",
+        "opts": [
+          "By fostering vernacular languages, encouraging devotional accessibility, bridging communities, and enriching music and poetry",
+          "By banning all poetry and music",
+          "By isolating regions from one another",
+          "By ending all vernacular writing"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Society & Culture Set 10 • Q22] What is the distinction often made by historians between 'Saguna' and 'Nirguna' Bhakti?",
+        "opts": [
+          "Saguna Bhakti conceives of God with form/attributes, while Nirguna Bhakti conceives of a formless supreme reality beyond attributes",
+          "Saguna is in Persian and Nirguna is in Greek",
+          "Nirguna requires temple idols and Saguna forbids them",
+          "Both refer only to Mughal revenue"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Society & Culture Set 10 • Q23] Which medieval mystic poet of Kashmir composed 'Vakhs' reflecting Shaiva and spiritual synthesis?",
+        "opts": [
+          "Lalleshvari (Lal Ded)",
+          "Mirabai",
+          "Andal",
+          "Jana Bai"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      }
+    ],
+    "11": [
+      {
+        "q": "Which architectural monument in Delhi was initiated by Qutbuddin Aibak and completed/expanded by later Sultans?",
+        "opts": [
+          "Qutb Minar",
+          "Taj Mahal",
+          "Buland Darwaza",
+          "Charminar"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Society & Culture Set 11 • Q24] What architectural feature became prominent in Indo-Islamic buildings in medieval India alongside trabeate traditions?",
+        "opts": [
+          "True arches, domes, vaults, minars, and arabesque/calligraphic ornamentation",
+          "Rock-cut monolithic chariots alone",
+          "Harappan grid drains",
+          "Microlithic shelters"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Society & Culture Set 11 • Q25] Which Sultanate ruler built the city/fortress of Siri and the Alai Darwaza near the Qutb complex?",
+        "opts": [
+          "Alauddin Khalji",
+          "Qutbuddin Aibak",
+          "Balban",
+          "Bahlul Lodi"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Society & Culture Set 11 • Q26] Which Sultanate ruler founded the fortified city of Tughlaqabad in Delhi?",
+        "opts": [
+          "Ghiyasuddin Tughlaq",
+          "Alauddin Khalji",
+          "Firuz Shah Tughlaq",
+          "Ibrahim Lodi"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Society & Culture Set 11 • Q27] Which Sultanate ruler founded Firuzabad (Kotla Firuz Shah) and Hisar/Jaunpur?",
+        "opts": [
+          "Firuz Shah Tughlaq",
+          "Iltutmish",
+          "Raziya",
+          "Bahram Shah"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "Which Sultanate dynasty's architecture is noted for octagonal tombs and garden/mosque complexes in Delhi/Agra?",
+        "opts": [
+          "Sayyid and Lodi dynasties",
+          "Haryanka dynasty",
+          "Shishunaga dynasty",
+          "Nanda dynasty"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "Which regional sultanate in eastern India developed a distinct brick-and-terracotta mosque/monument tradition?",
+        "opts": [
+          "Bengal Sultanate",
+          "Vijayanagara Empire",
+          "Mewar Kingdom",
+          "Amber Kingdom"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "Which regional sultanate in western India blended Islamic structural forms with skilled western Indian stone-carving?",
+        "opts": [
+          "Sultanate of Gujarat",
+          "Chola Empire",
+          "Pala Empire",
+          "Ganga Empire"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Society & Culture Set 11 • Q28] Which city in the Deccan is famous for the 'Charminar' and Qutb Shahi architectural heritage?",
+        "opts": [
+          "Hyderabad",
+          "Jaipur",
+          "Lucknow",
+          "Amritsar"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "Which Deccan sultanate center is renowned for the 'Gol Gumbaz'?",
+        "opts": [
+          "Bijapur",
+          "Thanjavur",
+          "Madurai",
+          "Bhubaneswar"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      }
+    ],
+    "12": [
+      {
+        "q": "[Med. Society & Culture Set 12 • Q29] In Vijayanagara architecture, what was the 'Hazara Rama Temple' noted for?",
+        "opts": [
+          "Detailed sculptural reliefs narrating the Ramayana on its walls",
+          "Being a Buddhist stupa",
+          "Having an Islamic dome",
+          "Being carved out of a single boulder like Ellora"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "Which Vijayanagara temple complex is famous for its musical pillars and ornate 'Kalyana Mandapa'?",
+        "opts": [
+          "Vitthala Temple at Hampi",
+          "Konark Sun Temple",
+          "Dilwara Temple",
+          "Lingaraja Temple"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Society & Culture Set 12 • Q30] In Vijayanagara temple architecture, what was a 'Kalyana Mandapa'?",
+        "opts": [
+          "A ceremonial pillared hall used for divine marriage celebrations and festivals",
+          "A royal treasury vault",
+          "A cavalry stable",
+          "A prison cell"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "In Vijayanagara urban layout, what was the 'Mahanavami Dibba'?",
+        "opts": [
+          "A grand stepped platform/structure associated with royal ceremonies and the Mahanavami festival",
+          "A Buddhist monastery",
+          "A coastal lighthouse",
+          "A water reservoir"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "Which Mughal emperor initiated the 'Hamzanama' painting project and established a royal painting studio?",
+        "opts": [
+          "Akbar",
+          "Aurangzeb",
+          "Alamgir II",
+          "Bahadur Shah I"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "Which Mughal emperor is especially celebrated by art historians for patronage of refined portraiture and flora/fauna studies?",
+        "opts": [
+          "Jahangir",
+          "Babur",
+          "Humayun",
+          "Aurangzeb"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "Which Mughal emperor is known for grand architectural works in white marble such as the Taj Mahal?",
+        "opts": [
+          "Shah Jahan",
+          "Babur",
+          "Humayun",
+          "Akbar"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "Which musical tradition and instrument synthesis flourished in medieval North India?",
+        "opts": [
+          "Qawwali, Tarana, and sitar/tabla/raga-ragini synthesis",
+          "Vedic Sama chanting alone",
+          "Western symphonic opera",
+          "Harappan clay flutes alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "Which classical Indian dance forms draw deeply on medieval Bhakti, temple, and regional court traditions?",
+        "opts": [
+          "Odissi, Bharatanatyam, Kathak, and Kuchipudi",
+          "Modern hip-hop",
+          "Ballet alone",
+          "Flamenco"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Society & Culture Set 12 • Q31] In Odisha's performing arts tradition, what were 'Maharis' and 'Gotipuas'?",
+        "opts": [
+          "Temple ritual dancers and young boys dressed as female dancers preserving devotional dance and music",
+          "Mughal revenue clerks",
+          "Portuguese ship captains",
+          "Roman gladiators"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      }
+    ],
+    "13": [
+      {
+        "q": "In medieval Indian society, how did 'Jati' function alongside the classical four-fold 'Varna' scheme?",
+        "opts": [
+          "Jatis operated as localized endogamous social/occupational groups with their own customs and panchayats",
+          "Jatis did not exist anywhere in medieval India",
+          "Varna and Jati were identical everywhere with zero variation",
+          "Jatis were European guilds"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Society & Culture Set 13 • Q32] What was a 'Jati Panchayat' in medieval rural and urban society?",
+        "opts": [
+          "A caste/community council resolving internal disputes and enforcing social norms",
+          "A Mughal imperial court of appeal",
+          "A royal mint",
+          "A naval fleet"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Society & Culture Set 13 • Q33] In medieval Indian society, how did position and agency of women vary?",
+        "opts": [
+          "They varied across class, caste, region, and family context—ranging from queens and poets to constraints under patriarchal norms",
+          "All women in medieval India had identical lives and rights",
+          "No women ever composed poetry or ruled regions",
+          "Purdah was universal across every village and tribe"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "Which medieval Indian contexts saw notable queens or royal women exercising political/administrative influence?",
+        "opts": [
+          "Regional and Deccan/North Indian contexts such as Rudrama Devi and Didda",
+          "None at any time",
+          "Only in the 21st century",
+          "Only in ancient Greece"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "In medieval India, what was 'Purdah'?",
+        "opts": [
+          "A social practice of veiling or segregating women's spaces, practiced unevenly across regions and strata",
+          "A silver coin of Delhi",
+          "A type of rice",
+          "A siege cannon"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Society & Culture Set 13 • Q34] How did Bhakti and Sufi movements engage with caste and social hierarchy in medieval India?",
+        "opts": [
+          "Many saints challenged rigid caste exclusion and preached spiritual equality, though caste practices often persisted broadly",
+          "They all legally abolished caste across all kingdoms",
+          "They all defended untouchability as divine law",
+          "They had no interaction with ordinary people"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "In medieval Indian literature, who composed 'Padmavat' in Awadhi blending Sufi allegory with Indian romance?",
+        "opts": [
+          "Malik Muhammad Jayasi",
+          "Tulsidas",
+          "Surdas",
+          "Kabir"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Society & Culture Set 13 • Q35] Which 16th-century Hindi/Braj poet composed 'Sursagar' and 'Sur Saravali'?",
+        "opts": [
+          "Surdas",
+          "Kabir",
+          "Nanak",
+          "Chaitanya"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Society & Culture Set 13 • Q36] Which 16th-century Awadhi poet composed 'Ramcharitmanas' and 'Vinaya Patrika'?",
+        "opts": [
+          "Tulsidas",
+          "Jayasi",
+          "Raskhan",
+          "Bihari"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Society & Culture Set 13 • Q37] Who was 'Raskhan' in medieval Hindi/Braj devotional literature?",
+        "opts": [
+          "A Muslim Krishna-bhakta poet whose verses celebrate Krishna and Vrindavan",
+          "A Delhi Sultan",
+          "A Portuguese viceroy",
+          "A Chola general"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      }
+    ],
+    "14": [
+      {
+        "q": "Which medieval Odisha poet wrote 'Labanyabati', 'Koti Brahmanda Sundari', and 'Baidehisha Bilasa'?",
+        "opts": [
+          "Upendra Bhanja",
+          "Sarala Das",
+          "Fakir Mohan Senapati",
+          "Gangadhar Meher"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "Which medieval Odisha poet is celebrated as 'Kabi Samrat'?",
+        "opts": [
+          "Upendra Bhanja",
+          "Jagannatha Das",
+          "Balarama Das",
+          "Achyutananda Das"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "In medieval Odisha, what was 'Champu' literature?",
+        "opts": [
+          "A poetic form blending prose and verse with literary artistry",
+          "A revenue survey register",
+          "A copper coin",
+          "A stone fort"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Society & Culture Set 14 • Q38] Who composed 'Bidagdha Chintamani' in Odia literature?",
+        "opts": [
+          "Abhimanyu Samantasinghara",
+          "Sarala Das",
+          "Madhusudan Das",
+          "Gopabandhu Das"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Society & Culture Set 14 • Q39] Who composed 'Kishore Chandrananda Champu' in Odia?",
+        "opts": [
+          "Kavisurya Baladeva Rath",
+          "Sarala Das",
+          "Jagannatha Das",
+          "Balarama Das"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "In medieval India, what is meant by 'Composite Culture'?",
+        "opts": [
+          "Interaction and mutual enrichment across religious, linguistic, artistic, and social traditions",
+          "Complete uniformity where every tradition disappeared",
+          "Absence of any cultural exchange",
+          "Only military conquest"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Society & Culture Set 14 • Q40] How did Persian influence interact with Indian languages during the medieval period?",
+        "opts": [
+          "It enriched vocabulary and administrative/literary idioms alongside regional and Sanskritic traditions",
+          "It erased Sanskrit, Prakrit, Tamil, Odia, and Hindi",
+          "It was used only on stone stupas",
+          "It stopped all translation"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Society & Culture Set 14 • Q41] In medieval India, what were 'Madrasas' and 'Maktabs'?",
+        "opts": [
+          "Islamic educational institutions—Maktabs typically for elementary learning and Madrasas for higher learning",
+          "Cavalry barracks",
+          "Grain silos",
+          "Naval shipyards"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Society & Culture Set 14 • Q42] In medieval India, what were 'Pathshalas' and 'Tols'?",
+        "opts": [
+          "Traditional Hindu/Sanskrit and vernacular educational centers teaching scriptures, grammar, logic, and arithmetic",
+          "Mughal mints",
+          "Portuguese forts",
+          "Royal gardens"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Society & Culture Set 14 • Q43] How did medieval Indian architecture reflect synthesis of regional and Islamic traditions?",
+        "opts": [
+          "By combining arches, domes, and vaults with Indian corbel brackets, lotus motifs, jali screens, and regional stonework",
+          "By using only imported European marble without local craft",
+          "By building only underground tunnels",
+          "By avoiding all ornament"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      }
+    ],
+    "15": [
+      {
+        "q": "[Med. Society & Culture Set 15 • Q44] Which Sultanate dynasty's architecture is noted for octagonal tombs, double-domed/sloping structures, and garden/mosque complexes in Delhi/Agra?",
+        "opts": [
+          "Sayyid and Lodi dynasties (e.g., Sikandar Lodi / Bara Gumbad / Shish Gumbad)",
+          "Haryanka dynasty",
+          "Shishunaga dynasty",
+          "Nanda dynasty"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Society & Culture Set 15 • Q45] Which regional sultanate in eastern India developed a distinct brick-and-terracotta mosque/monument tradition with curved cornices?",
+        "opts": [
+          "Bengal Sultanate (e.g., Adina Mosque at Pandua / Gaur)",
+          "Vijayanagara Empire",
+          "Mewar Kingdom",
+          "Amber Kingdom"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Society & Culture Set 15 • Q46] Which regional sultanate in western India (Gujarat) blended Islamic structural forms with skilled western Indian stone-carving traditions?",
+        "opts": [
+          "Sultanate of Gujarat (e.g., Ahmedabad monuments under Ahmad Shah / Mahmud Begada)",
+          "Chola Empire",
+          "Pala Empire",
+          "Ganga Empire"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Society & Culture Set 15 • Q47] Which city in the Deccan is famous for the 'Charminar' and Qutb Shahi architectural heritage?",
+        "opts": [
+          "Hyderabad (Golconda / Qutb Shahis)",
+          "Jaipur",
+          "Lucknow",
+          "Amritsar"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Society & Culture Set 15 • Q48] Which Deccan sultanate center is renowned for the 'Gol Gumbaz' (with a massive dome and whispering gallery)?",
+        "opts": [
+          "Bijapur (Adil Shahis)",
+          "Thanjavur",
+          "Madurai",
+          "Bhubaneswar"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Society & Culture Set 15 • Q49] In Vijayanagara architecture, what was the 'Hazara Rama Temple' noted for?",
+        "opts": [
+          "Detailed sculptural reliefs narrating the Ramayana on its walls",
+          "Being a Buddhist stupa",
+          "Having an Islamic dome",
+          "Being carved out of a single boulder like Ellora"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Society & Culture Set 15 • Q50] Which Vijayanagara temple complex is famous for its musical pillars and ornate 'Kalyana Mandapa' (marriage hall)?",
+        "opts": [
+          "Vitthala Temple (Vijaya Vitthala Temple) at Hampi",
+          "Konark Sun Temple",
+          "Dilwara Temple",
+          "Lingaraja Temple"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Society & Culture Set 15 • Q51] In Vijayanagara temple architecture, what was a 'Kalyana Mandapa'?",
+        "opts": [
+          "A ceremonial pillared hall used for divine marriage celebrations and festivals",
+          "A royal treasury vault",
+          "A cavalry stable",
+          "A prison cell"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Society & Culture Set 15 • Q52] In Vijayanagara urban layout, what was the 'Mahanavami Dibba' (House of Victory)?",
+        "opts": [
+          "A grand stepped platform/structure associated with royal ceremonies and the Mahanavami festival",
+          "A Buddhist monastery",
+          "A coastal lighthouse",
+          "A water reservoir"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Society & Culture Set 15 • Q53] Which Mughal emperor initiated the 'Hamzanama' painting project and established a royal painting studio ('Tasvir Khana')?",
+        "opts": [
+          "Akbar",
+          "Aurangzeb",
+          "Alamgir II",
+          "Bahadur Shah I"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      }
+    ],
+    "16": [
+      {
+        "q": "[Med. Society & Culture Set 16 • Q54] In Vijayanagara temple architecture, what was a 'Kalyana Mandapa'?",
+        "opts": [
+          "A ceremonial pillared hall used for divine marriage celebrations and festivals",
+          "A royal treasury vault",
+          "A cavalry stable",
+          "A prison cell"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Society & Culture Set 16 • Q55] In Vijayanagara urban layout, what was the 'Mahanavami Dibba' (House of Victory)?",
+        "opts": [
+          "A grand stepped platform/structure associated with royal ceremonies and the Mahanavami festival",
+          "A Buddhist monastery",
+          "A coastal lighthouse",
+          "A water reservoir"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Society & Culture Set 16 • Q56] Which Mughal emperor initiated the 'Hamzanama' painting project and established a royal painting studio ('Tasvir Khana')?",
+        "opts": [
+          "Akbar",
+          "Aurangzeb",
+          "Alamgir II",
+          "Bahadur Shah I"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Society & Culture Set 16 • Q57] Which Mughal emperor is especially celebrated by art historians for patronage of refined naturalistic portraiture, flora/fauna studies, and margins in miniature painting?",
+        "opts": [
+          "Jahangir",
+          "Babur",
+          "Humayun",
+          "Aurangzeb"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Society & Culture Set 16 • Q58] Which Mughal emperor is known for grand architectural works in white marble such as the Taj Mahal, Agra Fort structures, and Jama Masjid of Delhi?",
+        "opts": [
+          "Shah Jahan",
+          "Babur",
+          "Humayun",
+          "Akbar"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Society & Culture Set 16 • Q59] Which Persian-influenced musical tradition and instrument synthesis flourished in medieval North India, associated in tradition with Amir Khusrau and later court/gharana developments?",
+        "opts": [
+          "Qawwali, Tarana, and sitar/tabla/raga-ragini synthesis",
+          "Vedic Sama chanting alone",
+          "Western symphonic opera",
+          "Harappan clay flutes alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Society & Culture Set 16 • Q60] Which classical Indian dance forms draw deeply on medieval Bhakti, temple, and regional court traditions (including in Odisha)?",
+        "opts": [
+          "Odissi (rooted in Mahari/Gotipua and Jagannatha temple traditions), Bharatanatyam, Kathak, and Kuchipudi",
+          "Modern hip-hop",
+          "Ballet alone",
+          "Flamenco"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Society & Culture Set 16 • Q61] In Odisha's performing arts tradition, what were 'Maharis' and 'Gotipuas'?",
+        "opts": [
+          "Temple ritual dancers ('Maharis') and young boys dressed as female dancers ('Gotipuas') who kept alive devotional dance and music traditions",
+          "Mughal revenue clerks",
+          "Portuguese ship captains",
+          "Roman gladiators"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Society & Culture Set 16 • Q62] In medieval Indian society, how did 'Jati' (caste groups) function alongside the classical four-fold 'Varna' scheme?",
+        "opts": [
+          "Jatis operated as localized endogamous social/occupational groups with their own customs, panchayats, and regional hierarchies",
+          "Jatis did not exist anywhere in medieval India",
+          "Varna and Jati were identical everywhere with zero variation",
+          "Jatis were European guilds"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Society & Culture Set 16 • Q63] What was a 'Jati Panchayat' in medieval rural and urban society?",
+        "opts": [
+          "A caste/community council resolving internal disputes, enforcing social norms, and regulating marriage/conduct",
+          "A Mughal imperial court of appeal",
+          "A royal mint",
+          "A naval fleet"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      }
+    ],
+    "17": [
+      {
+        "q": "[Med. Society & Culture Set 17 • Q64] In Odisha's performing arts tradition, what were 'Maharis' and 'Gotipuas'?",
+        "opts": [
+          "Temple ritual dancers ('Maharis') and young boys dressed as female dancers ('Gotipuas') who kept alive devotional dance and music traditions",
+          "Mughal revenue clerks",
+          "Portuguese ship captains",
+          "Roman gladiators"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Society & Culture Set 17 • Q65] In medieval Indian society, how did 'Jati' (caste groups) function alongside the classical four-fold 'Varna' scheme?",
+        "opts": [
+          "Jatis operated as localized endogamous social/occupational groups with their own customs, panchayats, and regional hierarchies",
+          "Jatis did not exist anywhere in medieval India",
+          "Varna and Jati were identical everywhere with zero variation",
+          "Jatis were European guilds"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Society & Culture Set 17 • Q66] What was a 'Jati Panchayat' in medieval rural and urban society?",
+        "opts": [
+          "A caste/community council resolving internal disputes, enforcing social norms, and regulating marriage/conduct",
+          "A Mughal imperial court of appeal",
+          "A royal mint",
+          "A naval fleet"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Society & Culture Set 17 • Q67] In medieval Indian society, how did position and agency of women vary?",
+        "opts": [
+          "They varied significantly across class, caste, region, and family context—ranging from queens, poets, and property holders to constraints under patriarchal norms like purdah or sati in certain circles",
+          "All women in medieval India had identical lives and rights",
+          "No women ever composed poetry or ruled regions",
+          "Purdah was universal across every village and tribe"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Society & Culture Set 17 • Q68] Which medieval Indian ruler or regional tradition saw notable queens or royal women exercising political/administrative influence?",
+        "opts": [
+          "Regional and Deccan/North Indian contexts (such as Rudrama Devi in Kakatiya times, Didda in Kashmir, or royal women in Rajput/Mughal/Deccan courts)",
+          "None at any time",
+          "Only in the 21st century",
+          "Only in ancient Greece"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Society & Culture Set 17 • Q69] In medieval India, what was 'Purdah' (seclusion of women)?",
+        "opts": [
+          "A social practice of veiling or segregating women's spaces, practiced unevenly across regions, religions, and social strata",
+          "A silver coin of Delhi",
+          "A type of rice",
+          "A siege cannon"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Society & Culture Set 17 • Q70] How did Bhakti and Sufi movements engage with caste and social hierarchy in medieval India?",
+        "opts": [
+          "Many Bhakti and Sufi saints challenged rigid caste exclusion and preached spiritual equality, though caste practices often persisted in broader society",
+          "They all legally abolished caste across all kingdoms",
+          "They all defended untouchability as divine law",
+          "They had no interaction with ordinary people"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Society & Culture Set 17 • Q71] In medieval Indian literature, who composed 'Padmavat' in Awadhi (Perso-Arabic script) blending Sufi allegory with Indian romance?",
+        "opts": [
+          "Malik Muhammad Jayasi",
+          "Tulsidas",
+          "Surdas",
+          "Kabir"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Society & Culture Set 17 • Q72] Which 16th-century Hindi/Braj poet composed 'Sursagar' and 'Sur Saravali'?",
+        "opts": [
+          "Surdas",
+          "Kabir",
+          "Nanak",
+          "Chaitanya"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Society & Culture Set 17 • Q73] Which 16th-century Awadhi poet composed 'Ramcharitmanas' and 'Vinaya Patrika'?",
+        "opts": [
+          "Tulsidas",
+          "Jayasi",
+          "Raskhan",
+          "Bihari"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      }
+    ],
+    "18": [
+      {
+        "q": "[Med. Society & Culture Set 18 • Q74] In medieval Indian literature, who composed 'Padmavat' in Awadhi (Perso-Arabic script) blending Sufi allegory with Indian romance?",
+        "opts": [
+          "Malik Muhammad Jayasi",
+          "Tulsidas",
+          "Surdas",
+          "Kabir"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Society & Culture Set 18 • Q75] Which 16th-century Hindi/Braj poet composed 'Sursagar' and 'Sur Saravali'?",
+        "opts": [
+          "Surdas",
+          "Kabir",
+          "Nanak",
+          "Chaitanya"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Society & Culture Set 18 • Q76] Which 16th-century Awadhi poet composed 'Ramcharitmanas' and 'Vinaya Patrika'?",
+        "opts": [
+          "Tulsidas",
+          "Jayasi",
+          "Raskhan",
+          "Bihari"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Society & Culture Set 18 • Q77] Who was 'Raskhan' in medieval Hindi/Braj devotional literature?",
+        "opts": [
+          "A Muslim Krishna-bhakta poet whose verses celebrate Krishna and Vrindavan",
+          "A Delhi Sultan",
+          "A Portuguese viceroy",
+          "A Chola general"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Society & Culture Set 18 • Q78] Which medieval Odisha poet wrote 'Labanyabati', 'Koti Brahmanda Sundari', and 'Baidehisha Bilasa' in ornate Riti/Kavyalankara style?",
+        "opts": [
+          "Upendra Bhanja",
+          "Sarala Das",
+          "Fakir Mohan Senapati",
+          "Gangadhar Meher"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Society & Culture Set 18 • Q79] Which medieval Odisha poet is celebrated as 'Kabi Samrat' (Emperor of Poets)?",
+        "opts": [
+          "Upendra Bhanja",
+          "Jagannatha Das",
+          "Balarama Das",
+          "Achyutananda Das"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Society & Culture Set 18 • Q80] In medieval Odisha, what was 'Champu' literature (such as 'Bidagdha Chintamani' by Abhimanyu Samantasinghara)?",
+        "opts": [
+          "A poetic form blending prose and verse with alliterative/literary artistry",
+          "A revenue survey register",
+          "A copper coin",
+          "A stone fort"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Society & Culture Set 18 • Q81] Who composed 'Bidagdha Chintamani' in Odia literature?",
+        "opts": [
+          "Abhimanyu Samantasinghara",
+          "Sarala Das",
+          "Madhusudan Das",
+          "Gopabandhu Das"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Society & Culture Set 18 • Q82] Who composed 'Kishore Chandrananda Champu' in Odia?",
+        "opts": [
+          "Balarama Das (of Kantapada / Kavisurya tradition — Kavisurya Baladeva Rath composed Kishore Chandrananda Champu)",
+          "Kavisurya Baladeva Rath",
+          "Sarala Das",
+          "Jagannatha Das"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Society & Culture Set 18 • Q83] In medieval India, what is meant by 'Composite Culture' or 'Ganga-Jamuni Tehzeeb' / shared cultural synthesis?",
+        "opts": [
+          "Interaction and mutual enrichment across religious, linguistic, artistic, and social traditions in everyday life, music, architecture, and literature",
+          "Complete uniformity where every tradition disappeared",
+          "Absence of any cultural exchange",
+          "Only military conquest"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      }
+    ],
+    "19": [
+      {
+        "q": "[Med. Society & Culture Set 19 • Q84] Who composed 'Bidagdha Chintamani' in Odia literature?",
+        "opts": [
+          "Abhimanyu Samantasinghara",
+          "Sarala Das",
+          "Madhusudan Das",
+          "Gopabandhu Das"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Society & Culture Set 19 • Q85] Who composed 'Kishore Chandrananda Champu' in Odia?",
+        "opts": [
+          "Balarama Das (of Kantapada / Kavisurya tradition — Kavisurya Baladeva Rath composed Kishore Chandrananda Champu)",
+          "Kavisurya Baladeva Rath",
+          "Sarala Das",
+          "Jagannatha Das"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Society & Culture Set 19 • Q86] In medieval India, what is meant by 'Composite Culture' or 'Ganga-Jamuni Tehzeeb' / shared cultural synthesis?",
+        "opts": [
+          "Interaction and mutual enrichment across religious, linguistic, artistic, and social traditions in everyday life, music, architecture, and literature",
+          "Complete uniformity where every tradition disappeared",
+          "Absence of any cultural exchange",
+          "Only military conquest"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Society & Culture Set 19 • Q87] How did Persian influence interact with Indian languages during the medieval period?",
+        "opts": [
+          "It enriched vocabulary, administrative terms, courtly prose/poetry, and gave rise to hybrid/regional literary idioms like Urdu/Rekhta alongside Persian chronicles",
+          "It erased Sanskrit, Prakrit, Tamil, Odia, and Hindi",
+          "It was used only on stone stupas",
+          "It stopped all translation"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Society & Culture Set 19 • Q88] In medieval India, what were 'Madrasas' and 'Maktabs'?",
+        "opts": [
+          "Islamic educational institutions—Maktabs typically for elementary reading/writing/Quran and Madrasas for higher learning in theology, law, logic, and literature",
+          "Cavalry barracks",
+          "Grain silos",
+          "Naval shipyards"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Society & Culture Set 19 • Q89] In medieval India, what were 'Pathshalas' and 'Tols'?",
+        "opts": [
+          "Traditional Hindu/Sanskrit and vernacular educational centers teaching scriptures, grammar, logic, literature, and arithmetic",
+          "Mughal mints",
+          "Portuguese forts",
+          "Royal gardens"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Society & Culture Set 19 • Q90] How did medieval Indian architecture reflect synthesis of regional and Islamic traditions?",
+        "opts": [
+          "By combining arches, domes, and vaults with Indian corbel brackets, lotus motifs, jali screens, and regional stonework",
+          "By using only imported European marble without local craft",
+          "By building only underground tunnels",
+          "By avoiding all ornament"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Society & Culture Set 19 • Q91] Which Sufi silsila (order) in medieval India is especially associated with non-involvement in state service/wealth and holding 'Sama' (musical assemblies)?",
+        "opts": [
+          "Chishti silsila",
+          "Naqshbandi silsila",
+          "Suhrawardy silsila (typically more open to state patronage)",
+          "Qadiri silsila"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Society & Culture Set 19 • Q92] Which Sufi silsila in medieval India often accepted state grants/offices and played a prominent role in Sindh and Multan?",
+        "opts": [
+          "Suhrawardy silsila (e.g., Bahauddin Zakariya)",
+          "Chishti silsila",
+          "Nayanar tradition",
+          "Alvar tradition"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Society & Culture Set 19 • Q93] Which Sufi silsila became prominent in the late 16th and 17th centuries with figures like Shaikh Ahmad Sirhindi?",
+        "opts": [
+          "Naqshbandi silsila",
+          "Chishti silsila",
+          "Virashaiva silsila",
+          "Vaishnava Sahajiya"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      }
+    ],
+    "20": [
+      {
+        "q": "[Med. Society & Culture Set 20 • Q94] Which Sufi silsila (order) in medieval India is especially associated with non-involvement in state service/wealth and holding 'Sama' (musical assemblies)?",
+        "opts": [
+          "Chishti silsila",
+          "Naqshbandi silsila",
+          "Suhrawardy silsila (typically more open to state patronage)",
+          "Qadiri silsila"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Society & Culture Set 20 • Q95] Which Sufi silsila in medieval India often accepted state grants/offices and played a prominent role in Sindh and Multan?",
+        "opts": [
+          "Suhrawardy silsila (e.g., Bahauddin Zakariya)",
+          "Chishti silsila",
+          "Nayanar tradition",
+          "Alvar tradition"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Society & Culture Set 20 • Q96] Which Sufi silsila became prominent in the late 16th and 17th centuries with figures like Shaikh Ahmad Sirhindi?",
+        "opts": [
+          "Naqshbandi silsila",
+          "Chishti silsila",
+          "Virashaiva silsila",
+          "Vaishnava Sahajiya"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Society & Culture Set 20 • Q97] What was a 'Khanqah' in medieval Sufi tradition?",
+        "opts": [
+          "A hospice or spiritual center where a Sufi shaikh lived, taught, and met disciples/visitors",
+          "A royal mint for silver tankas",
+          "A cavalry training ground",
+          "A coastal customs house"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Society & Culture Set 20 • Q98] In Sufi terminology, what was a 'Dargah'?",
+        "opts": [
+          "The tomb or shrine of a revered Sufi saint that became a site of pilgrimage ('Ziyarat')",
+          "A revenue assessment register",
+          "A Persian grammar book",
+          "A siege engine"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Society & Culture Set 20 • Q99] What did the term 'Ziyarat' signify in Sufi devotional practice?",
+        "opts": [
+          "Pilgrimage to the shrine/tomb of a Sufi saint",
+          "Collection of land revenue",
+          "Branding of war horses",
+          "Recitation of Vedic hymns"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Society & Culture Set 20 • Q100] Which Sufi saint is widely known as 'Gharib Nawaz' (Benefactor of the Poor) with his dargah at Ajmer?",
+        "opts": [
+          "Khwaja Muinuddin Chishti",
+          "Shaikh Nizamuddin Auliya",
+          "Baba Farid",
+          "Gesu Daraz"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Society & Culture Set 20 • Q101] Which Chishti saint's verses are preserved in the 'Adi Granth' (Guru Granth Sahib)?",
+        "opts": [
+          "Baba Fariduddin Ganj-i-Shakar",
+          "Shaikh Salim Chishti",
+          "Mir Saiyid Ali Hamadani",
+          "Shah Alam"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Society & Culture Set 20 • Q102] Who was the prominent Chishti saint in the Deccan (Gulbarga) known as 'Bandanawaz'?",
+        "opts": [
+          "Sayyid Muhammad Gesu Daraz",
+          "Shaikh Ahmad Sirhindi",
+          "Mian Mir",
+          "Hamiduddin Nagauri"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Society & Culture Set 20 • Q103] Which Sufi silsila was introduced/popularized in parts of India by saints like Shah Niamatullah Wali and later Miyan Mir?",
+        "opts": [
+          "Qadiri silsila",
+          "Digambara silsila",
+          "Hinayana silsila",
+          "Mimamsa silsila"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      }
+    ],
+    "21": [
+      {
+        "q": "[Med. Society & Culture Set 21 • Q104] Which Chishti saint's verses are preserved in the 'Adi Granth' (Guru Granth Sahib)?",
+        "opts": [
+          "Baba Fariduddin Ganj-i-Shakar",
+          "Shaikh Salim Chishti",
+          "Mir Saiyid Ali Hamadani",
+          "Shah Alam"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Society & Culture Set 21 • Q105] Who was the prominent Chishti saint in the Deccan (Gulbarga) known as 'Bandanawaz'?",
+        "opts": [
+          "Sayyid Muhammad Gesu Daraz",
+          "Shaikh Ahmad Sirhindi",
+          "Mian Mir",
+          "Hamiduddin Nagauri"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Society & Culture Set 21 • Q106] Which Sufi silsila was introduced/popularized in parts of India by saints like Shah Niamatullah Wali and later Miyan Mir?",
+        "opts": [
+          "Qadiri silsila",
+          "Digambara silsila",
+          "Hinayana silsila",
+          "Mimamsa silsila"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Society & Culture Set 21 • Q107] Which Nirguna Bhakti saint-poet composed dohas and padas criticizing empty rituals, idol worship, and caste hierarchy while emphasizing inner devotion?",
+        "opts": [
+          "Kabir",
+          "Tulsidas",
+          "Surdas",
+          "Chaitanya Mahaprabhu"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Society & Culture Set 21 • Q108] What is the major compilation of verses and teachings attributed to Kabir?",
+        "opts": [
+          "Bijak",
+          "Ramcharitmanas",
+          "Sursagar",
+          "Gitagovinda"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Society & Culture Set 21 • Q109] Who was the founder of Sikhism and the first of the ten Sikh Gurus?",
+        "opts": [
+          "Guru Nanak Dev",
+          "Guru Angad",
+          "Guru Arjan",
+          "Guru Gobind Singh"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Society & Culture Set 21 • Q110] Which three core principles are famously summarized in Guru Nanak's teachings?",
+        "opts": [
+          "Kirat Karo, Nam Japo, Vand Chhako (honest livelihood, remembrance of God, sharing with others)",
+          "Tapasya, Sannyasa, Ahimsa",
+          "Dharma, Artha, Kama",
+          "Sama, Dana, Danda"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Society & Culture Set 21 • Q111] Which Sikh Guru compiled the 'Adi Granth' in 1604 CE?",
+        "opts": [
+          "Guru Arjan Dev (5th Guru)",
+          "Guru Nanak Dev",
+          "Guru Hargobind",
+          "Guru Tegh Bahadur"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Society & Culture Set 21 • Q112] Which Sikh Guru instituted the 'Khalsa' in 1699 CE?",
+        "opts": [
+          "Guru Gobind Singh (10th Guru)",
+          "Guru Nanak Dev",
+          "Guru Har Krishan",
+          "Guru Ram Das"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Society & Culture Set 21 • Q113] Which Bhakti poet-saint of Rajasthan composed devotional songs ('Bhajans' / 'Padas') centered on Lord Krishna (Giridhar Gopal)?",
+        "opts": [
+          "Mirabai",
+          "Karaikkal Ammaiyar",
+          "Akka Mahadevi",
+          "Gargi"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      }
+    ],
+    "22": [
+      {
+        "q": "[Med. Society & Culture Set 22 • Q114] Which Sikh Guru compiled the 'Adi Granth' in 1604 CE?",
+        "opts": [
+          "Guru Arjan Dev (5th Guru)",
+          "Guru Nanak Dev",
+          "Guru Hargobind",
+          "Guru Tegh Bahadur"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Society & Culture Set 22 • Q115] Which Sikh Guru instituted the 'Khalsa' in 1699 CE?",
+        "opts": [
+          "Guru Gobind Singh (10th Guru)",
+          "Guru Nanak Dev",
+          "Guru Har Krishan",
+          "Guru Ram Das"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Society & Culture Set 22 • Q116] Which Bhakti poet-saint of Rajasthan composed devotional songs ('Bhajans' / 'Padas') centered on Lord Krishna (Giridhar Gopal)?",
+        "opts": [
+          "Mirabai",
+          "Karaikkal Ammaiyar",
+          "Akka Mahadevi",
+          "Gargi"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Society & Culture Set 22 • Q117] Which Braj/Hindi poet is celebrated for devotional poetry on Krishna's childhood and love in 'Sursagar'?",
+        "opts": [
+          "Surdas",
+          "Tulsidas",
+          "Kabir",
+          "Malukdas"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Society & Culture Set 22 • Q118] Who composed the Awadhi epic 'Ramcharitmanas' in the 16th century?",
+        "opts": [
+          "Tulsidas",
+          "Surdas",
+          "Kabir",
+          "Nabhadas"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Society & Culture Set 22 • Q119] Who led the Gaudiya Vaishnava movement in eastern India and Odisha, popularizing congregational devotional singing ('Sankirtana')?",
+        "opts": [
+          "Chaitanya Mahaprabhu",
+          "Ramananda",
+          "Vallabhacharya",
+          "Namdev"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Society & Culture Set 22 • Q120] Which medieval Bhakti saint of Maharashtra belonged to the Varkari tradition and composed 'Abhangas'?",
+        "opts": [
+          "Namdev / Jnaneshvara / Tukaram (all key Varkari figures; Namdev & Tukaram are especially noted for Abhangas)",
+          "Andal",
+          "Nammalvar",
+          "Basavanna"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Society & Culture Set 22 • Q121] Who was the influential Bhakti saint who carried devotional ideas across northern India and had disciples from diverse social backgrounds including Kabir and Raidas?",
+        "opts": [
+          "Ramananda",
+          "Adi Shankara",
+          "Madhva",
+          "Vallabha"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Society & Culture Set 22 • Q122] Which Bhakti saint of the leather-working/artisan background composed devotional songs emphasizing equality and inner purity?",
+        "opts": [
+          "Ravidas (Raidas)",
+          "Chaitanya Mahaprabhu",
+          "Tulsidas",
+          "Ballalasena"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Society & Culture Set 22 • Q123] Who propounded the 'Pushtimarg' (Path of Grace) within Vaishnava Bhakti in the 16th century?",
+        "opts": [
+          "Vallabhacharya",
+          "Ramananda",
+          "Basavanna",
+          "Kabir"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      }
+    ],
+    "23": [
+      {
+        "q": "[Med. Society & Culture Set 23 • Q124] Who was the influential Bhakti saint who carried devotional ideas across northern India and had disciples from diverse social backgrounds including Kabir and Raidas?",
+        "opts": [
+          "Ramananda",
+          "Adi Shankara",
+          "Madhva",
+          "Vallabha"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Society & Culture Set 23 • Q125] Which Bhakti saint of the leather-working/artisan background composed devotional songs emphasizing equality and inner purity?",
+        "opts": [
+          "Ravidas (Raidas)",
+          "Chaitanya Mahaprabhu",
+          "Tulsidas",
+          "Ballalasena"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Society & Culture Set 23 • Q126] Who propounded the 'Pushtimarg' (Path of Grace) within Vaishnava Bhakti in the 16th century?",
+        "opts": [
+          "Vallabhacharya",
+          "Ramananda",
+          "Basavanna",
+          "Kabir"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Society & Culture Set 23 • Q127] In medieval Odisha, which group of five saint-poets ('Panchasakha') enriched Odia devotional and philosophical literature?",
+        "opts": [
+          "Balarama Das, Jagannatha Das, Achyutananda Das, Ananta Das, and Yashobanta Das",
+          "Kalidasa, Bhasa, Shudraka, Bhavabhuti, and Dandin",
+          "Pampa, Ponna, Ranna, Basavanna, and Allama Prabhu",
+          "Appar, Sambandar, Sundarar, Manikkavacakar, and Tirumular"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Society & Culture Set 23 • Q128] Who composed the celebrated Odia 'Bhagabata' in the 16th century, making Bhagavata devotion widely accessible in Odia households?",
+        "opts": [
+          "Jagannatha Das",
+          "Sarala Das",
+          "Upendra Bhanja",
+          "Fakir Mohan Senapati"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Society & Culture Set 23 • Q129] Who composed the Odia 'Ramayana' (Dandi Ramayana) among the Panchasakha of Odisha?",
+        "opts": [
+          "Balarama Das",
+          "Achyutananda Das",
+          "Yashobanta Das",
+          "Ananta Das"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Society & Culture Set 23 • Q130] How did Bhakti and Sufi movements in medieval India contribute to social and cultural life?",
+        "opts": [
+          "By fostering vernacular languages, encouraging devotional accessibility, bridging diverse communities, and enriching music, poetry, and ethics",
+          "By banning all poetry and music",
+          "By isolating regions from one another",
+          "By ending all vernacular writing"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Society & Culture Set 23 • Q131] What is the distinction often made by historians between 'Saguna' and 'Nirguna' Bhakti?",
+        "opts": [
+          "Saguna Bhakti conceives of God with form/attributes (like Rama or Krishna), while Nirguna Bhakti conceives of a formless supreme reality beyond attributes",
+          "Saguna is in Persian and Nirguna is in Greek",
+          "Nirguna requires temple idols and Saguna forbids them",
+          "Both refer only to Mughal revenue"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Society & Culture Set 23 • Q132] Which medieval mystic poet of Kashmir composed 'Vakhs' reflecting Shaiva and spiritual synthesis?",
+        "opts": [
+          "Lalleshvari (Lal Ded)",
+          "Mirabai",
+          "Andal",
+          "Jana Bai"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Society & Culture Set 23 • Q133] Which architectural monument in Delhi was initiated by Qutbuddin Aibak and completed/expanded by later Sultans like Iltutmish and Firuz Shah Tughlaq?",
+        "opts": [
+          "Qutb Minar",
+          "Taj Mahal",
+          "Buland Darwaza",
+          "Charminar"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      }
+    ],
+    "24": [
+      {
+        "q": "[Med. Society & Culture Set 24 • Q134] What is the distinction often made by historians between 'Saguna' and 'Nirguna' Bhakti?",
+        "opts": [
+          "Saguna Bhakti conceives of God with form/attributes (like Rama or Krishna), while Nirguna Bhakti conceives of a formless supreme reality beyond attributes",
+          "Saguna is in Persian and Nirguna is in Greek",
+          "Nirguna requires temple idols and Saguna forbids them",
+          "Both refer only to Mughal revenue"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Society & Culture Set 24 • Q135] Which medieval mystic poet of Kashmir composed 'Vakhs' reflecting Shaiva and spiritual synthesis?",
+        "opts": [
+          "Lalleshvari (Lal Ded)",
+          "Mirabai",
+          "Andal",
+          "Jana Bai"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Society & Culture Set 24 • Q136] Which architectural monument in Delhi was initiated by Qutbuddin Aibak and completed/expanded by later Sultans like Iltutmish and Firuz Shah Tughlaq?",
+        "opts": [
+          "Qutb Minar",
+          "Taj Mahal",
+          "Buland Darwaza",
+          "Charminar"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Society & Culture Set 24 • Q137] What architectural feature became prominent in Indo-Islamic buildings in medieval India alongside trabeate traditions?",
+        "opts": [
+          "True arches, domes, vaults, minars, and arabesque/calligraphic ornamentation",
+          "Rock-cut monolithic chariots alone",
+          "Harappan grid drains",
+          "Microlithic shelters"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Society & Culture Set 24 • Q138] Which Sultanate ruler built the city/fortress of Siri and the Alai Darwaza near the Qutb complex?",
+        "opts": [
+          "Alauddin Khalji",
+          "Qutbuddin Aibak",
+          "Balban",
+          "Bahlul Lodi"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Society & Culture Set 24 • Q139] Which Sultanate ruler founded the fortified city of Tughlaqabad in Delhi?",
+        "opts": [
+          "Ghiyasuddin Tughlaq",
+          "Alauddin Khalji",
+          "Firuz Shah Tughlaq",
+          "Ibrahim Lodi"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Society & Culture Set 24 • Q140] Which Sultanate ruler founded Firuzabad (Kotla Firuz Shah) and Hisar/Jaunpur?",
+        "opts": [
+          "Firuz Shah Tughlaq",
+          "Iltutmish",
+          "Raziya",
+          "Bahram Shah"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Society & Culture Set 24 • Q141] Which Sultanate dynasty's architecture is noted for octagonal tombs, double-domed/sloping structures, and garden/mosque complexes in Delhi/Agra?",
+        "opts": [
+          "Sayyid and Lodi dynasties (e.g., Sikandar Lodi / Bara Gumbad / Shish Gumbad)",
+          "Haryanka dynasty",
+          "Shishunaga dynasty",
+          "Nanda dynasty"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Society & Culture Set 24 • Q142] Which regional sultanate in eastern India developed a distinct brick-and-terracotta mosque/monument tradition with curved cornices?",
+        "opts": [
+          "Bengal Sultanate (e.g., Adina Mosque at Pandua / Gaur)",
+          "Vijayanagara Empire",
+          "Mewar Kingdom",
+          "Amber Kingdom"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Society & Culture Set 24 • Q143] Which regional sultanate in western India (Gujarat) blended Islamic structural forms with skilled western Indian stone-carving traditions?",
+        "opts": [
+          "Sultanate of Gujarat (e.g., Ahmedabad monuments under Ahmad Shah / Mahmud Begada)",
+          "Chola Empire",
+          "Pala Empire",
+          "Ganga Empire"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      }
+    ],
+    "25": [
+      {
+        "q": "[Med. Society & Culture Set 25 • Q144] Which Sultanate dynasty's architecture is noted for octagonal tombs, double-domed/sloping structures, and garden/mosque complexes in Delhi/Agra?",
+        "opts": [
+          "Sayyid and Lodi dynasties (e.g., Sikandar Lodi / Bara Gumbad / Shish Gumbad)",
+          "Haryanka dynasty",
+          "Shishunaga dynasty",
+          "Nanda dynasty"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Society & Culture Set 25 • Q145] Which regional sultanate in eastern India developed a distinct brick-and-terracotta mosque/monument tradition with curved cornices?",
+        "opts": [
+          "Bengal Sultanate (e.g., Adina Mosque at Pandua / Gaur)",
+          "Vijayanagara Empire",
+          "Mewar Kingdom",
+          "Amber Kingdom"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Society & Culture Set 25 • Q146] Which regional sultanate in western India (Gujarat) blended Islamic structural forms with skilled western Indian stone-carving traditions?",
+        "opts": [
+          "Sultanate of Gujarat (e.g., Ahmedabad monuments under Ahmad Shah / Mahmud Begada)",
+          "Chola Empire",
+          "Pala Empire",
+          "Ganga Empire"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Society & Culture Set 25 • Q147] Which city in the Deccan is famous for the 'Charminar' and Qutb Shahi architectural heritage?",
+        "opts": [
+          "Hyderabad (Golconda / Qutb Shahis)",
+          "Jaipur",
+          "Lucknow",
+          "Amritsar"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Society & Culture Set 25 • Q148] Which Deccan sultanate center is renowned for the 'Gol Gumbaz' (with a massive dome and whispering gallery)?",
+        "opts": [
+          "Bijapur (Adil Shahis)",
+          "Thanjavur",
+          "Madurai",
+          "Bhubaneswar"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Society & Culture Set 25 • Q149] In Vijayanagara architecture, what was the 'Hazara Rama Temple' noted for?",
+        "opts": [
+          "Detailed sculptural reliefs narrating the Ramayana on its walls",
+          "Being a Buddhist stupa",
+          "Having an Islamic dome",
+          "Being carved out of a single boulder like Ellora"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Society & Culture Set 25 • Q150] Which Vijayanagara temple complex is famous for its musical pillars and ornate 'Kalyana Mandapa' (marriage hall)?",
+        "opts": [
+          "Vitthala Temple (Vijaya Vitthala Temple) at Hampi",
+          "Konark Sun Temple",
+          "Dilwara Temple",
+          "Lingaraja Temple"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Society & Culture Set 25 • Q151] In Vijayanagara temple architecture, what was a 'Kalyana Mandapa'?",
+        "opts": [
+          "A ceremonial pillared hall used for divine marriage celebrations and festivals",
+          "A royal treasury vault",
+          "A cavalry stable",
+          "A prison cell"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Society & Culture Set 25 • Q152] In Vijayanagara urban layout, what was the 'Mahanavami Dibba' (House of Victory)?",
+        "opts": [
+          "A grand stepped platform/structure associated with royal ceremonies and the Mahanavami festival",
+          "A Buddhist monastery",
+          "A coastal lighthouse",
+          "A water reservoir"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Society & Culture Set 25 • Q153] Which Mughal emperor initiated the 'Hamzanama' painting project and established a royal painting studio ('Tasvir Khana')?",
+        "opts": [
+          "Akbar",
+          "Aurangzeb",
+          "Alamgir II",
+          "Bahadur Shah I"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      }
+    ]
+  }
+}

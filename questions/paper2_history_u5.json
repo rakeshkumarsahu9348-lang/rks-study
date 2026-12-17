@@ -1,0 +1,2808 @@
+{
+  "app": "RKS study (UGC/NET/JRF)",
+  "paperKey": "paper2_history",
+  "unitNumber": 5,
+  "unitTitle": "Unit 5: Administration & Economy (Medieval) (Part 1: Sets 1–25)",
+  "sets": {
+    "1": [
+      {
+        "q": "In the Delhi Sultanate, what was an 'Iqta'?",
+        "opts": [
+          "A territorial revenue assignment granted to an officer in lieu of cash salary",
+          "A royal mint for gold coins",
+          "A religious tax on pilgrims",
+          "A coastal customs house"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "Under the Sultanate Iqta system, what was the holder of an Iqta typically called?",
+        "opts": [
+          "Muqti or Wali",
+          "Patwari or Amin",
+          "Kotwal or Qazi",
+          "Sadr or Mufti"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "In Sultanate revenue terminology, what was 'Fawazil'?",
+        "opts": [
+          "Surplus revenue remaining after deducting permitted expenditure and troop costs",
+          "A tax on foreign merchants",
+          "A royal ceremonial robe",
+          "A village grazing ground"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "Which Delhi Sultan introduced strict auditing and central control over the Iqta system while expanding cash payments to soldiers?",
+        "opts": [
+          "Alauddin Khalji",
+          "Qutbuddin Aibak",
+          "Ruknuddin Firuz",
+          "Mahmud Shah Lodi"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "Which Sultanate department handled finance and land revenue accounts?",
+        "opts": [
+          "Diwan-i-Wizarat",
+          "Diwan-i-Arz",
+          "Diwan-i-Insha",
+          "Diwan-i-Risalat"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "Which Sultanate department was responsible for military organization, recruitment, and muster?",
+        "opts": [
+          "Diwan-i-Arz",
+          "Diwan-i-Wizarat",
+          "Diwan-i-Insha",
+          "Diwan-i-Khairat"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "Which Sultanate department managed royal correspondence and official state dispatches?",
+        "opts": [
+          "Diwan-i-Insha",
+          "Diwan-i-Arz",
+          "Diwan-i-Wizarat",
+          "Diwan-i-Kohi"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "Which Sultan of Delhi established 'Diwan-i-Kohi' as a department to promote agricultural extension?",
+        "opts": [
+          "Muhammad bin Tughlaq",
+          "Balban",
+          "Qutbuddin Aibak",
+          "Bahlul Lodi"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "Which Sultan of Delhi created 'Diwan-i-Khairat' to assist widows, orphans, and marriages of poor girls?",
+        "opts": [
+          "Firuz Shah Tughlaq",
+          "Iltutmish",
+          "Alauddin Khalji",
+          "Ibrahim Lodi"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "Which Sultanate ruler instituted branding of horses ('Dagh') and descriptive rolls of soldiers ('Chehra' / 'Huliya')?",
+        "opts": [
+          "Alauddin Khalji",
+          "Raziya Sultan",
+          "Muizuddin Bahram",
+          "Masud Shah"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      }
+    ],
+    "2": [
+      {
+        "q": "Which market officer in Alauddin Khalji's Delhi was responsible for supervising grain markets ('Mandi') and enforcing fixed prices?",
+        "opts": [
+          "Shahna-i-Mandi",
+          "Muhtasib",
+          "Diwan-i-Riyasat",
+          "Barid"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "Which office under Alauddin Khalji oversaw the overall functioning of market regulations and commercial compliance?",
+        "opts": [
+          "Diwan-i-Riyasat",
+          "Mir-i-Bahr",
+          "Qazi-ul-Quzat",
+          "Sadr-us-Sudur"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "In Sultanate and Islamic fiscal classifications, 'Kharaj' primarily referred to:",
+        "opts": [
+          "Land tax/revenue assessed on agricultural land",
+          "A tax on sea voyages",
+          "A customs duty on horses",
+          "A pilgrimage fee"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "In Islamic fiscal terminology, 'Ushra' (Ushr) generally denoted a tithe/tax on:",
+        "opts": [
+          "Lands held/cultivated by Muslims, typically assessed at a lower rate than Kharaj",
+          "Urban houses only",
+          "Forest timber alone",
+          "Salt pans"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "In Sultanate war-booty / mining / treasure rules, what was 'Khams'?",
+        "opts": [
+          "One-fifth (1/5) share of plunder/mines/treasure (under Sultans like Alauddin Khalji, four-fifths often went to the state)",
+          "A monthly salary of a foot soldier",
+          "A silver coin weight",
+          "A village boundary stone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "In Sultanate administration, what was the role of the 'Barid'?",
+        "opts": [
+          "Intelligence officer / news-reporter",
+          "Chief justice",
+          "Elephant keeper",
+          "Royal physician"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "In Sultanate and Mughal towns, what was a primary duty of the 'Muhtasib'?",
+        "opts": [
+          "Censor of public morals, weights and measures, and observance of religious/civic norms",
+          "Commander of cavalry",
+          "Chief revenue accountant",
+          "Ambassador to Persia"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "Which Sultanate ruler reorganized the 'Iqta' system so that hereditary claims were curbed and transfers remained under central watch?",
+        "opts": [
+          "Iltutmish (and later Alauddin Khalji / Ghiyasuddin Tughlaq)",
+          "Mahmud Shah Lodi",
+          "Alam Shah",
+          "Sikandar Shah"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "Which Sultanate ruler built canals from the Yamuna and Sutlej to improve irrigation in regions like Hissar and Hansi?",
+        "opts": [
+          "Firuz Shah Tughlaq",
+          "Qutbuddin Aibak",
+          "Raziya",
+          "Bahram Shah"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "In the Delhi Sultanate, what was a 'Karkhana'?",
+        "opts": [
+          "A royal workshop producing goods, arms, textiles, or supplies for the court and army",
+          "A Sufi hospice",
+          "A river ferry",
+          "A village assembly"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      }
+    ],
+    "3": [
+      {
+        "q": "In Akbar's Mughal administration, what were the two numerical components of a 'Mansab'?",
+        "opts": [
+          "Zat and Sawar",
+          "Iqta and Fawazil",
+          "Suba and Pargana",
+          "Amin and Qanungo"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "In the Mughal Mansabdari system, what did the 'Zat' rank broadly indicate?",
+        "opts": [
+          "The personal status/rank of the mansabdar and salary scale",
+          "The number of elephants in a fort",
+          "The size of a temple grant",
+          "The weight of a silver rupee"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "In the Mughal Mansabdari system, what did the 'Sawar' rank primarily signify?",
+        "opts": [
+          "The number of cavalrymen (horsemen) the mansabdar was required to maintain and muster",
+          "The number of clerks in a suba",
+          "The annual rainfall in a pargana",
+          "The tax on indigo"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "Which Mughal system linked a mansabdar's cavalry contingent to actual inspection and branding ('Dagh')?",
+        "opts": [
+          "The Mansabdari-Dagh-Chehra system under Akbar",
+          "The Permanent Settlement of 1793",
+          "The Ryotwari system of 1820",
+          "The Mahalwari system"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "In Mughal administration, what was a 'Jagir'?",
+        "opts": [
+          "A revenue assignment given to a mansabdar in lieu of cash salary, with revenue collected through officers",
+          "A hereditary independent kingdom outside Mughal rule",
+          "A silver coin",
+          "A royal garden"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "What was the key distinction between a 'Jagir' and 'Khalisa' land in the Mughal Empire?",
+        "opts": [
+          "Jagir revenue was assigned to mansabdars, whereas Khalisa revenue went directly to the imperial treasury",
+          "Khalisa was forest land and Jagir was sea",
+          "Jagir was only in Bengal and Khalisa only in Kabul",
+          "There was no difference in revenue destination"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "What was 'Inam' or 'Madad-i-Maash' (Suyurghal) land in the Mughal Empire?",
+        "opts": [
+          "Revenue-free or concessionary land/allowance granted to scholars, religious figures, and institutions",
+          "Land reserved for royal hunting",
+          "Tax on imported silk",
+          "Port customs duty"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "Which land revenue settlement introduced/systematized under Akbar used a 10-year average of yields and prices?",
+        "opts": [
+          "Dahsala (Zabti / Todar Mal's bandobast)",
+          "Zamindari auction of 1772",
+          "Sunset law",
+          "Ijaradari alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "In the Mughal Zabti/Dahsala system, how was revenue typically assessed?",
+        "opts": [
+          "By measuring land ('Bigha-i-Ilahi' / Jarib) and classifying soil fertility to fix cash/kind demand",
+          "By counting cattle heads alone",
+          "By guessing village population",
+          "By auctioning temples"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "In the Mughal revenue system, what were 'Batai' / 'Ghalla-bakhshi' and 'Kankut'?",
+        "opts": [
+          "Crop-sharing and standing-crop estimation methods of revenue assessment",
+          "Types of musical ragas",
+          "Mughal artillery pieces",
+          "Court titles"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      }
+    ],
+    "4": [
+      {
+        "q": "In Mughal provincial administration, what was the head of a 'Suba' (province) called?",
+        "opts": [
+          "Subadar (or Nazim)",
+          "Kotwal",
+          "Patwari",
+          "Muqaddam"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "In a Mughal Suba, who was the chief revenue and financial officer independent of the Subadar?",
+        "opts": [
+          "Provincial Diwan",
+          "Mir Bakshi",
+          "Kotwal",
+          "Waqa-i-Navis"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "At the imperial center under Akbar, who headed the military department and kept records of mansabdars?",
+        "opts": [
+          "Mir Bakshi",
+          "Diwan-i-Kul",
+          "Sadr-us-Sudur",
+          "Vakil"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "At the Mughal imperial center, who was the chief head of revenue and finance?",
+        "opts": [
+          "Diwan-i-Kul (Wazir / Chief Diwan)",
+          "Kotwal",
+          "Faujdar",
+          "Amin"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "In Mughal administration, what was the primary duty of a 'Faujdar'?",
+        "opts": [
+          "Maintaining law and order, suppressing rebellion, and assisting revenue collection in a Faujdari/Sarkar jurisdiction",
+          "Composing court poetry",
+          "Running a royal mint",
+          "Teaching grammar"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "In Mughal urban administration, who was responsible for city policing, markets, sanitation, and local order?",
+        "opts": [
+          "Kotwal",
+          "Qanungo",
+          "Patwari",
+          "Amil"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "At the village level in Mughal revenue administration, who kept local land and cultivation records?",
+        "opts": [
+          "Patwari",
+          "Subadar",
+          "Mir Bakshi",
+          "Sadr-us-Sudur"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "Who maintained pargana-level revenue records, rates, and customs in Mughal administration?",
+        "opts": [
+          "Qanungo",
+          "Kotwal",
+          "Faujdar",
+          "Bakshi"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "In Mughal revenue administration, who was the 'Amil' or 'Amalguzar'?",
+        "opts": [
+          "The revenue collector/officer at the district/pargana level",
+          "A Sufi saint",
+          "A ship captain",
+          "A court painter"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "Who were 'Waqa-i-Navis' in the Mughal administrative system?",
+        "opts": [
+          "News-writers / intelligence reporters sending reports to the imperial court",
+          "Stone masons",
+          "Tax farmers",
+          "Elephant trainers"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      }
+    ],
+    "5": [
+      {
+        "q": "Which Mughal ruler's reign saw an expansion of mansab ranks into Deccan territories and rising pressure on available jagirs ('Jagir crisis' debate)?",
+        "opts": [
+          "Aurangzeb",
+          "Babur",
+          "Humayun",
+          "Akbar"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "What did historians like Satish Chandra and Irfan Habib examine in the 'Jagir crisis' of the late 17th / early 18th century?",
+        "opts": [
+          "A gap between the number of mansabdars/claims and available revenue-yielding jagirs ('Pai-baqi')",
+          "The discovery of America",
+          "The fall of the Mauryan Empire",
+          "The invention of the printing press"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "In Mughal revenue terminology, what was 'Pai-baqi'?",
+        "opts": [
+          "Lands/territories set aside to be assigned as jagirs later (not yet allotted)",
+          "A silver rupee coin",
+          "A royal garden",
+          "A cavalry lance"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "What did the Mughal revenue term 'Jama' generally signify?",
+        "opts": [
+          "Assessed revenue demand of a territory",
+          "Actual collected revenue",
+          "Cost of a horse",
+          "Temple donation"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "What did the Mughal revenue term 'Hasil' signify?",
+        "opts": [
+          "Actual revenue collected/realized from the land",
+          "Assessed theoretical demand",
+          "A royal title",
+          "A musical instrument"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "In Mughal agrarian society, who were 'Khud-kasht' peasants?",
+        "opts": [
+          "Resident cultivators farming land in their own village, often with hereditary occupancy rights",
+          "Landless day laborers",
+          "Foreign merchants",
+          "Court musicians"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "In Mughal agrarian society, who were 'Pahi-kasht' peasants?",
+        "opts": [
+          "Cultivators tilling land in a village other than their own residence (often seasonal or migrant)",
+          "Imperial governors",
+          "Chief justices",
+          "Royal librarians"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "In Mughal agrarian society, what was 'Muzarian' generally used for?",
+        "opts": [
+          "Tenants/sharecroppers cultivating land",
+          "Goldsmiths",
+          "Shipbuilders",
+          "Astrologers"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "In Mughal rural society, who was the 'Muqaddam' or 'Chaudhari'?",
+        "opts": [
+          "Village headman ('Muqaddam') and local/pargana headman/intermediary ('Chaudhari')",
+          "Foreign ambassador",
+          "Buddhist monk",
+          "Sea pirate"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "What was the 'Zamindar' in Mughal agrarian and political life?",
+        "opts": [
+          "A hereditary holder of superior land/revenue rights ('Zamindari') with local power, armed retainers, and share in revenue",
+          "A British viceroy",
+          "A Greek historian",
+          "A Harappan seal maker"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      }
+    ],
+    "6": [
+      {
+        "q": "Who introduced major administrative and currency reforms during his brief rule (1540–1545 CE) that influenced later Mughal practices?",
+        "opts": [
+          "Sher Shah Suri",
+          "Qutbuddin Aibak",
+          "Alauddin Khalji",
+          "Mahmud Shah Lodi"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "What was the name of the standard silver coin weighing ~178 grains introduced by Sher Shah Suri that became the precursor to the 'Rupee'?",
+        "opts": [
+          "Rupiya",
+          "Tanka",
+          "Jital",
+          "Dinara"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "What was the copper coin introduced alongside the Rupiya by Sher Shah Suri?",
+        "opts": [
+          "Dam (Paisa)",
+          "Mohur",
+          "Ashrafi",
+          "Pagoda"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "Which famous highway was improved/built by Sher Shah Suri with sarais (rest-houses), trees, and wells along the route?",
+        "opts": [
+          "Grand Trunk / trunk road connecting eastern and north-western regions (e.g., Sonargaon to Indus/Lahore)",
+          "A canal in Kerala",
+          "A mountain pass in Ladakh",
+          "A coastal road in Goa"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "In Sher Shah Suri's revenue system, what was 'Ray' (or crop-rate schedule)?",
+        "opts": [
+          "A schedule of crop yields and revenue rates per bigha across soil types",
+          "A royal palace",
+          "A cavalry sword",
+          "A court dance"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "In Sher Shah Suri's administration, what was 'Patta' and 'Qabuliyat'?",
+        "opts": [
+          "Patta was the title/assessment document given to the cultivator, and Qabuliyat was the deed of agreement/acceptance by the cultivator",
+          "Two types of gold coins",
+          "Two Sufi orders",
+          "Two siege cannons"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "Which tax or cess did Sher Shah Suri or Mughal rulers attempt to rationalize to ease burdens on trade and cultivation?",
+        "opts": [
+          "Arbitrary internal transit/local cesses ('Rahdari' / 'Jizya' / local abwabs at various junctures)",
+          "All land revenue permanently",
+          "All foreign trade",
+          "All agriculture"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "What was 'Rahdari' in medieval Indian trade?",
+        "opts": [
+          "Transit duty or road toll collected at checkpoints along trade routes",
+          "A wedding ceremony",
+          "A temple bell",
+          "A royal title"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "In Mughal and medieval commerce, what was a 'Hundi'?",
+        "opts": [
+          "A financial instrument/bill of exchange used to transfer money or credit across cities without moving bulky cash",
+          "A copper spear",
+          "A village boundary",
+          "A royal turban"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "Who were 'Sarrafs' (Shroffs) in medieval Indian economy?",
+        "opts": [
+          "Money-changers, bankers, and dealers in hundis and bullion/coinage",
+          "Forest hunters",
+          "Village barbers",
+          "Stone cutters"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      }
+    ],
+    "7": [
+      {
+        "q": "In Vijayanagara administration, what was the 'Amaram' tenure?",
+        "opts": [
+          "Revenue from specified villages/territories assigned to military chiefs ('Amaranayakas') to maintain troops and serve the king",
+          "A tax on salt only",
+          "A Buddhist council",
+          "A temple festival"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "In Vijayanagara and South Indian village life, what was the 'Ayagar' system?",
+        "opts": [
+          "A system of twelve hereditary village functionaries/artisans (such as headman, accountant, watchman, smith, potter) remunerated via land or grain shares",
+          "A naval fleet",
+          "A foreign embassy",
+          "A gold coin"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "In Vijayanagara administration, what was the 'Athavana' department?",
+        "opts": [
+          "The revenue department",
+          "The royal stables",
+          "The dance hall",
+          "The library"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "Which Vijayanagara ruler is especially celebrated in inscriptions and literature for encouraging agriculture, tank irrigation, and trade?",
+        "opts": [
+          "Krishnadeva Raya",
+          "Harihara I",
+          "Bukka I",
+          "Virupaksha II"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "In Vijayanagara and Deccan maritime trade, which commodity was critically imported from abroad for cavalry warfare?",
+        "opts": [
+          "War horses (from Arabia, Persia, and Central Asia)",
+          "Raw cotton",
+          "Teak timber",
+          "Peacock feathers"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "Which medieval Indian port/coastal zone on the western coast was a major hub for spice, pepper, and overseas trade in the 15th–16th centuries?",
+        "opts": [
+          "Calicut (Kozhikode) and Goa / Bhatkal / Cochin",
+          "Allahabad",
+          "Agra",
+          "Patna"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "Which medieval port on the Coromandel coast was a prominent outlet for textiles and trade?",
+        "opts": [
+          "Masulipatnam / Pulicat / Nagapattinam",
+          "Ujjain",
+          "Lahore",
+          "Multan"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "Which medieval port in Bengal was a major commercial hub in the 15th–16th centuries alongside Satgaon/Hooghly?",
+        "opts": [
+          "Chittagong / Satgaon",
+          "Jaipur",
+          "Ajmer",
+          "Udaipur"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "In medieval Indian economy, what was 'Dadni' (Dadan)?",
+        "opts": [
+          "An advance system where merchants/European companies advanced money or raw materials to artisans/weavers for delivery of finished goods",
+          "A religious fast",
+          "A cavalry charge",
+          "A royal crown"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "In medieval textile production, which regions were renowned for fine cotton and silk weaving?",
+        "opts": [
+          "Bengal, Gujarat, Coromandel coast, and Deccan/Burhanpur centers",
+          "Only Thar desert dunes",
+          "Only high alpine glaciers",
+          "Antarctica"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      }
+    ],
+    "8": [
+      {
+        "q": "In medieval Odisha under the Gajapatis and later regional/Mughal-Maratha rule, what was 'Bethi' or 'Begari'?",
+        "opts": [
+          "Forced or unpaid labour exacted for public works, transport, or state/lordly service",
+          "A gold coin",
+          "A temple festival",
+          "A Sanskrit drama"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "In medieval Odisha, how did the Jagannatha temple economy connect with agriculture and society?",
+        "opts": [
+          "Through large land/village endowments, ritual services ('Sevak' duties), and pilgrimage/market activity in Puri",
+          "By banning all agriculture",
+          "By isolating Puri from all trade",
+          "By eliminating all temple artisans"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "In medieval Indian fiscal history, what were 'Abwabs'?",
+        "opts": [
+          "Additional or miscellaneous cesses/imposts levied over and above standard land revenue ('Mal' / 'Kharaj')",
+          "Royal elephants",
+          "Sufi poems",
+          "Persian dictionaries"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "In Mughal revenue terminology, what was 'Mal' as distinct from 'Jihat'?",
+        "opts": [
+          "'Mal' referred to land revenue proper, while 'Jihat' referred to cesses/taxes connected with agriculture or rural life",
+          "Both meant gold coins",
+          "Both meant cavalry horses",
+          "Both meant court musicians"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "In Mughal administration, what was the 'Sadr-us-Sudur'?",
+        "opts": [
+          "Chief Sadr in charge of religious/charitable grants ('Madad-i-Maash') and ecclesiastical/judicial matters",
+          "Chief naval admiral",
+          "Superintendent of royal gardens",
+          "Head of intelligence"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "Under Jahangir and Shah Jahan, how did the 'Du-aspa Sih-aspa' rank modification function within the Sawar rank?",
+        "opts": [
+          "It allowed a mansabdar to maintain a larger effective cavalry contingent on the same Sawar rank without raising Zat rank proportionally",
+          "It abolished all cavalry",
+          "It replaced silver rupees with cowries",
+          "It ended provincial governance"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "What was the 'Month-scale' ('Mahwar') problem in Mughal jagir administration during the 17th century?",
+        "opts": [
+          "A decline in actual revenue realization ('Hasil') relative to assessed 'Jama', so a jagir's income might equal only a few months' worth of salary schedule",
+          "A change from lunar to solar calendar only",
+          "A ban on monthly salaries",
+          "A new type of cannon"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "Which historian's work 'The Agrarian System of Mughal India' is a landmark study of Mughal revenue, peasantry, and zamindars?",
+        "opts": [
+          "Irfan Habib",
+          "James Mill",
+          "Vincent Smith",
+          "Lord Curzon"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "Which historian wrote 'Parties and Politics at the Mughal Court', examining factionalism, jagirs, and nobility in the early 18th century?",
+        "opts": [
+          "Satish Chandra",
+          "R.C. Majumdar",
+          "K.P. Jayaswal",
+          "D.D. Kosambi"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "In medieval Indian towns, what was a 'Sarai'?",
+        "opts": [
+          "A fortified or walled traveler's inn/rest-house along trade routes providing lodging, storage, and security",
+          "A silver coin",
+          "A mosque dome",
+          "A revenue tax"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      }
+    ],
+    "9": [
+      {
+        "q": "In the Delhi Sultanate, who was the 'Ariz-i-Mumalik'?",
+        "opts": [
+          "Head of the military department ('Diwan-i-Arz')",
+          "Chief Qazi",
+          "Royal librarian",
+          "Superintendent of canals"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "In the Delhi Sultanate, who was the 'Wazir'?",
+        "opts": [
+          "Head of the finance and revenue department ('Diwan-i-Wizarat') and leading minister",
+          "Village watchman",
+          "Court jester",
+          "Pearl diver"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "Under Alauddin Khalji, what was 'Mushrif-i-Mumalik' and 'Mustaufi-i-Mumalik' associated with?",
+        "opts": [
+          "Audit and accounting of revenues and expenditures in Sultanate finance",
+          "Cavalry horse breeding",
+          "Temple sculpture",
+          "Persian poetry"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "Why did Alauddin Khalji institute market price controls in Delhi?",
+        "opts": [
+          "To keep essential commodities affordable so soldiers could be paid moderate cash salaries and garrison troops maintained effectively",
+          "To bankrupt all merchants permanently",
+          "To encourage inflation",
+          "To stop all grain trade"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "Under Alauddin Khalji's market regulations, what was a 'Shahna'?",
+        "opts": [
+          "An officer/controller appointed over a specific market or commodity group",
+          "A Sufi saint",
+          "A temple priest",
+          "A foreign envoy"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "In Sultanate revenue policy, which ruler increased land tax in the Doab and faced severe agrarian and climatic challenges?",
+        "opts": [
+          "Muhammad bin Tughlaq",
+          "Qutbuddin Aibak",
+          "Balban",
+          "Bahlul Lodi"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "Which Sultan of Delhi abolished many non-Shari'a taxes/cesses and promoted horticulture/gardens around Delhi?",
+        "opts": [
+          "Firuz Shah Tughlaq",
+          "Iltutmish",
+          "Raziya",
+          "Bahram Shah"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "In medieval India, what was 'Chauth' and 'Sardeshmukhi' later associated with (and rooted in Deccan fiscal traditions)?",
+        "opts": [
+          "Maratha revenue demands (roughly one-fourth / 25% for Chauth and an additional one-tenth / 10% for Sardeshmukhi)",
+          "Harappan weights",
+          "Mauryan punch-marked coins",
+          "Vedic Ashvamedha"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "In medieval South India, what were 'Velanvagai' and 'Brahmadeya'?",
+        "opts": [
+          "Non-Brahmana peasant-held lands and Brahmana-endowed lands respectively",
+          "Two types of ships",
+          "Two silver coins",
+          "Two musical instruments"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "In medieval economy, why were 'Hundis' widely used by merchants?",
+        "opts": [
+          "They enabled safe, convenient transfer of funds across long distances and credit transactions without carrying heavy cash",
+          "They were heavy iron cannons",
+          "They were only used for temple prayers",
+          "They were stone inscriptions"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      }
+    ],
+    "10": [
+      {
+        "q": "In Mughal administration, which officer at the Suba level checked accounts and issued pay orders/documents alongside the Diwan/Bakshi?",
+        "opts": [
+          "Provincial Bakshi (and Waqa-i-Navis reporting to central Mir Bakshi)",
+          "Village Patwari",
+          "Temple Pujari",
+          "Boatman"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "In Mughal administration, what was a 'Sarkar'?",
+        "opts": [
+          "An administrative division between a Suba and a Pargana (roughly akin to a district)",
+          "A gold coin",
+          "A Sufi order",
+          "A mountain range"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "In Mughal administration, what was a 'Pargana'?",
+        "opts": [
+          "A sub-district administrative unit composed of a group of villages",
+          "An imperial province",
+          "A foreign embassy",
+          "A royal crown"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "In Mughal and medieval rural economy, what was 'Jins-i-Kamil' (high-grade crops)?",
+        "opts": [
+          "Valuable cash/commercial crops such as sugarcane, cotton, indigo, and oilseeds",
+          "Wild weeds",
+          "Unplowed forest grass",
+          "Stone pebbles"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "Why were 'Jins-i-Kamil' crops important in the medieval Indian agrarian economy?",
+        "opts": [
+          "They fetched higher prices and cash revenue, linking village cultivation with regional and long-distance trade",
+          "They could only grow in snow",
+          "They were banned by rulers",
+          "They required no water or soil"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "In medieval India, what was ' Banjaras' known for?",
+        "opts": [
+          "Nomadic/semi-nomadic transport and trading communities moving grain, salt, and goods in large caravans ('Tandas')",
+          "Building stone temples",
+          "Writing Persian chronicles",
+          "Minting silver rupees"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "What were 'Tandas' in the context of medieval Indian trade?",
+        "opts": [
+          "Large caravans of pack-oxen/bullocks organized by Banjaras to transport bulk goods across regions",
+          "Royal palaces",
+          "Silver coins",
+          "Naval ports"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "In medieval Indian cities, what was a 'Mahajan' or 'Seth'?",
+        "opts": [
+          "A prominent merchant, financier, or guild/banking figure in urban commerce",
+          "A village watchman",
+          "A forest hunter",
+          "A foot soldier"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "In medieval Indian urban economy, what was a 'Chauk' or 'Bazaar'?",
+        "opts": [
+          "Central marketplace and commercial street/square in towns and cities",
+          "A military prison",
+          "A burial ground",
+          "A royal harem"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "How did European trading companies (like the Dutch VOC and English East India Company) participate in 17th-century Indian economy?",
+        "opts": [
+          "By buying Indian textiles, spices, indigo, and saltpeter using bullion/silver and regional credit/broker networks",
+          "By ruling all of India in 1605",
+          "By banning Indian textiles",
+          "By minting only copper coins"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      }
+    ],
+    "11": [
+      {
+        "q": "In the Delhi Sultanate, what was the 'Iqta' system?",
+        "opts": [
+          "A territorial revenue assignment granted to an officer in lieu of cash salary",
+          "A royal mint for gold coins",
+          "A religious tax on pilgrims",
+          "A coastal customs house"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "Under the Sultanate Iqta system, what was the holder of an Iqta called?",
+        "opts": [
+          "Muqti or Wali",
+          "Patwari or Amin",
+          "Kotwal or Qazi",
+          "Sadr or Mufti"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Admin & Econ Set 11 • Q1] In Sultanate revenue terminology, what was 'Fawazil'?",
+        "opts": [
+          "Surplus revenue remaining after deducting permitted expenditure and troop costs",
+          "A tax on foreign merchants",
+          "A royal ceremonial robe",
+          "A village grazing ground"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "Which Delhi Sultan introduced strict auditing and central control over Iqtas alongside cash salary payments to troops?",
+        "opts": [
+          "Alauddin Khalji",
+          "Qutbuddin Aibak",
+          "Ruknuddin Firuz",
+          "Mahmud Shah Lodi"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Admin & Econ Set 11 • Q2] Which Sultanate department handled finance and land revenue accounts?",
+        "opts": [
+          "Diwan-i-Wizarat",
+          "Diwan-i-Arz",
+          "Diwan-i-Insha",
+          "Diwan-i-Risalat"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "Which Sultanate department handled military organization, recruitment, and muster?",
+        "opts": [
+          "Diwan-i-Arz",
+          "Diwan-i-Wizarat",
+          "Diwan-i-Insha",
+          "Diwan-i-Khairat"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "Which Sultanate department handled royal correspondence and state dispatches?",
+        "opts": [
+          "Diwan-i-Insha",
+          "Diwan-i-Arz",
+          "Diwan-i-Wizarat",
+          "Diwan-i-Kohi"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "Which Sultan of Delhi created 'Diwan-i-Kohi' to promote agricultural extension?",
+        "opts": [
+          "Muhammad bin Tughlaq",
+          "Balban",
+          "Qutbuddin Aibak",
+          "Bahlul Lodi"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "Which Sultan of Delhi created 'Diwan-i-Khairat' for social/charitable support?",
+        "opts": [
+          "Firuz Shah Tughlaq",
+          "Iltutmish",
+          "Alauddin Khalji",
+          "Ibrahim Lodi"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "Which Sultanate ruler instituted horse branding ('Dagh') and descriptive rolls of soldiers ('Chehra' / 'Huliya')?",
+        "opts": [
+          "Alauddin Khalji",
+          "Raziya Sultan",
+          "Muizuddin Bahram",
+          "Masud Shah"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      }
+    ],
+    "12": [
+      {
+        "q": "Which market controller under Alauddin Khalji supervised grain markets ('Mandi') and price enforcement?",
+        "opts": [
+          "Shahna-i-Mandi",
+          "Muhtasib",
+          "Diwan-i-Riyasat",
+          "Barid"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "Which office under Alauddin Khalji oversaw overall market regulations and commercial compliance?",
+        "opts": [
+          "Diwan-i-Riyasat",
+          "Mir-i-Bahr",
+          "Qazi-ul-Quzat",
+          "Sadr-us-Sudur"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "In Sultanate and Islamic fiscal classifications, what was 'Kharaj'?",
+        "opts": [
+          "Land tax/revenue assessed on agricultural land",
+          "A tax on sea voyages",
+          "A customs duty on horses",
+          "A pilgrimage fee"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "In Islamic fiscal terminology, what was 'Ushra' (Ushr)?",
+        "opts": [
+          "A tithe/tax generally linked to lands held/cultivated by Muslims, typically at a lower rate than Kharaj",
+          "Urban houses only",
+          "Forest timber alone",
+          "Salt pans"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Admin & Econ Set 12 • Q3] In Sultanate war-booty / mining / treasure rules, what was 'Khams'?",
+        "opts": [
+          "One-fifth (1/5) share of plunder/mines/treasure (with four-fifths often going to the state under rulers like Alauddin Khalji)",
+          "A monthly salary of a foot soldier",
+          "A silver coin weight",
+          "A village boundary stone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "In Sultanate administration, what was the primary role of the 'Barid'?",
+        "opts": [
+          "Intelligence officer / news-reporter",
+          "Chief justice",
+          "Elephant keeper",
+          "Royal physician"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Admin & Econ Set 12 • Q4] In Sultanate and Mughal towns, what was a primary duty of the 'Muhtasib'?",
+        "opts": [
+          "Supervising public morals, weights and measures, and civic/religious compliance",
+          "Commanding cavalry",
+          "Chief revenue accountant",
+          "Ambassador to Persia"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "Which Sultanate ruler reorganized Iqtas so hereditary claims were curbed and transfers remained under central control?",
+        "opts": [
+          "Iltutmish (and later Alauddin Khalji / Ghiyasuddin Tughlaq)",
+          "Mahmud Shah Lodi",
+          "Alam Shah",
+          "Sikandar Shah"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "Which Sultanate ruler built canals from the Yamuna and Sutlej to aid irrigation?",
+        "opts": [
+          "Firuz Shah Tughlaq",
+          "Qutbuddin Aibak",
+          "Raziya",
+          "Bahram Shah"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Admin & Econ Set 12 • Q5] In the Delhi Sultanate, what was a 'Karkhana'?",
+        "opts": [
+          "A royal workshop producing goods, arms, textiles, or supplies for the court and army",
+          "A Sufi hospice",
+          "A river ferry",
+          "A village assembly"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      }
+    ],
+    "13": [
+      {
+        "q": "[Med. Admin & Econ Set 13 • Q6] In Akbar's Mughal administration, what were the two numerical components of a 'Mansab'?",
+        "opts": [
+          "Zat and Sawar",
+          "Iqta and Fawazil",
+          "Suba and Pargana",
+          "Amin and Qanungo"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "In the Mughal Mansabdari system, what did the 'Zat' rank indicate?",
+        "opts": [
+          "The personal rank/status of the mansabdar and salary scale",
+          "The number of elephants in a fort",
+          "The size of a temple grant",
+          "The weight of a silver rupee"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "In the Mughal Mansabdari system, what did the 'Sawar' rank signify?",
+        "opts": [
+          "The number of horsemen/cavalrymen the mansabdar was required to maintain and muster",
+          "The number of clerks in a suba",
+          "The annual rainfall in a pargana",
+          "The tax on indigo"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "Which Mughal system linked a mansabdar's cavalry contingent to periodic inspection and branding ('Dagh')?",
+        "opts": [
+          "The Mansabdari-Dagh-Chehra system under Akbar",
+          "The Permanent Settlement of 1793",
+          "The Ryotwari system of 1820",
+          "The Mahalwari system"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Admin & Econ Set 13 • Q7] In Mughal administration, what was a 'Jagir'?",
+        "opts": [
+          "A revenue assignment granted to a mansabdar in lieu of cash salary",
+          "A hereditary independent kingdom outside Mughal rule",
+          "A silver coin",
+          "A royal garden"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "How did 'Jagir' and 'Khalisa' land differ in the Mughal Empire?",
+        "opts": [
+          "Jagir revenue was assigned to mansabdars, whereas Khalisa revenue went directly to the imperial treasury",
+          "Khalisa was forest land and Jagir was sea",
+          "Jagir was only in Bengal and Khalisa only in Kabul",
+          "There was no difference in revenue destination"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "What was 'Inam' or 'Madad-i-Maash' (Suyurghal) in the Mughal Empire?",
+        "opts": [
+          "Revenue-free or concessionary land/allowance granted to scholars, religious figures, and institutions",
+          "Land reserved for royal hunting",
+          "Tax on imported silk",
+          "Port customs duty"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "Which Mughal revenue arrangement under Akbar used a 10-year average of yields and prices?",
+        "opts": [
+          "Dahsala (Zabti / Todar Mal's bandobast)",
+          "Zamindari auction of 1772",
+          "Sunset law",
+          "Ijaradari alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Admin & Econ Set 13 • Q8] In the Mughal Zabti/Dahsala system, how was revenue typically assessed?",
+        "opts": [
+          "By measuring land ('Bigha-i-Ilahi' / Jarib) and classifying soil fertility to fix demand",
+          "By counting cattle heads alone",
+          "By guessing village population",
+          "By auctioning temples"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Admin & Econ Set 13 • Q9] In the Mughal revenue system, what were 'Batai' / 'Ghalla-bakhshi' and 'Kankut'?",
+        "opts": [
+          "Crop-sharing and standing-crop estimation methods of revenue assessment",
+          "Types of musical ragas",
+          "Mughal artillery pieces",
+          "Court titles"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      }
+    ],
+    "14": [
+      {
+        "q": "[Med. Admin & Econ Set 14 • Q10] In Mughal provincial administration, what was the head of a 'Suba' (province) called?",
+        "opts": [
+          "Subadar (or Nazim)",
+          "Kotwal",
+          "Patwari",
+          "Muqaddam"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Admin & Econ Set 14 • Q11] In a Mughal Suba, who was the chief revenue and financial officer independent of the Subadar?",
+        "opts": [
+          "Provincial Diwan",
+          "Mir Bakshi",
+          "Kotwal",
+          "Waqa-i-Navis"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "At the Mughal imperial center under Akbar, who headed the military department and kept records of mansabdars?",
+        "opts": [
+          "Mir Bakshi",
+          "Diwan-i-Kul",
+          "Sadr-us-Sudur",
+          "Vakil"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Admin & Econ Set 14 • Q12] At the Mughal imperial center, who was the chief head of revenue and finance?",
+        "opts": [
+          "Diwan-i-Kul (Wazir / Chief Diwan)",
+          "Kotwal",
+          "Faujdar",
+          "Amin"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Admin & Econ Set 14 • Q13] In Mughal administration, what was the primary duty of a 'Faujdar'?",
+        "opts": [
+          "Maintaining law and order, suppressing rebellion, and assisting revenue collection in a Faujdari/Sarkar jurisdiction",
+          "Composing court poetry",
+          "Running a royal mint",
+          "Teaching grammar"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Admin & Econ Set 14 • Q14] In Mughal urban administration, who was responsible for city policing, markets, sanitation, and local order?",
+        "opts": [
+          "Kotwal",
+          "Qanungo",
+          "Patwari",
+          "Amil"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Admin & Econ Set 14 • Q15] At the village level in Mughal revenue administration, who kept local land and cultivation records?",
+        "opts": [
+          "Patwari",
+          "Subadar",
+          "Mir Bakshi",
+          "Sadr-us-Sudur"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Admin & Econ Set 14 • Q16] Who maintained pargana-level revenue records, rates, and customs in Mughal administration?",
+        "opts": [
+          "Qanungo",
+          "Kotwal",
+          "Faujdar",
+          "Bakshi"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Admin & Econ Set 14 • Q17] In Mughal revenue administration, who was the 'Amil' or 'Amalguzar'?",
+        "opts": [
+          "The revenue collector/officer at the district/pargana level",
+          "A Sufi saint",
+          "A ship captain",
+          "A court painter"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Admin & Econ Set 14 • Q18] Who were 'Waqa-i-Navis' in the Mughal administrative system?",
+        "opts": [
+          "News-writers / intelligence reporters sending reports to the imperial court",
+          "Stone masons",
+          "Tax farmers",
+          "Elephant trainers"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      }
+    ],
+    "15": [
+      {
+        "q": "[Med. Admin & Econ Set 15 • Q19] Which Mughal ruler's reign saw an expansion of mansab ranks into Deccan territories and rising pressure on available jagirs ('Jagir crisis' debate)?",
+        "opts": [
+          "Aurangzeb",
+          "Babur",
+          "Humayun",
+          "Akbar"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Admin & Econ Set 15 • Q20] What did historians like Satish Chandra and Irfan Habib examine in the 'Jagir crisis' of the late 17th / early 18th century?",
+        "opts": [
+          "A gap between the number of mansabdars/claims and available revenue-yielding jagirs ('Pai-baqi')",
+          "The discovery of America",
+          "The fall of the Mauryan Empire",
+          "The invention of the printing press"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Admin & Econ Set 15 • Q21] In Mughal revenue terminology, what was 'Pai-baqi'?",
+        "opts": [
+          "Lands/territories set aside to be assigned as jagirs later (not yet allotted)",
+          "A silver rupee coin",
+          "A royal garden",
+          "A cavalry lance"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Admin & Econ Set 15 • Q22] What did the Mughal revenue term 'Jama' generally signify?",
+        "opts": [
+          "Assessed revenue demand of a territory",
+          "Actual collected revenue",
+          "Cost of a horse",
+          "Temple donation"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Admin & Econ Set 15 • Q23] What did the Mughal revenue term 'Hasil' signify?",
+        "opts": [
+          "Actual revenue collected/realized from the land",
+          "Assessed theoretical demand",
+          "A royal title",
+          "A musical instrument"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Admin & Econ Set 15 • Q24] In Mughal agrarian society, who were 'Khud-kasht' peasants?",
+        "opts": [
+          "Resident cultivators farming land in their own village, often with hereditary occupancy rights",
+          "Landless day laborers",
+          "Foreign merchants",
+          "Court musicians"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Admin & Econ Set 15 • Q25] In Mughal agrarian society, who were 'Pahi-kasht' peasants?",
+        "opts": [
+          "Cultivators tilling land in a village other than their own residence (often seasonal or migrant)",
+          "Imperial governors",
+          "Chief justices",
+          "Royal librarians"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Admin & Econ Set 15 • Q26] In Mughal agrarian society, what was 'Muzarian' generally used for?",
+        "opts": [
+          "Tenants/sharecroppers cultivating land",
+          "Goldsmiths",
+          "Shipbuilders",
+          "Astrologers"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Admin & Econ Set 15 • Q27] In Mughal rural society, who was the 'Muqaddam' or 'Chaudhari'?",
+        "opts": [
+          "Village headman ('Muqaddam') and local/pargana headman/intermediary ('Chaudhari')",
+          "Foreign ambassador",
+          "Buddhist monk",
+          "Sea pirate"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Admin & Econ Set 15 • Q28] What was the 'Zamindar' in Mughal agrarian and political life?",
+        "opts": [
+          "A hereditary holder of superior land/revenue rights ('Zamindari') with local power, armed retainers, and share in revenue",
+          "A British viceroy",
+          "A Greek historian",
+          "A Harappan seal maker"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      }
+    ],
+    "16": [
+      {
+        "q": "[Med. Admin & Econ Set 16 • Q29] Who introduced major administrative and currency reforms during his brief rule (1540–1545 CE) that influenced later Mughal practices?",
+        "opts": [
+          "Sher Shah Suri",
+          "Qutbuddin Aibak",
+          "Alauddin Khalji",
+          "Mahmud Shah Lodi"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Admin & Econ Set 16 • Q30] What was the name of the standard silver coin weighing ~178 grains introduced by Sher Shah Suri that became the precursor to the 'Rupee'?",
+        "opts": [
+          "Rupiya",
+          "Tanka",
+          "Jital",
+          "Dinara"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Admin & Econ Set 16 • Q31] What was the copper coin introduced alongside the Rupiya by Sher Shah Suri?",
+        "opts": [
+          "Dam (Paisa)",
+          "Mohur",
+          "Ashrafi",
+          "Pagoda"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Admin & Econ Set 16 • Q32] Which famous highway was improved/built by Sher Shah Suri with sarais (rest-houses), trees, and wells along the route?",
+        "opts": [
+          "Grand Trunk / trunk road connecting eastern and north-western regions (e.g., Sonargaon to Indus/Lahore)",
+          "A canal in Kerala",
+          "A mountain pass in Ladakh",
+          "A coastal road in Goa"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Admin & Econ Set 16 • Q33] In Sher Shah Suri's revenue system, what was 'Ray' (or crop-rate schedule)?",
+        "opts": [
+          "A schedule of crop yields and revenue rates per bigha across soil types",
+          "A royal palace",
+          "A cavalry sword",
+          "A court dance"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Admin & Econ Set 16 • Q34] In Sher Shah Suri's administration, what was 'Patta' and 'Qabuliyat'?",
+        "opts": [
+          "Patta was the title/assessment document given to the cultivator, and Qabuliyat was the deed of agreement/acceptance by the cultivator",
+          "Two types of gold coins",
+          "Two Sufi orders",
+          "Two siege cannons"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Admin & Econ Set 16 • Q35] Which tax or cess did Sher Shah Suri or Mughal rulers attempt to rationalize to ease burdens on trade and cultivation?",
+        "opts": [
+          "Arbitrary internal transit/local cesses ('Rahdari' / 'Jizya' / local abwabs at various junctures)",
+          "All land revenue permanently",
+          "All foreign trade",
+          "All agriculture"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Admin & Econ Set 16 • Q36] What was 'Rahdari' in medieval Indian trade?",
+        "opts": [
+          "Transit duty or road toll collected at checkpoints along trade routes",
+          "A wedding ceremony",
+          "A temple bell",
+          "A royal title"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Admin & Econ Set 16 • Q37] In Mughal and medieval commerce, what was a 'Hundi'?",
+        "opts": [
+          "A financial instrument/bill of exchange used to transfer money or credit across cities without moving bulky cash",
+          "A copper spear",
+          "A village boundary",
+          "A royal turban"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Admin & Econ Set 16 • Q38] Who were 'Sarrafs' (Shroffs) in medieval Indian economy?",
+        "opts": [
+          "Money-changers, bankers, and dealers in hundis and bullion/coinage",
+          "Forest hunters",
+          "Village barbers",
+          "Stone cutters"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      }
+    ],
+    "17": [
+      {
+        "q": "[Med. Admin & Econ Set 17 • Q39] In Vijayanagara administration, what was the 'Amaram' tenure?",
+        "opts": [
+          "Revenue from specified villages/territories assigned to military chiefs ('Amaranayakas') to maintain troops and serve the king",
+          "A tax on salt only",
+          "A Buddhist council",
+          "A temple festival"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Admin & Econ Set 17 • Q40] In Vijayanagara and South Indian village life, what was the 'Ayagar' system?",
+        "opts": [
+          "A system of twelve hereditary village functionaries/artisans (such as headman, accountant, watchman, smith, potter) remunerated via land or grain shares",
+          "A naval fleet",
+          "A foreign embassy",
+          "A gold coin"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Admin & Econ Set 17 • Q41] In Vijayanagara administration, what was the 'Athavana' department?",
+        "opts": [
+          "The revenue department",
+          "The royal stables",
+          "The dance hall",
+          "The library"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Admin & Econ Set 17 • Q42] Which Vijayanagara ruler is especially celebrated in inscriptions and literature for encouraging agriculture, tank irrigation, and trade?",
+        "opts": [
+          "Krishnadeva Raya",
+          "Harihara I",
+          "Bukka I",
+          "Virupaksha II"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Admin & Econ Set 17 • Q43] In Vijayanagara and Deccan maritime trade, which commodity was critically imported from abroad for cavalry warfare?",
+        "opts": [
+          "War horses (from Arabia, Persia, and Central Asia)",
+          "Raw cotton",
+          "Teak timber",
+          "Peacock feathers"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Admin & Econ Set 17 • Q44] Which medieval Indian port/coastal zone on the western coast was a major hub for spice, pepper, and overseas trade in the 15th–16th centuries?",
+        "opts": [
+          "Calicut (Kozhikode) and Goa / Bhatkal / Cochin",
+          "Allahabad",
+          "Agra",
+          "Patna"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Admin & Econ Set 17 • Q45] Which medieval port on the Coromandel coast was a prominent outlet for textiles and trade?",
+        "opts": [
+          "Masulipatnam / Pulicat / Nagapattinam",
+          "Ujjain",
+          "Lahore",
+          "Multan"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Admin & Econ Set 17 • Q46] Which medieval port in Bengal was a major commercial hub in the 15th–16th centuries alongside Satgaon/Hooghly?",
+        "opts": [
+          "Chittagong / Satgaon",
+          "Jaipur",
+          "Ajmer",
+          "Udaipur"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Admin & Econ Set 17 • Q47] In medieval Indian economy, what was 'Dadni' (Dadan)?",
+        "opts": [
+          "An advance system where merchants/European companies advanced money or raw materials to artisans/weavers for delivery of finished goods",
+          "A religious fast",
+          "A cavalry charge",
+          "A royal crown"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Admin & Econ Set 17 • Q48] In medieval textile production, which regions were renowned for fine cotton and silk weaving?",
+        "opts": [
+          "Bengal, Gujarat, Coromandel coast, and Deccan/Burhanpur centers",
+          "Only Thar desert dunes",
+          "Only high alpine glaciers",
+          "Antarctica"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      }
+    ],
+    "18": [
+      {
+        "q": "[Med. Admin & Econ Set 18 • Q49] In medieval Odisha under the Gajapatis and later regional/Mughal-Maratha rule, what was 'Bethi' or 'Begari'?",
+        "opts": [
+          "Forced or unpaid labour exacted for public works, transport, or state/lordly service",
+          "A gold coin",
+          "A temple festival",
+          "A Sanskrit drama"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Admin & Econ Set 18 • Q50] In medieval Odisha, how did the Jagannatha temple economy connect with agriculture and society?",
+        "opts": [
+          "Through large land/village endowments, ritual services ('Sevak' duties), and pilgrimage/market activity in Puri",
+          "By banning all agriculture",
+          "By isolating Puri from all trade",
+          "By eliminating all temple artisans"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Admin & Econ Set 18 • Q51] In medieval Indian fiscal history, what were 'Abwabs'?",
+        "opts": [
+          "Additional or miscellaneous cesses/imposts levied over and above standard land revenue ('Mal' / 'Kharaj')",
+          "Royal elephants",
+          "Sufi poems",
+          "Persian dictionaries"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Admin & Econ Set 18 • Q52] In Mughal revenue terminology, what was 'Mal' as distinct from 'Jihat'?",
+        "opts": [
+          "'Mal' referred to land revenue proper, while 'Jihat' referred to cesses/taxes connected with agriculture or rural life",
+          "Both meant gold coins",
+          "Both meant cavalry horses",
+          "Both meant court musicians"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Admin & Econ Set 18 • Q53] In Mughal administration, what was the 'Sadr-us-Sudur'?",
+        "opts": [
+          "Chief Sadr in charge of religious/charitable grants ('Madad-i-Maash') and ecclesiastical/judicial matters",
+          "Chief naval admiral",
+          "Superintendent of royal gardens",
+          "Head of intelligence"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Admin & Econ Set 18 • Q54] Under Jahangir and Shah Jahan, how did the 'Du-aspa Sih-aspa' rank modification function within the Sawar rank?",
+        "opts": [
+          "It allowed a mansabdar to maintain a larger effective cavalry contingent on the same Sawar rank without raising Zat rank proportionally",
+          "It abolished all cavalry",
+          "It replaced silver rupees with cowries",
+          "It ended provincial governance"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Admin & Econ Set 18 • Q55] What was the 'Month-scale' ('Mahwar') problem in Mughal jagir administration during the 17th century?",
+        "opts": [
+          "A decline in actual revenue realization ('Hasil') relative to assessed 'Jama', so a jagir's income might equal only a few months' worth of salary schedule",
+          "A change from lunar to solar calendar only",
+          "A ban on monthly salaries",
+          "A new type of cannon"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Admin & Econ Set 18 • Q56] Which historian's work 'The Agrarian System of Mughal India' is a landmark study of Mughal revenue, peasantry, and zamindars?",
+        "opts": [
+          "Irfan Habib",
+          "James Mill",
+          "Vincent Smith",
+          "Lord Curzon"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Admin & Econ Set 18 • Q57] Which historian wrote 'Parties and Politics at the Mughal Court', examining factionalism, jagirs, and nobility in the early 18th century?",
+        "opts": [
+          "Satish Chandra",
+          "R.C. Majumdar",
+          "K.P. Jayaswal",
+          "D.D. Kosambi"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Admin & Econ Set 18 • Q58] In medieval Indian towns, what was a 'Sarai'?",
+        "opts": [
+          "A fortified or walled traveler's inn/rest-house along trade routes providing lodging, storage, and security",
+          "A silver coin",
+          "A mosque dome",
+          "A revenue tax"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      }
+    ],
+    "19": [
+      {
+        "q": "[Med. Admin & Econ Set 19 • Q59] In the Delhi Sultanate, who was the 'Ariz-i-Mumalik'?",
+        "opts": [
+          "Head of the military department ('Diwan-i-Arz')",
+          "Chief Qazi",
+          "Royal librarian",
+          "Superintendent of canals"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Admin & Econ Set 19 • Q60] In the Delhi Sultanate, who was the 'Wazir'?",
+        "opts": [
+          "Head of the finance and revenue department ('Diwan-i-Wizarat') and leading minister",
+          "Village watchman",
+          "Court jester",
+          "Pearl diver"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Admin & Econ Set 19 • Q61] Under Alauddin Khalji, what was 'Mushrif-i-Mumalik' and 'Mustaufi-i-Mumalik' associated with?",
+        "opts": [
+          "Audit and accounting of revenues and expenditures in Sultanate finance",
+          "Cavalry horse breeding",
+          "Temple sculpture",
+          "Persian poetry"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Admin & Econ Set 19 • Q62] Why did Alauddin Khalji institute market price controls in Delhi?",
+        "opts": [
+          "To keep essential commodities affordable so soldiers could be paid moderate cash salaries and garrison troops maintained effectively",
+          "To bankrupt all merchants permanently",
+          "To encourage inflation",
+          "To stop all grain trade"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Admin & Econ Set 19 • Q63] Under Alauddin Khalji's market regulations, what was a 'Shahna'?",
+        "opts": [
+          "An officer/controller appointed over a specific market or commodity group",
+          "A Sufi saint",
+          "A temple priest",
+          "A foreign envoy"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Admin & Econ Set 19 • Q64] In Sultanate revenue policy, which ruler increased land tax in the Doab and faced severe agrarian and climatic challenges?",
+        "opts": [
+          "Muhammad bin Tughlaq",
+          "Qutbuddin Aibak",
+          "Balban",
+          "Bahlul Lodi"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Admin & Econ Set 19 • Q65] Which Sultan of Delhi abolished many non-Shari'a taxes/cesses and promoted horticulture/gardens around Delhi?",
+        "opts": [
+          "Firuz Shah Tughlaq",
+          "Iltutmish",
+          "Raziya",
+          "Bahram Shah"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Admin & Econ Set 19 • Q66] In medieval India, what was 'Chauth' and 'Sardeshmukhi' later associated with (and rooted in Deccan fiscal traditions)?",
+        "opts": [
+          "Maratha revenue demands (roughly one-fourth / 25% for Chauth and an additional one-tenth / 10% for Sardeshmukhi)",
+          "Harappan weights",
+          "Mauryan punch-marked coins",
+          "Vedic Ashvamedha"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Admin & Econ Set 19 • Q67] In medieval South India, what were 'Velanvagai' and 'Brahmadeya'?",
+        "opts": [
+          "Non-Brahmana peasant-held lands and Brahmana-endowed lands respectively",
+          "Two types of ships",
+          "Two silver coins",
+          "Two musical instruments"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Admin & Econ Set 19 • Q68] In medieval economy, why were 'Hundis' widely used by merchants?",
+        "opts": [
+          "They enabled safe, convenient transfer of funds across long distances and credit transactions without carrying heavy cash",
+          "They were heavy iron cannons",
+          "They were only used for temple prayers",
+          "They were stone inscriptions"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      }
+    ],
+    "20": [
+      {
+        "q": "[Med. Admin & Econ Set 20 • Q69] In Mughal administration, which officer at the Suba level checked accounts and issued pay orders/documents alongside the Diwan/Bakshi?",
+        "opts": [
+          "Provincial Bakshi (and Waqa-i-Navis reporting to central Mir Bakshi)",
+          "Village Patwari",
+          "Temple Pujari",
+          "Boatman"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Admin & Econ Set 20 • Q70] In Mughal administration, what was a 'Sarkar'?",
+        "opts": [
+          "An administrative division between a Suba and a Pargana (roughly akin to a district)",
+          "A gold coin",
+          "A Sufi order",
+          "A mountain range"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Admin & Econ Set 20 • Q71] In Mughal administration, what was a 'Pargana'?",
+        "opts": [
+          "A sub-district administrative unit composed of a group of villages",
+          "An imperial province",
+          "A foreign embassy",
+          "A royal crown"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Admin & Econ Set 20 • Q72] In Mughal and medieval rural economy, what was 'Jins-i-Kamil' (high-grade crops)?",
+        "opts": [
+          "Valuable cash/commercial crops such as sugarcane, cotton, indigo, and oilseeds",
+          "Wild weeds",
+          "Unplowed forest grass",
+          "Stone pebbles"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Admin & Econ Set 20 • Q73] Why were 'Jins-i-Kamil' crops important in the medieval Indian agrarian economy?",
+        "opts": [
+          "They fetched higher prices and cash revenue, linking village cultivation with regional and long-distance trade",
+          "They could only grow in snow",
+          "They were banned by rulers",
+          "They required no water or soil"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "In medieval India, what was 'Banjaras' known for?",
+        "opts": [
+          "Nomadic/semi-nomadic transport and trading communities moving grain, salt, and goods in large caravans ('Tandas')",
+          "Building stone temples",
+          "Writing Persian chronicles",
+          "Minting silver rupees"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Admin & Econ Set 20 • Q74] What were 'Tandas' in the context of medieval Indian trade?",
+        "opts": [
+          "Large caravans of pack-oxen/bullocks organized by Banjaras to transport bulk goods across regions",
+          "Royal palaces",
+          "Silver coins",
+          "Naval ports"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Admin & Econ Set 20 • Q75] In medieval Indian cities, what was a 'Mahajan' or 'Seth'?",
+        "opts": [
+          "A prominent merchant, financier, or guild/banking figure in urban commerce",
+          "A village watchman",
+          "A forest hunter",
+          "A foot soldier"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Admin & Econ Set 20 • Q76] In medieval Indian urban economy, what was a 'Chauk' or 'Bazaar'?",
+        "opts": [
+          "Central marketplace and commercial street/square in towns and cities",
+          "A military prison",
+          "A burial ground",
+          "A royal harem"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Admin & Econ Set 20 • Q77] How did European trading companies (like the Dutch VOC and English East India Company) participate in 17th-century Indian economy?",
+        "opts": [
+          "By buying Indian textiles, spices, indigo, and saltpeter using bullion/silver and regional credit/broker networks",
+          "By ruling all of India in 1605",
+          "By banning Indian textiles",
+          "By minting only copper coins"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      }
+    ],
+    "21": [
+      {
+        "q": "[Med. Admin & Econ Set 21 • Q78] In the Delhi Sultanate, what was the 'Iqta' system?",
+        "opts": [
+          "A territorial revenue assignment granted to an officer in lieu of cash salary",
+          "A royal mint for gold coins",
+          "A religious tax on pilgrims",
+          "A coastal customs house"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Admin & Econ Set 21 • Q79] Under the Sultanate Iqta system, what was the holder of an Iqta called?",
+        "opts": [
+          "Muqti or Wali",
+          "Patwari or Amin",
+          "Kotwal or Qazi",
+          "Sadr or Mufti"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Admin & Econ Set 21 • Q80] In Sultanate revenue terminology, what was 'Fawazil'?",
+        "opts": [
+          "Surplus revenue remaining after deducting permitted expenditure and troop costs",
+          "A tax on foreign merchants",
+          "A royal ceremonial robe",
+          "A village grazing ground"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Admin & Econ Set 21 • Q81] Which Delhi Sultan introduced strict auditing and central control over Iqtas alongside cash salary payments to troops?",
+        "opts": [
+          "Alauddin Khalji",
+          "Qutbuddin Aibak",
+          "Ruknuddin Firuz",
+          "Mahmud Shah Lodi"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Admin & Econ Set 21 • Q82] Which Sultanate department handled finance and land revenue accounts?",
+        "opts": [
+          "Diwan-i-Wizarat",
+          "Diwan-i-Arz",
+          "Diwan-i-Insha",
+          "Diwan-i-Risalat"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Admin & Econ Set 21 • Q83] Which Sultanate department handled military organization, recruitment, and muster?",
+        "opts": [
+          "Diwan-i-Arz",
+          "Diwan-i-Wizarat",
+          "Diwan-i-Insha",
+          "Diwan-i-Khairat"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Admin & Econ Set 21 • Q84] Which Sultanate department handled royal correspondence and state dispatches?",
+        "opts": [
+          "Diwan-i-Insha",
+          "Diwan-i-Arz",
+          "Diwan-i-Wizarat",
+          "Diwan-i-Kohi"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Admin & Econ Set 21 • Q85] Which Sultan of Delhi created 'Diwan-i-Kohi' to promote agricultural extension?",
+        "opts": [
+          "Muhammad bin Tughlaq",
+          "Balban",
+          "Qutbuddin Aibak",
+          "Bahlul Lodi"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Admin & Econ Set 21 • Q86] Which Sultan of Delhi created 'Diwan-i-Khairat' for social/charitable support?",
+        "opts": [
+          "Firuz Shah Tughlaq",
+          "Iltutmish",
+          "Alauddin Khalji",
+          "Ibrahim Lodi"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Admin & Econ Set 21 • Q87] Which Sultanate ruler instituted horse branding ('Dagh') and descriptive rolls of soldiers ('Chehra' / 'Huliya')?",
+        "opts": [
+          "Alauddin Khalji",
+          "Raziya Sultan",
+          "Muizuddin Bahram",
+          "Masud Shah"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      }
+    ],
+    "22": [
+      {
+        "q": "[Med. Admin & Econ Set 22 • Q88] Which market controller under Alauddin Khalji supervised grain markets ('Mandi') and price enforcement?",
+        "opts": [
+          "Shahna-i-Mandi",
+          "Muhtasib",
+          "Diwan-i-Riyasat",
+          "Barid"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Admin & Econ Set 22 • Q89] Which office under Alauddin Khalji oversaw overall market regulations and commercial compliance?",
+        "opts": [
+          "Diwan-i-Riyasat",
+          "Mir-i-Bahr",
+          "Qazi-ul-Quzat",
+          "Sadr-us-Sudur"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Admin & Econ Set 22 • Q90] In Sultanate and Islamic fiscal classifications, what was 'Kharaj'?",
+        "opts": [
+          "Land tax/revenue assessed on agricultural land",
+          "A tax on sea voyages",
+          "A customs duty on horses",
+          "A pilgrimage fee"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Admin & Econ Set 22 • Q91] In Islamic fiscal terminology, what was 'Ushra' (Ushr)?",
+        "opts": [
+          "A tithe/tax generally linked to lands held/cultivated by Muslims, typically at a lower rate than Kharaj",
+          "Urban houses only",
+          "Forest timber alone",
+          "Salt pans"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Admin & Econ Set 22 • Q92] In Sultanate war-booty / mining / treasure rules, what was 'Khams'?",
+        "opts": [
+          "One-fifth (1/5) share of plunder/mines/treasure (with four-fifths often going to the state under rulers like Alauddin Khalji)",
+          "A monthly salary of a foot soldier",
+          "A silver coin weight",
+          "A village boundary stone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Admin & Econ Set 22 • Q93] In Sultanate administration, what was the primary role of the 'Barid'?",
+        "opts": [
+          "Intelligence officer / news-reporter",
+          "Chief justice",
+          "Elephant keeper",
+          "Royal physician"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Admin & Econ Set 22 • Q94] In Sultanate and Mughal towns, what was a primary duty of the 'Muhtasib'?",
+        "opts": [
+          "Supervising public morals, weights and measures, and civic/religious compliance",
+          "Commanding cavalry",
+          "Chief revenue accountant",
+          "Ambassador to Persia"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Admin & Econ Set 22 • Q95] Which Sultanate ruler reorganized Iqtas so hereditary claims were curbed and transfers remained under central control?",
+        "opts": [
+          "Iltutmish (and later Alauddin Khalji / Ghiyasuddin Tughlaq)",
+          "Mahmud Shah Lodi",
+          "Alam Shah",
+          "Sikandar Shah"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Admin & Econ Set 22 • Q96] Which Sultanate ruler built canals from the Yamuna and Sutlej to aid irrigation?",
+        "opts": [
+          "Firuz Shah Tughlaq",
+          "Qutbuddin Aibak",
+          "Raziya",
+          "Bahram Shah"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Admin & Econ Set 22 • Q97] In the Delhi Sultanate, what was a 'Karkhana'?",
+        "opts": [
+          "A royal workshop producing goods, arms, textiles, or supplies for the court and army",
+          "A Sufi hospice",
+          "A river ferry",
+          "A village assembly"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      }
+    ],
+    "23": [
+      {
+        "q": "[Med. Admin & Econ Set 23 • Q98] In Akbar's Mughal administration, what were the two numerical components of a 'Mansab'?",
+        "opts": [
+          "Zat and Sawar",
+          "Iqta and Fawazil",
+          "Suba and Pargana",
+          "Amin and Qanungo"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Admin & Econ Set 23 • Q99] In the Mughal Mansabdari system, what did the 'Zat' rank indicate?",
+        "opts": [
+          "The personal rank/status of the mansabdar and salary scale",
+          "The number of elephants in a fort",
+          "The size of a temple grant",
+          "The weight of a silver rupee"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Admin & Econ Set 23 • Q100] In the Mughal Mansabdari system, what did the 'Sawar' rank signify?",
+        "opts": [
+          "The number of horsemen/cavalrymen the mansabdar was required to maintain and muster",
+          "The number of clerks in a suba",
+          "The annual rainfall in a pargana",
+          "The tax on indigo"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Admin & Econ Set 23 • Q101] Which Mughal system linked a mansabdar's cavalry contingent to periodic inspection and branding ('Dagh')?",
+        "opts": [
+          "The Mansabdari-Dagh-Chehra system under Akbar",
+          "The Permanent Settlement of 1793",
+          "The Ryotwari system of 1820",
+          "The Mahalwari system"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Admin & Econ Set 23 • Q102] In Mughal administration, what was a 'Jagir'?",
+        "opts": [
+          "A revenue assignment granted to a mansabdar in lieu of cash salary",
+          "A hereditary independent kingdom outside Mughal rule",
+          "A silver coin",
+          "A royal garden"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Admin & Econ Set 23 • Q103] How did 'Jagir' and 'Khalisa' land differ in the Mughal Empire?",
+        "opts": [
+          "Jagir revenue was assigned to mansabdars, whereas Khalisa revenue went directly to the imperial treasury",
+          "Khalisa was forest land and Jagir was sea",
+          "Jagir was only in Bengal and Khalisa only in Kabul",
+          "There was no difference in revenue destination"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Admin & Econ Set 23 • Q104] What was 'Inam' or 'Madad-i-Maash' (Suyurghal) in the Mughal Empire?",
+        "opts": [
+          "Revenue-free or concessionary land/allowance granted to scholars, religious figures, and institutions",
+          "Land reserved for royal hunting",
+          "Tax on imported silk",
+          "Port customs duty"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Admin & Econ Set 23 • Q105] Which Mughal revenue arrangement under Akbar used a 10-year average of yields and prices?",
+        "opts": [
+          "Dahsala (Zabti / Todar Mal's bandobast)",
+          "Zamindari auction of 1772",
+          "Sunset law",
+          "Ijaradari alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Admin & Econ Set 23 • Q106] In the Mughal Zabti/Dahsala system, how was revenue typically assessed?",
+        "opts": [
+          "By measuring land ('Bigha-i-Ilahi' / Jarib) and classifying soil fertility to fix demand",
+          "By counting cattle heads alone",
+          "By guessing village population",
+          "By auctioning temples"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Admin & Econ Set 23 • Q107] In the Mughal revenue system, what were 'Batai' / 'Ghalla-bakhshi' and 'Kankut'?",
+        "opts": [
+          "Crop-sharing and standing-crop estimation methods of revenue assessment",
+          "Types of musical ragas",
+          "Mughal artillery pieces",
+          "Court titles"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      }
+    ],
+    "24": [
+      {
+        "q": "[Med. Admin & Econ Set 24 • Q108] In Mughal provincial administration, what was the head of a 'Suba' (province) called?",
+        "opts": [
+          "Subadar (or Nazim)",
+          "Kotwal",
+          "Patwari",
+          "Muqaddam"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Admin & Econ Set 24 • Q109] In a Mughal Suba, who was the chief revenue and financial officer independent of the Subadar?",
+        "opts": [
+          "Provincial Diwan",
+          "Mir Bakshi",
+          "Kotwal",
+          "Waqa-i-Navis"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Admin & Econ Set 24 • Q110] At the Mughal imperial center under Akbar, who headed the military department and kept records of mansabdars?",
+        "opts": [
+          "Mir Bakshi",
+          "Diwan-i-Kul",
+          "Sadr-us-Sudur",
+          "Vakil"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Admin & Econ Set 24 • Q111] At the Mughal imperial center, who was the chief head of revenue and finance?",
+        "opts": [
+          "Diwan-i-Kul (Wazir / Chief Diwan)",
+          "Kotwal",
+          "Faujdar",
+          "Amin"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Admin & Econ Set 24 • Q112] In Mughal administration, what was the primary duty of a 'Faujdar'?",
+        "opts": [
+          "Maintaining law and order, suppressing rebellion, and assisting revenue collection in a Faujdari/Sarkar jurisdiction",
+          "Composing court poetry",
+          "Running a royal mint",
+          "Teaching grammar"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Admin & Econ Set 24 • Q113] In Mughal urban administration, who was responsible for city policing, markets, sanitation, and local order?",
+        "opts": [
+          "Kotwal",
+          "Qanungo",
+          "Patwari",
+          "Amil"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Admin & Econ Set 24 • Q114] At the village level in Mughal revenue administration, who kept local land and cultivation records?",
+        "opts": [
+          "Patwari",
+          "Subadar",
+          "Mir Bakshi",
+          "Sadr-us-Sudur"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Admin & Econ Set 24 • Q115] Who maintained pargana-level revenue records, rates, and customs in Mughal administration?",
+        "opts": [
+          "Qanungo",
+          "Kotwal",
+          "Faujdar",
+          "Bakshi"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Admin & Econ Set 24 • Q116] In Mughal revenue administration, who was the 'Amil' or 'Amalguzar'?",
+        "opts": [
+          "The revenue collector/officer at the district/pargana level",
+          "A Sufi saint",
+          "A ship captain",
+          "A court painter"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Admin & Econ Set 24 • Q117] Who were 'Waqa-i-Navis' in the Mughal administrative system?",
+        "opts": [
+          "News-writers / intelligence reporters sending reports to the imperial court",
+          "Stone masons",
+          "Tax farmers",
+          "Elephant trainers"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      }
+    ],
+    "25": [
+      {
+        "q": "[Med. Admin & Econ Set 25 • Q118] Which Mughal ruler's reign saw an expansion of mansab ranks into Deccan territories and rising pressure on available jagirs ('Jagir crisis' debate)?",
+        "opts": [
+          "Aurangzeb",
+          "Babur",
+          "Humayun",
+          "Akbar"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Admin & Econ Set 25 • Q119] What did historians like Satish Chandra and Irfan Habib examine in the 'Jagir crisis' of the late 17th / early 18th century?",
+        "opts": [
+          "A gap between the number of mansabdars/claims and available revenue-yielding jagirs ('Pai-baqi')",
+          "The discovery of America",
+          "The fall of the Mauryan Empire",
+          "The invention of the printing press"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Admin & Econ Set 25 • Q120] In Mughal revenue terminology, what was 'Pai-baqi'?",
+        "opts": [
+          "Lands/territories set aside to be assigned as jagirs later (not yet allotted)",
+          "A silver rupee coin",
+          "A royal garden",
+          "A cavalry lance"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Admin & Econ Set 25 • Q121] What did the Mughal revenue term 'Jama' generally signify?",
+        "opts": [
+          "Assessed revenue demand of a territory",
+          "Actual collected revenue",
+          "Cost of a horse",
+          "Temple donation"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Admin & Econ Set 25 • Q122] What did the Mughal revenue term 'Hasil' signify?",
+        "opts": [
+          "Actual revenue collected/realized from the land",
+          "Assessed theoretical demand",
+          "A royal title",
+          "A musical instrument"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Admin & Econ Set 25 • Q123] In Mughal agrarian society, who were 'Khud-kasht' peasants?",
+        "opts": [
+          "Resident cultivators farming land in their own village, often with hereditary occupancy rights",
+          "Landless day laborers",
+          "Foreign merchants",
+          "Court musicians"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Admin & Econ Set 25 • Q124] In Mughal agrarian society, who were 'Pahi-kasht' peasants?",
+        "opts": [
+          "Cultivators tilling land in a village other than their own residence (often seasonal or migrant)",
+          "Imperial governors",
+          "Chief justices",
+          "Royal librarians"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Admin & Econ Set 25 • Q125] In Mughal agrarian society, what was 'Muzarian' generally used for?",
+        "opts": [
+          "Tenants/sharecroppers cultivating land",
+          "Goldsmiths",
+          "Shipbuilders",
+          "Astrologers"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Admin & Econ Set 25 • Q126] In Mughal rural society, who was the 'Muqaddam' or 'Chaudhari'?",
+        "opts": [
+          "Village headman ('Muqaddam') and local/pargana headman/intermediary ('Chaudhari')",
+          "Foreign ambassador",
+          "Buddhist monk",
+          "Sea pirate"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      },
+      {
+        "q": "[Med. Admin & Econ Set 25 • Q127] What was the 'Zamindar' in Mughal agrarian and political life?",
+        "opts": [
+          "A hereditary holder of superior land/revenue rights ('Zamindari') with local power, armed retainers, and share in revenue",
+          "A British viceroy",
+          "A Greek historian",
+          "A Harappan seal maker"
+        ],
+        "ans": 0,
+        "tag": "UGC NET History"
+      }
+    ]
+  }
+}
