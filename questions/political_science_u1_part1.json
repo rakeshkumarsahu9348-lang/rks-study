@@ -1,0 +1,314 @@
+{
+  "app": "RKS study (UGC/NET/JRF)",
+  "paperKey": "paper2_political_science",
+  "unitNumber": 1,
+  "unitTitle": "Political Science — Unit 1 (Part 1, 25 Qs)",
+  "sets": {
+    "1": [
+      {
+        "q": "Which theory holds that legitimate political authority arises from an agreement among individuals to form civil society and government?",
+        "opts": [
+          "Social Contract Theory",
+          "Divine Right Theory",
+          "Force Theory",
+          "Patriarchal Theory"
+        ],
+        "ans": 0,
+        "exp": "Political authority requires consent/agreement rather than mere coercion or hereditary claim.",
+        "tag": "Political Science — Unit 1"
+      },
+      {
+        "q": "What distinguishes 'Negative Liberty' from 'Positive Liberty' in political theory?",
+        "opts": [
+          "Negative liberty means freedom from external interference/coercion; positive liberty focuses on self-mastery and enabling conditions",
+          "Negative liberty means state-controlled speech",
+          "Positive liberty means absence of all laws",
+          "Both mean only free trade"
+        ],
+        "ans": 0,
+        "exp": "Isaiah Berlin famously contrasted non-interference (negative) with self-realization and enabling agency (positive).",
+        "tag": "Political Science — Unit 1"
+      },
+      {
+        "q": "What does John Stuart Mill's 'Harm Principle' state?",
+        "opts": [
+          "State or societal coercion over an individual's liberty is justified only to prevent harm to others",
+          "Government may censor any unpopular opinion at will",
+          "Majority opinion always overrides individual conscience",
+          "Punishment should ignore harm"
+        ],
+        "ans": 0,
+        "exp": "Mill argued self-regarding actions should remain free unless they harm others.",
+        "tag": "Political Science — Unit 1"
+      },
+      {
+        "q": "In John Rawls's 'A Theory of Justice', what is the purpose of the 'Veil of Ignorance'?",
+        "opts": [
+          "Preventing parties from tailoring justice principles to their own class, status, talents, or advantages",
+          "Ensuring wealthier groups receive extra votes",
+          "Eliminating basic liberties for minorities",
+          "Replacing courts with party committees"
+        ],
+        "ans": 0,
+        "exp": "Ignorance of personal circumstances forces impartial choice behind the veil.",
+        "tag": "Political Science — Unit 1"
+      },
+      {
+        "q": "What does Rawls's 'Difference Principle' permit regarding social and economic inequalities?",
+        "opts": [
+          "Inequalities are permissible only if they work to the greatest benefit of the least advantaged members of society",
+          "Unlimited inequality regardless of impact on the poor",
+          "Strict equality even when it harms everyone",
+          "Hereditary monopolies in public office"
+        ],
+        "ans": 0,
+        "exp": "Rawls pairs equal basic liberties and fair equality of opportunity with the difference principle.",
+        "tag": "Political Science — Unit 1"
+      },
+      {
+        "q": "What is 'Sovereignty' in modern political theory?",
+        "opts": [
+          "Supreme, independent authority within a defined territory and external autonomy in international relations",
+          "Local municipal tax collection alone",
+          "Temporary military occupation",
+          "Private association rules"
+        ],
+        "ans": 0,
+        "exp": "Sovereignty combines internal supremacy over law/authority with external independence.",
+        "tag": "Political Science — Unit 1"
+      },
+      {
+        "q": "What does the 'Rule of Law' require in a constitutional state?",
+        "opts": [
+          "Laws are public, clear, prospective, applied impartially, and binding on rulers and citizens alike",
+          "Rulers can change penalties retroactively at whim",
+          "Executive officials are above legal accountability",
+          "Judicial decisions follow party instructions"
+        ],
+        "ans": 0,
+        "exp": "Rule of law checks arbitrariness by binding power to known legal standards.",
+        "tag": "Political Science — Unit 1"
+      },
+      {
+        "q": "What is 'Constitutionalism'?",
+        "opts": [
+          "The principle that governmental authority is limited and structured by enforceable constitutional rules and checks",
+          "Unchecked executive or legislative rule",
+          "Absence of any institutional limits",
+          "Abolition of representative bodies"
+        ],
+        "ans": 0,
+        "exp": "A state can have a constitution without true constitutionalism if limits are ignored.",
+        "tag": "Political Science — Unit 1"
+      }
+    ],
+    "2": [
+      {
+        "q": "How does 'Representative Democracy' function in large populations?",
+        "opts": [
+          "Citizens elect representatives to deliberate, legislate, and govern with periodic accountability",
+          "Every citizen votes in person on every administrative file",
+          "A hereditary ruler appoints all legislators",
+          "Military councils govern without elections"
+        ],
+        "ans": 0,
+        "exp": "Representation makes self-rule practical at large scale when paired with accountability.",
+        "tag": "Political Science — Unit 1"
+      },
+      {
+        "q": "What is the core claim of 'Political Pluralism'?",
+        "opts": [
+          "Power and interests are dispersed across multiple autonomous groups and associations rather than a single monopoly",
+          "Only one group or ideology may organize socially",
+          "Civil society associations must be banned",
+          "Minority viewpoints have no legitimate place"
+        ],
+        "ans": 0,
+        "exp": "Pluralism views diverse social groups as vital channels of participation and counterweights.",
+        "tag": "Political Science — Unit 1"
+      },
+      {
+        "q": "What does 'Procedural Justice' emphasize compared to 'Distributive Justice'?",
+        "opts": [
+          "Fairness and impartiality of rules, procedures, and due process, whereas distributive justice examines fairness of resource/outcome allocation",
+          "Skipping rules whenever outcomes look convenient",
+          "Ignoring legal notice and hearing",
+          "Equalizing wealth by decree alone"
+        ],
+        "ans": 0,
+        "exp": "Procedural justice focuses on how decisions are made; distributive focuses on how benefits/burdens are shared.",
+        "tag": "Political Science — Unit 1"
+      },
+      {
+        "q": "In Marxist political theory, what is the 'Base and Superstructure' model?",
+        "opts": [
+          "Economic production relations ('base') shape legal, political, and ideological institutions ('superstructure'), which in turn interact with it",
+          "Religious rituals determine all economic production",
+          "The state exists completely outside class relations",
+          "Technology has no link to labor"
+        ],
+        "ans": 0,
+        "exp": "Classical Marxism analyzes the interplay between economic forces/relations of production and political/ideological forms.",
+        "tag": "Political Science — Unit 1"
+      },
+      {
+        "q": "What is 'Hegemony' in Antonio Gramsci's political thought?",
+        "opts": [
+          "Intellectual and moral leadership through which a dominant class secures consent and cultural alignment alongside coercion",
+          "Purely physical policing without ideas",
+          "Complete absence of cultural influence",
+          "Direct rule by foreign armies alone"
+        ],
+        "ans": 0,
+        "exp": "Gramsci highlighted how cultural and civil-society consensus sustains power.",
+        "tag": "Political Science — Unit 1"
+      },
+      {
+        "q": "What does 'Civic Republicanism' emphasize for sustaining a free republic?",
+        "opts": [
+          "Active civic virtue, participation in public life, and resistance to domination or arbitrary power",
+          "Complete withdrawal from public affairs",
+          "Purely private consumption without civic duty",
+          "Hereditary rule without citizen participation"
+        ],
+        "ans": 0,
+        "exp": "Republican liberty links freedom closely to non-domination and active citizenship.",
+        "tag": "Political Science — Unit 1"
+      },
+      {
+        "q": "What is 'Feminist Political Theory's' critique of the traditional 'Public–Private Divide'?",
+        "opts": [
+          "It shows how treating domestic/family spheres as purely 'private' and apolitical can conceal power relations and unpaid care burdens",
+          "It demands banning women from public office",
+          "It argues family life has no social rules",
+          "It treats all households as identical"
+        ],
+        "ans": 0,
+        "exp": "Feminist theorists examine how gender norms operate across both public institutions and private spheres.",
+        "tag": "Political Science — Unit 1"
+      },
+      {
+        "q": "What is 'Legitimacy' in political science?",
+        "opts": [
+          "The recognized rightfulness and acceptance of political authority by citizens beyond mere force",
+          "Use of physical force alone",
+          "Winning a debate by shouting",
+          "Holding a title without public recognition"
+        ],
+        "ans": 0,
+        "exp": "Max Weber and political theorists distinguish sheer coercion from legitimate authority.",
+        "tag": "Political Science — Unit 1"
+      }
+    ],
+    "3": [
+      {
+        "q": "How does 'Authority' differ from raw 'Power'?",
+        "opts": [
+          "Authority involves acknowledged/legitimate right to command and be obeyed, whereas power is the capacity to influence behavior even against resistance",
+          "Power always requires moral approval",
+          "Authority never involves rules or roles",
+          "Both words mean identical things in every context"
+        ],
+        "ans": 0,
+        "exp": "Power is broader and can be coercive; authority rests on recognized status, rules, or legitimacy.",
+        "tag": "Political Science — Unit 1"
+      },
+      {
+        "q": "What is 'Deliberative Democracy'?",
+        "opts": [
+          "A model of democracy centered on reasoned public discussion, information exchange, and mutual justification before decision-making",
+          "Voting without any public debate or information",
+          "Decisions made secretly by a single bureaucrat",
+          "Replacing elections with lotteries alone"
+        ],
+        "ans": 0,
+        "exp": "Deliberation stresses public reasoning and informed debate alongside voting.",
+        "tag": "Political Science — Unit 1"
+      },
+      {
+        "q": "What does 'Subsidiarity' mean in governance and federalism?",
+        "opts": [
+          "Public tasks and decisions should be handled at the most local/decentralized level capable of addressing them effectively, unless larger scale is needed",
+          "Centralizing every minor local task at the top",
+          "Abolishing local councils",
+          "Ignoring administrative efficiency"
+        ],
+        "ans": 0,
+        "exp": "Subsidiarity supports multilevel governance and grassroots empowerment.",
+        "tag": "Political Science — Unit 1"
+      },
+      {
+        "q": "What is 'Civil Disobedience' in political thought (e.g., Thoreau, Gandhi)?",
+        "opts": [
+          "Public, non-violent, conscientious refusal to obey specific unjust laws while accepting legal consequences to appeal to moral conscience",
+          "Secret violent sabotage",
+          "Private tax evasion for personal profit",
+          "Armed coup d'état"
+        ],
+        "ans": 0,
+        "exp": "Non-violent civil disobedience pairs principled opposition to unjust laws with openness and moral appeal.",
+        "tag": "Political Science — Unit 1"
+      },
+      {
+        "q": "What is 'Utilitarianism's' core standard of right action in classical form (Bentham, Mill)?",
+        "opts": [
+          "Promoting the greatest happiness/utility for the greatest number",
+          "Maximizing suffering for minorities",
+          "Following custom regardless of consequences",
+          "Ignoring human pleasure or pain"
+        ],
+        "ans": 0,
+        "exp": "Classical utilitarianism judges actions and policies by their utility/well-being consequences.",
+        "tag": "Political Science — Unit 1"
+      },
+      {
+        "q": "What is 'Communitarianism's' primary critique of extreme individualism?",
+        "opts": [
+          "Individuals are embedded in social relationships, traditions, and shared goods that shape identity and mutual obligations",
+          "Individuals have zero social ties or duties",
+          "Communities should never deliberate",
+          "Rights have no role in society"
+        ],
+        "ans": 0,
+        "exp": "Communitarians stress social embeddedness and shared civic goods alongside rights.",
+        "tag": "Political Science — Unit 1"
+      },
+      {
+        "q": "What does 'Multiculturalism' recognize in diverse societies?",
+        "opts": [
+          "Equal respect, cultural recognition, and fair accommodation for distinct cultural, linguistic, or minority identities within shared citizenship",
+          "Forced cultural assimilation of all minorities",
+          "Segregation into separate countries",
+          "Banning minority languages"
+        ],
+        "ans": 0,
+        "exp": "Multiculturalism addresses how liberal/democratic states accommodate cultural diversity fairly.",
+        "tag": "Political Science — Unit 1"
+      },
+      {
+        "q": "What is 'Accountability' in democratic governance?",
+        "opts": [
+          "Obligation of power-holders to explain actions, follow rules/mandates, and face consequences before citizens or oversight bodies",
+          "Freedom from answering any question or audit",
+          "Secret decision-making without records",
+          "Unreviewable executive decrees"
+        ],
+        "ans": 0,
+        "exp": "Accountability links decision-making power to transparency, oversight, and electoral/institutional answerability.",
+        "tag": "Political Science — Unit 1"
+      },
+      {
+        "q": "Why is 'Freedom of Expression' foundational to a democratic public sphere?",
+        "opts": [
+          "It enables citizens to form opinions, debate policies, scrutinize power, and discover truth without prior censorship",
+          "It allows incitement to violence without limit",
+          "It prevents citizens from criticizing officials",
+          "It replaces all other rights"
+        ],
+        "ans": 0,
+        "exp": "Open debate and press/speech freedom underpin informed citizenship and political accountability.",
+        "tag": "Political Science — Unit 1"
+      }
+    ]
+  }
+}

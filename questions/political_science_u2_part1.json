@@ -1,0 +1,314 @@
+{
+  "app": "RKS study (UGC/NET/JRF)",
+  "paperKey": "paper2_political_science",
+  "unitNumber": 2,
+  "unitTitle": "Political Science — Unit 2 (Part 1, 25 Qs)",
+  "sets": {
+    "1": [
+      {
+        "q": "Which schedule of the Constitution of India divides legislative subjects into the Union List, State List, and Concurrent List?",
+        "opts": [
+          "Seventh Schedule",
+          "First Schedule",
+          "Third Schedule",
+          "Eighth Schedule"
+        ],
+        "ans": 0,
+        "exp": "The Seventh Schedule contains the three legislative lists governing Union–State jurisdiction.",
+        "tag": "Political Science — Unit 2"
+      },
+      {
+        "q": "Which Constitutional Amendment Act (1992) gave constitutional status and a three-tier structure to Panchayati Raj Institutions?",
+        "opts": [
+          "73rd Constitutional Amendment Act, 1992",
+          "42nd Constitutional Amendment Act, 1976",
+          "44th Constitutional Amendment Act, 1978",
+          "86th Constitutional Amendment Act, 2002"
+        ],
+        "ans": 0,
+        "exp": "The 73rd Amendment added Part IX and the Eleventh Schedule for rural local self-government.",
+        "tag": "Political Science — Unit 2"
+      },
+      {
+        "q": "Which Constitutional Amendment Act (1992) provided constitutional status to Urban Local Bodies (Municipalities)?",
+        "opts": [
+          "74th Constitutional Amendment Act, 1992",
+          "52nd Constitutional Amendment Act, 1985",
+          "61st Constitutional Amendment Act, 1988",
+          "91st Constitutional Amendment Act, 2003"
+        ],
+        "ans": 0,
+        "exp": "The 74th Amendment added Part IXA and the Twelfth Schedule for municipalities.",
+        "tag": "Political Science — Unit 2"
+      },
+      {
+        "q": "Which article of the Constitution of India enables Parliament to legislate on a State List subject in the national interest after a Rajya Sabha resolution passed by two-thirds of members present and voting?",
+        "opts": [
+          "Article 249",
+          "Article 352",
+          "Article 110",
+          "Article 280"
+        ],
+        "ans": 0,
+        "exp": "Article 249 provides a mechanism for national-interest legislation on State List items.",
+        "tag": "Political Science — Unit 2"
+      },
+      {
+        "q": "Which constitutional body recommends the distribution of net tax proceeds between the Union and the States and principles for grants-in-aid?",
+        "opts": [
+          "Finance Commission (Article 280)",
+          "Election Commission of India",
+          "Comptroller and Auditor General",
+          "National Commission for Scheduled Castes"
+        ],
+        "ans": 0,
+        "exp": "Constituted under Article 280, the Finance Commission advises on vertical and horizontal fiscal transfers.",
+        "tag": "Political Science — Unit 2"
+      },
+      {
+        "q": "What is the primary purpose of the Tenth Schedule (Anti-Defection Law, added by the 52nd Amendment Act, 1985)?",
+        "opts": [
+          "Addressing political defections by legislators elected on a party ticket, subject to statutory exceptions such as merger",
+          "Abolishing state legislative assemblies",
+          "Setting voting age at eighteen",
+          "Creating union territories"
+        ],
+        "ans": 0,
+        "exp": "The Tenth Schedule sets disqualification rules for defection in Parliament and State Legislatures.",
+        "tag": "Political Science — Unit 2"
+      },
+      {
+        "q": "How does 'Judicial Review' operate in the Indian constitutional framework?",
+        "opts": [
+          "Higher courts review the constitutionality of laws and executive actions and can declare ultra vires provisions invalid",
+          "The executive can permanently set aside Supreme Court rulings by ordinance",
+          "Fundamental Rights are abolished during ordinary times",
+          "State laws are adjudicated by foreign tribunals"
+        ],
+        "ans": 0,
+        "exp": "Judicial review upholds constitutional supremacy and fundamental rights.",
+        "tag": "Political Science — Unit 2"
+      },
+      {
+        "q": "What characterizes a 'Coalition Government' in parliamentary politics?",
+        "opts": [
+          "Two or more political parties cooperating to command legislative confidence/majority and share governance responsibilities",
+          "One party holding all seats unopposed",
+          "Suspension of all elections indefinitely",
+          "Absence of any Council of Ministers"
+        ],
+        "ans": 0,
+        "exp": "Coalition governments rely on inter-party negotiation, common agendas, and majority support.",
+        "tag": "Political Science — Unit 2"
+      }
+    ],
+    "2": [
+      {
+        "q": "Why is the 'Election Commission of India' constitutionally independent?",
+        "opts": [
+          "To safeguard free, fair, impartial, and credible elections without partisan executive interference",
+          "To campaign for the incumbent party",
+          "To draft political party constitutions",
+          "To appoint state governors"
+        ],
+        "ans": 0,
+        "exp": "Article 324 vests superintendence, direction, and control of elections in the Election Commission.",
+        "tag": "Political Science — Unit 2"
+      },
+      {
+        "q": "How does Indian federalism balance national unity with regional diversity?",
+        "opts": [
+          "By dividing powers between Union and States while retaining single citizenship, an integrated judiciary, and cooperative/inter-governmental forums",
+          "By abolishing all state governments",
+          "By treating each state as a separate sovereign country with separate citizenship",
+          "By prohibiting regional parties"
+        ],
+        "ans": 0,
+        "exp": "Scholars describe India's model as federal with strong unitary/integrative features.",
+        "tag": "Political Science — Unit 2"
+      },
+      {
+        "q": "What does the 'Basic Structure Doctrine' (articulated in Kesavananda Bharati v. State of Kerala, 1973) establish?",
+        "opts": [
+          "Parliament's amending power under Article 368 cannot alter or destroy essential/basic features of the Constitution",
+          "The Constitution cannot be amended under any circumstances",
+          "Fundamental Rights can be permanently repealed by simple majority",
+          "The Supreme Court has no power to interpret the Constitution"
+        ],
+        "ans": 0,
+        "exp": "The basic structure doctrine limits constitutional amendments that undermine core constitutional identity.",
+        "tag": "Political Science — Unit 2"
+      },
+      {
+        "q": "Which part of the Constitution of India contains the 'Directive Principles of State Policy' (DPSPs)?",
+        "opts": [
+          "Part IV (Articles 36–51)",
+          "Part II (Articles 5–11)",
+          "Part III (Articles 12–35)",
+          "Part V (Articles 52–151)"
+        ],
+        "ans": 0,
+        "exp": "Part IV sets out socio-economic and welfare guidelines for state policy and governance.",
+        "tag": "Political Science — Unit 2"
+      },
+      {
+        "q": "How do 'Fundamental Rights' (Part III) generally differ from 'Directive Principles of State Policy' (Part IV)?",
+        "opts": [
+          "Fundamental Rights are justiciable and enforceable by courts, whereas DPSPs are non-justiciable guiding principles for governance",
+          "DPSPs are enforceable directly via writs in courts while Fundamental Rights are not",
+          "Both are identical in legal enforceability",
+          "Fundamental Rights apply only to non-citizens"
+        ],
+        "ans": 0,
+        "exp": "Article 37 states DPSPs are fundamental in governance yet not enforceable by courts like Part III rights.",
+        "tag": "Political Science — Unit 2"
+      },
+      {
+        "q": "Which writs are listed under Article 32 of the Constitution of India for enforcement of Fundamental Rights?",
+        "opts": [
+          "Habeas Corpus, Mandamus, Prohibition, Certiorari, and Quo Warranto",
+          "Summons, Bail, Warrant, Decree, and Affidavit",
+          "Ordinance, Proclamation, Motion, Bill, and Resolution",
+          "Review, Appeal, Remand, Acquittal, and Parole"
+        ],
+        "ans": 0,
+        "exp": "Article 32 empowers the Supreme Court to issue these five writs for protecting Fundamental Rights.",
+        "tag": "Political Science — Unit 2"
+      },
+      {
+        "q": "What does the writ of 'Habeas Corpus' safeguard against?",
+        "opts": [
+          "Unlawful or arbitrary detention by requiring the detaining authority to bring the person before a court to test legality of detention",
+          "Unauthorized holding of a public office alone",
+          "An inferior court exceeding its jurisdiction alone",
+          "Non-performance of a mandatory public duty by an official alone"
+        ],
+        "ans": 0,
+        "exp": "Literally 'to have the body', habeas corpus protects personal liberty against illegal detention.",
+        "tag": "Political Science — Unit 2"
+      },
+      {
+        "q": "What does the writ of 'Quo Warranto' inquire into?",
+        "opts": [
+          "By what authority or warrant a person claims or holds a substantive public office of a permanent character created by statute/Constitution",
+          "Whether an arrested person has been produced before a magistrate",
+          "Whether a parliamentary bill has received assent",
+          "Whether a budget grant was spent"
+        ],
+        "ans": 0,
+        "exp": "Quo warranto prevents usurpation of public office.",
+        "tag": "Political Science — Unit 2"
+      }
+    ],
+    "3": [
+      {
+        "q": "Which Constitutional Amendment Act (1976) added 'Fundamental Duties' (Article 51A) to the Constitution of India?",
+        "opts": [
+          "42nd Constitutional Amendment Act, 1976",
+          "24th Constitutional Amendment Act, 1971",
+          "44th Constitutional Amendment Act, 1978",
+          "86th Constitutional Amendment Act, 2002"
+        ],
+        "ans": 0,
+        "exp": "Part IVA (Article 51A) was inserted on the recommendation of the Swaran Singh Committee.",
+        "tag": "Political Science — Unit 2"
+      },
+      {
+        "q": "What is the role of the 'Comptroller and Auditor General of India' (Article 148)?",
+        "opts": [
+          "Auditing receipts and expenditure of the Union and State governments and reporting to Parliament/State Legislatures",
+          "Conducting general elections",
+          "Advising the President on legal questions",
+          "Appointing High Court judges"
+        ],
+        "ans": 0,
+        "exp": "CAG acts as a guardian of public finances and legislative financial oversight.",
+        "tag": "Political Science — Unit 2"
+      },
+      {
+        "q": "Which article of the Constitution of India provides for 'National Emergency' on grounds of war, external aggression, or armed rebellion?",
+        "opts": [
+          "Article 352",
+          "Article 356",
+          "Article 360",
+          "Article 123"
+        ],
+        "ans": 0,
+        "exp": "The 44th Amendment (1978) replaced 'internal disturbance' with 'armed rebellion' in Article 352.",
+        "tag": "Political Science — Unit 2"
+      },
+      {
+        "q": "What does 'Article 356' primarily deal with in Indian constitutional practice?",
+        "opts": [
+          "Failure of constitutional machinery in a State (commonly termed President's Rule)",
+          "Financial Emergency across India",
+          "Appointment of UPSC members",
+          "Official language of the Union"
+        ],
+        "ans": 0,
+        "exp": "Article 356 addresses situations where state governance cannot be carried on per constitutional provisions.",
+        "tag": "Political Science — Unit 2"
+      },
+      {
+        "q": "What is a 'Money Bill' under Article 110 of the Constitution of India?",
+        "opts": [
+          "A bill dealing specifically with matters enumerated in Article 110 (such as taxation, borrowing, Consolidated Fund), certified by the Speaker of Lok Sabha",
+          "Any ordinary bill introduced in Rajya Sabha",
+          "A constitutional amendment bill",
+          "A private member's bill on agriculture"
+        ],
+        "ans": 0,
+        "exp": "Only Lok Sabha can introduce a Money Bill, and Rajya Sabha has limited (14-day) recommendation powers.",
+        "tag": "Political Science — Unit 2"
+      },
+      {
+        "q": "How does 'Zero Hour' in Indian parliamentary procedure differ from 'Question Hour'?",
+        "opts": [
+          "Zero Hour is an informal Indian parliamentary innovation following Question Hour where members raise urgent public matters without prior statutory notice",
+          "Zero Hour is defined in Article 1 of the Constitution",
+          "Question Hour occurs only during recess",
+          "Zero Hour replaces all budgets"
+        ],
+        "ans": 0,
+        "exp": "Zero Hour is an informal convention in Indian Parliament for urgent questions/issues.",
+        "tag": "Political Science — Unit 2"
+      },
+      {
+        "q": "Why is 'Gram Sabha' foundational to grassroots democracy under the 73rd Amendment?",
+        "opts": [
+          "It comprises all registered voters in a village/panchayat area and serves as a forum for local deliberation, planning, and accountability",
+          "It is a state high court bench",
+          "It appoints the Governor",
+          "It sets national defense policy"
+        ],
+        "ans": 0,
+        "exp": "Gram Sabha gives direct participatory voice to village electors.",
+        "tag": "Political Science — Unit 2"
+      },
+      {
+        "q": "What is the significance of 'PESA Act, 1996' (Panchayats Extension to Scheduled Areas)?",
+        "opts": [
+          "Extending Panchayati Raj provisions with safeguards to Fifth Schedule tribal areas while respecting customary law, community resources, and Gram Sabha consent",
+          "Abolishing local councils in tribal districts",
+          "Replacing all state legislatures",
+          "Privatizing forest commons without consultation"
+        ],
+        "ans": 0,
+        "exp": "PESA protects tribal autonomy, culture, and community resource governance in Scheduled Areas.",
+        "tag": "Political Science — Unit 2"
+      },
+      {
+        "q": "How do 'Social Movements' shape Indian politics outside routine elections?",
+        "opts": [
+          "By mobilizing citizens around rights, environment, gender, caste justice, anti-corruption, or livelihoods and influencing public agenda and policy",
+          "By issuing binding judicial decrees",
+          "By printing currency",
+          "By conducting census enumeration"
+        ],
+        "ans": 0,
+        "exp": "Social movements articulate grievances and demands that elections alone may not capture.",
+        "tag": "Political Science — Unit 2"
+      }
+    ]
+  }
+}

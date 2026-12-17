@@ -1,0 +1,618 @@
+{
+  "app": "RKS study (UGC/NET/JRF)",
+  "paperKey": "paper2_political_science",
+  "unitNumber": 2,
+  "unitTitle": "Political Science — Unit 2 (Part 2, 50 Qs)",
+  "sets": {
+    "1": [
+      {
+        "q": "Which constitutional article deals with 'Abolition of Untouchability' and its practice in any form?",
+        "opts": [
+          "Article 17",
+          "Article 14",
+          "Article 19",
+          "Article 21"
+        ],
+        "ans": 0,
+        "exp": "Article 17 abolishes untouchability and makes its enforcement an offense in accordance with law.",
+        "tag": "Political Science — Unit 2"
+      },
+      {
+        "q": "Which constitutional article guarantees 'Protection of Life and Personal Liberty'?",
+        "opts": [
+          "Article 21",
+          "Article 15",
+          "Article 16",
+          "Article 25"
+        ],
+        "ans": 0,
+        "exp": "Through judicial interpretation (such as Maneka Gandhi), Article 21 has expanded to encompass dignified life and fair procedure.",
+        "tag": "Political Science — Unit 2"
+      },
+      {
+        "q": "Which Constitutional Amendment Act (2002) added Article 21A making elementary education (ages 6–14) a Fundamental Right?",
+        "opts": [
+          "86th Constitutional Amendment Act, 2002",
+          "42nd Constitutional Amendment Act, 1976",
+          "44th Constitutional Amendment Act, 1978",
+          "73rd Constitutional Amendment Act, 1992"
+        ],
+        "ans": 0,
+        "exp": "Article 21A operationalized the right to free and compulsory education for children aged 6–14.",
+        "tag": "Political Science — Unit 2"
+      },
+      {
+        "q": "Which Constitutional Amendment Act (1988) lowered the voting age in Lok Sabha and State Assembly elections from 21 to 18 years?",
+        "opts": [
+          "61st Constitutional Amendment Act, 1988",
+          "52nd Constitutional Amendment Act, 1985",
+          "69th Constitutional Amendment Act, 1991",
+          "91st Constitutional Amendment Act, 2003"
+        ],
+        "ans": 0,
+        "exp": "The 61st Amendment amended Article 326 to expand electoral participation to 18-year-old citizens.",
+        "tag": "Political Science — Unit 2"
+      },
+      {
+        "q": "What is the 'Inter-State Council' under Article 263 primarily meant to do?",
+        "opts": [
+          "Inquire into and advise upon disputes between States, investigate common subjects of Union/State interest, and improve policy coordination",
+          "Conduct Lok Sabha elections",
+          "Audit railway accounts",
+          "Appoint Supreme Court judges"
+        ],
+        "ans": 0,
+        "exp": "Article 263 provides a mechanism for cooperative federalism and inter-governmental coordination.",
+        "tag": "Political Science — Unit 2"
+      },
+      {
+        "q": "How does 'Collective Responsibility' of the Council of Ministers to the Lok Sabha work under Article 75(3)?",
+        "opts": [
+          "Ministers sink or swim together before the Lok Sabha; a no-confidence motion against the Council of Ministers requires all ministers to resign",
+          "Each minister answers solely to the President without parliamentary accountability",
+          "Individual ministers can vote against cabinet policy in the House and stay in office",
+          "The Council of Ministers is responsible only to the Rajya Sabha"
+        ],
+        "ans": 0,
+        "exp": "Collective responsibility is a core pillar of the parliamentary executive.",
+        "tag": "Political Science — Unit 2"
+      },
+      {
+        "q": "What is the role of the 'President of India' in relation to the Council of Ministers in normal parliamentary functioning?",
+        "opts": [
+          "Acts generally on the aid and advice of the Council of Ministers headed by the Prime Minister, subject to constitutional powers/discretion",
+          "Exercises personal autocratic rule ignoring cabinet advice",
+          "Serves as speaker of Lok Sabha",
+          "Commands state police forces directly"
+        ],
+        "ans": 0,
+        "exp": "Article 74 establishes the aid-and-advice principle central to parliamentary governance.",
+        "tag": "Political Science — Unit 2"
+      },
+      {
+        "q": "What is a key feature of 'Public Interest Litigation (PIL)' in India?",
+        "opts": [
+          "Relaxing traditional locus standi rules so public-spirited citizens or groups can seek judicial remedies for rights violations of disadvantaged or unrepresented groups",
+          "Limiting court access strictly to millionaire litigants",
+          "Barring courts from hearing environmental or rights petitions",
+          "Replacing all civil courts"
+        ],
+        "ans": 0,
+        "exp": "PIL expanded access to justice for marginalized and collective interests.",
+        "tag": "Political Science — Unit 2"
+      },
+      {
+        "q": "What is the 'Attorney General of India' (Article 76)?",
+        "opts": [
+          "The chief legal advisor to the Government of India who represents the Union in legal matters and performs assigned legal duties",
+          "The head of the Election Commission",
+          "The chairperson of the Finance Commission",
+          "The chief auditor of state budgets"
+        ],
+        "ans": 0,
+        "exp": "The Attorney General holds office during the pleasure of the President and advises the Union government.",
+        "tag": "Political Science — Unit 2"
+      },
+      {
+        "q": "What does 'Concurrent List' legislation mean when a State law conflicts with an earlier valid Union law on a Concurrent List subject?",
+        "opts": [
+          "Under Article 254 (subject to President's assent proviso), Union law generally prevails over the repugnant State law",
+          "State law always overrides Parliament without exception",
+          "Both laws automatically become void",
+          "The Supreme Court drafts a new statute"
+        ],
+        "ans": 0,
+        "exp": "Article 254 resolves repugnancy between Union and State laws in the Concurrent List.",
+        "tag": "Political Science — Unit 2"
+      }
+    ],
+    "2": [
+      {
+        "q": "What is the 'Eighth Schedule' of the Constitution of India primarily concerned with?",
+        "opts": [
+          "Recognized languages of India",
+          "Municipal ward boundaries",
+          "Military pensions",
+          "State highway tolls"
+        ],
+        "ans": 0,
+        "exp": "The Eighth Schedule lists official/recognized languages in the Constitution.",
+        "tag": "Political Science — Unit 2"
+      },
+      {
+        "q": "What is the 'Ninth Schedule' historically associated with in Indian constitutional history?",
+        "opts": [
+          "Inclusion of certain laws/land-reform statutes initially shielded from challenge (now subject to judicial review/basic structure norms)",
+          "Election symbols",
+          "Oaths and affirmations",
+          "Union territories list"
+        ],
+        "ans": 0,
+        "exp": "Added by the First Amendment (1951), its immunity has been examined in landmark Supreme Court rulings including I.R. Coelho (2007).",
+        "tag": "Political Science — Unit 2"
+      },
+      {
+        "q": "What does 'Question Hour' in Parliament allow members of Parliament to do?",
+        "opts": [
+          "Ask questions of ministers regarding government policies, administration, and public issues",
+          "Pass constitutional amendments without debate",
+          "Appoint High Court judges",
+          "Declare war"
+        ],
+        "ans": 0,
+        "exp": "Question Hour promotes executive accountability through parliamentary scrutiny.",
+        "tag": "Political Science — Unit 2"
+      },
+      {
+        "q": "What is an 'Adjournment Motion' in Lok Sabha?",
+        "opts": [
+          "A motion to discuss a definite matter of urgent public importance, entailing an element of censure against the government",
+          "A routine vote of thanks to the President",
+          "A proposal to build a new parliament library",
+          "A salary revision bill"
+        ],
+        "ans": 0,
+        "exp": "Adjournment motions draw immediate House attention to urgent issues of public concern.",
+        "tag": "Political Science — Unit 2"
+      },
+      {
+        "q": "How does a 'No-Confidence Motion' function in the Lok Sabha?",
+        "opts": [
+          "Introduced in Lok Sabha (requiring support of at least 50 members under rules); if passed, the entire Council of Ministers must resign",
+          "Introduced in Rajya Sabha alone",
+          "Used to remove a Governor from office",
+          "Used to amend the Preamble"
+        ],
+        "ans": 0,
+        "exp": "Because the Council of Ministers is collectively responsible to Lok Sabha, losing its confidence ends the government.",
+        "tag": "Political Science — Unit 2"
+      },
+      {
+        "q": "What is 'Judicial Activism' in the Indian context?",
+        "opts": [
+          "Proactive judicial intervention to protect rights, enforce constitutional values, and address governance gaps where statutory/executive action falls short",
+          "Refusal of courts to hear any constitutional case",
+          "Executive takeover of judicial appointments",
+          "Abolition of appellate jurisdiction"
+        ],
+        "ans": 0,
+        "exp": "Judicial activism has played a major role in expanding rights and accountability in India.",
+        "tag": "Political Science — Unit 2"
+      },
+      {
+        "q": "What does 'Asymmetric Federalism' in India reflect?",
+        "opts": [
+          "Differential constitutional or administrative arrangements for specific states/areas (such as Fifth/Sixth Schedule areas or special provisions) alongside common federal structures",
+          "Identical rules for every single village without exception",
+          "Complete independence of every district",
+          "Elimination of central laws"
+        ],
+        "ans": 0,
+        "exp": "Asymmetric arrangements accommodate distinct historical, cultural, or demographic contexts.",
+        "tag": "Political Science — Unit 2"
+      },
+      {
+        "q": "What is the 'Sixth Schedule' of the Constitution of India concerned with?",
+        "opts": [
+          "Administration of tribal areas in specified northeastern states (Assam, Meghalaya, Tripura, Mizoram) via Autonomous District Councils",
+          "National highway numbering",
+          "Income tax slabs",
+          "Diplomatic passports"
+        ],
+        "ans": 0,
+        "exp": "The Sixth Schedule establishes Autonomous District and Regional Councils for tribal self-governance.",
+        "tag": "Political Science — Unit 2"
+      },
+      {
+        "q": "What is the 'Fifth Schedule' concerned with?",
+        "opts": [
+          "Administration and control of Scheduled Areas and Scheduled Tribes in states other than those covered under the Sixth Schedule",
+          "Central university grants",
+          "Copyright registration",
+          "Civil aviation licensing"
+        ],
+        "ans": 0,
+        "exp": "Fifth Schedule empowers the Governor and Tribes Advisory Council regarding Scheduled Areas.",
+        "tag": "Political Science — Unit 2"
+      },
+      {
+        "q": "Why is 'Secularism' in India often described as 'principled distance' rather than strict wall-of-separation secularism?",
+        "opts": [
+          "Because the state maintains neutrality/equal respect across religions while engaging in reform or regulation where needed (e.g., social reform or preventing discrimination)",
+          "Because the state enforces a single official religion",
+          "Because religion is banned from all private life",
+          "Because courts never review religious endowments"
+        ],
+        "ans": 0,
+        "exp": "Indian secularism balances non-establishment and religious freedom with social justice and reform.",
+        "tag": "Political Science — Unit 2"
+      }
+    ],
+    "3": [
+      {
+        "q": "What is the significance of 'Right to Information (RTI)' in Indian democracy?",
+        "opts": [
+          "Empowering citizens to request information from public authorities, promoting transparency, openness, and accountability",
+          "Allowing officials to hide all public files",
+          "Replacing elections with bureaucratic panels",
+          "Eliminating privacy protections"
+        ],
+        "ans": 0,
+        "exp": "RTI strengthens citizen oversight of public institutions and service delivery.",
+        "tag": "Political Science — Unit 2"
+      },
+      {
+        "q": "What role do 'Regional Political Parties' play in Indian federalism and party competition?",
+        "opts": [
+          "Articulating regional aspirations, cultural identity, and state-level development priorities while shaping national coalitions and policies",
+          "Replacing the Constitution",
+          "Controlling foreign embassies",
+          "Issuing sovereign currency"
+        ],
+        "ans": 0,
+        "exp": "Regional parties have become central actors in state governance and coalition politics.",
+        "tag": "Political Science — Unit 2"
+      },
+      {
+        "q": "What does 'Caste and Politics' analysis in India examine?",
+        "opts": [
+          "How caste identities, social mobilization, representation, and affirmative policies interact with electoral behavior, parties, and democratic equality",
+          "Ignoring social stratification in politics",
+          "Treating all voters as a single uniform bloc",
+          "Abolishing electoral rolls"
+        ],
+        "ans": 0,
+        "exp": "Political sociologists study both how politics mobilizes caste and how democratic participation reshapes social hierarchies.",
+        "tag": "Political Science — Unit 2"
+      },
+      {
+        "q": "What is the aim of 'Affirmative Action / Reservation' policies in India?",
+        "opts": [
+          "Addressing historical exclusion and under-representation of Scheduled Castes, Scheduled Tribes, Backward Classes, and other eligible groups in education and public employment",
+          "Creating permanent hereditary privilege",
+          "Preventing merit or skill development",
+          "Excluding citizens from voting"
+        ],
+        "ans": 0,
+        "exp": "Affirmative policies seek substantive equality of opportunity and inclusive representation.",
+        "tag": "Political Science — Unit 2"
+      },
+      {
+        "q": "Why is 'Free and Fair Electoral Competition' vital to Indian democracy?",
+        "opts": [
+          "It allows citizens to choose rulers peacefully, hold governments accountable, and experience genuine political alternation",
+          "It guarantees one party wins forever",
+          "It removes voter choice",
+          "It replaces constitutional law"
+        ],
+        "ans": 0,
+        "exp": "Credible elections translate popular sovereignty into accountable government.",
+        "tag": "Political Science — Unit 2"
+      },
+      {
+        "q": "JRF polity check: which schedule contains the Union, State, and Concurrent Lists?",
+        "opts": [
+          "Seventh Schedule",
+          "Fourth Schedule",
+          "Sixth Schedule",
+          "Tenth Schedule"
+        ],
+        "ans": 0,
+        "exp": "Seventh Schedule lists Union, State, and Concurrent subjects.",
+        "tag": "Political Science — Unit 2"
+      },
+      {
+        "q": "JRF polity check: which amendment gave constitutional status to Panchayati Raj?",
+        "opts": [
+          "73rd Amendment Act, 1992",
+          "42nd Amendment Act, 1976",
+          "24th Amendment Act, 1971",
+          "52nd Amendment Act, 1985"
+        ],
+        "ans": 0,
+        "exp": "73rd Amendment established constitutional rural local governance.",
+        "tag": "Political Science — Unit 2"
+      },
+      {
+        "q": "JRF polity check: which amendment gave constitutional status to Municipalities?",
+        "opts": [
+          "74th Amendment Act, 1992",
+          "44th Amendment Act, 1978",
+          "61st Amendment Act, 1988",
+          "86th Amendment Act, 2002"
+        ],
+        "ans": 0,
+        "exp": "74th Amendment provided constitutional urban local governance.",
+        "tag": "Political Science — Unit 2"
+      },
+      {
+        "q": "JRF polity check: which article allows Parliament to legislate on a State List subject in national interest following a Rajya Sabha resolution?",
+        "opts": [
+          "Article 249",
+          "Article 352",
+          "Article 360",
+          "Article 112"
+        ],
+        "ans": 0,
+        "exp": "Article 249 covers national-interest legislation on State List items.",
+        "tag": "Political Science — Unit 2"
+      },
+      {
+        "q": "JRF polity check: which body recommends Union–State tax sharing and grants-in-aid?",
+        "opts": [
+          "Finance Commission (Article 280)",
+          "UPSC",
+          "NITI Aayog",
+          "NHRC"
+        ],
+        "ans": 0,
+        "exp": "Article 280 creates the Finance Commission.",
+        "tag": "Political Science — Unit 2"
+      }
+    ],
+    "4": [
+      {
+        "q": "JRF polity check: what does the Tenth Schedule address?",
+        "opts": [
+          "Disqualification on ground of defection",
+          "Official languages",
+          "State boundaries",
+          "President's oath"
+        ],
+        "ans": 0,
+        "exp": "Tenth Schedule deals with anti-defection provisions.",
+        "tag": "Political Science — Unit 2"
+      },
+      {
+        "q": "JRF polity check: what is 'Judicial Review'?",
+        "opts": [
+          "Power of higher judiciary to examine constitutionality of laws and executive acts",
+          "Executive power to dissolve courts",
+          "Parliamentary power to ignore Constitution",
+          "Police power to make laws"
+        ],
+        "ans": 0,
+        "exp": "Judicial review checks constitutionality of state action.",
+        "tag": "Political Science — Unit 2"
+      },
+      {
+        "q": "JRF polity check: what defines a 'Coalition Government'?",
+        "opts": [
+          "Government formed by multiple parties cooperating to hold legislative majority",
+          "Single-party absolute rule",
+          "Military rule without parliament",
+          "Monarchical rule"
+        ],
+        "ans": 0,
+        "exp": "Coalitions unite parties to sustain a parliamentary majority.",
+        "tag": "Political Science — Unit 2"
+      },
+      {
+        "q": "JRF polity check: what is the primary constitutional mandate of the Election Commission of India?",
+        "opts": [
+          "Superintendence, direction, and control of elections",
+          "Drafting state budgets",
+          "Running public hospitals",
+          "Managing defense forces"
+        ],
+        "ans": 0,
+        "exp": "Article 324 outlines the Election Commission's election mandate.",
+        "tag": "Political Science — Unit 2"
+      },
+      {
+        "q": "JRF polity check: what is a distinctive feature of Indian federalism?",
+        "opts": [
+          "Strong Union alongside States, single citizenship, and integrated judiciary",
+          "Dual citizenship in every state",
+          "Separate supreme court per state",
+          "Secession right for states"
+        ],
+        "ans": 0,
+        "exp": "Indian federalism blends federal division with strong national unity.",
+        "tag": "Political Science — Unit 2"
+      },
+      {
+        "q": "JRF polity check: what does the 'Basic Structure Doctrine' hold?",
+        "opts": [
+          "Essential features of the Constitution cannot be destroyed by amendment",
+          "Amendments are forbidden",
+          "Parliament is above the Constitution",
+          "Fundamental rights cannot be litigated"
+        ],
+        "ans": 0,
+        "exp": "Basic structure protects core constitutional principles.",
+        "tag": "Political Science — Unit 2"
+      },
+      {
+        "q": "JRF polity check: which Part contains Directive Principles of State Policy?",
+        "opts": [
+          "Part IV",
+          "Part I",
+          "Part III",
+          "Part VI"
+        ],
+        "ans": 0,
+        "exp": "Directive Principles are in Part IV.",
+        "tag": "Political Science — Unit 2"
+      },
+      {
+        "q": "JRF polity check: how do Fundamental Rights differ from DPSPs in enforceability?",
+        "opts": [
+          "Fundamental Rights are justiciable in courts; DPSPs are non-justiciable policy guides",
+          "DPSPs are justiciable; Fundamental Rights are not",
+          "Neither has constitutional status",
+          "Both are identical"
+        ],
+        "ans": 0,
+        "exp": "Part III rights are enforceable; Part IV principles guide policy.",
+        "tag": "Political Science — Unit 2"
+      },
+      {
+        "q": "JRF polity check: which writs can be issued for enforcing Fundamental Rights?",
+        "opts": [
+          "Habeas Corpus, Mandamus, Prohibition, Certiorari, Quo Warranto",
+          "Only Habeas Corpus",
+          "Only Mandamus",
+          "None"
+        ],
+        "ans": 0,
+        "exp": "Five writs protect Fundamental Rights under Article 32.",
+        "tag": "Political Science — Unit 2"
+      },
+      {
+        "q": "JRF polity check: what is 'Habeas Corpus'?",
+        "opts": [
+          "A writ requiring a detained person to be brought before a court to test legality of detention",
+          "A tax assessment order",
+          "A legislative bill",
+          "An election schedule"
+        ],
+        "ans": 0,
+        "exp": "Habeas corpus protects against unlawful detention.",
+        "tag": "Political Science — Unit 2"
+      }
+    ],
+    "5": [
+      {
+        "q": "JRF polity check: what is 'Quo Warranto'?",
+        "opts": [
+          "Inquiry into legality of a person's claim to a substantive public office",
+          "Order to close a bank",
+          "Parliamentary adjournment",
+          "Budget approval"
+        ],
+        "ans": 0,
+        "exp": "Quo warranto tests legal authority to hold public office.",
+        "tag": "Political Science — Unit 2"
+      },
+      {
+        "q": "JRF polity check: which amendment added Fundamental Duties (Article 51A)?",
+        "opts": [
+          "42nd Amendment Act, 1976",
+          "44th Amendment Act, 1978",
+          "73rd Amendment Act, 1992",
+          "74th Amendment Act, 1992"
+        ],
+        "ans": 0,
+        "exp": "42nd Amendment inserted Article 51A.",
+        "tag": "Political Science — Unit 2"
+      },
+      {
+        "q": "JRF polity check: what is the main function of the CAG?",
+        "opts": [
+          "Auditing Union and State accounts and submitting audit reports",
+          "Conducting elections",
+          "Issuing passports",
+          "Appointing governors"
+        ],
+        "ans": 0,
+        "exp": "CAG audits public accounts under Article 149/151.",
+        "tag": "Political Science — Unit 2"
+      },
+      {
+        "q": "JRF polity check: which article covers National Emergency?",
+        "opts": [
+          "Article 352",
+          "Article 356",
+          "Article 360",
+          "Article 280"
+        ],
+        "ans": 0,
+        "exp": "Article 352 deals with National Emergency.",
+        "tag": "Political Science — Unit 2"
+      },
+      {
+        "q": "JRF polity check: what does Article 356 address?",
+        "opts": [
+          "Failure of constitutional machinery in a State",
+          "Financial Emergency",
+          "National anthem rules",
+          "Delimitation"
+        ],
+        "ans": 0,
+        "exp": "Article 356 relates to failure of constitutional machinery in a State.",
+        "tag": "Political Science — Unit 2"
+      },
+      {
+        "q": "JRF polity check: what is a 'Money Bill' (Article 110)?",
+        "opts": [
+          "Bill restricted to specified financial/taxation/Consolidated Fund matters certified by Lok Sabha Speaker",
+          "Any bill amending the Constitution",
+          "A bill on foreign treaties alone",
+          "A private municipal rule"
+        ],
+        "ans": 0,
+        "exp": "Article 110 defines Money Bills.",
+        "tag": "Political Science — Unit 2"
+      },
+      {
+        "q": "JRF polity check: what is 'Zero Hour' in Indian Parliament?",
+        "opts": [
+          "Informal period after Question Hour for raising urgent matters without prior statutory notice",
+          "Midnight session",
+          "Voting hour alone",
+          "Budget speech hour"
+        ],
+        "ans": 0,
+        "exp": "Zero Hour is an informal parliamentary practice for urgent issues.",
+        "tag": "Political Science — Unit 2"
+      },
+      {
+        "q": "JRF polity check: what is the 'Gram Sabha' under the 73rd Amendment?",
+        "opts": [
+          "Body of voters registered in the electoral roll of a village within a Panchayat area",
+          "State cabinet",
+          "High court bench",
+          "District collectorate"
+        ],
+        "ans": 0,
+        "exp": "Gram Sabha consists of village electors.",
+        "tag": "Political Science — Unit 2"
+      },
+      {
+        "q": "JRF polity check: what is the purpose of 'PESA, 1996'?",
+        "opts": [
+          "Extending Panchayat framework with safeguards to Scheduled Areas",
+          "Abolishing gram panchayats",
+          "Replacing courts",
+          "Ending state elections"
+        ],
+        "ans": 0,
+        "exp": "PESA extends Panchayat governance to Fifth Schedule areas with tribal safeguards.",
+        "tag": "Political Science — Unit 2"
+      },
+      {
+        "q": "JRF polity check: how do 'Social Movements' influence Indian politics?",
+        "opts": [
+          "By mobilizing citizens around issues/rights and shaping public debate and policy agendas",
+          "By passing binding statutes",
+          "By printing currency",
+          "By appointing judges"
+        ],
+        "ans": 0,
+        "exp": "Social movements drive civic mobilization and agenda-setting.",
+        "tag": "Political Science — Unit 2"
+      }
+    ]
+  }
+}

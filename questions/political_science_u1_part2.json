@@ -1,0 +1,618 @@
+{
+  "app": "RKS study (UGC/NET/JRF)",
+  "paperKey": "paper2_political_science",
+  "unitNumber": 1,
+  "unitTitle": "Political Science — Unit 1 (Part 2, 50 Qs)",
+  "sets": {
+    "1": [
+      {
+        "q": "What does 'Positive Freedom' require beyond mere absence of interference according to T.H. Green and modern liberals?",
+        "opts": [
+          "Social, economic, and educational conditions that enable individuals to develop capacities and act purposefully",
+          "State censorship of dissent",
+          "Elimination of public schooling",
+          "Rule by decree"
+        ],
+        "ans": 0,
+        "exp": "Enabling conditions allow people to exercise real autonomy rather than formal freedom alone.",
+        "tag": "Political Science — Unit 1"
+      },
+      {
+        "q": "What is the difference between 'Legal Rights' and 'Moral / Human Rights'?",
+        "opts": [
+          "Legal rights are recognized and enforceable by a state's legal system, whereas moral/human rights are grounded in ethical claims to human dignity and universal entitlement",
+          "Legal rights never appear in statutes",
+          "Moral rights apply only to monarchs",
+          "Both are identical in every legal system"
+        ],
+        "ans": 0,
+        "exp": "Rights may exist as moral claims even before full statutory or constitutional codification.",
+        "tag": "Political Science — Unit 1"
+      },
+      {
+        "q": "What does 'Equality of Opportunity' aim to ensure?",
+        "opts": [
+          "Fair access to positions, education, and advancement based on merit/effort rather than arbitrary barriers like caste, gender, or birth",
+          "Identical exam scores for everyone without effort",
+          "Reserving all jobs by family lineage",
+          "Banning public education"
+        ],
+        "ans": 0,
+        "exp": "Removing artificial barriers seeks fair starting conditions rather than identical outcomes.",
+        "tag": "Political Science — Unit 1"
+      },
+      {
+        "q": "How does 'Substantive Equality' differ from purely 'Formal Equality'?",
+        "opts": [
+          "Substantive equality addresses structural and historical disadvantages so equal treatment does not perpetuate real inequality, whereas formal equality applies uniform rules on paper",
+          "Formal equality requires unequal laws by caste",
+          "Substantive equality bans all welfare measures",
+          "Both mean ignoring disparities"
+        ],
+        "ans": 0,
+        "exp": "Uniform rules on unequal starting lines can entrench disparity without substantive measures.",
+        "tag": "Political Science — Unit 1"
+      },
+      {
+        "q": "What is 'Social Justice' in modern political theory?",
+        "opts": [
+          "Fair distribution of rights, opportunities, burdens, and social goods, alongside dismantling structural oppression and marginalization",
+          "Privilege for a narrow ruling elite",
+          "Ignoring poverty and exclusion",
+          "Relying solely on hereditary rank"
+        ],
+        "ans": 0,
+        "exp": "Social justice connects fair distribution with inclusion and equal dignity.",
+        "tag": "Political Science — Unit 1"
+      },
+      {
+        "q": "What is 'Secularism' in a democratic political system?",
+        "opts": [
+          "Principled separation/distance or neutrality of the state vis-à-vis religions so no single religion dominates state power and all citizens enjoy religious freedom",
+          "State enforcement of one official religion on all citizens",
+          "Banning all private faith practices",
+          "Clergy ruling the legislature"
+        ],
+        "ans": 0,
+        "exp": "Secularism protects freedom of conscience and prevents religious majoritarianism or state favoritism.",
+        "tag": "Political Science — Unit 1"
+      },
+      {
+        "q": "What does 'Totalitarianism' signify in comparative political theory?",
+        "opts": [
+          "A system seeking total state/ideological control over public and private life, civil society, media, and thought",
+          "Limited constitutional government with free opposition",
+          "Local panchayat self-rule",
+          "Independent judiciary protecting rights"
+        ],
+        "ans": 0,
+        "exp": "Hannah Arendt and political theorists analyze totalitarianism as comprehensive control beyond traditional authoritarianism.",
+        "tag": "Political Science — Unit 1"
+      },
+      {
+        "q": "What is 'Authoritarianism' compared to 'Democracy'?",
+        "opts": [
+          "Concentration of political power not constitutionally accountable to citizens, often restricting opposition and political competition",
+          "Regular free, fair competitive elections with rights protection",
+          "Universal adult suffrage with accountable executive",
+          "Open multiparty competition"
+        ],
+        "ans": 0,
+        "exp": "Authoritarian regimes limit political pluralism and accountability even when private life is less tightly regimented than in totalitarianism.",
+        "tag": "Political Science — Unit 1"
+      },
+      {
+        "q": "What does 'Political Culture' refer to (Gabriel Almond & Sidney Verba)?",
+        "opts": [
+          "The pattern of shared attitudes, beliefs, values, and orientations toward politics and institutions within a society",
+          "Only traditional folk dances",
+          "National currency notes",
+          "Parliamentary seating charts"
+        ],
+        "ans": 0,
+        "exp": "Political culture shapes how citizens view authority, participation, trust, and civic duty.",
+        "tag": "Political Science — Unit 1"
+      },
+      {
+        "q": "What is 'Political Participation'?",
+        "opts": [
+          "Activities by which citizens take part in public and political life, from voting and campaigning to protests, civic groups, and public consultations",
+          "Paying no attention to public affairs",
+          "Being appointed to a court",
+          "Holding a passport alone"
+        ],
+        "ans": 0,
+        "exp": "Participation ranges from electoral voting to civic engagement and collective action.",
+        "tag": "Political Science — Unit 1"
+      }
+    ],
+    "2": [
+      {
+        "q": "What is a 'Pressure / Interest Group' in politics?",
+        "opts": [
+          "An organized group seeking to influence public policy and decisions in line with shared interests without necessarily seeking to form the government itself",
+          "A statutory court bench",
+          "A central bank",
+          "A national census office"
+        ],
+        "ans": 0,
+        "exp": "Interest groups advocate policies or group interests through lobbying, mobilization, and public campaigns.",
+        "tag": "Political Science — Unit 1"
+      },
+      {
+        "q": "What is a 'Political Party'?",
+        "opts": [
+          "An organized group seeking political power—typically through elections and governance—to advance a programmatic platform or leadership",
+          "A private sports club",
+          "A non-partisan audit office",
+          "A local weather station"
+        ],
+        "ans": 0,
+        "exp": "Unlike interest groups focused on specific policies/causes, parties contest elections to hold public office.",
+        "tag": "Political Science — Unit 1"
+      },
+      {
+        "q": "What is 'Representation' in political theory?",
+        "opts": [
+          "Acting on behalf of, standing for, or being accountable to constituents/citizens in legislative or public processes",
+          "Ignoring voter preferences completely",
+          "Ruling without any public connection",
+          "Abolishing assemblies"
+        ],
+        "ans": 0,
+        "exp": "Theorists like Hanna Pitkin examine formal, descriptive, symbolic, and substantive dimensions of representation.",
+        "tag": "Political Science — Unit 1"
+      },
+      {
+        "q": "What is 'Good Governance' in contemporary public administration?",
+        "opts": [
+          "Responsive, transparent, accountable, rule-bound, participatory, and equitable public management",
+          "Opaque, arbitrary, and corrupt administration",
+          "Ignoring citizens' basic needs",
+          "Unaccountable spending"
+        ],
+        "ans": 0,
+        "exp": "Good governance links institutional rules with citizen-centered service and accountability.",
+        "tag": "Political Science — Unit 1"
+      },
+      {
+        "q": "What does 'Transparency' in public institutions mean?",
+        "opts": [
+          "Making rules, decisions, budgets, and processes open and accessible to public scrutiny, subject to legitimate privacy/security exceptions",
+          "Hiding all public records from citizens",
+          "Publishing false data",
+          "Secrecy of all laws"
+        ],
+        "ans": 0,
+        "exp": "Transparency supports public trust, anti-corruption, and informed participation.",
+        "tag": "Political Science — Unit 1"
+      },
+      {
+        "q": "What is 'Separation of Powers'?",
+        "opts": [
+          "Dividing legislative, executive, and judicial functions across distinct institutions/organs to prevent concentration of power",
+          "Combining lawmaking, execution, and judging in one unchecked person",
+          "Abolishing courts",
+          "Eliminating legislatures"
+        ],
+        "ans": 0,
+        "exp": "Montesquieu and constitutionalists linked separation of powers with liberty and checks and balances.",
+        "tag": "Political Science — Unit 1"
+      },
+      {
+        "q": "What are 'Checks and Balances'?",
+        "opts": [
+          "Mechanisms allowing each branch of government to monitor, restrain, or balance actions of other branches",
+          "Unilateral executive control without review",
+          "Eliminating legislative oversight",
+          "Permanent suspension of courts"
+        ],
+        "ans": 0,
+        "exp": "Checks and balances operationalize separation of powers in practice.",
+        "tag": "Political Science — Unit 1"
+      },
+      {
+        "q": "What does 'Citizenship' entail beyond legal nationality?",
+        "opts": [
+          "Membership in a political community carrying civil, political, and social rights alongside civic responsibilities",
+          "Only owning real estate",
+          "Being exempt from all laws",
+          "Holding a temporary tourist pass"
+        ],
+        "ans": 0,
+        "exp": "T.H. Marshall famously analyzed civil, political, and social dimensions of citizenship.",
+        "tag": "Political Science — Unit 1"
+      },
+      {
+        "q": "What is 'Cosmopolitanism' in political and global thought?",
+        "opts": [
+          "The view that all human beings belong to a single moral community with universal obligations across national borders",
+          "Belief that only one nation matters morally",
+          "Rejection of all human rights",
+          "Isolationism from the world"
+        ],
+        "ans": 0,
+        "exp": "Cosmopolitanism emphasizes universal human dignity and global justice alongside domestic duties.",
+        "tag": "Political Science — Unit 1"
+      },
+      {
+        "q": "What is 'Social Capital' in political sociology (Robert Putnam)?",
+        "opts": [
+          "Networks of civic trust, norms of reciprocity, and social connectedness that facilitate collective action and cooperation",
+          "Cash reserves in a commercial bank",
+          "Government bond interest",
+          "Real estate valuation"
+        ],
+        "ans": 0,
+        "exp": "Strong social networks and trust can support civic engagement and institutional performance.",
+        "tag": "Political Science — Unit 1"
+      }
+    ],
+    "3": [
+      {
+        "q": "What is 'Bureaucracy' in Max Weber's classic analysis?",
+        "opts": [
+          "An administrative organization characterized by hierarchy, specialized roles, written rules, merit/qualification, and impersonality",
+          "Rule by personal whim without rules",
+          "An elected assembly",
+          "A volunteer street protest"
+        ],
+        "ans": 0,
+        "exp": "Weber analyzed bureaucracy's efficiency and rules alongside risks of rigid formalism or overreach.",
+        "tag": "Political Science — Unit 1"
+      },
+      {
+        "q": "What is 'Welfare State' ideology?",
+        "opts": [
+          "A state model that actively assumes responsibility for social security, public health, education, and basic economic well-being of citizens",
+          "A state that provides zero public services or safety nets",
+          "Purely military rule",
+          "Abolition of all public schools"
+        ],
+        "ans": 0,
+        "exp": "Welfare states combine market activity with public provision and social protection.",
+        "tag": "Political Science — Unit 1"
+      },
+      {
+        "q": "What is 'Libertarianism' in political philosophy?",
+        "opts": [
+          "A philosophy prioritizing individual liberty, property rights, and minimal state intervention beyond protecting rights and contracts",
+          "Support for total state control of all property and speech",
+          "Mandatory single-party rule",
+          "Abolition of all contracts"
+        ],
+        "ans": 0,
+        "exp": "Libertarians favor strong individual and property liberties with a minimal ('night-watchman' or limited) state.",
+        "tag": "Political Science — Unit 1"
+      },
+      {
+        "q": "What is 'Conservatism' in political thought?",
+        "opts": [
+          "A tradition valuing continuity, organic social institutions, gradual reform over radical upheaval, prudential judgment, and social order",
+          "Immediate destruction of all social institutions without plan",
+          "Pure anarchism",
+          "Rejection of all history and tradition"
+        ],
+        "ans": 0,
+        "exp": "Conservatism stresses prudence, institutional stability, and incremental change.",
+        "tag": "Political Science — Unit 1"
+      },
+      {
+        "q": "What is 'Socialism' broadly concerned with?",
+        "opts": [
+          "Social or collective ownership/control of major means of production and distribution to reduce exploitation and economic inequality",
+          "Concentration of all wealth in one hereditary family",
+          "Eliminating all public welfare",
+          "Unregulated monopoly exploitation"
+        ],
+        "ans": 0,
+        "exp": "Socialist traditions vary in methods (democratic/market/planned) while emphasizing social ownership and equality.",
+        "tag": "Political Science — Unit 1"
+      },
+      {
+        "q": "JRF analytical check: what does 'Negative Liberty' mean in liberal theory?",
+        "opts": [
+          "Freedom from external interference/coercion",
+          "State-mandated ideology",
+          "Absence of courts",
+          "Ban on voting"
+        ],
+        "ans": 0,
+        "exp": "Negative liberty focuses on non-interference.",
+        "tag": "Political Science — Unit 1"
+      },
+      {
+        "q": "JRF analytical check: what does 'Positive Liberty' emphasize in political theory?",
+        "opts": [
+          "Self-realization and enabling conditions/capacities to act autonomously",
+          "Ignoring individual agency",
+          "Rule by martial law alone",
+          "Banning education"
+        ],
+        "ans": 0,
+        "exp": "Positive liberty addresses real capacity for self-direction.",
+        "tag": "Political Science — Unit 1"
+      },
+      {
+        "q": "JRF analytical check: under John Stuart Mill's 'Harm Principle', when may society interfere with liberty?",
+        "opts": [
+          "Only to prevent harm to others",
+          "Whenever a neighbor dislikes a lifestyle",
+          "For any minor annoyance",
+          "Without any reason"
+        ],
+        "ans": 0,
+        "exp": "Harm to others is Mill's threshold for justified interference.",
+        "tag": "Political Science — Unit 1"
+      },
+      {
+        "q": "JRF analytical check: what does John Rawls's 'Veil of Ignorance' remove from decision-makers?",
+        "opts": [
+          "Knowledge of their own social position, wealth, talents, or specific conception of the good",
+          "Moral reasoning",
+          "Concern for fairness",
+          "Rationality"
+        ],
+        "ans": 0,
+        "exp": "Ignorance of self-interest promotes impartial justice principles.",
+        "tag": "Political Science — Unit 1"
+      },
+      {
+        "q": "JRF analytical check: what is Rawls's 'Difference Principle'?",
+        "opts": [
+          "Social/economic inequalities are justified only if they benefit the least advantaged most",
+          "Inequalities must always help the richest first",
+          "Equality is forbidden",
+          "No rules govern distribution"
+        ],
+        "ans": 0,
+        "exp": "Rawls protects the worst-off group under the difference principle.",
+        "tag": "Political Science — Unit 1"
+      }
+    ],
+    "4": [
+      {
+        "q": "JRF analytical check: what defines 'Sovereignty' in political theory?",
+        "opts": [
+          "Supreme authority within territory and independence in external relations",
+          "Local ward committee power alone",
+          "Private business ownership",
+          "Temporary truce"
+        ],
+        "ans": 0,
+        "exp": "Sovereignty marks supreme state authority and external independence.",
+        "tag": "Political Science — Unit 1"
+      },
+      {
+        "q": "JRF analytical check: what is a core requirement of the 'Rule of Law'?",
+        "opts": [
+          "Laws are public, prospective, impartially applied, and binding on rulers and citizens",
+          "Secret retroactive decrees",
+          "Immunity of rulers from law",
+          "Arbitrary punishment"
+        ],
+        "ans": 0,
+        "exp": "Rule of law prevents arbitrary and selective enforcement.",
+        "tag": "Political Science — Unit 1"
+      },
+      {
+        "q": "JRF analytical check: what is 'Constitutionalism'?",
+        "opts": [
+          "Effective constitutional limits and checks on government power",
+          "Unlimited ruler discretion",
+          "Absence of a constitution",
+          "One-person dictatorship"
+        ],
+        "ans": 0,
+        "exp": "Constitutionalism means government under effective constitutional restraint.",
+        "tag": "Political Science — Unit 1"
+      },
+      {
+        "q": "JRF analytical check: how does 'Representative Democracy' work?",
+        "opts": [
+          "Citizens elect representatives accountable to voters to make laws and policies",
+          "Direct assembly vote on every law by all citizens",
+          "Hereditary rule",
+          "Unelected junta"
+        ],
+        "ans": 0,
+        "exp": "Representative democracy links elected lawmakers to voters.",
+        "tag": "Political Science — Unit 1"
+      },
+      {
+        "q": "JRF analytical check: what does 'Pluralism' hold about power in society?",
+        "opts": [
+          "Power and viewpoints are distributed across multiple autonomous groups and interests",
+          "Only one group holds legitimate voice",
+          "Associations are illegal",
+          "Dissent is banned"
+        ],
+        "ans": 0,
+        "exp": "Pluralism recognizes diverse groups and competing interests.",
+        "tag": "Political Science — Unit 1"
+      },
+      {
+        "q": "JRF analytical check: how does 'Procedural Justice' differ from 'Distributive Justice'?",
+        "opts": [
+          "Procedural focuses on fair rules/processes; distributive focuses on fair allocation of outcomes/resources",
+          "Both ignore fairness",
+          "Distributive ignores outcomes",
+          "Procedural ignores rules"
+        ],
+        "ans": 0,
+        "exp": "Process fairness and outcome fairness are distinct analytical lenses.",
+        "tag": "Political Science — Unit 1"
+      },
+      {
+        "q": "JRF analytical check: in Marxism, what is the relationship between 'Base' and 'Superstructure'?",
+        "opts": [
+          "Economic relations of production ('base') shape legal, political, and ideological structures ('superstructure')",
+          "Ideas exist with zero economic link",
+          "States create production from nothing",
+          "Class has no role"
+        ],
+        "ans": 0,
+        "exp": "Base and superstructure capture economic and institutional/ideological dynamics.",
+        "tag": "Political Science — Unit 1"
+      },
+      {
+        "q": "JRF analytical check: what did Antonio Gramsci mean by 'Hegemony'?",
+        "opts": [
+          "Cultural, moral, and ideological leadership/consent reinforcing dominance alongside coercion",
+          "Purely military conquest without consent",
+          "Absence of ideas in politics",
+          "Random chance"
+        ],
+        "ans": 0,
+        "exp": "Hegemony operates through consent and cultural norms as well as force.",
+        "tag": "Political Science — Unit 1"
+      },
+      {
+        "q": "JRF analytical check: what does 'Civic Republicanism' stress?",
+        "opts": [
+          "Civic virtue, active participation, and freedom as non-domination",
+          "Indifference to public life",
+          "Unchecked domination",
+          "Abandoning civic duty"
+        ],
+        "ans": 0,
+        "exp": "Republicanism links liberty to non-domination and civic engagement.",
+        "tag": "Political Science — Unit 1"
+      },
+      {
+        "q": "JRF analytical check: what does 'Feminist Political Theory' highlight about the 'Public–Private Divide'?",
+        "opts": [
+          "How private/domestic spheres involve power relations and care work relevant to justice and public policy",
+          "Keeping women out of politics",
+          "Ignoring household inequality",
+          "Banning family life"
+        ],
+        "ans": 0,
+        "exp": "Feminist theory challenges rigid separation of public politics from private power.",
+        "tag": "Political Science — Unit 1"
+      }
+    ],
+    "5": [
+      {
+        "q": "JRF analytical check: what is 'Legitimacy'?",
+        "opts": [
+          "Public acceptance of political authority as rightful",
+          "Naked force alone",
+          "Bribery",
+          "Secrecy"
+        ],
+        "ans": 0,
+        "exp": "Legitimacy makes authority accepted rather than merely feared.",
+        "tag": "Political Science — Unit 1"
+      },
+      {
+        "q": "JRF analytical check: how is 'Authority' distinguished from 'Power'?",
+        "opts": [
+          "Authority is legitimate/recognized right to command; power is ability to influence or compel behavior",
+          "Power is always legitimate",
+          "Authority is always illegal",
+          "No difference exists"
+        ],
+        "ans": 0,
+        "exp": "Authority carries recognized legitimacy; power is capacity to influence/compel.",
+        "tag": "Political Science — Unit 1"
+      },
+      {
+        "q": "JRF analytical check: what is central to 'Deliberative Democracy'?",
+        "opts": [
+          "Reasoned public debate, mutual justification, and informed discussion prior to decisions",
+          "Blind voting without discussion",
+          "Secret decrees",
+          "Suppressing debate"
+        ],
+        "ans": 0,
+        "exp": "Deliberative democracy values reasoned argument and public justification.",
+        "tag": "Political Science — Unit 1"
+      },
+      {
+        "q": "JRF analytical check: what does 'Subsidiarity' guide?",
+        "opts": [
+          "Assigning responsibilities to the lowest effective local level unless higher level is needed",
+          "Centralizing every small decision",
+          "Ending local self-government",
+          "Ignoring efficiency"
+        ],
+        "ans": 0,
+        "exp": "Subsidiarity favors local problem-solving with appropriate higher-level support.",
+        "tag": "Political Science — Unit 1"
+      },
+      {
+        "q": "JRF analytical check: what characterizes 'Civil Disobedience'?",
+        "opts": [
+          "Public, non-violent refusal to obey unjust laws with acceptance of legal consequences",
+          "Violent insurgency",
+          "Secret fraud",
+          "Armed rebellion"
+        ],
+        "ans": 0,
+        "exp": "Civil disobedience is public, non-violent, and morally principled.",
+        "tag": "Political Science — Unit 1"
+      },
+      {
+        "q": "JRF analytical check: what is classical 'Utilitarianism's' criterion?",
+        "opts": [
+          "Greatest happiness/well-being for the greatest number",
+          "Greatest misery for all",
+          "Ignoring consequences",
+          "Purely hereditary privilege"
+        ],
+        "ans": 0,
+        "exp": "Utilitarianism evaluates acts/rules by utility/happiness consequences.",
+        "tag": "Political Science — Unit 1"
+      },
+      {
+        "q": "JRF analytical check: what is a central theme of 'Communitarianism'?",
+        "opts": [
+          "Social embeddedness, shared community goods, and mutual responsibility alongside individual rights",
+          "Pure atomistic isolation",
+          "Rejecting all social ties",
+          "Ignoring community norms"
+        ],
+        "ans": 0,
+        "exp": "Communitarianism emphasizes shared social context and common goods.",
+        "tag": "Political Science — Unit 1"
+      },
+      {
+        "q": "JRF analytical check: what does 'Multiculturalism' address?",
+        "opts": [
+          "Fair recognition and accommodation of diverse cultural/minority identities within a shared society",
+          "Forced assimilation",
+          "Erasure of minority cultures",
+          "Banning cultural expression"
+        ],
+        "ans": 0,
+        "exp": "Multiculturalism seeks equitable inclusion of diverse cultural groups.",
+        "tag": "Political Science — Unit 1"
+      },
+      {
+        "q": "JRF analytical check: what is 'Accountability' in politics?",
+        "opts": [
+          "Answerability of officials/institutions to citizens and oversight bodies with consequences",
+          "Zero answerability",
+          "Secret rule without review",
+          "Unchecked power"
+        ],
+        "ans": 0,
+        "exp": "Accountability holds power-holders responsible for actions and outcomes.",
+        "tag": "Political Science — Unit 1"
+      },
+      {
+        "q": "JRF analytical check: why is 'Freedom of Expression' vital in democracy?",
+        "opts": [
+          "It supports public debate, dissent, accountability, and informed self-government",
+          "It justifies censorship",
+          "It silences criticism",
+          "It blocks inquiry"
+        ],
+        "ans": 0,
+        "exp": "Free expression is essential for democratic debate and scrutiny.",
+        "tag": "Political Science — Unit 1"
+      }
+    ]
+  }
+}

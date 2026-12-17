@@ -1,0 +1,618 @@
+{
+  "app": "RKS study (UGC/NET/JRF)",
+  "paperKey": "paper2_political_science",
+  "unitNumber": 3,
+  "unitTitle": "Political Science — Unit 3 (Part 2, 50 Qs)",
+  "sets": {
+    "1": [
+      {
+        "q": "What is a 'Hybrid Regime' in comparative politics?",
+        "opts": [
+          "A political system combining democratic features (such as elections or constitutional forms) with significant authoritarian traits or constraints on competition/rights",
+          "A purely direct Athenian assembly",
+          "A non-existent category",
+          "A local municipal water board"
+        ],
+        "ans": 0,
+        "exp": "Hybrid regimes mix competitive elements with executive dominance or uneven playing fields.",
+        "tag": "Political Science — Unit 3"
+      },
+      {
+        "q": "What does 'Democratization' refer to in comparative politics?",
+        "opts": [
+          "Transitions and consolidation processes toward more inclusive, competitive, and accountable democratic governance",
+          "Replacing elections with hereditary rule",
+          "Abolishing civil liberties",
+          "Ending constitutional accountability"
+        ],
+        "ans": 0,
+        "exp": "Scholars study democratization across transition, institutionalization, and consolidation phases.",
+        "tag": "Political Science — Unit 3"
+      },
+      {
+        "q": "What is a 'Referendum' or 'Plebiscite' in direct/semi-direct democracy?",
+        "opts": [
+          "Submitting a specific law, constitutional change, or major public question directly to voters for a yes/no decision",
+          "Appointing a supreme court judge",
+          "Drafting a national budget in secret",
+          "Conducting a census"
+        ],
+        "ans": 0,
+        "exp": "Referendums allow direct voter decisions on specific issues or constitutional proposals.",
+        "tag": "Political Science — Unit 3"
+      },
+      {
+        "q": "What is 'Judicial Independence' in constitutional systems?",
+        "opts": [
+          "Institutional and personal insulation of judges from improper political, executive, or partisan pressure so rulings rest on law and constitution",
+          "Judges taking orders from ruling party leaders",
+          "Executive dismissal of judges for unpopular verdicts",
+          "Eliminating court jurisdiction"
+        ],
+        "ans": 0,
+        "exp": "Judicial independence underpins impartial adjudication and constitutional checks.",
+        "tag": "Political Science — Unit 3"
+      },
+      {
+        "q": "What is 'Diplomacy' in international relations?",
+        "opts": [
+          "The peaceful conduct of official relations, negotiation, representation, and communication between states and international actors",
+          "Full-scale armed invasion",
+          "Closing all embassies permanently",
+          "Domestic tax collection"
+        ],
+        "ans": 0,
+        "exp": "Diplomacy is a primary instrument of foreign policy and conflict management.",
+        "tag": "Political Science — Unit 3"
+      },
+      {
+        "q": "What is 'Bilateralism' in foreign policy?",
+        "opts": [
+          "Direct diplomatic, economic, security, or cultural engagement and agreements between two countries",
+          "Negotiations involving every UN member simultaneously",
+          "Unilateral military action without consultation",
+          "Domestic local governance"
+        ],
+        "ans": 0,
+        "exp": "Bilateral ties focus on direct relationships between two states.",
+        "tag": "Political Science — Unit 3"
+      },
+      {
+        "q": "What is 'Multilateralism' in global governance?",
+        "opts": [
+          "Coordinating policies and actions among three or more states through shared rules, norms, or institutions",
+          "Relying exclusively on secret one-on-one deals",
+          "Refusing all international cooperation",
+          "Abolishing borders"
+        ],
+        "ans": 0,
+        "exp": "Multilateralism addresses transnational issues like trade, climate, health, and security.",
+        "tag": "Political Science — Unit 3"
+      },
+      {
+        "q": "What does 'Globalization' in political economy involve?",
+        "opts": [
+          "Intensifying cross-border flows of trade, capital, technology, information, migration, and ideas linking societies and markets",
+          "Complete economic autarky of every country",
+          "Banning international communication",
+          "Ending all cross-border travel"
+        ],
+        "ans": 0,
+        "exp": "Globalization reshapes state policy space, economic interdependence, and cultural exchange.",
+        "tag": "Political Science — Unit 3"
+      },
+      {
+        "q": "What is 'Regionalism' in international relations?",
+        "opts": [
+          "Closer economic, political, or security cooperation among states within a geographic region (e.g., ASEAN, EU, SAARC)",
+          "Global governance across every planet",
+          "Purely local village council work",
+          "Isolation from neighbors"
+        ],
+        "ans": 0,
+        "exp": "Regional organizations promote neighborhood trade, connectivity, stability, and cooperation.",
+        "tag": "Political Science — Unit 3"
+      },
+      {
+        "q": "What does 'Soft Balancing' mean in international relations?",
+        "opts": [
+          "Using diplomatic coordination, institutional alignment, or economic leverage to constrain a dominant power without direct military confrontation",
+          "Immediate nuclear war",
+          "Surrendering sovereignty",
+          "Cutting all diplomatic ties"
+        ],
+        "ans": 0,
+        "exp": "States often use diplomatic and institutional means rather than hard war to balance power.",
+        "tag": "Political Science — Unit 3"
+      }
+    ],
+    "2": [
+      {
+        "q": "What is 'Hard Power' in international relations?",
+        "opts": [
+          "Coercive capacity—especially military force and economic pressure/sanctions—to compel or deter other actors",
+          "Cultural exchange alone",
+          "Educational scholarships alone",
+          "Voluntary soft persuasion"
+        ],
+        "ans": 0,
+        "exp": "Hard power relies on tangible coercive or material capabilities.",
+        "tag": "Political Science — Unit 3"
+      },
+      {
+        "q": "What is 'Smart Power' in international relations?",
+        "opts": [
+          "Combining hard power resources and soft power strategies effectively depending on context and objectives",
+          "Using only military force in every situation",
+          "Using zero strategy or diplomacy",
+          "Ignoring state capabilities"
+        ],
+        "ans": 0,
+        "exp": "Smart power integrates coercion/incentives with attraction and legitimacy.",
+        "tag": "Political Science — Unit 3"
+      },
+      {
+        "q": "What is 'Collective Defense' (such as NATO historically)?",
+        "opts": [
+          "A mutual security arrangement among allied states to defend one another against external armed attack",
+          "A municipal garbage collection plan",
+          "A university grading system",
+          "A domestic tax audit"
+        ],
+        "ans": 0,
+        "exp": "Collective defense focuses on mutual protection of members against outside attack.",
+        "tag": "Political Science — Unit 3"
+      },
+      {
+        "q": "What does 'Peacekeeping' under the UN traditionally involve?",
+        "opts": [
+          "Deploying impartial personnel—typically with host consent—to monitor ceasefires, stabilize post-conflict situations, and support peace processes",
+          "Unilateral aggression without mandate",
+          "Replacing national constitutions",
+          "Running commercial banks"
+        ],
+        "ans": 0,
+        "exp": "UN peacekeeping relies on mandates, impartiality, consent, and non-use of force except in self-defense/mandate.",
+        "tag": "Political Science — Unit 3"
+      },
+      {
+        "q": "What is 'Human Security' in contemporary international studies?",
+        "opts": [
+          "Shifting focus beyond state borders alone to protect people from chronic threats like hunger, disease, violence, rights abuse, and environmental insecurity",
+          "Focus solely on tank counts",
+          "Ignoring human welfare",
+          "Abolishing all state security"
+        ],
+        "ans": 0,
+        "exp": "Human security centers on individual safety, dignity, and livelihood protection.",
+        "tag": "Political Science — Unit 3"
+      },
+      {
+        "q": "What is 'Neo-Liberalism' in international political economy?",
+        "opts": [
+          "Emphasis on market liberalization, deregulation, privatization, free trade, and reduced state economic intervention",
+          "State command planning of all factories",
+          "Banning private property",
+          "Abolishing all currencies"
+        ],
+        "ans": 0,
+        "exp": "Neoliberal economic policy favors market mechanisms and cross-border openness.",
+        "tag": "Political Science — Unit 3"
+      },
+      {
+        "q": "What is 'State Capitalism' / state-led development in comparative political economy?",
+        "opts": [
+          "Significant state ownership, industrial policy, or strategic guidance shaping markets and key economic sectors",
+          "Zero government involvement in any economic sector",
+          "Absence of all enterprises",
+          "Pure barter without money"
+        ],
+        "ans": 0,
+        "exp": "Many states combine market competition with active industrial or public-sector direction.",
+        "tag": "Political Science — Unit 3"
+      },
+      {
+        "q": "What does 'Clientelism' or 'Patronage' mean in comparative politics?",
+        "opts": [
+          "Exchange of material resources, jobs, or favors by political patrons for electoral support or loyalty from clients",
+          "Impartial merit-based civil service recruitment",
+          "Free and fair secret ballot alone",
+          "Independent judicial review"
+        ],
+        "ans": 0,
+        "exp": "Patronage and clientelism shape party-voter linkages and resource distribution in many systems.",
+        "tag": "Political Science — Unit 3"
+      },
+      {
+        "q": "What is 'Electoral Autocracy' or 'Competitive Authoritarianism'?",
+        "opts": [
+          "Regimes holding regular elections where opposition exists, yet incumbent abuse of state resources, media, or rules tilts competition heavily",
+          "Idealized direct democracy",
+          "A system without a state",
+          "A local school council"
+        ],
+        "ans": 0,
+        "exp": "Competitive authoritarian regimes combine formal elections with uneven/unfair competition.",
+        "tag": "Political Science — Unit 3"
+      },
+      {
+        "q": "What does 'Rule of Law' require of executive discretion?",
+        "opts": [
+          "Executive discretion must stay within clear legal bounds, follow fair procedure, and remain subject to independent judicial review",
+          "Unchecked executive decrees with zero court review",
+          "Secret laws hidden from citizens",
+          "Selective enforcement based on political loyalty"
+        ],
+        "ans": 0,
+        "exp": "Legal limits keep executive action bounded and reviewable.",
+        "tag": "Political Science — Unit 3"
+      }
+    ],
+    "3": [
+      {
+        "q": "What is 'Legislature's Oversight Function' in a democratic system?",
+        "opts": [
+          "Scrutinizing government policies, budgets, and administration through committees, questions, debates, and approvals",
+          "Appointing judges without law",
+          "Printing currency notes",
+          "Commanding troops on the battlefield"
+        ],
+        "ans": 0,
+        "exp": "Legislative oversight keeps the executive accountable between elections.",
+        "tag": "Political Science — Unit 3"
+      },
+      {
+        "q": "What is a 'Constituency' in an electoral system?",
+        "opts": [
+          "A geographic area or group of voters electing one or more representatives to a legislative body",
+          "A supreme court judgment",
+          "A central bank reserve",
+          "A diplomatic passport"
+        ],
+        "ans": 0,
+        "exp": "Constituencies link voters in defined districts or units to elected representatives.",
+        "tag": "Political Science — Unit 3"
+      },
+      {
+        "q": "What does 'Political Mobilization' mean?",
+        "opts": [
+          "Organizing and encouraging citizens to participate in elections, campaigns, movements, or civic action around issues or identities",
+          "Preventing citizens from voting",
+          "Canceling public meetings",
+          "Banning political speech"
+        ],
+        "ans": 0,
+        "exp": "Mobilization brings citizens into active political engagement.",
+        "tag": "Political Science — Unit 3"
+      },
+      {
+        "q": "What is 'International Law's' primary source of binding obligation among sovereign states?",
+        "opts": [
+          "Consent of states through treaties/conventions and established customary international law",
+          "A single global parliament imposing taxes",
+          "Orders from one dominant superpower",
+          "Private corporate bylaws"
+        ],
+        "ans": 0,
+        "exp": "International law rests largely on state consent, treaties, and custom.",
+        "tag": "Political Science — Unit 3"
+      },
+      {
+        "q": "Why is studying 'Comparative Politics and International Relations' together valuable for UGC NET / JRF?",
+        "opts": [
+          "Domestic political institutions, regimes, and state capacity closely interact with foreign policy, global norms, and international power dynamics",
+          "Domestic politics and global affairs never influence each other",
+          "International relations has no link to state institutions",
+          "Comparative politics ignores regimes and elections"
+        ],
+        "ans": 0,
+        "exp": "Connecting internal regimes/institutions with external relations deepens analytical mastery.",
+        "tag": "Political Science — Unit 3"
+      },
+      {
+        "q": "JRF IR/comp check: what requires a parliamentary executive to stay in office?",
+        "opts": [
+          "Confidence of the majority in the popular legislative house",
+          "A fixed non-removable six-year term",
+          "Direct popular election of ministers without parliament",
+          "Ban on opposition"
+        ],
+        "ans": 0,
+        "exp": "Parliamentary executives depend on legislative confidence.",
+        "tag": "Political Science — Unit 3"
+      },
+      {
+        "q": "JRF IR/comp check: how does a presidential system separate executive and legislative offices?",
+        "opts": [
+          "Separate election and fixed term for chief executive, independent of routine legislative confidence votes",
+          "Prime minister heads the supreme court",
+          "President is appointed by mayors",
+          "No separation exists"
+        ],
+        "ans": 0,
+        "exp": "Presidential systems feature separate executive and legislative mandates.",
+        "tag": "Political Science — Unit 3"
+      },
+      {
+        "q": "JRF IR/comp check: what is 'Soft Power'?",
+        "opts": [
+          "Persuasion and attraction via culture, values, and policies rather than coercion",
+          "Military force alone",
+          "Economic blockades alone",
+          "Espionage"
+        ],
+        "ans": 0,
+        "exp": "Soft power shapes preferences through attraction rather than force.",
+        "tag": "Political Science — Unit 3"
+      },
+      {
+        "q": "JRF IR/comp check: what is 'Balance of Power'?",
+        "opts": [
+          "Counterbalancing dominant power so no single actor achieves unchecked hegemony",
+          "Equal geographic size",
+          "Equal climate",
+          "Ending diplomacy"
+        ],
+        "ans": 0,
+        "exp": "Balancing checks hegemonic concentration of power.",
+        "tag": "Political Science — Unit 3"
+      },
+      {
+        "q": "JRF IR/comp check: what is a core tenet of 'Classical Realism'?",
+        "opts": [
+          "Pursuit of power and security by states in an anarchic system",
+          "Automatic peace via trade alone",
+          "Altruism as sole motive",
+          "World government enforcement"
+        ],
+        "ans": 0,
+        "exp": "Classical realism centers on power and security under anarchy.",
+        "tag": "Political Science — Unit 3"
+      }
+    ],
+    "4": [
+      {
+        "q": "JRF IR/comp check: what does 'Liberal Institutionalism' stress?",
+        "opts": [
+          "Role of international institutions, norms, and interdependence in aiding cooperation",
+          "Rejecting all treaties",
+          "Permanent war",
+          "Abolishing states"
+        ],
+        "ans": 0,
+        "exp": "Institutions help states cooperate amid interdependence.",
+        "tag": "Political Science — Unit 3"
+      },
+      {
+        "q": "JRF IR/comp check: what is 'Political Socialization'?",
+        "opts": [
+          "Learning political values, attitudes, and identities through family, schools, media, and peers",
+          "Drawing electoral boundaries",
+          "Minting coins",
+          "Auditing budgets"
+        ],
+        "ans": 0,
+        "exp": "Socialization transmits political orientations across society.",
+        "tag": "Political Science — Unit 3"
+      },
+      {
+        "q": "JRF IR/comp check: what characterizes 'Civil Society'?",
+        "opts": [
+          "Voluntary civic associations and public spheres distinct from state and market",
+          "Military command",
+          "Commercial bank",
+          "Court bench"
+        ],
+        "ans": 0,
+        "exp": "Civil society comprises voluntary citizen associations and public spaces.",
+        "tag": "Political Science — Unit 3"
+      },
+      {
+        "q": "JRF IR/comp check: what is 'Multipolarity'?",
+        "opts": [
+          "Power distributed across several major centers/poles",
+          "Single global empire",
+          "No sovereign states",
+          "Two-bloc monopoly alone"
+        ],
+        "ans": 0,
+        "exp": "Multipolarity means multiple major power centers.",
+        "tag": "Political Science — Unit 3"
+      },
+      {
+        "q": "JRF IR/comp check: what does 'Anarchy' mean in IR theory?",
+        "opts": [
+          "Absence of a central world government above sovereign states",
+          "Total street chaos",
+          "No diplomatic rules",
+          "Global police state"
+        ],
+        "ans": 0,
+        "exp": "Anarchy denotes absence of overarching world authority.",
+        "tag": "Political Science — Unit 3"
+      },
+      {
+        "q": "JRF IR/comp check: what is the 'Security Dilemma'?",
+        "opts": [
+          "One state's security measures increasing insecurity and counter-moves in others",
+          "Budget deficit",
+          "Trade tariff dispute",
+          "Election delay"
+        ],
+        "ans": 0,
+        "exp": "Mutual insecurity arises from ambiguous security build-ups.",
+        "tag": "Political Science — Unit 3"
+      },
+      {
+        "q": "JRF IR/comp check: what is central to 'Constructivism' in IR?",
+        "opts": [
+          "Role of shared ideas, norms, and social identities in shaping world politics",
+          "Only military hardware",
+          "Ignoring norms",
+          "Fixed non-social actors"
+        ],
+        "ans": 0,
+        "exp": "Constructivism highlights social construction of identities and norms.",
+        "tag": "Political Science — Unit 3"
+      },
+      {
+        "q": "JRF IR/comp check: what does 'Dependency Theory' examine?",
+        "opts": [
+          "Structural economic asymmetries between core and peripheral states",
+          "Identical growth without history",
+          "Zero trade inequality",
+          "Absence of global markets"
+        ],
+        "ans": 0,
+        "exp": "Dependency theory analyzes unequal core–periphery economic ties.",
+        "tag": "Political Science — Unit 3"
+      },
+      {
+        "q": "JRF IR/comp check: what is a 'Constitutional Monarchy'?",
+        "opts": [
+          "Hereditary monarch as ceremonial head with constitution and elected government exercising governance power",
+          "Unchecked absolute monarchy",
+          "Military junta",
+          "No head of state"
+        ],
+        "ans": 0,
+        "exp": "Monarch reigns constitutionally while elected institutions govern.",
+        "tag": "Political Science — Unit 3"
+      },
+      {
+        "q": "JRF IR/comp check: what defines a 'Unitary State'?",
+        "opts": [
+          "Supreme central authority with sub-national units exercising delegated powers",
+          "Sovereign constituent states",
+          "Loose confederation",
+          "No central government"
+        ],
+        "ans": 0,
+        "exp": "Unitary states concentrate supreme authority centrally.",
+        "tag": "Political Science — Unit 3"
+      }
+    ],
+    "5": [
+      {
+        "q": "JRF IR/comp check: what defines a 'Federal State'?",
+        "opts": [
+          "Constitutional division of powers between central and regional governments",
+          "No regional units",
+          "Single village rule",
+          "Unchecked central decree"
+        ],
+        "ans": 0,
+        "exp": "Federalism constitutionally divides powers across levels.",
+        "tag": "Political Science — Unit 3"
+      },
+      {
+        "q": "JRF IR/comp check: how does 'First-Past-the-Post' decide a winner?",
+        "opts": [
+          "Candidate with most votes (plurality) in a constituency wins",
+          "Strict proportional seat share by party vote",
+          "Rank-choice quota transfer only",
+          "Lot drawing"
+        ],
+        "ans": 0,
+        "exp": "Plurality/FPTP awards the seat to the highest vote-getter.",
+        "tag": "Political Science — Unit 3"
+      },
+      {
+        "q": "JRF IR/comp check: what does 'Proportional Representation' aim to align?",
+        "opts": [
+          "Seats won by a party with its vote share",
+          "Two-party monopoly",
+          "Banning small parties",
+          "Coin tosses"
+        ],
+        "ans": 0,
+        "exp": "PR links legislative seats more closely to votes.",
+        "tag": "Political Science — Unit 3"
+      },
+      {
+        "q": "JRF IR/comp check: what is 'Non-Alignment'?",
+        "opts": [
+          "Independent foreign policy outside rival Cold War military blocs",
+          "Diplomatic isolation",
+          "Military bloc membership",
+          "Ending UN ties"
+        ],
+        "ans": 0,
+        "exp": "Non-alignment preserved foreign policy independence during the Cold War.",
+        "tag": "Political Science — Unit 3"
+      },
+      {
+        "q": "JRF IR/comp check: what is 'Strategic Autonomy'?",
+        "opts": [
+          "Capacity to pursue national interests and make independent policy choices across partnerships",
+          "Subordination to one power",
+          "Ending diplomacy",
+          "Ignoring security"
+        ],
+        "ans": 0,
+        "exp": "Strategic autonomy supports independent policy and multi-alignment.",
+        "tag": "Political Science — Unit 3"
+      },
+      {
+        "q": "JRF IR/comp check: what is 'Collective Security'?",
+        "opts": [
+          "Mutual commitment to counter aggression against any member",
+          "Trade tariff cut",
+          "Cultural exchange",
+          "Census rule"
+        ],
+        "ans": 0,
+        "exp": "Collective security treats aggression against one as a threat to all.",
+        "tag": "Political Science — Unit 3"
+      },
+      {
+        "q": "JRF IR/comp check: what is 'Political Legitimation'?",
+        "opts": [
+          "Building and sustaining popular acceptance of regime/institutional authority",
+          "Banning courts",
+          "Hiding laws",
+          "Forcing silence"
+        ],
+        "ans": 0,
+        "exp": "Legitimation reinforces acceptance of authority.",
+        "tag": "Political Science — Unit 3"
+      },
+      {
+        "q": "JRF IR/comp check: what is 'Neorealism'?",
+        "opts": [
+          "Structural realism focusing on anarchic system structure and capability distribution",
+          "Purely moral preaching",
+          "World state rule",
+          "Ignoring states"
+        ],
+        "ans": 0,
+        "exp": "Neorealism analyzes systemic structure and power distribution.",
+        "tag": "Political Science — Unit 3"
+      },
+      {
+        "q": "JRF IR/comp check: what is 'Sovereign Equality' at the UN?",
+        "opts": [
+          "Equal legal sovereignty of member states under international law",
+          "Equal military size",
+          "Equal population",
+          "Equal Security Council veto"
+        ],
+        "ans": 0,
+        "exp": "Sovereign equality means equal legal standing as sovereign states.",
+        "tag": "Political Science — Unit 3"
+      },
+      {
+        "q": "JRF IR/comp check: why use the 'Comparative Method'?",
+        "opts": [
+          "To identify patterns, test explanations, and compare institutions across systems",
+          "To study one word alone",
+          "To guess without data",
+          "To ignore differences"
+        ],
+        "ans": 0,
+        "exp": "Comparison reveals institutional patterns and causes.",
+        "tag": "Political Science — Unit 3"
+      }
+    ]
+  }
+}
