@@ -1,0 +1,2808 @@
+{
+  "app": "RKS study (UGC/NET/JRF)",
+  "paperKey": "paper2_education",
+  "unitNumber": 7,
+  "unitTitle": "Education Unit 7 — Part 2 (Sets 26–50)",
+  "sets": {
+    "26": [
+      {
+        "q": "Concept check: in curriculum and lesson planning, what does Grant Wiggins and Jay McTighe's 'Backward Design' start with?",
+        "opts": [
+          "Identifying desired learning results and acceptable assessment evidence first, then planning instruction backward",
+          "Teaching chapters from back to front of a textbook",
+          "Writing lesson plans after exams conclude",
+          "Selecting activities at random"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Concept check: what is 'Metacognition' in teaching and learning?",
+        "opts": [
+          "Monitoring, regulating, and reflecting on one's own cognitive processes and learning strategies",
+          "Forgetting newly learned facts immediately",
+          "Repeating words without comprehension",
+          "Measuring room temperature"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Concept check: what is 'Self-Regulated Learning (SRL)' characterized by?",
+        "opts": [
+          "Learners actively setting goals, monitoring progress, regulating strategies/motivation, and reflecting on outcomes",
+          "Relying solely on last-minute rote cramming",
+          "Following steps blindly without self-monitoring",
+          "Avoiding all feedback"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Concept check: in John Sweller's 'Cognitive Load Theory', what should instructional design manage?",
+        "opts": [
+          "Intrinsic, extraneous, and germane cognitive load relative to limited working-memory capacity",
+          "Overloading learners with simultaneous unrelated tasks",
+          "Increasing word count without structure",
+          "Removing helpful diagrams"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Concept check: what is a key feature of 'Programmed Instruction'?",
+        "opts": [
+          "Self-paced, structured instructional steps with active learner response and immediate feedback",
+          "Unstructured free talk with zero feedback",
+          "Reading a single book aloud without interaction",
+          "Group debate without criteria"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Concept check: what is 'Micro-Teaching' in teacher education?",
+        "opts": [
+          "A scaled-down, focused teaching practice session targeting specific teaching skills with feedback and re-teaching",
+          "A five-hundred-student public rally",
+          "Writing a doctoral bibliography",
+          "A financial audit"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Concept check: in Donald Schön's reflective practice, what is 'Reflection-in-Action'?",
+        "opts": [
+          "Thinking, noticing cues, and adjusting pedagogical decisions thoughtfully while teaching is actively underway",
+          "Reflecting only ten years after retirement",
+          "Ignoring student reactions in class",
+          "Following a rigid script without adaptation"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Concept check: what does 'Synchronous Learning' mean in digital and blended education?",
+        "opts": [
+          "Learning occurring in real time through live interactive sessions",
+          "Self-paced recorded study done at any time",
+          "Reading printed books in a library",
+          "Taking an exam on paper"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Concept check: what does 'Asynchronous Learning' allow learners to do?",
+        "opts": [
+          "Engage with instructional materials, tasks, and discussions at their own pace and schedule",
+          "Participate only in live broadcasts",
+          "Skip all learning activities",
+          "Take exams without preparation"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Concept check: what is 'Portfolio Assessment' best suited to capture?",
+        "opts": [
+          "Growth, effort, reflection, and range of student work over time across defined criteria",
+          "A single twenty-minute speed test",
+          "Fee payment history",
+          "Attendance count alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "27": [
+      {
+        "q": "Exam focus: in curriculum and lesson planning, what does Grant Wiggins and Jay McTighe's 'Backward Design' start with?",
+        "opts": [
+          "Identifying desired learning results and acceptable assessment evidence first, then planning instruction backward",
+          "Teaching chapters from back to front of a textbook",
+          "Writing lesson plans after exams conclude",
+          "Selecting activities at random"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Exam focus: what is 'Metacognition' in teaching and learning?",
+        "opts": [
+          "Monitoring, regulating, and reflecting on one's own cognitive processes and learning strategies",
+          "Forgetting newly learned facts immediately",
+          "Repeating words without comprehension",
+          "Measuring room temperature"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Exam focus: what is 'Self-Regulated Learning (SRL)' characterized by?",
+        "opts": [
+          "Learners actively setting goals, monitoring progress, regulating strategies/motivation, and reflecting on outcomes",
+          "Relying solely on last-minute rote cramming",
+          "Following steps blindly without self-monitoring",
+          "Avoiding all feedback"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Exam focus: in John Sweller's 'Cognitive Load Theory', what should instructional design manage?",
+        "opts": [
+          "Intrinsic, extraneous, and germane cognitive load relative to limited working-memory capacity",
+          "Overloading learners with simultaneous unrelated tasks",
+          "Increasing word count without structure",
+          "Removing helpful diagrams"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Exam focus: what is a key feature of 'Programmed Instruction'?",
+        "opts": [
+          "Self-paced, structured instructional steps with active learner response and immediate feedback",
+          "Unstructured free talk with zero feedback",
+          "Reading a single book aloud without interaction",
+          "Group debate without criteria"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Exam focus: what is 'Micro-Teaching' in teacher education?",
+        "opts": [
+          "A scaled-down, focused teaching practice session targeting specific teaching skills with feedback and re-teaching",
+          "A five-hundred-student public rally",
+          "Writing a doctoral bibliography",
+          "A financial audit"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Exam focus: in Donald Schön's reflective practice, what is 'Reflection-in-Action'?",
+        "opts": [
+          "Thinking, noticing cues, and adjusting pedagogical decisions thoughtfully while teaching is actively underway",
+          "Reflecting only ten years after retirement",
+          "Ignoring student reactions in class",
+          "Following a rigid script without adaptation"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Exam focus: what does 'Synchronous Learning' mean in digital and blended education?",
+        "opts": [
+          "Learning occurring in real time through live interactive sessions",
+          "Self-paced recorded study done at any time",
+          "Reading printed books in a library",
+          "Taking an exam on paper"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Exam focus: what does 'Asynchronous Learning' allow learners to do?",
+        "opts": [
+          "Engage with instructional materials, tasks, and discussions at their own pace and schedule",
+          "Participate only in live broadcasts",
+          "Skip all learning activities",
+          "Take exams without preparation"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Exam focus: what is 'Portfolio Assessment' best suited to capture?",
+        "opts": [
+          "Growth, effort, reflection, and range of student work over time across defined criteria",
+          "A single twenty-minute speed test",
+          "Fee payment history",
+          "Attendance count alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "28": [
+      {
+        "q": "Application check: in curriculum and lesson planning, what does Grant Wiggins and Jay McTighe's 'Backward Design' start with?",
+        "opts": [
+          "Identifying desired learning results and acceptable assessment evidence first, then planning instruction backward",
+          "Teaching chapters from back to front of a textbook",
+          "Writing lesson plans after exams conclude",
+          "Selecting activities at random"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Application check: what is 'Metacognition' in teaching and learning?",
+        "opts": [
+          "Monitoring, regulating, and reflecting on one's own cognitive processes and learning strategies",
+          "Forgetting newly learned facts immediately",
+          "Repeating words without comprehension",
+          "Measuring room temperature"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Application check: what is 'Self-Regulated Learning (SRL)' characterized by?",
+        "opts": [
+          "Learners actively setting goals, monitoring progress, regulating strategies/motivation, and reflecting on outcomes",
+          "Relying solely on last-minute rote cramming",
+          "Following steps blindly without self-monitoring",
+          "Avoiding all feedback"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Application check: in John Sweller's 'Cognitive Load Theory', what should instructional design manage?",
+        "opts": [
+          "Intrinsic, extraneous, and germane cognitive load relative to limited working-memory capacity",
+          "Overloading learners with simultaneous unrelated tasks",
+          "Increasing word count without structure",
+          "Removing helpful diagrams"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Application check: what is a key feature of 'Programmed Instruction'?",
+        "opts": [
+          "Self-paced, structured instructional steps with active learner response and immediate feedback",
+          "Unstructured free talk with zero feedback",
+          "Reading a single book aloud without interaction",
+          "Group debate without criteria"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Application check: what is 'Micro-Teaching' in teacher education?",
+        "opts": [
+          "A scaled-down, focused teaching practice session targeting specific teaching skills with feedback and re-teaching",
+          "A five-hundred-student public rally",
+          "Writing a doctoral bibliography",
+          "A financial audit"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Application check: in Donald Schön's reflective practice, what is 'Reflection-in-Action'?",
+        "opts": [
+          "Thinking, noticing cues, and adjusting pedagogical decisions thoughtfully while teaching is actively underway",
+          "Reflecting only ten years after retirement",
+          "Ignoring student reactions in class",
+          "Following a rigid script without adaptation"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Application check: what does 'Synchronous Learning' mean in digital and blended education?",
+        "opts": [
+          "Learning occurring in real time through live interactive sessions",
+          "Self-paced recorded study done at any time",
+          "Reading printed books in a library",
+          "Taking an exam on paper"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Application check: what does 'Asynchronous Learning' allow learners to do?",
+        "opts": [
+          "Engage with instructional materials, tasks, and discussions at their own pace and schedule",
+          "Participate only in live broadcasts",
+          "Skip all learning activities",
+          "Take exams without preparation"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Application check: what is 'Portfolio Assessment' best suited to capture?",
+        "opts": [
+          "Growth, effort, reflection, and range of student work over time across defined criteria",
+          "A single twenty-minute speed test",
+          "Fee payment history",
+          "Attendance count alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "29": [
+      {
+        "q": "Theory review: in curriculum and lesson planning, what does Grant Wiggins and Jay McTighe's 'Backward Design' start with?",
+        "opts": [
+          "Identifying desired learning results and acceptable assessment evidence first, then planning instruction backward",
+          "Teaching chapters from back to front of a textbook",
+          "Writing lesson plans after exams conclude",
+          "Selecting activities at random"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Theory review: what is 'Metacognition' in teaching and learning?",
+        "opts": [
+          "Monitoring, regulating, and reflecting on one's own cognitive processes and learning strategies",
+          "Forgetting newly learned facts immediately",
+          "Repeating words without comprehension",
+          "Measuring room temperature"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Theory review: what is 'Self-Regulated Learning (SRL)' characterized by?",
+        "opts": [
+          "Learners actively setting goals, monitoring progress, regulating strategies/motivation, and reflecting on outcomes",
+          "Relying solely on last-minute rote cramming",
+          "Following steps blindly without self-monitoring",
+          "Avoiding all feedback"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Theory review: in John Sweller's 'Cognitive Load Theory', what should instructional design manage?",
+        "opts": [
+          "Intrinsic, extraneous, and germane cognitive load relative to limited working-memory capacity",
+          "Overloading learners with simultaneous unrelated tasks",
+          "Increasing word count without structure",
+          "Removing helpful diagrams"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Theory review: what is a key feature of 'Programmed Instruction'?",
+        "opts": [
+          "Self-paced, structured instructional steps with active learner response and immediate feedback",
+          "Unstructured free talk with zero feedback",
+          "Reading a single book aloud without interaction",
+          "Group debate without criteria"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Theory review: what is 'Micro-Teaching' in teacher education?",
+        "opts": [
+          "A scaled-down, focused teaching practice session targeting specific teaching skills with feedback and re-teaching",
+          "A five-hundred-student public rally",
+          "Writing a doctoral bibliography",
+          "A financial audit"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Theory review: in Donald Schön's reflective practice, what is 'Reflection-in-Action'?",
+        "opts": [
+          "Thinking, noticing cues, and adjusting pedagogical decisions thoughtfully while teaching is actively underway",
+          "Reflecting only ten years after retirement",
+          "Ignoring student reactions in class",
+          "Following a rigid script without adaptation"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Theory review: what does 'Synchronous Learning' mean in digital and blended education?",
+        "opts": [
+          "Learning occurring in real time through live interactive sessions",
+          "Self-paced recorded study done at any time",
+          "Reading printed books in a library",
+          "Taking an exam on paper"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Theory review: what does 'Asynchronous Learning' allow learners to do?",
+        "opts": [
+          "Engage with instructional materials, tasks, and discussions at their own pace and schedule",
+          "Participate only in live broadcasts",
+          "Skip all learning activities",
+          "Take exams without preparation"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Theory review: what is 'Portfolio Assessment' best suited to capture?",
+        "opts": [
+          "Growth, effort, reflection, and range of student work over time across defined criteria",
+          "A single twenty-minute speed test",
+          "Fee payment history",
+          "Attendance count alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "30": [
+      {
+        "q": "Distinction item: in curriculum and lesson planning, what does Grant Wiggins and Jay McTighe's 'Backward Design' start with?",
+        "opts": [
+          "Identifying desired learning results and acceptable assessment evidence first, then planning instruction backward",
+          "Teaching chapters from back to front of a textbook",
+          "Writing lesson plans after exams conclude",
+          "Selecting activities at random"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Distinction item: what is 'Metacognition' in teaching and learning?",
+        "opts": [
+          "Monitoring, regulating, and reflecting on one's own cognitive processes and learning strategies",
+          "Forgetting newly learned facts immediately",
+          "Repeating words without comprehension",
+          "Measuring room temperature"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Distinction item: what is 'Self-Regulated Learning (SRL)' characterized by?",
+        "opts": [
+          "Learners actively setting goals, monitoring progress, regulating strategies/motivation, and reflecting on outcomes",
+          "Relying solely on last-minute rote cramming",
+          "Following steps blindly without self-monitoring",
+          "Avoiding all feedback"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Distinction item: in John Sweller's 'Cognitive Load Theory', what should instructional design manage?",
+        "opts": [
+          "Intrinsic, extraneous, and germane cognitive load relative to limited working-memory capacity",
+          "Overloading learners with simultaneous unrelated tasks",
+          "Increasing word count without structure",
+          "Removing helpful diagrams"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Distinction item: what is a key feature of 'Programmed Instruction'?",
+        "opts": [
+          "Self-paced, structured instructional steps with active learner response and immediate feedback",
+          "Unstructured free talk with zero feedback",
+          "Reading a single book aloud without interaction",
+          "Group debate without criteria"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Distinction item: what is 'Micro-Teaching' in teacher education?",
+        "opts": [
+          "A scaled-down, focused teaching practice session targeting specific teaching skills with feedback and re-teaching",
+          "A five-hundred-student public rally",
+          "Writing a doctoral bibliography",
+          "A financial audit"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Distinction item: in Donald Schön's reflective practice, what is 'Reflection-in-Action'?",
+        "opts": [
+          "Thinking, noticing cues, and adjusting pedagogical decisions thoughtfully while teaching is actively underway",
+          "Reflecting only ten years after retirement",
+          "Ignoring student reactions in class",
+          "Following a rigid script without adaptation"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Distinction item: what does 'Synchronous Learning' mean in digital and blended education?",
+        "opts": [
+          "Learning occurring in real time through live interactive sessions",
+          "Self-paced recorded study done at any time",
+          "Reading printed books in a library",
+          "Taking an exam on paper"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Distinction item: what does 'Asynchronous Learning' allow learners to do?",
+        "opts": [
+          "Engage with instructional materials, tasks, and discussions at their own pace and schedule",
+          "Participate only in live broadcasts",
+          "Skip all learning activities",
+          "Take exams without preparation"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Distinction item: what is 'Portfolio Assessment' best suited to capture?",
+        "opts": [
+          "Growth, effort, reflection, and range of student work over time across defined criteria",
+          "A single twenty-minute speed test",
+          "Fee payment history",
+          "Attendance count alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "31": [
+      {
+        "q": "Classroom link: in curriculum and lesson planning, what does Grant Wiggins and Jay McTighe's 'Backward Design' start with?",
+        "opts": [
+          "Identifying desired learning results and acceptable assessment evidence first, then planning instruction backward",
+          "Teaching chapters from back to front of a textbook",
+          "Writing lesson plans after exams conclude",
+          "Selecting activities at random"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Classroom link: what is 'Metacognition' in teaching and learning?",
+        "opts": [
+          "Monitoring, regulating, and reflecting on one's own cognitive processes and learning strategies",
+          "Forgetting newly learned facts immediately",
+          "Repeating words without comprehension",
+          "Measuring room temperature"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Classroom link: what is 'Self-Regulated Learning (SRL)' characterized by?",
+        "opts": [
+          "Learners actively setting goals, monitoring progress, regulating strategies/motivation, and reflecting on outcomes",
+          "Relying solely on last-minute rote cramming",
+          "Following steps blindly without self-monitoring",
+          "Avoiding all feedback"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Classroom link: in John Sweller's 'Cognitive Load Theory', what should instructional design manage?",
+        "opts": [
+          "Intrinsic, extraneous, and germane cognitive load relative to limited working-memory capacity",
+          "Overloading learners with simultaneous unrelated tasks",
+          "Increasing word count without structure",
+          "Removing helpful diagrams"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Classroom link: what is a key feature of 'Programmed Instruction'?",
+        "opts": [
+          "Self-paced, structured instructional steps with active learner response and immediate feedback",
+          "Unstructured free talk with zero feedback",
+          "Reading a single book aloud without interaction",
+          "Group debate without criteria"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Classroom link: what is 'Micro-Teaching' in teacher education?",
+        "opts": [
+          "A scaled-down, focused teaching practice session targeting specific teaching skills with feedback and re-teaching",
+          "A five-hundred-student public rally",
+          "Writing a doctoral bibliography",
+          "A financial audit"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Classroom link: in Donald Schön's reflective practice, what is 'Reflection-in-Action'?",
+        "opts": [
+          "Thinking, noticing cues, and adjusting pedagogical decisions thoughtfully while teaching is actively underway",
+          "Reflecting only ten years after retirement",
+          "Ignoring student reactions in class",
+          "Following a rigid script without adaptation"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Classroom link: what does 'Synchronous Learning' mean in digital and blended education?",
+        "opts": [
+          "Learning occurring in real time through live interactive sessions",
+          "Self-paced recorded study done at any time",
+          "Reading printed books in a library",
+          "Taking an exam on paper"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Classroom link: what does 'Asynchronous Learning' allow learners to do?",
+        "opts": [
+          "Engage with instructional materials, tasks, and discussions at their own pace and schedule",
+          "Participate only in live broadcasts",
+          "Skip all learning activities",
+          "Take exams without preparation"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Classroom link: what is 'Portfolio Assessment' best suited to capture?",
+        "opts": [
+          "Growth, effort, reflection, and range of student work over time across defined criteria",
+          "A single twenty-minute speed test",
+          "Fee payment history",
+          "Attendance count alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "32": [
+      {
+        "q": "Foundation check: in curriculum and lesson planning, what does Grant Wiggins and Jay McTighe's 'Backward Design' start with?",
+        "opts": [
+          "Identifying desired learning results and acceptable assessment evidence first, then planning instruction backward",
+          "Teaching chapters from back to front of a textbook",
+          "Writing lesson plans after exams conclude",
+          "Selecting activities at random"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Foundation check: what is 'Metacognition' in teaching and learning?",
+        "opts": [
+          "Monitoring, regulating, and reflecting on one's own cognitive processes and learning strategies",
+          "Forgetting newly learned facts immediately",
+          "Repeating words without comprehension",
+          "Measuring room temperature"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Foundation check: what is 'Self-Regulated Learning (SRL)' characterized by?",
+        "opts": [
+          "Learners actively setting goals, monitoring progress, regulating strategies/motivation, and reflecting on outcomes",
+          "Relying solely on last-minute rote cramming",
+          "Following steps blindly without self-monitoring",
+          "Avoiding all feedback"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Foundation check: in John Sweller's 'Cognitive Load Theory', what should instructional design manage?",
+        "opts": [
+          "Intrinsic, extraneous, and germane cognitive load relative to limited working-memory capacity",
+          "Overloading learners with simultaneous unrelated tasks",
+          "Increasing word count without structure",
+          "Removing helpful diagrams"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Foundation check: what is a key feature of 'Programmed Instruction'?",
+        "opts": [
+          "Self-paced, structured instructional steps with active learner response and immediate feedback",
+          "Unstructured free talk with zero feedback",
+          "Reading a single book aloud without interaction",
+          "Group debate without criteria"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Foundation check: what is 'Micro-Teaching' in teacher education?",
+        "opts": [
+          "A scaled-down, focused teaching practice session targeting specific teaching skills with feedback and re-teaching",
+          "A five-hundred-student public rally",
+          "Writing a doctoral bibliography",
+          "A financial audit"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Foundation check: in Donald Schön's reflective practice, what is 'Reflection-in-Action'?",
+        "opts": [
+          "Thinking, noticing cues, and adjusting pedagogical decisions thoughtfully while teaching is actively underway",
+          "Reflecting only ten years after retirement",
+          "Ignoring student reactions in class",
+          "Following a rigid script without adaptation"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Foundation check: what does 'Synchronous Learning' mean in digital and blended education?",
+        "opts": [
+          "Learning occurring in real time through live interactive sessions",
+          "Self-paced recorded study done at any time",
+          "Reading printed books in a library",
+          "Taking an exam on paper"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Foundation check: what does 'Asynchronous Learning' allow learners to do?",
+        "opts": [
+          "Engage with instructional materials, tasks, and discussions at their own pace and schedule",
+          "Participate only in live broadcasts",
+          "Skip all learning activities",
+          "Take exams without preparation"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Foundation check: what is 'Portfolio Assessment' best suited to capture?",
+        "opts": [
+          "Growth, effort, reflection, and range of student work over time across defined criteria",
+          "A single twenty-minute speed test",
+          "Fee payment history",
+          "Attendance count alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "33": [
+      {
+        "q": "Recall test: in curriculum and lesson planning, what does Grant Wiggins and Jay McTighe's 'Backward Design' start with?",
+        "opts": [
+          "Identifying desired learning results and acceptable assessment evidence first, then planning instruction backward",
+          "Teaching chapters from back to front of a textbook",
+          "Writing lesson plans after exams conclude",
+          "Selecting activities at random"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Recall test: what is 'Metacognition' in teaching and learning?",
+        "opts": [
+          "Monitoring, regulating, and reflecting on one's own cognitive processes and learning strategies",
+          "Forgetting newly learned facts immediately",
+          "Repeating words without comprehension",
+          "Measuring room temperature"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Recall test: what is 'Self-Regulated Learning (SRL)' characterized by?",
+        "opts": [
+          "Learners actively setting goals, monitoring progress, regulating strategies/motivation, and reflecting on outcomes",
+          "Relying solely on last-minute rote cramming",
+          "Following steps blindly without self-monitoring",
+          "Avoiding all feedback"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Recall test: in John Sweller's 'Cognitive Load Theory', what should instructional design manage?",
+        "opts": [
+          "Intrinsic, extraneous, and germane cognitive load relative to limited working-memory capacity",
+          "Overloading learners with simultaneous unrelated tasks",
+          "Increasing word count without structure",
+          "Removing helpful diagrams"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Recall test: what is a key feature of 'Programmed Instruction'?",
+        "opts": [
+          "Self-paced, structured instructional steps with active learner response and immediate feedback",
+          "Unstructured free talk with zero feedback",
+          "Reading a single book aloud without interaction",
+          "Group debate without criteria"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Recall test: what is 'Micro-Teaching' in teacher education?",
+        "opts": [
+          "A scaled-down, focused teaching practice session targeting specific teaching skills with feedback and re-teaching",
+          "A five-hundred-student public rally",
+          "Writing a doctoral bibliography",
+          "A financial audit"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Recall test: in Donald Schön's reflective practice, what is 'Reflection-in-Action'?",
+        "opts": [
+          "Thinking, noticing cues, and adjusting pedagogical decisions thoughtfully while teaching is actively underway",
+          "Reflecting only ten years after retirement",
+          "Ignoring student reactions in class",
+          "Following a rigid script without adaptation"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Recall test: what does 'Synchronous Learning' mean in digital and blended education?",
+        "opts": [
+          "Learning occurring in real time through live interactive sessions",
+          "Self-paced recorded study done at any time",
+          "Reading printed books in a library",
+          "Taking an exam on paper"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Recall test: what does 'Asynchronous Learning' allow learners to do?",
+        "opts": [
+          "Engage with instructional materials, tasks, and discussions at their own pace and schedule",
+          "Participate only in live broadcasts",
+          "Skip all learning activities",
+          "Take exams without preparation"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Recall test: what is 'Portfolio Assessment' best suited to capture?",
+        "opts": [
+          "Growth, effort, reflection, and range of student work over time across defined criteria",
+          "A single twenty-minute speed test",
+          "Fee payment history",
+          "Attendance count alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "34": [
+      {
+        "q": "Revision item: in curriculum and lesson planning, what does Grant Wiggins and Jay McTighe's 'Backward Design' start with?",
+        "opts": [
+          "Identifying desired learning results and acceptable assessment evidence first, then planning instruction backward",
+          "Teaching chapters from back to front of a textbook",
+          "Writing lesson plans after exams conclude",
+          "Selecting activities at random"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Revision item: what is 'Metacognition' in teaching and learning?",
+        "opts": [
+          "Monitoring, regulating, and reflecting on one's own cognitive processes and learning strategies",
+          "Forgetting newly learned facts immediately",
+          "Repeating words without comprehension",
+          "Measuring room temperature"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Revision item: what is 'Self-Regulated Learning (SRL)' characterized by?",
+        "opts": [
+          "Learners actively setting goals, monitoring progress, regulating strategies/motivation, and reflecting on outcomes",
+          "Relying solely on last-minute rote cramming",
+          "Following steps blindly without self-monitoring",
+          "Avoiding all feedback"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Revision item: in John Sweller's 'Cognitive Load Theory', what should instructional design manage?",
+        "opts": [
+          "Intrinsic, extraneous, and germane cognitive load relative to limited working-memory capacity",
+          "Overloading learners with simultaneous unrelated tasks",
+          "Increasing word count without structure",
+          "Removing helpful diagrams"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Revision item: what is a key feature of 'Programmed Instruction'?",
+        "opts": [
+          "Self-paced, structured instructional steps with active learner response and immediate feedback",
+          "Unstructured free talk with zero feedback",
+          "Reading a single book aloud without interaction",
+          "Group debate without criteria"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Revision item: what is 'Micro-Teaching' in teacher education?",
+        "opts": [
+          "A scaled-down, focused teaching practice session targeting specific teaching skills with feedback and re-teaching",
+          "A five-hundred-student public rally",
+          "Writing a doctoral bibliography",
+          "A financial audit"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Revision item: in Donald Schön's reflective practice, what is 'Reflection-in-Action'?",
+        "opts": [
+          "Thinking, noticing cues, and adjusting pedagogical decisions thoughtfully while teaching is actively underway",
+          "Reflecting only ten years after retirement",
+          "Ignoring student reactions in class",
+          "Following a rigid script without adaptation"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Revision item: what does 'Synchronous Learning' mean in digital and blended education?",
+        "opts": [
+          "Learning occurring in real time through live interactive sessions",
+          "Self-paced recorded study done at any time",
+          "Reading printed books in a library",
+          "Taking an exam on paper"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Revision item: what does 'Asynchronous Learning' allow learners to do?",
+        "opts": [
+          "Engage with instructional materials, tasks, and discussions at their own pace and schedule",
+          "Participate only in live broadcasts",
+          "Skip all learning activities",
+          "Take exams without preparation"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Revision item: what is 'Portfolio Assessment' best suited to capture?",
+        "opts": [
+          "Growth, effort, reflection, and range of student work over time across defined criteria",
+          "A single twenty-minute speed test",
+          "Fee payment history",
+          "Attendance count alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "35": [
+      {
+        "q": "JRF drill: in curriculum and lesson planning, what does Grant Wiggins and Jay McTighe's 'Backward Design' start with?",
+        "opts": [
+          "Identifying desired learning results and acceptable assessment evidence first, then planning instruction backward",
+          "Teaching chapters from back to front of a textbook",
+          "Writing lesson plans after exams conclude",
+          "Selecting activities at random"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "JRF drill: what is 'Metacognition' in teaching and learning?",
+        "opts": [
+          "Monitoring, regulating, and reflecting on one's own cognitive processes and learning strategies",
+          "Forgetting newly learned facts immediately",
+          "Repeating words without comprehension",
+          "Measuring room temperature"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "JRF drill: what is 'Self-Regulated Learning (SRL)' characterized by?",
+        "opts": [
+          "Learners actively setting goals, monitoring progress, regulating strategies/motivation, and reflecting on outcomes",
+          "Relying solely on last-minute rote cramming",
+          "Following steps blindly without self-monitoring",
+          "Avoiding all feedback"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "JRF drill: in John Sweller's 'Cognitive Load Theory', what should instructional design manage?",
+        "opts": [
+          "Intrinsic, extraneous, and germane cognitive load relative to limited working-memory capacity",
+          "Overloading learners with simultaneous unrelated tasks",
+          "Increasing word count without structure",
+          "Removing helpful diagrams"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "JRF drill: what is a key feature of 'Programmed Instruction'?",
+        "opts": [
+          "Self-paced, structured instructional steps with active learner response and immediate feedback",
+          "Unstructured free talk with zero feedback",
+          "Reading a single book aloud without interaction",
+          "Group debate without criteria"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "JRF drill: what is 'Micro-Teaching' in teacher education?",
+        "opts": [
+          "A scaled-down, focused teaching practice session targeting specific teaching skills with feedback and re-teaching",
+          "A five-hundred-student public rally",
+          "Writing a doctoral bibliography",
+          "A financial audit"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "JRF drill: in Donald Schön's reflective practice, what is 'Reflection-in-Action'?",
+        "opts": [
+          "Thinking, noticing cues, and adjusting pedagogical decisions thoughtfully while teaching is actively underway",
+          "Reflecting only ten years after retirement",
+          "Ignoring student reactions in class",
+          "Following a rigid script without adaptation"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "JRF drill: what does 'Synchronous Learning' mean in digital and blended education?",
+        "opts": [
+          "Learning occurring in real time through live interactive sessions",
+          "Self-paced recorded study done at any time",
+          "Reading printed books in a library",
+          "Taking an exam on paper"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "JRF drill: what does 'Asynchronous Learning' allow learners to do?",
+        "opts": [
+          "Engage with instructional materials, tasks, and discussions at their own pace and schedule",
+          "Participate only in live broadcasts",
+          "Skip all learning activities",
+          "Take exams without preparation"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "JRF drill: what is 'Portfolio Assessment' best suited to capture?",
+        "opts": [
+          "Growth, effort, reflection, and range of student work over time across defined criteria",
+          "A single twenty-minute speed test",
+          "Fee payment history",
+          "Attendance count alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "36": [
+      {
+        "q": "Mastery check: in curriculum and lesson planning, what does Grant Wiggins and Jay McTighe's 'Backward Design' start with?",
+        "opts": [
+          "Identifying desired learning results and acceptable assessment evidence first, then planning instruction backward",
+          "Teaching chapters from back to front of a textbook",
+          "Writing lesson plans after exams conclude",
+          "Selecting activities at random"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Mastery check: what is 'Metacognition' in teaching and learning?",
+        "opts": [
+          "Monitoring, regulating, and reflecting on one's own cognitive processes and learning strategies",
+          "Forgetting newly learned facts immediately",
+          "Repeating words without comprehension",
+          "Measuring room temperature"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Mastery check: what is 'Self-Regulated Learning (SRL)' characterized by?",
+        "opts": [
+          "Learners actively setting goals, monitoring progress, regulating strategies/motivation, and reflecting on outcomes",
+          "Relying solely on last-minute rote cramming",
+          "Following steps blindly without self-monitoring",
+          "Avoiding all feedback"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Mastery check: in John Sweller's 'Cognitive Load Theory', what should instructional design manage?",
+        "opts": [
+          "Intrinsic, extraneous, and germane cognitive load relative to limited working-memory capacity",
+          "Overloading learners with simultaneous unrelated tasks",
+          "Increasing word count without structure",
+          "Removing helpful diagrams"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Mastery check: what is a key feature of 'Programmed Instruction'?",
+        "opts": [
+          "Self-paced, structured instructional steps with active learner response and immediate feedback",
+          "Unstructured free talk with zero feedback",
+          "Reading a single book aloud without interaction",
+          "Group debate without criteria"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Mastery check: what is 'Micro-Teaching' in teacher education?",
+        "opts": [
+          "A scaled-down, focused teaching practice session targeting specific teaching skills with feedback and re-teaching",
+          "A five-hundred-student public rally",
+          "Writing a doctoral bibliography",
+          "A financial audit"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Mastery check: in Donald Schön's reflective practice, what is 'Reflection-in-Action'?",
+        "opts": [
+          "Thinking, noticing cues, and adjusting pedagogical decisions thoughtfully while teaching is actively underway",
+          "Reflecting only ten years after retirement",
+          "Ignoring student reactions in class",
+          "Following a rigid script without adaptation"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Mastery check: what does 'Synchronous Learning' mean in digital and blended education?",
+        "opts": [
+          "Learning occurring in real time through live interactive sessions",
+          "Self-paced recorded study done at any time",
+          "Reading printed books in a library",
+          "Taking an exam on paper"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Mastery check: what does 'Asynchronous Learning' allow learners to do?",
+        "opts": [
+          "Engage with instructional materials, tasks, and discussions at their own pace and schedule",
+          "Participate only in live broadcasts",
+          "Skip all learning activities",
+          "Take exams without preparation"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Mastery check: what is 'Portfolio Assessment' best suited to capture?",
+        "opts": [
+          "Growth, effort, reflection, and range of student work over time across defined criteria",
+          "A single twenty-minute speed test",
+          "Fee payment history",
+          "Attendance count alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "37": [
+      {
+        "q": "Synthesis item: in curriculum and lesson planning, what does Grant Wiggins and Jay McTighe's 'Backward Design' start with?",
+        "opts": [
+          "Identifying desired learning results and acceptable assessment evidence first, then planning instruction backward",
+          "Teaching chapters from back to front of a textbook",
+          "Writing lesson plans after exams conclude",
+          "Selecting activities at random"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Synthesis item: what is 'Metacognition' in teaching and learning?",
+        "opts": [
+          "Monitoring, regulating, and reflecting on one's own cognitive processes and learning strategies",
+          "Forgetting newly learned facts immediately",
+          "Repeating words without comprehension",
+          "Measuring room temperature"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Synthesis item: what is 'Self-Regulated Learning (SRL)' characterized by?",
+        "opts": [
+          "Learners actively setting goals, monitoring progress, regulating strategies/motivation, and reflecting on outcomes",
+          "Relying solely on last-minute rote cramming",
+          "Following steps blindly without self-monitoring",
+          "Avoiding all feedback"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Synthesis item: in John Sweller's 'Cognitive Load Theory', what should instructional design manage?",
+        "opts": [
+          "Intrinsic, extraneous, and germane cognitive load relative to limited working-memory capacity",
+          "Overloading learners with simultaneous unrelated tasks",
+          "Increasing word count without structure",
+          "Removing helpful diagrams"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Synthesis item: what is a key feature of 'Programmed Instruction'?",
+        "opts": [
+          "Self-paced, structured instructional steps with active learner response and immediate feedback",
+          "Unstructured free talk with zero feedback",
+          "Reading a single book aloud without interaction",
+          "Group debate without criteria"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Synthesis item: what is 'Micro-Teaching' in teacher education?",
+        "opts": [
+          "A scaled-down, focused teaching practice session targeting specific teaching skills with feedback and re-teaching",
+          "A five-hundred-student public rally",
+          "Writing a doctoral bibliography",
+          "A financial audit"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Synthesis item: in Donald Schön's reflective practice, what is 'Reflection-in-Action'?",
+        "opts": [
+          "Thinking, noticing cues, and adjusting pedagogical decisions thoughtfully while teaching is actively underway",
+          "Reflecting only ten years after retirement",
+          "Ignoring student reactions in class",
+          "Following a rigid script without adaptation"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Synthesis item: what does 'Synchronous Learning' mean in digital and blended education?",
+        "opts": [
+          "Learning occurring in real time through live interactive sessions",
+          "Self-paced recorded study done at any time",
+          "Reading printed books in a library",
+          "Taking an exam on paper"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Synthesis item: what does 'Asynchronous Learning' allow learners to do?",
+        "opts": [
+          "Engage with instructional materials, tasks, and discussions at their own pace and schedule",
+          "Participate only in live broadcasts",
+          "Skip all learning activities",
+          "Take exams without preparation"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Synthesis item: what is 'Portfolio Assessment' best suited to capture?",
+        "opts": [
+          "Growth, effort, reflection, and range of student work over time across defined criteria",
+          "A single twenty-minute speed test",
+          "Fee payment history",
+          "Attendance count alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "38": [
+      {
+        "q": "Framework drill: in curriculum and lesson planning, what does Grant Wiggins and Jay McTighe's 'Backward Design' start with?",
+        "opts": [
+          "Identifying desired learning results and acceptable assessment evidence first, then planning instruction backward",
+          "Teaching chapters from back to front of a textbook",
+          "Writing lesson plans after exams conclude",
+          "Selecting activities at random"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Framework drill: what is 'Metacognition' in teaching and learning?",
+        "opts": [
+          "Monitoring, regulating, and reflecting on one's own cognitive processes and learning strategies",
+          "Forgetting newly learned facts immediately",
+          "Repeating words without comprehension",
+          "Measuring room temperature"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Framework drill: what is 'Self-Regulated Learning (SRL)' characterized by?",
+        "opts": [
+          "Learners actively setting goals, monitoring progress, regulating strategies/motivation, and reflecting on outcomes",
+          "Relying solely on last-minute rote cramming",
+          "Following steps blindly without self-monitoring",
+          "Avoiding all feedback"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Framework drill: in John Sweller's 'Cognitive Load Theory', what should instructional design manage?",
+        "opts": [
+          "Intrinsic, extraneous, and germane cognitive load relative to limited working-memory capacity",
+          "Overloading learners with simultaneous unrelated tasks",
+          "Increasing word count without structure",
+          "Removing helpful diagrams"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Framework drill: what is a key feature of 'Programmed Instruction'?",
+        "opts": [
+          "Self-paced, structured instructional steps with active learner response and immediate feedback",
+          "Unstructured free talk with zero feedback",
+          "Reading a single book aloud without interaction",
+          "Group debate without criteria"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Framework drill: what is 'Micro-Teaching' in teacher education?",
+        "opts": [
+          "A scaled-down, focused teaching practice session targeting specific teaching skills with feedback and re-teaching",
+          "A five-hundred-student public rally",
+          "Writing a doctoral bibliography",
+          "A financial audit"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Framework drill: in Donald Schön's reflective practice, what is 'Reflection-in-Action'?",
+        "opts": [
+          "Thinking, noticing cues, and adjusting pedagogical decisions thoughtfully while teaching is actively underway",
+          "Reflecting only ten years after retirement",
+          "Ignoring student reactions in class",
+          "Following a rigid script without adaptation"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Framework drill: what does 'Synchronous Learning' mean in digital and blended education?",
+        "opts": [
+          "Learning occurring in real time through live interactive sessions",
+          "Self-paced recorded study done at any time",
+          "Reading printed books in a library",
+          "Taking an exam on paper"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Framework drill: what does 'Asynchronous Learning' allow learners to do?",
+        "opts": [
+          "Engage with instructional materials, tasks, and discussions at their own pace and schedule",
+          "Participate only in live broadcasts",
+          "Skip all learning activities",
+          "Take exams without preparation"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Framework drill: what is 'Portfolio Assessment' best suited to capture?",
+        "opts": [
+          "Growth, effort, reflection, and range of student work over time across defined criteria",
+          "A single twenty-minute speed test",
+          "Fee payment history",
+          "Attendance count alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "39": [
+      {
+        "q": "Precision check: in curriculum and lesson planning, what does Grant Wiggins and Jay McTighe's 'Backward Design' start with?",
+        "opts": [
+          "Identifying desired learning results and acceptable assessment evidence first, then planning instruction backward",
+          "Teaching chapters from back to front of a textbook",
+          "Writing lesson plans after exams conclude",
+          "Selecting activities at random"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Precision check: what is 'Metacognition' in teaching and learning?",
+        "opts": [
+          "Monitoring, regulating, and reflecting on one's own cognitive processes and learning strategies",
+          "Forgetting newly learned facts immediately",
+          "Repeating words without comprehension",
+          "Measuring room temperature"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Precision check: what is 'Self-Regulated Learning (SRL)' characterized by?",
+        "opts": [
+          "Learners actively setting goals, monitoring progress, regulating strategies/motivation, and reflecting on outcomes",
+          "Relying solely on last-minute rote cramming",
+          "Following steps blindly without self-monitoring",
+          "Avoiding all feedback"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Precision check: in John Sweller's 'Cognitive Load Theory', what should instructional design manage?",
+        "opts": [
+          "Intrinsic, extraneous, and germane cognitive load relative to limited working-memory capacity",
+          "Overloading learners with simultaneous unrelated tasks",
+          "Increasing word count without structure",
+          "Removing helpful diagrams"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Precision check: what is a key feature of 'Programmed Instruction'?",
+        "opts": [
+          "Self-paced, structured instructional steps with active learner response and immediate feedback",
+          "Unstructured free talk with zero feedback",
+          "Reading a single book aloud without interaction",
+          "Group debate without criteria"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Precision check: what is 'Micro-Teaching' in teacher education?",
+        "opts": [
+          "A scaled-down, focused teaching practice session targeting specific teaching skills with feedback and re-teaching",
+          "A five-hundred-student public rally",
+          "Writing a doctoral bibliography",
+          "A financial audit"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Precision check: in Donald Schön's reflective practice, what is 'Reflection-in-Action'?",
+        "opts": [
+          "Thinking, noticing cues, and adjusting pedagogical decisions thoughtfully while teaching is actively underway",
+          "Reflecting only ten years after retirement",
+          "Ignoring student reactions in class",
+          "Following a rigid script without adaptation"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Precision check: what does 'Synchronous Learning' mean in digital and blended education?",
+        "opts": [
+          "Learning occurring in real time through live interactive sessions",
+          "Self-paced recorded study done at any time",
+          "Reading printed books in a library",
+          "Taking an exam on paper"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Precision check: what does 'Asynchronous Learning' allow learners to do?",
+        "opts": [
+          "Engage with instructional materials, tasks, and discussions at their own pace and schedule",
+          "Participate only in live broadcasts",
+          "Skip all learning activities",
+          "Take exams without preparation"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Precision check: what is 'Portfolio Assessment' best suited to capture?",
+        "opts": [
+          "Growth, effort, reflection, and range of student work over time across defined criteria",
+          "A single twenty-minute speed test",
+          "Fee payment history",
+          "Attendance count alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "40": [
+      {
+        "q": "Applied scenario: in curriculum and lesson planning, what does Grant Wiggins and Jay McTighe's 'Backward Design' start with?",
+        "opts": [
+          "Identifying desired learning results and acceptable assessment evidence first, then planning instruction backward",
+          "Teaching chapters from back to front of a textbook",
+          "Writing lesson plans after exams conclude",
+          "Selecting activities at random"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Applied scenario: what is 'Metacognition' in teaching and learning?",
+        "opts": [
+          "Monitoring, regulating, and reflecting on one's own cognitive processes and learning strategies",
+          "Forgetting newly learned facts immediately",
+          "Repeating words without comprehension",
+          "Measuring room temperature"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Applied scenario: what is 'Self-Regulated Learning (SRL)' characterized by?",
+        "opts": [
+          "Learners actively setting goals, monitoring progress, regulating strategies/motivation, and reflecting on outcomes",
+          "Relying solely on last-minute rote cramming",
+          "Following steps blindly without self-monitoring",
+          "Avoiding all feedback"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Applied scenario: in John Sweller's 'Cognitive Load Theory', what should instructional design manage?",
+        "opts": [
+          "Intrinsic, extraneous, and germane cognitive load relative to limited working-memory capacity",
+          "Overloading learners with simultaneous unrelated tasks",
+          "Increasing word count without structure",
+          "Removing helpful diagrams"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Applied scenario: what is a key feature of 'Programmed Instruction'?",
+        "opts": [
+          "Self-paced, structured instructional steps with active learner response and immediate feedback",
+          "Unstructured free talk with zero feedback",
+          "Reading a single book aloud without interaction",
+          "Group debate without criteria"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Applied scenario: what is 'Micro-Teaching' in teacher education?",
+        "opts": [
+          "A scaled-down, focused teaching practice session targeting specific teaching skills with feedback and re-teaching",
+          "A five-hundred-student public rally",
+          "Writing a doctoral bibliography",
+          "A financial audit"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Applied scenario: in Donald Schön's reflective practice, what is 'Reflection-in-Action'?",
+        "opts": [
+          "Thinking, noticing cues, and adjusting pedagogical decisions thoughtfully while teaching is actively underway",
+          "Reflecting only ten years after retirement",
+          "Ignoring student reactions in class",
+          "Following a rigid script without adaptation"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Applied scenario: what does 'Synchronous Learning' mean in digital and blended education?",
+        "opts": [
+          "Learning occurring in real time through live interactive sessions",
+          "Self-paced recorded study done at any time",
+          "Reading printed books in a library",
+          "Taking an exam on paper"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Applied scenario: what does 'Asynchronous Learning' allow learners to do?",
+        "opts": [
+          "Engage with instructional materials, tasks, and discussions at their own pace and schedule",
+          "Participate only in live broadcasts",
+          "Skip all learning activities",
+          "Take exams without preparation"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Applied scenario: what is 'Portfolio Assessment' best suited to capture?",
+        "opts": [
+          "Growth, effort, reflection, and range of student work over time across defined criteria",
+          "A single twenty-minute speed test",
+          "Fee payment history",
+          "Attendance count alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "41": [
+      {
+        "q": "Comparison check: in curriculum and lesson planning, what does Grant Wiggins and Jay McTighe's 'Backward Design' start with?",
+        "opts": [
+          "Identifying desired learning results and acceptable assessment evidence first, then planning instruction backward",
+          "Teaching chapters from back to front of a textbook",
+          "Writing lesson plans after exams conclude",
+          "Selecting activities at random"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Comparison check: what is 'Metacognition' in teaching and learning?",
+        "opts": [
+          "Monitoring, regulating, and reflecting on one's own cognitive processes and learning strategies",
+          "Forgetting newly learned facts immediately",
+          "Repeating words without comprehension",
+          "Measuring room temperature"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Comparison check: what is 'Self-Regulated Learning (SRL)' characterized by?",
+        "opts": [
+          "Learners actively setting goals, monitoring progress, regulating strategies/motivation, and reflecting on outcomes",
+          "Relying solely on last-minute rote cramming",
+          "Following steps blindly without self-monitoring",
+          "Avoiding all feedback"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Comparison check: in John Sweller's 'Cognitive Load Theory', what should instructional design manage?",
+        "opts": [
+          "Intrinsic, extraneous, and germane cognitive load relative to limited working-memory capacity",
+          "Overloading learners with simultaneous unrelated tasks",
+          "Increasing word count without structure",
+          "Removing helpful diagrams"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Comparison check: what is a key feature of 'Programmed Instruction'?",
+        "opts": [
+          "Self-paced, structured instructional steps with active learner response and immediate feedback",
+          "Unstructured free talk with zero feedback",
+          "Reading a single book aloud without interaction",
+          "Group debate without criteria"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Comparison check: what is 'Micro-Teaching' in teacher education?",
+        "opts": [
+          "A scaled-down, focused teaching practice session targeting specific teaching skills with feedback and re-teaching",
+          "A five-hundred-student public rally",
+          "Writing a doctoral bibliography",
+          "A financial audit"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Comparison check: in Donald Schön's reflective practice, what is 'Reflection-in-Action'?",
+        "opts": [
+          "Thinking, noticing cues, and adjusting pedagogical decisions thoughtfully while teaching is actively underway",
+          "Reflecting only ten years after retirement",
+          "Ignoring student reactions in class",
+          "Following a rigid script without adaptation"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Comparison check: what does 'Synchronous Learning' mean in digital and blended education?",
+        "opts": [
+          "Learning occurring in real time through live interactive sessions",
+          "Self-paced recorded study done at any time",
+          "Reading printed books in a library",
+          "Taking an exam on paper"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Comparison check: what does 'Asynchronous Learning' allow learners to do?",
+        "opts": [
+          "Engage with instructional materials, tasks, and discussions at their own pace and schedule",
+          "Participate only in live broadcasts",
+          "Skip all learning activities",
+          "Take exams without preparation"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Comparison check: what is 'Portfolio Assessment' best suited to capture?",
+        "opts": [
+          "Growth, effort, reflection, and range of student work over time across defined criteria",
+          "A single twenty-minute speed test",
+          "Fee payment history",
+          "Attendance count alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "42": [
+      {
+        "q": "Key principle: in curriculum and lesson planning, what does Grant Wiggins and Jay McTighe's 'Backward Design' start with?",
+        "opts": [
+          "Identifying desired learning results and acceptable assessment evidence first, then planning instruction backward",
+          "Teaching chapters from back to front of a textbook",
+          "Writing lesson plans after exams conclude",
+          "Selecting activities at random"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Key principle: what is 'Metacognition' in teaching and learning?",
+        "opts": [
+          "Monitoring, regulating, and reflecting on one's own cognitive processes and learning strategies",
+          "Forgetting newly learned facts immediately",
+          "Repeating words without comprehension",
+          "Measuring room temperature"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Key principle: what is 'Self-Regulated Learning (SRL)' characterized by?",
+        "opts": [
+          "Learners actively setting goals, monitoring progress, regulating strategies/motivation, and reflecting on outcomes",
+          "Relying solely on last-minute rote cramming",
+          "Following steps blindly without self-monitoring",
+          "Avoiding all feedback"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Key principle: in John Sweller's 'Cognitive Load Theory', what should instructional design manage?",
+        "opts": [
+          "Intrinsic, extraneous, and germane cognitive load relative to limited working-memory capacity",
+          "Overloading learners with simultaneous unrelated tasks",
+          "Increasing word count without structure",
+          "Removing helpful diagrams"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Key principle: what is a key feature of 'Programmed Instruction'?",
+        "opts": [
+          "Self-paced, structured instructional steps with active learner response and immediate feedback",
+          "Unstructured free talk with zero feedback",
+          "Reading a single book aloud without interaction",
+          "Group debate without criteria"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Key principle: what is 'Micro-Teaching' in teacher education?",
+        "opts": [
+          "A scaled-down, focused teaching practice session targeting specific teaching skills with feedback and re-teaching",
+          "A five-hundred-student public rally",
+          "Writing a doctoral bibliography",
+          "A financial audit"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Key principle: in Donald Schön's reflective practice, what is 'Reflection-in-Action'?",
+        "opts": [
+          "Thinking, noticing cues, and adjusting pedagogical decisions thoughtfully while teaching is actively underway",
+          "Reflecting only ten years after retirement",
+          "Ignoring student reactions in class",
+          "Following a rigid script without adaptation"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Key principle: what does 'Synchronous Learning' mean in digital and blended education?",
+        "opts": [
+          "Learning occurring in real time through live interactive sessions",
+          "Self-paced recorded study done at any time",
+          "Reading printed books in a library",
+          "Taking an exam on paper"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Key principle: what does 'Asynchronous Learning' allow learners to do?",
+        "opts": [
+          "Engage with instructional materials, tasks, and discussions at their own pace and schedule",
+          "Participate only in live broadcasts",
+          "Skip all learning activities",
+          "Take exams without preparation"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Key principle: what is 'Portfolio Assessment' best suited to capture?",
+        "opts": [
+          "Growth, effort, reflection, and range of student work over time across defined criteria",
+          "A single twenty-minute speed test",
+          "Fee payment history",
+          "Attendance count alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "43": [
+      {
+        "q": "Model review: in curriculum and lesson planning, what does Grant Wiggins and Jay McTighe's 'Backward Design' start with?",
+        "opts": [
+          "Identifying desired learning results and acceptable assessment evidence first, then planning instruction backward",
+          "Teaching chapters from back to front of a textbook",
+          "Writing lesson plans after exams conclude",
+          "Selecting activities at random"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Model review: what is 'Metacognition' in teaching and learning?",
+        "opts": [
+          "Monitoring, regulating, and reflecting on one's own cognitive processes and learning strategies",
+          "Forgetting newly learned facts immediately",
+          "Repeating words without comprehension",
+          "Measuring room temperature"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Model review: what is 'Self-Regulated Learning (SRL)' characterized by?",
+        "opts": [
+          "Learners actively setting goals, monitoring progress, regulating strategies/motivation, and reflecting on outcomes",
+          "Relying solely on last-minute rote cramming",
+          "Following steps blindly without self-monitoring",
+          "Avoiding all feedback"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Model review: in John Sweller's 'Cognitive Load Theory', what should instructional design manage?",
+        "opts": [
+          "Intrinsic, extraneous, and germane cognitive load relative to limited working-memory capacity",
+          "Overloading learners with simultaneous unrelated tasks",
+          "Increasing word count without structure",
+          "Removing helpful diagrams"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Model review: what is a key feature of 'Programmed Instruction'?",
+        "opts": [
+          "Self-paced, structured instructional steps with active learner response and immediate feedback",
+          "Unstructured free talk with zero feedback",
+          "Reading a single book aloud without interaction",
+          "Group debate without criteria"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Model review: what is 'Micro-Teaching' in teacher education?",
+        "opts": [
+          "A scaled-down, focused teaching practice session targeting specific teaching skills with feedback and re-teaching",
+          "A five-hundred-student public rally",
+          "Writing a doctoral bibliography",
+          "A financial audit"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Model review: in Donald Schön's reflective practice, what is 'Reflection-in-Action'?",
+        "opts": [
+          "Thinking, noticing cues, and adjusting pedagogical decisions thoughtfully while teaching is actively underway",
+          "Reflecting only ten years after retirement",
+          "Ignoring student reactions in class",
+          "Following a rigid script without adaptation"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Model review: what does 'Synchronous Learning' mean in digital and blended education?",
+        "opts": [
+          "Learning occurring in real time through live interactive sessions",
+          "Self-paced recorded study done at any time",
+          "Reading printed books in a library",
+          "Taking an exam on paper"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Model review: what does 'Asynchronous Learning' allow learners to do?",
+        "opts": [
+          "Engage with instructional materials, tasks, and discussions at their own pace and schedule",
+          "Participate only in live broadcasts",
+          "Skip all learning activities",
+          "Take exams without preparation"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Model review: what is 'Portfolio Assessment' best suited to capture?",
+        "opts": [
+          "Growth, effort, reflection, and range of student work over time across defined criteria",
+          "A single twenty-minute speed test",
+          "Fee payment history",
+          "Attendance count alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "44": [
+      {
+        "q": "Practice item: in curriculum and lesson planning, what does Grant Wiggins and Jay McTighe's 'Backward Design' start with?",
+        "opts": [
+          "Identifying desired learning results and acceptable assessment evidence first, then planning instruction backward",
+          "Teaching chapters from back to front of a textbook",
+          "Writing lesson plans after exams conclude",
+          "Selecting activities at random"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Practice item: what is 'Metacognition' in teaching and learning?",
+        "opts": [
+          "Monitoring, regulating, and reflecting on one's own cognitive processes and learning strategies",
+          "Forgetting newly learned facts immediately",
+          "Repeating words without comprehension",
+          "Measuring room temperature"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Practice item: what is 'Self-Regulated Learning (SRL)' characterized by?",
+        "opts": [
+          "Learners actively setting goals, monitoring progress, regulating strategies/motivation, and reflecting on outcomes",
+          "Relying solely on last-minute rote cramming",
+          "Following steps blindly without self-monitoring",
+          "Avoiding all feedback"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Practice item: in John Sweller's 'Cognitive Load Theory', what should instructional design manage?",
+        "opts": [
+          "Intrinsic, extraneous, and germane cognitive load relative to limited working-memory capacity",
+          "Overloading learners with simultaneous unrelated tasks",
+          "Increasing word count without structure",
+          "Removing helpful diagrams"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Practice item: what is a key feature of 'Programmed Instruction'?",
+        "opts": [
+          "Self-paced, structured instructional steps with active learner response and immediate feedback",
+          "Unstructured free talk with zero feedback",
+          "Reading a single book aloud without interaction",
+          "Group debate without criteria"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Practice item: what is 'Micro-Teaching' in teacher education?",
+        "opts": [
+          "A scaled-down, focused teaching practice session targeting specific teaching skills with feedback and re-teaching",
+          "A five-hundred-student public rally",
+          "Writing a doctoral bibliography",
+          "A financial audit"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Practice item: in Donald Schön's reflective practice, what is 'Reflection-in-Action'?",
+        "opts": [
+          "Thinking, noticing cues, and adjusting pedagogical decisions thoughtfully while teaching is actively underway",
+          "Reflecting only ten years after retirement",
+          "Ignoring student reactions in class",
+          "Following a rigid script without adaptation"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Practice item: what does 'Synchronous Learning' mean in digital and blended education?",
+        "opts": [
+          "Learning occurring in real time through live interactive sessions",
+          "Self-paced recorded study done at any time",
+          "Reading printed books in a library",
+          "Taking an exam on paper"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Practice item: what does 'Asynchronous Learning' allow learners to do?",
+        "opts": [
+          "Engage with instructional materials, tasks, and discussions at their own pace and schedule",
+          "Participate only in live broadcasts",
+          "Skip all learning activities",
+          "Take exams without preparation"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Practice item: what is 'Portfolio Assessment' best suited to capture?",
+        "opts": [
+          "Growth, effort, reflection, and range of student work over time across defined criteria",
+          "A single twenty-minute speed test",
+          "Fee payment history",
+          "Attendance count alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "45": [
+      {
+        "q": "Deep concept: in curriculum and lesson planning, what does Grant Wiggins and Jay McTighe's 'Backward Design' start with?",
+        "opts": [
+          "Identifying desired learning results and acceptable assessment evidence first, then planning instruction backward",
+          "Teaching chapters from back to front of a textbook",
+          "Writing lesson plans after exams conclude",
+          "Selecting activities at random"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Deep concept: what is 'Metacognition' in teaching and learning?",
+        "opts": [
+          "Monitoring, regulating, and reflecting on one's own cognitive processes and learning strategies",
+          "Forgetting newly learned facts immediately",
+          "Repeating words without comprehension",
+          "Measuring room temperature"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Deep concept: what is 'Self-Regulated Learning (SRL)' characterized by?",
+        "opts": [
+          "Learners actively setting goals, monitoring progress, regulating strategies/motivation, and reflecting on outcomes",
+          "Relying solely on last-minute rote cramming",
+          "Following steps blindly without self-monitoring",
+          "Avoiding all feedback"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Deep concept: in John Sweller's 'Cognitive Load Theory', what should instructional design manage?",
+        "opts": [
+          "Intrinsic, extraneous, and germane cognitive load relative to limited working-memory capacity",
+          "Overloading learners with simultaneous unrelated tasks",
+          "Increasing word count without structure",
+          "Removing helpful diagrams"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Deep concept: what is a key feature of 'Programmed Instruction'?",
+        "opts": [
+          "Self-paced, structured instructional steps with active learner response and immediate feedback",
+          "Unstructured free talk with zero feedback",
+          "Reading a single book aloud without interaction",
+          "Group debate without criteria"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Deep concept: what is 'Micro-Teaching' in teacher education?",
+        "opts": [
+          "A scaled-down, focused teaching practice session targeting specific teaching skills with feedback and re-teaching",
+          "A five-hundred-student public rally",
+          "Writing a doctoral bibliography",
+          "A financial audit"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Deep concept: in Donald Schön's reflective practice, what is 'Reflection-in-Action'?",
+        "opts": [
+          "Thinking, noticing cues, and adjusting pedagogical decisions thoughtfully while teaching is actively underway",
+          "Reflecting only ten years after retirement",
+          "Ignoring student reactions in class",
+          "Following a rigid script without adaptation"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Deep concept: what does 'Synchronous Learning' mean in digital and blended education?",
+        "opts": [
+          "Learning occurring in real time through live interactive sessions",
+          "Self-paced recorded study done at any time",
+          "Reading printed books in a library",
+          "Taking an exam on paper"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Deep concept: what does 'Asynchronous Learning' allow learners to do?",
+        "opts": [
+          "Engage with instructional materials, tasks, and discussions at their own pace and schedule",
+          "Participate only in live broadcasts",
+          "Skip all learning activities",
+          "Take exams without preparation"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Deep concept: what is 'Portfolio Assessment' best suited to capture?",
+        "opts": [
+          "Growth, effort, reflection, and range of student work over time across defined criteria",
+          "A single twenty-minute speed test",
+          "Fee payment history",
+          "Attendance count alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "46": [
+      {
+        "q": "Focus drill: in curriculum and lesson planning, what does Grant Wiggins and Jay McTighe's 'Backward Design' start with?",
+        "opts": [
+          "Identifying desired learning results and acceptable assessment evidence first, then planning instruction backward",
+          "Teaching chapters from back to front of a textbook",
+          "Writing lesson plans after exams conclude",
+          "Selecting activities at random"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Focus drill: what is 'Metacognition' in teaching and learning?",
+        "opts": [
+          "Monitoring, regulating, and reflecting on one's own cognitive processes and learning strategies",
+          "Forgetting newly learned facts immediately",
+          "Repeating words without comprehension",
+          "Measuring room temperature"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Focus drill: what is 'Self-Regulated Learning (SRL)' characterized by?",
+        "opts": [
+          "Learners actively setting goals, monitoring progress, regulating strategies/motivation, and reflecting on outcomes",
+          "Relying solely on last-minute rote cramming",
+          "Following steps blindly without self-monitoring",
+          "Avoiding all feedback"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Focus drill: in John Sweller's 'Cognitive Load Theory', what should instructional design manage?",
+        "opts": [
+          "Intrinsic, extraneous, and germane cognitive load relative to limited working-memory capacity",
+          "Overloading learners with simultaneous unrelated tasks",
+          "Increasing word count without structure",
+          "Removing helpful diagrams"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Focus drill: what is a key feature of 'Programmed Instruction'?",
+        "opts": [
+          "Self-paced, structured instructional steps with active learner response and immediate feedback",
+          "Unstructured free talk with zero feedback",
+          "Reading a single book aloud without interaction",
+          "Group debate without criteria"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Focus drill: what is 'Micro-Teaching' in teacher education?",
+        "opts": [
+          "A scaled-down, focused teaching practice session targeting specific teaching skills with feedback and re-teaching",
+          "A five-hundred-student public rally",
+          "Writing a doctoral bibliography",
+          "A financial audit"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Focus drill: in Donald Schön's reflective practice, what is 'Reflection-in-Action'?",
+        "opts": [
+          "Thinking, noticing cues, and adjusting pedagogical decisions thoughtfully while teaching is actively underway",
+          "Reflecting only ten years after retirement",
+          "Ignoring student reactions in class",
+          "Following a rigid script without adaptation"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Focus drill: what does 'Synchronous Learning' mean in digital and blended education?",
+        "opts": [
+          "Learning occurring in real time through live interactive sessions",
+          "Self-paced recorded study done at any time",
+          "Reading printed books in a library",
+          "Taking an exam on paper"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Focus drill: what does 'Asynchronous Learning' allow learners to do?",
+        "opts": [
+          "Engage with instructional materials, tasks, and discussions at their own pace and schedule",
+          "Participate only in live broadcasts",
+          "Skip all learning activities",
+          "Take exams without preparation"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Focus drill: what is 'Portfolio Assessment' best suited to capture?",
+        "opts": [
+          "Growth, effort, reflection, and range of student work over time across defined criteria",
+          "A single twenty-minute speed test",
+          "Fee payment history",
+          "Attendance count alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "47": [
+      {
+        "q": "Concept test: in curriculum and lesson planning, what does Grant Wiggins and Jay McTighe's 'Backward Design' start with?",
+        "opts": [
+          "Identifying desired learning results and acceptable assessment evidence first, then planning instruction backward",
+          "Teaching chapters from back to front of a textbook",
+          "Writing lesson plans after exams conclude",
+          "Selecting activities at random"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Concept test: what is 'Metacognition' in teaching and learning?",
+        "opts": [
+          "Monitoring, regulating, and reflecting on one's own cognitive processes and learning strategies",
+          "Forgetting newly learned facts immediately",
+          "Repeating words without comprehension",
+          "Measuring room temperature"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Concept test: what is 'Self-Regulated Learning (SRL)' characterized by?",
+        "opts": [
+          "Learners actively setting goals, monitoring progress, regulating strategies/motivation, and reflecting on outcomes",
+          "Relying solely on last-minute rote cramming",
+          "Following steps blindly without self-monitoring",
+          "Avoiding all feedback"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Concept test: in John Sweller's 'Cognitive Load Theory', what should instructional design manage?",
+        "opts": [
+          "Intrinsic, extraneous, and germane cognitive load relative to limited working-memory capacity",
+          "Overloading learners with simultaneous unrelated tasks",
+          "Increasing word count without structure",
+          "Removing helpful diagrams"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Concept test: what is a key feature of 'Programmed Instruction'?",
+        "opts": [
+          "Self-paced, structured instructional steps with active learner response and immediate feedback",
+          "Unstructured free talk with zero feedback",
+          "Reading a single book aloud without interaction",
+          "Group debate without criteria"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Concept test: what is 'Micro-Teaching' in teacher education?",
+        "opts": [
+          "A scaled-down, focused teaching practice session targeting specific teaching skills with feedback and re-teaching",
+          "A five-hundred-student public rally",
+          "Writing a doctoral bibliography",
+          "A financial audit"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Concept test: in Donald Schön's reflective practice, what is 'Reflection-in-Action'?",
+        "opts": [
+          "Thinking, noticing cues, and adjusting pedagogical decisions thoughtfully while teaching is actively underway",
+          "Reflecting only ten years after retirement",
+          "Ignoring student reactions in class",
+          "Following a rigid script without adaptation"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Concept test: what does 'Synchronous Learning' mean in digital and blended education?",
+        "opts": [
+          "Learning occurring in real time through live interactive sessions",
+          "Self-paced recorded study done at any time",
+          "Reading printed books in a library",
+          "Taking an exam on paper"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Concept test: what does 'Asynchronous Learning' allow learners to do?",
+        "opts": [
+          "Engage with instructional materials, tasks, and discussions at their own pace and schedule",
+          "Participate only in live broadcasts",
+          "Skip all learning activities",
+          "Take exams without preparation"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Concept test: what is 'Portfolio Assessment' best suited to capture?",
+        "opts": [
+          "Growth, effort, reflection, and range of student work over time across defined criteria",
+          "A single twenty-minute speed test",
+          "Fee payment history",
+          "Attendance count alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "48": [
+      {
+        "q": "Analytical check: in curriculum and lesson planning, what does Grant Wiggins and Jay McTighe's 'Backward Design' start with?",
+        "opts": [
+          "Identifying desired learning results and acceptable assessment evidence first, then planning instruction backward",
+          "Teaching chapters from back to front of a textbook",
+          "Writing lesson plans after exams conclude",
+          "Selecting activities at random"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Analytical check: what is 'Metacognition' in teaching and learning?",
+        "opts": [
+          "Monitoring, regulating, and reflecting on one's own cognitive processes and learning strategies",
+          "Forgetting newly learned facts immediately",
+          "Repeating words without comprehension",
+          "Measuring room temperature"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Analytical check: what is 'Self-Regulated Learning (SRL)' characterized by?",
+        "opts": [
+          "Learners actively setting goals, monitoring progress, regulating strategies/motivation, and reflecting on outcomes",
+          "Relying solely on last-minute rote cramming",
+          "Following steps blindly without self-monitoring",
+          "Avoiding all feedback"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Analytical check: in John Sweller's 'Cognitive Load Theory', what should instructional design manage?",
+        "opts": [
+          "Intrinsic, extraneous, and germane cognitive load relative to limited working-memory capacity",
+          "Overloading learners with simultaneous unrelated tasks",
+          "Increasing word count without structure",
+          "Removing helpful diagrams"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Analytical check: what is a key feature of 'Programmed Instruction'?",
+        "opts": [
+          "Self-paced, structured instructional steps with active learner response and immediate feedback",
+          "Unstructured free talk with zero feedback",
+          "Reading a single book aloud without interaction",
+          "Group debate without criteria"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Analytical check: what is 'Micro-Teaching' in teacher education?",
+        "opts": [
+          "A scaled-down, focused teaching practice session targeting specific teaching skills with feedback and re-teaching",
+          "A five-hundred-student public rally",
+          "Writing a doctoral bibliography",
+          "A financial audit"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Analytical check: in Donald Schön's reflective practice, what is 'Reflection-in-Action'?",
+        "opts": [
+          "Thinking, noticing cues, and adjusting pedagogical decisions thoughtfully while teaching is actively underway",
+          "Reflecting only ten years after retirement",
+          "Ignoring student reactions in class",
+          "Following a rigid script without adaptation"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Analytical check: what does 'Synchronous Learning' mean in digital and blended education?",
+        "opts": [
+          "Learning occurring in real time through live interactive sessions",
+          "Self-paced recorded study done at any time",
+          "Reading printed books in a library",
+          "Taking an exam on paper"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Analytical check: what does 'Asynchronous Learning' allow learners to do?",
+        "opts": [
+          "Engage with instructional materials, tasks, and discussions at their own pace and schedule",
+          "Participate only in live broadcasts",
+          "Skip all learning activities",
+          "Take exams without preparation"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Analytical check: what is 'Portfolio Assessment' best suited to capture?",
+        "opts": [
+          "Growth, effort, reflection, and range of student work over time across defined criteria",
+          "A single twenty-minute speed test",
+          "Fee payment history",
+          "Attendance count alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "49": [
+      {
+        "q": "Exam drill: in curriculum and lesson planning, what does Grant Wiggins and Jay McTighe's 'Backward Design' start with?",
+        "opts": [
+          "Identifying desired learning results and acceptable assessment evidence first, then planning instruction backward",
+          "Teaching chapters from back to front of a textbook",
+          "Writing lesson plans after exams conclude",
+          "Selecting activities at random"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Exam drill: what is 'Metacognition' in teaching and learning?",
+        "opts": [
+          "Monitoring, regulating, and reflecting on one's own cognitive processes and learning strategies",
+          "Forgetting newly learned facts immediately",
+          "Repeating words without comprehension",
+          "Measuring room temperature"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Exam drill: what is 'Self-Regulated Learning (SRL)' characterized by?",
+        "opts": [
+          "Learners actively setting goals, monitoring progress, regulating strategies/motivation, and reflecting on outcomes",
+          "Relying solely on last-minute rote cramming",
+          "Following steps blindly without self-monitoring",
+          "Avoiding all feedback"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Exam drill: in John Sweller's 'Cognitive Load Theory', what should instructional design manage?",
+        "opts": [
+          "Intrinsic, extraneous, and germane cognitive load relative to limited working-memory capacity",
+          "Overloading learners with simultaneous unrelated tasks",
+          "Increasing word count without structure",
+          "Removing helpful diagrams"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Exam drill: what is a key feature of 'Programmed Instruction'?",
+        "opts": [
+          "Self-paced, structured instructional steps with active learner response and immediate feedback",
+          "Unstructured free talk with zero feedback",
+          "Reading a single book aloud without interaction",
+          "Group debate without criteria"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Exam drill: what is 'Micro-Teaching' in teacher education?",
+        "opts": [
+          "A scaled-down, focused teaching practice session targeting specific teaching skills with feedback and re-teaching",
+          "A five-hundred-student public rally",
+          "Writing a doctoral bibliography",
+          "A financial audit"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Exam drill: in Donald Schön's reflective practice, what is 'Reflection-in-Action'?",
+        "opts": [
+          "Thinking, noticing cues, and adjusting pedagogical decisions thoughtfully while teaching is actively underway",
+          "Reflecting only ten years after retirement",
+          "Ignoring student reactions in class",
+          "Following a rigid script without adaptation"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Exam drill: what does 'Synchronous Learning' mean in digital and blended education?",
+        "opts": [
+          "Learning occurring in real time through live interactive sessions",
+          "Self-paced recorded study done at any time",
+          "Reading printed books in a library",
+          "Taking an exam on paper"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Exam drill: what does 'Asynchronous Learning' allow learners to do?",
+        "opts": [
+          "Engage with instructional materials, tasks, and discussions at their own pace and schedule",
+          "Participate only in live broadcasts",
+          "Skip all learning activities",
+          "Take exams without preparation"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Exam drill: what is 'Portfolio Assessment' best suited to capture?",
+        "opts": [
+          "Growth, effort, reflection, and range of student work over time across defined criteria",
+          "A single twenty-minute speed test",
+          "Fee payment history",
+          "Attendance count alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "50": [
+      {
+        "q": "Final set item: in curriculum and lesson planning, what does Grant Wiggins and Jay McTighe's 'Backward Design' start with?",
+        "opts": [
+          "Identifying desired learning results and acceptable assessment evidence first, then planning instruction backward",
+          "Teaching chapters from back to front of a textbook",
+          "Writing lesson plans after exams conclude",
+          "Selecting activities at random"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Final set item: what is 'Metacognition' in teaching and learning?",
+        "opts": [
+          "Monitoring, regulating, and reflecting on one's own cognitive processes and learning strategies",
+          "Forgetting newly learned facts immediately",
+          "Repeating words without comprehension",
+          "Measuring room temperature"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Final set item: what is 'Self-Regulated Learning (SRL)' characterized by?",
+        "opts": [
+          "Learners actively setting goals, monitoring progress, regulating strategies/motivation, and reflecting on outcomes",
+          "Relying solely on last-minute rote cramming",
+          "Following steps blindly without self-monitoring",
+          "Avoiding all feedback"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Final set item: in John Sweller's 'Cognitive Load Theory', what should instructional design manage?",
+        "opts": [
+          "Intrinsic, extraneous, and germane cognitive load relative to limited working-memory capacity",
+          "Overloading learners with simultaneous unrelated tasks",
+          "Increasing word count without structure",
+          "Removing helpful diagrams"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Final set item: what is a key feature of 'Programmed Instruction'?",
+        "opts": [
+          "Self-paced, structured instructional steps with active learner response and immediate feedback",
+          "Unstructured free talk with zero feedback",
+          "Reading a single book aloud without interaction",
+          "Group debate without criteria"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Final set item: what is 'Micro-Teaching' in teacher education?",
+        "opts": [
+          "A scaled-down, focused teaching practice session targeting specific teaching skills with feedback and re-teaching",
+          "A five-hundred-student public rally",
+          "Writing a doctoral bibliography",
+          "A financial audit"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Final set item: in Donald Schön's reflective practice, what is 'Reflection-in-Action'?",
+        "opts": [
+          "Thinking, noticing cues, and adjusting pedagogical decisions thoughtfully while teaching is actively underway",
+          "Reflecting only ten years after retirement",
+          "Ignoring student reactions in class",
+          "Following a rigid script without adaptation"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Final set item: what does 'Synchronous Learning' mean in digital and blended education?",
+        "opts": [
+          "Learning occurring in real time through live interactive sessions",
+          "Self-paced recorded study done at any time",
+          "Reading printed books in a library",
+          "Taking an exam on paper"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Final set item: what does 'Asynchronous Learning' allow learners to do?",
+        "opts": [
+          "Engage with instructional materials, tasks, and discussions at their own pace and schedule",
+          "Participate only in live broadcasts",
+          "Skip all learning activities",
+          "Take exams without preparation"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Final set item: what is 'Portfolio Assessment' best suited to capture?",
+        "opts": [
+          "Growth, effort, reflection, and range of student work over time across defined criteria",
+          "A single twenty-minute speed test",
+          "Fee payment history",
+          "Attendance count alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ]
+  }
+}

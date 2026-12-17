@@ -1,0 +1,2808 @@
+{
+  "app": "RKS study (UGC/NET/JRF)",
+  "paperKey": "paper2_education",
+  "unitNumber": 10,
+  "unitTitle": "Education Unit 10 — Part 1 (Sets 1–25)",
+  "sets": {
+    "1": [
+      {
+        "q": "Concept check: which 1948–49 commission in independent India focused on university and higher education reform?",
+        "opts": [
+          "University Education Commission (Radhakrishnan Commission, 1948–49)",
+          "Hunter Commission (1882)",
+          "Wood's Despatch (1854)",
+          "Hartog Committee (1929)"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Concept check: which 1952–53 commission examined secondary education in India and recommended multipurpose schools and diversified courses?",
+        "opts": [
+          "Secondary Education Commission (Mudaliar Commission, 1952–53)",
+          "Radhakrishnan Commission",
+          "Sargent Plan",
+          "Sadler Commission"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Concept check: which 1964–66 commission analyzed 'Education and National Development' across all stages of Indian education?",
+        "opts": [
+          "Indian Education Commission (Kothari Commission, 1964–66)",
+          "Macaulay Minute",
+          "Charter Act of 1813",
+          "Lee Commission"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Concept check: which constitutional amendment (1976) shifted 'Education' to the Concurrent List of the Indian Constitution?",
+        "opts": [
+          "Forty-Second (42nd) Amendment Act, 1976",
+          "Forty-Fourth (44th) Amendment Act, 1978",
+          "Eighty-Sixth (86th) Amendment Act, 2002",
+          "First Amendment Act, 1951"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Concept check: which constitutional provision and act established free and compulsory elementary education (ages 6–14) as a Fundamental Right?",
+        "opts": [
+          "Article 21A (via 86th Amendment, 2002) and the RTE Act, 2009",
+          "Article 370 alone",
+          "Article 356 alone",
+          "Ninth Schedule alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Concept check: what was the integrated school education scheme launched in 2018 combining SSA, RMSA, and Teacher Education?",
+        "opts": [
+          "Samagra Shiksha",
+          "Operation Blackboard alone",
+          "District Primary Education Programme alone",
+          "National Literacy Mission alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Concept check: what does 'FLN' stand for in contemporary Indian school education?",
+        "opts": [
+          "Foundational Literacy and Numeracy",
+          "Federal Language Network",
+          "Final Learning Note",
+          "Faculty Licensing Norm"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Concept check: what is the role of 'NAAC' in Indian higher education?",
+        "opts": [
+          "Assessing and accrediting higher education institutions on quality standards and criteria",
+          "Setting railway freight rates",
+          "Conducting Class 1 board exams",
+          "Issuing passports"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Concept check: what does 'NIRF' provide in Indian higher education?",
+        "opts": [
+          "A framework ranking higher education institutions across parameters like teaching/learning, research, outcomes, outreach, and perception",
+          "A list of national parks",
+          "A tax filing portal",
+          "A weather forecast"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Concept check: what is the 'Academic Bank of Credits (ABC)' designed to support?",
+        "opts": [
+          "Digital storage, transfer, and redemption of academic credits across recognized institutions",
+          "Commercial housing loans",
+          "Antique coin auctions",
+          "Sports ticket sales"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "2": [
+      {
+        "q": "Exam focus: which 1948–49 commission in independent India focused on university and higher education reform?",
+        "opts": [
+          "University Education Commission (Radhakrishnan Commission, 1948–49)",
+          "Hunter Commission (1882)",
+          "Wood's Despatch (1854)",
+          "Hartog Committee (1929)"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Exam focus: which 1952–53 commission examined secondary education in India and recommended multipurpose schools and diversified courses?",
+        "opts": [
+          "Secondary Education Commission (Mudaliar Commission, 1952–53)",
+          "Radhakrishnan Commission",
+          "Sargent Plan",
+          "Sadler Commission"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Exam focus: which 1964–66 commission analyzed 'Education and National Development' across all stages of Indian education?",
+        "opts": [
+          "Indian Education Commission (Kothari Commission, 1964–66)",
+          "Macaulay Minute",
+          "Charter Act of 1813",
+          "Lee Commission"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Exam focus: which constitutional amendment (1976) shifted 'Education' to the Concurrent List of the Indian Constitution?",
+        "opts": [
+          "Forty-Second (42nd) Amendment Act, 1976",
+          "Forty-Fourth (44th) Amendment Act, 1978",
+          "Eighty-Sixth (86th) Amendment Act, 2002",
+          "First Amendment Act, 1951"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Exam focus: which constitutional provision and act established free and compulsory elementary education (ages 6–14) as a Fundamental Right?",
+        "opts": [
+          "Article 21A (via 86th Amendment, 2002) and the RTE Act, 2009",
+          "Article 370 alone",
+          "Article 356 alone",
+          "Ninth Schedule alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Exam focus: what was the integrated school education scheme launched in 2018 combining SSA, RMSA, and Teacher Education?",
+        "opts": [
+          "Samagra Shiksha",
+          "Operation Blackboard alone",
+          "District Primary Education Programme alone",
+          "National Literacy Mission alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Exam focus: what does 'FLN' stand for in contemporary Indian school education?",
+        "opts": [
+          "Foundational Literacy and Numeracy",
+          "Federal Language Network",
+          "Final Learning Note",
+          "Faculty Licensing Norm"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Exam focus: what is the role of 'NAAC' in Indian higher education?",
+        "opts": [
+          "Assessing and accrediting higher education institutions on quality standards and criteria",
+          "Setting railway freight rates",
+          "Conducting Class 1 board exams",
+          "Issuing passports"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Exam focus: what does 'NIRF' provide in Indian higher education?",
+        "opts": [
+          "A framework ranking higher education institutions across parameters like teaching/learning, research, outcomes, outreach, and perception",
+          "A list of national parks",
+          "A tax filing portal",
+          "A weather forecast"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Exam focus: what is the 'Academic Bank of Credits (ABC)' designed to support?",
+        "opts": [
+          "Digital storage, transfer, and redemption of academic credits across recognized institutions",
+          "Commercial housing loans",
+          "Antique coin auctions",
+          "Sports ticket sales"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "3": [
+      {
+        "q": "Application check: which 1948–49 commission in independent India focused on university and higher education reform?",
+        "opts": [
+          "University Education Commission (Radhakrishnan Commission, 1948–49)",
+          "Hunter Commission (1882)",
+          "Wood's Despatch (1854)",
+          "Hartog Committee (1929)"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Application check: which 1952–53 commission examined secondary education in India and recommended multipurpose schools and diversified courses?",
+        "opts": [
+          "Secondary Education Commission (Mudaliar Commission, 1952–53)",
+          "Radhakrishnan Commission",
+          "Sargent Plan",
+          "Sadler Commission"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Application check: which 1964–66 commission analyzed 'Education and National Development' across all stages of Indian education?",
+        "opts": [
+          "Indian Education Commission (Kothari Commission, 1964–66)",
+          "Macaulay Minute",
+          "Charter Act of 1813",
+          "Lee Commission"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Application check: which constitutional amendment (1976) shifted 'Education' to the Concurrent List of the Indian Constitution?",
+        "opts": [
+          "Forty-Second (42nd) Amendment Act, 1976",
+          "Forty-Fourth (44th) Amendment Act, 1978",
+          "Eighty-Sixth (86th) Amendment Act, 2002",
+          "First Amendment Act, 1951"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Application check: which constitutional provision and act established free and compulsory elementary education (ages 6–14) as a Fundamental Right?",
+        "opts": [
+          "Article 21A (via 86th Amendment, 2002) and the RTE Act, 2009",
+          "Article 370 alone",
+          "Article 356 alone",
+          "Ninth Schedule alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Application check: what was the integrated school education scheme launched in 2018 combining SSA, RMSA, and Teacher Education?",
+        "opts": [
+          "Samagra Shiksha",
+          "Operation Blackboard alone",
+          "District Primary Education Programme alone",
+          "National Literacy Mission alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Application check: what does 'FLN' stand for in contemporary Indian school education?",
+        "opts": [
+          "Foundational Literacy and Numeracy",
+          "Federal Language Network",
+          "Final Learning Note",
+          "Faculty Licensing Norm"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Application check: what is the role of 'NAAC' in Indian higher education?",
+        "opts": [
+          "Assessing and accrediting higher education institutions on quality standards and criteria",
+          "Setting railway freight rates",
+          "Conducting Class 1 board exams",
+          "Issuing passports"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Application check: what does 'NIRF' provide in Indian higher education?",
+        "opts": [
+          "A framework ranking higher education institutions across parameters like teaching/learning, research, outcomes, outreach, and perception",
+          "A list of national parks",
+          "A tax filing portal",
+          "A weather forecast"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Application check: what is the 'Academic Bank of Credits (ABC)' designed to support?",
+        "opts": [
+          "Digital storage, transfer, and redemption of academic credits across recognized institutions",
+          "Commercial housing loans",
+          "Antique coin auctions",
+          "Sports ticket sales"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "4": [
+      {
+        "q": "Theory review: which 1948–49 commission in independent India focused on university and higher education reform?",
+        "opts": [
+          "University Education Commission (Radhakrishnan Commission, 1948–49)",
+          "Hunter Commission (1882)",
+          "Wood's Despatch (1854)",
+          "Hartog Committee (1929)"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Theory review: which 1952–53 commission examined secondary education in India and recommended multipurpose schools and diversified courses?",
+        "opts": [
+          "Secondary Education Commission (Mudaliar Commission, 1952–53)",
+          "Radhakrishnan Commission",
+          "Sargent Plan",
+          "Sadler Commission"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Theory review: which 1964–66 commission analyzed 'Education and National Development' across all stages of Indian education?",
+        "opts": [
+          "Indian Education Commission (Kothari Commission, 1964–66)",
+          "Macaulay Minute",
+          "Charter Act of 1813",
+          "Lee Commission"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Theory review: which constitutional amendment (1976) shifted 'Education' to the Concurrent List of the Indian Constitution?",
+        "opts": [
+          "Forty-Second (42nd) Amendment Act, 1976",
+          "Forty-Fourth (44th) Amendment Act, 1978",
+          "Eighty-Sixth (86th) Amendment Act, 2002",
+          "First Amendment Act, 1951"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Theory review: which constitutional provision and act established free and compulsory elementary education (ages 6–14) as a Fundamental Right?",
+        "opts": [
+          "Article 21A (via 86th Amendment, 2002) and the RTE Act, 2009",
+          "Article 370 alone",
+          "Article 356 alone",
+          "Ninth Schedule alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Theory review: what was the integrated school education scheme launched in 2018 combining SSA, RMSA, and Teacher Education?",
+        "opts": [
+          "Samagra Shiksha",
+          "Operation Blackboard alone",
+          "District Primary Education Programme alone",
+          "National Literacy Mission alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Theory review: what does 'FLN' stand for in contemporary Indian school education?",
+        "opts": [
+          "Foundational Literacy and Numeracy",
+          "Federal Language Network",
+          "Final Learning Note",
+          "Faculty Licensing Norm"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Theory review: what is the role of 'NAAC' in Indian higher education?",
+        "opts": [
+          "Assessing and accrediting higher education institutions on quality standards and criteria",
+          "Setting railway freight rates",
+          "Conducting Class 1 board exams",
+          "Issuing passports"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Theory review: what does 'NIRF' provide in Indian higher education?",
+        "opts": [
+          "A framework ranking higher education institutions across parameters like teaching/learning, research, outcomes, outreach, and perception",
+          "A list of national parks",
+          "A tax filing portal",
+          "A weather forecast"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Theory review: what is the 'Academic Bank of Credits (ABC)' designed to support?",
+        "opts": [
+          "Digital storage, transfer, and redemption of academic credits across recognized institutions",
+          "Commercial housing loans",
+          "Antique coin auctions",
+          "Sports ticket sales"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "5": [
+      {
+        "q": "Distinction item: which 1948–49 commission in independent India focused on university and higher education reform?",
+        "opts": [
+          "University Education Commission (Radhakrishnan Commission, 1948–49)",
+          "Hunter Commission (1882)",
+          "Wood's Despatch (1854)",
+          "Hartog Committee (1929)"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Distinction item: which 1952–53 commission examined secondary education in India and recommended multipurpose schools and diversified courses?",
+        "opts": [
+          "Secondary Education Commission (Mudaliar Commission, 1952–53)",
+          "Radhakrishnan Commission",
+          "Sargent Plan",
+          "Sadler Commission"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Distinction item: which 1964–66 commission analyzed 'Education and National Development' across all stages of Indian education?",
+        "opts": [
+          "Indian Education Commission (Kothari Commission, 1964–66)",
+          "Macaulay Minute",
+          "Charter Act of 1813",
+          "Lee Commission"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Distinction item: which constitutional amendment (1976) shifted 'Education' to the Concurrent List of the Indian Constitution?",
+        "opts": [
+          "Forty-Second (42nd) Amendment Act, 1976",
+          "Forty-Fourth (44th) Amendment Act, 1978",
+          "Eighty-Sixth (86th) Amendment Act, 2002",
+          "First Amendment Act, 1951"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Distinction item: which constitutional provision and act established free and compulsory elementary education (ages 6–14) as a Fundamental Right?",
+        "opts": [
+          "Article 21A (via 86th Amendment, 2002) and the RTE Act, 2009",
+          "Article 370 alone",
+          "Article 356 alone",
+          "Ninth Schedule alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Distinction item: what was the integrated school education scheme launched in 2018 combining SSA, RMSA, and Teacher Education?",
+        "opts": [
+          "Samagra Shiksha",
+          "Operation Blackboard alone",
+          "District Primary Education Programme alone",
+          "National Literacy Mission alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Distinction item: what does 'FLN' stand for in contemporary Indian school education?",
+        "opts": [
+          "Foundational Literacy and Numeracy",
+          "Federal Language Network",
+          "Final Learning Note",
+          "Faculty Licensing Norm"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Distinction item: what is the role of 'NAAC' in Indian higher education?",
+        "opts": [
+          "Assessing and accrediting higher education institutions on quality standards and criteria",
+          "Setting railway freight rates",
+          "Conducting Class 1 board exams",
+          "Issuing passports"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Distinction item: what does 'NIRF' provide in Indian higher education?",
+        "opts": [
+          "A framework ranking higher education institutions across parameters like teaching/learning, research, outcomes, outreach, and perception",
+          "A list of national parks",
+          "A tax filing portal",
+          "A weather forecast"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Distinction item: what is the 'Academic Bank of Credits (ABC)' designed to support?",
+        "opts": [
+          "Digital storage, transfer, and redemption of academic credits across recognized institutions",
+          "Commercial housing loans",
+          "Antique coin auctions",
+          "Sports ticket sales"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "6": [
+      {
+        "q": "Classroom link: which 1948–49 commission in independent India focused on university and higher education reform?",
+        "opts": [
+          "University Education Commission (Radhakrishnan Commission, 1948–49)",
+          "Hunter Commission (1882)",
+          "Wood's Despatch (1854)",
+          "Hartog Committee (1929)"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Classroom link: which 1952–53 commission examined secondary education in India and recommended multipurpose schools and diversified courses?",
+        "opts": [
+          "Secondary Education Commission (Mudaliar Commission, 1952–53)",
+          "Radhakrishnan Commission",
+          "Sargent Plan",
+          "Sadler Commission"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Classroom link: which 1964–66 commission analyzed 'Education and National Development' across all stages of Indian education?",
+        "opts": [
+          "Indian Education Commission (Kothari Commission, 1964–66)",
+          "Macaulay Minute",
+          "Charter Act of 1813",
+          "Lee Commission"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Classroom link: which constitutional amendment (1976) shifted 'Education' to the Concurrent List of the Indian Constitution?",
+        "opts": [
+          "Forty-Second (42nd) Amendment Act, 1976",
+          "Forty-Fourth (44th) Amendment Act, 1978",
+          "Eighty-Sixth (86th) Amendment Act, 2002",
+          "First Amendment Act, 1951"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Classroom link: which constitutional provision and act established free and compulsory elementary education (ages 6–14) as a Fundamental Right?",
+        "opts": [
+          "Article 21A (via 86th Amendment, 2002) and the RTE Act, 2009",
+          "Article 370 alone",
+          "Article 356 alone",
+          "Ninth Schedule alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Classroom link: what was the integrated school education scheme launched in 2018 combining SSA, RMSA, and Teacher Education?",
+        "opts": [
+          "Samagra Shiksha",
+          "Operation Blackboard alone",
+          "District Primary Education Programme alone",
+          "National Literacy Mission alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Classroom link: what does 'FLN' stand for in contemporary Indian school education?",
+        "opts": [
+          "Foundational Literacy and Numeracy",
+          "Federal Language Network",
+          "Final Learning Note",
+          "Faculty Licensing Norm"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Classroom link: what is the role of 'NAAC' in Indian higher education?",
+        "opts": [
+          "Assessing and accrediting higher education institutions on quality standards and criteria",
+          "Setting railway freight rates",
+          "Conducting Class 1 board exams",
+          "Issuing passports"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Classroom link: what does 'NIRF' provide in Indian higher education?",
+        "opts": [
+          "A framework ranking higher education institutions across parameters like teaching/learning, research, outcomes, outreach, and perception",
+          "A list of national parks",
+          "A tax filing portal",
+          "A weather forecast"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Classroom link: what is the 'Academic Bank of Credits (ABC)' designed to support?",
+        "opts": [
+          "Digital storage, transfer, and redemption of academic credits across recognized institutions",
+          "Commercial housing loans",
+          "Antique coin auctions",
+          "Sports ticket sales"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "7": [
+      {
+        "q": "Foundation check: which 1948–49 commission in independent India focused on university and higher education reform?",
+        "opts": [
+          "University Education Commission (Radhakrishnan Commission, 1948–49)",
+          "Hunter Commission (1882)",
+          "Wood's Despatch (1854)",
+          "Hartog Committee (1929)"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Foundation check: which 1952–53 commission examined secondary education in India and recommended multipurpose schools and diversified courses?",
+        "opts": [
+          "Secondary Education Commission (Mudaliar Commission, 1952–53)",
+          "Radhakrishnan Commission",
+          "Sargent Plan",
+          "Sadler Commission"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Foundation check: which 1964–66 commission analyzed 'Education and National Development' across all stages of Indian education?",
+        "opts": [
+          "Indian Education Commission (Kothari Commission, 1964–66)",
+          "Macaulay Minute",
+          "Charter Act of 1813",
+          "Lee Commission"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Foundation check: which constitutional amendment (1976) shifted 'Education' to the Concurrent List of the Indian Constitution?",
+        "opts": [
+          "Forty-Second (42nd) Amendment Act, 1976",
+          "Forty-Fourth (44th) Amendment Act, 1978",
+          "Eighty-Sixth (86th) Amendment Act, 2002",
+          "First Amendment Act, 1951"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Foundation check: which constitutional provision and act established free and compulsory elementary education (ages 6–14) as a Fundamental Right?",
+        "opts": [
+          "Article 21A (via 86th Amendment, 2002) and the RTE Act, 2009",
+          "Article 370 alone",
+          "Article 356 alone",
+          "Ninth Schedule alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Foundation check: what was the integrated school education scheme launched in 2018 combining SSA, RMSA, and Teacher Education?",
+        "opts": [
+          "Samagra Shiksha",
+          "Operation Blackboard alone",
+          "District Primary Education Programme alone",
+          "National Literacy Mission alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Foundation check: what does 'FLN' stand for in contemporary Indian school education?",
+        "opts": [
+          "Foundational Literacy and Numeracy",
+          "Federal Language Network",
+          "Final Learning Note",
+          "Faculty Licensing Norm"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Foundation check: what is the role of 'NAAC' in Indian higher education?",
+        "opts": [
+          "Assessing and accrediting higher education institutions on quality standards and criteria",
+          "Setting railway freight rates",
+          "Conducting Class 1 board exams",
+          "Issuing passports"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Foundation check: what does 'NIRF' provide in Indian higher education?",
+        "opts": [
+          "A framework ranking higher education institutions across parameters like teaching/learning, research, outcomes, outreach, and perception",
+          "A list of national parks",
+          "A tax filing portal",
+          "A weather forecast"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Foundation check: what is the 'Academic Bank of Credits (ABC)' designed to support?",
+        "opts": [
+          "Digital storage, transfer, and redemption of academic credits across recognized institutions",
+          "Commercial housing loans",
+          "Antique coin auctions",
+          "Sports ticket sales"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "8": [
+      {
+        "q": "Recall test: which 1948–49 commission in independent India focused on university and higher education reform?",
+        "opts": [
+          "University Education Commission (Radhakrishnan Commission, 1948–49)",
+          "Hunter Commission (1882)",
+          "Wood's Despatch (1854)",
+          "Hartog Committee (1929)"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Recall test: which 1952–53 commission examined secondary education in India and recommended multipurpose schools and diversified courses?",
+        "opts": [
+          "Secondary Education Commission (Mudaliar Commission, 1952–53)",
+          "Radhakrishnan Commission",
+          "Sargent Plan",
+          "Sadler Commission"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Recall test: which 1964–66 commission analyzed 'Education and National Development' across all stages of Indian education?",
+        "opts": [
+          "Indian Education Commission (Kothari Commission, 1964–66)",
+          "Macaulay Minute",
+          "Charter Act of 1813",
+          "Lee Commission"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Recall test: which constitutional amendment (1976) shifted 'Education' to the Concurrent List of the Indian Constitution?",
+        "opts": [
+          "Forty-Second (42nd) Amendment Act, 1976",
+          "Forty-Fourth (44th) Amendment Act, 1978",
+          "Eighty-Sixth (86th) Amendment Act, 2002",
+          "First Amendment Act, 1951"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Recall test: which constitutional provision and act established free and compulsory elementary education (ages 6–14) as a Fundamental Right?",
+        "opts": [
+          "Article 21A (via 86th Amendment, 2002) and the RTE Act, 2009",
+          "Article 370 alone",
+          "Article 356 alone",
+          "Ninth Schedule alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Recall test: what was the integrated school education scheme launched in 2018 combining SSA, RMSA, and Teacher Education?",
+        "opts": [
+          "Samagra Shiksha",
+          "Operation Blackboard alone",
+          "District Primary Education Programme alone",
+          "National Literacy Mission alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Recall test: what does 'FLN' stand for in contemporary Indian school education?",
+        "opts": [
+          "Foundational Literacy and Numeracy",
+          "Federal Language Network",
+          "Final Learning Note",
+          "Faculty Licensing Norm"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Recall test: what is the role of 'NAAC' in Indian higher education?",
+        "opts": [
+          "Assessing and accrediting higher education institutions on quality standards and criteria",
+          "Setting railway freight rates",
+          "Conducting Class 1 board exams",
+          "Issuing passports"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Recall test: what does 'NIRF' provide in Indian higher education?",
+        "opts": [
+          "A framework ranking higher education institutions across parameters like teaching/learning, research, outcomes, outreach, and perception",
+          "A list of national parks",
+          "A tax filing portal",
+          "A weather forecast"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Recall test: what is the 'Academic Bank of Credits (ABC)' designed to support?",
+        "opts": [
+          "Digital storage, transfer, and redemption of academic credits across recognized institutions",
+          "Commercial housing loans",
+          "Antique coin auctions",
+          "Sports ticket sales"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "9": [
+      {
+        "q": "Revision item: which 1948–49 commission in independent India focused on university and higher education reform?",
+        "opts": [
+          "University Education Commission (Radhakrishnan Commission, 1948–49)",
+          "Hunter Commission (1882)",
+          "Wood's Despatch (1854)",
+          "Hartog Committee (1929)"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Revision item: which 1952–53 commission examined secondary education in India and recommended multipurpose schools and diversified courses?",
+        "opts": [
+          "Secondary Education Commission (Mudaliar Commission, 1952–53)",
+          "Radhakrishnan Commission",
+          "Sargent Plan",
+          "Sadler Commission"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Revision item: which 1964–66 commission analyzed 'Education and National Development' across all stages of Indian education?",
+        "opts": [
+          "Indian Education Commission (Kothari Commission, 1964–66)",
+          "Macaulay Minute",
+          "Charter Act of 1813",
+          "Lee Commission"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Revision item: which constitutional amendment (1976) shifted 'Education' to the Concurrent List of the Indian Constitution?",
+        "opts": [
+          "Forty-Second (42nd) Amendment Act, 1976",
+          "Forty-Fourth (44th) Amendment Act, 1978",
+          "Eighty-Sixth (86th) Amendment Act, 2002",
+          "First Amendment Act, 1951"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Revision item: which constitutional provision and act established free and compulsory elementary education (ages 6–14) as a Fundamental Right?",
+        "opts": [
+          "Article 21A (via 86th Amendment, 2002) and the RTE Act, 2009",
+          "Article 370 alone",
+          "Article 356 alone",
+          "Ninth Schedule alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Revision item: what was the integrated school education scheme launched in 2018 combining SSA, RMSA, and Teacher Education?",
+        "opts": [
+          "Samagra Shiksha",
+          "Operation Blackboard alone",
+          "District Primary Education Programme alone",
+          "National Literacy Mission alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Revision item: what does 'FLN' stand for in contemporary Indian school education?",
+        "opts": [
+          "Foundational Literacy and Numeracy",
+          "Federal Language Network",
+          "Final Learning Note",
+          "Faculty Licensing Norm"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Revision item: what is the role of 'NAAC' in Indian higher education?",
+        "opts": [
+          "Assessing and accrediting higher education institutions on quality standards and criteria",
+          "Setting railway freight rates",
+          "Conducting Class 1 board exams",
+          "Issuing passports"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Revision item: what does 'NIRF' provide in Indian higher education?",
+        "opts": [
+          "A framework ranking higher education institutions across parameters like teaching/learning, research, outcomes, outreach, and perception",
+          "A list of national parks",
+          "A tax filing portal",
+          "A weather forecast"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Revision item: what is the 'Academic Bank of Credits (ABC)' designed to support?",
+        "opts": [
+          "Digital storage, transfer, and redemption of academic credits across recognized institutions",
+          "Commercial housing loans",
+          "Antique coin auctions",
+          "Sports ticket sales"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "10": [
+      {
+        "q": "JRF drill: which 1948–49 commission in independent India focused on university and higher education reform?",
+        "opts": [
+          "University Education Commission (Radhakrishnan Commission, 1948–49)",
+          "Hunter Commission (1882)",
+          "Wood's Despatch (1854)",
+          "Hartog Committee (1929)"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "JRF drill: which 1952–53 commission examined secondary education in India and recommended multipurpose schools and diversified courses?",
+        "opts": [
+          "Secondary Education Commission (Mudaliar Commission, 1952–53)",
+          "Radhakrishnan Commission",
+          "Sargent Plan",
+          "Sadler Commission"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "JRF drill: which 1964–66 commission analyzed 'Education and National Development' across all stages of Indian education?",
+        "opts": [
+          "Indian Education Commission (Kothari Commission, 1964–66)",
+          "Macaulay Minute",
+          "Charter Act of 1813",
+          "Lee Commission"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "JRF drill: which constitutional amendment (1976) shifted 'Education' to the Concurrent List of the Indian Constitution?",
+        "opts": [
+          "Forty-Second (42nd) Amendment Act, 1976",
+          "Forty-Fourth (44th) Amendment Act, 1978",
+          "Eighty-Sixth (86th) Amendment Act, 2002",
+          "First Amendment Act, 1951"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "JRF drill: which constitutional provision and act established free and compulsory elementary education (ages 6–14) as a Fundamental Right?",
+        "opts": [
+          "Article 21A (via 86th Amendment, 2002) and the RTE Act, 2009",
+          "Article 370 alone",
+          "Article 356 alone",
+          "Ninth Schedule alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "JRF drill: what was the integrated school education scheme launched in 2018 combining SSA, RMSA, and Teacher Education?",
+        "opts": [
+          "Samagra Shiksha",
+          "Operation Blackboard alone",
+          "District Primary Education Programme alone",
+          "National Literacy Mission alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "JRF drill: what does 'FLN' stand for in contemporary Indian school education?",
+        "opts": [
+          "Foundational Literacy and Numeracy",
+          "Federal Language Network",
+          "Final Learning Note",
+          "Faculty Licensing Norm"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "JRF drill: what is the role of 'NAAC' in Indian higher education?",
+        "opts": [
+          "Assessing and accrediting higher education institutions on quality standards and criteria",
+          "Setting railway freight rates",
+          "Conducting Class 1 board exams",
+          "Issuing passports"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "JRF drill: what does 'NIRF' provide in Indian higher education?",
+        "opts": [
+          "A framework ranking higher education institutions across parameters like teaching/learning, research, outcomes, outreach, and perception",
+          "A list of national parks",
+          "A tax filing portal",
+          "A weather forecast"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "JRF drill: what is the 'Academic Bank of Credits (ABC)' designed to support?",
+        "opts": [
+          "Digital storage, transfer, and redemption of academic credits across recognized institutions",
+          "Commercial housing loans",
+          "Antique coin auctions",
+          "Sports ticket sales"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "11": [
+      {
+        "q": "Mastery check: which 1948–49 commission in independent India focused on university and higher education reform?",
+        "opts": [
+          "University Education Commission (Radhakrishnan Commission, 1948–49)",
+          "Hunter Commission (1882)",
+          "Wood's Despatch (1854)",
+          "Hartog Committee (1929)"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Mastery check: which 1952–53 commission examined secondary education in India and recommended multipurpose schools and diversified courses?",
+        "opts": [
+          "Secondary Education Commission (Mudaliar Commission, 1952–53)",
+          "Radhakrishnan Commission",
+          "Sargent Plan",
+          "Sadler Commission"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Mastery check: which 1964–66 commission analyzed 'Education and National Development' across all stages of Indian education?",
+        "opts": [
+          "Indian Education Commission (Kothari Commission, 1964–66)",
+          "Macaulay Minute",
+          "Charter Act of 1813",
+          "Lee Commission"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Mastery check: which constitutional amendment (1976) shifted 'Education' to the Concurrent List of the Indian Constitution?",
+        "opts": [
+          "Forty-Second (42nd) Amendment Act, 1976",
+          "Forty-Fourth (44th) Amendment Act, 1978",
+          "Eighty-Sixth (86th) Amendment Act, 2002",
+          "First Amendment Act, 1951"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Mastery check: which constitutional provision and act established free and compulsory elementary education (ages 6–14) as a Fundamental Right?",
+        "opts": [
+          "Article 21A (via 86th Amendment, 2002) and the RTE Act, 2009",
+          "Article 370 alone",
+          "Article 356 alone",
+          "Ninth Schedule alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Mastery check: what was the integrated school education scheme launched in 2018 combining SSA, RMSA, and Teacher Education?",
+        "opts": [
+          "Samagra Shiksha",
+          "Operation Blackboard alone",
+          "District Primary Education Programme alone",
+          "National Literacy Mission alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Mastery check: what does 'FLN' stand for in contemporary Indian school education?",
+        "opts": [
+          "Foundational Literacy and Numeracy",
+          "Federal Language Network",
+          "Final Learning Note",
+          "Faculty Licensing Norm"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Mastery check: what is the role of 'NAAC' in Indian higher education?",
+        "opts": [
+          "Assessing and accrediting higher education institutions on quality standards and criteria",
+          "Setting railway freight rates",
+          "Conducting Class 1 board exams",
+          "Issuing passports"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Mastery check: what does 'NIRF' provide in Indian higher education?",
+        "opts": [
+          "A framework ranking higher education institutions across parameters like teaching/learning, research, outcomes, outreach, and perception",
+          "A list of national parks",
+          "A tax filing portal",
+          "A weather forecast"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Mastery check: what is the 'Academic Bank of Credits (ABC)' designed to support?",
+        "opts": [
+          "Digital storage, transfer, and redemption of academic credits across recognized institutions",
+          "Commercial housing loans",
+          "Antique coin auctions",
+          "Sports ticket sales"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "12": [
+      {
+        "q": "Synthesis item: which 1948–49 commission in independent India focused on university and higher education reform?",
+        "opts": [
+          "University Education Commission (Radhakrishnan Commission, 1948–49)",
+          "Hunter Commission (1882)",
+          "Wood's Despatch (1854)",
+          "Hartog Committee (1929)"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Synthesis item: which 1952–53 commission examined secondary education in India and recommended multipurpose schools and diversified courses?",
+        "opts": [
+          "Secondary Education Commission (Mudaliar Commission, 1952–53)",
+          "Radhakrishnan Commission",
+          "Sargent Plan",
+          "Sadler Commission"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Synthesis item: which 1964–66 commission analyzed 'Education and National Development' across all stages of Indian education?",
+        "opts": [
+          "Indian Education Commission (Kothari Commission, 1964–66)",
+          "Macaulay Minute",
+          "Charter Act of 1813",
+          "Lee Commission"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Synthesis item: which constitutional amendment (1976) shifted 'Education' to the Concurrent List of the Indian Constitution?",
+        "opts": [
+          "Forty-Second (42nd) Amendment Act, 1976",
+          "Forty-Fourth (44th) Amendment Act, 1978",
+          "Eighty-Sixth (86th) Amendment Act, 2002",
+          "First Amendment Act, 1951"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Synthesis item: which constitutional provision and act established free and compulsory elementary education (ages 6–14) as a Fundamental Right?",
+        "opts": [
+          "Article 21A (via 86th Amendment, 2002) and the RTE Act, 2009",
+          "Article 370 alone",
+          "Article 356 alone",
+          "Ninth Schedule alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Synthesis item: what was the integrated school education scheme launched in 2018 combining SSA, RMSA, and Teacher Education?",
+        "opts": [
+          "Samagra Shiksha",
+          "Operation Blackboard alone",
+          "District Primary Education Programme alone",
+          "National Literacy Mission alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Synthesis item: what does 'FLN' stand for in contemporary Indian school education?",
+        "opts": [
+          "Foundational Literacy and Numeracy",
+          "Federal Language Network",
+          "Final Learning Note",
+          "Faculty Licensing Norm"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Synthesis item: what is the role of 'NAAC' in Indian higher education?",
+        "opts": [
+          "Assessing and accrediting higher education institutions on quality standards and criteria",
+          "Setting railway freight rates",
+          "Conducting Class 1 board exams",
+          "Issuing passports"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Synthesis item: what does 'NIRF' provide in Indian higher education?",
+        "opts": [
+          "A framework ranking higher education institutions across parameters like teaching/learning, research, outcomes, outreach, and perception",
+          "A list of national parks",
+          "A tax filing portal",
+          "A weather forecast"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Synthesis item: what is the 'Academic Bank of Credits (ABC)' designed to support?",
+        "opts": [
+          "Digital storage, transfer, and redemption of academic credits across recognized institutions",
+          "Commercial housing loans",
+          "Antique coin auctions",
+          "Sports ticket sales"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "13": [
+      {
+        "q": "Framework drill: which 1948–49 commission in independent India focused on university and higher education reform?",
+        "opts": [
+          "University Education Commission (Radhakrishnan Commission, 1948–49)",
+          "Hunter Commission (1882)",
+          "Wood's Despatch (1854)",
+          "Hartog Committee (1929)"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Framework drill: which 1952–53 commission examined secondary education in India and recommended multipurpose schools and diversified courses?",
+        "opts": [
+          "Secondary Education Commission (Mudaliar Commission, 1952–53)",
+          "Radhakrishnan Commission",
+          "Sargent Plan",
+          "Sadler Commission"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Framework drill: which 1964–66 commission analyzed 'Education and National Development' across all stages of Indian education?",
+        "opts": [
+          "Indian Education Commission (Kothari Commission, 1964–66)",
+          "Macaulay Minute",
+          "Charter Act of 1813",
+          "Lee Commission"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Framework drill: which constitutional amendment (1976) shifted 'Education' to the Concurrent List of the Indian Constitution?",
+        "opts": [
+          "Forty-Second (42nd) Amendment Act, 1976",
+          "Forty-Fourth (44th) Amendment Act, 1978",
+          "Eighty-Sixth (86th) Amendment Act, 2002",
+          "First Amendment Act, 1951"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Framework drill: which constitutional provision and act established free and compulsory elementary education (ages 6–14) as a Fundamental Right?",
+        "opts": [
+          "Article 21A (via 86th Amendment, 2002) and the RTE Act, 2009",
+          "Article 370 alone",
+          "Article 356 alone",
+          "Ninth Schedule alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Framework drill: what was the integrated school education scheme launched in 2018 combining SSA, RMSA, and Teacher Education?",
+        "opts": [
+          "Samagra Shiksha",
+          "Operation Blackboard alone",
+          "District Primary Education Programme alone",
+          "National Literacy Mission alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Framework drill: what does 'FLN' stand for in contemporary Indian school education?",
+        "opts": [
+          "Foundational Literacy and Numeracy",
+          "Federal Language Network",
+          "Final Learning Note",
+          "Faculty Licensing Norm"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Framework drill: what is the role of 'NAAC' in Indian higher education?",
+        "opts": [
+          "Assessing and accrediting higher education institutions on quality standards and criteria",
+          "Setting railway freight rates",
+          "Conducting Class 1 board exams",
+          "Issuing passports"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Framework drill: what does 'NIRF' provide in Indian higher education?",
+        "opts": [
+          "A framework ranking higher education institutions across parameters like teaching/learning, research, outcomes, outreach, and perception",
+          "A list of national parks",
+          "A tax filing portal",
+          "A weather forecast"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Framework drill: what is the 'Academic Bank of Credits (ABC)' designed to support?",
+        "opts": [
+          "Digital storage, transfer, and redemption of academic credits across recognized institutions",
+          "Commercial housing loans",
+          "Antique coin auctions",
+          "Sports ticket sales"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "14": [
+      {
+        "q": "Precision check: which 1948–49 commission in independent India focused on university and higher education reform?",
+        "opts": [
+          "University Education Commission (Radhakrishnan Commission, 1948–49)",
+          "Hunter Commission (1882)",
+          "Wood's Despatch (1854)",
+          "Hartog Committee (1929)"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Precision check: which 1952–53 commission examined secondary education in India and recommended multipurpose schools and diversified courses?",
+        "opts": [
+          "Secondary Education Commission (Mudaliar Commission, 1952–53)",
+          "Radhakrishnan Commission",
+          "Sargent Plan",
+          "Sadler Commission"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Precision check: which 1964–66 commission analyzed 'Education and National Development' across all stages of Indian education?",
+        "opts": [
+          "Indian Education Commission (Kothari Commission, 1964–66)",
+          "Macaulay Minute",
+          "Charter Act of 1813",
+          "Lee Commission"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Precision check: which constitutional amendment (1976) shifted 'Education' to the Concurrent List of the Indian Constitution?",
+        "opts": [
+          "Forty-Second (42nd) Amendment Act, 1976",
+          "Forty-Fourth (44th) Amendment Act, 1978",
+          "Eighty-Sixth (86th) Amendment Act, 2002",
+          "First Amendment Act, 1951"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Precision check: which constitutional provision and act established free and compulsory elementary education (ages 6–14) as a Fundamental Right?",
+        "opts": [
+          "Article 21A (via 86th Amendment, 2002) and the RTE Act, 2009",
+          "Article 370 alone",
+          "Article 356 alone",
+          "Ninth Schedule alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Precision check: what was the integrated school education scheme launched in 2018 combining SSA, RMSA, and Teacher Education?",
+        "opts": [
+          "Samagra Shiksha",
+          "Operation Blackboard alone",
+          "District Primary Education Programme alone",
+          "National Literacy Mission alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Precision check: what does 'FLN' stand for in contemporary Indian school education?",
+        "opts": [
+          "Foundational Literacy and Numeracy",
+          "Federal Language Network",
+          "Final Learning Note",
+          "Faculty Licensing Norm"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Precision check: what is the role of 'NAAC' in Indian higher education?",
+        "opts": [
+          "Assessing and accrediting higher education institutions on quality standards and criteria",
+          "Setting railway freight rates",
+          "Conducting Class 1 board exams",
+          "Issuing passports"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Precision check: what does 'NIRF' provide in Indian higher education?",
+        "opts": [
+          "A framework ranking higher education institutions across parameters like teaching/learning, research, outcomes, outreach, and perception",
+          "A list of national parks",
+          "A tax filing portal",
+          "A weather forecast"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Precision check: what is the 'Academic Bank of Credits (ABC)' designed to support?",
+        "opts": [
+          "Digital storage, transfer, and redemption of academic credits across recognized institutions",
+          "Commercial housing loans",
+          "Antique coin auctions",
+          "Sports ticket sales"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "15": [
+      {
+        "q": "Applied scenario: which 1948–49 commission in independent India focused on university and higher education reform?",
+        "opts": [
+          "University Education Commission (Radhakrishnan Commission, 1948–49)",
+          "Hunter Commission (1882)",
+          "Wood's Despatch (1854)",
+          "Hartog Committee (1929)"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Applied scenario: which 1952–53 commission examined secondary education in India and recommended multipurpose schools and diversified courses?",
+        "opts": [
+          "Secondary Education Commission (Mudaliar Commission, 1952–53)",
+          "Radhakrishnan Commission",
+          "Sargent Plan",
+          "Sadler Commission"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Applied scenario: which 1964–66 commission analyzed 'Education and National Development' across all stages of Indian education?",
+        "opts": [
+          "Indian Education Commission (Kothari Commission, 1964–66)",
+          "Macaulay Minute",
+          "Charter Act of 1813",
+          "Lee Commission"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Applied scenario: which constitutional amendment (1976) shifted 'Education' to the Concurrent List of the Indian Constitution?",
+        "opts": [
+          "Forty-Second (42nd) Amendment Act, 1976",
+          "Forty-Fourth (44th) Amendment Act, 1978",
+          "Eighty-Sixth (86th) Amendment Act, 2002",
+          "First Amendment Act, 1951"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Applied scenario: which constitutional provision and act established free and compulsory elementary education (ages 6–14) as a Fundamental Right?",
+        "opts": [
+          "Article 21A (via 86th Amendment, 2002) and the RTE Act, 2009",
+          "Article 370 alone",
+          "Article 356 alone",
+          "Ninth Schedule alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Applied scenario: what was the integrated school education scheme launched in 2018 combining SSA, RMSA, and Teacher Education?",
+        "opts": [
+          "Samagra Shiksha",
+          "Operation Blackboard alone",
+          "District Primary Education Programme alone",
+          "National Literacy Mission alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Applied scenario: what does 'FLN' stand for in contemporary Indian school education?",
+        "opts": [
+          "Foundational Literacy and Numeracy",
+          "Federal Language Network",
+          "Final Learning Note",
+          "Faculty Licensing Norm"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Applied scenario: what is the role of 'NAAC' in Indian higher education?",
+        "opts": [
+          "Assessing and accrediting higher education institutions on quality standards and criteria",
+          "Setting railway freight rates",
+          "Conducting Class 1 board exams",
+          "Issuing passports"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Applied scenario: what does 'NIRF' provide in Indian higher education?",
+        "opts": [
+          "A framework ranking higher education institutions across parameters like teaching/learning, research, outcomes, outreach, and perception",
+          "A list of national parks",
+          "A tax filing portal",
+          "A weather forecast"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Applied scenario: what is the 'Academic Bank of Credits (ABC)' designed to support?",
+        "opts": [
+          "Digital storage, transfer, and redemption of academic credits across recognized institutions",
+          "Commercial housing loans",
+          "Antique coin auctions",
+          "Sports ticket sales"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "16": [
+      {
+        "q": "Comparison check: which 1948–49 commission in independent India focused on university and higher education reform?",
+        "opts": [
+          "University Education Commission (Radhakrishnan Commission, 1948–49)",
+          "Hunter Commission (1882)",
+          "Wood's Despatch (1854)",
+          "Hartog Committee (1929)"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Comparison check: which 1952–53 commission examined secondary education in India and recommended multipurpose schools and diversified courses?",
+        "opts": [
+          "Secondary Education Commission (Mudaliar Commission, 1952–53)",
+          "Radhakrishnan Commission",
+          "Sargent Plan",
+          "Sadler Commission"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Comparison check: which 1964–66 commission analyzed 'Education and National Development' across all stages of Indian education?",
+        "opts": [
+          "Indian Education Commission (Kothari Commission, 1964–66)",
+          "Macaulay Minute",
+          "Charter Act of 1813",
+          "Lee Commission"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Comparison check: which constitutional amendment (1976) shifted 'Education' to the Concurrent List of the Indian Constitution?",
+        "opts": [
+          "Forty-Second (42nd) Amendment Act, 1976",
+          "Forty-Fourth (44th) Amendment Act, 1978",
+          "Eighty-Sixth (86th) Amendment Act, 2002",
+          "First Amendment Act, 1951"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Comparison check: which constitutional provision and act established free and compulsory elementary education (ages 6–14) as a Fundamental Right?",
+        "opts": [
+          "Article 21A (via 86th Amendment, 2002) and the RTE Act, 2009",
+          "Article 370 alone",
+          "Article 356 alone",
+          "Ninth Schedule alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Comparison check: what was the integrated school education scheme launched in 2018 combining SSA, RMSA, and Teacher Education?",
+        "opts": [
+          "Samagra Shiksha",
+          "Operation Blackboard alone",
+          "District Primary Education Programme alone",
+          "National Literacy Mission alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Comparison check: what does 'FLN' stand for in contemporary Indian school education?",
+        "opts": [
+          "Foundational Literacy and Numeracy",
+          "Federal Language Network",
+          "Final Learning Note",
+          "Faculty Licensing Norm"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Comparison check: what is the role of 'NAAC' in Indian higher education?",
+        "opts": [
+          "Assessing and accrediting higher education institutions on quality standards and criteria",
+          "Setting railway freight rates",
+          "Conducting Class 1 board exams",
+          "Issuing passports"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Comparison check: what does 'NIRF' provide in Indian higher education?",
+        "opts": [
+          "A framework ranking higher education institutions across parameters like teaching/learning, research, outcomes, outreach, and perception",
+          "A list of national parks",
+          "A tax filing portal",
+          "A weather forecast"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Comparison check: what is the 'Academic Bank of Credits (ABC)' designed to support?",
+        "opts": [
+          "Digital storage, transfer, and redemption of academic credits across recognized institutions",
+          "Commercial housing loans",
+          "Antique coin auctions",
+          "Sports ticket sales"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "17": [
+      {
+        "q": "Key principle: which 1948–49 commission in independent India focused on university and higher education reform?",
+        "opts": [
+          "University Education Commission (Radhakrishnan Commission, 1948–49)",
+          "Hunter Commission (1882)",
+          "Wood's Despatch (1854)",
+          "Hartog Committee (1929)"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Key principle: which 1952–53 commission examined secondary education in India and recommended multipurpose schools and diversified courses?",
+        "opts": [
+          "Secondary Education Commission (Mudaliar Commission, 1952–53)",
+          "Radhakrishnan Commission",
+          "Sargent Plan",
+          "Sadler Commission"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Key principle: which 1964–66 commission analyzed 'Education and National Development' across all stages of Indian education?",
+        "opts": [
+          "Indian Education Commission (Kothari Commission, 1964–66)",
+          "Macaulay Minute",
+          "Charter Act of 1813",
+          "Lee Commission"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Key principle: which constitutional amendment (1976) shifted 'Education' to the Concurrent List of the Indian Constitution?",
+        "opts": [
+          "Forty-Second (42nd) Amendment Act, 1976",
+          "Forty-Fourth (44th) Amendment Act, 1978",
+          "Eighty-Sixth (86th) Amendment Act, 2002",
+          "First Amendment Act, 1951"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Key principle: which constitutional provision and act established free and compulsory elementary education (ages 6–14) as a Fundamental Right?",
+        "opts": [
+          "Article 21A (via 86th Amendment, 2002) and the RTE Act, 2009",
+          "Article 370 alone",
+          "Article 356 alone",
+          "Ninth Schedule alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Key principle: what was the integrated school education scheme launched in 2018 combining SSA, RMSA, and Teacher Education?",
+        "opts": [
+          "Samagra Shiksha",
+          "Operation Blackboard alone",
+          "District Primary Education Programme alone",
+          "National Literacy Mission alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Key principle: what does 'FLN' stand for in contemporary Indian school education?",
+        "opts": [
+          "Foundational Literacy and Numeracy",
+          "Federal Language Network",
+          "Final Learning Note",
+          "Faculty Licensing Norm"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Key principle: what is the role of 'NAAC' in Indian higher education?",
+        "opts": [
+          "Assessing and accrediting higher education institutions on quality standards and criteria",
+          "Setting railway freight rates",
+          "Conducting Class 1 board exams",
+          "Issuing passports"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Key principle: what does 'NIRF' provide in Indian higher education?",
+        "opts": [
+          "A framework ranking higher education institutions across parameters like teaching/learning, research, outcomes, outreach, and perception",
+          "A list of national parks",
+          "A tax filing portal",
+          "A weather forecast"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Key principle: what is the 'Academic Bank of Credits (ABC)' designed to support?",
+        "opts": [
+          "Digital storage, transfer, and redemption of academic credits across recognized institutions",
+          "Commercial housing loans",
+          "Antique coin auctions",
+          "Sports ticket sales"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "18": [
+      {
+        "q": "Model review: which 1948–49 commission in independent India focused on university and higher education reform?",
+        "opts": [
+          "University Education Commission (Radhakrishnan Commission, 1948–49)",
+          "Hunter Commission (1882)",
+          "Wood's Despatch (1854)",
+          "Hartog Committee (1929)"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Model review: which 1952–53 commission examined secondary education in India and recommended multipurpose schools and diversified courses?",
+        "opts": [
+          "Secondary Education Commission (Mudaliar Commission, 1952–53)",
+          "Radhakrishnan Commission",
+          "Sargent Plan",
+          "Sadler Commission"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Model review: which 1964–66 commission analyzed 'Education and National Development' across all stages of Indian education?",
+        "opts": [
+          "Indian Education Commission (Kothari Commission, 1964–66)",
+          "Macaulay Minute",
+          "Charter Act of 1813",
+          "Lee Commission"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Model review: which constitutional amendment (1976) shifted 'Education' to the Concurrent List of the Indian Constitution?",
+        "opts": [
+          "Forty-Second (42nd) Amendment Act, 1976",
+          "Forty-Fourth (44th) Amendment Act, 1978",
+          "Eighty-Sixth (86th) Amendment Act, 2002",
+          "First Amendment Act, 1951"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Model review: which constitutional provision and act established free and compulsory elementary education (ages 6–14) as a Fundamental Right?",
+        "opts": [
+          "Article 21A (via 86th Amendment, 2002) and the RTE Act, 2009",
+          "Article 370 alone",
+          "Article 356 alone",
+          "Ninth Schedule alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Model review: what was the integrated school education scheme launched in 2018 combining SSA, RMSA, and Teacher Education?",
+        "opts": [
+          "Samagra Shiksha",
+          "Operation Blackboard alone",
+          "District Primary Education Programme alone",
+          "National Literacy Mission alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Model review: what does 'FLN' stand for in contemporary Indian school education?",
+        "opts": [
+          "Foundational Literacy and Numeracy",
+          "Federal Language Network",
+          "Final Learning Note",
+          "Faculty Licensing Norm"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Model review: what is the role of 'NAAC' in Indian higher education?",
+        "opts": [
+          "Assessing and accrediting higher education institutions on quality standards and criteria",
+          "Setting railway freight rates",
+          "Conducting Class 1 board exams",
+          "Issuing passports"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Model review: what does 'NIRF' provide in Indian higher education?",
+        "opts": [
+          "A framework ranking higher education institutions across parameters like teaching/learning, research, outcomes, outreach, and perception",
+          "A list of national parks",
+          "A tax filing portal",
+          "A weather forecast"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Model review: what is the 'Academic Bank of Credits (ABC)' designed to support?",
+        "opts": [
+          "Digital storage, transfer, and redemption of academic credits across recognized institutions",
+          "Commercial housing loans",
+          "Antique coin auctions",
+          "Sports ticket sales"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "19": [
+      {
+        "q": "Practice item: which 1948–49 commission in independent India focused on university and higher education reform?",
+        "opts": [
+          "University Education Commission (Radhakrishnan Commission, 1948–49)",
+          "Hunter Commission (1882)",
+          "Wood's Despatch (1854)",
+          "Hartog Committee (1929)"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Practice item: which 1952–53 commission examined secondary education in India and recommended multipurpose schools and diversified courses?",
+        "opts": [
+          "Secondary Education Commission (Mudaliar Commission, 1952–53)",
+          "Radhakrishnan Commission",
+          "Sargent Plan",
+          "Sadler Commission"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Practice item: which 1964–66 commission analyzed 'Education and National Development' across all stages of Indian education?",
+        "opts": [
+          "Indian Education Commission (Kothari Commission, 1964–66)",
+          "Macaulay Minute",
+          "Charter Act of 1813",
+          "Lee Commission"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Practice item: which constitutional amendment (1976) shifted 'Education' to the Concurrent List of the Indian Constitution?",
+        "opts": [
+          "Forty-Second (42nd) Amendment Act, 1976",
+          "Forty-Fourth (44th) Amendment Act, 1978",
+          "Eighty-Sixth (86th) Amendment Act, 2002",
+          "First Amendment Act, 1951"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Practice item: which constitutional provision and act established free and compulsory elementary education (ages 6–14) as a Fundamental Right?",
+        "opts": [
+          "Article 21A (via 86th Amendment, 2002) and the RTE Act, 2009",
+          "Article 370 alone",
+          "Article 356 alone",
+          "Ninth Schedule alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Practice item: what was the integrated school education scheme launched in 2018 combining SSA, RMSA, and Teacher Education?",
+        "opts": [
+          "Samagra Shiksha",
+          "Operation Blackboard alone",
+          "District Primary Education Programme alone",
+          "National Literacy Mission alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Practice item: what does 'FLN' stand for in contemporary Indian school education?",
+        "opts": [
+          "Foundational Literacy and Numeracy",
+          "Federal Language Network",
+          "Final Learning Note",
+          "Faculty Licensing Norm"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Practice item: what is the role of 'NAAC' in Indian higher education?",
+        "opts": [
+          "Assessing and accrediting higher education institutions on quality standards and criteria",
+          "Setting railway freight rates",
+          "Conducting Class 1 board exams",
+          "Issuing passports"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Practice item: what does 'NIRF' provide in Indian higher education?",
+        "opts": [
+          "A framework ranking higher education institutions across parameters like teaching/learning, research, outcomes, outreach, and perception",
+          "A list of national parks",
+          "A tax filing portal",
+          "A weather forecast"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Practice item: what is the 'Academic Bank of Credits (ABC)' designed to support?",
+        "opts": [
+          "Digital storage, transfer, and redemption of academic credits across recognized institutions",
+          "Commercial housing loans",
+          "Antique coin auctions",
+          "Sports ticket sales"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "20": [
+      {
+        "q": "Deep concept: which 1948–49 commission in independent India focused on university and higher education reform?",
+        "opts": [
+          "University Education Commission (Radhakrishnan Commission, 1948–49)",
+          "Hunter Commission (1882)",
+          "Wood's Despatch (1854)",
+          "Hartog Committee (1929)"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Deep concept: which 1952–53 commission examined secondary education in India and recommended multipurpose schools and diversified courses?",
+        "opts": [
+          "Secondary Education Commission (Mudaliar Commission, 1952–53)",
+          "Radhakrishnan Commission",
+          "Sargent Plan",
+          "Sadler Commission"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Deep concept: which 1964–66 commission analyzed 'Education and National Development' across all stages of Indian education?",
+        "opts": [
+          "Indian Education Commission (Kothari Commission, 1964–66)",
+          "Macaulay Minute",
+          "Charter Act of 1813",
+          "Lee Commission"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Deep concept: which constitutional amendment (1976) shifted 'Education' to the Concurrent List of the Indian Constitution?",
+        "opts": [
+          "Forty-Second (42nd) Amendment Act, 1976",
+          "Forty-Fourth (44th) Amendment Act, 1978",
+          "Eighty-Sixth (86th) Amendment Act, 2002",
+          "First Amendment Act, 1951"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Deep concept: which constitutional provision and act established free and compulsory elementary education (ages 6–14) as a Fundamental Right?",
+        "opts": [
+          "Article 21A (via 86th Amendment, 2002) and the RTE Act, 2009",
+          "Article 370 alone",
+          "Article 356 alone",
+          "Ninth Schedule alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Deep concept: what was the integrated school education scheme launched in 2018 combining SSA, RMSA, and Teacher Education?",
+        "opts": [
+          "Samagra Shiksha",
+          "Operation Blackboard alone",
+          "District Primary Education Programme alone",
+          "National Literacy Mission alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Deep concept: what does 'FLN' stand for in contemporary Indian school education?",
+        "opts": [
+          "Foundational Literacy and Numeracy",
+          "Federal Language Network",
+          "Final Learning Note",
+          "Faculty Licensing Norm"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Deep concept: what is the role of 'NAAC' in Indian higher education?",
+        "opts": [
+          "Assessing and accrediting higher education institutions on quality standards and criteria",
+          "Setting railway freight rates",
+          "Conducting Class 1 board exams",
+          "Issuing passports"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Deep concept: what does 'NIRF' provide in Indian higher education?",
+        "opts": [
+          "A framework ranking higher education institutions across parameters like teaching/learning, research, outcomes, outreach, and perception",
+          "A list of national parks",
+          "A tax filing portal",
+          "A weather forecast"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Deep concept: what is the 'Academic Bank of Credits (ABC)' designed to support?",
+        "opts": [
+          "Digital storage, transfer, and redemption of academic credits across recognized institutions",
+          "Commercial housing loans",
+          "Antique coin auctions",
+          "Sports ticket sales"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "21": [
+      {
+        "q": "Focus drill: which 1948–49 commission in independent India focused on university and higher education reform?",
+        "opts": [
+          "University Education Commission (Radhakrishnan Commission, 1948–49)",
+          "Hunter Commission (1882)",
+          "Wood's Despatch (1854)",
+          "Hartog Committee (1929)"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Focus drill: which 1952–53 commission examined secondary education in India and recommended multipurpose schools and diversified courses?",
+        "opts": [
+          "Secondary Education Commission (Mudaliar Commission, 1952–53)",
+          "Radhakrishnan Commission",
+          "Sargent Plan",
+          "Sadler Commission"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Focus drill: which 1964–66 commission analyzed 'Education and National Development' across all stages of Indian education?",
+        "opts": [
+          "Indian Education Commission (Kothari Commission, 1964–66)",
+          "Macaulay Minute",
+          "Charter Act of 1813",
+          "Lee Commission"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Focus drill: which constitutional amendment (1976) shifted 'Education' to the Concurrent List of the Indian Constitution?",
+        "opts": [
+          "Forty-Second (42nd) Amendment Act, 1976",
+          "Forty-Fourth (44th) Amendment Act, 1978",
+          "Eighty-Sixth (86th) Amendment Act, 2002",
+          "First Amendment Act, 1951"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Focus drill: which constitutional provision and act established free and compulsory elementary education (ages 6–14) as a Fundamental Right?",
+        "opts": [
+          "Article 21A (via 86th Amendment, 2002) and the RTE Act, 2009",
+          "Article 370 alone",
+          "Article 356 alone",
+          "Ninth Schedule alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Focus drill: what was the integrated school education scheme launched in 2018 combining SSA, RMSA, and Teacher Education?",
+        "opts": [
+          "Samagra Shiksha",
+          "Operation Blackboard alone",
+          "District Primary Education Programme alone",
+          "National Literacy Mission alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Focus drill: what does 'FLN' stand for in contemporary Indian school education?",
+        "opts": [
+          "Foundational Literacy and Numeracy",
+          "Federal Language Network",
+          "Final Learning Note",
+          "Faculty Licensing Norm"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Focus drill: what is the role of 'NAAC' in Indian higher education?",
+        "opts": [
+          "Assessing and accrediting higher education institutions on quality standards and criteria",
+          "Setting railway freight rates",
+          "Conducting Class 1 board exams",
+          "Issuing passports"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Focus drill: what does 'NIRF' provide in Indian higher education?",
+        "opts": [
+          "A framework ranking higher education institutions across parameters like teaching/learning, research, outcomes, outreach, and perception",
+          "A list of national parks",
+          "A tax filing portal",
+          "A weather forecast"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Focus drill: what is the 'Academic Bank of Credits (ABC)' designed to support?",
+        "opts": [
+          "Digital storage, transfer, and redemption of academic credits across recognized institutions",
+          "Commercial housing loans",
+          "Antique coin auctions",
+          "Sports ticket sales"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "22": [
+      {
+        "q": "Concept test: which 1948–49 commission in independent India focused on university and higher education reform?",
+        "opts": [
+          "University Education Commission (Radhakrishnan Commission, 1948–49)",
+          "Hunter Commission (1882)",
+          "Wood's Despatch (1854)",
+          "Hartog Committee (1929)"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Concept test: which 1952–53 commission examined secondary education in India and recommended multipurpose schools and diversified courses?",
+        "opts": [
+          "Secondary Education Commission (Mudaliar Commission, 1952–53)",
+          "Radhakrishnan Commission",
+          "Sargent Plan",
+          "Sadler Commission"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Concept test: which 1964–66 commission analyzed 'Education and National Development' across all stages of Indian education?",
+        "opts": [
+          "Indian Education Commission (Kothari Commission, 1964–66)",
+          "Macaulay Minute",
+          "Charter Act of 1813",
+          "Lee Commission"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Concept test: which constitutional amendment (1976) shifted 'Education' to the Concurrent List of the Indian Constitution?",
+        "opts": [
+          "Forty-Second (42nd) Amendment Act, 1976",
+          "Forty-Fourth (44th) Amendment Act, 1978",
+          "Eighty-Sixth (86th) Amendment Act, 2002",
+          "First Amendment Act, 1951"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Concept test: which constitutional provision and act established free and compulsory elementary education (ages 6–14) as a Fundamental Right?",
+        "opts": [
+          "Article 21A (via 86th Amendment, 2002) and the RTE Act, 2009",
+          "Article 370 alone",
+          "Article 356 alone",
+          "Ninth Schedule alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Concept test: what was the integrated school education scheme launched in 2018 combining SSA, RMSA, and Teacher Education?",
+        "opts": [
+          "Samagra Shiksha",
+          "Operation Blackboard alone",
+          "District Primary Education Programme alone",
+          "National Literacy Mission alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Concept test: what does 'FLN' stand for in contemporary Indian school education?",
+        "opts": [
+          "Foundational Literacy and Numeracy",
+          "Federal Language Network",
+          "Final Learning Note",
+          "Faculty Licensing Norm"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Concept test: what is the role of 'NAAC' in Indian higher education?",
+        "opts": [
+          "Assessing and accrediting higher education institutions on quality standards and criteria",
+          "Setting railway freight rates",
+          "Conducting Class 1 board exams",
+          "Issuing passports"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Concept test: what does 'NIRF' provide in Indian higher education?",
+        "opts": [
+          "A framework ranking higher education institutions across parameters like teaching/learning, research, outcomes, outreach, and perception",
+          "A list of national parks",
+          "A tax filing portal",
+          "A weather forecast"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Concept test: what is the 'Academic Bank of Credits (ABC)' designed to support?",
+        "opts": [
+          "Digital storage, transfer, and redemption of academic credits across recognized institutions",
+          "Commercial housing loans",
+          "Antique coin auctions",
+          "Sports ticket sales"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "23": [
+      {
+        "q": "Analytical check: which 1948–49 commission in independent India focused on university and higher education reform?",
+        "opts": [
+          "University Education Commission (Radhakrishnan Commission, 1948–49)",
+          "Hunter Commission (1882)",
+          "Wood's Despatch (1854)",
+          "Hartog Committee (1929)"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Analytical check: which 1952–53 commission examined secondary education in India and recommended multipurpose schools and diversified courses?",
+        "opts": [
+          "Secondary Education Commission (Mudaliar Commission, 1952–53)",
+          "Radhakrishnan Commission",
+          "Sargent Plan",
+          "Sadler Commission"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Analytical check: which 1964–66 commission analyzed 'Education and National Development' across all stages of Indian education?",
+        "opts": [
+          "Indian Education Commission (Kothari Commission, 1964–66)",
+          "Macaulay Minute",
+          "Charter Act of 1813",
+          "Lee Commission"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Analytical check: which constitutional amendment (1976) shifted 'Education' to the Concurrent List of the Indian Constitution?",
+        "opts": [
+          "Forty-Second (42nd) Amendment Act, 1976",
+          "Forty-Fourth (44th) Amendment Act, 1978",
+          "Eighty-Sixth (86th) Amendment Act, 2002",
+          "First Amendment Act, 1951"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Analytical check: which constitutional provision and act established free and compulsory elementary education (ages 6–14) as a Fundamental Right?",
+        "opts": [
+          "Article 21A (via 86th Amendment, 2002) and the RTE Act, 2009",
+          "Article 370 alone",
+          "Article 356 alone",
+          "Ninth Schedule alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Analytical check: what was the integrated school education scheme launched in 2018 combining SSA, RMSA, and Teacher Education?",
+        "opts": [
+          "Samagra Shiksha",
+          "Operation Blackboard alone",
+          "District Primary Education Programme alone",
+          "National Literacy Mission alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Analytical check: what does 'FLN' stand for in contemporary Indian school education?",
+        "opts": [
+          "Foundational Literacy and Numeracy",
+          "Federal Language Network",
+          "Final Learning Note",
+          "Faculty Licensing Norm"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Analytical check: what is the role of 'NAAC' in Indian higher education?",
+        "opts": [
+          "Assessing and accrediting higher education institutions on quality standards and criteria",
+          "Setting railway freight rates",
+          "Conducting Class 1 board exams",
+          "Issuing passports"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Analytical check: what does 'NIRF' provide in Indian higher education?",
+        "opts": [
+          "A framework ranking higher education institutions across parameters like teaching/learning, research, outcomes, outreach, and perception",
+          "A list of national parks",
+          "A tax filing portal",
+          "A weather forecast"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Analytical check: what is the 'Academic Bank of Credits (ABC)' designed to support?",
+        "opts": [
+          "Digital storage, transfer, and redemption of academic credits across recognized institutions",
+          "Commercial housing loans",
+          "Antique coin auctions",
+          "Sports ticket sales"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "24": [
+      {
+        "q": "Exam drill: which 1948–49 commission in independent India focused on university and higher education reform?",
+        "opts": [
+          "University Education Commission (Radhakrishnan Commission, 1948–49)",
+          "Hunter Commission (1882)",
+          "Wood's Despatch (1854)",
+          "Hartog Committee (1929)"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Exam drill: which 1952–53 commission examined secondary education in India and recommended multipurpose schools and diversified courses?",
+        "opts": [
+          "Secondary Education Commission (Mudaliar Commission, 1952–53)",
+          "Radhakrishnan Commission",
+          "Sargent Plan",
+          "Sadler Commission"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Exam drill: which 1964–66 commission analyzed 'Education and National Development' across all stages of Indian education?",
+        "opts": [
+          "Indian Education Commission (Kothari Commission, 1964–66)",
+          "Macaulay Minute",
+          "Charter Act of 1813",
+          "Lee Commission"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Exam drill: which constitutional amendment (1976) shifted 'Education' to the Concurrent List of the Indian Constitution?",
+        "opts": [
+          "Forty-Second (42nd) Amendment Act, 1976",
+          "Forty-Fourth (44th) Amendment Act, 1978",
+          "Eighty-Sixth (86th) Amendment Act, 2002",
+          "First Amendment Act, 1951"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Exam drill: which constitutional provision and act established free and compulsory elementary education (ages 6–14) as a Fundamental Right?",
+        "opts": [
+          "Article 21A (via 86th Amendment, 2002) and the RTE Act, 2009",
+          "Article 370 alone",
+          "Article 356 alone",
+          "Ninth Schedule alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Exam drill: what was the integrated school education scheme launched in 2018 combining SSA, RMSA, and Teacher Education?",
+        "opts": [
+          "Samagra Shiksha",
+          "Operation Blackboard alone",
+          "District Primary Education Programme alone",
+          "National Literacy Mission alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Exam drill: what does 'FLN' stand for in contemporary Indian school education?",
+        "opts": [
+          "Foundational Literacy and Numeracy",
+          "Federal Language Network",
+          "Final Learning Note",
+          "Faculty Licensing Norm"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Exam drill: what is the role of 'NAAC' in Indian higher education?",
+        "opts": [
+          "Assessing and accrediting higher education institutions on quality standards and criteria",
+          "Setting railway freight rates",
+          "Conducting Class 1 board exams",
+          "Issuing passports"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Exam drill: what does 'NIRF' provide in Indian higher education?",
+        "opts": [
+          "A framework ranking higher education institutions across parameters like teaching/learning, research, outcomes, outreach, and perception",
+          "A list of national parks",
+          "A tax filing portal",
+          "A weather forecast"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Exam drill: what is the 'Academic Bank of Credits (ABC)' designed to support?",
+        "opts": [
+          "Digital storage, transfer, and redemption of academic credits across recognized institutions",
+          "Commercial housing loans",
+          "Antique coin auctions",
+          "Sports ticket sales"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "25": [
+      {
+        "q": "Final set item: which 1948–49 commission in independent India focused on university and higher education reform?",
+        "opts": [
+          "University Education Commission (Radhakrishnan Commission, 1948–49)",
+          "Hunter Commission (1882)",
+          "Wood's Despatch (1854)",
+          "Hartog Committee (1929)"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Final set item: which 1952–53 commission examined secondary education in India and recommended multipurpose schools and diversified courses?",
+        "opts": [
+          "Secondary Education Commission (Mudaliar Commission, 1952–53)",
+          "Radhakrishnan Commission",
+          "Sargent Plan",
+          "Sadler Commission"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Final set item: which 1964–66 commission analyzed 'Education and National Development' across all stages of Indian education?",
+        "opts": [
+          "Indian Education Commission (Kothari Commission, 1964–66)",
+          "Macaulay Minute",
+          "Charter Act of 1813",
+          "Lee Commission"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Final set item: which constitutional amendment (1976) shifted 'Education' to the Concurrent List of the Indian Constitution?",
+        "opts": [
+          "Forty-Second (42nd) Amendment Act, 1976",
+          "Forty-Fourth (44th) Amendment Act, 1978",
+          "Eighty-Sixth (86th) Amendment Act, 2002",
+          "First Amendment Act, 1951"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Final set item: which constitutional provision and act established free and compulsory elementary education (ages 6–14) as a Fundamental Right?",
+        "opts": [
+          "Article 21A (via 86th Amendment, 2002) and the RTE Act, 2009",
+          "Article 370 alone",
+          "Article 356 alone",
+          "Ninth Schedule alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Final set item: what was the integrated school education scheme launched in 2018 combining SSA, RMSA, and Teacher Education?",
+        "opts": [
+          "Samagra Shiksha",
+          "Operation Blackboard alone",
+          "District Primary Education Programme alone",
+          "National Literacy Mission alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Final set item: what does 'FLN' stand for in contemporary Indian school education?",
+        "opts": [
+          "Foundational Literacy and Numeracy",
+          "Federal Language Network",
+          "Final Learning Note",
+          "Faculty Licensing Norm"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Final set item: what is the role of 'NAAC' in Indian higher education?",
+        "opts": [
+          "Assessing and accrediting higher education institutions on quality standards and criteria",
+          "Setting railway freight rates",
+          "Conducting Class 1 board exams",
+          "Issuing passports"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Final set item: what does 'NIRF' provide in Indian higher education?",
+        "opts": [
+          "A framework ranking higher education institutions across parameters like teaching/learning, research, outcomes, outreach, and perception",
+          "A list of national parks",
+          "A tax filing portal",
+          "A weather forecast"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Final set item: what is the 'Academic Bank of Credits (ABC)' designed to support?",
+        "opts": [
+          "Digital storage, transfer, and redemption of academic credits across recognized institutions",
+          "Commercial housing loans",
+          "Antique coin auctions",
+          "Sports ticket sales"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ]
+  }
+}

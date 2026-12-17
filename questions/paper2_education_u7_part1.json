@@ -1,0 +1,2808 @@
+{
+  "app": "RKS study (UGC/NET/JRF)",
+  "paperKey": "paper2_education",
+  "unitNumber": 7,
+  "unitTitle": "Education Unit 7 — Part 1 (Sets 1–25)",
+  "sets": {
+    "1": [
+      {
+        "q": "Concept check: which instructional framework organizes teaching around nine sequential events from gaining attention to enhancing retention and transfer?",
+        "opts": [
+          "Gagné's Nine Events of Instruction",
+          "Skinner's Operant Box",
+          "Freud's Topographic Model",
+          "Maslow's Need Hierarchy"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Concept check: what is the core principle of 'Differentiated Instruction' in a heterogeneous classroom?",
+        "opts": [
+          "Adapting content, process, product, or learning environment to address varied learner readiness, interests, and profiles",
+          "Giving identical tasks to every student regardless of readiness",
+          "Testing only rote memorization",
+          "Separating students permanently by test score"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Concept check: in 'Cooperative Learning', which element ensures every team member remains individually answerable for learning and contribution?",
+        "opts": [
+          "Individual accountability (alongside positive interdependence)",
+          "Silent individual work without shared goals",
+          "One student doing all work for others",
+          "Secret competition among teammates"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Concept check: what is 'Flipped Classroom' instruction primarily designed to achieve?",
+        "opts": [
+          "Engaging with foundational instruction outside class and using class time for interactive discussion, problem-solving, and guided application",
+          "Replacing teachers with printed handouts alone",
+          "Avoiding all student questions in class",
+          "Conducting surprise tests every ten minutes"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Concept check: what is 'Blended Learning' in instructional practice?",
+        "opts": [
+          "Purposefully integrating face-to-face classroom teaching with structured online/digital learning components",
+          "Mixing two unrelated subjects in one lecture",
+          "Teaching without lesson objectives",
+          "Using only offline chalkboards forever"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Concept check: in classroom questioning, what does Mary Budd Rowe's concept of 'Wait Time' emphasize?",
+        "opts": [
+          "Allowing a deliberate pause after asking a question or receiving a response so learners can think and give fuller answers",
+          "Rushing to answer your own question in one second",
+          "Ending class early whenever students stay quiet",
+          "Skipping open-ended questions"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Concept check: what distinguishes 'Diagnostic Assessment' from 'Summative Assessment'?",
+        "opts": [
+          "Diagnostic assessment identifies specific learning gaps or misconceptions before/during instruction to guide remediation, whereas summative evaluates achievement at the end of a unit/term",
+          "Diagnostic assessment is only for final promotion certificates",
+          "Summative assessment happens only at the start of a lesson",
+          "Both serve identical timing and feedback purposes"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Concept check: what is the primary role of a 'Rubric' in performance or project assessment?",
+        "opts": [
+          "Specifying explicit criteria and performance level descriptors for consistent, transparent evaluation of complex work",
+          "Recording daily student attendance",
+          "Assigning random letter grades",
+          "Replacing learning objectives"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Concept check: what does 'Criterion-Referenced Assessment' measure an examinee against?",
+        "opts": [
+          "Explicitly defined learning standards or criteria regardless of how peers perform",
+          "Rank order within a single classroom curve alone",
+          "Age in months alone",
+          "Speed of handwriting alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Concept check: why is 'Constructive Feedback' effective for student learning?",
+        "opts": [
+          "It is timely, specific, and actionable—helping learners see current progress, pinpoint errors, and plan next steps",
+          "It uses vague praise or harsh criticism without guidance",
+          "It is delayed until after graduation",
+          "It hides mistakes from learners"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "2": [
+      {
+        "q": "Exam focus: which instructional framework organizes teaching around nine sequential events from gaining attention to enhancing retention and transfer?",
+        "opts": [
+          "Gagné's Nine Events of Instruction",
+          "Skinner's Operant Box",
+          "Freud's Topographic Model",
+          "Maslow's Need Hierarchy"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Exam focus: what is the core principle of 'Differentiated Instruction' in a heterogeneous classroom?",
+        "opts": [
+          "Adapting content, process, product, or learning environment to address varied learner readiness, interests, and profiles",
+          "Giving identical tasks to every student regardless of readiness",
+          "Testing only rote memorization",
+          "Separating students permanently by test score"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Exam focus: in 'Cooperative Learning', which element ensures every team member remains individually answerable for learning and contribution?",
+        "opts": [
+          "Individual accountability (alongside positive interdependence)",
+          "Silent individual work without shared goals",
+          "One student doing all work for others",
+          "Secret competition among teammates"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Exam focus: what is 'Flipped Classroom' instruction primarily designed to achieve?",
+        "opts": [
+          "Engaging with foundational instruction outside class and using class time for interactive discussion, problem-solving, and guided application",
+          "Replacing teachers with printed handouts alone",
+          "Avoiding all student questions in class",
+          "Conducting surprise tests every ten minutes"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Exam focus: what is 'Blended Learning' in instructional practice?",
+        "opts": [
+          "Purposefully integrating face-to-face classroom teaching with structured online/digital learning components",
+          "Mixing two unrelated subjects in one lecture",
+          "Teaching without lesson objectives",
+          "Using only offline chalkboards forever"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Exam focus: in classroom questioning, what does Mary Budd Rowe's concept of 'Wait Time' emphasize?",
+        "opts": [
+          "Allowing a deliberate pause after asking a question or receiving a response so learners can think and give fuller answers",
+          "Rushing to answer your own question in one second",
+          "Ending class early whenever students stay quiet",
+          "Skipping open-ended questions"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Exam focus: what distinguishes 'Diagnostic Assessment' from 'Summative Assessment'?",
+        "opts": [
+          "Diagnostic assessment identifies specific learning gaps or misconceptions before/during instruction to guide remediation, whereas summative evaluates achievement at the end of a unit/term",
+          "Diagnostic assessment is only for final promotion certificates",
+          "Summative assessment happens only at the start of a lesson",
+          "Both serve identical timing and feedback purposes"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Exam focus: what is the primary role of a 'Rubric' in performance or project assessment?",
+        "opts": [
+          "Specifying explicit criteria and performance level descriptors for consistent, transparent evaluation of complex work",
+          "Recording daily student attendance",
+          "Assigning random letter grades",
+          "Replacing learning objectives"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Exam focus: what does 'Criterion-Referenced Assessment' measure an examinee against?",
+        "opts": [
+          "Explicitly defined learning standards or criteria regardless of how peers perform",
+          "Rank order within a single classroom curve alone",
+          "Age in months alone",
+          "Speed of handwriting alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Exam focus: why is 'Constructive Feedback' effective for student learning?",
+        "opts": [
+          "It is timely, specific, and actionable—helping learners see current progress, pinpoint errors, and plan next steps",
+          "It uses vague praise or harsh criticism without guidance",
+          "It is delayed until after graduation",
+          "It hides mistakes from learners"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "3": [
+      {
+        "q": "Application check: which instructional framework organizes teaching around nine sequential events from gaining attention to enhancing retention and transfer?",
+        "opts": [
+          "Gagné's Nine Events of Instruction",
+          "Skinner's Operant Box",
+          "Freud's Topographic Model",
+          "Maslow's Need Hierarchy"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Application check: what is the core principle of 'Differentiated Instruction' in a heterogeneous classroom?",
+        "opts": [
+          "Adapting content, process, product, or learning environment to address varied learner readiness, interests, and profiles",
+          "Giving identical tasks to every student regardless of readiness",
+          "Testing only rote memorization",
+          "Separating students permanently by test score"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Application check: in 'Cooperative Learning', which element ensures every team member remains individually answerable for learning and contribution?",
+        "opts": [
+          "Individual accountability (alongside positive interdependence)",
+          "Silent individual work without shared goals",
+          "One student doing all work for others",
+          "Secret competition among teammates"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Application check: what is 'Flipped Classroom' instruction primarily designed to achieve?",
+        "opts": [
+          "Engaging with foundational instruction outside class and using class time for interactive discussion, problem-solving, and guided application",
+          "Replacing teachers with printed handouts alone",
+          "Avoiding all student questions in class",
+          "Conducting surprise tests every ten minutes"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Application check: what is 'Blended Learning' in instructional practice?",
+        "opts": [
+          "Purposefully integrating face-to-face classroom teaching with structured online/digital learning components",
+          "Mixing two unrelated subjects in one lecture",
+          "Teaching without lesson objectives",
+          "Using only offline chalkboards forever"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Application check: in classroom questioning, what does Mary Budd Rowe's concept of 'Wait Time' emphasize?",
+        "opts": [
+          "Allowing a deliberate pause after asking a question or receiving a response so learners can think and give fuller answers",
+          "Rushing to answer your own question in one second",
+          "Ending class early whenever students stay quiet",
+          "Skipping open-ended questions"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Application check: what distinguishes 'Diagnostic Assessment' from 'Summative Assessment'?",
+        "opts": [
+          "Diagnostic assessment identifies specific learning gaps or misconceptions before/during instruction to guide remediation, whereas summative evaluates achievement at the end of a unit/term",
+          "Diagnostic assessment is only for final promotion certificates",
+          "Summative assessment happens only at the start of a lesson",
+          "Both serve identical timing and feedback purposes"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Application check: what is the primary role of a 'Rubric' in performance or project assessment?",
+        "opts": [
+          "Specifying explicit criteria and performance level descriptors for consistent, transparent evaluation of complex work",
+          "Recording daily student attendance",
+          "Assigning random letter grades",
+          "Replacing learning objectives"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Application check: what does 'Criterion-Referenced Assessment' measure an examinee against?",
+        "opts": [
+          "Explicitly defined learning standards or criteria regardless of how peers perform",
+          "Rank order within a single classroom curve alone",
+          "Age in months alone",
+          "Speed of handwriting alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Application check: why is 'Constructive Feedback' effective for student learning?",
+        "opts": [
+          "It is timely, specific, and actionable—helping learners see current progress, pinpoint errors, and plan next steps",
+          "It uses vague praise or harsh criticism without guidance",
+          "It is delayed until after graduation",
+          "It hides mistakes from learners"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "4": [
+      {
+        "q": "Theory review: which instructional framework organizes teaching around nine sequential events from gaining attention to enhancing retention and transfer?",
+        "opts": [
+          "Gagné's Nine Events of Instruction",
+          "Skinner's Operant Box",
+          "Freud's Topographic Model",
+          "Maslow's Need Hierarchy"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Theory review: what is the core principle of 'Differentiated Instruction' in a heterogeneous classroom?",
+        "opts": [
+          "Adapting content, process, product, or learning environment to address varied learner readiness, interests, and profiles",
+          "Giving identical tasks to every student regardless of readiness",
+          "Testing only rote memorization",
+          "Separating students permanently by test score"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Theory review: in 'Cooperative Learning', which element ensures every team member remains individually answerable for learning and contribution?",
+        "opts": [
+          "Individual accountability (alongside positive interdependence)",
+          "Silent individual work without shared goals",
+          "One student doing all work for others",
+          "Secret competition among teammates"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Theory review: what is 'Flipped Classroom' instruction primarily designed to achieve?",
+        "opts": [
+          "Engaging with foundational instruction outside class and using class time for interactive discussion, problem-solving, and guided application",
+          "Replacing teachers with printed handouts alone",
+          "Avoiding all student questions in class",
+          "Conducting surprise tests every ten minutes"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Theory review: what is 'Blended Learning' in instructional practice?",
+        "opts": [
+          "Purposefully integrating face-to-face classroom teaching with structured online/digital learning components",
+          "Mixing two unrelated subjects in one lecture",
+          "Teaching without lesson objectives",
+          "Using only offline chalkboards forever"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Theory review: in classroom questioning, what does Mary Budd Rowe's concept of 'Wait Time' emphasize?",
+        "opts": [
+          "Allowing a deliberate pause after asking a question or receiving a response so learners can think and give fuller answers",
+          "Rushing to answer your own question in one second",
+          "Ending class early whenever students stay quiet",
+          "Skipping open-ended questions"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Theory review: what distinguishes 'Diagnostic Assessment' from 'Summative Assessment'?",
+        "opts": [
+          "Diagnostic assessment identifies specific learning gaps or misconceptions before/during instruction to guide remediation, whereas summative evaluates achievement at the end of a unit/term",
+          "Diagnostic assessment is only for final promotion certificates",
+          "Summative assessment happens only at the start of a lesson",
+          "Both serve identical timing and feedback purposes"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Theory review: what is the primary role of a 'Rubric' in performance or project assessment?",
+        "opts": [
+          "Specifying explicit criteria and performance level descriptors for consistent, transparent evaluation of complex work",
+          "Recording daily student attendance",
+          "Assigning random letter grades",
+          "Replacing learning objectives"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Theory review: what does 'Criterion-Referenced Assessment' measure an examinee against?",
+        "opts": [
+          "Explicitly defined learning standards or criteria regardless of how peers perform",
+          "Rank order within a single classroom curve alone",
+          "Age in months alone",
+          "Speed of handwriting alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Theory review: why is 'Constructive Feedback' effective for student learning?",
+        "opts": [
+          "It is timely, specific, and actionable—helping learners see current progress, pinpoint errors, and plan next steps",
+          "It uses vague praise or harsh criticism without guidance",
+          "It is delayed until after graduation",
+          "It hides mistakes from learners"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "5": [
+      {
+        "q": "Distinction item: which instructional framework organizes teaching around nine sequential events from gaining attention to enhancing retention and transfer?",
+        "opts": [
+          "Gagné's Nine Events of Instruction",
+          "Skinner's Operant Box",
+          "Freud's Topographic Model",
+          "Maslow's Need Hierarchy"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Distinction item: what is the core principle of 'Differentiated Instruction' in a heterogeneous classroom?",
+        "opts": [
+          "Adapting content, process, product, or learning environment to address varied learner readiness, interests, and profiles",
+          "Giving identical tasks to every student regardless of readiness",
+          "Testing only rote memorization",
+          "Separating students permanently by test score"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Distinction item: in 'Cooperative Learning', which element ensures every team member remains individually answerable for learning and contribution?",
+        "opts": [
+          "Individual accountability (alongside positive interdependence)",
+          "Silent individual work without shared goals",
+          "One student doing all work for others",
+          "Secret competition among teammates"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Distinction item: what is 'Flipped Classroom' instruction primarily designed to achieve?",
+        "opts": [
+          "Engaging with foundational instruction outside class and using class time for interactive discussion, problem-solving, and guided application",
+          "Replacing teachers with printed handouts alone",
+          "Avoiding all student questions in class",
+          "Conducting surprise tests every ten minutes"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Distinction item: what is 'Blended Learning' in instructional practice?",
+        "opts": [
+          "Purposefully integrating face-to-face classroom teaching with structured online/digital learning components",
+          "Mixing two unrelated subjects in one lecture",
+          "Teaching without lesson objectives",
+          "Using only offline chalkboards forever"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Distinction item: in classroom questioning, what does Mary Budd Rowe's concept of 'Wait Time' emphasize?",
+        "opts": [
+          "Allowing a deliberate pause after asking a question or receiving a response so learners can think and give fuller answers",
+          "Rushing to answer your own question in one second",
+          "Ending class early whenever students stay quiet",
+          "Skipping open-ended questions"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Distinction item: what distinguishes 'Diagnostic Assessment' from 'Summative Assessment'?",
+        "opts": [
+          "Diagnostic assessment identifies specific learning gaps or misconceptions before/during instruction to guide remediation, whereas summative evaluates achievement at the end of a unit/term",
+          "Diagnostic assessment is only for final promotion certificates",
+          "Summative assessment happens only at the start of a lesson",
+          "Both serve identical timing and feedback purposes"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Distinction item: what is the primary role of a 'Rubric' in performance or project assessment?",
+        "opts": [
+          "Specifying explicit criteria and performance level descriptors for consistent, transparent evaluation of complex work",
+          "Recording daily student attendance",
+          "Assigning random letter grades",
+          "Replacing learning objectives"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Distinction item: what does 'Criterion-Referenced Assessment' measure an examinee against?",
+        "opts": [
+          "Explicitly defined learning standards or criteria regardless of how peers perform",
+          "Rank order within a single classroom curve alone",
+          "Age in months alone",
+          "Speed of handwriting alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Distinction item: why is 'Constructive Feedback' effective for student learning?",
+        "opts": [
+          "It is timely, specific, and actionable—helping learners see current progress, pinpoint errors, and plan next steps",
+          "It uses vague praise or harsh criticism without guidance",
+          "It is delayed until after graduation",
+          "It hides mistakes from learners"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "6": [
+      {
+        "q": "Classroom link: which instructional framework organizes teaching around nine sequential events from gaining attention to enhancing retention and transfer?",
+        "opts": [
+          "Gagné's Nine Events of Instruction",
+          "Skinner's Operant Box",
+          "Freud's Topographic Model",
+          "Maslow's Need Hierarchy"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Classroom link: what is the core principle of 'Differentiated Instruction' in a heterogeneous classroom?",
+        "opts": [
+          "Adapting content, process, product, or learning environment to address varied learner readiness, interests, and profiles",
+          "Giving identical tasks to every student regardless of readiness",
+          "Testing only rote memorization",
+          "Separating students permanently by test score"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Classroom link: in 'Cooperative Learning', which element ensures every team member remains individually answerable for learning and contribution?",
+        "opts": [
+          "Individual accountability (alongside positive interdependence)",
+          "Silent individual work without shared goals",
+          "One student doing all work for others",
+          "Secret competition among teammates"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Classroom link: what is 'Flipped Classroom' instruction primarily designed to achieve?",
+        "opts": [
+          "Engaging with foundational instruction outside class and using class time for interactive discussion, problem-solving, and guided application",
+          "Replacing teachers with printed handouts alone",
+          "Avoiding all student questions in class",
+          "Conducting surprise tests every ten minutes"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Classroom link: what is 'Blended Learning' in instructional practice?",
+        "opts": [
+          "Purposefully integrating face-to-face classroom teaching with structured online/digital learning components",
+          "Mixing two unrelated subjects in one lecture",
+          "Teaching without lesson objectives",
+          "Using only offline chalkboards forever"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Classroom link: in classroom questioning, what does Mary Budd Rowe's concept of 'Wait Time' emphasize?",
+        "opts": [
+          "Allowing a deliberate pause after asking a question or receiving a response so learners can think and give fuller answers",
+          "Rushing to answer your own question in one second",
+          "Ending class early whenever students stay quiet",
+          "Skipping open-ended questions"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Classroom link: what distinguishes 'Diagnostic Assessment' from 'Summative Assessment'?",
+        "opts": [
+          "Diagnostic assessment identifies specific learning gaps or misconceptions before/during instruction to guide remediation, whereas summative evaluates achievement at the end of a unit/term",
+          "Diagnostic assessment is only for final promotion certificates",
+          "Summative assessment happens only at the start of a lesson",
+          "Both serve identical timing and feedback purposes"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Classroom link: what is the primary role of a 'Rubric' in performance or project assessment?",
+        "opts": [
+          "Specifying explicit criteria and performance level descriptors for consistent, transparent evaluation of complex work",
+          "Recording daily student attendance",
+          "Assigning random letter grades",
+          "Replacing learning objectives"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Classroom link: what does 'Criterion-Referenced Assessment' measure an examinee against?",
+        "opts": [
+          "Explicitly defined learning standards or criteria regardless of how peers perform",
+          "Rank order within a single classroom curve alone",
+          "Age in months alone",
+          "Speed of handwriting alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Classroom link: why is 'Constructive Feedback' effective for student learning?",
+        "opts": [
+          "It is timely, specific, and actionable—helping learners see current progress, pinpoint errors, and plan next steps",
+          "It uses vague praise or harsh criticism without guidance",
+          "It is delayed until after graduation",
+          "It hides mistakes from learners"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "7": [
+      {
+        "q": "Foundation check: which instructional framework organizes teaching around nine sequential events from gaining attention to enhancing retention and transfer?",
+        "opts": [
+          "Gagné's Nine Events of Instruction",
+          "Skinner's Operant Box",
+          "Freud's Topographic Model",
+          "Maslow's Need Hierarchy"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Foundation check: what is the core principle of 'Differentiated Instruction' in a heterogeneous classroom?",
+        "opts": [
+          "Adapting content, process, product, or learning environment to address varied learner readiness, interests, and profiles",
+          "Giving identical tasks to every student regardless of readiness",
+          "Testing only rote memorization",
+          "Separating students permanently by test score"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Foundation check: in 'Cooperative Learning', which element ensures every team member remains individually answerable for learning and contribution?",
+        "opts": [
+          "Individual accountability (alongside positive interdependence)",
+          "Silent individual work without shared goals",
+          "One student doing all work for others",
+          "Secret competition among teammates"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Foundation check: what is 'Flipped Classroom' instruction primarily designed to achieve?",
+        "opts": [
+          "Engaging with foundational instruction outside class and using class time for interactive discussion, problem-solving, and guided application",
+          "Replacing teachers with printed handouts alone",
+          "Avoiding all student questions in class",
+          "Conducting surprise tests every ten minutes"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Foundation check: what is 'Blended Learning' in instructional practice?",
+        "opts": [
+          "Purposefully integrating face-to-face classroom teaching with structured online/digital learning components",
+          "Mixing two unrelated subjects in one lecture",
+          "Teaching without lesson objectives",
+          "Using only offline chalkboards forever"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Foundation check: in classroom questioning, what does Mary Budd Rowe's concept of 'Wait Time' emphasize?",
+        "opts": [
+          "Allowing a deliberate pause after asking a question or receiving a response so learners can think and give fuller answers",
+          "Rushing to answer your own question in one second",
+          "Ending class early whenever students stay quiet",
+          "Skipping open-ended questions"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Foundation check: what distinguishes 'Diagnostic Assessment' from 'Summative Assessment'?",
+        "opts": [
+          "Diagnostic assessment identifies specific learning gaps or misconceptions before/during instruction to guide remediation, whereas summative evaluates achievement at the end of a unit/term",
+          "Diagnostic assessment is only for final promotion certificates",
+          "Summative assessment happens only at the start of a lesson",
+          "Both serve identical timing and feedback purposes"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Foundation check: what is the primary role of a 'Rubric' in performance or project assessment?",
+        "opts": [
+          "Specifying explicit criteria and performance level descriptors for consistent, transparent evaluation of complex work",
+          "Recording daily student attendance",
+          "Assigning random letter grades",
+          "Replacing learning objectives"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Foundation check: what does 'Criterion-Referenced Assessment' measure an examinee against?",
+        "opts": [
+          "Explicitly defined learning standards or criteria regardless of how peers perform",
+          "Rank order within a single classroom curve alone",
+          "Age in months alone",
+          "Speed of handwriting alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Foundation check: why is 'Constructive Feedback' effective for student learning?",
+        "opts": [
+          "It is timely, specific, and actionable—helping learners see current progress, pinpoint errors, and plan next steps",
+          "It uses vague praise or harsh criticism without guidance",
+          "It is delayed until after graduation",
+          "It hides mistakes from learners"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "8": [
+      {
+        "q": "Recall test: which instructional framework organizes teaching around nine sequential events from gaining attention to enhancing retention and transfer?",
+        "opts": [
+          "Gagné's Nine Events of Instruction",
+          "Skinner's Operant Box",
+          "Freud's Topographic Model",
+          "Maslow's Need Hierarchy"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Recall test: what is the core principle of 'Differentiated Instruction' in a heterogeneous classroom?",
+        "opts": [
+          "Adapting content, process, product, or learning environment to address varied learner readiness, interests, and profiles",
+          "Giving identical tasks to every student regardless of readiness",
+          "Testing only rote memorization",
+          "Separating students permanently by test score"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Recall test: in 'Cooperative Learning', which element ensures every team member remains individually answerable for learning and contribution?",
+        "opts": [
+          "Individual accountability (alongside positive interdependence)",
+          "Silent individual work without shared goals",
+          "One student doing all work for others",
+          "Secret competition among teammates"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Recall test: what is 'Flipped Classroom' instruction primarily designed to achieve?",
+        "opts": [
+          "Engaging with foundational instruction outside class and using class time for interactive discussion, problem-solving, and guided application",
+          "Replacing teachers with printed handouts alone",
+          "Avoiding all student questions in class",
+          "Conducting surprise tests every ten minutes"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Recall test: what is 'Blended Learning' in instructional practice?",
+        "opts": [
+          "Purposefully integrating face-to-face classroom teaching with structured online/digital learning components",
+          "Mixing two unrelated subjects in one lecture",
+          "Teaching without lesson objectives",
+          "Using only offline chalkboards forever"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Recall test: in classroom questioning, what does Mary Budd Rowe's concept of 'Wait Time' emphasize?",
+        "opts": [
+          "Allowing a deliberate pause after asking a question or receiving a response so learners can think and give fuller answers",
+          "Rushing to answer your own question in one second",
+          "Ending class early whenever students stay quiet",
+          "Skipping open-ended questions"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Recall test: what distinguishes 'Diagnostic Assessment' from 'Summative Assessment'?",
+        "opts": [
+          "Diagnostic assessment identifies specific learning gaps or misconceptions before/during instruction to guide remediation, whereas summative evaluates achievement at the end of a unit/term",
+          "Diagnostic assessment is only for final promotion certificates",
+          "Summative assessment happens only at the start of a lesson",
+          "Both serve identical timing and feedback purposes"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Recall test: what is the primary role of a 'Rubric' in performance or project assessment?",
+        "opts": [
+          "Specifying explicit criteria and performance level descriptors for consistent, transparent evaluation of complex work",
+          "Recording daily student attendance",
+          "Assigning random letter grades",
+          "Replacing learning objectives"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Recall test: what does 'Criterion-Referenced Assessment' measure an examinee against?",
+        "opts": [
+          "Explicitly defined learning standards or criteria regardless of how peers perform",
+          "Rank order within a single classroom curve alone",
+          "Age in months alone",
+          "Speed of handwriting alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Recall test: why is 'Constructive Feedback' effective for student learning?",
+        "opts": [
+          "It is timely, specific, and actionable—helping learners see current progress, pinpoint errors, and plan next steps",
+          "It uses vague praise or harsh criticism without guidance",
+          "It is delayed until after graduation",
+          "It hides mistakes from learners"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "9": [
+      {
+        "q": "Revision item: which instructional framework organizes teaching around nine sequential events from gaining attention to enhancing retention and transfer?",
+        "opts": [
+          "Gagné's Nine Events of Instruction",
+          "Skinner's Operant Box",
+          "Freud's Topographic Model",
+          "Maslow's Need Hierarchy"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Revision item: what is the core principle of 'Differentiated Instruction' in a heterogeneous classroom?",
+        "opts": [
+          "Adapting content, process, product, or learning environment to address varied learner readiness, interests, and profiles",
+          "Giving identical tasks to every student regardless of readiness",
+          "Testing only rote memorization",
+          "Separating students permanently by test score"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Revision item: in 'Cooperative Learning', which element ensures every team member remains individually answerable for learning and contribution?",
+        "opts": [
+          "Individual accountability (alongside positive interdependence)",
+          "Silent individual work without shared goals",
+          "One student doing all work for others",
+          "Secret competition among teammates"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Revision item: what is 'Flipped Classroom' instruction primarily designed to achieve?",
+        "opts": [
+          "Engaging with foundational instruction outside class and using class time for interactive discussion, problem-solving, and guided application",
+          "Replacing teachers with printed handouts alone",
+          "Avoiding all student questions in class",
+          "Conducting surprise tests every ten minutes"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Revision item: what is 'Blended Learning' in instructional practice?",
+        "opts": [
+          "Purposefully integrating face-to-face classroom teaching with structured online/digital learning components",
+          "Mixing two unrelated subjects in one lecture",
+          "Teaching without lesson objectives",
+          "Using only offline chalkboards forever"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Revision item: in classroom questioning, what does Mary Budd Rowe's concept of 'Wait Time' emphasize?",
+        "opts": [
+          "Allowing a deliberate pause after asking a question or receiving a response so learners can think and give fuller answers",
+          "Rushing to answer your own question in one second",
+          "Ending class early whenever students stay quiet",
+          "Skipping open-ended questions"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Revision item: what distinguishes 'Diagnostic Assessment' from 'Summative Assessment'?",
+        "opts": [
+          "Diagnostic assessment identifies specific learning gaps or misconceptions before/during instruction to guide remediation, whereas summative evaluates achievement at the end of a unit/term",
+          "Diagnostic assessment is only for final promotion certificates",
+          "Summative assessment happens only at the start of a lesson",
+          "Both serve identical timing and feedback purposes"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Revision item: what is the primary role of a 'Rubric' in performance or project assessment?",
+        "opts": [
+          "Specifying explicit criteria and performance level descriptors for consistent, transparent evaluation of complex work",
+          "Recording daily student attendance",
+          "Assigning random letter grades",
+          "Replacing learning objectives"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Revision item: what does 'Criterion-Referenced Assessment' measure an examinee against?",
+        "opts": [
+          "Explicitly defined learning standards or criteria regardless of how peers perform",
+          "Rank order within a single classroom curve alone",
+          "Age in months alone",
+          "Speed of handwriting alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Revision item: why is 'Constructive Feedback' effective for student learning?",
+        "opts": [
+          "It is timely, specific, and actionable—helping learners see current progress, pinpoint errors, and plan next steps",
+          "It uses vague praise or harsh criticism without guidance",
+          "It is delayed until after graduation",
+          "It hides mistakes from learners"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "10": [
+      {
+        "q": "JRF drill: which instructional framework organizes teaching around nine sequential events from gaining attention to enhancing retention and transfer?",
+        "opts": [
+          "Gagné's Nine Events of Instruction",
+          "Skinner's Operant Box",
+          "Freud's Topographic Model",
+          "Maslow's Need Hierarchy"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "JRF drill: what is the core principle of 'Differentiated Instruction' in a heterogeneous classroom?",
+        "opts": [
+          "Adapting content, process, product, or learning environment to address varied learner readiness, interests, and profiles",
+          "Giving identical tasks to every student regardless of readiness",
+          "Testing only rote memorization",
+          "Separating students permanently by test score"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "JRF drill: in 'Cooperative Learning', which element ensures every team member remains individually answerable for learning and contribution?",
+        "opts": [
+          "Individual accountability (alongside positive interdependence)",
+          "Silent individual work without shared goals",
+          "One student doing all work for others",
+          "Secret competition among teammates"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "JRF drill: what is 'Flipped Classroom' instruction primarily designed to achieve?",
+        "opts": [
+          "Engaging with foundational instruction outside class and using class time for interactive discussion, problem-solving, and guided application",
+          "Replacing teachers with printed handouts alone",
+          "Avoiding all student questions in class",
+          "Conducting surprise tests every ten minutes"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "JRF drill: what is 'Blended Learning' in instructional practice?",
+        "opts": [
+          "Purposefully integrating face-to-face classroom teaching with structured online/digital learning components",
+          "Mixing two unrelated subjects in one lecture",
+          "Teaching without lesson objectives",
+          "Using only offline chalkboards forever"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "JRF drill: in classroom questioning, what does Mary Budd Rowe's concept of 'Wait Time' emphasize?",
+        "opts": [
+          "Allowing a deliberate pause after asking a question or receiving a response so learners can think and give fuller answers",
+          "Rushing to answer your own question in one second",
+          "Ending class early whenever students stay quiet",
+          "Skipping open-ended questions"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "JRF drill: what distinguishes 'Diagnostic Assessment' from 'Summative Assessment'?",
+        "opts": [
+          "Diagnostic assessment identifies specific learning gaps or misconceptions before/during instruction to guide remediation, whereas summative evaluates achievement at the end of a unit/term",
+          "Diagnostic assessment is only for final promotion certificates",
+          "Summative assessment happens only at the start of a lesson",
+          "Both serve identical timing and feedback purposes"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "JRF drill: what is the primary role of a 'Rubric' in performance or project assessment?",
+        "opts": [
+          "Specifying explicit criteria and performance level descriptors for consistent, transparent evaluation of complex work",
+          "Recording daily student attendance",
+          "Assigning random letter grades",
+          "Replacing learning objectives"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "JRF drill: what does 'Criterion-Referenced Assessment' measure an examinee against?",
+        "opts": [
+          "Explicitly defined learning standards or criteria regardless of how peers perform",
+          "Rank order within a single classroom curve alone",
+          "Age in months alone",
+          "Speed of handwriting alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "JRF drill: why is 'Constructive Feedback' effective for student learning?",
+        "opts": [
+          "It is timely, specific, and actionable—helping learners see current progress, pinpoint errors, and plan next steps",
+          "It uses vague praise or harsh criticism without guidance",
+          "It is delayed until after graduation",
+          "It hides mistakes from learners"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "11": [
+      {
+        "q": "Mastery check: which instructional framework organizes teaching around nine sequential events from gaining attention to enhancing retention and transfer?",
+        "opts": [
+          "Gagné's Nine Events of Instruction",
+          "Skinner's Operant Box",
+          "Freud's Topographic Model",
+          "Maslow's Need Hierarchy"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Mastery check: what is the core principle of 'Differentiated Instruction' in a heterogeneous classroom?",
+        "opts": [
+          "Adapting content, process, product, or learning environment to address varied learner readiness, interests, and profiles",
+          "Giving identical tasks to every student regardless of readiness",
+          "Testing only rote memorization",
+          "Separating students permanently by test score"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Mastery check: in 'Cooperative Learning', which element ensures every team member remains individually answerable for learning and contribution?",
+        "opts": [
+          "Individual accountability (alongside positive interdependence)",
+          "Silent individual work without shared goals",
+          "One student doing all work for others",
+          "Secret competition among teammates"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Mastery check: what is 'Flipped Classroom' instruction primarily designed to achieve?",
+        "opts": [
+          "Engaging with foundational instruction outside class and using class time for interactive discussion, problem-solving, and guided application",
+          "Replacing teachers with printed handouts alone",
+          "Avoiding all student questions in class",
+          "Conducting surprise tests every ten minutes"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Mastery check: what is 'Blended Learning' in instructional practice?",
+        "opts": [
+          "Purposefully integrating face-to-face classroom teaching with structured online/digital learning components",
+          "Mixing two unrelated subjects in one lecture",
+          "Teaching without lesson objectives",
+          "Using only offline chalkboards forever"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Mastery check: in classroom questioning, what does Mary Budd Rowe's concept of 'Wait Time' emphasize?",
+        "opts": [
+          "Allowing a deliberate pause after asking a question or receiving a response so learners can think and give fuller answers",
+          "Rushing to answer your own question in one second",
+          "Ending class early whenever students stay quiet",
+          "Skipping open-ended questions"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Mastery check: what distinguishes 'Diagnostic Assessment' from 'Summative Assessment'?",
+        "opts": [
+          "Diagnostic assessment identifies specific learning gaps or misconceptions before/during instruction to guide remediation, whereas summative evaluates achievement at the end of a unit/term",
+          "Diagnostic assessment is only for final promotion certificates",
+          "Summative assessment happens only at the start of a lesson",
+          "Both serve identical timing and feedback purposes"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Mastery check: what is the primary role of a 'Rubric' in performance or project assessment?",
+        "opts": [
+          "Specifying explicit criteria and performance level descriptors for consistent, transparent evaluation of complex work",
+          "Recording daily student attendance",
+          "Assigning random letter grades",
+          "Replacing learning objectives"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Mastery check: what does 'Criterion-Referenced Assessment' measure an examinee against?",
+        "opts": [
+          "Explicitly defined learning standards or criteria regardless of how peers perform",
+          "Rank order within a single classroom curve alone",
+          "Age in months alone",
+          "Speed of handwriting alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Mastery check: why is 'Constructive Feedback' effective for student learning?",
+        "opts": [
+          "It is timely, specific, and actionable—helping learners see current progress, pinpoint errors, and plan next steps",
+          "It uses vague praise or harsh criticism without guidance",
+          "It is delayed until after graduation",
+          "It hides mistakes from learners"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "12": [
+      {
+        "q": "Synthesis item: which instructional framework organizes teaching around nine sequential events from gaining attention to enhancing retention and transfer?",
+        "opts": [
+          "Gagné's Nine Events of Instruction",
+          "Skinner's Operant Box",
+          "Freud's Topographic Model",
+          "Maslow's Need Hierarchy"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Synthesis item: what is the core principle of 'Differentiated Instruction' in a heterogeneous classroom?",
+        "opts": [
+          "Adapting content, process, product, or learning environment to address varied learner readiness, interests, and profiles",
+          "Giving identical tasks to every student regardless of readiness",
+          "Testing only rote memorization",
+          "Separating students permanently by test score"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Synthesis item: in 'Cooperative Learning', which element ensures every team member remains individually answerable for learning and contribution?",
+        "opts": [
+          "Individual accountability (alongside positive interdependence)",
+          "Silent individual work without shared goals",
+          "One student doing all work for others",
+          "Secret competition among teammates"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Synthesis item: what is 'Flipped Classroom' instruction primarily designed to achieve?",
+        "opts": [
+          "Engaging with foundational instruction outside class and using class time for interactive discussion, problem-solving, and guided application",
+          "Replacing teachers with printed handouts alone",
+          "Avoiding all student questions in class",
+          "Conducting surprise tests every ten minutes"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Synthesis item: what is 'Blended Learning' in instructional practice?",
+        "opts": [
+          "Purposefully integrating face-to-face classroom teaching with structured online/digital learning components",
+          "Mixing two unrelated subjects in one lecture",
+          "Teaching without lesson objectives",
+          "Using only offline chalkboards forever"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Synthesis item: in classroom questioning, what does Mary Budd Rowe's concept of 'Wait Time' emphasize?",
+        "opts": [
+          "Allowing a deliberate pause after asking a question or receiving a response so learners can think and give fuller answers",
+          "Rushing to answer your own question in one second",
+          "Ending class early whenever students stay quiet",
+          "Skipping open-ended questions"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Synthesis item: what distinguishes 'Diagnostic Assessment' from 'Summative Assessment'?",
+        "opts": [
+          "Diagnostic assessment identifies specific learning gaps or misconceptions before/during instruction to guide remediation, whereas summative evaluates achievement at the end of a unit/term",
+          "Diagnostic assessment is only for final promotion certificates",
+          "Summative assessment happens only at the start of a lesson",
+          "Both serve identical timing and feedback purposes"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Synthesis item: what is the primary role of a 'Rubric' in performance or project assessment?",
+        "opts": [
+          "Specifying explicit criteria and performance level descriptors for consistent, transparent evaluation of complex work",
+          "Recording daily student attendance",
+          "Assigning random letter grades",
+          "Replacing learning objectives"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Synthesis item: what does 'Criterion-Referenced Assessment' measure an examinee against?",
+        "opts": [
+          "Explicitly defined learning standards or criteria regardless of how peers perform",
+          "Rank order within a single classroom curve alone",
+          "Age in months alone",
+          "Speed of handwriting alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Synthesis item: why is 'Constructive Feedback' effective for student learning?",
+        "opts": [
+          "It is timely, specific, and actionable—helping learners see current progress, pinpoint errors, and plan next steps",
+          "It uses vague praise or harsh criticism without guidance",
+          "It is delayed until after graduation",
+          "It hides mistakes from learners"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "13": [
+      {
+        "q": "Framework drill: which instructional framework organizes teaching around nine sequential events from gaining attention to enhancing retention and transfer?",
+        "opts": [
+          "Gagné's Nine Events of Instruction",
+          "Skinner's Operant Box",
+          "Freud's Topographic Model",
+          "Maslow's Need Hierarchy"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Framework drill: what is the core principle of 'Differentiated Instruction' in a heterogeneous classroom?",
+        "opts": [
+          "Adapting content, process, product, or learning environment to address varied learner readiness, interests, and profiles",
+          "Giving identical tasks to every student regardless of readiness",
+          "Testing only rote memorization",
+          "Separating students permanently by test score"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Framework drill: in 'Cooperative Learning', which element ensures every team member remains individually answerable for learning and contribution?",
+        "opts": [
+          "Individual accountability (alongside positive interdependence)",
+          "Silent individual work without shared goals",
+          "One student doing all work for others",
+          "Secret competition among teammates"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Framework drill: what is 'Flipped Classroom' instruction primarily designed to achieve?",
+        "opts": [
+          "Engaging with foundational instruction outside class and using class time for interactive discussion, problem-solving, and guided application",
+          "Replacing teachers with printed handouts alone",
+          "Avoiding all student questions in class",
+          "Conducting surprise tests every ten minutes"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Framework drill: what is 'Blended Learning' in instructional practice?",
+        "opts": [
+          "Purposefully integrating face-to-face classroom teaching with structured online/digital learning components",
+          "Mixing two unrelated subjects in one lecture",
+          "Teaching without lesson objectives",
+          "Using only offline chalkboards forever"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Framework drill: in classroom questioning, what does Mary Budd Rowe's concept of 'Wait Time' emphasize?",
+        "opts": [
+          "Allowing a deliberate pause after asking a question or receiving a response so learners can think and give fuller answers",
+          "Rushing to answer your own question in one second",
+          "Ending class early whenever students stay quiet",
+          "Skipping open-ended questions"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Framework drill: what distinguishes 'Diagnostic Assessment' from 'Summative Assessment'?",
+        "opts": [
+          "Diagnostic assessment identifies specific learning gaps or misconceptions before/during instruction to guide remediation, whereas summative evaluates achievement at the end of a unit/term",
+          "Diagnostic assessment is only for final promotion certificates",
+          "Summative assessment happens only at the start of a lesson",
+          "Both serve identical timing and feedback purposes"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Framework drill: what is the primary role of a 'Rubric' in performance or project assessment?",
+        "opts": [
+          "Specifying explicit criteria and performance level descriptors for consistent, transparent evaluation of complex work",
+          "Recording daily student attendance",
+          "Assigning random letter grades",
+          "Replacing learning objectives"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Framework drill: what does 'Criterion-Referenced Assessment' measure an examinee against?",
+        "opts": [
+          "Explicitly defined learning standards or criteria regardless of how peers perform",
+          "Rank order within a single classroom curve alone",
+          "Age in months alone",
+          "Speed of handwriting alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Framework drill: why is 'Constructive Feedback' effective for student learning?",
+        "opts": [
+          "It is timely, specific, and actionable—helping learners see current progress, pinpoint errors, and plan next steps",
+          "It uses vague praise or harsh criticism without guidance",
+          "It is delayed until after graduation",
+          "It hides mistakes from learners"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "14": [
+      {
+        "q": "Precision check: which instructional framework organizes teaching around nine sequential events from gaining attention to enhancing retention and transfer?",
+        "opts": [
+          "Gagné's Nine Events of Instruction",
+          "Skinner's Operant Box",
+          "Freud's Topographic Model",
+          "Maslow's Need Hierarchy"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Precision check: what is the core principle of 'Differentiated Instruction' in a heterogeneous classroom?",
+        "opts": [
+          "Adapting content, process, product, or learning environment to address varied learner readiness, interests, and profiles",
+          "Giving identical tasks to every student regardless of readiness",
+          "Testing only rote memorization",
+          "Separating students permanently by test score"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Precision check: in 'Cooperative Learning', which element ensures every team member remains individually answerable for learning and contribution?",
+        "opts": [
+          "Individual accountability (alongside positive interdependence)",
+          "Silent individual work without shared goals",
+          "One student doing all work for others",
+          "Secret competition among teammates"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Precision check: what is 'Flipped Classroom' instruction primarily designed to achieve?",
+        "opts": [
+          "Engaging with foundational instruction outside class and using class time for interactive discussion, problem-solving, and guided application",
+          "Replacing teachers with printed handouts alone",
+          "Avoiding all student questions in class",
+          "Conducting surprise tests every ten minutes"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Precision check: what is 'Blended Learning' in instructional practice?",
+        "opts": [
+          "Purposefully integrating face-to-face classroom teaching with structured online/digital learning components",
+          "Mixing two unrelated subjects in one lecture",
+          "Teaching without lesson objectives",
+          "Using only offline chalkboards forever"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Precision check: in classroom questioning, what does Mary Budd Rowe's concept of 'Wait Time' emphasize?",
+        "opts": [
+          "Allowing a deliberate pause after asking a question or receiving a response so learners can think and give fuller answers",
+          "Rushing to answer your own question in one second",
+          "Ending class early whenever students stay quiet",
+          "Skipping open-ended questions"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Precision check: what distinguishes 'Diagnostic Assessment' from 'Summative Assessment'?",
+        "opts": [
+          "Diagnostic assessment identifies specific learning gaps or misconceptions before/during instruction to guide remediation, whereas summative evaluates achievement at the end of a unit/term",
+          "Diagnostic assessment is only for final promotion certificates",
+          "Summative assessment happens only at the start of a lesson",
+          "Both serve identical timing and feedback purposes"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Precision check: what is the primary role of a 'Rubric' in performance or project assessment?",
+        "opts": [
+          "Specifying explicit criteria and performance level descriptors for consistent, transparent evaluation of complex work",
+          "Recording daily student attendance",
+          "Assigning random letter grades",
+          "Replacing learning objectives"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Precision check: what does 'Criterion-Referenced Assessment' measure an examinee against?",
+        "opts": [
+          "Explicitly defined learning standards or criteria regardless of how peers perform",
+          "Rank order within a single classroom curve alone",
+          "Age in months alone",
+          "Speed of handwriting alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Precision check: why is 'Constructive Feedback' effective for student learning?",
+        "opts": [
+          "It is timely, specific, and actionable—helping learners see current progress, pinpoint errors, and plan next steps",
+          "It uses vague praise or harsh criticism without guidance",
+          "It is delayed until after graduation",
+          "It hides mistakes from learners"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "15": [
+      {
+        "q": "Applied scenario: which instructional framework organizes teaching around nine sequential events from gaining attention to enhancing retention and transfer?",
+        "opts": [
+          "Gagné's Nine Events of Instruction",
+          "Skinner's Operant Box",
+          "Freud's Topographic Model",
+          "Maslow's Need Hierarchy"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Applied scenario: what is the core principle of 'Differentiated Instruction' in a heterogeneous classroom?",
+        "opts": [
+          "Adapting content, process, product, or learning environment to address varied learner readiness, interests, and profiles",
+          "Giving identical tasks to every student regardless of readiness",
+          "Testing only rote memorization",
+          "Separating students permanently by test score"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Applied scenario: in 'Cooperative Learning', which element ensures every team member remains individually answerable for learning and contribution?",
+        "opts": [
+          "Individual accountability (alongside positive interdependence)",
+          "Silent individual work without shared goals",
+          "One student doing all work for others",
+          "Secret competition among teammates"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Applied scenario: what is 'Flipped Classroom' instruction primarily designed to achieve?",
+        "opts": [
+          "Engaging with foundational instruction outside class and using class time for interactive discussion, problem-solving, and guided application",
+          "Replacing teachers with printed handouts alone",
+          "Avoiding all student questions in class",
+          "Conducting surprise tests every ten minutes"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Applied scenario: what is 'Blended Learning' in instructional practice?",
+        "opts": [
+          "Purposefully integrating face-to-face classroom teaching with structured online/digital learning components",
+          "Mixing two unrelated subjects in one lecture",
+          "Teaching without lesson objectives",
+          "Using only offline chalkboards forever"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Applied scenario: in classroom questioning, what does Mary Budd Rowe's concept of 'Wait Time' emphasize?",
+        "opts": [
+          "Allowing a deliberate pause after asking a question or receiving a response so learners can think and give fuller answers",
+          "Rushing to answer your own question in one second",
+          "Ending class early whenever students stay quiet",
+          "Skipping open-ended questions"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Applied scenario: what distinguishes 'Diagnostic Assessment' from 'Summative Assessment'?",
+        "opts": [
+          "Diagnostic assessment identifies specific learning gaps or misconceptions before/during instruction to guide remediation, whereas summative evaluates achievement at the end of a unit/term",
+          "Diagnostic assessment is only for final promotion certificates",
+          "Summative assessment happens only at the start of a lesson",
+          "Both serve identical timing and feedback purposes"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Applied scenario: what is the primary role of a 'Rubric' in performance or project assessment?",
+        "opts": [
+          "Specifying explicit criteria and performance level descriptors for consistent, transparent evaluation of complex work",
+          "Recording daily student attendance",
+          "Assigning random letter grades",
+          "Replacing learning objectives"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Applied scenario: what does 'Criterion-Referenced Assessment' measure an examinee against?",
+        "opts": [
+          "Explicitly defined learning standards or criteria regardless of how peers perform",
+          "Rank order within a single classroom curve alone",
+          "Age in months alone",
+          "Speed of handwriting alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Applied scenario: why is 'Constructive Feedback' effective for student learning?",
+        "opts": [
+          "It is timely, specific, and actionable—helping learners see current progress, pinpoint errors, and plan next steps",
+          "It uses vague praise or harsh criticism without guidance",
+          "It is delayed until after graduation",
+          "It hides mistakes from learners"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "16": [
+      {
+        "q": "Comparison check: which instructional framework organizes teaching around nine sequential events from gaining attention to enhancing retention and transfer?",
+        "opts": [
+          "Gagné's Nine Events of Instruction",
+          "Skinner's Operant Box",
+          "Freud's Topographic Model",
+          "Maslow's Need Hierarchy"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Comparison check: what is the core principle of 'Differentiated Instruction' in a heterogeneous classroom?",
+        "opts": [
+          "Adapting content, process, product, or learning environment to address varied learner readiness, interests, and profiles",
+          "Giving identical tasks to every student regardless of readiness",
+          "Testing only rote memorization",
+          "Separating students permanently by test score"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Comparison check: in 'Cooperative Learning', which element ensures every team member remains individually answerable for learning and contribution?",
+        "opts": [
+          "Individual accountability (alongside positive interdependence)",
+          "Silent individual work without shared goals",
+          "One student doing all work for others",
+          "Secret competition among teammates"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Comparison check: what is 'Flipped Classroom' instruction primarily designed to achieve?",
+        "opts": [
+          "Engaging with foundational instruction outside class and using class time for interactive discussion, problem-solving, and guided application",
+          "Replacing teachers with printed handouts alone",
+          "Avoiding all student questions in class",
+          "Conducting surprise tests every ten minutes"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Comparison check: what is 'Blended Learning' in instructional practice?",
+        "opts": [
+          "Purposefully integrating face-to-face classroom teaching with structured online/digital learning components",
+          "Mixing two unrelated subjects in one lecture",
+          "Teaching without lesson objectives",
+          "Using only offline chalkboards forever"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Comparison check: in classroom questioning, what does Mary Budd Rowe's concept of 'Wait Time' emphasize?",
+        "opts": [
+          "Allowing a deliberate pause after asking a question or receiving a response so learners can think and give fuller answers",
+          "Rushing to answer your own question in one second",
+          "Ending class early whenever students stay quiet",
+          "Skipping open-ended questions"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Comparison check: what distinguishes 'Diagnostic Assessment' from 'Summative Assessment'?",
+        "opts": [
+          "Diagnostic assessment identifies specific learning gaps or misconceptions before/during instruction to guide remediation, whereas summative evaluates achievement at the end of a unit/term",
+          "Diagnostic assessment is only for final promotion certificates",
+          "Summative assessment happens only at the start of a lesson",
+          "Both serve identical timing and feedback purposes"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Comparison check: what is the primary role of a 'Rubric' in performance or project assessment?",
+        "opts": [
+          "Specifying explicit criteria and performance level descriptors for consistent, transparent evaluation of complex work",
+          "Recording daily student attendance",
+          "Assigning random letter grades",
+          "Replacing learning objectives"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Comparison check: what does 'Criterion-Referenced Assessment' measure an examinee against?",
+        "opts": [
+          "Explicitly defined learning standards or criteria regardless of how peers perform",
+          "Rank order within a single classroom curve alone",
+          "Age in months alone",
+          "Speed of handwriting alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Comparison check: why is 'Constructive Feedback' effective for student learning?",
+        "opts": [
+          "It is timely, specific, and actionable—helping learners see current progress, pinpoint errors, and plan next steps",
+          "It uses vague praise or harsh criticism without guidance",
+          "It is delayed until after graduation",
+          "It hides mistakes from learners"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "17": [
+      {
+        "q": "Key principle: which instructional framework organizes teaching around nine sequential events from gaining attention to enhancing retention and transfer?",
+        "opts": [
+          "Gagné's Nine Events of Instruction",
+          "Skinner's Operant Box",
+          "Freud's Topographic Model",
+          "Maslow's Need Hierarchy"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Key principle: what is the core principle of 'Differentiated Instruction' in a heterogeneous classroom?",
+        "opts": [
+          "Adapting content, process, product, or learning environment to address varied learner readiness, interests, and profiles",
+          "Giving identical tasks to every student regardless of readiness",
+          "Testing only rote memorization",
+          "Separating students permanently by test score"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Key principle: in 'Cooperative Learning', which element ensures every team member remains individually answerable for learning and contribution?",
+        "opts": [
+          "Individual accountability (alongside positive interdependence)",
+          "Silent individual work without shared goals",
+          "One student doing all work for others",
+          "Secret competition among teammates"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Key principle: what is 'Flipped Classroom' instruction primarily designed to achieve?",
+        "opts": [
+          "Engaging with foundational instruction outside class and using class time for interactive discussion, problem-solving, and guided application",
+          "Replacing teachers with printed handouts alone",
+          "Avoiding all student questions in class",
+          "Conducting surprise tests every ten minutes"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Key principle: what is 'Blended Learning' in instructional practice?",
+        "opts": [
+          "Purposefully integrating face-to-face classroom teaching with structured online/digital learning components",
+          "Mixing two unrelated subjects in one lecture",
+          "Teaching without lesson objectives",
+          "Using only offline chalkboards forever"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Key principle: in classroom questioning, what does Mary Budd Rowe's concept of 'Wait Time' emphasize?",
+        "opts": [
+          "Allowing a deliberate pause after asking a question or receiving a response so learners can think and give fuller answers",
+          "Rushing to answer your own question in one second",
+          "Ending class early whenever students stay quiet",
+          "Skipping open-ended questions"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Key principle: what distinguishes 'Diagnostic Assessment' from 'Summative Assessment'?",
+        "opts": [
+          "Diagnostic assessment identifies specific learning gaps or misconceptions before/during instruction to guide remediation, whereas summative evaluates achievement at the end of a unit/term",
+          "Diagnostic assessment is only for final promotion certificates",
+          "Summative assessment happens only at the start of a lesson",
+          "Both serve identical timing and feedback purposes"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Key principle: what is the primary role of a 'Rubric' in performance or project assessment?",
+        "opts": [
+          "Specifying explicit criteria and performance level descriptors for consistent, transparent evaluation of complex work",
+          "Recording daily student attendance",
+          "Assigning random letter grades",
+          "Replacing learning objectives"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Key principle: what does 'Criterion-Referenced Assessment' measure an examinee against?",
+        "opts": [
+          "Explicitly defined learning standards or criteria regardless of how peers perform",
+          "Rank order within a single classroom curve alone",
+          "Age in months alone",
+          "Speed of handwriting alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Key principle: why is 'Constructive Feedback' effective for student learning?",
+        "opts": [
+          "It is timely, specific, and actionable—helping learners see current progress, pinpoint errors, and plan next steps",
+          "It uses vague praise or harsh criticism without guidance",
+          "It is delayed until after graduation",
+          "It hides mistakes from learners"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "18": [
+      {
+        "q": "Model review: which instructional framework organizes teaching around nine sequential events from gaining attention to enhancing retention and transfer?",
+        "opts": [
+          "Gagné's Nine Events of Instruction",
+          "Skinner's Operant Box",
+          "Freud's Topographic Model",
+          "Maslow's Need Hierarchy"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Model review: what is the core principle of 'Differentiated Instruction' in a heterogeneous classroom?",
+        "opts": [
+          "Adapting content, process, product, or learning environment to address varied learner readiness, interests, and profiles",
+          "Giving identical tasks to every student regardless of readiness",
+          "Testing only rote memorization",
+          "Separating students permanently by test score"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Model review: in 'Cooperative Learning', which element ensures every team member remains individually answerable for learning and contribution?",
+        "opts": [
+          "Individual accountability (alongside positive interdependence)",
+          "Silent individual work without shared goals",
+          "One student doing all work for others",
+          "Secret competition among teammates"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Model review: what is 'Flipped Classroom' instruction primarily designed to achieve?",
+        "opts": [
+          "Engaging with foundational instruction outside class and using class time for interactive discussion, problem-solving, and guided application",
+          "Replacing teachers with printed handouts alone",
+          "Avoiding all student questions in class",
+          "Conducting surprise tests every ten minutes"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Model review: what is 'Blended Learning' in instructional practice?",
+        "opts": [
+          "Purposefully integrating face-to-face classroom teaching with structured online/digital learning components",
+          "Mixing two unrelated subjects in one lecture",
+          "Teaching without lesson objectives",
+          "Using only offline chalkboards forever"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Model review: in classroom questioning, what does Mary Budd Rowe's concept of 'Wait Time' emphasize?",
+        "opts": [
+          "Allowing a deliberate pause after asking a question or receiving a response so learners can think and give fuller answers",
+          "Rushing to answer your own question in one second",
+          "Ending class early whenever students stay quiet",
+          "Skipping open-ended questions"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Model review: what distinguishes 'Diagnostic Assessment' from 'Summative Assessment'?",
+        "opts": [
+          "Diagnostic assessment identifies specific learning gaps or misconceptions before/during instruction to guide remediation, whereas summative evaluates achievement at the end of a unit/term",
+          "Diagnostic assessment is only for final promotion certificates",
+          "Summative assessment happens only at the start of a lesson",
+          "Both serve identical timing and feedback purposes"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Model review: what is the primary role of a 'Rubric' in performance or project assessment?",
+        "opts": [
+          "Specifying explicit criteria and performance level descriptors for consistent, transparent evaluation of complex work",
+          "Recording daily student attendance",
+          "Assigning random letter grades",
+          "Replacing learning objectives"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Model review: what does 'Criterion-Referenced Assessment' measure an examinee against?",
+        "opts": [
+          "Explicitly defined learning standards or criteria regardless of how peers perform",
+          "Rank order within a single classroom curve alone",
+          "Age in months alone",
+          "Speed of handwriting alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Model review: why is 'Constructive Feedback' effective for student learning?",
+        "opts": [
+          "It is timely, specific, and actionable—helping learners see current progress, pinpoint errors, and plan next steps",
+          "It uses vague praise or harsh criticism without guidance",
+          "It is delayed until after graduation",
+          "It hides mistakes from learners"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "19": [
+      {
+        "q": "Practice item: which instructional framework organizes teaching around nine sequential events from gaining attention to enhancing retention and transfer?",
+        "opts": [
+          "Gagné's Nine Events of Instruction",
+          "Skinner's Operant Box",
+          "Freud's Topographic Model",
+          "Maslow's Need Hierarchy"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Practice item: what is the core principle of 'Differentiated Instruction' in a heterogeneous classroom?",
+        "opts": [
+          "Adapting content, process, product, or learning environment to address varied learner readiness, interests, and profiles",
+          "Giving identical tasks to every student regardless of readiness",
+          "Testing only rote memorization",
+          "Separating students permanently by test score"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Practice item: in 'Cooperative Learning', which element ensures every team member remains individually answerable for learning and contribution?",
+        "opts": [
+          "Individual accountability (alongside positive interdependence)",
+          "Silent individual work without shared goals",
+          "One student doing all work for others",
+          "Secret competition among teammates"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Practice item: what is 'Flipped Classroom' instruction primarily designed to achieve?",
+        "opts": [
+          "Engaging with foundational instruction outside class and using class time for interactive discussion, problem-solving, and guided application",
+          "Replacing teachers with printed handouts alone",
+          "Avoiding all student questions in class",
+          "Conducting surprise tests every ten minutes"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Practice item: what is 'Blended Learning' in instructional practice?",
+        "opts": [
+          "Purposefully integrating face-to-face classroom teaching with structured online/digital learning components",
+          "Mixing two unrelated subjects in one lecture",
+          "Teaching without lesson objectives",
+          "Using only offline chalkboards forever"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Practice item: in classroom questioning, what does Mary Budd Rowe's concept of 'Wait Time' emphasize?",
+        "opts": [
+          "Allowing a deliberate pause after asking a question or receiving a response so learners can think and give fuller answers",
+          "Rushing to answer your own question in one second",
+          "Ending class early whenever students stay quiet",
+          "Skipping open-ended questions"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Practice item: what distinguishes 'Diagnostic Assessment' from 'Summative Assessment'?",
+        "opts": [
+          "Diagnostic assessment identifies specific learning gaps or misconceptions before/during instruction to guide remediation, whereas summative evaluates achievement at the end of a unit/term",
+          "Diagnostic assessment is only for final promotion certificates",
+          "Summative assessment happens only at the start of a lesson",
+          "Both serve identical timing and feedback purposes"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Practice item: what is the primary role of a 'Rubric' in performance or project assessment?",
+        "opts": [
+          "Specifying explicit criteria and performance level descriptors for consistent, transparent evaluation of complex work",
+          "Recording daily student attendance",
+          "Assigning random letter grades",
+          "Replacing learning objectives"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Practice item: what does 'Criterion-Referenced Assessment' measure an examinee against?",
+        "opts": [
+          "Explicitly defined learning standards or criteria regardless of how peers perform",
+          "Rank order within a single classroom curve alone",
+          "Age in months alone",
+          "Speed of handwriting alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Practice item: why is 'Constructive Feedback' effective for student learning?",
+        "opts": [
+          "It is timely, specific, and actionable—helping learners see current progress, pinpoint errors, and plan next steps",
+          "It uses vague praise or harsh criticism without guidance",
+          "It is delayed until after graduation",
+          "It hides mistakes from learners"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "20": [
+      {
+        "q": "Deep concept: which instructional framework organizes teaching around nine sequential events from gaining attention to enhancing retention and transfer?",
+        "opts": [
+          "Gagné's Nine Events of Instruction",
+          "Skinner's Operant Box",
+          "Freud's Topographic Model",
+          "Maslow's Need Hierarchy"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Deep concept: what is the core principle of 'Differentiated Instruction' in a heterogeneous classroom?",
+        "opts": [
+          "Adapting content, process, product, or learning environment to address varied learner readiness, interests, and profiles",
+          "Giving identical tasks to every student regardless of readiness",
+          "Testing only rote memorization",
+          "Separating students permanently by test score"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Deep concept: in 'Cooperative Learning', which element ensures every team member remains individually answerable for learning and contribution?",
+        "opts": [
+          "Individual accountability (alongside positive interdependence)",
+          "Silent individual work without shared goals",
+          "One student doing all work for others",
+          "Secret competition among teammates"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Deep concept: what is 'Flipped Classroom' instruction primarily designed to achieve?",
+        "opts": [
+          "Engaging with foundational instruction outside class and using class time for interactive discussion, problem-solving, and guided application",
+          "Replacing teachers with printed handouts alone",
+          "Avoiding all student questions in class",
+          "Conducting surprise tests every ten minutes"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Deep concept: what is 'Blended Learning' in instructional practice?",
+        "opts": [
+          "Purposefully integrating face-to-face classroom teaching with structured online/digital learning components",
+          "Mixing two unrelated subjects in one lecture",
+          "Teaching without lesson objectives",
+          "Using only offline chalkboards forever"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Deep concept: in classroom questioning, what does Mary Budd Rowe's concept of 'Wait Time' emphasize?",
+        "opts": [
+          "Allowing a deliberate pause after asking a question or receiving a response so learners can think and give fuller answers",
+          "Rushing to answer your own question in one second",
+          "Ending class early whenever students stay quiet",
+          "Skipping open-ended questions"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Deep concept: what distinguishes 'Diagnostic Assessment' from 'Summative Assessment'?",
+        "opts": [
+          "Diagnostic assessment identifies specific learning gaps or misconceptions before/during instruction to guide remediation, whereas summative evaluates achievement at the end of a unit/term",
+          "Diagnostic assessment is only for final promotion certificates",
+          "Summative assessment happens only at the start of a lesson",
+          "Both serve identical timing and feedback purposes"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Deep concept: what is the primary role of a 'Rubric' in performance or project assessment?",
+        "opts": [
+          "Specifying explicit criteria and performance level descriptors for consistent, transparent evaluation of complex work",
+          "Recording daily student attendance",
+          "Assigning random letter grades",
+          "Replacing learning objectives"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Deep concept: what does 'Criterion-Referenced Assessment' measure an examinee against?",
+        "opts": [
+          "Explicitly defined learning standards or criteria regardless of how peers perform",
+          "Rank order within a single classroom curve alone",
+          "Age in months alone",
+          "Speed of handwriting alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Deep concept: why is 'Constructive Feedback' effective for student learning?",
+        "opts": [
+          "It is timely, specific, and actionable—helping learners see current progress, pinpoint errors, and plan next steps",
+          "It uses vague praise or harsh criticism without guidance",
+          "It is delayed until after graduation",
+          "It hides mistakes from learners"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "21": [
+      {
+        "q": "Focus drill: which instructional framework organizes teaching around nine sequential events from gaining attention to enhancing retention and transfer?",
+        "opts": [
+          "Gagné's Nine Events of Instruction",
+          "Skinner's Operant Box",
+          "Freud's Topographic Model",
+          "Maslow's Need Hierarchy"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Focus drill: what is the core principle of 'Differentiated Instruction' in a heterogeneous classroom?",
+        "opts": [
+          "Adapting content, process, product, or learning environment to address varied learner readiness, interests, and profiles",
+          "Giving identical tasks to every student regardless of readiness",
+          "Testing only rote memorization",
+          "Separating students permanently by test score"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Focus drill: in 'Cooperative Learning', which element ensures every team member remains individually answerable for learning and contribution?",
+        "opts": [
+          "Individual accountability (alongside positive interdependence)",
+          "Silent individual work without shared goals",
+          "One student doing all work for others",
+          "Secret competition among teammates"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Focus drill: what is 'Flipped Classroom' instruction primarily designed to achieve?",
+        "opts": [
+          "Engaging with foundational instruction outside class and using class time for interactive discussion, problem-solving, and guided application",
+          "Replacing teachers with printed handouts alone",
+          "Avoiding all student questions in class",
+          "Conducting surprise tests every ten minutes"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Focus drill: what is 'Blended Learning' in instructional practice?",
+        "opts": [
+          "Purposefully integrating face-to-face classroom teaching with structured online/digital learning components",
+          "Mixing two unrelated subjects in one lecture",
+          "Teaching without lesson objectives",
+          "Using only offline chalkboards forever"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Focus drill: in classroom questioning, what does Mary Budd Rowe's concept of 'Wait Time' emphasize?",
+        "opts": [
+          "Allowing a deliberate pause after asking a question or receiving a response so learners can think and give fuller answers",
+          "Rushing to answer your own question in one second",
+          "Ending class early whenever students stay quiet",
+          "Skipping open-ended questions"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Focus drill: what distinguishes 'Diagnostic Assessment' from 'Summative Assessment'?",
+        "opts": [
+          "Diagnostic assessment identifies specific learning gaps or misconceptions before/during instruction to guide remediation, whereas summative evaluates achievement at the end of a unit/term",
+          "Diagnostic assessment is only for final promotion certificates",
+          "Summative assessment happens only at the start of a lesson",
+          "Both serve identical timing and feedback purposes"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Focus drill: what is the primary role of a 'Rubric' in performance or project assessment?",
+        "opts": [
+          "Specifying explicit criteria and performance level descriptors for consistent, transparent evaluation of complex work",
+          "Recording daily student attendance",
+          "Assigning random letter grades",
+          "Replacing learning objectives"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Focus drill: what does 'Criterion-Referenced Assessment' measure an examinee against?",
+        "opts": [
+          "Explicitly defined learning standards or criteria regardless of how peers perform",
+          "Rank order within a single classroom curve alone",
+          "Age in months alone",
+          "Speed of handwriting alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Focus drill: why is 'Constructive Feedback' effective for student learning?",
+        "opts": [
+          "It is timely, specific, and actionable—helping learners see current progress, pinpoint errors, and plan next steps",
+          "It uses vague praise or harsh criticism without guidance",
+          "It is delayed until after graduation",
+          "It hides mistakes from learners"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "22": [
+      {
+        "q": "Concept test: which instructional framework organizes teaching around nine sequential events from gaining attention to enhancing retention and transfer?",
+        "opts": [
+          "Gagné's Nine Events of Instruction",
+          "Skinner's Operant Box",
+          "Freud's Topographic Model",
+          "Maslow's Need Hierarchy"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Concept test: what is the core principle of 'Differentiated Instruction' in a heterogeneous classroom?",
+        "opts": [
+          "Adapting content, process, product, or learning environment to address varied learner readiness, interests, and profiles",
+          "Giving identical tasks to every student regardless of readiness",
+          "Testing only rote memorization",
+          "Separating students permanently by test score"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Concept test: in 'Cooperative Learning', which element ensures every team member remains individually answerable for learning and contribution?",
+        "opts": [
+          "Individual accountability (alongside positive interdependence)",
+          "Silent individual work without shared goals",
+          "One student doing all work for others",
+          "Secret competition among teammates"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Concept test: what is 'Flipped Classroom' instruction primarily designed to achieve?",
+        "opts": [
+          "Engaging with foundational instruction outside class and using class time for interactive discussion, problem-solving, and guided application",
+          "Replacing teachers with printed handouts alone",
+          "Avoiding all student questions in class",
+          "Conducting surprise tests every ten minutes"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Concept test: what is 'Blended Learning' in instructional practice?",
+        "opts": [
+          "Purposefully integrating face-to-face classroom teaching with structured online/digital learning components",
+          "Mixing two unrelated subjects in one lecture",
+          "Teaching without lesson objectives",
+          "Using only offline chalkboards forever"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Concept test: in classroom questioning, what does Mary Budd Rowe's concept of 'Wait Time' emphasize?",
+        "opts": [
+          "Allowing a deliberate pause after asking a question or receiving a response so learners can think and give fuller answers",
+          "Rushing to answer your own question in one second",
+          "Ending class early whenever students stay quiet",
+          "Skipping open-ended questions"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Concept test: what distinguishes 'Diagnostic Assessment' from 'Summative Assessment'?",
+        "opts": [
+          "Diagnostic assessment identifies specific learning gaps or misconceptions before/during instruction to guide remediation, whereas summative evaluates achievement at the end of a unit/term",
+          "Diagnostic assessment is only for final promotion certificates",
+          "Summative assessment happens only at the start of a lesson",
+          "Both serve identical timing and feedback purposes"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Concept test: what is the primary role of a 'Rubric' in performance or project assessment?",
+        "opts": [
+          "Specifying explicit criteria and performance level descriptors for consistent, transparent evaluation of complex work",
+          "Recording daily student attendance",
+          "Assigning random letter grades",
+          "Replacing learning objectives"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Concept test: what does 'Criterion-Referenced Assessment' measure an examinee against?",
+        "opts": [
+          "Explicitly defined learning standards or criteria regardless of how peers perform",
+          "Rank order within a single classroom curve alone",
+          "Age in months alone",
+          "Speed of handwriting alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Concept test: why is 'Constructive Feedback' effective for student learning?",
+        "opts": [
+          "It is timely, specific, and actionable—helping learners see current progress, pinpoint errors, and plan next steps",
+          "It uses vague praise or harsh criticism without guidance",
+          "It is delayed until after graduation",
+          "It hides mistakes from learners"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "23": [
+      {
+        "q": "Analytical check: which instructional framework organizes teaching around nine sequential events from gaining attention to enhancing retention and transfer?",
+        "opts": [
+          "Gagné's Nine Events of Instruction",
+          "Skinner's Operant Box",
+          "Freud's Topographic Model",
+          "Maslow's Need Hierarchy"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Analytical check: what is the core principle of 'Differentiated Instruction' in a heterogeneous classroom?",
+        "opts": [
+          "Adapting content, process, product, or learning environment to address varied learner readiness, interests, and profiles",
+          "Giving identical tasks to every student regardless of readiness",
+          "Testing only rote memorization",
+          "Separating students permanently by test score"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Analytical check: in 'Cooperative Learning', which element ensures every team member remains individually answerable for learning and contribution?",
+        "opts": [
+          "Individual accountability (alongside positive interdependence)",
+          "Silent individual work without shared goals",
+          "One student doing all work for others",
+          "Secret competition among teammates"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Analytical check: what is 'Flipped Classroom' instruction primarily designed to achieve?",
+        "opts": [
+          "Engaging with foundational instruction outside class and using class time for interactive discussion, problem-solving, and guided application",
+          "Replacing teachers with printed handouts alone",
+          "Avoiding all student questions in class",
+          "Conducting surprise tests every ten minutes"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Analytical check: what is 'Blended Learning' in instructional practice?",
+        "opts": [
+          "Purposefully integrating face-to-face classroom teaching with structured online/digital learning components",
+          "Mixing two unrelated subjects in one lecture",
+          "Teaching without lesson objectives",
+          "Using only offline chalkboards forever"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Analytical check: in classroom questioning, what does Mary Budd Rowe's concept of 'Wait Time' emphasize?",
+        "opts": [
+          "Allowing a deliberate pause after asking a question or receiving a response so learners can think and give fuller answers",
+          "Rushing to answer your own question in one second",
+          "Ending class early whenever students stay quiet",
+          "Skipping open-ended questions"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Analytical check: what distinguishes 'Diagnostic Assessment' from 'Summative Assessment'?",
+        "opts": [
+          "Diagnostic assessment identifies specific learning gaps or misconceptions before/during instruction to guide remediation, whereas summative evaluates achievement at the end of a unit/term",
+          "Diagnostic assessment is only for final promotion certificates",
+          "Summative assessment happens only at the start of a lesson",
+          "Both serve identical timing and feedback purposes"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Analytical check: what is the primary role of a 'Rubric' in performance or project assessment?",
+        "opts": [
+          "Specifying explicit criteria and performance level descriptors for consistent, transparent evaluation of complex work",
+          "Recording daily student attendance",
+          "Assigning random letter grades",
+          "Replacing learning objectives"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Analytical check: what does 'Criterion-Referenced Assessment' measure an examinee against?",
+        "opts": [
+          "Explicitly defined learning standards or criteria regardless of how peers perform",
+          "Rank order within a single classroom curve alone",
+          "Age in months alone",
+          "Speed of handwriting alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Analytical check: why is 'Constructive Feedback' effective for student learning?",
+        "opts": [
+          "It is timely, specific, and actionable—helping learners see current progress, pinpoint errors, and plan next steps",
+          "It uses vague praise or harsh criticism without guidance",
+          "It is delayed until after graduation",
+          "It hides mistakes from learners"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "24": [
+      {
+        "q": "Exam drill: which instructional framework organizes teaching around nine sequential events from gaining attention to enhancing retention and transfer?",
+        "opts": [
+          "Gagné's Nine Events of Instruction",
+          "Skinner's Operant Box",
+          "Freud's Topographic Model",
+          "Maslow's Need Hierarchy"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Exam drill: what is the core principle of 'Differentiated Instruction' in a heterogeneous classroom?",
+        "opts": [
+          "Adapting content, process, product, or learning environment to address varied learner readiness, interests, and profiles",
+          "Giving identical tasks to every student regardless of readiness",
+          "Testing only rote memorization",
+          "Separating students permanently by test score"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Exam drill: in 'Cooperative Learning', which element ensures every team member remains individually answerable for learning and contribution?",
+        "opts": [
+          "Individual accountability (alongside positive interdependence)",
+          "Silent individual work without shared goals",
+          "One student doing all work for others",
+          "Secret competition among teammates"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Exam drill: what is 'Flipped Classroom' instruction primarily designed to achieve?",
+        "opts": [
+          "Engaging with foundational instruction outside class and using class time for interactive discussion, problem-solving, and guided application",
+          "Replacing teachers with printed handouts alone",
+          "Avoiding all student questions in class",
+          "Conducting surprise tests every ten minutes"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Exam drill: what is 'Blended Learning' in instructional practice?",
+        "opts": [
+          "Purposefully integrating face-to-face classroom teaching with structured online/digital learning components",
+          "Mixing two unrelated subjects in one lecture",
+          "Teaching without lesson objectives",
+          "Using only offline chalkboards forever"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Exam drill: in classroom questioning, what does Mary Budd Rowe's concept of 'Wait Time' emphasize?",
+        "opts": [
+          "Allowing a deliberate pause after asking a question or receiving a response so learners can think and give fuller answers",
+          "Rushing to answer your own question in one second",
+          "Ending class early whenever students stay quiet",
+          "Skipping open-ended questions"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Exam drill: what distinguishes 'Diagnostic Assessment' from 'Summative Assessment'?",
+        "opts": [
+          "Diagnostic assessment identifies specific learning gaps or misconceptions before/during instruction to guide remediation, whereas summative evaluates achievement at the end of a unit/term",
+          "Diagnostic assessment is only for final promotion certificates",
+          "Summative assessment happens only at the start of a lesson",
+          "Both serve identical timing and feedback purposes"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Exam drill: what is the primary role of a 'Rubric' in performance or project assessment?",
+        "opts": [
+          "Specifying explicit criteria and performance level descriptors for consistent, transparent evaluation of complex work",
+          "Recording daily student attendance",
+          "Assigning random letter grades",
+          "Replacing learning objectives"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Exam drill: what does 'Criterion-Referenced Assessment' measure an examinee against?",
+        "opts": [
+          "Explicitly defined learning standards or criteria regardless of how peers perform",
+          "Rank order within a single classroom curve alone",
+          "Age in months alone",
+          "Speed of handwriting alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Exam drill: why is 'Constructive Feedback' effective for student learning?",
+        "opts": [
+          "It is timely, specific, and actionable—helping learners see current progress, pinpoint errors, and plan next steps",
+          "It uses vague praise or harsh criticism without guidance",
+          "It is delayed until after graduation",
+          "It hides mistakes from learners"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "25": [
+      {
+        "q": "Final set item: which instructional framework organizes teaching around nine sequential events from gaining attention to enhancing retention and transfer?",
+        "opts": [
+          "Gagné's Nine Events of Instruction",
+          "Skinner's Operant Box",
+          "Freud's Topographic Model",
+          "Maslow's Need Hierarchy"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Final set item: what is the core principle of 'Differentiated Instruction' in a heterogeneous classroom?",
+        "opts": [
+          "Adapting content, process, product, or learning environment to address varied learner readiness, interests, and profiles",
+          "Giving identical tasks to every student regardless of readiness",
+          "Testing only rote memorization",
+          "Separating students permanently by test score"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Final set item: in 'Cooperative Learning', which element ensures every team member remains individually answerable for learning and contribution?",
+        "opts": [
+          "Individual accountability (alongside positive interdependence)",
+          "Silent individual work without shared goals",
+          "One student doing all work for others",
+          "Secret competition among teammates"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Final set item: what is 'Flipped Classroom' instruction primarily designed to achieve?",
+        "opts": [
+          "Engaging with foundational instruction outside class and using class time for interactive discussion, problem-solving, and guided application",
+          "Replacing teachers with printed handouts alone",
+          "Avoiding all student questions in class",
+          "Conducting surprise tests every ten minutes"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Final set item: what is 'Blended Learning' in instructional practice?",
+        "opts": [
+          "Purposefully integrating face-to-face classroom teaching with structured online/digital learning components",
+          "Mixing two unrelated subjects in one lecture",
+          "Teaching without lesson objectives",
+          "Using only offline chalkboards forever"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Final set item: in classroom questioning, what does Mary Budd Rowe's concept of 'Wait Time' emphasize?",
+        "opts": [
+          "Allowing a deliberate pause after asking a question or receiving a response so learners can think and give fuller answers",
+          "Rushing to answer your own question in one second",
+          "Ending class early whenever students stay quiet",
+          "Skipping open-ended questions"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Final set item: what distinguishes 'Diagnostic Assessment' from 'Summative Assessment'?",
+        "opts": [
+          "Diagnostic assessment identifies specific learning gaps or misconceptions before/during instruction to guide remediation, whereas summative evaluates achievement at the end of a unit/term",
+          "Diagnostic assessment is only for final promotion certificates",
+          "Summative assessment happens only at the start of a lesson",
+          "Both serve identical timing and feedback purposes"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Final set item: what is the primary role of a 'Rubric' in performance or project assessment?",
+        "opts": [
+          "Specifying explicit criteria and performance level descriptors for consistent, transparent evaluation of complex work",
+          "Recording daily student attendance",
+          "Assigning random letter grades",
+          "Replacing learning objectives"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Final set item: what does 'Criterion-Referenced Assessment' measure an examinee against?",
+        "opts": [
+          "Explicitly defined learning standards or criteria regardless of how peers perform",
+          "Rank order within a single classroom curve alone",
+          "Age in months alone",
+          "Speed of handwriting alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Final set item: why is 'Constructive Feedback' effective for student learning?",
+        "opts": [
+          "It is timely, specific, and actionable—helping learners see current progress, pinpoint errors, and plan next steps",
+          "It uses vague praise or harsh criticism without guidance",
+          "It is delayed until after graduation",
+          "It hides mistakes from learners"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ]
+  }
+}

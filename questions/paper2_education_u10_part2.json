@@ -1,0 +1,2808 @@
+{
+  "app": "RKS study (UGC/NET/JRF)",
+  "paperKey": "paper2_education",
+  "unitNumber": 10,
+  "unitTitle": "Education Unit 10 — Part 2 (Sets 26–50)",
+  "sets": {
+    "26": [
+      {
+        "q": "Concept check: which 1854 colonial document laid out a broad plan for universities, grants-in-aid, education departments, and vernacular/English schooling?",
+        "opts": [
+          "Wood's Despatch (1854)",
+          "Macaulay's Minute (1835)",
+          "Hartog Committee (1929)",
+          "Sargent Plan (1944)"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Concept check: which 1944 report proposed universal, free, and compulsory education for children aged 6–14 years in India?",
+        "opts": [
+          "Sargent Plan (1944)",
+          "Charter Act of 1813",
+          "Hunter Commission (1882)",
+          "Sadler Commission (1917)"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Concept check: which policy first introduced the '10+2+3' educational structure at a national level in India?",
+        "opts": [
+          "National Policy on Education (NPE) 1968 (and carried forward in NPE 1986)",
+          "Charter Act of 1833",
+          "Wardha Scheme of 1937 alone",
+          "Calcutta University Act of 1904"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Concept check: what did 'Operation Blackboard' (NPE 1986) aim to ensure in primary schools?",
+        "opts": [
+          "Essential minimum physical, instructional, and teaching-learning facilities",
+          "Replacing all teachers with blackboards",
+          "Closing rural schools",
+          "Ending primary education"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Concept check: why is 'Early Childhood Care and Education (ECCE)' a major priority in NEP 2020?",
+        "opts": [
+          "Because early childhood (0–8 years) is foundational for brain, language, cognitive, and socio-emotional development and lifelong learning",
+          "Because children under eight do not develop mentally",
+          "Because ECCE replaces universities",
+          "Because early years have no link to school readiness"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Concept check: what does 'Multidisciplinary Higher Education' aim to overcome?",
+        "opts": [
+          "Rigid siloed boundaries between arts, sciences, humanities, vocational, and professional studies",
+          "Teaching only one narrow fact forever",
+          "Eliminating research and inquiry",
+          "Lowering academic standards"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Concept check: why is 'Mother Tongue / Home Language' emphasized in early foundational learning in multilingual India?",
+        "opts": [
+          "It strengthens comprehension, confidence, classroom participation, and bridges smoothly to additional languages",
+          "It prevents learning other languages",
+          "It applies only in one single state",
+          "It ignores children's home background"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Concept check: what is 'RUSA' in Indian higher education policy?",
+        "opts": [
+          "Rashtriya Uchchatar Shiksha Abhiyan—supporting state higher education access, equity, and quality",
+          "A rural road scheme",
+          "A telecom regulator",
+          "A medical board"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Concept check: why is addressing 'Regional, Gender, Caste, and Socio-Economic Disparities' crucial in Indian education?",
+        "opts": [
+          "Because talent is distributed across all groups, and overcoming structural barriers is essential for social justice and national development",
+          "Because disparities help some learners succeed",
+          "Because equity is only a slogan with no practical value",
+          "Because access is already uniform everywhere"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Concept check: what is the overarching focus of Unit 10 ('Issues and Trends in Contemporary Indian Education') for UGC NET / JRF aspirants?",
+        "opts": [
+          "Understanding historical evolution, constitutional provisions, commissions, policies (including NEP 2020), quality bodies, and equity/access challenges in Indian education",
+          "Memorizing random dates without policy context",
+          "Ignoring constitutional or equity dimensions",
+          "Treating policy as separate from practice"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "27": [
+      {
+        "q": "Exam focus: which 1854 colonial document laid out a broad plan for universities, grants-in-aid, education departments, and vernacular/English schooling?",
+        "opts": [
+          "Wood's Despatch (1854)",
+          "Macaulay's Minute (1835)",
+          "Hartog Committee (1929)",
+          "Sargent Plan (1944)"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Exam focus: which 1944 report proposed universal, free, and compulsory education for children aged 6–14 years in India?",
+        "opts": [
+          "Sargent Plan (1944)",
+          "Charter Act of 1813",
+          "Hunter Commission (1882)",
+          "Sadler Commission (1917)"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Exam focus: which policy first introduced the '10+2+3' educational structure at a national level in India?",
+        "opts": [
+          "National Policy on Education (NPE) 1968 (and carried forward in NPE 1986)",
+          "Charter Act of 1833",
+          "Wardha Scheme of 1937 alone",
+          "Calcutta University Act of 1904"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Exam focus: what did 'Operation Blackboard' (NPE 1986) aim to ensure in primary schools?",
+        "opts": [
+          "Essential minimum physical, instructional, and teaching-learning facilities",
+          "Replacing all teachers with blackboards",
+          "Closing rural schools",
+          "Ending primary education"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Exam focus: why is 'Early Childhood Care and Education (ECCE)' a major priority in NEP 2020?",
+        "opts": [
+          "Because early childhood (0–8 years) is foundational for brain, language, cognitive, and socio-emotional development and lifelong learning",
+          "Because children under eight do not develop mentally",
+          "Because ECCE replaces universities",
+          "Because early years have no link to school readiness"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Exam focus: what does 'Multidisciplinary Higher Education' aim to overcome?",
+        "opts": [
+          "Rigid siloed boundaries between arts, sciences, humanities, vocational, and professional studies",
+          "Teaching only one narrow fact forever",
+          "Eliminating research and inquiry",
+          "Lowering academic standards"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Exam focus: why is 'Mother Tongue / Home Language' emphasized in early foundational learning in multilingual India?",
+        "opts": [
+          "It strengthens comprehension, confidence, classroom participation, and bridges smoothly to additional languages",
+          "It prevents learning other languages",
+          "It applies only in one single state",
+          "It ignores children's home background"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Exam focus: what is 'RUSA' in Indian higher education policy?",
+        "opts": [
+          "Rashtriya Uchchatar Shiksha Abhiyan—supporting state higher education access, equity, and quality",
+          "A rural road scheme",
+          "A telecom regulator",
+          "A medical board"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Exam focus: why is addressing 'Regional, Gender, Caste, and Socio-Economic Disparities' crucial in Indian education?",
+        "opts": [
+          "Because talent is distributed across all groups, and overcoming structural barriers is essential for social justice and national development",
+          "Because disparities help some learners succeed",
+          "Because equity is only a slogan with no practical value",
+          "Because access is already uniform everywhere"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Exam focus: what is the overarching focus of Unit 10 ('Issues and Trends in Contemporary Indian Education') for UGC NET / JRF aspirants?",
+        "opts": [
+          "Understanding historical evolution, constitutional provisions, commissions, policies (including NEP 2020), quality bodies, and equity/access challenges in Indian education",
+          "Memorizing random dates without policy context",
+          "Ignoring constitutional or equity dimensions",
+          "Treating policy as separate from practice"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "28": [
+      {
+        "q": "Application check: which 1854 colonial document laid out a broad plan for universities, grants-in-aid, education departments, and vernacular/English schooling?",
+        "opts": [
+          "Wood's Despatch (1854)",
+          "Macaulay's Minute (1835)",
+          "Hartog Committee (1929)",
+          "Sargent Plan (1944)"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Application check: which 1944 report proposed universal, free, and compulsory education for children aged 6–14 years in India?",
+        "opts": [
+          "Sargent Plan (1944)",
+          "Charter Act of 1813",
+          "Hunter Commission (1882)",
+          "Sadler Commission (1917)"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Application check: which policy first introduced the '10+2+3' educational structure at a national level in India?",
+        "opts": [
+          "National Policy on Education (NPE) 1968 (and carried forward in NPE 1986)",
+          "Charter Act of 1833",
+          "Wardha Scheme of 1937 alone",
+          "Calcutta University Act of 1904"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Application check: what did 'Operation Blackboard' (NPE 1986) aim to ensure in primary schools?",
+        "opts": [
+          "Essential minimum physical, instructional, and teaching-learning facilities",
+          "Replacing all teachers with blackboards",
+          "Closing rural schools",
+          "Ending primary education"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Application check: why is 'Early Childhood Care and Education (ECCE)' a major priority in NEP 2020?",
+        "opts": [
+          "Because early childhood (0–8 years) is foundational for brain, language, cognitive, and socio-emotional development and lifelong learning",
+          "Because children under eight do not develop mentally",
+          "Because ECCE replaces universities",
+          "Because early years have no link to school readiness"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Application check: what does 'Multidisciplinary Higher Education' aim to overcome?",
+        "opts": [
+          "Rigid siloed boundaries between arts, sciences, humanities, vocational, and professional studies",
+          "Teaching only one narrow fact forever",
+          "Eliminating research and inquiry",
+          "Lowering academic standards"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Application check: why is 'Mother Tongue / Home Language' emphasized in early foundational learning in multilingual India?",
+        "opts": [
+          "It strengthens comprehension, confidence, classroom participation, and bridges smoothly to additional languages",
+          "It prevents learning other languages",
+          "It applies only in one single state",
+          "It ignores children's home background"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Application check: what is 'RUSA' in Indian higher education policy?",
+        "opts": [
+          "Rashtriya Uchchatar Shiksha Abhiyan—supporting state higher education access, equity, and quality",
+          "A rural road scheme",
+          "A telecom regulator",
+          "A medical board"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Application check: why is addressing 'Regional, Gender, Caste, and Socio-Economic Disparities' crucial in Indian education?",
+        "opts": [
+          "Because talent is distributed across all groups, and overcoming structural barriers is essential for social justice and national development",
+          "Because disparities help some learners succeed",
+          "Because equity is only a slogan with no practical value",
+          "Because access is already uniform everywhere"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Application check: what is the overarching focus of Unit 10 ('Issues and Trends in Contemporary Indian Education') for UGC NET / JRF aspirants?",
+        "opts": [
+          "Understanding historical evolution, constitutional provisions, commissions, policies (including NEP 2020), quality bodies, and equity/access challenges in Indian education",
+          "Memorizing random dates without policy context",
+          "Ignoring constitutional or equity dimensions",
+          "Treating policy as separate from practice"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "29": [
+      {
+        "q": "Theory review: which 1854 colonial document laid out a broad plan for universities, grants-in-aid, education departments, and vernacular/English schooling?",
+        "opts": [
+          "Wood's Despatch (1854)",
+          "Macaulay's Minute (1835)",
+          "Hartog Committee (1929)",
+          "Sargent Plan (1944)"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Theory review: which 1944 report proposed universal, free, and compulsory education for children aged 6–14 years in India?",
+        "opts": [
+          "Sargent Plan (1944)",
+          "Charter Act of 1813",
+          "Hunter Commission (1882)",
+          "Sadler Commission (1917)"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Theory review: which policy first introduced the '10+2+3' educational structure at a national level in India?",
+        "opts": [
+          "National Policy on Education (NPE) 1968 (and carried forward in NPE 1986)",
+          "Charter Act of 1833",
+          "Wardha Scheme of 1937 alone",
+          "Calcutta University Act of 1904"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Theory review: what did 'Operation Blackboard' (NPE 1986) aim to ensure in primary schools?",
+        "opts": [
+          "Essential minimum physical, instructional, and teaching-learning facilities",
+          "Replacing all teachers with blackboards",
+          "Closing rural schools",
+          "Ending primary education"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Theory review: why is 'Early Childhood Care and Education (ECCE)' a major priority in NEP 2020?",
+        "opts": [
+          "Because early childhood (0–8 years) is foundational for brain, language, cognitive, and socio-emotional development and lifelong learning",
+          "Because children under eight do not develop mentally",
+          "Because ECCE replaces universities",
+          "Because early years have no link to school readiness"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Theory review: what does 'Multidisciplinary Higher Education' aim to overcome?",
+        "opts": [
+          "Rigid siloed boundaries between arts, sciences, humanities, vocational, and professional studies",
+          "Teaching only one narrow fact forever",
+          "Eliminating research and inquiry",
+          "Lowering academic standards"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Theory review: why is 'Mother Tongue / Home Language' emphasized in early foundational learning in multilingual India?",
+        "opts": [
+          "It strengthens comprehension, confidence, classroom participation, and bridges smoothly to additional languages",
+          "It prevents learning other languages",
+          "It applies only in one single state",
+          "It ignores children's home background"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Theory review: what is 'RUSA' in Indian higher education policy?",
+        "opts": [
+          "Rashtriya Uchchatar Shiksha Abhiyan—supporting state higher education access, equity, and quality",
+          "A rural road scheme",
+          "A telecom regulator",
+          "A medical board"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Theory review: why is addressing 'Regional, Gender, Caste, and Socio-Economic Disparities' crucial in Indian education?",
+        "opts": [
+          "Because talent is distributed across all groups, and overcoming structural barriers is essential for social justice and national development",
+          "Because disparities help some learners succeed",
+          "Because equity is only a slogan with no practical value",
+          "Because access is already uniform everywhere"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Theory review: what is the overarching focus of Unit 10 ('Issues and Trends in Contemporary Indian Education') for UGC NET / JRF aspirants?",
+        "opts": [
+          "Understanding historical evolution, constitutional provisions, commissions, policies (including NEP 2020), quality bodies, and equity/access challenges in Indian education",
+          "Memorizing random dates without policy context",
+          "Ignoring constitutional or equity dimensions",
+          "Treating policy as separate from practice"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "30": [
+      {
+        "q": "Distinction item: which 1854 colonial document laid out a broad plan for universities, grants-in-aid, education departments, and vernacular/English schooling?",
+        "opts": [
+          "Wood's Despatch (1854)",
+          "Macaulay's Minute (1835)",
+          "Hartog Committee (1929)",
+          "Sargent Plan (1944)"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Distinction item: which 1944 report proposed universal, free, and compulsory education for children aged 6–14 years in India?",
+        "opts": [
+          "Sargent Plan (1944)",
+          "Charter Act of 1813",
+          "Hunter Commission (1882)",
+          "Sadler Commission (1917)"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Distinction item: which policy first introduced the '10+2+3' educational structure at a national level in India?",
+        "opts": [
+          "National Policy on Education (NPE) 1968 (and carried forward in NPE 1986)",
+          "Charter Act of 1833",
+          "Wardha Scheme of 1937 alone",
+          "Calcutta University Act of 1904"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Distinction item: what did 'Operation Blackboard' (NPE 1986) aim to ensure in primary schools?",
+        "opts": [
+          "Essential minimum physical, instructional, and teaching-learning facilities",
+          "Replacing all teachers with blackboards",
+          "Closing rural schools",
+          "Ending primary education"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Distinction item: why is 'Early Childhood Care and Education (ECCE)' a major priority in NEP 2020?",
+        "opts": [
+          "Because early childhood (0–8 years) is foundational for brain, language, cognitive, and socio-emotional development and lifelong learning",
+          "Because children under eight do not develop mentally",
+          "Because ECCE replaces universities",
+          "Because early years have no link to school readiness"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Distinction item: what does 'Multidisciplinary Higher Education' aim to overcome?",
+        "opts": [
+          "Rigid siloed boundaries between arts, sciences, humanities, vocational, and professional studies",
+          "Teaching only one narrow fact forever",
+          "Eliminating research and inquiry",
+          "Lowering academic standards"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Distinction item: why is 'Mother Tongue / Home Language' emphasized in early foundational learning in multilingual India?",
+        "opts": [
+          "It strengthens comprehension, confidence, classroom participation, and bridges smoothly to additional languages",
+          "It prevents learning other languages",
+          "It applies only in one single state",
+          "It ignores children's home background"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Distinction item: what is 'RUSA' in Indian higher education policy?",
+        "opts": [
+          "Rashtriya Uchchatar Shiksha Abhiyan—supporting state higher education access, equity, and quality",
+          "A rural road scheme",
+          "A telecom regulator",
+          "A medical board"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Distinction item: why is addressing 'Regional, Gender, Caste, and Socio-Economic Disparities' crucial in Indian education?",
+        "opts": [
+          "Because talent is distributed across all groups, and overcoming structural barriers is essential for social justice and national development",
+          "Because disparities help some learners succeed",
+          "Because equity is only a slogan with no practical value",
+          "Because access is already uniform everywhere"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Distinction item: what is the overarching focus of Unit 10 ('Issues and Trends in Contemporary Indian Education') for UGC NET / JRF aspirants?",
+        "opts": [
+          "Understanding historical evolution, constitutional provisions, commissions, policies (including NEP 2020), quality bodies, and equity/access challenges in Indian education",
+          "Memorizing random dates without policy context",
+          "Ignoring constitutional or equity dimensions",
+          "Treating policy as separate from practice"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "31": [
+      {
+        "q": "Classroom link: which 1854 colonial document laid out a broad plan for universities, grants-in-aid, education departments, and vernacular/English schooling?",
+        "opts": [
+          "Wood's Despatch (1854)",
+          "Macaulay's Minute (1835)",
+          "Hartog Committee (1929)",
+          "Sargent Plan (1944)"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Classroom link: which 1944 report proposed universal, free, and compulsory education for children aged 6–14 years in India?",
+        "opts": [
+          "Sargent Plan (1944)",
+          "Charter Act of 1813",
+          "Hunter Commission (1882)",
+          "Sadler Commission (1917)"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Classroom link: which policy first introduced the '10+2+3' educational structure at a national level in India?",
+        "opts": [
+          "National Policy on Education (NPE) 1968 (and carried forward in NPE 1986)",
+          "Charter Act of 1833",
+          "Wardha Scheme of 1937 alone",
+          "Calcutta University Act of 1904"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Classroom link: what did 'Operation Blackboard' (NPE 1986) aim to ensure in primary schools?",
+        "opts": [
+          "Essential minimum physical, instructional, and teaching-learning facilities",
+          "Replacing all teachers with blackboards",
+          "Closing rural schools",
+          "Ending primary education"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Classroom link: why is 'Early Childhood Care and Education (ECCE)' a major priority in NEP 2020?",
+        "opts": [
+          "Because early childhood (0–8 years) is foundational for brain, language, cognitive, and socio-emotional development and lifelong learning",
+          "Because children under eight do not develop mentally",
+          "Because ECCE replaces universities",
+          "Because early years have no link to school readiness"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Classroom link: what does 'Multidisciplinary Higher Education' aim to overcome?",
+        "opts": [
+          "Rigid siloed boundaries between arts, sciences, humanities, vocational, and professional studies",
+          "Teaching only one narrow fact forever",
+          "Eliminating research and inquiry",
+          "Lowering academic standards"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Classroom link: why is 'Mother Tongue / Home Language' emphasized in early foundational learning in multilingual India?",
+        "opts": [
+          "It strengthens comprehension, confidence, classroom participation, and bridges smoothly to additional languages",
+          "It prevents learning other languages",
+          "It applies only in one single state",
+          "It ignores children's home background"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Classroom link: what is 'RUSA' in Indian higher education policy?",
+        "opts": [
+          "Rashtriya Uchchatar Shiksha Abhiyan—supporting state higher education access, equity, and quality",
+          "A rural road scheme",
+          "A telecom regulator",
+          "A medical board"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Classroom link: why is addressing 'Regional, Gender, Caste, and Socio-Economic Disparities' crucial in Indian education?",
+        "opts": [
+          "Because talent is distributed across all groups, and overcoming structural barriers is essential for social justice and national development",
+          "Because disparities help some learners succeed",
+          "Because equity is only a slogan with no practical value",
+          "Because access is already uniform everywhere"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Classroom link: what is the overarching focus of Unit 10 ('Issues and Trends in Contemporary Indian Education') for UGC NET / JRF aspirants?",
+        "opts": [
+          "Understanding historical evolution, constitutional provisions, commissions, policies (including NEP 2020), quality bodies, and equity/access challenges in Indian education",
+          "Memorizing random dates without policy context",
+          "Ignoring constitutional or equity dimensions",
+          "Treating policy as separate from practice"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "32": [
+      {
+        "q": "Foundation check: which 1854 colonial document laid out a broad plan for universities, grants-in-aid, education departments, and vernacular/English schooling?",
+        "opts": [
+          "Wood's Despatch (1854)",
+          "Macaulay's Minute (1835)",
+          "Hartog Committee (1929)",
+          "Sargent Plan (1944)"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Foundation check: which 1944 report proposed universal, free, and compulsory education for children aged 6–14 years in India?",
+        "opts": [
+          "Sargent Plan (1944)",
+          "Charter Act of 1813",
+          "Hunter Commission (1882)",
+          "Sadler Commission (1917)"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Foundation check: which policy first introduced the '10+2+3' educational structure at a national level in India?",
+        "opts": [
+          "National Policy on Education (NPE) 1968 (and carried forward in NPE 1986)",
+          "Charter Act of 1833",
+          "Wardha Scheme of 1937 alone",
+          "Calcutta University Act of 1904"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Foundation check: what did 'Operation Blackboard' (NPE 1986) aim to ensure in primary schools?",
+        "opts": [
+          "Essential minimum physical, instructional, and teaching-learning facilities",
+          "Replacing all teachers with blackboards",
+          "Closing rural schools",
+          "Ending primary education"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Foundation check: why is 'Early Childhood Care and Education (ECCE)' a major priority in NEP 2020?",
+        "opts": [
+          "Because early childhood (0–8 years) is foundational for brain, language, cognitive, and socio-emotional development and lifelong learning",
+          "Because children under eight do not develop mentally",
+          "Because ECCE replaces universities",
+          "Because early years have no link to school readiness"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Foundation check: what does 'Multidisciplinary Higher Education' aim to overcome?",
+        "opts": [
+          "Rigid siloed boundaries between arts, sciences, humanities, vocational, and professional studies",
+          "Teaching only one narrow fact forever",
+          "Eliminating research and inquiry",
+          "Lowering academic standards"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Foundation check: why is 'Mother Tongue / Home Language' emphasized in early foundational learning in multilingual India?",
+        "opts": [
+          "It strengthens comprehension, confidence, classroom participation, and bridges smoothly to additional languages",
+          "It prevents learning other languages",
+          "It applies only in one single state",
+          "It ignores children's home background"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Foundation check: what is 'RUSA' in Indian higher education policy?",
+        "opts": [
+          "Rashtriya Uchchatar Shiksha Abhiyan—supporting state higher education access, equity, and quality",
+          "A rural road scheme",
+          "A telecom regulator",
+          "A medical board"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Foundation check: why is addressing 'Regional, Gender, Caste, and Socio-Economic Disparities' crucial in Indian education?",
+        "opts": [
+          "Because talent is distributed across all groups, and overcoming structural barriers is essential for social justice and national development",
+          "Because disparities help some learners succeed",
+          "Because equity is only a slogan with no practical value",
+          "Because access is already uniform everywhere"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Foundation check: what is the overarching focus of Unit 10 ('Issues and Trends in Contemporary Indian Education') for UGC NET / JRF aspirants?",
+        "opts": [
+          "Understanding historical evolution, constitutional provisions, commissions, policies (including NEP 2020), quality bodies, and equity/access challenges in Indian education",
+          "Memorizing random dates without policy context",
+          "Ignoring constitutional or equity dimensions",
+          "Treating policy as separate from practice"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "33": [
+      {
+        "q": "Recall test: which 1854 colonial document laid out a broad plan for universities, grants-in-aid, education departments, and vernacular/English schooling?",
+        "opts": [
+          "Wood's Despatch (1854)",
+          "Macaulay's Minute (1835)",
+          "Hartog Committee (1929)",
+          "Sargent Plan (1944)"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Recall test: which 1944 report proposed universal, free, and compulsory education for children aged 6–14 years in India?",
+        "opts": [
+          "Sargent Plan (1944)",
+          "Charter Act of 1813",
+          "Hunter Commission (1882)",
+          "Sadler Commission (1917)"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Recall test: which policy first introduced the '10+2+3' educational structure at a national level in India?",
+        "opts": [
+          "National Policy on Education (NPE) 1968 (and carried forward in NPE 1986)",
+          "Charter Act of 1833",
+          "Wardha Scheme of 1937 alone",
+          "Calcutta University Act of 1904"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Recall test: what did 'Operation Blackboard' (NPE 1986) aim to ensure in primary schools?",
+        "opts": [
+          "Essential minimum physical, instructional, and teaching-learning facilities",
+          "Replacing all teachers with blackboards",
+          "Closing rural schools",
+          "Ending primary education"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Recall test: why is 'Early Childhood Care and Education (ECCE)' a major priority in NEP 2020?",
+        "opts": [
+          "Because early childhood (0–8 years) is foundational for brain, language, cognitive, and socio-emotional development and lifelong learning",
+          "Because children under eight do not develop mentally",
+          "Because ECCE replaces universities",
+          "Because early years have no link to school readiness"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Recall test: what does 'Multidisciplinary Higher Education' aim to overcome?",
+        "opts": [
+          "Rigid siloed boundaries between arts, sciences, humanities, vocational, and professional studies",
+          "Teaching only one narrow fact forever",
+          "Eliminating research and inquiry",
+          "Lowering academic standards"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Recall test: why is 'Mother Tongue / Home Language' emphasized in early foundational learning in multilingual India?",
+        "opts": [
+          "It strengthens comprehension, confidence, classroom participation, and bridges smoothly to additional languages",
+          "It prevents learning other languages",
+          "It applies only in one single state",
+          "It ignores children's home background"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Recall test: what is 'RUSA' in Indian higher education policy?",
+        "opts": [
+          "Rashtriya Uchchatar Shiksha Abhiyan—supporting state higher education access, equity, and quality",
+          "A rural road scheme",
+          "A telecom regulator",
+          "A medical board"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Recall test: why is addressing 'Regional, Gender, Caste, and Socio-Economic Disparities' crucial in Indian education?",
+        "opts": [
+          "Because talent is distributed across all groups, and overcoming structural barriers is essential for social justice and national development",
+          "Because disparities help some learners succeed",
+          "Because equity is only a slogan with no practical value",
+          "Because access is already uniform everywhere"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Recall test: what is the overarching focus of Unit 10 ('Issues and Trends in Contemporary Indian Education') for UGC NET / JRF aspirants?",
+        "opts": [
+          "Understanding historical evolution, constitutional provisions, commissions, policies (including NEP 2020), quality bodies, and equity/access challenges in Indian education",
+          "Memorizing random dates without policy context",
+          "Ignoring constitutional or equity dimensions",
+          "Treating policy as separate from practice"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "34": [
+      {
+        "q": "Revision item: which 1854 colonial document laid out a broad plan for universities, grants-in-aid, education departments, and vernacular/English schooling?",
+        "opts": [
+          "Wood's Despatch (1854)",
+          "Macaulay's Minute (1835)",
+          "Hartog Committee (1929)",
+          "Sargent Plan (1944)"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Revision item: which 1944 report proposed universal, free, and compulsory education for children aged 6–14 years in India?",
+        "opts": [
+          "Sargent Plan (1944)",
+          "Charter Act of 1813",
+          "Hunter Commission (1882)",
+          "Sadler Commission (1917)"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Revision item: which policy first introduced the '10+2+3' educational structure at a national level in India?",
+        "opts": [
+          "National Policy on Education (NPE) 1968 (and carried forward in NPE 1986)",
+          "Charter Act of 1833",
+          "Wardha Scheme of 1937 alone",
+          "Calcutta University Act of 1904"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Revision item: what did 'Operation Blackboard' (NPE 1986) aim to ensure in primary schools?",
+        "opts": [
+          "Essential minimum physical, instructional, and teaching-learning facilities",
+          "Replacing all teachers with blackboards",
+          "Closing rural schools",
+          "Ending primary education"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Revision item: why is 'Early Childhood Care and Education (ECCE)' a major priority in NEP 2020?",
+        "opts": [
+          "Because early childhood (0–8 years) is foundational for brain, language, cognitive, and socio-emotional development and lifelong learning",
+          "Because children under eight do not develop mentally",
+          "Because ECCE replaces universities",
+          "Because early years have no link to school readiness"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Revision item: what does 'Multidisciplinary Higher Education' aim to overcome?",
+        "opts": [
+          "Rigid siloed boundaries between arts, sciences, humanities, vocational, and professional studies",
+          "Teaching only one narrow fact forever",
+          "Eliminating research and inquiry",
+          "Lowering academic standards"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Revision item: why is 'Mother Tongue / Home Language' emphasized in early foundational learning in multilingual India?",
+        "opts": [
+          "It strengthens comprehension, confidence, classroom participation, and bridges smoothly to additional languages",
+          "It prevents learning other languages",
+          "It applies only in one single state",
+          "It ignores children's home background"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Revision item: what is 'RUSA' in Indian higher education policy?",
+        "opts": [
+          "Rashtriya Uchchatar Shiksha Abhiyan—supporting state higher education access, equity, and quality",
+          "A rural road scheme",
+          "A telecom regulator",
+          "A medical board"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Revision item: why is addressing 'Regional, Gender, Caste, and Socio-Economic Disparities' crucial in Indian education?",
+        "opts": [
+          "Because talent is distributed across all groups, and overcoming structural barriers is essential for social justice and national development",
+          "Because disparities help some learners succeed",
+          "Because equity is only a slogan with no practical value",
+          "Because access is already uniform everywhere"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Revision item: what is the overarching focus of Unit 10 ('Issues and Trends in Contemporary Indian Education') for UGC NET / JRF aspirants?",
+        "opts": [
+          "Understanding historical evolution, constitutional provisions, commissions, policies (including NEP 2020), quality bodies, and equity/access challenges in Indian education",
+          "Memorizing random dates without policy context",
+          "Ignoring constitutional or equity dimensions",
+          "Treating policy as separate from practice"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "35": [
+      {
+        "q": "JRF drill: which 1854 colonial document laid out a broad plan for universities, grants-in-aid, education departments, and vernacular/English schooling?",
+        "opts": [
+          "Wood's Despatch (1854)",
+          "Macaulay's Minute (1835)",
+          "Hartog Committee (1929)",
+          "Sargent Plan (1944)"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "JRF drill: which 1944 report proposed universal, free, and compulsory education for children aged 6–14 years in India?",
+        "opts": [
+          "Sargent Plan (1944)",
+          "Charter Act of 1813",
+          "Hunter Commission (1882)",
+          "Sadler Commission (1917)"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "JRF drill: which policy first introduced the '10+2+3' educational structure at a national level in India?",
+        "opts": [
+          "National Policy on Education (NPE) 1968 (and carried forward in NPE 1986)",
+          "Charter Act of 1833",
+          "Wardha Scheme of 1937 alone",
+          "Calcutta University Act of 1904"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "JRF drill: what did 'Operation Blackboard' (NPE 1986) aim to ensure in primary schools?",
+        "opts": [
+          "Essential minimum physical, instructional, and teaching-learning facilities",
+          "Replacing all teachers with blackboards",
+          "Closing rural schools",
+          "Ending primary education"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "JRF drill: why is 'Early Childhood Care and Education (ECCE)' a major priority in NEP 2020?",
+        "opts": [
+          "Because early childhood (0–8 years) is foundational for brain, language, cognitive, and socio-emotional development and lifelong learning",
+          "Because children under eight do not develop mentally",
+          "Because ECCE replaces universities",
+          "Because early years have no link to school readiness"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "JRF drill: what does 'Multidisciplinary Higher Education' aim to overcome?",
+        "opts": [
+          "Rigid siloed boundaries between arts, sciences, humanities, vocational, and professional studies",
+          "Teaching only one narrow fact forever",
+          "Eliminating research and inquiry",
+          "Lowering academic standards"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "JRF drill: why is 'Mother Tongue / Home Language' emphasized in early foundational learning in multilingual India?",
+        "opts": [
+          "It strengthens comprehension, confidence, classroom participation, and bridges smoothly to additional languages",
+          "It prevents learning other languages",
+          "It applies only in one single state",
+          "It ignores children's home background"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "JRF drill: what is 'RUSA' in Indian higher education policy?",
+        "opts": [
+          "Rashtriya Uchchatar Shiksha Abhiyan—supporting state higher education access, equity, and quality",
+          "A rural road scheme",
+          "A telecom regulator",
+          "A medical board"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "JRF drill: why is addressing 'Regional, Gender, Caste, and Socio-Economic Disparities' crucial in Indian education?",
+        "opts": [
+          "Because talent is distributed across all groups, and overcoming structural barriers is essential for social justice and national development",
+          "Because disparities help some learners succeed",
+          "Because equity is only a slogan with no practical value",
+          "Because access is already uniform everywhere"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "JRF drill: what is the overarching focus of Unit 10 ('Issues and Trends in Contemporary Indian Education') for UGC NET / JRF aspirants?",
+        "opts": [
+          "Understanding historical evolution, constitutional provisions, commissions, policies (including NEP 2020), quality bodies, and equity/access challenges in Indian education",
+          "Memorizing random dates without policy context",
+          "Ignoring constitutional or equity dimensions",
+          "Treating policy as separate from practice"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "36": [
+      {
+        "q": "Mastery check: which 1854 colonial document laid out a broad plan for universities, grants-in-aid, education departments, and vernacular/English schooling?",
+        "opts": [
+          "Wood's Despatch (1854)",
+          "Macaulay's Minute (1835)",
+          "Hartog Committee (1929)",
+          "Sargent Plan (1944)"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Mastery check: which 1944 report proposed universal, free, and compulsory education for children aged 6–14 years in India?",
+        "opts": [
+          "Sargent Plan (1944)",
+          "Charter Act of 1813",
+          "Hunter Commission (1882)",
+          "Sadler Commission (1917)"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Mastery check: which policy first introduced the '10+2+3' educational structure at a national level in India?",
+        "opts": [
+          "National Policy on Education (NPE) 1968 (and carried forward in NPE 1986)",
+          "Charter Act of 1833",
+          "Wardha Scheme of 1937 alone",
+          "Calcutta University Act of 1904"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Mastery check: what did 'Operation Blackboard' (NPE 1986) aim to ensure in primary schools?",
+        "opts": [
+          "Essential minimum physical, instructional, and teaching-learning facilities",
+          "Replacing all teachers with blackboards",
+          "Closing rural schools",
+          "Ending primary education"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Mastery check: why is 'Early Childhood Care and Education (ECCE)' a major priority in NEP 2020?",
+        "opts": [
+          "Because early childhood (0–8 years) is foundational for brain, language, cognitive, and socio-emotional development and lifelong learning",
+          "Because children under eight do not develop mentally",
+          "Because ECCE replaces universities",
+          "Because early years have no link to school readiness"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Mastery check: what does 'Multidisciplinary Higher Education' aim to overcome?",
+        "opts": [
+          "Rigid siloed boundaries between arts, sciences, humanities, vocational, and professional studies",
+          "Teaching only one narrow fact forever",
+          "Eliminating research and inquiry",
+          "Lowering academic standards"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Mastery check: why is 'Mother Tongue / Home Language' emphasized in early foundational learning in multilingual India?",
+        "opts": [
+          "It strengthens comprehension, confidence, classroom participation, and bridges smoothly to additional languages",
+          "It prevents learning other languages",
+          "It applies only in one single state",
+          "It ignores children's home background"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Mastery check: what is 'RUSA' in Indian higher education policy?",
+        "opts": [
+          "Rashtriya Uchchatar Shiksha Abhiyan—supporting state higher education access, equity, and quality",
+          "A rural road scheme",
+          "A telecom regulator",
+          "A medical board"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Mastery check: why is addressing 'Regional, Gender, Caste, and Socio-Economic Disparities' crucial in Indian education?",
+        "opts": [
+          "Because talent is distributed across all groups, and overcoming structural barriers is essential for social justice and national development",
+          "Because disparities help some learners succeed",
+          "Because equity is only a slogan with no practical value",
+          "Because access is already uniform everywhere"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Mastery check: what is the overarching focus of Unit 10 ('Issues and Trends in Contemporary Indian Education') for UGC NET / JRF aspirants?",
+        "opts": [
+          "Understanding historical evolution, constitutional provisions, commissions, policies (including NEP 2020), quality bodies, and equity/access challenges in Indian education",
+          "Memorizing random dates without policy context",
+          "Ignoring constitutional or equity dimensions",
+          "Treating policy as separate from practice"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "37": [
+      {
+        "q": "Synthesis item: which 1854 colonial document laid out a broad plan for universities, grants-in-aid, education departments, and vernacular/English schooling?",
+        "opts": [
+          "Wood's Despatch (1854)",
+          "Macaulay's Minute (1835)",
+          "Hartog Committee (1929)",
+          "Sargent Plan (1944)"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Synthesis item: which 1944 report proposed universal, free, and compulsory education for children aged 6–14 years in India?",
+        "opts": [
+          "Sargent Plan (1944)",
+          "Charter Act of 1813",
+          "Hunter Commission (1882)",
+          "Sadler Commission (1917)"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Synthesis item: which policy first introduced the '10+2+3' educational structure at a national level in India?",
+        "opts": [
+          "National Policy on Education (NPE) 1968 (and carried forward in NPE 1986)",
+          "Charter Act of 1833",
+          "Wardha Scheme of 1937 alone",
+          "Calcutta University Act of 1904"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Synthesis item: what did 'Operation Blackboard' (NPE 1986) aim to ensure in primary schools?",
+        "opts": [
+          "Essential minimum physical, instructional, and teaching-learning facilities",
+          "Replacing all teachers with blackboards",
+          "Closing rural schools",
+          "Ending primary education"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Synthesis item: why is 'Early Childhood Care and Education (ECCE)' a major priority in NEP 2020?",
+        "opts": [
+          "Because early childhood (0–8 years) is foundational for brain, language, cognitive, and socio-emotional development and lifelong learning",
+          "Because children under eight do not develop mentally",
+          "Because ECCE replaces universities",
+          "Because early years have no link to school readiness"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Synthesis item: what does 'Multidisciplinary Higher Education' aim to overcome?",
+        "opts": [
+          "Rigid siloed boundaries between arts, sciences, humanities, vocational, and professional studies",
+          "Teaching only one narrow fact forever",
+          "Eliminating research and inquiry",
+          "Lowering academic standards"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Synthesis item: why is 'Mother Tongue / Home Language' emphasized in early foundational learning in multilingual India?",
+        "opts": [
+          "It strengthens comprehension, confidence, classroom participation, and bridges smoothly to additional languages",
+          "It prevents learning other languages",
+          "It applies only in one single state",
+          "It ignores children's home background"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Synthesis item: what is 'RUSA' in Indian higher education policy?",
+        "opts": [
+          "Rashtriya Uchchatar Shiksha Abhiyan—supporting state higher education access, equity, and quality",
+          "A rural road scheme",
+          "A telecom regulator",
+          "A medical board"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Synthesis item: why is addressing 'Regional, Gender, Caste, and Socio-Economic Disparities' crucial in Indian education?",
+        "opts": [
+          "Because talent is distributed across all groups, and overcoming structural barriers is essential for social justice and national development",
+          "Because disparities help some learners succeed",
+          "Because equity is only a slogan with no practical value",
+          "Because access is already uniform everywhere"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Synthesis item: what is the overarching focus of Unit 10 ('Issues and Trends in Contemporary Indian Education') for UGC NET / JRF aspirants?",
+        "opts": [
+          "Understanding historical evolution, constitutional provisions, commissions, policies (including NEP 2020), quality bodies, and equity/access challenges in Indian education",
+          "Memorizing random dates without policy context",
+          "Ignoring constitutional or equity dimensions",
+          "Treating policy as separate from practice"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "38": [
+      {
+        "q": "Framework drill: which 1854 colonial document laid out a broad plan for universities, grants-in-aid, education departments, and vernacular/English schooling?",
+        "opts": [
+          "Wood's Despatch (1854)",
+          "Macaulay's Minute (1835)",
+          "Hartog Committee (1929)",
+          "Sargent Plan (1944)"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Framework drill: which 1944 report proposed universal, free, and compulsory education for children aged 6–14 years in India?",
+        "opts": [
+          "Sargent Plan (1944)",
+          "Charter Act of 1813",
+          "Hunter Commission (1882)",
+          "Sadler Commission (1917)"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Framework drill: which policy first introduced the '10+2+3' educational structure at a national level in India?",
+        "opts": [
+          "National Policy on Education (NPE) 1968 (and carried forward in NPE 1986)",
+          "Charter Act of 1833",
+          "Wardha Scheme of 1937 alone",
+          "Calcutta University Act of 1904"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Framework drill: what did 'Operation Blackboard' (NPE 1986) aim to ensure in primary schools?",
+        "opts": [
+          "Essential minimum physical, instructional, and teaching-learning facilities",
+          "Replacing all teachers with blackboards",
+          "Closing rural schools",
+          "Ending primary education"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Framework drill: why is 'Early Childhood Care and Education (ECCE)' a major priority in NEP 2020?",
+        "opts": [
+          "Because early childhood (0–8 years) is foundational for brain, language, cognitive, and socio-emotional development and lifelong learning",
+          "Because children under eight do not develop mentally",
+          "Because ECCE replaces universities",
+          "Because early years have no link to school readiness"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Framework drill: what does 'Multidisciplinary Higher Education' aim to overcome?",
+        "opts": [
+          "Rigid siloed boundaries between arts, sciences, humanities, vocational, and professional studies",
+          "Teaching only one narrow fact forever",
+          "Eliminating research and inquiry",
+          "Lowering academic standards"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Framework drill: why is 'Mother Tongue / Home Language' emphasized in early foundational learning in multilingual India?",
+        "opts": [
+          "It strengthens comprehension, confidence, classroom participation, and bridges smoothly to additional languages",
+          "It prevents learning other languages",
+          "It applies only in one single state",
+          "It ignores children's home background"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Framework drill: what is 'RUSA' in Indian higher education policy?",
+        "opts": [
+          "Rashtriya Uchchatar Shiksha Abhiyan—supporting state higher education access, equity, and quality",
+          "A rural road scheme",
+          "A telecom regulator",
+          "A medical board"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Framework drill: why is addressing 'Regional, Gender, Caste, and Socio-Economic Disparities' crucial in Indian education?",
+        "opts": [
+          "Because talent is distributed across all groups, and overcoming structural barriers is essential for social justice and national development",
+          "Because disparities help some learners succeed",
+          "Because equity is only a slogan with no practical value",
+          "Because access is already uniform everywhere"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Framework drill: what is the overarching focus of Unit 10 ('Issues and Trends in Contemporary Indian Education') for UGC NET / JRF aspirants?",
+        "opts": [
+          "Understanding historical evolution, constitutional provisions, commissions, policies (including NEP 2020), quality bodies, and equity/access challenges in Indian education",
+          "Memorizing random dates without policy context",
+          "Ignoring constitutional or equity dimensions",
+          "Treating policy as separate from practice"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "39": [
+      {
+        "q": "Precision check: which 1854 colonial document laid out a broad plan for universities, grants-in-aid, education departments, and vernacular/English schooling?",
+        "opts": [
+          "Wood's Despatch (1854)",
+          "Macaulay's Minute (1835)",
+          "Hartog Committee (1929)",
+          "Sargent Plan (1944)"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Precision check: which 1944 report proposed universal, free, and compulsory education for children aged 6–14 years in India?",
+        "opts": [
+          "Sargent Plan (1944)",
+          "Charter Act of 1813",
+          "Hunter Commission (1882)",
+          "Sadler Commission (1917)"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Precision check: which policy first introduced the '10+2+3' educational structure at a national level in India?",
+        "opts": [
+          "National Policy on Education (NPE) 1968 (and carried forward in NPE 1986)",
+          "Charter Act of 1833",
+          "Wardha Scheme of 1937 alone",
+          "Calcutta University Act of 1904"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Precision check: what did 'Operation Blackboard' (NPE 1986) aim to ensure in primary schools?",
+        "opts": [
+          "Essential minimum physical, instructional, and teaching-learning facilities",
+          "Replacing all teachers with blackboards",
+          "Closing rural schools",
+          "Ending primary education"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Precision check: why is 'Early Childhood Care and Education (ECCE)' a major priority in NEP 2020?",
+        "opts": [
+          "Because early childhood (0–8 years) is foundational for brain, language, cognitive, and socio-emotional development and lifelong learning",
+          "Because children under eight do not develop mentally",
+          "Because ECCE replaces universities",
+          "Because early years have no link to school readiness"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Precision check: what does 'Multidisciplinary Higher Education' aim to overcome?",
+        "opts": [
+          "Rigid siloed boundaries between arts, sciences, humanities, vocational, and professional studies",
+          "Teaching only one narrow fact forever",
+          "Eliminating research and inquiry",
+          "Lowering academic standards"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Precision check: why is 'Mother Tongue / Home Language' emphasized in early foundational learning in multilingual India?",
+        "opts": [
+          "It strengthens comprehension, confidence, classroom participation, and bridges smoothly to additional languages",
+          "It prevents learning other languages",
+          "It applies only in one single state",
+          "It ignores children's home background"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Precision check: what is 'RUSA' in Indian higher education policy?",
+        "opts": [
+          "Rashtriya Uchchatar Shiksha Abhiyan—supporting state higher education access, equity, and quality",
+          "A rural road scheme",
+          "A telecom regulator",
+          "A medical board"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Precision check: why is addressing 'Regional, Gender, Caste, and Socio-Economic Disparities' crucial in Indian education?",
+        "opts": [
+          "Because talent is distributed across all groups, and overcoming structural barriers is essential for social justice and national development",
+          "Because disparities help some learners succeed",
+          "Because equity is only a slogan with no practical value",
+          "Because access is already uniform everywhere"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Precision check: what is the overarching focus of Unit 10 ('Issues and Trends in Contemporary Indian Education') for UGC NET / JRF aspirants?",
+        "opts": [
+          "Understanding historical evolution, constitutional provisions, commissions, policies (including NEP 2020), quality bodies, and equity/access challenges in Indian education",
+          "Memorizing random dates without policy context",
+          "Ignoring constitutional or equity dimensions",
+          "Treating policy as separate from practice"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "40": [
+      {
+        "q": "Applied scenario: which 1854 colonial document laid out a broad plan for universities, grants-in-aid, education departments, and vernacular/English schooling?",
+        "opts": [
+          "Wood's Despatch (1854)",
+          "Macaulay's Minute (1835)",
+          "Hartog Committee (1929)",
+          "Sargent Plan (1944)"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Applied scenario: which 1944 report proposed universal, free, and compulsory education for children aged 6–14 years in India?",
+        "opts": [
+          "Sargent Plan (1944)",
+          "Charter Act of 1813",
+          "Hunter Commission (1882)",
+          "Sadler Commission (1917)"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Applied scenario: which policy first introduced the '10+2+3' educational structure at a national level in India?",
+        "opts": [
+          "National Policy on Education (NPE) 1968 (and carried forward in NPE 1986)",
+          "Charter Act of 1833",
+          "Wardha Scheme of 1937 alone",
+          "Calcutta University Act of 1904"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Applied scenario: what did 'Operation Blackboard' (NPE 1986) aim to ensure in primary schools?",
+        "opts": [
+          "Essential minimum physical, instructional, and teaching-learning facilities",
+          "Replacing all teachers with blackboards",
+          "Closing rural schools",
+          "Ending primary education"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Applied scenario: why is 'Early Childhood Care and Education (ECCE)' a major priority in NEP 2020?",
+        "opts": [
+          "Because early childhood (0–8 years) is foundational for brain, language, cognitive, and socio-emotional development and lifelong learning",
+          "Because children under eight do not develop mentally",
+          "Because ECCE replaces universities",
+          "Because early years have no link to school readiness"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Applied scenario: what does 'Multidisciplinary Higher Education' aim to overcome?",
+        "opts": [
+          "Rigid siloed boundaries between arts, sciences, humanities, vocational, and professional studies",
+          "Teaching only one narrow fact forever",
+          "Eliminating research and inquiry",
+          "Lowering academic standards"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Applied scenario: why is 'Mother Tongue / Home Language' emphasized in early foundational learning in multilingual India?",
+        "opts": [
+          "It strengthens comprehension, confidence, classroom participation, and bridges smoothly to additional languages",
+          "It prevents learning other languages",
+          "It applies only in one single state",
+          "It ignores children's home background"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Applied scenario: what is 'RUSA' in Indian higher education policy?",
+        "opts": [
+          "Rashtriya Uchchatar Shiksha Abhiyan—supporting state higher education access, equity, and quality",
+          "A rural road scheme",
+          "A telecom regulator",
+          "A medical board"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Applied scenario: why is addressing 'Regional, Gender, Caste, and Socio-Economic Disparities' crucial in Indian education?",
+        "opts": [
+          "Because talent is distributed across all groups, and overcoming structural barriers is essential for social justice and national development",
+          "Because disparities help some learners succeed",
+          "Because equity is only a slogan with no practical value",
+          "Because access is already uniform everywhere"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Applied scenario: what is the overarching focus of Unit 10 ('Issues and Trends in Contemporary Indian Education') for UGC NET / JRF aspirants?",
+        "opts": [
+          "Understanding historical evolution, constitutional provisions, commissions, policies (including NEP 2020), quality bodies, and equity/access challenges in Indian education",
+          "Memorizing random dates without policy context",
+          "Ignoring constitutional or equity dimensions",
+          "Treating policy as separate from practice"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "41": [
+      {
+        "q": "Comparison check: which 1854 colonial document laid out a broad plan for universities, grants-in-aid, education departments, and vernacular/English schooling?",
+        "opts": [
+          "Wood's Despatch (1854)",
+          "Macaulay's Minute (1835)",
+          "Hartog Committee (1929)",
+          "Sargent Plan (1944)"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Comparison check: which 1944 report proposed universal, free, and compulsory education for children aged 6–14 years in India?",
+        "opts": [
+          "Sargent Plan (1944)",
+          "Charter Act of 1813",
+          "Hunter Commission (1882)",
+          "Sadler Commission (1917)"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Comparison check: which policy first introduced the '10+2+3' educational structure at a national level in India?",
+        "opts": [
+          "National Policy on Education (NPE) 1968 (and carried forward in NPE 1986)",
+          "Charter Act of 1833",
+          "Wardha Scheme of 1937 alone",
+          "Calcutta University Act of 1904"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Comparison check: what did 'Operation Blackboard' (NPE 1986) aim to ensure in primary schools?",
+        "opts": [
+          "Essential minimum physical, instructional, and teaching-learning facilities",
+          "Replacing all teachers with blackboards",
+          "Closing rural schools",
+          "Ending primary education"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Comparison check: why is 'Early Childhood Care and Education (ECCE)' a major priority in NEP 2020?",
+        "opts": [
+          "Because early childhood (0–8 years) is foundational for brain, language, cognitive, and socio-emotional development and lifelong learning",
+          "Because children under eight do not develop mentally",
+          "Because ECCE replaces universities",
+          "Because early years have no link to school readiness"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Comparison check: what does 'Multidisciplinary Higher Education' aim to overcome?",
+        "opts": [
+          "Rigid siloed boundaries between arts, sciences, humanities, vocational, and professional studies",
+          "Teaching only one narrow fact forever",
+          "Eliminating research and inquiry",
+          "Lowering academic standards"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Comparison check: why is 'Mother Tongue / Home Language' emphasized in early foundational learning in multilingual India?",
+        "opts": [
+          "It strengthens comprehension, confidence, classroom participation, and bridges smoothly to additional languages",
+          "It prevents learning other languages",
+          "It applies only in one single state",
+          "It ignores children's home background"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Comparison check: what is 'RUSA' in Indian higher education policy?",
+        "opts": [
+          "Rashtriya Uchchatar Shiksha Abhiyan—supporting state higher education access, equity, and quality",
+          "A rural road scheme",
+          "A telecom regulator",
+          "A medical board"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Comparison check: why is addressing 'Regional, Gender, Caste, and Socio-Economic Disparities' crucial in Indian education?",
+        "opts": [
+          "Because talent is distributed across all groups, and overcoming structural barriers is essential for social justice and national development",
+          "Because disparities help some learners succeed",
+          "Because equity is only a slogan with no practical value",
+          "Because access is already uniform everywhere"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Comparison check: what is the overarching focus of Unit 10 ('Issues and Trends in Contemporary Indian Education') for UGC NET / JRF aspirants?",
+        "opts": [
+          "Understanding historical evolution, constitutional provisions, commissions, policies (including NEP 2020), quality bodies, and equity/access challenges in Indian education",
+          "Memorizing random dates without policy context",
+          "Ignoring constitutional or equity dimensions",
+          "Treating policy as separate from practice"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "42": [
+      {
+        "q": "Key principle: which 1854 colonial document laid out a broad plan for universities, grants-in-aid, education departments, and vernacular/English schooling?",
+        "opts": [
+          "Wood's Despatch (1854)",
+          "Macaulay's Minute (1835)",
+          "Hartog Committee (1929)",
+          "Sargent Plan (1944)"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Key principle: which 1944 report proposed universal, free, and compulsory education for children aged 6–14 years in India?",
+        "opts": [
+          "Sargent Plan (1944)",
+          "Charter Act of 1813",
+          "Hunter Commission (1882)",
+          "Sadler Commission (1917)"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Key principle: which policy first introduced the '10+2+3' educational structure at a national level in India?",
+        "opts": [
+          "National Policy on Education (NPE) 1968 (and carried forward in NPE 1986)",
+          "Charter Act of 1833",
+          "Wardha Scheme of 1937 alone",
+          "Calcutta University Act of 1904"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Key principle: what did 'Operation Blackboard' (NPE 1986) aim to ensure in primary schools?",
+        "opts": [
+          "Essential minimum physical, instructional, and teaching-learning facilities",
+          "Replacing all teachers with blackboards",
+          "Closing rural schools",
+          "Ending primary education"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Key principle: why is 'Early Childhood Care and Education (ECCE)' a major priority in NEP 2020?",
+        "opts": [
+          "Because early childhood (0–8 years) is foundational for brain, language, cognitive, and socio-emotional development and lifelong learning",
+          "Because children under eight do not develop mentally",
+          "Because ECCE replaces universities",
+          "Because early years have no link to school readiness"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Key principle: what does 'Multidisciplinary Higher Education' aim to overcome?",
+        "opts": [
+          "Rigid siloed boundaries between arts, sciences, humanities, vocational, and professional studies",
+          "Teaching only one narrow fact forever",
+          "Eliminating research and inquiry",
+          "Lowering academic standards"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Key principle: why is 'Mother Tongue / Home Language' emphasized in early foundational learning in multilingual India?",
+        "opts": [
+          "It strengthens comprehension, confidence, classroom participation, and bridges smoothly to additional languages",
+          "It prevents learning other languages",
+          "It applies only in one single state",
+          "It ignores children's home background"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Key principle: what is 'RUSA' in Indian higher education policy?",
+        "opts": [
+          "Rashtriya Uchchatar Shiksha Abhiyan—supporting state higher education access, equity, and quality",
+          "A rural road scheme",
+          "A telecom regulator",
+          "A medical board"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Key principle: why is addressing 'Regional, Gender, Caste, and Socio-Economic Disparities' crucial in Indian education?",
+        "opts": [
+          "Because talent is distributed across all groups, and overcoming structural barriers is essential for social justice and national development",
+          "Because disparities help some learners succeed",
+          "Because equity is only a slogan with no practical value",
+          "Because access is already uniform everywhere"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Key principle: what is the overarching focus of Unit 10 ('Issues and Trends in Contemporary Indian Education') for UGC NET / JRF aspirants?",
+        "opts": [
+          "Understanding historical evolution, constitutional provisions, commissions, policies (including NEP 2020), quality bodies, and equity/access challenges in Indian education",
+          "Memorizing random dates without policy context",
+          "Ignoring constitutional or equity dimensions",
+          "Treating policy as separate from practice"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "43": [
+      {
+        "q": "Model review: which 1854 colonial document laid out a broad plan for universities, grants-in-aid, education departments, and vernacular/English schooling?",
+        "opts": [
+          "Wood's Despatch (1854)",
+          "Macaulay's Minute (1835)",
+          "Hartog Committee (1929)",
+          "Sargent Plan (1944)"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Model review: which 1944 report proposed universal, free, and compulsory education for children aged 6–14 years in India?",
+        "opts": [
+          "Sargent Plan (1944)",
+          "Charter Act of 1813",
+          "Hunter Commission (1882)",
+          "Sadler Commission (1917)"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Model review: which policy first introduced the '10+2+3' educational structure at a national level in India?",
+        "opts": [
+          "National Policy on Education (NPE) 1968 (and carried forward in NPE 1986)",
+          "Charter Act of 1833",
+          "Wardha Scheme of 1937 alone",
+          "Calcutta University Act of 1904"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Model review: what did 'Operation Blackboard' (NPE 1986) aim to ensure in primary schools?",
+        "opts": [
+          "Essential minimum physical, instructional, and teaching-learning facilities",
+          "Replacing all teachers with blackboards",
+          "Closing rural schools",
+          "Ending primary education"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Model review: why is 'Early Childhood Care and Education (ECCE)' a major priority in NEP 2020?",
+        "opts": [
+          "Because early childhood (0–8 years) is foundational for brain, language, cognitive, and socio-emotional development and lifelong learning",
+          "Because children under eight do not develop mentally",
+          "Because ECCE replaces universities",
+          "Because early years have no link to school readiness"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Model review: what does 'Multidisciplinary Higher Education' aim to overcome?",
+        "opts": [
+          "Rigid siloed boundaries between arts, sciences, humanities, vocational, and professional studies",
+          "Teaching only one narrow fact forever",
+          "Eliminating research and inquiry",
+          "Lowering academic standards"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Model review: why is 'Mother Tongue / Home Language' emphasized in early foundational learning in multilingual India?",
+        "opts": [
+          "It strengthens comprehension, confidence, classroom participation, and bridges smoothly to additional languages",
+          "It prevents learning other languages",
+          "It applies only in one single state",
+          "It ignores children's home background"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Model review: what is 'RUSA' in Indian higher education policy?",
+        "opts": [
+          "Rashtriya Uchchatar Shiksha Abhiyan—supporting state higher education access, equity, and quality",
+          "A rural road scheme",
+          "A telecom regulator",
+          "A medical board"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Model review: why is addressing 'Regional, Gender, Caste, and Socio-Economic Disparities' crucial in Indian education?",
+        "opts": [
+          "Because talent is distributed across all groups, and overcoming structural barriers is essential for social justice and national development",
+          "Because disparities help some learners succeed",
+          "Because equity is only a slogan with no practical value",
+          "Because access is already uniform everywhere"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Model review: what is the overarching focus of Unit 10 ('Issues and Trends in Contemporary Indian Education') for UGC NET / JRF aspirants?",
+        "opts": [
+          "Understanding historical evolution, constitutional provisions, commissions, policies (including NEP 2020), quality bodies, and equity/access challenges in Indian education",
+          "Memorizing random dates without policy context",
+          "Ignoring constitutional or equity dimensions",
+          "Treating policy as separate from practice"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "44": [
+      {
+        "q": "Practice item: which 1854 colonial document laid out a broad plan for universities, grants-in-aid, education departments, and vernacular/English schooling?",
+        "opts": [
+          "Wood's Despatch (1854)",
+          "Macaulay's Minute (1835)",
+          "Hartog Committee (1929)",
+          "Sargent Plan (1944)"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Practice item: which 1944 report proposed universal, free, and compulsory education for children aged 6–14 years in India?",
+        "opts": [
+          "Sargent Plan (1944)",
+          "Charter Act of 1813",
+          "Hunter Commission (1882)",
+          "Sadler Commission (1917)"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Practice item: which policy first introduced the '10+2+3' educational structure at a national level in India?",
+        "opts": [
+          "National Policy on Education (NPE) 1968 (and carried forward in NPE 1986)",
+          "Charter Act of 1833",
+          "Wardha Scheme of 1937 alone",
+          "Calcutta University Act of 1904"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Practice item: what did 'Operation Blackboard' (NPE 1986) aim to ensure in primary schools?",
+        "opts": [
+          "Essential minimum physical, instructional, and teaching-learning facilities",
+          "Replacing all teachers with blackboards",
+          "Closing rural schools",
+          "Ending primary education"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Practice item: why is 'Early Childhood Care and Education (ECCE)' a major priority in NEP 2020?",
+        "opts": [
+          "Because early childhood (0–8 years) is foundational for brain, language, cognitive, and socio-emotional development and lifelong learning",
+          "Because children under eight do not develop mentally",
+          "Because ECCE replaces universities",
+          "Because early years have no link to school readiness"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Practice item: what does 'Multidisciplinary Higher Education' aim to overcome?",
+        "opts": [
+          "Rigid siloed boundaries between arts, sciences, humanities, vocational, and professional studies",
+          "Teaching only one narrow fact forever",
+          "Eliminating research and inquiry",
+          "Lowering academic standards"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Practice item: why is 'Mother Tongue / Home Language' emphasized in early foundational learning in multilingual India?",
+        "opts": [
+          "It strengthens comprehension, confidence, classroom participation, and bridges smoothly to additional languages",
+          "It prevents learning other languages",
+          "It applies only in one single state",
+          "It ignores children's home background"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Practice item: what is 'RUSA' in Indian higher education policy?",
+        "opts": [
+          "Rashtriya Uchchatar Shiksha Abhiyan—supporting state higher education access, equity, and quality",
+          "A rural road scheme",
+          "A telecom regulator",
+          "A medical board"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Practice item: why is addressing 'Regional, Gender, Caste, and Socio-Economic Disparities' crucial in Indian education?",
+        "opts": [
+          "Because talent is distributed across all groups, and overcoming structural barriers is essential for social justice and national development",
+          "Because disparities help some learners succeed",
+          "Because equity is only a slogan with no practical value",
+          "Because access is already uniform everywhere"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Practice item: what is the overarching focus of Unit 10 ('Issues and Trends in Contemporary Indian Education') for UGC NET / JRF aspirants?",
+        "opts": [
+          "Understanding historical evolution, constitutional provisions, commissions, policies (including NEP 2020), quality bodies, and equity/access challenges in Indian education",
+          "Memorizing random dates without policy context",
+          "Ignoring constitutional or equity dimensions",
+          "Treating policy as separate from practice"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "45": [
+      {
+        "q": "Deep concept: which 1854 colonial document laid out a broad plan for universities, grants-in-aid, education departments, and vernacular/English schooling?",
+        "opts": [
+          "Wood's Despatch (1854)",
+          "Macaulay's Minute (1835)",
+          "Hartog Committee (1929)",
+          "Sargent Plan (1944)"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Deep concept: which 1944 report proposed universal, free, and compulsory education for children aged 6–14 years in India?",
+        "opts": [
+          "Sargent Plan (1944)",
+          "Charter Act of 1813",
+          "Hunter Commission (1882)",
+          "Sadler Commission (1917)"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Deep concept: which policy first introduced the '10+2+3' educational structure at a national level in India?",
+        "opts": [
+          "National Policy on Education (NPE) 1968 (and carried forward in NPE 1986)",
+          "Charter Act of 1833",
+          "Wardha Scheme of 1937 alone",
+          "Calcutta University Act of 1904"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Deep concept: what did 'Operation Blackboard' (NPE 1986) aim to ensure in primary schools?",
+        "opts": [
+          "Essential minimum physical, instructional, and teaching-learning facilities",
+          "Replacing all teachers with blackboards",
+          "Closing rural schools",
+          "Ending primary education"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Deep concept: why is 'Early Childhood Care and Education (ECCE)' a major priority in NEP 2020?",
+        "opts": [
+          "Because early childhood (0–8 years) is foundational for brain, language, cognitive, and socio-emotional development and lifelong learning",
+          "Because children under eight do not develop mentally",
+          "Because ECCE replaces universities",
+          "Because early years have no link to school readiness"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Deep concept: what does 'Multidisciplinary Higher Education' aim to overcome?",
+        "opts": [
+          "Rigid siloed boundaries between arts, sciences, humanities, vocational, and professional studies",
+          "Teaching only one narrow fact forever",
+          "Eliminating research and inquiry",
+          "Lowering academic standards"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Deep concept: why is 'Mother Tongue / Home Language' emphasized in early foundational learning in multilingual India?",
+        "opts": [
+          "It strengthens comprehension, confidence, classroom participation, and bridges smoothly to additional languages",
+          "It prevents learning other languages",
+          "It applies only in one single state",
+          "It ignores children's home background"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Deep concept: what is 'RUSA' in Indian higher education policy?",
+        "opts": [
+          "Rashtriya Uchchatar Shiksha Abhiyan—supporting state higher education access, equity, and quality",
+          "A rural road scheme",
+          "A telecom regulator",
+          "A medical board"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Deep concept: why is addressing 'Regional, Gender, Caste, and Socio-Economic Disparities' crucial in Indian education?",
+        "opts": [
+          "Because talent is distributed across all groups, and overcoming structural barriers is essential for social justice and national development",
+          "Because disparities help some learners succeed",
+          "Because equity is only a slogan with no practical value",
+          "Because access is already uniform everywhere"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Deep concept: what is the overarching focus of Unit 10 ('Issues and Trends in Contemporary Indian Education') for UGC NET / JRF aspirants?",
+        "opts": [
+          "Understanding historical evolution, constitutional provisions, commissions, policies (including NEP 2020), quality bodies, and equity/access challenges in Indian education",
+          "Memorizing random dates without policy context",
+          "Ignoring constitutional or equity dimensions",
+          "Treating policy as separate from practice"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "46": [
+      {
+        "q": "Focus drill: which 1854 colonial document laid out a broad plan for universities, grants-in-aid, education departments, and vernacular/English schooling?",
+        "opts": [
+          "Wood's Despatch (1854)",
+          "Macaulay's Minute (1835)",
+          "Hartog Committee (1929)",
+          "Sargent Plan (1944)"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Focus drill: which 1944 report proposed universal, free, and compulsory education for children aged 6–14 years in India?",
+        "opts": [
+          "Sargent Plan (1944)",
+          "Charter Act of 1813",
+          "Hunter Commission (1882)",
+          "Sadler Commission (1917)"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Focus drill: which policy first introduced the '10+2+3' educational structure at a national level in India?",
+        "opts": [
+          "National Policy on Education (NPE) 1968 (and carried forward in NPE 1986)",
+          "Charter Act of 1833",
+          "Wardha Scheme of 1937 alone",
+          "Calcutta University Act of 1904"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Focus drill: what did 'Operation Blackboard' (NPE 1986) aim to ensure in primary schools?",
+        "opts": [
+          "Essential minimum physical, instructional, and teaching-learning facilities",
+          "Replacing all teachers with blackboards",
+          "Closing rural schools",
+          "Ending primary education"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Focus drill: why is 'Early Childhood Care and Education (ECCE)' a major priority in NEP 2020?",
+        "opts": [
+          "Because early childhood (0–8 years) is foundational for brain, language, cognitive, and socio-emotional development and lifelong learning",
+          "Because children under eight do not develop mentally",
+          "Because ECCE replaces universities",
+          "Because early years have no link to school readiness"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Focus drill: what does 'Multidisciplinary Higher Education' aim to overcome?",
+        "opts": [
+          "Rigid siloed boundaries between arts, sciences, humanities, vocational, and professional studies",
+          "Teaching only one narrow fact forever",
+          "Eliminating research and inquiry",
+          "Lowering academic standards"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Focus drill: why is 'Mother Tongue / Home Language' emphasized in early foundational learning in multilingual India?",
+        "opts": [
+          "It strengthens comprehension, confidence, classroom participation, and bridges smoothly to additional languages",
+          "It prevents learning other languages",
+          "It applies only in one single state",
+          "It ignores children's home background"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Focus drill: what is 'RUSA' in Indian higher education policy?",
+        "opts": [
+          "Rashtriya Uchchatar Shiksha Abhiyan—supporting state higher education access, equity, and quality",
+          "A rural road scheme",
+          "A telecom regulator",
+          "A medical board"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Focus drill: why is addressing 'Regional, Gender, Caste, and Socio-Economic Disparities' crucial in Indian education?",
+        "opts": [
+          "Because talent is distributed across all groups, and overcoming structural barriers is essential for social justice and national development",
+          "Because disparities help some learners succeed",
+          "Because equity is only a slogan with no practical value",
+          "Because access is already uniform everywhere"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Focus drill: what is the overarching focus of Unit 10 ('Issues and Trends in Contemporary Indian Education') for UGC NET / JRF aspirants?",
+        "opts": [
+          "Understanding historical evolution, constitutional provisions, commissions, policies (including NEP 2020), quality bodies, and equity/access challenges in Indian education",
+          "Memorizing random dates without policy context",
+          "Ignoring constitutional or equity dimensions",
+          "Treating policy as separate from practice"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "47": [
+      {
+        "q": "Concept test: which 1854 colonial document laid out a broad plan for universities, grants-in-aid, education departments, and vernacular/English schooling?",
+        "opts": [
+          "Wood's Despatch (1854)",
+          "Macaulay's Minute (1835)",
+          "Hartog Committee (1929)",
+          "Sargent Plan (1944)"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Concept test: which 1944 report proposed universal, free, and compulsory education for children aged 6–14 years in India?",
+        "opts": [
+          "Sargent Plan (1944)",
+          "Charter Act of 1813",
+          "Hunter Commission (1882)",
+          "Sadler Commission (1917)"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Concept test: which policy first introduced the '10+2+3' educational structure at a national level in India?",
+        "opts": [
+          "National Policy on Education (NPE) 1968 (and carried forward in NPE 1986)",
+          "Charter Act of 1833",
+          "Wardha Scheme of 1937 alone",
+          "Calcutta University Act of 1904"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Concept test: what did 'Operation Blackboard' (NPE 1986) aim to ensure in primary schools?",
+        "opts": [
+          "Essential minimum physical, instructional, and teaching-learning facilities",
+          "Replacing all teachers with blackboards",
+          "Closing rural schools",
+          "Ending primary education"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Concept test: why is 'Early Childhood Care and Education (ECCE)' a major priority in NEP 2020?",
+        "opts": [
+          "Because early childhood (0–8 years) is foundational for brain, language, cognitive, and socio-emotional development and lifelong learning",
+          "Because children under eight do not develop mentally",
+          "Because ECCE replaces universities",
+          "Because early years have no link to school readiness"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Concept test: what does 'Multidisciplinary Higher Education' aim to overcome?",
+        "opts": [
+          "Rigid siloed boundaries between arts, sciences, humanities, vocational, and professional studies",
+          "Teaching only one narrow fact forever",
+          "Eliminating research and inquiry",
+          "Lowering academic standards"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Concept test: why is 'Mother Tongue / Home Language' emphasized in early foundational learning in multilingual India?",
+        "opts": [
+          "It strengthens comprehension, confidence, classroom participation, and bridges smoothly to additional languages",
+          "It prevents learning other languages",
+          "It applies only in one single state",
+          "It ignores children's home background"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Concept test: what is 'RUSA' in Indian higher education policy?",
+        "opts": [
+          "Rashtriya Uchchatar Shiksha Abhiyan—supporting state higher education access, equity, and quality",
+          "A rural road scheme",
+          "A telecom regulator",
+          "A medical board"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Concept test: why is addressing 'Regional, Gender, Caste, and Socio-Economic Disparities' crucial in Indian education?",
+        "opts": [
+          "Because talent is distributed across all groups, and overcoming structural barriers is essential for social justice and national development",
+          "Because disparities help some learners succeed",
+          "Because equity is only a slogan with no practical value",
+          "Because access is already uniform everywhere"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Concept test: what is the overarching focus of Unit 10 ('Issues and Trends in Contemporary Indian Education') for UGC NET / JRF aspirants?",
+        "opts": [
+          "Understanding historical evolution, constitutional provisions, commissions, policies (including NEP 2020), quality bodies, and equity/access challenges in Indian education",
+          "Memorizing random dates without policy context",
+          "Ignoring constitutional or equity dimensions",
+          "Treating policy as separate from practice"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "48": [
+      {
+        "q": "Analytical check: which 1854 colonial document laid out a broad plan for universities, grants-in-aid, education departments, and vernacular/English schooling?",
+        "opts": [
+          "Wood's Despatch (1854)",
+          "Macaulay's Minute (1835)",
+          "Hartog Committee (1929)",
+          "Sargent Plan (1944)"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Analytical check: which 1944 report proposed universal, free, and compulsory education for children aged 6–14 years in India?",
+        "opts": [
+          "Sargent Plan (1944)",
+          "Charter Act of 1813",
+          "Hunter Commission (1882)",
+          "Sadler Commission (1917)"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Analytical check: which policy first introduced the '10+2+3' educational structure at a national level in India?",
+        "opts": [
+          "National Policy on Education (NPE) 1968 (and carried forward in NPE 1986)",
+          "Charter Act of 1833",
+          "Wardha Scheme of 1937 alone",
+          "Calcutta University Act of 1904"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Analytical check: what did 'Operation Blackboard' (NPE 1986) aim to ensure in primary schools?",
+        "opts": [
+          "Essential minimum physical, instructional, and teaching-learning facilities",
+          "Replacing all teachers with blackboards",
+          "Closing rural schools",
+          "Ending primary education"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Analytical check: why is 'Early Childhood Care and Education (ECCE)' a major priority in NEP 2020?",
+        "opts": [
+          "Because early childhood (0–8 years) is foundational for brain, language, cognitive, and socio-emotional development and lifelong learning",
+          "Because children under eight do not develop mentally",
+          "Because ECCE replaces universities",
+          "Because early years have no link to school readiness"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Analytical check: what does 'Multidisciplinary Higher Education' aim to overcome?",
+        "opts": [
+          "Rigid siloed boundaries between arts, sciences, humanities, vocational, and professional studies",
+          "Teaching only one narrow fact forever",
+          "Eliminating research and inquiry",
+          "Lowering academic standards"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Analytical check: why is 'Mother Tongue / Home Language' emphasized in early foundational learning in multilingual India?",
+        "opts": [
+          "It strengthens comprehension, confidence, classroom participation, and bridges smoothly to additional languages",
+          "It prevents learning other languages",
+          "It applies only in one single state",
+          "It ignores children's home background"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Analytical check: what is 'RUSA' in Indian higher education policy?",
+        "opts": [
+          "Rashtriya Uchchatar Shiksha Abhiyan—supporting state higher education access, equity, and quality",
+          "A rural road scheme",
+          "A telecom regulator",
+          "A medical board"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Analytical check: why is addressing 'Regional, Gender, Caste, and Socio-Economic Disparities' crucial in Indian education?",
+        "opts": [
+          "Because talent is distributed across all groups, and overcoming structural barriers is essential for social justice and national development",
+          "Because disparities help some learners succeed",
+          "Because equity is only a slogan with no practical value",
+          "Because access is already uniform everywhere"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Analytical check: what is the overarching focus of Unit 10 ('Issues and Trends in Contemporary Indian Education') for UGC NET / JRF aspirants?",
+        "opts": [
+          "Understanding historical evolution, constitutional provisions, commissions, policies (including NEP 2020), quality bodies, and equity/access challenges in Indian education",
+          "Memorizing random dates without policy context",
+          "Ignoring constitutional or equity dimensions",
+          "Treating policy as separate from practice"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "49": [
+      {
+        "q": "Exam drill: which 1854 colonial document laid out a broad plan for universities, grants-in-aid, education departments, and vernacular/English schooling?",
+        "opts": [
+          "Wood's Despatch (1854)",
+          "Macaulay's Minute (1835)",
+          "Hartog Committee (1929)",
+          "Sargent Plan (1944)"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Exam drill: which 1944 report proposed universal, free, and compulsory education for children aged 6–14 years in India?",
+        "opts": [
+          "Sargent Plan (1944)",
+          "Charter Act of 1813",
+          "Hunter Commission (1882)",
+          "Sadler Commission (1917)"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Exam drill: which policy first introduced the '10+2+3' educational structure at a national level in India?",
+        "opts": [
+          "National Policy on Education (NPE) 1968 (and carried forward in NPE 1986)",
+          "Charter Act of 1833",
+          "Wardha Scheme of 1937 alone",
+          "Calcutta University Act of 1904"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Exam drill: what did 'Operation Blackboard' (NPE 1986) aim to ensure in primary schools?",
+        "opts": [
+          "Essential minimum physical, instructional, and teaching-learning facilities",
+          "Replacing all teachers with blackboards",
+          "Closing rural schools",
+          "Ending primary education"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Exam drill: why is 'Early Childhood Care and Education (ECCE)' a major priority in NEP 2020?",
+        "opts": [
+          "Because early childhood (0–8 years) is foundational for brain, language, cognitive, and socio-emotional development and lifelong learning",
+          "Because children under eight do not develop mentally",
+          "Because ECCE replaces universities",
+          "Because early years have no link to school readiness"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Exam drill: what does 'Multidisciplinary Higher Education' aim to overcome?",
+        "opts": [
+          "Rigid siloed boundaries between arts, sciences, humanities, vocational, and professional studies",
+          "Teaching only one narrow fact forever",
+          "Eliminating research and inquiry",
+          "Lowering academic standards"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Exam drill: why is 'Mother Tongue / Home Language' emphasized in early foundational learning in multilingual India?",
+        "opts": [
+          "It strengthens comprehension, confidence, classroom participation, and bridges smoothly to additional languages",
+          "It prevents learning other languages",
+          "It applies only in one single state",
+          "It ignores children's home background"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Exam drill: what is 'RUSA' in Indian higher education policy?",
+        "opts": [
+          "Rashtriya Uchchatar Shiksha Abhiyan—supporting state higher education access, equity, and quality",
+          "A rural road scheme",
+          "A telecom regulator",
+          "A medical board"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Exam drill: why is addressing 'Regional, Gender, Caste, and Socio-Economic Disparities' crucial in Indian education?",
+        "opts": [
+          "Because talent is distributed across all groups, and overcoming structural barriers is essential for social justice and national development",
+          "Because disparities help some learners succeed",
+          "Because equity is only a slogan with no practical value",
+          "Because access is already uniform everywhere"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Exam drill: what is the overarching focus of Unit 10 ('Issues and Trends in Contemporary Indian Education') for UGC NET / JRF aspirants?",
+        "opts": [
+          "Understanding historical evolution, constitutional provisions, commissions, policies (including NEP 2020), quality bodies, and equity/access challenges in Indian education",
+          "Memorizing random dates without policy context",
+          "Ignoring constitutional or equity dimensions",
+          "Treating policy as separate from practice"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "50": [
+      {
+        "q": "Final set item: which 1854 colonial document laid out a broad plan for universities, grants-in-aid, education departments, and vernacular/English schooling?",
+        "opts": [
+          "Wood's Despatch (1854)",
+          "Macaulay's Minute (1835)",
+          "Hartog Committee (1929)",
+          "Sargent Plan (1944)"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Final set item: which 1944 report proposed universal, free, and compulsory education for children aged 6–14 years in India?",
+        "opts": [
+          "Sargent Plan (1944)",
+          "Charter Act of 1813",
+          "Hunter Commission (1882)",
+          "Sadler Commission (1917)"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Final set item: which policy first introduced the '10+2+3' educational structure at a national level in India?",
+        "opts": [
+          "National Policy on Education (NPE) 1968 (and carried forward in NPE 1986)",
+          "Charter Act of 1833",
+          "Wardha Scheme of 1937 alone",
+          "Calcutta University Act of 1904"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Final set item: what did 'Operation Blackboard' (NPE 1986) aim to ensure in primary schools?",
+        "opts": [
+          "Essential minimum physical, instructional, and teaching-learning facilities",
+          "Replacing all teachers with blackboards",
+          "Closing rural schools",
+          "Ending primary education"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Final set item: why is 'Early Childhood Care and Education (ECCE)' a major priority in NEP 2020?",
+        "opts": [
+          "Because early childhood (0–8 years) is foundational for brain, language, cognitive, and socio-emotional development and lifelong learning",
+          "Because children under eight do not develop mentally",
+          "Because ECCE replaces universities",
+          "Because early years have no link to school readiness"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Final set item: what does 'Multidisciplinary Higher Education' aim to overcome?",
+        "opts": [
+          "Rigid siloed boundaries between arts, sciences, humanities, vocational, and professional studies",
+          "Teaching only one narrow fact forever",
+          "Eliminating research and inquiry",
+          "Lowering academic standards"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Final set item: why is 'Mother Tongue / Home Language' emphasized in early foundational learning in multilingual India?",
+        "opts": [
+          "It strengthens comprehension, confidence, classroom participation, and bridges smoothly to additional languages",
+          "It prevents learning other languages",
+          "It applies only in one single state",
+          "It ignores children's home background"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Final set item: what is 'RUSA' in Indian higher education policy?",
+        "opts": [
+          "Rashtriya Uchchatar Shiksha Abhiyan—supporting state higher education access, equity, and quality",
+          "A rural road scheme",
+          "A telecom regulator",
+          "A medical board"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Final set item: why is addressing 'Regional, Gender, Caste, and Socio-Economic Disparities' crucial in Indian education?",
+        "opts": [
+          "Because talent is distributed across all groups, and overcoming structural barriers is essential for social justice and national development",
+          "Because disparities help some learners succeed",
+          "Because equity is only a slogan with no practical value",
+          "Because access is already uniform everywhere"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Final set item: what is the overarching focus of Unit 10 ('Issues and Trends in Contemporary Indian Education') for UGC NET / JRF aspirants?",
+        "opts": [
+          "Understanding historical evolution, constitutional provisions, commissions, policies (including NEP 2020), quality bodies, and equity/access challenges in Indian education",
+          "Memorizing random dates without policy context",
+          "Ignoring constitutional or equity dimensions",
+          "Treating policy as separate from practice"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ]
+  }
+}

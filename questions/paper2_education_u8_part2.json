@@ -1,0 +1,2808 @@
+{
+  "app": "RKS study (UGC/NET/JRF)",
+  "paperKey": "paper2_education",
+  "unitNumber": 8,
+  "unitTitle": "Education Unit 8 — Part 2 (Sets 26–50)",
+  "sets": {
+    "26": [
+      {
+        "q": "Concept check: what is 'CAI' in educational technology?",
+        "opts": [
+          "Computer-Assisted Instruction",
+          "Central Academic Inspectorate",
+          "Curriculum Assessment Index",
+          "Classroom Attendance Interface"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Concept check: what is 'SWAYAM Prabha' in Indian educational media?",
+        "opts": [
+          "A suite of DTH educational television channels broadcasting curriculum-based content",
+          "A mobile wallet app",
+          "A university admission portal",
+          "A science museum"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Concept check: what is 'DIKSHA' in Indian school and teacher education?",
+        "opts": [
+          "National digital platform providing curriculum-aligned resources, teacher training modules, and learning tools",
+          "A railway timetable guide",
+          "A land survey registry",
+          "A banking clearance system"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Concept check: what is a key benefit of 'Interactive Simulations' and virtual labs in STEM/science teaching?",
+        "opts": [
+          "Allowing learners to manipulate variables safely, visualize abstract processes, and test hypotheses",
+          "Replacing all hands-on safety awareness",
+          "Memorizing formulas without meaning",
+          "Skipping scientific reasoning"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Concept check: what is 'Digital Divide' in educational equity?",
+        "opts": [
+          "Unequal access to devices, reliable connectivity, digital skills, and supportive learning environments across socioeconomic or geographic lines",
+          "A software coding error",
+          "A type of computer virus",
+          "A classroom seating rule"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Concept check: why is 'Media and Information Literacy' vital for students today?",
+        "opts": [
+          "It helps learners evaluate credibility, evidence, persuasion, and misinformation in digital and mass media",
+          "It encourages accepting every viral claim uncritically",
+          "It restricts students to one single news source",
+          "It replaces subject comprehension"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Concept check: what is 'Adaptive Learning' technology designed to do?",
+        "opts": [
+          "Adjust difficulty, pacing, or practice pathways dynamically based on learner responses and progress",
+          "Give identical static slides regardless of performance",
+          "Eliminate teacher guidance completely",
+          "Grade students without criteria"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Concept check: why is 'Data Privacy and Student Safety' crucial in educational platforms?",
+        "opts": [
+          "To protect sensitive learner data, prevent unauthorized profiling/tracking, and maintain safe digital spaces",
+          "Because student privacy has no ethical value",
+          "Because open personal data improves learning",
+          "Because safety rules apply only in physical labs"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Concept check: what is 'Accessibility' (e.g., alt-text, captions, keyboard navigation) in digital learning resources?",
+        "opts": [
+          "Ensuring digital content and interfaces can be perceived, operated, and understood by learners with disabilities",
+          "Adding decorative animations alone",
+          "Hiding menus from screen readers",
+          "Using tiny low-contrast text"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Concept check: how does 'Blended Assessment' combine digital and traditional evaluation?",
+        "opts": [
+          "Pairing online quizzes, e-portfolios, or interactive tasks with observations, projects, and analytical writing",
+          "Using only one automated test for everything",
+          "Eliminating feedback entirely",
+          "Grading by login count alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "27": [
+      {
+        "q": "Exam focus: what is 'CAI' in educational technology?",
+        "opts": [
+          "Computer-Assisted Instruction",
+          "Central Academic Inspectorate",
+          "Curriculum Assessment Index",
+          "Classroom Attendance Interface"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Exam focus: what is 'SWAYAM Prabha' in Indian educational media?",
+        "opts": [
+          "A suite of DTH educational television channels broadcasting curriculum-based content",
+          "A mobile wallet app",
+          "A university admission portal",
+          "A science museum"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Exam focus: what is 'DIKSHA' in Indian school and teacher education?",
+        "opts": [
+          "National digital platform providing curriculum-aligned resources, teacher training modules, and learning tools",
+          "A railway timetable guide",
+          "A land survey registry",
+          "A banking clearance system"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Exam focus: what is a key benefit of 'Interactive Simulations' and virtual labs in STEM/science teaching?",
+        "opts": [
+          "Allowing learners to manipulate variables safely, visualize abstract processes, and test hypotheses",
+          "Replacing all hands-on safety awareness",
+          "Memorizing formulas without meaning",
+          "Skipping scientific reasoning"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Exam focus: what is 'Digital Divide' in educational equity?",
+        "opts": [
+          "Unequal access to devices, reliable connectivity, digital skills, and supportive learning environments across socioeconomic or geographic lines",
+          "A software coding error",
+          "A type of computer virus",
+          "A classroom seating rule"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Exam focus: why is 'Media and Information Literacy' vital for students today?",
+        "opts": [
+          "It helps learners evaluate credibility, evidence, persuasion, and misinformation in digital and mass media",
+          "It encourages accepting every viral claim uncritically",
+          "It restricts students to one single news source",
+          "It replaces subject comprehension"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Exam focus: what is 'Adaptive Learning' technology designed to do?",
+        "opts": [
+          "Adjust difficulty, pacing, or practice pathways dynamically based on learner responses and progress",
+          "Give identical static slides regardless of performance",
+          "Eliminate teacher guidance completely",
+          "Grade students without criteria"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Exam focus: why is 'Data Privacy and Student Safety' crucial in educational platforms?",
+        "opts": [
+          "To protect sensitive learner data, prevent unauthorized profiling/tracking, and maintain safe digital spaces",
+          "Because student privacy has no ethical value",
+          "Because open personal data improves learning",
+          "Because safety rules apply only in physical labs"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Exam focus: what is 'Accessibility' (e.g., alt-text, captions, keyboard navigation) in digital learning resources?",
+        "opts": [
+          "Ensuring digital content and interfaces can be perceived, operated, and understood by learners with disabilities",
+          "Adding decorative animations alone",
+          "Hiding menus from screen readers",
+          "Using tiny low-contrast text"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Exam focus: how does 'Blended Assessment' combine digital and traditional evaluation?",
+        "opts": [
+          "Pairing online quizzes, e-portfolios, or interactive tasks with observations, projects, and analytical writing",
+          "Using only one automated test for everything",
+          "Eliminating feedback entirely",
+          "Grading by login count alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "28": [
+      {
+        "q": "Application check: what is 'CAI' in educational technology?",
+        "opts": [
+          "Computer-Assisted Instruction",
+          "Central Academic Inspectorate",
+          "Curriculum Assessment Index",
+          "Classroom Attendance Interface"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Application check: what is 'SWAYAM Prabha' in Indian educational media?",
+        "opts": [
+          "A suite of DTH educational television channels broadcasting curriculum-based content",
+          "A mobile wallet app",
+          "A university admission portal",
+          "A science museum"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Application check: what is 'DIKSHA' in Indian school and teacher education?",
+        "opts": [
+          "National digital platform providing curriculum-aligned resources, teacher training modules, and learning tools",
+          "A railway timetable guide",
+          "A land survey registry",
+          "A banking clearance system"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Application check: what is a key benefit of 'Interactive Simulations' and virtual labs in STEM/science teaching?",
+        "opts": [
+          "Allowing learners to manipulate variables safely, visualize abstract processes, and test hypotheses",
+          "Replacing all hands-on safety awareness",
+          "Memorizing formulas without meaning",
+          "Skipping scientific reasoning"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Application check: what is 'Digital Divide' in educational equity?",
+        "opts": [
+          "Unequal access to devices, reliable connectivity, digital skills, and supportive learning environments across socioeconomic or geographic lines",
+          "A software coding error",
+          "A type of computer virus",
+          "A classroom seating rule"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Application check: why is 'Media and Information Literacy' vital for students today?",
+        "opts": [
+          "It helps learners evaluate credibility, evidence, persuasion, and misinformation in digital and mass media",
+          "It encourages accepting every viral claim uncritically",
+          "It restricts students to one single news source",
+          "It replaces subject comprehension"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Application check: what is 'Adaptive Learning' technology designed to do?",
+        "opts": [
+          "Adjust difficulty, pacing, or practice pathways dynamically based on learner responses and progress",
+          "Give identical static slides regardless of performance",
+          "Eliminate teacher guidance completely",
+          "Grade students without criteria"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Application check: why is 'Data Privacy and Student Safety' crucial in educational platforms?",
+        "opts": [
+          "To protect sensitive learner data, prevent unauthorized profiling/tracking, and maintain safe digital spaces",
+          "Because student privacy has no ethical value",
+          "Because open personal data improves learning",
+          "Because safety rules apply only in physical labs"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Application check: what is 'Accessibility' (e.g., alt-text, captions, keyboard navigation) in digital learning resources?",
+        "opts": [
+          "Ensuring digital content and interfaces can be perceived, operated, and understood by learners with disabilities",
+          "Adding decorative animations alone",
+          "Hiding menus from screen readers",
+          "Using tiny low-contrast text"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Application check: how does 'Blended Assessment' combine digital and traditional evaluation?",
+        "opts": [
+          "Pairing online quizzes, e-portfolios, or interactive tasks with observations, projects, and analytical writing",
+          "Using only one automated test for everything",
+          "Eliminating feedback entirely",
+          "Grading by login count alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "29": [
+      {
+        "q": "Theory review: what is 'CAI' in educational technology?",
+        "opts": [
+          "Computer-Assisted Instruction",
+          "Central Academic Inspectorate",
+          "Curriculum Assessment Index",
+          "Classroom Attendance Interface"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Theory review: what is 'SWAYAM Prabha' in Indian educational media?",
+        "opts": [
+          "A suite of DTH educational television channels broadcasting curriculum-based content",
+          "A mobile wallet app",
+          "A university admission portal",
+          "A science museum"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Theory review: what is 'DIKSHA' in Indian school and teacher education?",
+        "opts": [
+          "National digital platform providing curriculum-aligned resources, teacher training modules, and learning tools",
+          "A railway timetable guide",
+          "A land survey registry",
+          "A banking clearance system"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Theory review: what is a key benefit of 'Interactive Simulations' and virtual labs in STEM/science teaching?",
+        "opts": [
+          "Allowing learners to manipulate variables safely, visualize abstract processes, and test hypotheses",
+          "Replacing all hands-on safety awareness",
+          "Memorizing formulas without meaning",
+          "Skipping scientific reasoning"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Theory review: what is 'Digital Divide' in educational equity?",
+        "opts": [
+          "Unequal access to devices, reliable connectivity, digital skills, and supportive learning environments across socioeconomic or geographic lines",
+          "A software coding error",
+          "A type of computer virus",
+          "A classroom seating rule"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Theory review: why is 'Media and Information Literacy' vital for students today?",
+        "opts": [
+          "It helps learners evaluate credibility, evidence, persuasion, and misinformation in digital and mass media",
+          "It encourages accepting every viral claim uncritically",
+          "It restricts students to one single news source",
+          "It replaces subject comprehension"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Theory review: what is 'Adaptive Learning' technology designed to do?",
+        "opts": [
+          "Adjust difficulty, pacing, or practice pathways dynamically based on learner responses and progress",
+          "Give identical static slides regardless of performance",
+          "Eliminate teacher guidance completely",
+          "Grade students without criteria"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Theory review: why is 'Data Privacy and Student Safety' crucial in educational platforms?",
+        "opts": [
+          "To protect sensitive learner data, prevent unauthorized profiling/tracking, and maintain safe digital spaces",
+          "Because student privacy has no ethical value",
+          "Because open personal data improves learning",
+          "Because safety rules apply only in physical labs"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Theory review: what is 'Accessibility' (e.g., alt-text, captions, keyboard navigation) in digital learning resources?",
+        "opts": [
+          "Ensuring digital content and interfaces can be perceived, operated, and understood by learners with disabilities",
+          "Adding decorative animations alone",
+          "Hiding menus from screen readers",
+          "Using tiny low-contrast text"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Theory review: how does 'Blended Assessment' combine digital and traditional evaluation?",
+        "opts": [
+          "Pairing online quizzes, e-portfolios, or interactive tasks with observations, projects, and analytical writing",
+          "Using only one automated test for everything",
+          "Eliminating feedback entirely",
+          "Grading by login count alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "30": [
+      {
+        "q": "Distinction item: what is 'CAI' in educational technology?",
+        "opts": [
+          "Computer-Assisted Instruction",
+          "Central Academic Inspectorate",
+          "Curriculum Assessment Index",
+          "Classroom Attendance Interface"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Distinction item: what is 'SWAYAM Prabha' in Indian educational media?",
+        "opts": [
+          "A suite of DTH educational television channels broadcasting curriculum-based content",
+          "A mobile wallet app",
+          "A university admission portal",
+          "A science museum"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Distinction item: what is 'DIKSHA' in Indian school and teacher education?",
+        "opts": [
+          "National digital platform providing curriculum-aligned resources, teacher training modules, and learning tools",
+          "A railway timetable guide",
+          "A land survey registry",
+          "A banking clearance system"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Distinction item: what is a key benefit of 'Interactive Simulations' and virtual labs in STEM/science teaching?",
+        "opts": [
+          "Allowing learners to manipulate variables safely, visualize abstract processes, and test hypotheses",
+          "Replacing all hands-on safety awareness",
+          "Memorizing formulas without meaning",
+          "Skipping scientific reasoning"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Distinction item: what is 'Digital Divide' in educational equity?",
+        "opts": [
+          "Unequal access to devices, reliable connectivity, digital skills, and supportive learning environments across socioeconomic or geographic lines",
+          "A software coding error",
+          "A type of computer virus",
+          "A classroom seating rule"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Distinction item: why is 'Media and Information Literacy' vital for students today?",
+        "opts": [
+          "It helps learners evaluate credibility, evidence, persuasion, and misinformation in digital and mass media",
+          "It encourages accepting every viral claim uncritically",
+          "It restricts students to one single news source",
+          "It replaces subject comprehension"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Distinction item: what is 'Adaptive Learning' technology designed to do?",
+        "opts": [
+          "Adjust difficulty, pacing, or practice pathways dynamically based on learner responses and progress",
+          "Give identical static slides regardless of performance",
+          "Eliminate teacher guidance completely",
+          "Grade students without criteria"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Distinction item: why is 'Data Privacy and Student Safety' crucial in educational platforms?",
+        "opts": [
+          "To protect sensitive learner data, prevent unauthorized profiling/tracking, and maintain safe digital spaces",
+          "Because student privacy has no ethical value",
+          "Because open personal data improves learning",
+          "Because safety rules apply only in physical labs"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Distinction item: what is 'Accessibility' (e.g., alt-text, captions, keyboard navigation) in digital learning resources?",
+        "opts": [
+          "Ensuring digital content and interfaces can be perceived, operated, and understood by learners with disabilities",
+          "Adding decorative animations alone",
+          "Hiding menus from screen readers",
+          "Using tiny low-contrast text"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Distinction item: how does 'Blended Assessment' combine digital and traditional evaluation?",
+        "opts": [
+          "Pairing online quizzes, e-portfolios, or interactive tasks with observations, projects, and analytical writing",
+          "Using only one automated test for everything",
+          "Eliminating feedback entirely",
+          "Grading by login count alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "31": [
+      {
+        "q": "Classroom link: what is 'CAI' in educational technology?",
+        "opts": [
+          "Computer-Assisted Instruction",
+          "Central Academic Inspectorate",
+          "Curriculum Assessment Index",
+          "Classroom Attendance Interface"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Classroom link: what is 'SWAYAM Prabha' in Indian educational media?",
+        "opts": [
+          "A suite of DTH educational television channels broadcasting curriculum-based content",
+          "A mobile wallet app",
+          "A university admission portal",
+          "A science museum"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Classroom link: what is 'DIKSHA' in Indian school and teacher education?",
+        "opts": [
+          "National digital platform providing curriculum-aligned resources, teacher training modules, and learning tools",
+          "A railway timetable guide",
+          "A land survey registry",
+          "A banking clearance system"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Classroom link: what is a key benefit of 'Interactive Simulations' and virtual labs in STEM/science teaching?",
+        "opts": [
+          "Allowing learners to manipulate variables safely, visualize abstract processes, and test hypotheses",
+          "Replacing all hands-on safety awareness",
+          "Memorizing formulas without meaning",
+          "Skipping scientific reasoning"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Classroom link: what is 'Digital Divide' in educational equity?",
+        "opts": [
+          "Unequal access to devices, reliable connectivity, digital skills, and supportive learning environments across socioeconomic or geographic lines",
+          "A software coding error",
+          "A type of computer virus",
+          "A classroom seating rule"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Classroom link: why is 'Media and Information Literacy' vital for students today?",
+        "opts": [
+          "It helps learners evaluate credibility, evidence, persuasion, and misinformation in digital and mass media",
+          "It encourages accepting every viral claim uncritically",
+          "It restricts students to one single news source",
+          "It replaces subject comprehension"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Classroom link: what is 'Adaptive Learning' technology designed to do?",
+        "opts": [
+          "Adjust difficulty, pacing, or practice pathways dynamically based on learner responses and progress",
+          "Give identical static slides regardless of performance",
+          "Eliminate teacher guidance completely",
+          "Grade students without criteria"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Classroom link: why is 'Data Privacy and Student Safety' crucial in educational platforms?",
+        "opts": [
+          "To protect sensitive learner data, prevent unauthorized profiling/tracking, and maintain safe digital spaces",
+          "Because student privacy has no ethical value",
+          "Because open personal data improves learning",
+          "Because safety rules apply only in physical labs"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Classroom link: what is 'Accessibility' (e.g., alt-text, captions, keyboard navigation) in digital learning resources?",
+        "opts": [
+          "Ensuring digital content and interfaces can be perceived, operated, and understood by learners with disabilities",
+          "Adding decorative animations alone",
+          "Hiding menus from screen readers",
+          "Using tiny low-contrast text"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Classroom link: how does 'Blended Assessment' combine digital and traditional evaluation?",
+        "opts": [
+          "Pairing online quizzes, e-portfolios, or interactive tasks with observations, projects, and analytical writing",
+          "Using only one automated test for everything",
+          "Eliminating feedback entirely",
+          "Grading by login count alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "32": [
+      {
+        "q": "Foundation check: what is 'CAI' in educational technology?",
+        "opts": [
+          "Computer-Assisted Instruction",
+          "Central Academic Inspectorate",
+          "Curriculum Assessment Index",
+          "Classroom Attendance Interface"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Foundation check: what is 'SWAYAM Prabha' in Indian educational media?",
+        "opts": [
+          "A suite of DTH educational television channels broadcasting curriculum-based content",
+          "A mobile wallet app",
+          "A university admission portal",
+          "A science museum"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Foundation check: what is 'DIKSHA' in Indian school and teacher education?",
+        "opts": [
+          "National digital platform providing curriculum-aligned resources, teacher training modules, and learning tools",
+          "A railway timetable guide",
+          "A land survey registry",
+          "A banking clearance system"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Foundation check: what is a key benefit of 'Interactive Simulations' and virtual labs in STEM/science teaching?",
+        "opts": [
+          "Allowing learners to manipulate variables safely, visualize abstract processes, and test hypotheses",
+          "Replacing all hands-on safety awareness",
+          "Memorizing formulas without meaning",
+          "Skipping scientific reasoning"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Foundation check: what is 'Digital Divide' in educational equity?",
+        "opts": [
+          "Unequal access to devices, reliable connectivity, digital skills, and supportive learning environments across socioeconomic or geographic lines",
+          "A software coding error",
+          "A type of computer virus",
+          "A classroom seating rule"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Foundation check: why is 'Media and Information Literacy' vital for students today?",
+        "opts": [
+          "It helps learners evaluate credibility, evidence, persuasion, and misinformation in digital and mass media",
+          "It encourages accepting every viral claim uncritically",
+          "It restricts students to one single news source",
+          "It replaces subject comprehension"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Foundation check: what is 'Adaptive Learning' technology designed to do?",
+        "opts": [
+          "Adjust difficulty, pacing, or practice pathways dynamically based on learner responses and progress",
+          "Give identical static slides regardless of performance",
+          "Eliminate teacher guidance completely",
+          "Grade students without criteria"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Foundation check: why is 'Data Privacy and Student Safety' crucial in educational platforms?",
+        "opts": [
+          "To protect sensitive learner data, prevent unauthorized profiling/tracking, and maintain safe digital spaces",
+          "Because student privacy has no ethical value",
+          "Because open personal data improves learning",
+          "Because safety rules apply only in physical labs"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Foundation check: what is 'Accessibility' (e.g., alt-text, captions, keyboard navigation) in digital learning resources?",
+        "opts": [
+          "Ensuring digital content and interfaces can be perceived, operated, and understood by learners with disabilities",
+          "Adding decorative animations alone",
+          "Hiding menus from screen readers",
+          "Using tiny low-contrast text"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Foundation check: how does 'Blended Assessment' combine digital and traditional evaluation?",
+        "opts": [
+          "Pairing online quizzes, e-portfolios, or interactive tasks with observations, projects, and analytical writing",
+          "Using only one automated test for everything",
+          "Eliminating feedback entirely",
+          "Grading by login count alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "33": [
+      {
+        "q": "Recall test: what is 'CAI' in educational technology?",
+        "opts": [
+          "Computer-Assisted Instruction",
+          "Central Academic Inspectorate",
+          "Curriculum Assessment Index",
+          "Classroom Attendance Interface"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Recall test: what is 'SWAYAM Prabha' in Indian educational media?",
+        "opts": [
+          "A suite of DTH educational television channels broadcasting curriculum-based content",
+          "A mobile wallet app",
+          "A university admission portal",
+          "A science museum"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Recall test: what is 'DIKSHA' in Indian school and teacher education?",
+        "opts": [
+          "National digital platform providing curriculum-aligned resources, teacher training modules, and learning tools",
+          "A railway timetable guide",
+          "A land survey registry",
+          "A banking clearance system"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Recall test: what is a key benefit of 'Interactive Simulations' and virtual labs in STEM/science teaching?",
+        "opts": [
+          "Allowing learners to manipulate variables safely, visualize abstract processes, and test hypotheses",
+          "Replacing all hands-on safety awareness",
+          "Memorizing formulas without meaning",
+          "Skipping scientific reasoning"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Recall test: what is 'Digital Divide' in educational equity?",
+        "opts": [
+          "Unequal access to devices, reliable connectivity, digital skills, and supportive learning environments across socioeconomic or geographic lines",
+          "A software coding error",
+          "A type of computer virus",
+          "A classroom seating rule"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Recall test: why is 'Media and Information Literacy' vital for students today?",
+        "opts": [
+          "It helps learners evaluate credibility, evidence, persuasion, and misinformation in digital and mass media",
+          "It encourages accepting every viral claim uncritically",
+          "It restricts students to one single news source",
+          "It replaces subject comprehension"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Recall test: what is 'Adaptive Learning' technology designed to do?",
+        "opts": [
+          "Adjust difficulty, pacing, or practice pathways dynamically based on learner responses and progress",
+          "Give identical static slides regardless of performance",
+          "Eliminate teacher guidance completely",
+          "Grade students without criteria"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Recall test: why is 'Data Privacy and Student Safety' crucial in educational platforms?",
+        "opts": [
+          "To protect sensitive learner data, prevent unauthorized profiling/tracking, and maintain safe digital spaces",
+          "Because student privacy has no ethical value",
+          "Because open personal data improves learning",
+          "Because safety rules apply only in physical labs"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Recall test: what is 'Accessibility' (e.g., alt-text, captions, keyboard navigation) in digital learning resources?",
+        "opts": [
+          "Ensuring digital content and interfaces can be perceived, operated, and understood by learners with disabilities",
+          "Adding decorative animations alone",
+          "Hiding menus from screen readers",
+          "Using tiny low-contrast text"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Recall test: how does 'Blended Assessment' combine digital and traditional evaluation?",
+        "opts": [
+          "Pairing online quizzes, e-portfolios, or interactive tasks with observations, projects, and analytical writing",
+          "Using only one automated test for everything",
+          "Eliminating feedback entirely",
+          "Grading by login count alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "34": [
+      {
+        "q": "Revision item: what is 'CAI' in educational technology?",
+        "opts": [
+          "Computer-Assisted Instruction",
+          "Central Academic Inspectorate",
+          "Curriculum Assessment Index",
+          "Classroom Attendance Interface"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Revision item: what is 'SWAYAM Prabha' in Indian educational media?",
+        "opts": [
+          "A suite of DTH educational television channels broadcasting curriculum-based content",
+          "A mobile wallet app",
+          "A university admission portal",
+          "A science museum"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Revision item: what is 'DIKSHA' in Indian school and teacher education?",
+        "opts": [
+          "National digital platform providing curriculum-aligned resources, teacher training modules, and learning tools",
+          "A railway timetable guide",
+          "A land survey registry",
+          "A banking clearance system"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Revision item: what is a key benefit of 'Interactive Simulations' and virtual labs in STEM/science teaching?",
+        "opts": [
+          "Allowing learners to manipulate variables safely, visualize abstract processes, and test hypotheses",
+          "Replacing all hands-on safety awareness",
+          "Memorizing formulas without meaning",
+          "Skipping scientific reasoning"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Revision item: what is 'Digital Divide' in educational equity?",
+        "opts": [
+          "Unequal access to devices, reliable connectivity, digital skills, and supportive learning environments across socioeconomic or geographic lines",
+          "A software coding error",
+          "A type of computer virus",
+          "A classroom seating rule"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Revision item: why is 'Media and Information Literacy' vital for students today?",
+        "opts": [
+          "It helps learners evaluate credibility, evidence, persuasion, and misinformation in digital and mass media",
+          "It encourages accepting every viral claim uncritically",
+          "It restricts students to one single news source",
+          "It replaces subject comprehension"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Revision item: what is 'Adaptive Learning' technology designed to do?",
+        "opts": [
+          "Adjust difficulty, pacing, or practice pathways dynamically based on learner responses and progress",
+          "Give identical static slides regardless of performance",
+          "Eliminate teacher guidance completely",
+          "Grade students without criteria"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Revision item: why is 'Data Privacy and Student Safety' crucial in educational platforms?",
+        "opts": [
+          "To protect sensitive learner data, prevent unauthorized profiling/tracking, and maintain safe digital spaces",
+          "Because student privacy has no ethical value",
+          "Because open personal data improves learning",
+          "Because safety rules apply only in physical labs"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Revision item: what is 'Accessibility' (e.g., alt-text, captions, keyboard navigation) in digital learning resources?",
+        "opts": [
+          "Ensuring digital content and interfaces can be perceived, operated, and understood by learners with disabilities",
+          "Adding decorative animations alone",
+          "Hiding menus from screen readers",
+          "Using tiny low-contrast text"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Revision item: how does 'Blended Assessment' combine digital and traditional evaluation?",
+        "opts": [
+          "Pairing online quizzes, e-portfolios, or interactive tasks with observations, projects, and analytical writing",
+          "Using only one automated test for everything",
+          "Eliminating feedback entirely",
+          "Grading by login count alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "35": [
+      {
+        "q": "JRF drill: what is 'CAI' in educational technology?",
+        "opts": [
+          "Computer-Assisted Instruction",
+          "Central Academic Inspectorate",
+          "Curriculum Assessment Index",
+          "Classroom Attendance Interface"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "JRF drill: what is 'SWAYAM Prabha' in Indian educational media?",
+        "opts": [
+          "A suite of DTH educational television channels broadcasting curriculum-based content",
+          "A mobile wallet app",
+          "A university admission portal",
+          "A science museum"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "JRF drill: what is 'DIKSHA' in Indian school and teacher education?",
+        "opts": [
+          "National digital platform providing curriculum-aligned resources, teacher training modules, and learning tools",
+          "A railway timetable guide",
+          "A land survey registry",
+          "A banking clearance system"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "JRF drill: what is a key benefit of 'Interactive Simulations' and virtual labs in STEM/science teaching?",
+        "opts": [
+          "Allowing learners to manipulate variables safely, visualize abstract processes, and test hypotheses",
+          "Replacing all hands-on safety awareness",
+          "Memorizing formulas without meaning",
+          "Skipping scientific reasoning"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "JRF drill: what is 'Digital Divide' in educational equity?",
+        "opts": [
+          "Unequal access to devices, reliable connectivity, digital skills, and supportive learning environments across socioeconomic or geographic lines",
+          "A software coding error",
+          "A type of computer virus",
+          "A classroom seating rule"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "JRF drill: why is 'Media and Information Literacy' vital for students today?",
+        "opts": [
+          "It helps learners evaluate credibility, evidence, persuasion, and misinformation in digital and mass media",
+          "It encourages accepting every viral claim uncritically",
+          "It restricts students to one single news source",
+          "It replaces subject comprehension"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "JRF drill: what is 'Adaptive Learning' technology designed to do?",
+        "opts": [
+          "Adjust difficulty, pacing, or practice pathways dynamically based on learner responses and progress",
+          "Give identical static slides regardless of performance",
+          "Eliminate teacher guidance completely",
+          "Grade students without criteria"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "JRF drill: why is 'Data Privacy and Student Safety' crucial in educational platforms?",
+        "opts": [
+          "To protect sensitive learner data, prevent unauthorized profiling/tracking, and maintain safe digital spaces",
+          "Because student privacy has no ethical value",
+          "Because open personal data improves learning",
+          "Because safety rules apply only in physical labs"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "JRF drill: what is 'Accessibility' (e.g., alt-text, captions, keyboard navigation) in digital learning resources?",
+        "opts": [
+          "Ensuring digital content and interfaces can be perceived, operated, and understood by learners with disabilities",
+          "Adding decorative animations alone",
+          "Hiding menus from screen readers",
+          "Using tiny low-contrast text"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "JRF drill: how does 'Blended Assessment' combine digital and traditional evaluation?",
+        "opts": [
+          "Pairing online quizzes, e-portfolios, or interactive tasks with observations, projects, and analytical writing",
+          "Using only one automated test for everything",
+          "Eliminating feedback entirely",
+          "Grading by login count alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "36": [
+      {
+        "q": "Mastery check: what is 'CAI' in educational technology?",
+        "opts": [
+          "Computer-Assisted Instruction",
+          "Central Academic Inspectorate",
+          "Curriculum Assessment Index",
+          "Classroom Attendance Interface"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Mastery check: what is 'SWAYAM Prabha' in Indian educational media?",
+        "opts": [
+          "A suite of DTH educational television channels broadcasting curriculum-based content",
+          "A mobile wallet app",
+          "A university admission portal",
+          "A science museum"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Mastery check: what is 'DIKSHA' in Indian school and teacher education?",
+        "opts": [
+          "National digital platform providing curriculum-aligned resources, teacher training modules, and learning tools",
+          "A railway timetable guide",
+          "A land survey registry",
+          "A banking clearance system"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Mastery check: what is a key benefit of 'Interactive Simulations' and virtual labs in STEM/science teaching?",
+        "opts": [
+          "Allowing learners to manipulate variables safely, visualize abstract processes, and test hypotheses",
+          "Replacing all hands-on safety awareness",
+          "Memorizing formulas without meaning",
+          "Skipping scientific reasoning"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Mastery check: what is 'Digital Divide' in educational equity?",
+        "opts": [
+          "Unequal access to devices, reliable connectivity, digital skills, and supportive learning environments across socioeconomic or geographic lines",
+          "A software coding error",
+          "A type of computer virus",
+          "A classroom seating rule"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Mastery check: why is 'Media and Information Literacy' vital for students today?",
+        "opts": [
+          "It helps learners evaluate credibility, evidence, persuasion, and misinformation in digital and mass media",
+          "It encourages accepting every viral claim uncritically",
+          "It restricts students to one single news source",
+          "It replaces subject comprehension"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Mastery check: what is 'Adaptive Learning' technology designed to do?",
+        "opts": [
+          "Adjust difficulty, pacing, or practice pathways dynamically based on learner responses and progress",
+          "Give identical static slides regardless of performance",
+          "Eliminate teacher guidance completely",
+          "Grade students without criteria"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Mastery check: why is 'Data Privacy and Student Safety' crucial in educational platforms?",
+        "opts": [
+          "To protect sensitive learner data, prevent unauthorized profiling/tracking, and maintain safe digital spaces",
+          "Because student privacy has no ethical value",
+          "Because open personal data improves learning",
+          "Because safety rules apply only in physical labs"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Mastery check: what is 'Accessibility' (e.g., alt-text, captions, keyboard navigation) in digital learning resources?",
+        "opts": [
+          "Ensuring digital content and interfaces can be perceived, operated, and understood by learners with disabilities",
+          "Adding decorative animations alone",
+          "Hiding menus from screen readers",
+          "Using tiny low-contrast text"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Mastery check: how does 'Blended Assessment' combine digital and traditional evaluation?",
+        "opts": [
+          "Pairing online quizzes, e-portfolios, or interactive tasks with observations, projects, and analytical writing",
+          "Using only one automated test for everything",
+          "Eliminating feedback entirely",
+          "Grading by login count alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "37": [
+      {
+        "q": "Synthesis item: what is 'CAI' in educational technology?",
+        "opts": [
+          "Computer-Assisted Instruction",
+          "Central Academic Inspectorate",
+          "Curriculum Assessment Index",
+          "Classroom Attendance Interface"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Synthesis item: what is 'SWAYAM Prabha' in Indian educational media?",
+        "opts": [
+          "A suite of DTH educational television channels broadcasting curriculum-based content",
+          "A mobile wallet app",
+          "A university admission portal",
+          "A science museum"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Synthesis item: what is 'DIKSHA' in Indian school and teacher education?",
+        "opts": [
+          "National digital platform providing curriculum-aligned resources, teacher training modules, and learning tools",
+          "A railway timetable guide",
+          "A land survey registry",
+          "A banking clearance system"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Synthesis item: what is a key benefit of 'Interactive Simulations' and virtual labs in STEM/science teaching?",
+        "opts": [
+          "Allowing learners to manipulate variables safely, visualize abstract processes, and test hypotheses",
+          "Replacing all hands-on safety awareness",
+          "Memorizing formulas without meaning",
+          "Skipping scientific reasoning"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Synthesis item: what is 'Digital Divide' in educational equity?",
+        "opts": [
+          "Unequal access to devices, reliable connectivity, digital skills, and supportive learning environments across socioeconomic or geographic lines",
+          "A software coding error",
+          "A type of computer virus",
+          "A classroom seating rule"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Synthesis item: why is 'Media and Information Literacy' vital for students today?",
+        "opts": [
+          "It helps learners evaluate credibility, evidence, persuasion, and misinformation in digital and mass media",
+          "It encourages accepting every viral claim uncritically",
+          "It restricts students to one single news source",
+          "It replaces subject comprehension"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Synthesis item: what is 'Adaptive Learning' technology designed to do?",
+        "opts": [
+          "Adjust difficulty, pacing, or practice pathways dynamically based on learner responses and progress",
+          "Give identical static slides regardless of performance",
+          "Eliminate teacher guidance completely",
+          "Grade students without criteria"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Synthesis item: why is 'Data Privacy and Student Safety' crucial in educational platforms?",
+        "opts": [
+          "To protect sensitive learner data, prevent unauthorized profiling/tracking, and maintain safe digital spaces",
+          "Because student privacy has no ethical value",
+          "Because open personal data improves learning",
+          "Because safety rules apply only in physical labs"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Synthesis item: what is 'Accessibility' (e.g., alt-text, captions, keyboard navigation) in digital learning resources?",
+        "opts": [
+          "Ensuring digital content and interfaces can be perceived, operated, and understood by learners with disabilities",
+          "Adding decorative animations alone",
+          "Hiding menus from screen readers",
+          "Using tiny low-contrast text"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Synthesis item: how does 'Blended Assessment' combine digital and traditional evaluation?",
+        "opts": [
+          "Pairing online quizzes, e-portfolios, or interactive tasks with observations, projects, and analytical writing",
+          "Using only one automated test for everything",
+          "Eliminating feedback entirely",
+          "Grading by login count alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "38": [
+      {
+        "q": "Framework drill: what is 'CAI' in educational technology?",
+        "opts": [
+          "Computer-Assisted Instruction",
+          "Central Academic Inspectorate",
+          "Curriculum Assessment Index",
+          "Classroom Attendance Interface"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Framework drill: what is 'SWAYAM Prabha' in Indian educational media?",
+        "opts": [
+          "A suite of DTH educational television channels broadcasting curriculum-based content",
+          "A mobile wallet app",
+          "A university admission portal",
+          "A science museum"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Framework drill: what is 'DIKSHA' in Indian school and teacher education?",
+        "opts": [
+          "National digital platform providing curriculum-aligned resources, teacher training modules, and learning tools",
+          "A railway timetable guide",
+          "A land survey registry",
+          "A banking clearance system"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Framework drill: what is a key benefit of 'Interactive Simulations' and virtual labs in STEM/science teaching?",
+        "opts": [
+          "Allowing learners to manipulate variables safely, visualize abstract processes, and test hypotheses",
+          "Replacing all hands-on safety awareness",
+          "Memorizing formulas without meaning",
+          "Skipping scientific reasoning"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Framework drill: what is 'Digital Divide' in educational equity?",
+        "opts": [
+          "Unequal access to devices, reliable connectivity, digital skills, and supportive learning environments across socioeconomic or geographic lines",
+          "A software coding error",
+          "A type of computer virus",
+          "A classroom seating rule"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Framework drill: why is 'Media and Information Literacy' vital for students today?",
+        "opts": [
+          "It helps learners evaluate credibility, evidence, persuasion, and misinformation in digital and mass media",
+          "It encourages accepting every viral claim uncritically",
+          "It restricts students to one single news source",
+          "It replaces subject comprehension"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Framework drill: what is 'Adaptive Learning' technology designed to do?",
+        "opts": [
+          "Adjust difficulty, pacing, or practice pathways dynamically based on learner responses and progress",
+          "Give identical static slides regardless of performance",
+          "Eliminate teacher guidance completely",
+          "Grade students without criteria"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Framework drill: why is 'Data Privacy and Student Safety' crucial in educational platforms?",
+        "opts": [
+          "To protect sensitive learner data, prevent unauthorized profiling/tracking, and maintain safe digital spaces",
+          "Because student privacy has no ethical value",
+          "Because open personal data improves learning",
+          "Because safety rules apply only in physical labs"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Framework drill: what is 'Accessibility' (e.g., alt-text, captions, keyboard navigation) in digital learning resources?",
+        "opts": [
+          "Ensuring digital content and interfaces can be perceived, operated, and understood by learners with disabilities",
+          "Adding decorative animations alone",
+          "Hiding menus from screen readers",
+          "Using tiny low-contrast text"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Framework drill: how does 'Blended Assessment' combine digital and traditional evaluation?",
+        "opts": [
+          "Pairing online quizzes, e-portfolios, or interactive tasks with observations, projects, and analytical writing",
+          "Using only one automated test for everything",
+          "Eliminating feedback entirely",
+          "Grading by login count alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "39": [
+      {
+        "q": "Precision check: what is 'CAI' in educational technology?",
+        "opts": [
+          "Computer-Assisted Instruction",
+          "Central Academic Inspectorate",
+          "Curriculum Assessment Index",
+          "Classroom Attendance Interface"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Precision check: what is 'SWAYAM Prabha' in Indian educational media?",
+        "opts": [
+          "A suite of DTH educational television channels broadcasting curriculum-based content",
+          "A mobile wallet app",
+          "A university admission portal",
+          "A science museum"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Precision check: what is 'DIKSHA' in Indian school and teacher education?",
+        "opts": [
+          "National digital platform providing curriculum-aligned resources, teacher training modules, and learning tools",
+          "A railway timetable guide",
+          "A land survey registry",
+          "A banking clearance system"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Precision check: what is a key benefit of 'Interactive Simulations' and virtual labs in STEM/science teaching?",
+        "opts": [
+          "Allowing learners to manipulate variables safely, visualize abstract processes, and test hypotheses",
+          "Replacing all hands-on safety awareness",
+          "Memorizing formulas without meaning",
+          "Skipping scientific reasoning"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Precision check: what is 'Digital Divide' in educational equity?",
+        "opts": [
+          "Unequal access to devices, reliable connectivity, digital skills, and supportive learning environments across socioeconomic or geographic lines",
+          "A software coding error",
+          "A type of computer virus",
+          "A classroom seating rule"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Precision check: why is 'Media and Information Literacy' vital for students today?",
+        "opts": [
+          "It helps learners evaluate credibility, evidence, persuasion, and misinformation in digital and mass media",
+          "It encourages accepting every viral claim uncritically",
+          "It restricts students to one single news source",
+          "It replaces subject comprehension"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Precision check: what is 'Adaptive Learning' technology designed to do?",
+        "opts": [
+          "Adjust difficulty, pacing, or practice pathways dynamically based on learner responses and progress",
+          "Give identical static slides regardless of performance",
+          "Eliminate teacher guidance completely",
+          "Grade students without criteria"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Precision check: why is 'Data Privacy and Student Safety' crucial in educational platforms?",
+        "opts": [
+          "To protect sensitive learner data, prevent unauthorized profiling/tracking, and maintain safe digital spaces",
+          "Because student privacy has no ethical value",
+          "Because open personal data improves learning",
+          "Because safety rules apply only in physical labs"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Precision check: what is 'Accessibility' (e.g., alt-text, captions, keyboard navigation) in digital learning resources?",
+        "opts": [
+          "Ensuring digital content and interfaces can be perceived, operated, and understood by learners with disabilities",
+          "Adding decorative animations alone",
+          "Hiding menus from screen readers",
+          "Using tiny low-contrast text"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Precision check: how does 'Blended Assessment' combine digital and traditional evaluation?",
+        "opts": [
+          "Pairing online quizzes, e-portfolios, or interactive tasks with observations, projects, and analytical writing",
+          "Using only one automated test for everything",
+          "Eliminating feedback entirely",
+          "Grading by login count alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "40": [
+      {
+        "q": "Applied scenario: what is 'CAI' in educational technology?",
+        "opts": [
+          "Computer-Assisted Instruction",
+          "Central Academic Inspectorate",
+          "Curriculum Assessment Index",
+          "Classroom Attendance Interface"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Applied scenario: what is 'SWAYAM Prabha' in Indian educational media?",
+        "opts": [
+          "A suite of DTH educational television channels broadcasting curriculum-based content",
+          "A mobile wallet app",
+          "A university admission portal",
+          "A science museum"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Applied scenario: what is 'DIKSHA' in Indian school and teacher education?",
+        "opts": [
+          "National digital platform providing curriculum-aligned resources, teacher training modules, and learning tools",
+          "A railway timetable guide",
+          "A land survey registry",
+          "A banking clearance system"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Applied scenario: what is a key benefit of 'Interactive Simulations' and virtual labs in STEM/science teaching?",
+        "opts": [
+          "Allowing learners to manipulate variables safely, visualize abstract processes, and test hypotheses",
+          "Replacing all hands-on safety awareness",
+          "Memorizing formulas without meaning",
+          "Skipping scientific reasoning"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Applied scenario: what is 'Digital Divide' in educational equity?",
+        "opts": [
+          "Unequal access to devices, reliable connectivity, digital skills, and supportive learning environments across socioeconomic or geographic lines",
+          "A software coding error",
+          "A type of computer virus",
+          "A classroom seating rule"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Applied scenario: why is 'Media and Information Literacy' vital for students today?",
+        "opts": [
+          "It helps learners evaluate credibility, evidence, persuasion, and misinformation in digital and mass media",
+          "It encourages accepting every viral claim uncritically",
+          "It restricts students to one single news source",
+          "It replaces subject comprehension"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Applied scenario: what is 'Adaptive Learning' technology designed to do?",
+        "opts": [
+          "Adjust difficulty, pacing, or practice pathways dynamically based on learner responses and progress",
+          "Give identical static slides regardless of performance",
+          "Eliminate teacher guidance completely",
+          "Grade students without criteria"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Applied scenario: why is 'Data Privacy and Student Safety' crucial in educational platforms?",
+        "opts": [
+          "To protect sensitive learner data, prevent unauthorized profiling/tracking, and maintain safe digital spaces",
+          "Because student privacy has no ethical value",
+          "Because open personal data improves learning",
+          "Because safety rules apply only in physical labs"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Applied scenario: what is 'Accessibility' (e.g., alt-text, captions, keyboard navigation) in digital learning resources?",
+        "opts": [
+          "Ensuring digital content and interfaces can be perceived, operated, and understood by learners with disabilities",
+          "Adding decorative animations alone",
+          "Hiding menus from screen readers",
+          "Using tiny low-contrast text"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Applied scenario: how does 'Blended Assessment' combine digital and traditional evaluation?",
+        "opts": [
+          "Pairing online quizzes, e-portfolios, or interactive tasks with observations, projects, and analytical writing",
+          "Using only one automated test for everything",
+          "Eliminating feedback entirely",
+          "Grading by login count alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "41": [
+      {
+        "q": "Comparison check: what is 'CAI' in educational technology?",
+        "opts": [
+          "Computer-Assisted Instruction",
+          "Central Academic Inspectorate",
+          "Curriculum Assessment Index",
+          "Classroom Attendance Interface"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Comparison check: what is 'SWAYAM Prabha' in Indian educational media?",
+        "opts": [
+          "A suite of DTH educational television channels broadcasting curriculum-based content",
+          "A mobile wallet app",
+          "A university admission portal",
+          "A science museum"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Comparison check: what is 'DIKSHA' in Indian school and teacher education?",
+        "opts": [
+          "National digital platform providing curriculum-aligned resources, teacher training modules, and learning tools",
+          "A railway timetable guide",
+          "A land survey registry",
+          "A banking clearance system"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Comparison check: what is a key benefit of 'Interactive Simulations' and virtual labs in STEM/science teaching?",
+        "opts": [
+          "Allowing learners to manipulate variables safely, visualize abstract processes, and test hypotheses",
+          "Replacing all hands-on safety awareness",
+          "Memorizing formulas without meaning",
+          "Skipping scientific reasoning"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Comparison check: what is 'Digital Divide' in educational equity?",
+        "opts": [
+          "Unequal access to devices, reliable connectivity, digital skills, and supportive learning environments across socioeconomic or geographic lines",
+          "A software coding error",
+          "A type of computer virus",
+          "A classroom seating rule"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Comparison check: why is 'Media and Information Literacy' vital for students today?",
+        "opts": [
+          "It helps learners evaluate credibility, evidence, persuasion, and misinformation in digital and mass media",
+          "It encourages accepting every viral claim uncritically",
+          "It restricts students to one single news source",
+          "It replaces subject comprehension"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Comparison check: what is 'Adaptive Learning' technology designed to do?",
+        "opts": [
+          "Adjust difficulty, pacing, or practice pathways dynamically based on learner responses and progress",
+          "Give identical static slides regardless of performance",
+          "Eliminate teacher guidance completely",
+          "Grade students without criteria"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Comparison check: why is 'Data Privacy and Student Safety' crucial in educational platforms?",
+        "opts": [
+          "To protect sensitive learner data, prevent unauthorized profiling/tracking, and maintain safe digital spaces",
+          "Because student privacy has no ethical value",
+          "Because open personal data improves learning",
+          "Because safety rules apply only in physical labs"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Comparison check: what is 'Accessibility' (e.g., alt-text, captions, keyboard navigation) in digital learning resources?",
+        "opts": [
+          "Ensuring digital content and interfaces can be perceived, operated, and understood by learners with disabilities",
+          "Adding decorative animations alone",
+          "Hiding menus from screen readers",
+          "Using tiny low-contrast text"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Comparison check: how does 'Blended Assessment' combine digital and traditional evaluation?",
+        "opts": [
+          "Pairing online quizzes, e-portfolios, or interactive tasks with observations, projects, and analytical writing",
+          "Using only one automated test for everything",
+          "Eliminating feedback entirely",
+          "Grading by login count alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "42": [
+      {
+        "q": "Key principle: what is 'CAI' in educational technology?",
+        "opts": [
+          "Computer-Assisted Instruction",
+          "Central Academic Inspectorate",
+          "Curriculum Assessment Index",
+          "Classroom Attendance Interface"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Key principle: what is 'SWAYAM Prabha' in Indian educational media?",
+        "opts": [
+          "A suite of DTH educational television channels broadcasting curriculum-based content",
+          "A mobile wallet app",
+          "A university admission portal",
+          "A science museum"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Key principle: what is 'DIKSHA' in Indian school and teacher education?",
+        "opts": [
+          "National digital platform providing curriculum-aligned resources, teacher training modules, and learning tools",
+          "A railway timetable guide",
+          "A land survey registry",
+          "A banking clearance system"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Key principle: what is a key benefit of 'Interactive Simulations' and virtual labs in STEM/science teaching?",
+        "opts": [
+          "Allowing learners to manipulate variables safely, visualize abstract processes, and test hypotheses",
+          "Replacing all hands-on safety awareness",
+          "Memorizing formulas without meaning",
+          "Skipping scientific reasoning"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Key principle: what is 'Digital Divide' in educational equity?",
+        "opts": [
+          "Unequal access to devices, reliable connectivity, digital skills, and supportive learning environments across socioeconomic or geographic lines",
+          "A software coding error",
+          "A type of computer virus",
+          "A classroom seating rule"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Key principle: why is 'Media and Information Literacy' vital for students today?",
+        "opts": [
+          "It helps learners evaluate credibility, evidence, persuasion, and misinformation in digital and mass media",
+          "It encourages accepting every viral claim uncritically",
+          "It restricts students to one single news source",
+          "It replaces subject comprehension"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Key principle: what is 'Adaptive Learning' technology designed to do?",
+        "opts": [
+          "Adjust difficulty, pacing, or practice pathways dynamically based on learner responses and progress",
+          "Give identical static slides regardless of performance",
+          "Eliminate teacher guidance completely",
+          "Grade students without criteria"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Key principle: why is 'Data Privacy and Student Safety' crucial in educational platforms?",
+        "opts": [
+          "To protect sensitive learner data, prevent unauthorized profiling/tracking, and maintain safe digital spaces",
+          "Because student privacy has no ethical value",
+          "Because open personal data improves learning",
+          "Because safety rules apply only in physical labs"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Key principle: what is 'Accessibility' (e.g., alt-text, captions, keyboard navigation) in digital learning resources?",
+        "opts": [
+          "Ensuring digital content and interfaces can be perceived, operated, and understood by learners with disabilities",
+          "Adding decorative animations alone",
+          "Hiding menus from screen readers",
+          "Using tiny low-contrast text"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Key principle: how does 'Blended Assessment' combine digital and traditional evaluation?",
+        "opts": [
+          "Pairing online quizzes, e-portfolios, or interactive tasks with observations, projects, and analytical writing",
+          "Using only one automated test for everything",
+          "Eliminating feedback entirely",
+          "Grading by login count alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "43": [
+      {
+        "q": "Model review: what is 'CAI' in educational technology?",
+        "opts": [
+          "Computer-Assisted Instruction",
+          "Central Academic Inspectorate",
+          "Curriculum Assessment Index",
+          "Classroom Attendance Interface"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Model review: what is 'SWAYAM Prabha' in Indian educational media?",
+        "opts": [
+          "A suite of DTH educational television channels broadcasting curriculum-based content",
+          "A mobile wallet app",
+          "A university admission portal",
+          "A science museum"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Model review: what is 'DIKSHA' in Indian school and teacher education?",
+        "opts": [
+          "National digital platform providing curriculum-aligned resources, teacher training modules, and learning tools",
+          "A railway timetable guide",
+          "A land survey registry",
+          "A banking clearance system"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Model review: what is a key benefit of 'Interactive Simulations' and virtual labs in STEM/science teaching?",
+        "opts": [
+          "Allowing learners to manipulate variables safely, visualize abstract processes, and test hypotheses",
+          "Replacing all hands-on safety awareness",
+          "Memorizing formulas without meaning",
+          "Skipping scientific reasoning"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Model review: what is 'Digital Divide' in educational equity?",
+        "opts": [
+          "Unequal access to devices, reliable connectivity, digital skills, and supportive learning environments across socioeconomic or geographic lines",
+          "A software coding error",
+          "A type of computer virus",
+          "A classroom seating rule"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Model review: why is 'Media and Information Literacy' vital for students today?",
+        "opts": [
+          "It helps learners evaluate credibility, evidence, persuasion, and misinformation in digital and mass media",
+          "It encourages accepting every viral claim uncritically",
+          "It restricts students to one single news source",
+          "It replaces subject comprehension"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Model review: what is 'Adaptive Learning' technology designed to do?",
+        "opts": [
+          "Adjust difficulty, pacing, or practice pathways dynamically based on learner responses and progress",
+          "Give identical static slides regardless of performance",
+          "Eliminate teacher guidance completely",
+          "Grade students without criteria"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Model review: why is 'Data Privacy and Student Safety' crucial in educational platforms?",
+        "opts": [
+          "To protect sensitive learner data, prevent unauthorized profiling/tracking, and maintain safe digital spaces",
+          "Because student privacy has no ethical value",
+          "Because open personal data improves learning",
+          "Because safety rules apply only in physical labs"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Model review: what is 'Accessibility' (e.g., alt-text, captions, keyboard navigation) in digital learning resources?",
+        "opts": [
+          "Ensuring digital content and interfaces can be perceived, operated, and understood by learners with disabilities",
+          "Adding decorative animations alone",
+          "Hiding menus from screen readers",
+          "Using tiny low-contrast text"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Model review: how does 'Blended Assessment' combine digital and traditional evaluation?",
+        "opts": [
+          "Pairing online quizzes, e-portfolios, or interactive tasks with observations, projects, and analytical writing",
+          "Using only one automated test for everything",
+          "Eliminating feedback entirely",
+          "Grading by login count alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "44": [
+      {
+        "q": "Practice item: what is 'CAI' in educational technology?",
+        "opts": [
+          "Computer-Assisted Instruction",
+          "Central Academic Inspectorate",
+          "Curriculum Assessment Index",
+          "Classroom Attendance Interface"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Practice item: what is 'SWAYAM Prabha' in Indian educational media?",
+        "opts": [
+          "A suite of DTH educational television channels broadcasting curriculum-based content",
+          "A mobile wallet app",
+          "A university admission portal",
+          "A science museum"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Practice item: what is 'DIKSHA' in Indian school and teacher education?",
+        "opts": [
+          "National digital platform providing curriculum-aligned resources, teacher training modules, and learning tools",
+          "A railway timetable guide",
+          "A land survey registry",
+          "A banking clearance system"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Practice item: what is a key benefit of 'Interactive Simulations' and virtual labs in STEM/science teaching?",
+        "opts": [
+          "Allowing learners to manipulate variables safely, visualize abstract processes, and test hypotheses",
+          "Replacing all hands-on safety awareness",
+          "Memorizing formulas without meaning",
+          "Skipping scientific reasoning"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Practice item: what is 'Digital Divide' in educational equity?",
+        "opts": [
+          "Unequal access to devices, reliable connectivity, digital skills, and supportive learning environments across socioeconomic or geographic lines",
+          "A software coding error",
+          "A type of computer virus",
+          "A classroom seating rule"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Practice item: why is 'Media and Information Literacy' vital for students today?",
+        "opts": [
+          "It helps learners evaluate credibility, evidence, persuasion, and misinformation in digital and mass media",
+          "It encourages accepting every viral claim uncritically",
+          "It restricts students to one single news source",
+          "It replaces subject comprehension"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Practice item: what is 'Adaptive Learning' technology designed to do?",
+        "opts": [
+          "Adjust difficulty, pacing, or practice pathways dynamically based on learner responses and progress",
+          "Give identical static slides regardless of performance",
+          "Eliminate teacher guidance completely",
+          "Grade students without criteria"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Practice item: why is 'Data Privacy and Student Safety' crucial in educational platforms?",
+        "opts": [
+          "To protect sensitive learner data, prevent unauthorized profiling/tracking, and maintain safe digital spaces",
+          "Because student privacy has no ethical value",
+          "Because open personal data improves learning",
+          "Because safety rules apply only in physical labs"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Practice item: what is 'Accessibility' (e.g., alt-text, captions, keyboard navigation) in digital learning resources?",
+        "opts": [
+          "Ensuring digital content and interfaces can be perceived, operated, and understood by learners with disabilities",
+          "Adding decorative animations alone",
+          "Hiding menus from screen readers",
+          "Using tiny low-contrast text"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Practice item: how does 'Blended Assessment' combine digital and traditional evaluation?",
+        "opts": [
+          "Pairing online quizzes, e-portfolios, or interactive tasks with observations, projects, and analytical writing",
+          "Using only one automated test for everything",
+          "Eliminating feedback entirely",
+          "Grading by login count alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "45": [
+      {
+        "q": "Deep concept: what is 'CAI' in educational technology?",
+        "opts": [
+          "Computer-Assisted Instruction",
+          "Central Academic Inspectorate",
+          "Curriculum Assessment Index",
+          "Classroom Attendance Interface"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Deep concept: what is 'SWAYAM Prabha' in Indian educational media?",
+        "opts": [
+          "A suite of DTH educational television channels broadcasting curriculum-based content",
+          "A mobile wallet app",
+          "A university admission portal",
+          "A science museum"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Deep concept: what is 'DIKSHA' in Indian school and teacher education?",
+        "opts": [
+          "National digital platform providing curriculum-aligned resources, teacher training modules, and learning tools",
+          "A railway timetable guide",
+          "A land survey registry",
+          "A banking clearance system"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Deep concept: what is a key benefit of 'Interactive Simulations' and virtual labs in STEM/science teaching?",
+        "opts": [
+          "Allowing learners to manipulate variables safely, visualize abstract processes, and test hypotheses",
+          "Replacing all hands-on safety awareness",
+          "Memorizing formulas without meaning",
+          "Skipping scientific reasoning"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Deep concept: what is 'Digital Divide' in educational equity?",
+        "opts": [
+          "Unequal access to devices, reliable connectivity, digital skills, and supportive learning environments across socioeconomic or geographic lines",
+          "A software coding error",
+          "A type of computer virus",
+          "A classroom seating rule"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Deep concept: why is 'Media and Information Literacy' vital for students today?",
+        "opts": [
+          "It helps learners evaluate credibility, evidence, persuasion, and misinformation in digital and mass media",
+          "It encourages accepting every viral claim uncritically",
+          "It restricts students to one single news source",
+          "It replaces subject comprehension"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Deep concept: what is 'Adaptive Learning' technology designed to do?",
+        "opts": [
+          "Adjust difficulty, pacing, or practice pathways dynamically based on learner responses and progress",
+          "Give identical static slides regardless of performance",
+          "Eliminate teacher guidance completely",
+          "Grade students without criteria"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Deep concept: why is 'Data Privacy and Student Safety' crucial in educational platforms?",
+        "opts": [
+          "To protect sensitive learner data, prevent unauthorized profiling/tracking, and maintain safe digital spaces",
+          "Because student privacy has no ethical value",
+          "Because open personal data improves learning",
+          "Because safety rules apply only in physical labs"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Deep concept: what is 'Accessibility' (e.g., alt-text, captions, keyboard navigation) in digital learning resources?",
+        "opts": [
+          "Ensuring digital content and interfaces can be perceived, operated, and understood by learners with disabilities",
+          "Adding decorative animations alone",
+          "Hiding menus from screen readers",
+          "Using tiny low-contrast text"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Deep concept: how does 'Blended Assessment' combine digital and traditional evaluation?",
+        "opts": [
+          "Pairing online quizzes, e-portfolios, or interactive tasks with observations, projects, and analytical writing",
+          "Using only one automated test for everything",
+          "Eliminating feedback entirely",
+          "Grading by login count alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "46": [
+      {
+        "q": "Focus drill: what is 'CAI' in educational technology?",
+        "opts": [
+          "Computer-Assisted Instruction",
+          "Central Academic Inspectorate",
+          "Curriculum Assessment Index",
+          "Classroom Attendance Interface"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Focus drill: what is 'SWAYAM Prabha' in Indian educational media?",
+        "opts": [
+          "A suite of DTH educational television channels broadcasting curriculum-based content",
+          "A mobile wallet app",
+          "A university admission portal",
+          "A science museum"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Focus drill: what is 'DIKSHA' in Indian school and teacher education?",
+        "opts": [
+          "National digital platform providing curriculum-aligned resources, teacher training modules, and learning tools",
+          "A railway timetable guide",
+          "A land survey registry",
+          "A banking clearance system"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Focus drill: what is a key benefit of 'Interactive Simulations' and virtual labs in STEM/science teaching?",
+        "opts": [
+          "Allowing learners to manipulate variables safely, visualize abstract processes, and test hypotheses",
+          "Replacing all hands-on safety awareness",
+          "Memorizing formulas without meaning",
+          "Skipping scientific reasoning"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Focus drill: what is 'Digital Divide' in educational equity?",
+        "opts": [
+          "Unequal access to devices, reliable connectivity, digital skills, and supportive learning environments across socioeconomic or geographic lines",
+          "A software coding error",
+          "A type of computer virus",
+          "A classroom seating rule"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Focus drill: why is 'Media and Information Literacy' vital for students today?",
+        "opts": [
+          "It helps learners evaluate credibility, evidence, persuasion, and misinformation in digital and mass media",
+          "It encourages accepting every viral claim uncritically",
+          "It restricts students to one single news source",
+          "It replaces subject comprehension"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Focus drill: what is 'Adaptive Learning' technology designed to do?",
+        "opts": [
+          "Adjust difficulty, pacing, or practice pathways dynamically based on learner responses and progress",
+          "Give identical static slides regardless of performance",
+          "Eliminate teacher guidance completely",
+          "Grade students without criteria"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Focus drill: why is 'Data Privacy and Student Safety' crucial in educational platforms?",
+        "opts": [
+          "To protect sensitive learner data, prevent unauthorized profiling/tracking, and maintain safe digital spaces",
+          "Because student privacy has no ethical value",
+          "Because open personal data improves learning",
+          "Because safety rules apply only in physical labs"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Focus drill: what is 'Accessibility' (e.g., alt-text, captions, keyboard navigation) in digital learning resources?",
+        "opts": [
+          "Ensuring digital content and interfaces can be perceived, operated, and understood by learners with disabilities",
+          "Adding decorative animations alone",
+          "Hiding menus from screen readers",
+          "Using tiny low-contrast text"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Focus drill: how does 'Blended Assessment' combine digital and traditional evaluation?",
+        "opts": [
+          "Pairing online quizzes, e-portfolios, or interactive tasks with observations, projects, and analytical writing",
+          "Using only one automated test for everything",
+          "Eliminating feedback entirely",
+          "Grading by login count alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "47": [
+      {
+        "q": "Concept test: what is 'CAI' in educational technology?",
+        "opts": [
+          "Computer-Assisted Instruction",
+          "Central Academic Inspectorate",
+          "Curriculum Assessment Index",
+          "Classroom Attendance Interface"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Concept test: what is 'SWAYAM Prabha' in Indian educational media?",
+        "opts": [
+          "A suite of DTH educational television channels broadcasting curriculum-based content",
+          "A mobile wallet app",
+          "A university admission portal",
+          "A science museum"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Concept test: what is 'DIKSHA' in Indian school and teacher education?",
+        "opts": [
+          "National digital platform providing curriculum-aligned resources, teacher training modules, and learning tools",
+          "A railway timetable guide",
+          "A land survey registry",
+          "A banking clearance system"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Concept test: what is a key benefit of 'Interactive Simulations' and virtual labs in STEM/science teaching?",
+        "opts": [
+          "Allowing learners to manipulate variables safely, visualize abstract processes, and test hypotheses",
+          "Replacing all hands-on safety awareness",
+          "Memorizing formulas without meaning",
+          "Skipping scientific reasoning"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Concept test: what is 'Digital Divide' in educational equity?",
+        "opts": [
+          "Unequal access to devices, reliable connectivity, digital skills, and supportive learning environments across socioeconomic or geographic lines",
+          "A software coding error",
+          "A type of computer virus",
+          "A classroom seating rule"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Concept test: why is 'Media and Information Literacy' vital for students today?",
+        "opts": [
+          "It helps learners evaluate credibility, evidence, persuasion, and misinformation in digital and mass media",
+          "It encourages accepting every viral claim uncritically",
+          "It restricts students to one single news source",
+          "It replaces subject comprehension"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Concept test: what is 'Adaptive Learning' technology designed to do?",
+        "opts": [
+          "Adjust difficulty, pacing, or practice pathways dynamically based on learner responses and progress",
+          "Give identical static slides regardless of performance",
+          "Eliminate teacher guidance completely",
+          "Grade students without criteria"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Concept test: why is 'Data Privacy and Student Safety' crucial in educational platforms?",
+        "opts": [
+          "To protect sensitive learner data, prevent unauthorized profiling/tracking, and maintain safe digital spaces",
+          "Because student privacy has no ethical value",
+          "Because open personal data improves learning",
+          "Because safety rules apply only in physical labs"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Concept test: what is 'Accessibility' (e.g., alt-text, captions, keyboard navigation) in digital learning resources?",
+        "opts": [
+          "Ensuring digital content and interfaces can be perceived, operated, and understood by learners with disabilities",
+          "Adding decorative animations alone",
+          "Hiding menus from screen readers",
+          "Using tiny low-contrast text"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Concept test: how does 'Blended Assessment' combine digital and traditional evaluation?",
+        "opts": [
+          "Pairing online quizzes, e-portfolios, or interactive tasks with observations, projects, and analytical writing",
+          "Using only one automated test for everything",
+          "Eliminating feedback entirely",
+          "Grading by login count alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "48": [
+      {
+        "q": "Analytical check: what is 'CAI' in educational technology?",
+        "opts": [
+          "Computer-Assisted Instruction",
+          "Central Academic Inspectorate",
+          "Curriculum Assessment Index",
+          "Classroom Attendance Interface"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Analytical check: what is 'SWAYAM Prabha' in Indian educational media?",
+        "opts": [
+          "A suite of DTH educational television channels broadcasting curriculum-based content",
+          "A mobile wallet app",
+          "A university admission portal",
+          "A science museum"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Analytical check: what is 'DIKSHA' in Indian school and teacher education?",
+        "opts": [
+          "National digital platform providing curriculum-aligned resources, teacher training modules, and learning tools",
+          "A railway timetable guide",
+          "A land survey registry",
+          "A banking clearance system"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Analytical check: what is a key benefit of 'Interactive Simulations' and virtual labs in STEM/science teaching?",
+        "opts": [
+          "Allowing learners to manipulate variables safely, visualize abstract processes, and test hypotheses",
+          "Replacing all hands-on safety awareness",
+          "Memorizing formulas without meaning",
+          "Skipping scientific reasoning"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Analytical check: what is 'Digital Divide' in educational equity?",
+        "opts": [
+          "Unequal access to devices, reliable connectivity, digital skills, and supportive learning environments across socioeconomic or geographic lines",
+          "A software coding error",
+          "A type of computer virus",
+          "A classroom seating rule"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Analytical check: why is 'Media and Information Literacy' vital for students today?",
+        "opts": [
+          "It helps learners evaluate credibility, evidence, persuasion, and misinformation in digital and mass media",
+          "It encourages accepting every viral claim uncritically",
+          "It restricts students to one single news source",
+          "It replaces subject comprehension"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Analytical check: what is 'Adaptive Learning' technology designed to do?",
+        "opts": [
+          "Adjust difficulty, pacing, or practice pathways dynamically based on learner responses and progress",
+          "Give identical static slides regardless of performance",
+          "Eliminate teacher guidance completely",
+          "Grade students without criteria"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Analytical check: why is 'Data Privacy and Student Safety' crucial in educational platforms?",
+        "opts": [
+          "To protect sensitive learner data, prevent unauthorized profiling/tracking, and maintain safe digital spaces",
+          "Because student privacy has no ethical value",
+          "Because open personal data improves learning",
+          "Because safety rules apply only in physical labs"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Analytical check: what is 'Accessibility' (e.g., alt-text, captions, keyboard navigation) in digital learning resources?",
+        "opts": [
+          "Ensuring digital content and interfaces can be perceived, operated, and understood by learners with disabilities",
+          "Adding decorative animations alone",
+          "Hiding menus from screen readers",
+          "Using tiny low-contrast text"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Analytical check: how does 'Blended Assessment' combine digital and traditional evaluation?",
+        "opts": [
+          "Pairing online quizzes, e-portfolios, or interactive tasks with observations, projects, and analytical writing",
+          "Using only one automated test for everything",
+          "Eliminating feedback entirely",
+          "Grading by login count alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "49": [
+      {
+        "q": "Exam drill: what is 'CAI' in educational technology?",
+        "opts": [
+          "Computer-Assisted Instruction",
+          "Central Academic Inspectorate",
+          "Curriculum Assessment Index",
+          "Classroom Attendance Interface"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Exam drill: what is 'SWAYAM Prabha' in Indian educational media?",
+        "opts": [
+          "A suite of DTH educational television channels broadcasting curriculum-based content",
+          "A mobile wallet app",
+          "A university admission portal",
+          "A science museum"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Exam drill: what is 'DIKSHA' in Indian school and teacher education?",
+        "opts": [
+          "National digital platform providing curriculum-aligned resources, teacher training modules, and learning tools",
+          "A railway timetable guide",
+          "A land survey registry",
+          "A banking clearance system"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Exam drill: what is a key benefit of 'Interactive Simulations' and virtual labs in STEM/science teaching?",
+        "opts": [
+          "Allowing learners to manipulate variables safely, visualize abstract processes, and test hypotheses",
+          "Replacing all hands-on safety awareness",
+          "Memorizing formulas without meaning",
+          "Skipping scientific reasoning"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Exam drill: what is 'Digital Divide' in educational equity?",
+        "opts": [
+          "Unequal access to devices, reliable connectivity, digital skills, and supportive learning environments across socioeconomic or geographic lines",
+          "A software coding error",
+          "A type of computer virus",
+          "A classroom seating rule"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Exam drill: why is 'Media and Information Literacy' vital for students today?",
+        "opts": [
+          "It helps learners evaluate credibility, evidence, persuasion, and misinformation in digital and mass media",
+          "It encourages accepting every viral claim uncritically",
+          "It restricts students to one single news source",
+          "It replaces subject comprehension"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Exam drill: what is 'Adaptive Learning' technology designed to do?",
+        "opts": [
+          "Adjust difficulty, pacing, or practice pathways dynamically based on learner responses and progress",
+          "Give identical static slides regardless of performance",
+          "Eliminate teacher guidance completely",
+          "Grade students without criteria"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Exam drill: why is 'Data Privacy and Student Safety' crucial in educational platforms?",
+        "opts": [
+          "To protect sensitive learner data, prevent unauthorized profiling/tracking, and maintain safe digital spaces",
+          "Because student privacy has no ethical value",
+          "Because open personal data improves learning",
+          "Because safety rules apply only in physical labs"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Exam drill: what is 'Accessibility' (e.g., alt-text, captions, keyboard navigation) in digital learning resources?",
+        "opts": [
+          "Ensuring digital content and interfaces can be perceived, operated, and understood by learners with disabilities",
+          "Adding decorative animations alone",
+          "Hiding menus from screen readers",
+          "Using tiny low-contrast text"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Exam drill: how does 'Blended Assessment' combine digital and traditional evaluation?",
+        "opts": [
+          "Pairing online quizzes, e-portfolios, or interactive tasks with observations, projects, and analytical writing",
+          "Using only one automated test for everything",
+          "Eliminating feedback entirely",
+          "Grading by login count alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "50": [
+      {
+        "q": "Final set item: what is 'CAI' in educational technology?",
+        "opts": [
+          "Computer-Assisted Instruction",
+          "Central Academic Inspectorate",
+          "Curriculum Assessment Index",
+          "Classroom Attendance Interface"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Final set item: what is 'SWAYAM Prabha' in Indian educational media?",
+        "opts": [
+          "A suite of DTH educational television channels broadcasting curriculum-based content",
+          "A mobile wallet app",
+          "A university admission portal",
+          "A science museum"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Final set item: what is 'DIKSHA' in Indian school and teacher education?",
+        "opts": [
+          "National digital platform providing curriculum-aligned resources, teacher training modules, and learning tools",
+          "A railway timetable guide",
+          "A land survey registry",
+          "A banking clearance system"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Final set item: what is a key benefit of 'Interactive Simulations' and virtual labs in STEM/science teaching?",
+        "opts": [
+          "Allowing learners to manipulate variables safely, visualize abstract processes, and test hypotheses",
+          "Replacing all hands-on safety awareness",
+          "Memorizing formulas without meaning",
+          "Skipping scientific reasoning"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Final set item: what is 'Digital Divide' in educational equity?",
+        "opts": [
+          "Unequal access to devices, reliable connectivity, digital skills, and supportive learning environments across socioeconomic or geographic lines",
+          "A software coding error",
+          "A type of computer virus",
+          "A classroom seating rule"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Final set item: why is 'Media and Information Literacy' vital for students today?",
+        "opts": [
+          "It helps learners evaluate credibility, evidence, persuasion, and misinformation in digital and mass media",
+          "It encourages accepting every viral claim uncritically",
+          "It restricts students to one single news source",
+          "It replaces subject comprehension"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Final set item: what is 'Adaptive Learning' technology designed to do?",
+        "opts": [
+          "Adjust difficulty, pacing, or practice pathways dynamically based on learner responses and progress",
+          "Give identical static slides regardless of performance",
+          "Eliminate teacher guidance completely",
+          "Grade students without criteria"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Final set item: why is 'Data Privacy and Student Safety' crucial in educational platforms?",
+        "opts": [
+          "To protect sensitive learner data, prevent unauthorized profiling/tracking, and maintain safe digital spaces",
+          "Because student privacy has no ethical value",
+          "Because open personal data improves learning",
+          "Because safety rules apply only in physical labs"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Final set item: what is 'Accessibility' (e.g., alt-text, captions, keyboard navigation) in digital learning resources?",
+        "opts": [
+          "Ensuring digital content and interfaces can be perceived, operated, and understood by learners with disabilities",
+          "Adding decorative animations alone",
+          "Hiding menus from screen readers",
+          "Using tiny low-contrast text"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Final set item: how does 'Blended Assessment' combine digital and traditional evaluation?",
+        "opts": [
+          "Pairing online quizzes, e-portfolios, or interactive tasks with observations, projects, and analytical writing",
+          "Using only one automated test for everything",
+          "Eliminating feedback entirely",
+          "Grading by login count alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ]
+  }
+}
