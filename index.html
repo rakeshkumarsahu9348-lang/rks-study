@@ -1015,13 +1015,21 @@
     const SETS_PER_UNIT = 50;
 
     let HOSTING_CONFIG = {
-      firebaseConfig: {   apiKey: "AIzaSyCftagVsazrMYFf8hocvipvZiiSXlufFpA",   authDomain: "rks-study-ugc-net.firebaseapp.com",   projectId: "rks-study-ugc-net",   storageBucket: "rks-study-ugc-net.firebasestorage.app",   messagingSenderId: "919611160189",   appId: "1:919611160189:web:efba78da88a2273f362314",   measurementId: "G-MGQYGMD1TW" },,
+      firebaseConfig: {
+        apiKey: "AIzaSyCftagVsazrMYFf8hocvipvZiiSXlufFpA",
+        authDomain: "rks-study-ugc-net.firebaseapp.com",
+        projectId: "rks-study-ugc-net",
+        storageBucket: "rks-study-ugc-net.firebasestorage.app",
+        messagingSenderId: "919611160189",
+        appId: "1:919611160189:web:efba78da88a2273f362314",
+        measurementId: "G-MGQYGMD1TW"
+      },
       geminiApiKey: "",
       upiId: "8456072626-6@ibl",
       whatsapp: "918456072626",
       founderPhoto: "",
       paymentQr: ""
-    },
+    };
 
     // 2. COURSE & SYLLABUS STRUCTURE (0 HARDCODED QUESTIONS!)
     const PAPER_META = {
@@ -2238,7 +2246,16 @@
         if (savedCfg) {
           const parsedCfg = JSON.parse(savedCfg);
           if (parsedCfg && typeof parsedCfg === "object") {
-            HOSTING_CONFIG = { ...HOSTING_CONFIG, ...parsedCfg };
+            const safeFb = (parsedCfg.firebaseConfig && parsedCfg.firebaseConfig.apiKey)
+              ? parsedCfg.firebaseConfig
+              : HOSTING_CONFIG.firebaseConfig;
+            HOSTING_CONFIG = {
+              ...HOSTING_CONFIG,
+              ...parsedCfg,
+              firebaseConfig: safeFb,
+              upiId: parsedCfg.upiId || HOSTING_CONFIG.upiId,
+              whatsapp: parsedCfg.whatsapp || HOSTING_CONFIG.whatsapp
+            };
           }
         }
       } catch {}
@@ -3106,8 +3123,10 @@
       if (showMsg) showToast(isCloudReady ? "☁️ Cloud payments synced!" : "Local payments refreshed!", "🔄");
     }
 
+    let realtimeListenersAttached = false;
     function attachRealtimeCloudListeners() {
-      if (!isCloudReady || !db || !window._FB_SDK.onSnapshot) return;
+      if (!isCloudReady || !db || !window._FB_SDK.onSnapshot || realtimeListenersAttached) return;
+      realtimeListenersAttached = true;
       try {
         window._FB_SDK.onSnapshot(cloudColRef("payments"), snap => {
           const list = [];
