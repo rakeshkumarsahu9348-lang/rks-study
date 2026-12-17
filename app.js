@@ -144,85 +144,275 @@ const CHSE_PLUS2_DATA = {
     {
       id: "y1_mil_odia",
       icon: "📗",
-      name: "MIL Odia (ସାହିତ୍ୟ ଜ୍ୟୋତି)",
-      books: ["ସାହିତ୍ୟ ଜ୍ୟୋତି (CHSE Official 1st Year)", "ଓଡ଼ିଆ ବ୍ୟାକରଣ ଓ ରଚନା"],
-      syllabus: [
-        "Unit 1: ଗଦ୍ୟ ସାହିତ୍ୟ — ବିଭିନ୍ନ ପ୍ରବନ୍ଧ ଓ ସାହିତ୍ୟିକ ରଚନାବଳୀ",
-        "Unit 2: ପଦ୍ୟ ସାହିତ୍ୟ — ପ୍ରାଚୀନ, ମଧ୍ୟଯୁଗୀୟ ଓ ଆଧୁନିକ ଓଡ଼ିଆ କବିତା",
-        "Unit 3: କ୍ଷୁଦ୍ରଗଳ୍ପ ଓ ଏକାଙ୍କିକା — ଓଡ଼ିଆ ଗଳ୍ପ ଓ ନାଟ୍ୟଧାରା",
-        "Unit 4: ବ୍ୟାକରଣ ଓ ରଚନା — ଶବ୍ଦ, ବାକ୍ୟ, ଛନ୍ଦ, ଅଳଙ୍କାର, ଚିଠି ଓ ପ୍ରବନ୍ଧ"
+      name: "MIL ଓଡ଼ିଆ (ସାହିତ୍ୟ ଜ୍ୟୋତି)",
+      books: ["ସାହିତ୍ୟ ଜ୍ୟୋତି (+2 ପ୍ରଥମ ବର୍ଷ — CHSE)", "ଓଡ଼ିଆ ବ୍ୟାକରଣ ଓ ରଚନା"],
+      units: [
+        {
+          title: "Unit 1: ଗଦ୍ୟ ସାହିତ୍ୟ (ପ୍ରବନ୍ଧ)",
+          topics: [
+            "ପୁଷ୍ପପୁରରେ ବର୍ଷାବରଣ (କୃଷ୍ଣଚନ୍ଦ୍ର ପାଣିଗ୍ରାହୀ)",
+            "ତିନିତୁଣ୍ଡରେ (ଭୁବନେଶ୍ୱର ବେହେରା)",
+            "ଇତିହାସ (ବିଶ୍ୱନାଥ କର)",
+            "ସ୍ୱାଧୀନତା ପରବର୍ତ୍ତୀ ଓଡ଼ିଆ ପ୍ରବନ୍ଧ"
+          ]
+        },
+        {
+          title: "Unit 2: ପଦ୍ୟ ସାହିତ୍ୟ (କବିତା)",
+          topics: [
+            "ବଡ଼ପଣ (ରାଧାନାଥ ରାୟ)",
+            "ତପସ୍ୱିନୀର ପତ୍ର (ଗଙ୍ଗାଧର ମେହେର)",
+            "ବନ୍ଦୀର ବିରହ ବ୍ୟଥା (ଗୋପବନ୍ଧୁ ଦାସ)",
+            "ବାର୍ତ୍ତା (ଗୋପବନ୍ଧୁ ଦାସ)"
+          ]
+        },
+        {
+          title: "Unit 3: କ୍ଷୁଦ୍ରଗଳ୍ପ ଓ ଏକାଙ୍କିକା",
+          topics: [
+            "ରେବତୀ / ସଭ୍ୟ ଜମିଦାର (ଫକୀରମୋହନ ସେନାପତି)",
+            "ପତାକା ଉତ୍ତୋଳନ (ସୁରେନ୍ଦ୍ର ମହାନ୍ତି)",
+            "ଆକାଶ କଇଁଆ (ମନୋଜ ଦାସ)",
+            "ଏକାଙ୍କିକା ପାଠ"
+          ]
+        },
+        {
+          title: "Unit 4: ବ୍ୟାକରଣ, ରଚନା ଓ ବୋଧଜ୍ଞାନ",
+          topics: [
+            "ବିଶେଷ୍ୟ, ସର୍ବନାମ, ବିଶେଷଣ ଓ କ୍ରିୟା",
+            "ବିପରୀତାର୍ଥବୋଧକ ଓ ସମାର୍ଥବୋଧକ ଶବ୍ଦ",
+            "ବାକ୍ୟ ସଂଶୋଧନ ଓ ଛନ୍ଦ-ଅଳଙ୍କାର",
+            "ପ୍ରବନ୍ଧ, ଚିଠି, ଦରଖାସ୍ତ ଓ ବୋଧଜ୍ଞାନ"
+          ]
+        }
       ]
     },
     {
       id: "y1_english",
       icon: "📘",
       name: "Compulsory English",
-      books: ["Invitation to English — Book 1, 2, 3 & 4 (+2 1st Year)"],
-      syllabus: [
-        "Unit 1: Prose — Standing Up for Yourself, The Legend Behind a Legend, The Golden Touch",
-        "Unit 2: Poetry — Stopping by Woods on a Snowy Evening, Of a Questionable Conviction, Inchcape Rock",
-        "Unit 3: Non-Detailed Study — Three Questions, After Twenty Years, The Open Window",
-        "Unit 4: Writing & Grammar — Reading Comprehension, Tense, Voice, Report & Letter Writing"
+      books: ["Invitation to English — Books 1, 2, 3 & 4 (+2 1st Year)"],
+      units: [
+        {
+          title: "Unit 1: Prose",
+          topics: [
+            "Standing Up for Yourself",
+            "The Legend Behind a Legend",
+            "The Golden Touch",
+            "In London Minus Six"
+          ]
+        },
+        {
+          title: "Unit 2: Poetry",
+          topics: [
+            "Stopping by Woods on a Snowy Evening",
+            "Of a Questionable Conviction",
+            "Inchcape Rock",
+            "To My True Friend"
+          ]
+        },
+        {
+          title: "Unit 3: Non-Detailed Study",
+          topics: [
+            "Three Questions (Leo Tolstoy)",
+            "After Twenty Years (O. Henry)",
+            "The Open Window (Saki)"
+          ]
+        },
+        {
+          title: "Unit 4: Grammar & Writing",
+          topics: [
+            "Reading Comprehension & Note-Making",
+            "Tense, Voice & Narration",
+            "Report, Letter & Essay Writing"
+          ]
+        }
       ]
     },
     {
       id: "y1_polsci",
       icon: "⚖️",
-      name: "Political Science",
-      books: ["Political Theory & Indian Constitution (CHSE +2 1st Year)"],
-      syllabus: [
-        "Unit 1: Foundations of Political Theory — Politics, State, Sovereignty & Rights",
-        "Unit 2: Core Political Concepts — Liberty, Equality, Justice, Secularism & Citizenship",
-        "Unit 3: Indian Constitution at Work — Making, Preamble, Fundamental Rights & DPSP",
-        "Unit 4: Organs of Government — Legislature, Executive & Judiciary in India"
+      name: "ରାଜନୀତି ବିଜ୍ଞାନ (Political Science)",
+      books: ["ରାଜନୈତିକ ତତ୍ତ୍ୱ ଓ ଭାରତୀୟ ସମ୍ବିଧାନ (+2 ପ୍ରଥମ ବର୍ଷ — CHSE)"],
+      units: [
+        {
+          title: "Unit 1: ରାଜନୈତିକ ତତ୍ତ୍ୱର ମୂଳଭିତ୍ତି",
+          topics: [
+            "ରାଜନୀତି ଓ ରାଜନୀତି ବିଜ୍ଞାନର ଅର୍ଥ ଓ ପରିସର",
+            "ରାଷ୍ଟ୍ରର ଉପାଦାନ ଓ ସାର୍ବଭୌମତ୍ୱ",
+            "ଅଧିକାର ଓ କର୍ତ୍ତବ୍ୟ"
+          ]
+        },
+        {
+          title: "Unit 2: ମୌଳିକ ରାଜନୈତିକ ଧାରଣା",
+          topics: [
+            "ସ୍ୱାଧୀନତା (Liberty) ଓ ସମାନତା (Equality)",
+            "ନ୍ୟାୟ (Justice) ଓ ଧର୍ମନିରପେକ୍ଷତା",
+            "ନାଗରିକତା (Citizenship)"
+          ]
+        },
+        {
+          title: "Unit 3: ଭାରତୀୟ ସମ୍ବିଧାନ",
+          topics: [
+            "ସମ୍ବିଧାନର ନିର୍ମାଣ ଓ ପ୍ରସ୍ତାବନା",
+            "ମୌଳିକ ଅଧିକାର (Fundamental Rights)",
+            "ରାଷ୍ଟ୍ରନୀତି ନିର୍ଦ୍ଦେଶକ ତତ୍ତ୍ୱ (DPSP)"
+          ]
+        },
+        {
+          title: "Unit 4: ସରକାରର ଅଙ୍ଗସମୂହ",
+          topics: [
+            "ବ୍ୟବସ୍ଥାପିକା (ସଂସଦ ଓ ବିଧାନସଭା)",
+            "କାର୍ଯ୍ୟପାଳିକା (ରାଷ୍ଟ୍ରପତି ଓ ପ୍ରଧାନମନ୍ତ୍ରୀ)",
+            "ନ୍ୟାୟପାଳିକା (ସୁପ୍ରିମକୋର୍ଟ ଓ ହାଇକୋର୍ଟ)"
+          ]
+        }
       ]
     },
     {
       id: "y1_history",
       icon: "🏛️",
-      name: "History",
-      books: ["History of the World (CHSE Odisha +2 1st Year)"],
-      syllabus: [
-        "Unit 1: Ancient Civilizations — Mesopotamian, Egyptian, Chinese & Harappan Context",
-        "Unit 2: Classical Age — Greece, Rome, Persian Empire & Silk Route",
-        "Unit 3: Medieval Transition — Feudalism, Rise of Islam, Renaissance & Reformation",
-        "Unit 4: Modern Revolutions — Industrial Revolution, American, French & Russian Revolutions"
+      name: "ଇତିହାସ (History)",
+      books: ["ବିଶ୍ୱ ଇତିହାସ (+2 ପ୍ରଥମ ବର୍ଷ — CHSE Odisha)"],
+      units: [
+        {
+          title: "Unit 1: ପ୍ରାଚୀନ ସଭ୍ୟତା",
+          topics: [
+            "ଇତିହାସର ଅର୍ଥ ଓ ପ୍ରାସଙ୍ଗିକତା (ହେରୋଡୋଟସ୍, ଥୁସିଡାଇଡିସ୍, କାର୍ଲ ମାର୍କସ୍)",
+            "ମେସୋପଟାମିଆ ଓ ମିଶରୀୟ ସଭ୍ୟତା",
+            "ଚୀନ ସଭ୍ୟତା"
+          ]
+        },
+        {
+          title: "Unit 2: ଶାସ୍ତ୍ରୀୟ ଯୁଗ",
+          topics: [
+            "ପ୍ରାଚୀନ ଗ୍ରୀସ ସଭ୍ୟତା",
+            "ରୋମାନ୍ ସାମ୍ରାଜ୍ୟ",
+            "ପାର୍ସୀ ସାମ୍ରାଜ୍ୟ"
+          ]
+        },
+        {
+          title: "Unit 3: ମଧ୍ୟଯୁଗୀୟ ବିଶ୍ୱ",
+          topics: [
+            "ସାମନ୍ତବାଦ (Feudalism)",
+            "ନବଜାଗରଣ (Renaissance)",
+            "ଧର୍ମ ସଂସ୍କାର ଆନ୍ଦୋଳନ"
+          ]
+        },
+        {
+          title: "Unit 4: ଆଧୁନିକ ବିପ୍ଳବ",
+          topics: [
+            "ଶିଳ୍ପ ବିପ୍ଳବ",
+            "ଆମେରିକୀୟ ଓ ଫରାସୀ ବିପ୍ଳବ",
+            "ରୁଷ ବିପ୍ଳବ"
+          ]
+        }
       ]
     },
     {
       id: "y1_education",
       icon: "🎓",
-      name: "Education",
-      books: ["Foundations of Education (CHSE +2 1st Year)"],
-      syllabus: [
-        "Unit 1: Meaning, Nature, Scope & Aims of Education",
-        "Unit 2: Agencies of Education — Formal, Informal & Non-formal Agencies",
-        "Unit 3: Child Growth & Development — Physical, Mental, Social & Emotional",
-        "Unit 4: Learning, Motivation & Memory — Theories & Classroom Practices"
+      name: "ଶିକ୍ଷା (Education)",
+      books: ["ଶିକ୍ଷାର ମୂଳଭିତ୍ତି (+2 ପ୍ରଥମ ବର୍ଷ — CHSE)"],
+      units: [
+        {
+          title: "Unit 1: ଶିକ୍ଷାର ଅର୍ଥ ଓ ଲକ୍ଷ୍ୟ",
+          topics: [
+            "ଶିକ୍ଷାର ସଂଜ୍ଞା, ପ୍ରକୃତି ଓ ପରିସର",
+            "ଶିକ୍ଷାର ବ୍ୟକ୍ତିଗତ ଓ ସାମାଜିକ ଲକ୍ଷ୍ୟ"
+          ]
+        },
+        {
+          title: "Unit 2: ଶିକ୍ଷାର ସଂସ୍ଥାସମୂହ",
+          topics: [
+            "ଔପଚାରିକ (Formal) ଶିକ୍ଷା ସଂସ୍ଥା",
+            "ଅନୌପଚାରିକ (Informal) ଓ ନିରୌପଚାରିକ ଶିକ୍ଷା"
+          ]
+        },
+        {
+          title: "Unit 3: ଶିଶୁର ବୃଦ୍ଧି ଓ ବିକାଶ",
+          topics: [
+            "ଶାରୀରିକ ଓ ମାନସିକ ବିକାଶ",
+            "ସାମାଜିକ ଓ ଆବେଗିକ ବିକାଶ"
+          ]
+        },
+        {
+          title: "Unit 4: ଶିକ୍ଷଣ ଓ ଅଭିପ୍ରେରଣା",
+          topics: [
+            "ଶିକ୍ଷଣର ପ୍ରକୃତି ଓ ନିୟମ",
+            "ଅଭିପ୍ରେରଣା (Motivation) ଓ ସ୍ମୃତି"
+          ]
+        }
       ]
     },
     {
       id: "y1_opt_odia",
       icon: "✍️",
-      name: "Optional Odia",
-      books: ["ସାହିତ୍ୟ ସୌରଭ (CHSE Official +2 1st Year)"],
-      syllabus: [
-        "Unit 1: ପ୍ରାଚୀନ ଓ ମଧ୍ୟଯୁଗୀୟ ଓଡ଼ିଆ କବିତା",
-        "Unit 2: ଆଧୁନିକ ଓଡ଼ିଆ କବିତା",
-        "Unit 3: ଗଦ୍ୟ, ପ୍ରବନ୍ଧ ଓ ନାଟକ",
-        "Unit 4: ଛନ୍ଦ, ଅଳଙ୍କାର, ରସ ଓ ସାହିତ୍ୟ ତତ୍ତ୍ୱ"
+      name: "ଇଚ୍ଛାଧୀନ ଓଡ଼ିଆ (Optional Odia)",
+      books: ["ସାହିତ୍ୟ ସୌରଭ (+2 ପ୍ରଥମ ବର୍ଷ — CHSE)"],
+      units: [
+        {
+          title: "Unit 1: ପ୍ରାଚୀନ ଓ ମଧ୍ୟଯୁଗୀୟ କବିତା",
+          topics: [
+            "ଚର୍ଯ୍ୟାପଦ ଓ ସାରଳା ସାହିତ୍ୟ",
+            "ପଞ୍ଚସଖା ସାହିତ୍ୟ"
+          ]
+        },
+        {
+          title: "Unit 2: ଆଧୁନିକ ଓଡ଼ିଆ କବିତା",
+          topics: [
+            "ରାଧାନାଥ, ମଧୁସୂଦନ ଓ ଗଙ୍ଗାଧର",
+            "ସତ୍ୟବାଦୀ ଓ ସବୁଜ ଯୁଗ"
+          ]
+        },
+        {
+          title: "Unit 3: ଗଦ୍ୟ, ପ୍ରବନ୍ଧ ଓ ନାଟକ",
+          topics: [
+            "ଓଡ଼ିଆ ପ୍ରବନ୍ଧର ବିକାଶ",
+            "ଓଡ଼ିଆ ନାଟକ ଓ ରଙ୍ଗମଞ୍ଚ"
+          ]
+        },
+        {
+          title: "Unit 4: ଛନ୍ଦ, ଅଳଙ୍କାର ଓ ରସ",
+          topics: [
+            "ଛନ୍ଦ (ଭଗବତବାଣୀ, ବଙ୍ଗଳାଶ୍ରୀ, ନଟବାଣୀ)",
+            "ଅଳଙ୍କାର ଓ ରସ ତତ୍ତ୍ୱ"
+          ]
+        }
       ]
     },
     {
       id: "y1_economics",
       icon: "📊",
-      name: "Economics",
-      books: ["Indian Economic Development & Statistics (CHSE +2 1st Year)"],
-      syllabus: [
-        "Unit 1: Indian Economy on the Eve of Independence & Five-Year Plans",
-        "Unit 2: Agriculture, Industry, Infrastructure & Economic Reforms (1991)",
-        "Unit 3: Poverty, Human Capital Formation, Rural Dev. & Employment",
-        "Unit 4: Elementary Statistics — Collection, Tabulation, Mean, Median & Mode"
+      name: "ଅର୍ଥନୀତି (Economics)",
+      books: ["ଭାରତୀୟ ଅର୍ଥନୈତିକ ବିକାଶ ଓ ପରିସଂଖ୍ୟାନ (+2 ପ୍ରଥମ ବର୍ଷ — CHSE)"],
+      units: [
+        {
+          title: "Unit 1: ଭାରତୀୟ ଅର୍ଥନୀତିର ପରିଚୟ",
+          topics: [
+            "ସ୍ୱାଧୀନତା ପୂର୍ବରୁ ଭାରତୀୟ ଅର୍ଥନୀତି",
+            "ପଞ୍ଚବାର୍ଷିକ ଯୋଜନା"
+          ]
+        },
+        {
+          title: "Unit 2: କୃଷି, ଶିଳ୍ପ ଓ ସଂସ୍କାର",
+          topics: [
+            "କୃଷି ଓ ଶିଳ୍ପ ବିକାଶ",
+            "୧୯୯୧ ଅର୍ଥନୈତିକ ସଂସ୍କାର (LPG)"
+          ]
+        },
+        {
+          title: "Unit 3: ଦାରିଦ୍ର୍ୟ ଓ ନିଯୁକ୍ତି",
+          topics: [
+            "ଦାରିଦ୍ର୍ୟ ଓ ବେକାରୀ",
+            "ମାନବ ସମ୍ବଳ ବିକାଶ ଓ ଗ୍ରାମୀଣ ବିକାଶ"
+          ]
+        },
+        {
+          title: "Unit 4: ପ୍ରାଥମିକ ପରିସଂଖ୍ୟାନ",
+          topics: [
+            "ତଥ୍ୟ ସଂଗ୍ରହ ଓ ସାରଣୀକରଣ",
+            "ମାଧ୍ୟକ, ମଧ୍ୟମା ଓ ବହୁଳକ (Mean, Median, Mode)"
+          ]
+        }
       ]
     }
   ],
@@ -230,85 +420,273 @@ const CHSE_PLUS2_DATA = {
     {
       id: "y2_mil_odia",
       icon: "📗",
-      name: "MIL Odia (ସାହିତ୍ୟ ଜ୍ୟୋତି — Board)",
-      books: ["ସାହିତ୍ୟ ଜ୍ୟୋତି (CHSE +2 2nd Year Board)", "ଓଡ଼ିଆ ବ୍ୟାକରଣ ଓ ରଚନା"],
-      syllabus: [
-        "Unit 1: ପ୍ରବନ୍ଧ — ଇତିହାସ, ପୁଷ୍ପପୁରରେ ବର୍ଷାବରଣ, ତିନିତୁଣ୍ଡରେ ଓ ଅନ୍ୟାନ୍ୟ",
-        "Unit 2: କବିତା — ବଡ଼ପଣ, ତପସ୍ୱିନୀର ପତ୍ର, ବନ୍ଦୀର ବିରହ ବ୍ୟଥା, ପିଙ୍ଗଳାର ସୂର୍ଯ୍ୟାସ୍ତ",
-        "Unit 3: କ୍ଷୁଦ୍ରଗଳ୍ପ — ସଭ୍ୟ ଜମିଦାର, ପତକା ଉତ୍ତୋଳନ, ଆକାଶ କଇଁଆ",
-        "Unit 4: ବ୍ୟାକରଣ, ରଚନା, ଦରଖାସ୍ତ ଓ ବୋଧଜ୍ଞାନ (Board Exam Pattern)"
+      name: "MIL ଓଡ଼ିଆ (ସାହିତ୍ୟ ଜ୍ୟୋତି — Board)",
+      books: ["ସାହିତ୍ୟ ଜ୍ୟୋତି (+2 ଦ୍ୱିତୀୟ ବର୍ଷ ବୋର୍ଡ — CHSE)", "ଓଡ଼ିଆ ବ୍ୟାକରଣ ଓ ରଚନା"],
+      units: [
+        {
+          title: "Unit 1: ପ୍ରବନ୍ଧ ସାହିତ୍ୟ",
+          topics: [
+            "ଇତିହାସ (ବିଶ୍ୱନାଥ କର)",
+            "ପୁଷ୍ପପୁରରେ ବର୍ଷାବରଣ (କୃଷ୍ଣଚନ୍ଦ୍ର ପାଣିଗ୍ରାହୀ)",
+            "ତିନିତୁଣ୍ଡରେ (ଭୁବନେଶ୍ୱର ବେହେରା)"
+          ]
+        },
+        {
+          title: "Unit 2: କବିତା ସାହିତ୍ୟ",
+          topics: [
+            "ବଡ଼ପଣ (ରାଧାନାଥ ରାୟ)",
+            "ତପସ୍ୱିନୀର ପତ୍ର (ଗଙ୍ଗାଧର ମେହେର)",
+            "ବନ୍ଦୀର ବିରହ ବ୍ୟଥା (ଗୋପବନ୍ଧୁ ଦାସ)",
+            "ବାର୍ତ୍ତା (ଗୋପବନ୍ଧୁ ଦାସ)",
+            "ପିଙ୍ଗଳାର ସୂର୍ଯ୍ୟାସ୍ତ"
+          ]
+        },
+        {
+          title: "Unit 3: କ୍ଷୁଦ୍ରଗଳ୍ପ",
+          topics: [
+            "ସଭ୍ୟ ଜମିଦାର (ଫକୀରମୋହନ ସେନାପତି)",
+            "ପତାକା ଉତ୍ତୋଳନ (ସୁରେନ୍ଦ୍ର ମହାନ୍ତି)",
+            "ଆକାଶ କଇଁଆ (ମନୋଜ ଦାସ)"
+          ]
+        },
+        {
+          title: "Unit 4: ବ୍ୟାକରଣ, ରଚନା ଓ ବୋଧଜ୍ଞାନ",
+          topics: [
+            "ବୋଧଜ୍ଞାନ (Comprehension)",
+            "ପ୍ରବନ୍ଧ ଲିଖନ ଓ ଦରଖାସ୍ତ",
+            "ବିଶେଷଣ, ବିପରୀତ ଓ ସମାର୍ଥବୋଧକ ଶବ୍ଦ",
+            "ଭ୍ରମ ସଂଶୋଧନ ଓ ରୂଢ଼ି ପ୍ରୟୋଗ"
+          ]
+        }
       ]
     },
     {
       id: "y2_english",
       icon: "📘",
       name: "Compulsory English (Board)",
-      books: ["Invitation to English — Book 1, 2, 3 & 4 (+2 2nd Year Board)"],
-      syllabus: [
-        "Unit 1: Prose — My Greatest Olympic Prize, On Examinations, Portrait of a Lady",
-        "Unit 2: Poetry — Daffodils, The Ballad of Father Gilligan, A Psalm of Life, Television",
-        "Unit 3: Non-Detailed — The Doctor's Word, The Nightingale and the Rose, Mystery of Missing Cap",
-        "Unit 4: Comprehension, Note-Making, Report Writing, Essay & Grammar"
+      books: ["Invitation to English — Books 1, 2, 3 & 4 (+2 2nd Year Board)"],
+      units: [
+        {
+          title: "Unit 1: Prose",
+          topics: [
+            "My Greatest Olympic Prize",
+            "On Examinations",
+            "The Portrait of a Lady"
+          ]
+        },
+        {
+          title: "Unit 2: Poetry",
+          topics: [
+            "Daffodils",
+            "The Ballad of Father Gilligan",
+            "A Psalm of Life",
+            "Television"
+          ]
+        },
+        {
+          title: "Unit 3: Non-Detailed Study",
+          topics: [
+            "The Doctor's Word",
+            "The Nightingale and the Rose",
+            "Mystery of the Missing Cap"
+          ]
+        },
+        {
+          title: "Unit 4: Writing & Grammar",
+          topics: [
+            "Unseen Passage & Note-Making",
+            "Report Writing & Essay Writing",
+            "Grammar & Error Correction"
+          ]
+        }
       ]
     },
     {
       id: "y2_polsci",
       icon: "⚖️",
-      name: "Political Science (Board)",
-      books: ["Democracy in India & World Politics (CHSE +2 2nd Year)"],
-      syllabus: [
-        "Unit 1: Democracy in India — Meaning, Types, Challenges & Party System",
-        "Unit 2: Federalism & Local Self-Government — Centre-State Relations, Panchayati Raj",
-        "Unit 3: Challenges to Nation Building — Communalism, Casteism, Regionalism & Naxalism",
-        "Unit 4: International Relations — India's Foreign Policy, UN & Global Peace"
+      name: "ରାଜନୀତି ବିଜ୍ଞାନ (Board)",
+      books: ["ଭାରତରେ ଗଣତନ୍ତ୍ର ଓ ବିଶ୍ୱ ରାଜନୀତି (+2 ଦ୍ୱିତୀୟ ବର୍ଷ — CHSE)"],
+      units: [
+        {
+          title: "Unit 1: ଭାରତରେ ଗଣତନ୍ତ୍ର",
+          topics: [
+            "ଗଣତନ୍ତ୍ରର ଅର୍ଥ, ପ୍ରକାରଭେଦ ଓ ଆହ୍ୱାନ",
+            "ରାଜନୈତିକ ଦଳ ଓ ଦଳୀୟ ବ୍ୟବସ୍ଥା"
+          ]
+        },
+        {
+          title: "Unit 2: ସଂଘୀୟ ବ୍ୟବସ୍ଥା ଓ ସ୍ୱାୟତ୍ତ ଶାସନ",
+          topics: [
+            "କେନ୍ଦ୍ର-ରାଜ୍ୟ ସମ୍ପର୍କ",
+            "ପଞ୍ଚାୟତିରାଜ ଓ ପୌରସଂସ୍ଥା"
+          ]
+        },
+        {
+          title: "Unit 3: ଜାତି ଗଠନର ଆହ୍ୱାନ",
+          topics: [
+            "ସାମ୍ପ୍ରଦାୟିକତାବାଦ ଓ ଜାତିବାଦ",
+            "ଆଞ୍ଚଳିକତାବାଦ ଓ ନକ୍ସଲବାଦ"
+          ]
+        },
+        {
+          title: "Unit 4: ଆନ୍ତର୍ଜାତୀୟ ସମ୍ପର୍କ",
+          topics: [
+            "ଭାରତର ବୈଦେଶିକ ନୀତି",
+            "ମିଳିତ ଜାତିସଂଘ (UN) ଓ ବିଶ୍ୱ ଶାନ୍ତି"
+          ]
+        }
       ]
     },
     {
       id: "y2_history",
       icon: "🏛️",
-      name: "History (Board)",
-      books: ["History of India — Dr. Harihar Panda / CHSE +2 2nd Year"],
-      syllabus: [
-        "Unit 1: Sources of Indian History, Harappan Civilization, Vedic, Jainism & Buddhism",
-        "Unit 2: Mauryan Empire, Gupta Age, Delhi Sultanate & Mughal Administration",
-        "Unit 3: British Expansion, Revenue Policies, Social Reform & Revolt of 1857",
-        "Unit 4: Indian National Movement, Gandhian Era, Partition & Constitution Making"
+      name: "ଇତିହାସ (Board)",
+      books: ["ଭାରତ ଇତିହାସ — ଡ. ହରିହର ପଣ୍ଡା (+2 ଦ୍ୱିତୀୟ ବର୍ଷ — CHSE)"],
+      units: [
+        {
+          title: "Unit 1: ପ୍ରାଚୀନ ଭାରତ",
+          topics: [
+            "ଭାରତ ଇତିହାସର ଉପାଦାନ",
+            "ହରପ୍ପା ଓ ମହେଞ୍ଜୋଦାରୋ ସଭ୍ୟତା",
+            "ବୈଦିକ ଯୁଗ, ଜୈନ ଧର୍ମ ଓ ବୌଦ୍ଧ ଧର୍ମ"
+          ]
+        },
+        {
+          title: "Unit 2: ସାମ୍ରାଜ୍ୟ ଓ ମଧ୍ୟଯୁଗ",
+          topics: [
+            "ମୌର୍ଯ୍ୟ ସାମ୍ରାଜ୍ୟ ଓ ଗୁପ୍ତ ଯୁଗ",
+            "ଦିଲ୍ଲୀ ସୁଲତାନାତ୍",
+            "ମୋଗଲ ଶାସନ ବ୍ୟବସ୍ଥା"
+          ]
+        },
+        {
+          title: "Unit 3: ବ୍ରିଟିଶ ଶାସନ ଓ ସଂସ୍କାର",
+          topics: [
+            "ବ୍ରିଟିଶ ବିସ୍ତାର ଓ ଭୂ-ରାଜସ୍ୱ ନୀତି",
+            "ସାମାଜିକ-ଧର୍ମୀୟ ସଂସ୍କାର ଆନ୍ଦୋଳନ",
+            "୧୮୫୭ ମସିହାର ମହାବିଦ୍ରୋହ"
+          ]
+        },
+        {
+          title: "Unit 4: ଜାତୀୟ ଆନ୍ଦୋଳନ",
+          topics: [
+            "ଭାରତୀୟ ଜାତୀୟ କଂଗ୍ରେସ ଓ ଗାନ୍ଧିଯୁଗ",
+            "ଭାରତ ଛାଡ଼ ଆନ୍ଦୋଳନ",
+            "ଦେଶ ବିଭାଜନ ଓ ସମ୍ବିଧାନ ନିର୍ମାଣ"
+          ]
+        }
       ]
     },
     {
       id: "y2_education",
       icon: "🎓",
-      name: "Education (Board)",
-      books: ["Educational Thinkers & Contemporary Issues (CHSE +2 2nd Year)"],
-      syllabus: [
-        "Unit 1: Educational Thinkers — Mahatma Gandhi, Gopabandhu Das, Rousseau & John Dewey",
-        "Unit 2: Learning & Motivation — Classical, Operant, Insightful Learning & Motivation",
-        "Unit 3: Contemporary Trends — Inclusive Education, Environmental Ed., Value Ed. & NEP 2020",
-        "Unit 4: Statistics in Education — Frequency Distribution, Mean, Median, Mode & Quartile Deviation"
+      name: "ଶିକ୍ଷା (Board)",
+      books: ["ଶିକ୍ଷାବିତ୍ ଓ ସମକାଳୀନ ଶିକ୍ଷା (+2 ଦ୍ୱିତୀୟ ବର୍ଷ — CHSE)"],
+      units: [
+        {
+          title: "Unit 1: ଶିକ୍ଷାବିତ୍ (Educational Thinkers)",
+          topics: [
+            "ମହାତ୍ମା ଗାନ୍ଧୀ (ମୌଳିକ ଶିକ୍ଷା)",
+            "ଗୋପବନ୍ଧୁ ଦାସ (ସତ୍ୟବାଦୀ ବନବିଦ୍ୟାଳୟ)",
+            "ରବୀନ୍ଦ୍ରନାଥ ଟାଗୋର (ଶାନ୍ତିନିକେତନ)",
+            "ଜନ୍ ଡିୱେ (ପ୍ରୟୋଗବାଦ)"
+          ]
+        },
+        {
+          title: "Unit 2: ଶିକ୍ଷଣ ଓ ଅଭିପ୍ରେରଣା",
+          topics: [
+            "ପ୍ରାଚୀନ ଅନୁବନ୍ଧନ (Classical Conditioning)",
+            "କ୍ରିୟାତ୍ମକ ଅନୁବନ୍ଧନ (Operant Conditioning)",
+            "ଅନ୍ତର୍ଦୃଷ୍ଟି ଶିକ୍ଷଣ (Insightful Learning)"
+          ]
+        },
+        {
+          title: "Unit 3: ସମକାଳୀନ ଧାରା",
+          topics: [
+            "ସମନ୍ୱିତ ଶିକ୍ଷା (Inclusive Education)",
+            "ପରିବେଶ ଓ ମୂଲ୍ୟବୋଧ ଶିକ୍ଷା",
+            "ଜାତୀୟ ଶିକ୍ଷା ନୀତି (NEP 2020)"
+          ]
+        },
+        {
+          title: "Unit 4: ଶିକ୍ଷାରେ ପରିସଂଖ୍ୟାନ",
+          topics: [
+            "ବାରମ୍ବାରତା ବଣ୍ଟନ (Frequency Distribution)",
+            "ମାଧ୍ୟକ, ମଧ୍ୟମା ଓ ବହୁଳକ (Mean, Median, Mode)"
+          ]
+        }
       ]
     },
     {
       id: "y2_opt_odia",
       icon: "✍️",
-      name: "Optional Odia (Board)",
-      books: ["ସାହିତ୍ୟ ସୌରଭ (CHSE +2 2nd Year Board)"],
-      syllabus: [
-        "Unit 1: ପ୍ରାଚୀନ ଓ ମଧ୍ୟଯୁଗୀୟ କାବ୍ୟ — ପର୍ଶୁରାମ ଭେଟ (ବଳରାମ ଦାସ), ସରହ ସୁନ୍ଦରୀ (ଅଚ୍ୟୁତାନନ୍ଦ ଦାସ)",
-        "Unit 2: ରୀତିଯୁଗୀୟ ଓ ଆଧୁନିକ କବିତା",
-        "Unit 3: ପ୍ରବନ୍ଧ, କ୍ଷୁଦ୍ରଗଳ୍ପ ଓ ନାଟ୍ୟ ସାହିତ୍ୟ",
-        "Unit 4: ରସ, ଛନ୍ଦ, ଅଳଙ୍କାର ଓ ସାହିତ୍ୟ ସମାଲୋଚନା"
+      name: "ଇଚ୍ଛାଧୀନ ଓଡ଼ିଆ (Board)",
+      books: ["ସାହିତ୍ୟ ସୌରଭ / ସାହିତ୍ୟ ଦୀପ୍ତି (+2 ଦ୍ୱିତୀୟ ବର୍ଷ — CHSE)"],
+      units: [
+        {
+          title: "Unit 1: ପ୍ରାଚୀନ ଓ ମଧ୍ୟଯୁଗୀୟ କାବ୍ୟ",
+          topics: [
+            "ପର୍ଶୁରାମ ଭେଟ (ବଳରାମ ଦାସ)",
+            "ସରହ ସୁନ୍ଦରୀ (ଅଚ୍ୟୁତାନନ୍ଦ ଦାସ)"
+          ]
+        },
+        {
+          title: "Unit 2: ରୀତିଯୁଗୀୟ ଓ ଆଧୁନିକ କବିତା",
+          topics: [
+            "ରୀତି କାବ୍ୟଧାରା",
+            "ଆଧୁନିକ ଓଡ଼ିଆ କବିତା"
+          ]
+        },
+        {
+          title: "Unit 3: ପ୍ରବନ୍ଧ, ଗଳ୍ପ ଓ ନାଟକ",
+          topics: [
+            "ଓଡ଼ିଆ ପ୍ରବନ୍ଧ ଓ ସମାଲୋଚନା",
+            "କ୍ଷୁଦ୍ରଗଳ୍ପ ଓ ନାଟ୍ୟ ସାହିତ୍ୟ"
+          ]
+        },
+        {
+          title: "Unit 4: ରସ, ଛନ୍ଦ ଓ ଅଳଙ୍କାର",
+          topics: [
+            "ରସ ତତ୍ତ୍ୱ",
+            "ଛନ୍ଦ ଓ ଅଳଙ୍କାର"
+          ]
+        }
       ]
     },
     {
       id: "y2_economics",
       icon: "📊",
-      name: "Economics (Board)",
-      books: ["Micro & Macro Economics (CHSE +2 2nd Year Board)"],
-      syllabus: [
-        "Unit 1: Consumer Behaviour, Utility Analysis & Law of Demand / Elasticity",
-        "Unit 2: Production Function, Cost, Revenue & Market Forms (Perfect, Monopoly)",
-        "Unit 3: Macro Economics — National Income, Money, Banking & Inflation",
-        "Unit 4: Public Finance — Government Budget, Fiscal Policy & Balance of Payments"
+      name: "ଅର୍ଥନୀତି (Board)",
+      books: ["ବ୍ୟଷ୍ଟି ଓ ସମଷ୍ଟି ଅର୍ଥନୀତି (+2 ଦ୍ୱିତୀୟ ବର୍ଷ — CHSE)"],
+      units: [
+        {
+          title: "Unit 1: ଉପଭୋକ୍ତା ଆଚରଣ ଓ ଚାହିଦା",
+          topics: [
+            "ଉପଯୋଗିତା ବିଶ୍ଳେଷଣ",
+            "ଚାହିଦା ନିୟମ ଓ ଚାହିଦାର ସ୍ଥିତିସ୍ଥାପକତା"
+          ]
+        },
+        {
+          title: "Unit 2: ଉତ୍ପାଦନ ଓ ବଜାର ରୂପ",
+          topics: [
+            "ଉତ୍ପାଦନ ଫଳନ, ଖର୍ଚ୍ଚ ଓ ଆୟ",
+            "ପୂର୍ଣ୍ଣ ପ୍ରତିଯୋଗିତା ଓ ଏକଚାଟିଆ ବଜାର"
+          ]
+        },
+        {
+          title: "Unit 3: ସମଷ୍ଟି ଅର୍ଥନୀତି",
+          topics: [
+            "ଜାତୀୟ ଆୟ (National Income)",
+            "ମୁଦ୍ରା, ବ୍ୟାଙ୍କିଙ୍ଗ ଓ ମୁଦ୍ରାସ୍ଫୀତି"
+          ]
+        },
+        {
+          title: "Unit 4: ସାର୍ବଜନୀନ ଅର୍ଥବ୍ୟବସ୍ଥା",
+          topics: [
+            "ସରକାରୀ ବଜେଟ୍ ଓ ରାଜସ୍ୱ ନୀତି",
+            "ବୈଦେଶିକ ଦେୟ ସନ୍ତୁଳନ (BoP)"
+          ]
+        }
       ]
     }
   ]
@@ -1169,23 +1547,57 @@ function openChseSubjectModal(yr, subjId) {
   activeChseModalCtx = { yr, subjId };
   const subj = (CHSE_PLUS2_DATA[yr] || []).find(x => x.id === subjId);
   if (!subj) return;
+  const isAdm = currentUser && currentUser.isAdmin;
+  const units = subj.units || [];
+
+  const unitsHtml = units.map((u, uIdx) => {
+    const unitKey = `${subjId}_u${uIdx + 1}`;
+    const uPdfs = (courseCloudContent[unitKey] && courseCloudContent[unitKey].pdfs) || [];
+    const topicsHtml = (u.topics || []).map((tName, tIdx) => {
+      const topicKey = `${subjId}_u${uIdx + 1}_t${tIdx + 1}`;
+      const tPdfs = (courseCloudContent[topicKey] && courseCloudContent[topicKey].pdfs) || [];
+      return `
+        <div class="bg-white border border-slate-200 rounded-xl p-3 space-y-2">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <div class="text-xs font-extrabold text-slate-900">📌 ${escapeHtml(tName)}</div>
+            <div class="flex items-center gap-1.5">
+              ${isAdm ? `<button type="button" onclick="openUniversalPdfUpload('${topicKey}', '${escapeHtml(subj.name + " • " + u.title + " • " + tName).replace(/'/g, "\'")}')" class="btn-3d bg-emerald-600 text-white font-black text-[10px] px-2.5 py-1 rounded-lg">➕ PDF</button>` : ""}
+            </div>
+          </div>
+          ${tPdfs.length ? `<div class="grid sm:grid-cols-2 gap-1.5">${buildPdfCardsHtml(topicKey, tPdfs)}</div>` : `<div class="text-[10px] text-slate-400">Is topic ka PDF abhi upload nahi hua hai.</div>`}
+        </div>
+      `;
+    }).join("");
+
+    return `
+      <div class="bg-indigo-50/60 border border-indigo-200 rounded-2xl p-4 space-y-3">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <div class="text-xs sm:text-sm font-black text-indigo-950">${escapeHtml(u.title)}</div>
+          ${isAdm ? `<button type="button" onclick="openUniversalPdfUpload('${unitKey}', '${escapeHtml(subj.name + " • " + u.title).replace(/'/g, "\'")}')" class="btn-3d bg-indigo-600 text-white font-black text-[10px] px-2.5 py-1 rounded-lg">➕ Unit PDF</button>` : ""}
+        </div>
+        ${uPdfs.length ? `<div class="grid sm:grid-cols-2 gap-2">${buildPdfCardsHtml(unitKey, uPdfs)}</div>` : ""}
+        <div class="space-y-2">${topicsHtml}</div>
+      </div>
+    `;
+  }).join("");
+
   const extraP2 = plus2CloudContent[subjId] || { qas: [], pdfs: [] };
   const extraUni = courseCloudContent[subjId] || { notes: [], pdfs: [] };
   const mergedPdfs = [...(extraUni.pdfs || []), ...(extraP2.pdfs || [])];
-  const isAdm = currentUser && currentUser.isAdmin;
-  document.getElementById("chse-modal-badge").textContent = yr === "year1" ? "CHSE +2 1ST YEAR" : "CHSE +2 2ND YEAR";
+
+  document.getElementById("chse-modal-badge").textContent = yr === "year1" ? "CHSE +2 1ST YEAR (ODIA)" : "CHSE +2 2ND YEAR BOARD (ODIA)";
   document.getElementById("chse-modal-title").textContent = subj.name;
   document.getElementById("chse-modal-body").innerHTML = `
-    <div class="bg-sky-50 rounded-2xl p-4 space-y-1.5"><div class="text-xs font-black text-sky-900">📚 Official CHSE Books</div><ul class="list-disc pl-5 text-xs text-slate-700">${subj.books.map(b => `<li>${escapeHtml(b)}</li>`).join("")}</ul></div>
-    <div class="bg-indigo-50 rounded-2xl p-4 space-y-1.5"><div class="text-xs font-black text-indigo-900">📋 Unit-Wise Syllabus (JSON &amp; PDF Ready)</div><ul class="list-disc pl-5 text-xs text-slate-700 space-y-1">${subj.syllabus.map(u => `<li>${escapeHtml(u)}</li>`).join("")}</ul></div>
-    <div class="bg-emerald-50/70 border border-emerald-200 rounded-2xl p-4 space-y-2.5">
+    <div class="bg-sky-50 rounded-2xl p-3.5 space-y-1"><div class="text-xs font-black text-sky-900">📚 Official CHSE Books</div><ul class="list-disc pl-5 text-xs text-slate-700">${subj.books.map(b => `<li>${escapeHtml(b)}</li>`).join("")}</ul></div>
+    <div class="bg-emerald-50/70 border border-emerald-200 rounded-2xl p-3.5 space-y-2">
       <div class="flex flex-wrap items-center justify-between gap-2">
-        <div class="text-xs font-black text-emerald-900">📄 Study PDFs (${mergedPdfs.length})</div>
-        ${isAdm ? `<button type="button" onclick="openUniversalPdfUpload('${subjId}', '${escapeHtml(subj.name).replace(/'/g, "\'")}')" class="btn-3d bg-emerald-600 text-white font-black text-[11px] px-3 py-1.5 rounded-xl">➕ Upload PDF (Admin)</button>` : ''}
+        <div class="text-xs font-black text-emerald-900">📄 Full Book / Subject PDFs (${mergedPdfs.length})</div>
+        ${isAdm ? `<button type="button" onclick="openUniversalPdfUpload('${subjId}', '${escapeHtml(subj.name).replace(/'/g, "\'")}')" class="btn-3d bg-emerald-600 text-white font-black text-[11px] px-3 py-1 rounded-xl">➕ Upload Subject PDF</button>` : ""}
       </div>
       <div class="grid sm:grid-cols-2 gap-2">${buildPdfCardsHtml(subjId, mergedPdfs)}</div>
     </div>
-    ${extraP2.qas && extraP2.qas.length ? `<div class="space-y-2"><div class="text-xs font-black text-slate-900">📝 Important Exam Q&amp;A</div>${extraP2.qas.map(item => `<div class="bg-white border border-slate-200 rounded-xl p-3 text-xs"><div class="font-black text-slate-900">${escapeHtml(item.q)}</div><div class="text-slate-700 mt-1">${escapeHtml(item.a)}</div></div>`).join("")}</div>` : ''}
+    <div class="space-y-3">${unitsHtml}</div>
+    ${extraP2.qas && extraP2.qas.length ? `<div class="space-y-2"><div class="text-xs font-black text-slate-900">📝 Important Exam Q&amp;A</div>${extraP2.qas.map(item => `<div class="bg-white border border-slate-200 rounded-xl p-3 text-xs"><div class="font-black text-slate-900">${escapeHtml(item.q)}</div><div class="text-slate-700 mt-1">${escapeHtml(item.a)}</div></div>`).join("")}</div>` : ""}
   `;
   const m = document.getElementById("chse-syllabus-modal");
   m.classList.remove("hidden");
@@ -2487,10 +2899,30 @@ function normalizePdfDownloadUrl(url) {
   return s;
 }
 
+let activePdfBlobUrl = null;
 function openPdfReader(url, title = "Study PDF") {
-  const viewUrl = normalizePdfViewUrl(url);
-  const dlUrl = normalizePdfDownloadUrl(url);
+  let viewUrl = normalizePdfViewUrl(url);
+  let dlUrl = normalizePdfDownloadUrl(url);
   if (!viewUrl) { showToast("Invalid PDF link!", "⚠️"); return; }
+
+  // Convert base64 data URL into Blob URL so Chrome/Android displays it reliably
+  if (viewUrl.startsWith("data:application/pdf;base64,")) {
+    try {
+      if (activePdfBlobUrl) { URL.revokeObjectURL(activePdfBlobUrl); activePdfBlobUrl = null; }
+      const b64 = viewUrl.split(",")[1];
+      const binStr = atob(b64);
+      const len = binStr.length;
+      const bytes = new Uint8Array(len);
+      for (let i = 0; i < len; i++) bytes[i] = binStr.charCodeAt(i);
+      const blob = new Blob([bytes], { type: "application/pdf" });
+      activePdfBlobUrl = URL.createObjectURL(blob);
+      viewUrl = activePdfBlobUrl;
+      dlUrl = activePdfBlobUrl;
+    } catch (e) {
+      console.error("Blob PDF error:", e);
+    }
+  }
+
   document.getElementById("pdf-reader-title").textContent = title;
   document.getElementById("pdf-reader-frame").src = viewUrl;
   const dlBtn = document.getElementById("pdf-reader-download-btn");
@@ -2575,8 +3007,15 @@ async function saveUniversalPdfFromModal() {
     addedAt: Date.now()
   });
 
+  let cloudOk = false;
   if (isCloudReady && db && window._FB_SDK) {
-    try { await window._FB_SDK.setDoc(cloudDocRef("course_content", key), courseCloudContent[key]); } catch (e) { console.error(e); }
+    try {
+      await window._FB_SDK.setDoc(cloudDocRef("course_content", key), courseCloudContent[key]);
+      cloudOk = true;
+    } catch (e) {
+      console.error("Cloud PDF save failed:", e);
+      showToast("⚠️ Cloud save failed (" + (e.message || "error") + "). Saved locally!", "⚠️");
+    }
   }
   try { localStorage.setItem("rks_course_pdfs_cache_v1", JSON.stringify(courseCloudContent)); } catch {}
 
