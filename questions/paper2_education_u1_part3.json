@@ -1,0 +1,2808 @@
+{
+  "app": "RKS study (UGC/NET/JRF)",
+  "paperKey": "paper2_education",
+  "unitNumber": 1,
+  "unitTitle": "Education Unit 1 — Part 3 (Sets 51–75)",
+  "sets": {
+    "51": [
+      {
+        "q": "Part 3 concept check: which Indian philosophical tradition treats consciousness ('Atman') and ultimate reality ('Brahman') as non-dual?",
+        "opts": [
+          "Advaita Vedanta",
+          "Samkhya",
+          "Nyaya",
+          "Vaisheshika"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 concept check: in Samkhya, which principle represents inactive pure consciousness?",
+        "opts": [
+          "Purusha",
+          "Prakriti",
+          "Mahat",
+          "Ahankara"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 concept check: in Samkhya, which principle represents dynamic primordial matter?",
+        "opts": [
+          "Prakriti",
+          "Purusha",
+          "Atman",
+          "Moksha"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 concept check: which Guna signifies harmony, illumination, clarity, and balance in Samkhya psychology?",
+        "opts": [
+          "Sattva",
+          "Rajas",
+          "Tamas",
+          "Maya"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 concept check: which Guna signifies activity, drive, restlessness, and passion?",
+        "opts": [
+          "Rajas",
+          "Sattva",
+          "Tamas",
+          "Shanti"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 concept check: which Guna signifies inertia, heaviness, dullness, and resistance to change?",
+        "opts": [
+          "Tamas",
+          "Sattva",
+          "Rajas",
+          "Viveka"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 concept check: how many valid means of knowledge ('Pramanas') are classically recognized in Nyaya philosophy?",
+        "opts": [
+          "Four (Pratyaksha, Anumana, Upamana, Shabda)",
+          "One (Pratyaksha alone)",
+          "Ten",
+          "Zero"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 concept check: which Nyaya Pravana refers to inference based on prior observation of invariable concomitance ('Vyapti')?",
+        "opts": [
+          "Anumana",
+          "Upamana",
+          "Pratyaksha",
+          "Smriti"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 concept check: which Nyaya Pravana refers to knowledge gained through comparison or similarity?",
+        "opts": [
+          "Upamana",
+          "Anumana",
+          "Shabda",
+          "Pratyaksha"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 concept check: in Yoga philosophy, what is the eightfold path leading toward mental clarity and liberation called?",
+        "opts": [
+          "Ashtanga Yoga",
+          "Triratna",
+          "Saptanga",
+          "Panchakosha"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "52": [
+      {
+        "q": "Part 3 exam focus: which Indian philosophical tradition treats consciousness ('Atman') and ultimate reality ('Brahman') as non-dual?",
+        "opts": [
+          "Advaita Vedanta",
+          "Samkhya",
+          "Nyaya",
+          "Vaisheshika"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 exam focus: in Samkhya, which principle represents inactive pure consciousness?",
+        "opts": [
+          "Purusha",
+          "Prakriti",
+          "Mahat",
+          "Ahankara"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 exam focus: in Samkhya, which principle represents dynamic primordial matter?",
+        "opts": [
+          "Prakriti",
+          "Purusha",
+          "Atman",
+          "Moksha"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 exam focus: which Guna signifies harmony, illumination, clarity, and balance in Samkhya psychology?",
+        "opts": [
+          "Sattva",
+          "Rajas",
+          "Tamas",
+          "Maya"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 exam focus: which Guna signifies activity, drive, restlessness, and passion?",
+        "opts": [
+          "Rajas",
+          "Sattva",
+          "Tamas",
+          "Shanti"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 exam focus: which Guna signifies inertia, heaviness, dullness, and resistance to change?",
+        "opts": [
+          "Tamas",
+          "Sattva",
+          "Rajas",
+          "Viveka"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 exam focus: how many valid means of knowledge ('Pramanas') are classically recognized in Nyaya philosophy?",
+        "opts": [
+          "Four (Pratyaksha, Anumana, Upamana, Shabda)",
+          "One (Pratyaksha alone)",
+          "Ten",
+          "Zero"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 exam focus: which Nyaya Pravana refers to inference based on prior observation of invariable concomitance ('Vyapti')?",
+        "opts": [
+          "Anumana",
+          "Upamana",
+          "Pratyaksha",
+          "Smriti"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 exam focus: which Nyaya Pravana refers to knowledge gained through comparison or similarity?",
+        "opts": [
+          "Upamana",
+          "Anumana",
+          "Shabda",
+          "Pratyaksha"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 exam focus: in Yoga philosophy, what is the eightfold path leading toward mental clarity and liberation called?",
+        "opts": [
+          "Ashtanga Yoga",
+          "Triratna",
+          "Saptanga",
+          "Panchakosha"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "53": [
+      {
+        "q": "Part 3 application check: which Indian philosophical tradition treats consciousness ('Atman') and ultimate reality ('Brahman') as non-dual?",
+        "opts": [
+          "Advaita Vedanta",
+          "Samkhya",
+          "Nyaya",
+          "Vaisheshika"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 application check: in Samkhya, which principle represents inactive pure consciousness?",
+        "opts": [
+          "Purusha",
+          "Prakriti",
+          "Mahat",
+          "Ahankara"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 application check: in Samkhya, which principle represents dynamic primordial matter?",
+        "opts": [
+          "Prakriti",
+          "Purusha",
+          "Atman",
+          "Moksha"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 application check: which Guna signifies harmony, illumination, clarity, and balance in Samkhya psychology?",
+        "opts": [
+          "Sattva",
+          "Rajas",
+          "Tamas",
+          "Maya"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 application check: which Guna signifies activity, drive, restlessness, and passion?",
+        "opts": [
+          "Rajas",
+          "Sattva",
+          "Tamas",
+          "Shanti"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 application check: which Guna signifies inertia, heaviness, dullness, and resistance to change?",
+        "opts": [
+          "Tamas",
+          "Sattva",
+          "Rajas",
+          "Viveka"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 application check: how many valid means of knowledge ('Pramanas') are classically recognized in Nyaya philosophy?",
+        "opts": [
+          "Four (Pratyaksha, Anumana, Upamana, Shabda)",
+          "One (Pratyaksha alone)",
+          "Ten",
+          "Zero"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 application check: which Nyaya Pravana refers to inference based on prior observation of invariable concomitance ('Vyapti')?",
+        "opts": [
+          "Anumana",
+          "Upamana",
+          "Pratyaksha",
+          "Smriti"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 application check: which Nyaya Pravana refers to knowledge gained through comparison or similarity?",
+        "opts": [
+          "Upamana",
+          "Anumana",
+          "Shabda",
+          "Pratyaksha"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 application check: in Yoga philosophy, what is the eightfold path leading toward mental clarity and liberation called?",
+        "opts": [
+          "Ashtanga Yoga",
+          "Triratna",
+          "Saptanga",
+          "Panchakosha"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "54": [
+      {
+        "q": "Part 3 theory review: which Indian philosophical tradition treats consciousness ('Atman') and ultimate reality ('Brahman') as non-dual?",
+        "opts": [
+          "Advaita Vedanta",
+          "Samkhya",
+          "Nyaya",
+          "Vaisheshika"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 theory review: in Samkhya, which principle represents inactive pure consciousness?",
+        "opts": [
+          "Purusha",
+          "Prakriti",
+          "Mahat",
+          "Ahankara"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 theory review: in Samkhya, which principle represents dynamic primordial matter?",
+        "opts": [
+          "Prakriti",
+          "Purusha",
+          "Atman",
+          "Moksha"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 theory review: which Guna signifies harmony, illumination, clarity, and balance in Samkhya psychology?",
+        "opts": [
+          "Sattva",
+          "Rajas",
+          "Tamas",
+          "Maya"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 theory review: which Guna signifies activity, drive, restlessness, and passion?",
+        "opts": [
+          "Rajas",
+          "Sattva",
+          "Tamas",
+          "Shanti"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 theory review: which Guna signifies inertia, heaviness, dullness, and resistance to change?",
+        "opts": [
+          "Tamas",
+          "Sattva",
+          "Rajas",
+          "Viveka"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 theory review: how many valid means of knowledge ('Pramanas') are classically recognized in Nyaya philosophy?",
+        "opts": [
+          "Four (Pratyaksha, Anumana, Upamana, Shabda)",
+          "One (Pratyaksha alone)",
+          "Ten",
+          "Zero"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 theory review: which Nyaya Pravana refers to inference based on prior observation of invariable concomitance ('Vyapti')?",
+        "opts": [
+          "Anumana",
+          "Upamana",
+          "Pratyaksha",
+          "Smriti"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 theory review: which Nyaya Pravana refers to knowledge gained through comparison or similarity?",
+        "opts": [
+          "Upamana",
+          "Anumana",
+          "Shabda",
+          "Pratyaksha"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 theory review: in Yoga philosophy, what is the eightfold path leading toward mental clarity and liberation called?",
+        "opts": [
+          "Ashtanga Yoga",
+          "Triratna",
+          "Saptanga",
+          "Panchakosha"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "55": [
+      {
+        "q": "Part 3 distinction item: which Indian philosophical tradition treats consciousness ('Atman') and ultimate reality ('Brahman') as non-dual?",
+        "opts": [
+          "Advaita Vedanta",
+          "Samkhya",
+          "Nyaya",
+          "Vaisheshika"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 distinction item: in Samkhya, which principle represents inactive pure consciousness?",
+        "opts": [
+          "Purusha",
+          "Prakriti",
+          "Mahat",
+          "Ahankara"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 distinction item: in Samkhya, which principle represents dynamic primordial matter?",
+        "opts": [
+          "Prakriti",
+          "Purusha",
+          "Atman",
+          "Moksha"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 distinction item: which Guna signifies harmony, illumination, clarity, and balance in Samkhya psychology?",
+        "opts": [
+          "Sattva",
+          "Rajas",
+          "Tamas",
+          "Maya"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 distinction item: which Guna signifies activity, drive, restlessness, and passion?",
+        "opts": [
+          "Rajas",
+          "Sattva",
+          "Tamas",
+          "Shanti"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 distinction item: which Guna signifies inertia, heaviness, dullness, and resistance to change?",
+        "opts": [
+          "Tamas",
+          "Sattva",
+          "Rajas",
+          "Viveka"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 distinction item: how many valid means of knowledge ('Pramanas') are classically recognized in Nyaya philosophy?",
+        "opts": [
+          "Four (Pratyaksha, Anumana, Upamana, Shabda)",
+          "One (Pratyaksha alone)",
+          "Ten",
+          "Zero"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 distinction item: which Nyaya Pravana refers to inference based on prior observation of invariable concomitance ('Vyapti')?",
+        "opts": [
+          "Anumana",
+          "Upamana",
+          "Pratyaksha",
+          "Smriti"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 distinction item: which Nyaya Pravana refers to knowledge gained through comparison or similarity?",
+        "opts": [
+          "Upamana",
+          "Anumana",
+          "Shabda",
+          "Pratyaksha"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 distinction item: in Yoga philosophy, what is the eightfold path leading toward mental clarity and liberation called?",
+        "opts": [
+          "Ashtanga Yoga",
+          "Triratna",
+          "Saptanga",
+          "Panchakosha"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "56": [
+      {
+        "q": "Part 3 classroom link: which Indian philosophical tradition treats consciousness ('Atman') and ultimate reality ('Brahman') as non-dual?",
+        "opts": [
+          "Advaita Vedanta",
+          "Samkhya",
+          "Nyaya",
+          "Vaisheshika"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 classroom link: in Samkhya, which principle represents inactive pure consciousness?",
+        "opts": [
+          "Purusha",
+          "Prakriti",
+          "Mahat",
+          "Ahankara"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 classroom link: in Samkhya, which principle represents dynamic primordial matter?",
+        "opts": [
+          "Prakriti",
+          "Purusha",
+          "Atman",
+          "Moksha"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 classroom link: which Guna signifies harmony, illumination, clarity, and balance in Samkhya psychology?",
+        "opts": [
+          "Sattva",
+          "Rajas",
+          "Tamas",
+          "Maya"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 classroom link: which Guna signifies activity, drive, restlessness, and passion?",
+        "opts": [
+          "Rajas",
+          "Sattva",
+          "Tamas",
+          "Shanti"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 classroom link: which Guna signifies inertia, heaviness, dullness, and resistance to change?",
+        "opts": [
+          "Tamas",
+          "Sattva",
+          "Rajas",
+          "Viveka"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 classroom link: how many valid means of knowledge ('Pramanas') are classically recognized in Nyaya philosophy?",
+        "opts": [
+          "Four (Pratyaksha, Anumana, Upamana, Shabda)",
+          "One (Pratyaksha alone)",
+          "Ten",
+          "Zero"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 classroom link: which Nyaya Pravana refers to inference based on prior observation of invariable concomitance ('Vyapti')?",
+        "opts": [
+          "Anumana",
+          "Upamana",
+          "Pratyaksha",
+          "Smriti"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 classroom link: which Nyaya Pravana refers to knowledge gained through comparison or similarity?",
+        "opts": [
+          "Upamana",
+          "Anumana",
+          "Shabda",
+          "Pratyaksha"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 classroom link: in Yoga philosophy, what is the eightfold path leading toward mental clarity and liberation called?",
+        "opts": [
+          "Ashtanga Yoga",
+          "Triratna",
+          "Saptanga",
+          "Panchakosha"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "57": [
+      {
+        "q": "Part 3 foundation check: which Indian philosophical tradition treats consciousness ('Atman') and ultimate reality ('Brahman') as non-dual?",
+        "opts": [
+          "Advaita Vedanta",
+          "Samkhya",
+          "Nyaya",
+          "Vaisheshika"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 foundation check: in Samkhya, which principle represents inactive pure consciousness?",
+        "opts": [
+          "Purusha",
+          "Prakriti",
+          "Mahat",
+          "Ahankara"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 foundation check: in Samkhya, which principle represents dynamic primordial matter?",
+        "opts": [
+          "Prakriti",
+          "Purusha",
+          "Atman",
+          "Moksha"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 foundation check: which Guna signifies harmony, illumination, clarity, and balance in Samkhya psychology?",
+        "opts": [
+          "Sattva",
+          "Rajas",
+          "Tamas",
+          "Maya"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 foundation check: which Guna signifies activity, drive, restlessness, and passion?",
+        "opts": [
+          "Rajas",
+          "Sattva",
+          "Tamas",
+          "Shanti"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 foundation check: which Guna signifies inertia, heaviness, dullness, and resistance to change?",
+        "opts": [
+          "Tamas",
+          "Sattva",
+          "Rajas",
+          "Viveka"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 foundation check: how many valid means of knowledge ('Pramanas') are classically recognized in Nyaya philosophy?",
+        "opts": [
+          "Four (Pratyaksha, Anumana, Upamana, Shabda)",
+          "One (Pratyaksha alone)",
+          "Ten",
+          "Zero"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 foundation check: which Nyaya Pravana refers to inference based on prior observation of invariable concomitance ('Vyapti')?",
+        "opts": [
+          "Anumana",
+          "Upamana",
+          "Pratyaksha",
+          "Smriti"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 foundation check: which Nyaya Pravana refers to knowledge gained through comparison or similarity?",
+        "opts": [
+          "Upamana",
+          "Anumana",
+          "Shabda",
+          "Pratyaksha"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 foundation check: in Yoga philosophy, what is the eightfold path leading toward mental clarity and liberation called?",
+        "opts": [
+          "Ashtanga Yoga",
+          "Triratna",
+          "Saptanga",
+          "Panchakosha"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "58": [
+      {
+        "q": "Part 3 recall test: which Indian philosophical tradition treats consciousness ('Atman') and ultimate reality ('Brahman') as non-dual?",
+        "opts": [
+          "Advaita Vedanta",
+          "Samkhya",
+          "Nyaya",
+          "Vaisheshika"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 recall test: in Samkhya, which principle represents inactive pure consciousness?",
+        "opts": [
+          "Purusha",
+          "Prakriti",
+          "Mahat",
+          "Ahankara"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 recall test: in Samkhya, which principle represents dynamic primordial matter?",
+        "opts": [
+          "Prakriti",
+          "Purusha",
+          "Atman",
+          "Moksha"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 recall test: which Guna signifies harmony, illumination, clarity, and balance in Samkhya psychology?",
+        "opts": [
+          "Sattva",
+          "Rajas",
+          "Tamas",
+          "Maya"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 recall test: which Guna signifies activity, drive, restlessness, and passion?",
+        "opts": [
+          "Rajas",
+          "Sattva",
+          "Tamas",
+          "Shanti"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 recall test: which Guna signifies inertia, heaviness, dullness, and resistance to change?",
+        "opts": [
+          "Tamas",
+          "Sattva",
+          "Rajas",
+          "Viveka"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 recall test: how many valid means of knowledge ('Pramanas') are classically recognized in Nyaya philosophy?",
+        "opts": [
+          "Four (Pratyaksha, Anumana, Upamana, Shabda)",
+          "One (Pratyaksha alone)",
+          "Ten",
+          "Zero"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 recall test: which Nyaya Pravana refers to inference based on prior observation of invariable concomitance ('Vyapti')?",
+        "opts": [
+          "Anumana",
+          "Upamana",
+          "Pratyaksha",
+          "Smriti"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 recall test: which Nyaya Pravana refers to knowledge gained through comparison or similarity?",
+        "opts": [
+          "Upamana",
+          "Anumana",
+          "Shabda",
+          "Pratyaksha"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 recall test: in Yoga philosophy, what is the eightfold path leading toward mental clarity and liberation called?",
+        "opts": [
+          "Ashtanga Yoga",
+          "Triratna",
+          "Saptanga",
+          "Panchakosha"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "59": [
+      {
+        "q": "Part 3 revision set: which Indian philosophical tradition treats consciousness ('Atman') and ultimate reality ('Brahman') as non-dual?",
+        "opts": [
+          "Advaita Vedanta",
+          "Samkhya",
+          "Nyaya",
+          "Vaisheshika"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 revision set: in Samkhya, which principle represents inactive pure consciousness?",
+        "opts": [
+          "Purusha",
+          "Prakriti",
+          "Mahat",
+          "Ahankara"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 revision set: in Samkhya, which principle represents dynamic primordial matter?",
+        "opts": [
+          "Prakriti",
+          "Purusha",
+          "Atman",
+          "Moksha"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 revision set: which Guna signifies harmony, illumination, clarity, and balance in Samkhya psychology?",
+        "opts": [
+          "Sattva",
+          "Rajas",
+          "Tamas",
+          "Maya"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 revision set: which Guna signifies activity, drive, restlessness, and passion?",
+        "opts": [
+          "Rajas",
+          "Sattva",
+          "Tamas",
+          "Shanti"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 revision set: which Guna signifies inertia, heaviness, dullness, and resistance to change?",
+        "opts": [
+          "Tamas",
+          "Sattva",
+          "Rajas",
+          "Viveka"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 revision set: how many valid means of knowledge ('Pramanas') are classically recognized in Nyaya philosophy?",
+        "opts": [
+          "Four (Pratyaksha, Anumana, Upamana, Shabda)",
+          "One (Pratyaksha alone)",
+          "Ten",
+          "Zero"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 revision set: which Nyaya Pravana refers to inference based on prior observation of invariable concomitance ('Vyapti')?",
+        "opts": [
+          "Anumana",
+          "Upamana",
+          "Pratyaksha",
+          "Smriti"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 revision set: which Nyaya Pravana refers to knowledge gained through comparison or similarity?",
+        "opts": [
+          "Upamana",
+          "Anumana",
+          "Shabda",
+          "Pratyaksha"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 revision set: in Yoga philosophy, what is the eightfold path leading toward mental clarity and liberation called?",
+        "opts": [
+          "Ashtanga Yoga",
+          "Triratna",
+          "Saptanga",
+          "Panchakosha"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "60": [
+      {
+        "q": "Part 3 JRF drill: which Indian philosophical tradition treats consciousness ('Atman') and ultimate reality ('Brahman') as non-dual?",
+        "opts": [
+          "Advaita Vedanta",
+          "Samkhya",
+          "Nyaya",
+          "Vaisheshika"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 JRF drill: in Samkhya, which principle represents inactive pure consciousness?",
+        "opts": [
+          "Purusha",
+          "Prakriti",
+          "Mahat",
+          "Ahankara"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 JRF drill: in Samkhya, which principle represents dynamic primordial matter?",
+        "opts": [
+          "Prakriti",
+          "Purusha",
+          "Atman",
+          "Moksha"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 JRF drill: which Guna signifies harmony, illumination, clarity, and balance in Samkhya psychology?",
+        "opts": [
+          "Sattva",
+          "Rajas",
+          "Tamas",
+          "Maya"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 JRF drill: which Guna signifies activity, drive, restlessness, and passion?",
+        "opts": [
+          "Rajas",
+          "Sattva",
+          "Tamas",
+          "Shanti"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 JRF drill: which Guna signifies inertia, heaviness, dullness, and resistance to change?",
+        "opts": [
+          "Tamas",
+          "Sattva",
+          "Rajas",
+          "Viveka"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 JRF drill: how many valid means of knowledge ('Pramanas') are classically recognized in Nyaya philosophy?",
+        "opts": [
+          "Four (Pratyaksha, Anumana, Upamana, Shabda)",
+          "One (Pratyaksha alone)",
+          "Ten",
+          "Zero"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 JRF drill: which Nyaya Pravana refers to inference based on prior observation of invariable concomitance ('Vyapti')?",
+        "opts": [
+          "Anumana",
+          "Upamana",
+          "Pratyaksha",
+          "Smriti"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 JRF drill: which Nyaya Pravana refers to knowledge gained through comparison or similarity?",
+        "opts": [
+          "Upamana",
+          "Anumana",
+          "Shabda",
+          "Pratyaksha"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 JRF drill: in Yoga philosophy, what is the eightfold path leading toward mental clarity and liberation called?",
+        "opts": [
+          "Ashtanga Yoga",
+          "Triratna",
+          "Saptanga",
+          "Panchakosha"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "61": [
+      {
+        "q": "Part 3 mastery item: which Indian philosophical tradition treats consciousness ('Atman') and ultimate reality ('Brahman') as non-dual?",
+        "opts": [
+          "Advaita Vedanta",
+          "Samkhya",
+          "Nyaya",
+          "Vaisheshika"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 mastery item: in Samkhya, which principle represents inactive pure consciousness?",
+        "opts": [
+          "Purusha",
+          "Prakriti",
+          "Mahat",
+          "Ahankara"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 mastery item: in Samkhya, which principle represents dynamic primordial matter?",
+        "opts": [
+          "Prakriti",
+          "Purusha",
+          "Atman",
+          "Moksha"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 mastery item: which Guna signifies harmony, illumination, clarity, and balance in Samkhya psychology?",
+        "opts": [
+          "Sattva",
+          "Rajas",
+          "Tamas",
+          "Maya"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 mastery item: which Guna signifies activity, drive, restlessness, and passion?",
+        "opts": [
+          "Rajas",
+          "Sattva",
+          "Tamas",
+          "Shanti"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 mastery item: which Guna signifies inertia, heaviness, dullness, and resistance to change?",
+        "opts": [
+          "Tamas",
+          "Sattva",
+          "Rajas",
+          "Viveka"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 mastery item: how many valid means of knowledge ('Pramanas') are classically recognized in Nyaya philosophy?",
+        "opts": [
+          "Four (Pratyaksha, Anumana, Upamana, Shabda)",
+          "One (Pratyaksha alone)",
+          "Ten",
+          "Zero"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 mastery item: which Nyaya Pravana refers to inference based on prior observation of invariable concomitance ('Vyapti')?",
+        "opts": [
+          "Anumana",
+          "Upamana",
+          "Pratyaksha",
+          "Smriti"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 mastery item: which Nyaya Pravana refers to knowledge gained through comparison or similarity?",
+        "opts": [
+          "Upamana",
+          "Anumana",
+          "Shabda",
+          "Pratyaksha"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 mastery item: in Yoga philosophy, what is the eightfold path leading toward mental clarity and liberation called?",
+        "opts": [
+          "Ashtanga Yoga",
+          "Triratna",
+          "Saptanga",
+          "Panchakosha"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "62": [
+      {
+        "q": "Part 3 synthesis check: which Indian philosophical tradition treats consciousness ('Atman') and ultimate reality ('Brahman') as non-dual?",
+        "opts": [
+          "Advaita Vedanta",
+          "Samkhya",
+          "Nyaya",
+          "Vaisheshika"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 synthesis check: in Samkhya, which principle represents inactive pure consciousness?",
+        "opts": [
+          "Purusha",
+          "Prakriti",
+          "Mahat",
+          "Ahankara"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 synthesis check: in Samkhya, which principle represents dynamic primordial matter?",
+        "opts": [
+          "Prakriti",
+          "Purusha",
+          "Atman",
+          "Moksha"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 synthesis check: which Guna signifies harmony, illumination, clarity, and balance in Samkhya psychology?",
+        "opts": [
+          "Sattva",
+          "Rajas",
+          "Tamas",
+          "Maya"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 synthesis check: which Guna signifies activity, drive, restlessness, and passion?",
+        "opts": [
+          "Rajas",
+          "Sattva",
+          "Tamas",
+          "Shanti"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 synthesis check: which Guna signifies inertia, heaviness, dullness, and resistance to change?",
+        "opts": [
+          "Tamas",
+          "Sattva",
+          "Rajas",
+          "Viveka"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 synthesis check: how many valid means of knowledge ('Pramanas') are classically recognized in Nyaya philosophy?",
+        "opts": [
+          "Four (Pratyaksha, Anumana, Upamana, Shabda)",
+          "One (Pratyaksha alone)",
+          "Ten",
+          "Zero"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 synthesis check: which Nyaya Pravana refers to inference based on prior observation of invariable concomitance ('Vyapti')?",
+        "opts": [
+          "Anumana",
+          "Upamana",
+          "Pratyaksha",
+          "Smriti"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 synthesis check: which Nyaya Pravana refers to knowledge gained through comparison or similarity?",
+        "opts": [
+          "Upamana",
+          "Anumana",
+          "Shabda",
+          "Pratyaksha"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 synthesis check: in Yoga philosophy, what is the eightfold path leading toward mental clarity and liberation called?",
+        "opts": [
+          "Ashtanga Yoga",
+          "Triratna",
+          "Saptanga",
+          "Panchakosha"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "63": [
+      {
+        "q": "Part 3 framework drill: which Indian philosophical tradition treats consciousness ('Atman') and ultimate reality ('Brahman') as non-dual?",
+        "opts": [
+          "Advaita Vedanta",
+          "Samkhya",
+          "Nyaya",
+          "Vaisheshika"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 framework drill: in Samkhya, which principle represents inactive pure consciousness?",
+        "opts": [
+          "Purusha",
+          "Prakriti",
+          "Mahat",
+          "Ahankara"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 framework drill: in Samkhya, which principle represents dynamic primordial matter?",
+        "opts": [
+          "Prakriti",
+          "Purusha",
+          "Atman",
+          "Moksha"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 framework drill: which Guna signifies harmony, illumination, clarity, and balance in Samkhya psychology?",
+        "opts": [
+          "Sattva",
+          "Rajas",
+          "Tamas",
+          "Maya"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 framework drill: which Guna signifies activity, drive, restlessness, and passion?",
+        "opts": [
+          "Rajas",
+          "Sattva",
+          "Tamas",
+          "Shanti"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 framework drill: which Guna signifies inertia, heaviness, dullness, and resistance to change?",
+        "opts": [
+          "Tamas",
+          "Sattva",
+          "Rajas",
+          "Viveka"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 framework drill: how many valid means of knowledge ('Pramanas') are classically recognized in Nyaya philosophy?",
+        "opts": [
+          "Four (Pratyaksha, Anumana, Upamana, Shabda)",
+          "One (Pratyaksha alone)",
+          "Ten",
+          "Zero"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 framework drill: which Nyaya Pravana refers to inference based on prior observation of invariable concomitance ('Vyapti')?",
+        "opts": [
+          "Anumana",
+          "Upamana",
+          "Pratyaksha",
+          "Smriti"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 framework drill: which Nyaya Pravana refers to knowledge gained through comparison or similarity?",
+        "opts": [
+          "Upamana",
+          "Anumana",
+          "Shabda",
+          "Pratyaksha"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 framework drill: in Yoga philosophy, what is the eightfold path leading toward mental clarity and liberation called?",
+        "opts": [
+          "Ashtanga Yoga",
+          "Triratna",
+          "Saptanga",
+          "Panchakosha"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "64": [
+      {
+        "q": "Part 3 precision item: which Indian philosophical tradition treats consciousness ('Atman') and ultimate reality ('Brahman') as non-dual?",
+        "opts": [
+          "Advaita Vedanta",
+          "Samkhya",
+          "Nyaya",
+          "Vaisheshika"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 precision item: in Samkhya, which principle represents inactive pure consciousness?",
+        "opts": [
+          "Purusha",
+          "Prakriti",
+          "Mahat",
+          "Ahankara"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 precision item: in Samkhya, which principle represents dynamic primordial matter?",
+        "opts": [
+          "Prakriti",
+          "Purusha",
+          "Atman",
+          "Moksha"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 precision item: which Guna signifies harmony, illumination, clarity, and balance in Samkhya psychology?",
+        "opts": [
+          "Sattva",
+          "Rajas",
+          "Tamas",
+          "Maya"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 precision item: which Guna signifies activity, drive, restlessness, and passion?",
+        "opts": [
+          "Rajas",
+          "Sattva",
+          "Tamas",
+          "Shanti"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 precision item: which Guna signifies inertia, heaviness, dullness, and resistance to change?",
+        "opts": [
+          "Tamas",
+          "Sattva",
+          "Rajas",
+          "Viveka"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 precision item: how many valid means of knowledge ('Pramanas') are classically recognized in Nyaya philosophy?",
+        "opts": [
+          "Four (Pratyaksha, Anumana, Upamana, Shabda)",
+          "One (Pratyaksha alone)",
+          "Ten",
+          "Zero"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 precision item: which Nyaya Pravana refers to inference based on prior observation of invariable concomitance ('Vyapti')?",
+        "opts": [
+          "Anumana",
+          "Upamana",
+          "Pratyaksha",
+          "Smriti"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 precision item: which Nyaya Pravana refers to knowledge gained through comparison or similarity?",
+        "opts": [
+          "Upamana",
+          "Anumana",
+          "Shabda",
+          "Pratyaksha"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 precision item: in Yoga philosophy, what is the eightfold path leading toward mental clarity and liberation called?",
+        "opts": [
+          "Ashtanga Yoga",
+          "Triratna",
+          "Saptanga",
+          "Panchakosha"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "65": [
+      {
+        "q": "Part 3 applied scenario: which Indian philosophical tradition treats consciousness ('Atman') and ultimate reality ('Brahman') as non-dual?",
+        "opts": [
+          "Advaita Vedanta",
+          "Samkhya",
+          "Nyaya",
+          "Vaisheshika"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 applied scenario: in Samkhya, which principle represents inactive pure consciousness?",
+        "opts": [
+          "Purusha",
+          "Prakriti",
+          "Mahat",
+          "Ahankara"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 applied scenario: in Samkhya, which principle represents dynamic primordial matter?",
+        "opts": [
+          "Prakriti",
+          "Purusha",
+          "Atman",
+          "Moksha"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 applied scenario: which Guna signifies harmony, illumination, clarity, and balance in Samkhya psychology?",
+        "opts": [
+          "Sattva",
+          "Rajas",
+          "Tamas",
+          "Maya"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 applied scenario: which Guna signifies activity, drive, restlessness, and passion?",
+        "opts": [
+          "Rajas",
+          "Sattva",
+          "Tamas",
+          "Shanti"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 applied scenario: which Guna signifies inertia, heaviness, dullness, and resistance to change?",
+        "opts": [
+          "Tamas",
+          "Sattva",
+          "Rajas",
+          "Viveka"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 applied scenario: how many valid means of knowledge ('Pramanas') are classically recognized in Nyaya philosophy?",
+        "opts": [
+          "Four (Pratyaksha, Anumana, Upamana, Shabda)",
+          "One (Pratyaksha alone)",
+          "Ten",
+          "Zero"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 applied scenario: which Nyaya Pravana refers to inference based on prior observation of invariable concomitance ('Vyapti')?",
+        "opts": [
+          "Anumana",
+          "Upamana",
+          "Pratyaksha",
+          "Smriti"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 applied scenario: which Nyaya Pravana refers to knowledge gained through comparison or similarity?",
+        "opts": [
+          "Upamana",
+          "Anumana",
+          "Shabda",
+          "Pratyaksha"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 applied scenario: in Yoga philosophy, what is the eightfold path leading toward mental clarity and liberation called?",
+        "opts": [
+          "Ashtanga Yoga",
+          "Triratna",
+          "Saptanga",
+          "Panchakosha"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "66": [
+      {
+        "q": "Part 3 comparison item: which Indian philosophical tradition treats consciousness ('Atman') and ultimate reality ('Brahman') as non-dual?",
+        "opts": [
+          "Advaita Vedanta",
+          "Samkhya",
+          "Nyaya",
+          "Vaisheshika"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 comparison item: in Samkhya, which principle represents inactive pure consciousness?",
+        "opts": [
+          "Purusha",
+          "Prakriti",
+          "Mahat",
+          "Ahankara"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 comparison item: in Samkhya, which principle represents dynamic primordial matter?",
+        "opts": [
+          "Prakriti",
+          "Purusha",
+          "Atman",
+          "Moksha"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 comparison item: which Guna signifies harmony, illumination, clarity, and balance in Samkhya psychology?",
+        "opts": [
+          "Sattva",
+          "Rajas",
+          "Tamas",
+          "Maya"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 comparison item: which Guna signifies activity, drive, restlessness, and passion?",
+        "opts": [
+          "Rajas",
+          "Sattva",
+          "Tamas",
+          "Shanti"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 comparison item: which Guna signifies inertia, heaviness, dullness, and resistance to change?",
+        "opts": [
+          "Tamas",
+          "Sattva",
+          "Rajas",
+          "Viveka"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 comparison item: how many valid means of knowledge ('Pramanas') are classically recognized in Nyaya philosophy?",
+        "opts": [
+          "Four (Pratyaksha, Anumana, Upamana, Shabda)",
+          "One (Pratyaksha alone)",
+          "Ten",
+          "Zero"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 comparison item: which Nyaya Pravana refers to inference based on prior observation of invariable concomitance ('Vyapti')?",
+        "opts": [
+          "Anumana",
+          "Upamana",
+          "Pratyaksha",
+          "Smriti"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 comparison item: which Nyaya Pravana refers to knowledge gained through comparison or similarity?",
+        "opts": [
+          "Upamana",
+          "Anumana",
+          "Shabda",
+          "Pratyaksha"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 comparison item: in Yoga philosophy, what is the eightfold path leading toward mental clarity and liberation called?",
+        "opts": [
+          "Ashtanga Yoga",
+          "Triratna",
+          "Saptanga",
+          "Panchakosha"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "67": [
+      {
+        "q": "Part 3 key check: which Indian philosophical tradition treats consciousness ('Atman') and ultimate reality ('Brahman') as non-dual?",
+        "opts": [
+          "Advaita Vedanta",
+          "Samkhya",
+          "Nyaya",
+          "Vaisheshika"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 key check: in Samkhya, which principle represents inactive pure consciousness?",
+        "opts": [
+          "Purusha",
+          "Prakriti",
+          "Mahat",
+          "Ahankara"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 key check: in Samkhya, which principle represents dynamic primordial matter?",
+        "opts": [
+          "Prakriti",
+          "Purusha",
+          "Atman",
+          "Moksha"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 key check: which Guna signifies harmony, illumination, clarity, and balance in Samkhya psychology?",
+        "opts": [
+          "Sattva",
+          "Rajas",
+          "Tamas",
+          "Maya"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 key check: which Guna signifies activity, drive, restlessness, and passion?",
+        "opts": [
+          "Rajas",
+          "Sattva",
+          "Tamas",
+          "Shanti"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 key check: which Guna signifies inertia, heaviness, dullness, and resistance to change?",
+        "opts": [
+          "Tamas",
+          "Sattva",
+          "Rajas",
+          "Viveka"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 key check: how many valid means of knowledge ('Pramanas') are classically recognized in Nyaya philosophy?",
+        "opts": [
+          "Four (Pratyaksha, Anumana, Upamana, Shabda)",
+          "One (Pratyaksha alone)",
+          "Ten",
+          "Zero"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 key check: which Nyaya Pravana refers to inference based on prior observation of invariable concomitance ('Vyapti')?",
+        "opts": [
+          "Anumana",
+          "Upamana",
+          "Pratyaksha",
+          "Smriti"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 key check: which Nyaya Pravana refers to knowledge gained through comparison or similarity?",
+        "opts": [
+          "Upamana",
+          "Anumana",
+          "Shabda",
+          "Pratyaksha"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 key check: in Yoga philosophy, what is the eightfold path leading toward mental clarity and liberation called?",
+        "opts": [
+          "Ashtanga Yoga",
+          "Triratna",
+          "Saptanga",
+          "Panchakosha"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "68": [
+      {
+        "q": "Part 3 model review: which Indian philosophical tradition treats consciousness ('Atman') and ultimate reality ('Brahman') as non-dual?",
+        "opts": [
+          "Advaita Vedanta",
+          "Samkhya",
+          "Nyaya",
+          "Vaisheshika"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 model review: in Samkhya, which principle represents inactive pure consciousness?",
+        "opts": [
+          "Purusha",
+          "Prakriti",
+          "Mahat",
+          "Ahankara"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 model review: in Samkhya, which principle represents dynamic primordial matter?",
+        "opts": [
+          "Prakriti",
+          "Purusha",
+          "Atman",
+          "Moksha"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 model review: which Guna signifies harmony, illumination, clarity, and balance in Samkhya psychology?",
+        "opts": [
+          "Sattva",
+          "Rajas",
+          "Tamas",
+          "Maya"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 model review: which Guna signifies activity, drive, restlessness, and passion?",
+        "opts": [
+          "Rajas",
+          "Sattva",
+          "Tamas",
+          "Shanti"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 model review: which Guna signifies inertia, heaviness, dullness, and resistance to change?",
+        "opts": [
+          "Tamas",
+          "Sattva",
+          "Rajas",
+          "Viveka"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 model review: how many valid means of knowledge ('Pramanas') are classically recognized in Nyaya philosophy?",
+        "opts": [
+          "Four (Pratyaksha, Anumana, Upamana, Shabda)",
+          "One (Pratyaksha alone)",
+          "Ten",
+          "Zero"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 model review: which Nyaya Pravana refers to inference based on prior observation of invariable concomitance ('Vyapti')?",
+        "opts": [
+          "Anumana",
+          "Upamana",
+          "Pratyaksha",
+          "Smriti"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 model review: which Nyaya Pravana refers to knowledge gained through comparison or similarity?",
+        "opts": [
+          "Upamana",
+          "Anumana",
+          "Shabda",
+          "Pratyaksha"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 model review: in Yoga philosophy, what is the eightfold path leading toward mental clarity and liberation called?",
+        "opts": [
+          "Ashtanga Yoga",
+          "Triratna",
+          "Saptanga",
+          "Panchakosha"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "69": [
+      {
+        "q": "Part 3 practice check: which Indian philosophical tradition treats consciousness ('Atman') and ultimate reality ('Brahman') as non-dual?",
+        "opts": [
+          "Advaita Vedanta",
+          "Samkhya",
+          "Nyaya",
+          "Vaisheshika"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 practice check: in Samkhya, which principle represents inactive pure consciousness?",
+        "opts": [
+          "Purusha",
+          "Prakriti",
+          "Mahat",
+          "Ahankara"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 practice check: in Samkhya, which principle represents dynamic primordial matter?",
+        "opts": [
+          "Prakriti",
+          "Purusha",
+          "Atman",
+          "Moksha"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 practice check: which Guna signifies harmony, illumination, clarity, and balance in Samkhya psychology?",
+        "opts": [
+          "Sattva",
+          "Rajas",
+          "Tamas",
+          "Maya"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 practice check: which Guna signifies activity, drive, restlessness, and passion?",
+        "opts": [
+          "Rajas",
+          "Sattva",
+          "Tamas",
+          "Shanti"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 practice check: which Guna signifies inertia, heaviness, dullness, and resistance to change?",
+        "opts": [
+          "Tamas",
+          "Sattva",
+          "Rajas",
+          "Viveka"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 practice check: how many valid means of knowledge ('Pramanas') are classically recognized in Nyaya philosophy?",
+        "opts": [
+          "Four (Pratyaksha, Anumana, Upamana, Shabda)",
+          "One (Pratyaksha alone)",
+          "Ten",
+          "Zero"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 practice check: which Nyaya Pravana refers to inference based on prior observation of invariable concomitance ('Vyapti')?",
+        "opts": [
+          "Anumana",
+          "Upamana",
+          "Pratyaksha",
+          "Smriti"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 practice check: which Nyaya Pravana refers to knowledge gained through comparison or similarity?",
+        "opts": [
+          "Upamana",
+          "Anumana",
+          "Shabda",
+          "Pratyaksha"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 practice check: in Yoga philosophy, what is the eightfold path leading toward mental clarity and liberation called?",
+        "opts": [
+          "Ashtanga Yoga",
+          "Triratna",
+          "Saptanga",
+          "Panchakosha"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "70": [
+      {
+        "q": "Part 3 deep item: which Indian philosophical tradition treats consciousness ('Atman') and ultimate reality ('Brahman') as non-dual?",
+        "opts": [
+          "Advaita Vedanta",
+          "Samkhya",
+          "Nyaya",
+          "Vaisheshika"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 deep item: in Samkhya, which principle represents inactive pure consciousness?",
+        "opts": [
+          "Purusha",
+          "Prakriti",
+          "Mahat",
+          "Ahankara"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 deep item: in Samkhya, which principle represents dynamic primordial matter?",
+        "opts": [
+          "Prakriti",
+          "Purusha",
+          "Atman",
+          "Moksha"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 deep item: which Guna signifies harmony, illumination, clarity, and balance in Samkhya psychology?",
+        "opts": [
+          "Sattva",
+          "Rajas",
+          "Tamas",
+          "Maya"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 deep item: which Guna signifies activity, drive, restlessness, and passion?",
+        "opts": [
+          "Rajas",
+          "Sattva",
+          "Tamas",
+          "Shanti"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 deep item: which Guna signifies inertia, heaviness, dullness, and resistance to change?",
+        "opts": [
+          "Tamas",
+          "Sattva",
+          "Rajas",
+          "Viveka"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 deep item: how many valid means of knowledge ('Pramanas') are classically recognized in Nyaya philosophy?",
+        "opts": [
+          "Four (Pratyaksha, Anumana, Upamana, Shabda)",
+          "One (Pratyaksha alone)",
+          "Ten",
+          "Zero"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 deep item: which Nyaya Pravana refers to inference based on prior observation of invariable concomitance ('Vyapti')?",
+        "opts": [
+          "Anumana",
+          "Upamana",
+          "Pratyaksha",
+          "Smriti"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 deep item: which Nyaya Pravana refers to knowledge gained through comparison or similarity?",
+        "opts": [
+          "Upamana",
+          "Anumana",
+          "Shabda",
+          "Pratyaksha"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 deep item: in Yoga philosophy, what is the eightfold path leading toward mental clarity and liberation called?",
+        "opts": [
+          "Ashtanga Yoga",
+          "Triratna",
+          "Saptanga",
+          "Panchakosha"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "71": [
+      {
+        "q": "Part 3 focus drill: which Indian philosophical tradition treats consciousness ('Atman') and ultimate reality ('Brahman') as non-dual?",
+        "opts": [
+          "Advaita Vedanta",
+          "Samkhya",
+          "Nyaya",
+          "Vaisheshika"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 focus drill: in Samkhya, which principle represents inactive pure consciousness?",
+        "opts": [
+          "Purusha",
+          "Prakriti",
+          "Mahat",
+          "Ahankara"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 focus drill: in Samkhya, which principle represents dynamic primordial matter?",
+        "opts": [
+          "Prakriti",
+          "Purusha",
+          "Atman",
+          "Moksha"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 focus drill: which Guna signifies harmony, illumination, clarity, and balance in Samkhya psychology?",
+        "opts": [
+          "Sattva",
+          "Rajas",
+          "Tamas",
+          "Maya"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 focus drill: which Guna signifies activity, drive, restlessness, and passion?",
+        "opts": [
+          "Rajas",
+          "Sattva",
+          "Tamas",
+          "Shanti"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 focus drill: which Guna signifies inertia, heaviness, dullness, and resistance to change?",
+        "opts": [
+          "Tamas",
+          "Sattva",
+          "Rajas",
+          "Viveka"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 focus drill: how many valid means of knowledge ('Pramanas') are classically recognized in Nyaya philosophy?",
+        "opts": [
+          "Four (Pratyaksha, Anumana, Upamana, Shabda)",
+          "One (Pratyaksha alone)",
+          "Ten",
+          "Zero"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 focus drill: which Nyaya Pravana refers to inference based on prior observation of invariable concomitance ('Vyapti')?",
+        "opts": [
+          "Anumana",
+          "Upamana",
+          "Pratyaksha",
+          "Smriti"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 focus drill: which Nyaya Pravana refers to knowledge gained through comparison or similarity?",
+        "opts": [
+          "Upamana",
+          "Anumana",
+          "Shabda",
+          "Pratyaksha"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 focus drill: in Yoga philosophy, what is the eightfold path leading toward mental clarity and liberation called?",
+        "opts": [
+          "Ashtanga Yoga",
+          "Triratna",
+          "Saptanga",
+          "Panchakosha"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "72": [
+      {
+        "q": "Part 3 concept test: which Indian philosophical tradition treats consciousness ('Atman') and ultimate reality ('Brahman') as non-dual?",
+        "opts": [
+          "Advaita Vedanta",
+          "Samkhya",
+          "Nyaya",
+          "Vaisheshika"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 concept test: in Samkhya, which principle represents inactive pure consciousness?",
+        "opts": [
+          "Purusha",
+          "Prakriti",
+          "Mahat",
+          "Ahankara"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 concept test: in Samkhya, which principle represents dynamic primordial matter?",
+        "opts": [
+          "Prakriti",
+          "Purusha",
+          "Atman",
+          "Moksha"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 concept test: which Guna signifies harmony, illumination, clarity, and balance in Samkhya psychology?",
+        "opts": [
+          "Sattva",
+          "Rajas",
+          "Tamas",
+          "Maya"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 concept test: which Guna signifies activity, drive, restlessness, and passion?",
+        "opts": [
+          "Rajas",
+          "Sattva",
+          "Tamas",
+          "Shanti"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 concept test: which Guna signifies inertia, heaviness, dullness, and resistance to change?",
+        "opts": [
+          "Tamas",
+          "Sattva",
+          "Rajas",
+          "Viveka"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 concept test: how many valid means of knowledge ('Pramanas') are classically recognized in Nyaya philosophy?",
+        "opts": [
+          "Four (Pratyaksha, Anumana, Upamana, Shabda)",
+          "One (Pratyaksha alone)",
+          "Ten",
+          "Zero"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 concept test: which Nyaya Pravana refers to inference based on prior observation of invariable concomitance ('Vyapti')?",
+        "opts": [
+          "Anumana",
+          "Upamana",
+          "Pratyaksha",
+          "Smriti"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 concept test: which Nyaya Pravana refers to knowledge gained through comparison or similarity?",
+        "opts": [
+          "Upamana",
+          "Anumana",
+          "Shabda",
+          "Pratyaksha"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 concept test: in Yoga philosophy, what is the eightfold path leading toward mental clarity and liberation called?",
+        "opts": [
+          "Ashtanga Yoga",
+          "Triratna",
+          "Saptanga",
+          "Panchakosha"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "73": [
+      {
+        "q": "Part 3 analytical check: which Indian philosophical tradition treats consciousness ('Atman') and ultimate reality ('Brahman') as non-dual?",
+        "opts": [
+          "Advaita Vedanta",
+          "Samkhya",
+          "Nyaya",
+          "Vaisheshika"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 analytical check: in Samkhya, which principle represents inactive pure consciousness?",
+        "opts": [
+          "Purusha",
+          "Prakriti",
+          "Mahat",
+          "Ahankara"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 analytical check: in Samkhya, which principle represents dynamic primordial matter?",
+        "opts": [
+          "Prakriti",
+          "Purusha",
+          "Atman",
+          "Moksha"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 analytical check: which Guna signifies harmony, illumination, clarity, and balance in Samkhya psychology?",
+        "opts": [
+          "Sattva",
+          "Rajas",
+          "Tamas",
+          "Maya"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 analytical check: which Guna signifies activity, drive, restlessness, and passion?",
+        "opts": [
+          "Rajas",
+          "Sattva",
+          "Tamas",
+          "Shanti"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 analytical check: which Guna signifies inertia, heaviness, dullness, and resistance to change?",
+        "opts": [
+          "Tamas",
+          "Sattva",
+          "Rajas",
+          "Viveka"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 analytical check: how many valid means of knowledge ('Pramanas') are classically recognized in Nyaya philosophy?",
+        "opts": [
+          "Four (Pratyaksha, Anumana, Upamana, Shabda)",
+          "One (Pratyaksha alone)",
+          "Ten",
+          "Zero"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 analytical check: which Nyaya Pravana refers to inference based on prior observation of invariable concomitance ('Vyapti')?",
+        "opts": [
+          "Anumana",
+          "Upamana",
+          "Pratyaksha",
+          "Smriti"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 analytical check: which Nyaya Pravana refers to knowledge gained through comparison or similarity?",
+        "opts": [
+          "Upamana",
+          "Anumana",
+          "Shabda",
+          "Pratyaksha"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 analytical check: in Yoga philosophy, what is the eightfold path leading toward mental clarity and liberation called?",
+        "opts": [
+          "Ashtanga Yoga",
+          "Triratna",
+          "Saptanga",
+          "Panchakosha"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "74": [
+      {
+        "q": "Part 3 exam drill: which Indian philosophical tradition treats consciousness ('Atman') and ultimate reality ('Brahman') as non-dual?",
+        "opts": [
+          "Advaita Vedanta",
+          "Samkhya",
+          "Nyaya",
+          "Vaisheshika"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 exam drill: in Samkhya, which principle represents inactive pure consciousness?",
+        "opts": [
+          "Purusha",
+          "Prakriti",
+          "Mahat",
+          "Ahankara"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 exam drill: in Samkhya, which principle represents dynamic primordial matter?",
+        "opts": [
+          "Prakriti",
+          "Purusha",
+          "Atman",
+          "Moksha"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 exam drill: which Guna signifies harmony, illumination, clarity, and balance in Samkhya psychology?",
+        "opts": [
+          "Sattva",
+          "Rajas",
+          "Tamas",
+          "Maya"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 exam drill: which Guna signifies activity, drive, restlessness, and passion?",
+        "opts": [
+          "Rajas",
+          "Sattva",
+          "Tamas",
+          "Shanti"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 exam drill: which Guna signifies inertia, heaviness, dullness, and resistance to change?",
+        "opts": [
+          "Tamas",
+          "Sattva",
+          "Rajas",
+          "Viveka"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 exam drill: how many valid means of knowledge ('Pramanas') are classically recognized in Nyaya philosophy?",
+        "opts": [
+          "Four (Pratyaksha, Anumana, Upamana, Shabda)",
+          "One (Pratyaksha alone)",
+          "Ten",
+          "Zero"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 exam drill: which Nyaya Pravana refers to inference based on prior observation of invariable concomitance ('Vyapti')?",
+        "opts": [
+          "Anumana",
+          "Upamana",
+          "Pratyaksha",
+          "Smriti"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 exam drill: which Nyaya Pravana refers to knowledge gained through comparison or similarity?",
+        "opts": [
+          "Upamana",
+          "Anumana",
+          "Shabda",
+          "Pratyaksha"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 exam drill: in Yoga philosophy, what is the eightfold path leading toward mental clarity and liberation called?",
+        "opts": [
+          "Ashtanga Yoga",
+          "Triratna",
+          "Saptanga",
+          "Panchakosha"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "75": [
+      {
+        "q": "Part 3 final check: which Indian philosophical tradition treats consciousness ('Atman') and ultimate reality ('Brahman') as non-dual?",
+        "opts": [
+          "Advaita Vedanta",
+          "Samkhya",
+          "Nyaya",
+          "Vaisheshika"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 final check: in Samkhya, which principle represents inactive pure consciousness?",
+        "opts": [
+          "Purusha",
+          "Prakriti",
+          "Mahat",
+          "Ahankara"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 final check: in Samkhya, which principle represents dynamic primordial matter?",
+        "opts": [
+          "Prakriti",
+          "Purusha",
+          "Atman",
+          "Moksha"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 final check: which Guna signifies harmony, illumination, clarity, and balance in Samkhya psychology?",
+        "opts": [
+          "Sattva",
+          "Rajas",
+          "Tamas",
+          "Maya"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 final check: which Guna signifies activity, drive, restlessness, and passion?",
+        "opts": [
+          "Rajas",
+          "Sattva",
+          "Tamas",
+          "Shanti"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 final check: which Guna signifies inertia, heaviness, dullness, and resistance to change?",
+        "opts": [
+          "Tamas",
+          "Sattva",
+          "Rajas",
+          "Viveka"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 final check: how many valid means of knowledge ('Pramanas') are classically recognized in Nyaya philosophy?",
+        "opts": [
+          "Four (Pratyaksha, Anumana, Upamana, Shabda)",
+          "One (Pratyaksha alone)",
+          "Ten",
+          "Zero"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 final check: which Nyaya Pravana refers to inference based on prior observation of invariable concomitance ('Vyapti')?",
+        "opts": [
+          "Anumana",
+          "Upamana",
+          "Pratyaksha",
+          "Smriti"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 final check: which Nyaya Pravana refers to knowledge gained through comparison or similarity?",
+        "opts": [
+          "Upamana",
+          "Anumana",
+          "Shabda",
+          "Pratyaksha"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 final check: in Yoga philosophy, what is the eightfold path leading toward mental clarity and liberation called?",
+        "opts": [
+          "Ashtanga Yoga",
+          "Triratna",
+          "Saptanga",
+          "Panchakosha"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ]
+  }
+}
