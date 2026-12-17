@@ -2061,6 +2061,27 @@ async function testAdminGeminiKey() {
   } catch { showToast("Network error testing Gemini key.", "⚠️"); }
 }
 
+let activeAILang = "hinglish";
+function setAILanguage(lang) {
+  activeAILang = lang;
+  ["odia", "hinglish", "en"].forEach(l => {
+    const b = document.getElementById("ai-lang-" + l);
+    if (b) b.classList.toggle("active", l === lang);
+  });
+  const inp = document.getElementById("ai-input");
+  if (inp) {
+    inp.placeholder = lang === "odia"
+      ? "ଓଡ଼ିଆରେ କୌଣସି ପ୍ରଶ୍ନ ପଚାରନ୍ତୁ..."
+      : (lang === "en" ? "Ask any question in English..." : "Koi bhi sawaal poochein (Odia/Hinglish/EN)...");
+  }
+}
+
+function detectOdiaIntent(msg) {
+  if (/[଀-୿]/.test(msg)) return true;
+  const low = msg.toLowerCase();
+  return low.includes("odia re") || low.includes("oriya re") || low.includes("bujha") || low.includes("bujhan") || low.includes("odiyare") || low.includes("odiare") || low.includes("mote") || low.includes("mte");
+}
+
 async function handleAISubmit(ev) {
   ev.preventDefault();
   const inp = document.getElementById("ai-input");
@@ -2068,10 +2089,15 @@ async function handleAISubmit(ev) {
   if (!msg) return;
   inp.value = "";
   const box = document.getElementById("ai-messages");
-  box.innerHTML += `<div class="bg-indigo-600 text-white rounded-2xl p-3 text-xs sm:text-sm ml-8 shadow-sm">${escapeHtml(msg)}</div>`;
+  box.innerHTML += `<div class="bg-slate-900 text-white rounded-2xl p-3 text-xs sm:text-sm ml-8 shadow-sm">${escapeHtml(msg)}</div>`;
   const loadId = "ai_load_" + Date.now();
-  box.innerHTML += `<div id="${loadId}" class="bg-white border border-sky-100 rounded-2xl p-3 text-xs text-slate-500 mr-8">🤖 Thinking...</div>`;
+  box.innerHTML += `<div id="${loadId}" class="bg-white border border-slate-200 rounded-2xl p-3 text-xs text-slate-500 mr-8">🤖 Thinking...</div>`;
   box.scrollTop = box.scrollHeight;
+
+  const wantsOdia = activeAILang === "odia" || detectOdiaIntent(msg);
+  const langInstruction = wantsOdia
+    ? "Answer strictly in natural, easy-to-understand Odia script (ଓଡ଼ିଆ)."
+    : (activeAILang === "en" ? "Answer clearly in simple Indian English." : "Answer clearly in friendly Hinglish.");
 
   let reply = "";
   const key = (HOSTING_CONFIG.geminiApiKey || "").trim();
@@ -2080,7 +2106,7 @@ async function handleAISubmit(ev) {
       const res = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent?key=${encodeURIComponent(key)}`, {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ contents: [{ parts: [{ text: `You are RKS Universal AI Tutor for UGC NET, Odia Literature, CHSE +2, +3, PG CPET & Odisha B.Ed. Answer clearly in the user's language (English, Hindi, or Odia): ${msg}` }] }] })
+        body: JSON.stringify({ contents: [{ parts: [{ text: `You are RKS Universal AI Tutor for UGC NET, Odia Literature, CHSE +2, +3, PG CPET & Odisha B.Ed. ${langInstruction} Question: ${msg}` }] }] })
       });
       if (res.ok) {
         const data = await res.json();
@@ -2089,19 +2115,22 @@ async function handleAISubmit(ev) {
     } catch {}
   }
 
-  // Smart fallback 1: Wikipedia Search API (works for natural sentences too)
+  // Smart fallback 1: Odia Wikipedia (if Odia requested) or English Wikipedia
   if (!reply) {
     try {
-      const cleanQ = msg.replace(/explain|what is|define|tell me about|please|question|clearly|kya hai|batao/gi, "").trim() || msg;
-      const sRes = await fetch(`https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=${encodeURIComponent(cleanQ)}&format=json&origin=*&srlimit=1`);
+      const cleanQ = msg.replace(/explain|what is|define|tell me about|please|question|clearly|kya hai|batao|odia re|oriya re|bujhao|bujhan|bujha|mote|mte/gi, "").trim() || msg;
+      const wikiHost = wantsOdia ? "or.wikipedia.org" : "en.wikipedia.org";
+      const sRes = await fetch(`https://${wikiHost}/w/api.php?action=query&list=search&srsearch=${encodeURIComponent(cleanQ)}&format=json&origin=*&srlimit=1`);
       if (sRes.ok) {
         const sData = await sRes.json();
         const title = sData?.query?.search?.[0]?.title;
         if (title) {
-          const sumRes = await fetch(`https://en.wikipedia.org/api/rest_v1/page/summary/${encodeURIComponent(title)}`);
+          const sumRes = await fetch(`https://${wikiHost}/api/rest_v1/page/summary/${encodeURIComponent(title)}`);
           if (sumRes.ok) {
             const sumData = await sumRes.json();
-            if (sumData.extract) reply = `📚 ${title}\n\n${sumData.extract}`;
+            if (sumData.extract) reply = `📚 ${title}
+
+${sumData.extract}`;
           }
         }
       }
@@ -2112,11 +2141,33 @@ async function handleAISubmit(ev) {
   if (!reply) {
     const low = msg.toLowerCase();
     if (low.includes("hi") || low.includes("hello") || low.includes("namaste") || low.includes("namaskar")) {
-      reply = "🙏 Namaskar! Main RKS Universal AI Tutor hoon. Aap mujhse UGC NET Paper 1, Odia Sahitya, History, Education, Pol. Science, CHSE +2, +3, PG CPET ya B.Ed ke kisi bhi topic ka sawaal pooch sakte hain!";
+      reply = wantsOdia
+        ? "🙏 ନମସ୍କାର! ମୁଁ RKS Universal AI Tutor। ଆପଣ UGC NET Paper 1, ଓଡ଼ିଆ ସାହିତ୍ୟ, History, Education, Pol. Science, +2, +3, PG CPET କିମ୍ବା B.Ed ର ଯେକୌଣସି ପ୍ରଶ୍ନ ପଚାରିପାରିବେ!"
+        : "🙏 Namaskar! Main RKS Universal AI Tutor hoon. Aap mujhse UGC NET Paper 1, Odia Sahitya, History, Education, Pol. Science, CHSE +2, +3, PG CPET ya B.Ed ke kisi bhi topic ka sawaal pooch sakte hain!";
     } else if (low.includes("price") || low.includes("plan") || low.includes("fee") || low.includes("unlock")) {
-      reply = "💳 RKS study Plans:\n• Single Unit: ₹15 / Month\n• Only Paper 1 or Paper 2: ₹100 / Month\n• P1 + P2 Combo: ₹150 (1M) | ₹200 (2M) | ₹400 (6M) | ₹499 (Lifetime)\n• +3 UG: ₹50/1M | ₹180/6M | ₹250/1Y | ₹400 Lifetime\n• PG CPET: ₹100/1M | ₹200/6M | ₹300/1Y | ₹499 Lifetime\n• Odisha B.Ed: ₹100/1M | ₹250/6M | ₹320/1Y";
+      reply = wantsOdia
+        ? "💳 RKS study ପ୍ଲାନ୍‌ଗୁଡ଼ିକ:
+• ଗୋଟିଏ Unit: ₹15 / ମାସ
+• କେବଳ Paper 1 କିମ୍ବା Paper 2: ₹100 / ମାସ
+• P1 + P2 Combo: ₹150 (1M) | ₹200 (2M) | ₹400 (6M) | ₹499 (Lifetime)
+• +3 UG: ₹50/1M | ₹180/6M | ₹250/1Y | ₹400 Lifetime
+• PG CPET: ₹100/1M | ₹200/6M | ₹300/1Y | ₹499 Lifetime
+• Odisha B.Ed: ₹100/1M | ₹250/6M | ₹320/1Y"
+        : "💳 RKS study Plans:
+• Single Unit: ₹15 / Month
+• Only Paper 1 or Paper 2: ₹100 / Month
+• P1 + P2 Combo: ₹150 (1M) | ₹200 (2M) | ₹400 (6M) | ₹499 (Lifetime)
+• +3 UG: ₹50/1M | ₹180/6M | ₹250/1Y | ₹400 Lifetime
+• PG CPET: ₹100/1M | ₹200/6M | ₹300/1Y | ₹499 Lifetime
+• Odisha B.Ed: ₹100/1M | ₹250/6M | ₹320/1Y";
+    } else if (wantsOdia) {
+      reply = `ମୁଁ ଆପଣଙ୍କ ପ୍ରଶ୍ନ ପାଇଛି: "${msg}"।
+
+ପୂର୍ଣ୍ଣ ଓଡ଼ିଆ AI ଉତ୍ତର ପାଇଁ ଦୟାକରି Admin Panel → Tab 3 ରେ Gemini API Key ସେଭ୍ କରନ୍ତୁ (ଏବଂ 'Test AI Key' କ୍ଲିକ୍ କରନ୍ତୁ), କିମ୍ବା କୌଣସି ବିଷୟର ନିର୍ଦ୍ଦିଷ୍ଟ ନାମ (ଯେପରି "ଫକୀରମୋହନ ସେନାପତି", "ସାରଳା ଦାସ", "ଓଡ଼ିଆ ଭାଷା") ଟାଇପ୍ କରନ୍ତୁ!`;
     } else {
-      reply = `Maine aapka sawaal note kar liya: "${msg}".\n\nInstant full AI explanation paane ke liye Admin Tab 3 mein Gemini API Key save karein, ya is topic ka exact keyword (jaise "Teaching Aptitude", "Fakir Mohan Senapati", "Indian Constitution") type karein!`;
+      reply = `Maine aapka sawaal note kar liya: "${msg}".
+
+Instant full AI explanation paane ke liye Admin Tab 3 mein Gemini API Key save karein, ya is topic ka exact keyword (jaise "Teaching Aptitude", "Fakir Mohan Senapati", "Indian Constitution") type karein!`;
     }
   }
 

@@ -1,7 +1,21 @@
 /* ==========================================================================
-   RKS study (UGC/NET/JRF) — External Design & 3D Glassmorphism Stylesheet
-   Separated from index.html for faster loading & smoother mobile performance
+   RKS study (UGC/NET/JRF) — Royal Navy & Warm Gold Premium EdTech Theme
+   Fast, crisp, high-contrast design with smooth touch animations
    ========================================================================== */
+
+:root {
+  --rks-bg: #F8FAFC;
+  --rks-surface: #FFFFFF;
+  --rks-navy: #0F172A;
+  --rks-navy-2: #1E293B;
+  --rks-indigo: #4F46E5;
+  --rks-indigo-dark: #4338CA;
+  --rks-gold: #F59E0B;
+  --rks-gold-soft: #FEF3C7;
+  --rks-border: #E2E8F0;
+  --rks-text: #0F172A;
+  --rks-muted: #475569;
+}
 
 html {
   scroll-behavior: smooth;
@@ -10,61 +24,86 @@ html {
 body {
   font-family: 'Inter', 'Noto Sans Oriya', system-ui, -apple-system, sans-serif;
   background:
-    radial-gradient(circle at 12% 10%, rgba(56, 189, 248, 0.28), transparent 38%),
-    radial-gradient(circle at 88% 15%, rgba(99, 102, 241, 0.24), transparent 40%),
-    radial-gradient(circle at 50% 85%, rgba(14, 165, 233, 0.20), transparent 45%),
-    linear-gradient(160deg, #eff6ff 0%, #e0f2fe 45%, #eef2ff 100%);
+    radial-gradient(circle at 0% 0%, rgba(79, 70, 229, 0.06), transparent 38%),
+    radial-gradient(circle at 100% 0%, rgba(245, 158, 11, 0.07), transparent 36%),
+    var(--rks-bg);
   min-height: 100vh;
-  color: #0f172a;
+  color: var(--rks-text);
   overflow-x: hidden;
 }
-.glass-water {
-  background: linear-gradient(145deg, rgba(255, 255, 255, 0.86), rgba(240, 249, 255, 0.70));
-  backdrop-filter: blur(18px);
-  -webkit-backdrop-filter: blur(18px);
-  border: 1.5px solid rgba(255, 255, 255, 0.90);
-  box-shadow: 0 18px 38px -12px rgba(14, 116, 144, 0.18), inset 0 2px 6px rgba(255, 255, 255, 0.9);
-}
-.card-3d {
-  background: linear-gradient(155deg, rgba(255, 255, 255, 0.96), rgba(224, 242, 254, 0.74));
-  backdrop-filter: blur(14px);
-  border: 1.5px solid rgba(255, 255, 255, 0.94);
-  box-shadow: 0 12px 24px -8px rgba(15, 23, 42, 0.14), 0 4px 0 0 rgba(125, 211, 252, 0.55);
-  transition: transform 0.22s ease, box-shadow 0.22s ease;
-}
-.card-3d:hover {
-  transform: translateY(-4px);
-  box-shadow: 0 20px 34px -10px rgba(14, 116, 144, 0.24), 0 6px 0 0 rgba(56, 189, 248, 0.65);
-}
-.btn-3d {
-  box-shadow: 0 4px 0 rgba(15, 23, 42, 0.22), 0 8px 16px -4px rgba(15, 23, 42, 0.2);
-  transition: transform 0.15s ease, filter 0.15s ease;
-}
-.btn-3d:hover { transform: translateY(-2px); filter: brightness(1.05); }
-.btn-3d:active { transform: translateY(2px); }
-.hero-3d-ocean {
-  background:
-    radial-gradient(circle at 20% 20%, rgba(56, 189, 248, 0.45), transparent 45%),
-    radial-gradient(circle at 80% 80%, rgba(129, 140, 248, 0.42), transparent 50%),
-    linear-gradient(135deg, #0c4a6e 0%, #1e3a8a 48%, #312e81 100%);
-  box-shadow: 0 24px 48px -14px rgba(15, 23, 42, 0.42), inset 0 2px 10px rgba(255, 255, 255, 0.25);
-}
-@keyframes float3d { 0%, 100% { transform: translateY(0) rotate(-4deg); } 50% { transform: translateY(-12px) rotate(5deg); } }
-.float-letter { animation: float3d 5.5s ease-in-out infinite; user-select: none; pointer-events: none; }
-::-webkit-scrollbar { width: 7px; height: 7px; }
-::-webkit-scrollbar-thumb { background: rgba(56, 189, 248, 0.6); border-radius: 999px; }
 
-.float-letter {
+/* Crisp Professional Cards (replacing muddy transparent glass) */
+.glass-water {
+  background: rgba(255, 255, 255, 0.96);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid var(--rks-border);
+  box-shadow: 0 10px 28px -12px rgba(15, 23, 42, 0.12), 0 2px 6px rgba(15, 23, 42, 0.04);
+}
+
+.card-3d {
+  background: #FFFFFF;
+  border: 1px solid var(--rks-border);
+  box-shadow: 0 8px 20px -10px rgba(15, 23, 42, 0.10), 0 3px 0 0 rgba(15, 23, 42, 0.06);
+  transition: transform 0.24s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.24s ease, border-color 0.2s ease;
   will-change: transform;
 }
 
-@media (prefers-reduced-motion: reduce) {
-  .float-letter {
-    animation: none;
-  }
+.card-3d:hover {
+  transform: translateY(-5px);
+  border-color: rgba(79, 70, 229, 0.45);
+  box-shadow: 0 20px 36px -14px rgba(15, 23, 42, 0.18), 0 5px 0 0 rgba(79, 70, 229, 0.35);
 }
 
-/* Smooth Touch Feedback & Tap Ripple */
+/* Sharp Tactile 3D Buttons */
+.btn-3d {
+  box-shadow: 0 3px 0 rgba(15, 23, 42, 0.18), 0 6px 14px -4px rgba(15, 23, 42, 0.18);
+  transition: transform 0.15s ease, filter 0.15s ease, box-shadow 0.15s ease;
+}
+.btn-3d:hover {
+  transform: translateY(-2px);
+  filter: brightness(1.04);
+}
+.btn-3d:active {
+  transform: translateY(2px) scale(0.98);
+  box-shadow: 0 1px 0 rgba(15, 23, 42, 0.18);
+}
+
+/* Royal Navy & Warm Gold Hero Banner */
+.hero-3d-ocean {
+  background:
+    radial-gradient(circle at 18% 18%, rgba(245, 158, 11, 0.22), transparent 42%),
+    radial-gradient(circle at 85% 80%, rgba(79, 70, 229, 0.38), transparent 48%),
+    linear-gradient(135deg, #0F172A 0%, #1E293B 55%, #312E81 100%);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  box-shadow: 0 22px 44px -16px rgba(15, 23, 42, 0.45);
+}
+
+/* Sticky Top Navbar Polish */
+header.glass-water {
+  background: rgba(255, 255, 255, 0.94);
+  border-bottom: 1.5px solid #E2E8F0;
+  box-shadow: 0 4px 20px -10px rgba(15, 23, 42, 0.12);
+}
+
+/* Floating Decorative Letters */
+@keyframes float3d {
+  0%, 100% { transform: translateY(0) rotate(-3deg); }
+  50% { transform: translateY(-10px) rotate(4deg); }
+}
+.float-letter {
+  animation: float3d 5.5s ease-in-out infinite;
+  user-select: none;
+  pointer-events: none;
+  will-change: transform;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar { width: 7px; height: 7px; }
+::-webkit-scrollbar-thumb { background: rgba(79, 70, 229, 0.45); border-radius: 999px; }
+::-webkit-scrollbar-track { background: #F1F5F9; }
+
+/* Smooth Touch Feedback */
 button, .card-3d, a[href], [onclick] {
   -webkit-tap-highlight-color: transparent;
   touch-action: manipulation;
@@ -83,24 +122,43 @@ button, .card-3d, a[href], [onclick] {
 }
 .float-card:hover {
   transform: translateY(-6px);
-  box-shadow: 0 24px 40px -12px rgba(14, 116, 144, 0.28), 0 8px 0 0 rgba(56, 189, 248, 0.65);
+  box-shadow: 0 24px 40px -14px rgba(15, 23, 42, 0.22), 0 6px 0 0 rgba(245, 158, 11, 0.55);
 }
 .unit-badge-pill {
-  background: linear-gradient(135deg, #0284c7, #4f46e5);
+  background: linear-gradient(135deg, #0F172A, #4F46E5);
   color: #fff;
-  box-shadow: 0 4px 10px -2px rgba(2, 132, 199, 0.35);
+  box-shadow: 0 4px 10px -2px rgba(79, 70, 229, 0.35);
 }
 
 /* Smooth View Fade-In Animation */
 @keyframes rksViewIn {
-  from { opacity: 0; transform: translateY(10px) scale(0.99); }
+  from { opacity: 0; transform: translateY(10px) scale(0.992); }
   to { opacity: 1; transform: translateY(0) scale(1); }
 }
 main > section:not(.hidden) {
   animation: rksViewIn 0.26s cubic-bezier(0.22, 1, 0.36, 1) both;
 }
 
-/* Floating Mini Scroll/AI Touch Polish */
+/* AI Language Pill Buttons */
+.ai-lang-pill {
+  background: rgba(255, 255, 255, 0.16);
+  color: #E2E8F0;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  transition: all 0.18s ease;
+}
+.ai-lang-pill.active {
+  background: #F59E0B;
+  color: #0F172A;
+  border-color: #F59E0B;
+  box-shadow: 0 2px 8px rgba(245, 158, 11, 0.45);
+}
+
+/* AI Drawer Smooth Transition */
 #ai-drawer > div {
   transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .float-letter { animation: none; }
+  main > section:not(.hidden) { animation: none; }
 }
