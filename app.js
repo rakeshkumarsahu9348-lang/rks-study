@@ -141,22 +141,176 @@ const PAPER_UNITS = {
 
 const CHSE_PLUS2_DATA = {
   year1: [
-    { id: "y1_mil_odia", icon: "📗", name: "MIL Odia (ସାହିତ୍ୟ ଜ୍ୟୋତି)", books: ["ସାହିତ୍ୟ ଜ୍ୟୋତି (CHSE Official)"], syllabus: ["Unit 1: ଗଦ୍ୟ ସାହିତ୍ୟ", "Unit 2: ପଦ୍ୟ ସାହିତ୍ୟ", "Unit 3: ଗଳ୍ପ ଓ ଏକାଙ୍କିକା", "Unit 4: ବ୍ୟାକରଣ ଓ ରଚନା"] },
-    { id: "y1_english", icon: "📘", name: "Compulsory English", books: ["Invitation to English 1, 2, 3 & 4"], syllabus: ["Unit 1: Prose", "Unit 2: Poetry", "Unit 3: Non-Detailed Study", "Unit 4: Grammar & Writing"] },
-    { id: "y1_polsci", icon: "⚖️", name: "Political Science", books: ["Political Theory & Indian Constitution"], syllabus: ["Unit 1: Political Theory", "Unit 2: Liberty, Equality & Justice", "Unit 3: Indian Constitution", "Unit 4: Legislature, Executive & Judiciary"] },
-    { id: "y1_history", icon: "🏛️", name: "History", books: ["World History (CHSE Official)"], syllabus: ["Unit 1: Ancient Civilizations", "Unit 2: Classical Greece & Rome", "Unit 3: Feudalism & Renaissance", "Unit 4: Modern Revolutions"] },
-    { id: "y1_education", icon: "🎓", name: "Education", books: ["Foundations of Education (CHSE)"], syllabus: ["Unit 1: Meaning & Aims", "Unit 2: Agencies of Education", "Unit 3: Child Growth & Development", "Unit 4: Learning & Motivation"] },
-    { id: "y1_opt_odia", icon: "✍️", name: "Optional Odia", books: ["ସାହିତ୍ୟ ସୌରଭ (CHSE)"], syllabus: ["Unit 1: ପ୍ରାଚୀନ କବିତା", "Unit 2: ଆଧୁନିକ କବିତା", "Unit 3: ଗଦ୍ୟ ଓ ନାଟକ", "Unit 4: ଛନ୍ଦ ଓ ଅଳଙ୍କାର"] },
-    { id: "y1_economics", icon: "📊", name: "Economics", books: ["Indian Economic Development & Statistics"], syllabus: ["Unit 1: Indian Economy Overview", "Unit 2: Agriculture & Industry", "Unit 3: Poverty & Employment", "Unit 4: Elementary Statistics"] }
+    {
+      id: "y1_mil_odia",
+      icon: "📗",
+      name: "MIL Odia (ସାହିତ୍ୟ ଜ୍ୟୋତି)",
+      books: ["ସାହିତ୍ୟ ଜ୍ୟୋତି (CHSE Official 1st Year)", "ଓଡ଼ିଆ ବ୍ୟାକରଣ ଓ ରଚନା"],
+      syllabus: [
+        "Unit 1: ଗଦ୍ୟ ସାହିତ୍ୟ — ବିଭିନ୍ନ ପ୍ରବନ୍ଧ ଓ ସାହିତ୍ୟିକ ରଚନାବଳୀ",
+        "Unit 2: ପଦ୍ୟ ସାହିତ୍ୟ — ପ୍ରାଚୀନ, ମଧ୍ୟଯୁଗୀୟ ଓ ଆଧୁନିକ ଓଡ଼ିଆ କବିତା",
+        "Unit 3: କ୍ଷୁଦ୍ରଗଳ୍ପ ଓ ଏକାଙ୍କିକା — ଓଡ଼ିଆ ଗଳ୍ପ ଓ ନାଟ୍ୟଧାରା",
+        "Unit 4: ବ୍ୟାକରଣ ଓ ରଚନା — ଶବ୍ଦ, ବାକ୍ୟ, ଛନ୍ଦ, ଅଳଙ୍କାର, ଚିଠି ଓ ପ୍ରବନ୍ଧ"
+      ]
+    },
+    {
+      id: "y1_english",
+      icon: "📘",
+      name: "Compulsory English",
+      books: ["Invitation to English — Book 1, 2, 3 & 4 (+2 1st Year)"],
+      syllabus: [
+        "Unit 1: Prose — Standing Up for Yourself, The Legend Behind a Legend, The Golden Touch",
+        "Unit 2: Poetry — Stopping by Woods on a Snowy Evening, Of a Questionable Conviction, Inchcape Rock",
+        "Unit 3: Non-Detailed Study — Three Questions, After Twenty Years, The Open Window",
+        "Unit 4: Writing & Grammar — Reading Comprehension, Tense, Voice, Report & Letter Writing"
+      ]
+    },
+    {
+      id: "y1_polsci",
+      icon: "⚖️",
+      name: "Political Science",
+      books: ["Political Theory & Indian Constitution (CHSE +2 1st Year)"],
+      syllabus: [
+        "Unit 1: Foundations of Political Theory — Politics, State, Sovereignty & Rights",
+        "Unit 2: Core Political Concepts — Liberty, Equality, Justice, Secularism & Citizenship",
+        "Unit 3: Indian Constitution at Work — Making, Preamble, Fundamental Rights & DPSP",
+        "Unit 4: Organs of Government — Legislature, Executive & Judiciary in India"
+      ]
+    },
+    {
+      id: "y1_history",
+      icon: "🏛️",
+      name: "History",
+      books: ["History of the World (CHSE Odisha +2 1st Year)"],
+      syllabus: [
+        "Unit 1: Ancient Civilizations — Mesopotamian, Egyptian, Chinese & Harappan Context",
+        "Unit 2: Classical Age — Greece, Rome, Persian Empire & Silk Route",
+        "Unit 3: Medieval Transition — Feudalism, Rise of Islam, Renaissance & Reformation",
+        "Unit 4: Modern Revolutions — Industrial Revolution, American, French & Russian Revolutions"
+      ]
+    },
+    {
+      id: "y1_education",
+      icon: "🎓",
+      name: "Education",
+      books: ["Foundations of Education (CHSE +2 1st Year)"],
+      syllabus: [
+        "Unit 1: Meaning, Nature, Scope & Aims of Education",
+        "Unit 2: Agencies of Education — Formal, Informal & Non-formal Agencies",
+        "Unit 3: Child Growth & Development — Physical, Mental, Social & Emotional",
+        "Unit 4: Learning, Motivation & Memory — Theories & Classroom Practices"
+      ]
+    },
+    {
+      id: "y1_opt_odia",
+      icon: "✍️",
+      name: "Optional Odia",
+      books: ["ସାହିତ୍ୟ ସୌରଭ (CHSE Official +2 1st Year)"],
+      syllabus: [
+        "Unit 1: ପ୍ରାଚୀନ ଓ ମଧ୍ୟଯୁଗୀୟ ଓଡ଼ିଆ କବିତା",
+        "Unit 2: ଆଧୁନିକ ଓଡ଼ିଆ କବିତା",
+        "Unit 3: ଗଦ୍ୟ, ପ୍ରବନ୍ଧ ଓ ନାଟକ",
+        "Unit 4: ଛନ୍ଦ, ଅଳଙ୍କାର, ରସ ଓ ସାହିତ୍ୟ ତତ୍ତ୍ୱ"
+      ]
+    },
+    {
+      id: "y1_economics",
+      icon: "📊",
+      name: "Economics",
+      books: ["Indian Economic Development & Statistics (CHSE +2 1st Year)"],
+      syllabus: [
+        "Unit 1: Indian Economy on the Eve of Independence & Five-Year Plans",
+        "Unit 2: Agriculture, Industry, Infrastructure & Economic Reforms (1991)",
+        "Unit 3: Poverty, Human Capital Formation, Rural Dev. & Employment",
+        "Unit 4: Elementary Statistics — Collection, Tabulation, Mean, Median & Mode"
+      ]
+    }
   ],
   year2: [
-    { id: "y2_mil_odia", icon: "📗", name: "MIL Odia (ସାହିତ୍ୟ ଜ୍ୟୋତି — Board)", books: ["ସାହିତ୍ୟ ଜ୍ୟୋତି (CHSE +2 2nd Year)"], syllabus: ["Unit 1: ପ୍ରବନ୍ଧ", "Unit 2: କବିତା", "Unit 3: କ୍ଷୁଦ୍ରଗଳ୍ପ", "Unit 4: ବ୍ୟାକରଣ, ରଚନା ଓ ବୋଧଜ୍ଞାନ"] },
-    { id: "y2_english", icon: "📘", name: "Compulsory English (Board)", books: ["Invitation to English 1–4 (+2 2nd Year)"], syllabus: ["Unit 1: Prose", "Unit 2: Poetry", "Unit 3: Stories", "Unit 4: Comprehension, Report & Grammar"] },
-    { id: "y2_polsci", icon: "⚖️", name: "Political Science (Board)", books: ["Democracy in India & World Politics"], syllabus: ["Unit 1: Democracy & Party System", "Unit 2: Federalism & Local Self-Govt", "Unit 3: Challenges to Nation Building", "Unit 4: International Relations & UN"] },
-    { id: "y2_history", icon: "🏛️", name: "History (Board)", books: ["History of India (CHSE +2 2nd Year)"], syllabus: ["Unit 1: Sources & Harappan Culture", "Unit 2: Mauryas & Guptas", "Unit 3: Delhi Sultanate & Mughals", "Unit 4: British Rule, 1857 & Freedom Struggle"] },
-    { id: "y2_education", icon: "🎓", name: "Education (Board)", books: ["Educational Thinkers & Contemporary Issues"], syllabus: ["Unit 1: Gandhi, Gopabandhu, Rousseau & Dewey", "Unit 2: Learning & Motivation", "Unit 3: Current Trends & NEP", "Unit 4: Statistics in Education"] },
-    { id: "y2_opt_odia", icon: "✍️", name: "Optional Odia (Board)", books: ["ସାହିତ୍ୟ ସୌରଭ (+2 2nd Year)"], syllabus: ["Unit 1: ପ୍ରାଚୀନ ଓ ରୀତି କାବ୍ୟ", "Unit 2: ଆଧୁନିକ କବିତା", "Unit 3: ପ୍ରବନ୍ଧ ଓ ଗଳ୍ପ", "Unit 4: ରସ, ଛନ୍ଦ ଓ ଅଳଙ୍କାର"] },
-    { id: "y2_economics", icon: "📊", name: "Economics (Board)", books: ["Micro & Macro Economics (CHSE)"], syllabus: ["Unit 1: Demand & Consumer Behaviour", "Unit 2: Production & Market Forms", "Unit 3: National Income & Money", "Unit 4: Public Finance & Budget"] }
+    {
+      id: "y2_mil_odia",
+      icon: "📗",
+      name: "MIL Odia (ସାହିତ୍ୟ ଜ୍ୟୋତି — Board)",
+      books: ["ସାହିତ୍ୟ ଜ୍ୟୋତି (CHSE +2 2nd Year Board)", "ଓଡ଼ିଆ ବ୍ୟାକରଣ ଓ ରଚନା"],
+      syllabus: [
+        "Unit 1: ପ୍ରବନ୍ଧ — ଇତିହାସ, ପୁଷ୍ପପୁରରେ ବର୍ଷାବରଣ, ତିନିତୁଣ୍ଡରେ ଓ ଅନ୍ୟାନ୍ୟ",
+        "Unit 2: କବିତା — ବଡ଼ପଣ, ତପସ୍ୱିନୀର ପତ୍ର, ବନ୍ଦୀର ବିରହ ବ୍ୟଥା, ପିଙ୍ଗଳାର ସୂର୍ଯ୍ୟାସ୍ତ",
+        "Unit 3: କ୍ଷୁଦ୍ରଗଳ୍ପ — ସଭ୍ୟ ଜମିଦାର, ପତକା ଉତ୍ତୋଳନ, ଆକାଶ କଇଁଆ",
+        "Unit 4: ବ୍ୟାକରଣ, ରଚନା, ଦରଖାସ୍ତ ଓ ବୋଧଜ୍ଞାନ (Board Exam Pattern)"
+      ]
+    },
+    {
+      id: "y2_english",
+      icon: "📘",
+      name: "Compulsory English (Board)",
+      books: ["Invitation to English — Book 1, 2, 3 & 4 (+2 2nd Year Board)"],
+      syllabus: [
+        "Unit 1: Prose — My Greatest Olympic Prize, On Examinations, Portrait of a Lady",
+        "Unit 2: Poetry — Daffodils, The Ballad of Father Gilligan, A Psalm of Life, Television",
+        "Unit 3: Non-Detailed — The Doctor's Word, The Nightingale and the Rose, Mystery of Missing Cap",
+        "Unit 4: Comprehension, Note-Making, Report Writing, Essay & Grammar"
+      ]
+    },
+    {
+      id: "y2_polsci",
+      icon: "⚖️",
+      name: "Political Science (Board)",
+      books: ["Democracy in India & World Politics (CHSE +2 2nd Year)"],
+      syllabus: [
+        "Unit 1: Democracy in India — Meaning, Types, Challenges & Party System",
+        "Unit 2: Federalism & Local Self-Government — Centre-State Relations, Panchayati Raj",
+        "Unit 3: Challenges to Nation Building — Communalism, Casteism, Regionalism & Naxalism",
+        "Unit 4: International Relations — India's Foreign Policy, UN & Global Peace"
+      ]
+    },
+    {
+      id: "y2_history",
+      icon: "🏛️",
+      name: "History (Board)",
+      books: ["History of India — Dr. Harihar Panda / CHSE +2 2nd Year"],
+      syllabus: [
+        "Unit 1: Sources of Indian History, Harappan Civilization, Vedic, Jainism & Buddhism",
+        "Unit 2: Mauryan Empire, Gupta Age, Delhi Sultanate & Mughal Administration",
+        "Unit 3: British Expansion, Revenue Policies, Social Reform & Revolt of 1857",
+        "Unit 4: Indian National Movement, Gandhian Era, Partition & Constitution Making"
+      ]
+    },
+    {
+      id: "y2_education",
+      icon: "🎓",
+      name: "Education (Board)",
+      books: ["Educational Thinkers & Contemporary Issues (CHSE +2 2nd Year)"],
+      syllabus: [
+        "Unit 1: Educational Thinkers — Mahatma Gandhi, Gopabandhu Das, Rousseau & John Dewey",
+        "Unit 2: Learning & Motivation — Classical, Operant, Insightful Learning & Motivation",
+        "Unit 3: Contemporary Trends — Inclusive Education, Environmental Ed., Value Ed. & NEP 2020",
+        "Unit 4: Statistics in Education — Frequency Distribution, Mean, Median, Mode & Quartile Deviation"
+      ]
+    },
+    {
+      id: "y2_opt_odia",
+      icon: "✍️",
+      name: "Optional Odia (Board)",
+      books: ["ସାହିତ୍ୟ ସୌରଭ (CHSE +2 2nd Year Board)"],
+      syllabus: [
+        "Unit 1: ପ୍ରାଚୀନ ଓ ମଧ୍ୟଯୁଗୀୟ କାବ୍ୟ — ପର୍ଶୁରାମ ଭେଟ (ବଳରାମ ଦାସ), ସରହ ସୁନ୍ଦରୀ (ଅଚ୍ୟୁତାନନ୍ଦ ଦାସ)",
+        "Unit 2: ରୀତିଯୁଗୀୟ ଓ ଆଧୁନିକ କବିତା",
+        "Unit 3: ପ୍ରବନ୍ଧ, କ୍ଷୁଦ୍ରଗଳ୍ପ ଓ ନାଟ୍ୟ ସାହିତ୍ୟ",
+        "Unit 4: ରସ, ଛନ୍ଦ, ଅଳଙ୍କାର ଓ ସାହିତ୍ୟ ସମାଲୋଚନା"
+      ]
+    },
+    {
+      id: "y2_economics",
+      icon: "📊",
+      name: "Economics (Board)",
+      books: ["Micro & Macro Economics (CHSE +2 2nd Year Board)"],
+      syllabus: [
+        "Unit 1: Consumer Behaviour, Utility Analysis & Law of Demand / Elasticity",
+        "Unit 2: Production Function, Cost, Revenue & Market Forms (Perfect, Monopoly)",
+        "Unit 3: Macro Economics — National Income, Money, Banking & Inflation",
+        "Unit 4: Public Finance — Government Budget, Fiscal Policy & Balance of Payments"
+      ]
+    }
   ]
 };
 
@@ -1010,17 +1164,28 @@ function selectPlus2Year(yr) {
   `).join("");
 }
 
+let activeChseModalCtx = { yr: "", subjId: "" };
 function openChseSubjectModal(yr, subjId) {
+  activeChseModalCtx = { yr, subjId };
   const subj = (CHSE_PLUS2_DATA[yr] || []).find(x => x.id === subjId);
   if (!subj) return;
-  const extra = plus2CloudContent[subjId] || { qas: [], pdfs: [] };
+  const extraP2 = plus2CloudContent[subjId] || { qas: [], pdfs: [] };
+  const extraUni = courseCloudContent[subjId] || { notes: [], pdfs: [] };
+  const mergedPdfs = [...(extraUni.pdfs || []), ...(extraP2.pdfs || [])];
+  const isAdm = currentUser && currentUser.isAdmin;
   document.getElementById("chse-modal-badge").textContent = yr === "year1" ? "CHSE +2 1ST YEAR" : "CHSE +2 2ND YEAR";
   document.getElementById("chse-modal-title").textContent = subj.name;
   document.getElementById("chse-modal-body").innerHTML = `
-    <div class="bg-sky-50 rounded-2xl p-4 space-y-1.5"><div class="text-xs font-black text-sky-900">📚 Official Books</div><ul class="list-disc pl-5 text-xs text-slate-700">${subj.books.map(b => `<li>${escapeHtml(b)}</li>`).join("")}</ul></div>
-    <div class="bg-indigo-50 rounded-2xl p-4 space-y-1.5"><div class="text-xs font-black text-indigo-900">📋 Syllabus Units</div><ul class="list-disc pl-5 text-xs text-slate-700">${subj.syllabus.map(u => `<li>${escapeHtml(u)}</li>`).join("")}</ul></div>
-    ${extra.qas && extra.qas.length ? `<div class="space-y-2"><div class="text-xs font-black text-slate-900">📝 Important Q&amp;A</div>${extra.qas.map(item => `<div class="bg-white border border-slate-200 rounded-xl p-3 text-xs"><div class="font-black text-slate-900">${escapeHtml(item.q)}</div><div class="text-slate-700 mt-1">${escapeHtml(item.a)}</div></div>`).join("")}</div>` : ''}
-    ${extra.pdfs && extra.pdfs.length ? `<div class="space-y-2"><div class="text-xs font-black text-slate-900">📄 Study PDFs</div>${extra.pdfs.map(p => `<a href="${escapeHtml(p.url)}" target="_blank" class="block bg-emerald-50 border border-emerald-200 rounded-xl p-3 text-xs font-black text-emerald-900 hover:bg-emerald-100">📄 ${escapeHtml(p.title)} &rarr;</a>`).join("")}</div>` : ''}
+    <div class="bg-sky-50 rounded-2xl p-4 space-y-1.5"><div class="text-xs font-black text-sky-900">📚 Official CHSE Books</div><ul class="list-disc pl-5 text-xs text-slate-700">${subj.books.map(b => `<li>${escapeHtml(b)}</li>`).join("")}</ul></div>
+    <div class="bg-indigo-50 rounded-2xl p-4 space-y-1.5"><div class="text-xs font-black text-indigo-900">📋 Unit-Wise Syllabus (JSON &amp; PDF Ready)</div><ul class="list-disc pl-5 text-xs text-slate-700 space-y-1">${subj.syllabus.map(u => `<li>${escapeHtml(u)}</li>`).join("")}</ul></div>
+    <div class="bg-emerald-50/70 border border-emerald-200 rounded-2xl p-4 space-y-2.5">
+      <div class="flex flex-wrap items-center justify-between gap-2">
+        <div class="text-xs font-black text-emerald-900">📄 Study PDFs (${mergedPdfs.length})</div>
+        ${isAdm ? `<button type="button" onclick="openUniversalPdfUpload('${subjId}', '${escapeHtml(subj.name).replace(/'/g, "\'")}')" class="btn-3d bg-emerald-600 text-white font-black text-[11px] px-3 py-1.5 rounded-xl">➕ Upload PDF (Admin)</button>` : ''}
+      </div>
+      <div class="grid sm:grid-cols-2 gap-2">${buildPdfCardsHtml(subjId, mergedPdfs)}</div>
+    </div>
+    ${extraP2.qas && extraP2.qas.length ? `<div class="space-y-2"><div class="text-xs font-black text-slate-900">📝 Important Exam Q&amp;A</div>${extraP2.qas.map(item => `<div class="bg-white border border-slate-200 rounded-xl p-3 text-xs"><div class="font-black text-slate-900">${escapeHtml(item.q)}</div><div class="text-slate-700 mt-1">${escapeHtml(item.a)}</div></div>`).join("")}</div>` : ''}
   `;
   const m = document.getElementById("chse-syllabus-modal");
   m.classList.remove("hidden");
@@ -1062,17 +1227,26 @@ function renderPlus3Hub() {
   `).join("");
 }
 
+let activePlus3ModalCtx = { unitKey: "", title: "" };
 function openPlus3UnitContent(unitKey, title) {
   if (!isPlus3Unlocked() && !unitKey.endsWith("_u0")) {
     openPaymentModal("plus3_1m", "plus3");
     return;
   }
+  activePlus3ModalCtx = { unitKey, title };
   const data = courseCloudContent[unitKey] || { notes: [], pdfs: [] };
+  const isAdm = currentUser && currentUser.isAdmin;
   document.getElementById("chse-modal-badge").textContent = "+3 GRADUATION";
   document.getElementById("chse-modal-title").textContent = title;
   document.getElementById("chse-modal-body").innerHTML = `
-    ${data.notes.length ? data.notes.map(n => `<div class="bg-sky-50 border border-sky-200 rounded-xl p-3 text-xs"><div class="font-black text-slate-900">${escapeHtml(n.q)}</div><div class="text-slate-700 mt-1">${escapeHtml(n.a)}</div></div>`).join("") : '<div class="text-xs text-slate-500">Notes for this unit will be uploaded soon by Rakesh Sir.</div>'}
-    ${data.pdfs.length ? data.pdfs.map(p => `<a href="${escapeHtml(p.url)}" target="_blank" class="block bg-emerald-50 border border-emerald-200 rounded-xl p-3 text-xs font-black text-emerald-900">📄 ${escapeHtml(p.title)} &rarr;</a>`).join("") : ''}
+    <div class="bg-emerald-50/70 border border-emerald-200 rounded-2xl p-4 space-y-2.5">
+      <div class="flex flex-wrap items-center justify-between gap-2">
+        <div class="text-xs font-black text-emerald-900">📄 Unit Study PDFs (${(data.pdfs || []).length})</div>
+        ${isAdm ? `<button type="button" onclick="openUniversalPdfUpload('${unitKey}', '${escapeHtml(title).replace(/'/g, "\'")}')" class="btn-3d bg-emerald-600 text-white font-black text-[11px] px-3 py-1.5 rounded-xl">➕ Upload PDF (Admin)</button>` : ''}
+      </div>
+      <div class="grid sm:grid-cols-2 gap-2">${buildPdfCardsHtml(unitKey, data.pdfs || [])}</div>
+    </div>
+    ${data.notes && data.notes.length ? data.notes.map(n => `<div class="bg-sky-50 border border-sky-200 rounded-xl p-3 text-xs"><div class="font-black text-slate-900">${escapeHtml(n.q)}</div><div class="text-slate-700 mt-1">${escapeHtml(n.a)}</div></div>`).join("") : '<div class="text-xs text-slate-500">Notes for this unit will be uploaded soon by Rakesh Sir.</div>'}
   `;
   const m = document.getElementById("chse-syllabus-modal");
   m.classList.remove("hidden");
@@ -1110,8 +1284,11 @@ function openPgHub(paperKey) {
       ${data.notes.length ? data.notes.map(n => `<div><strong>${escapeHtml(n.q)}</strong><p class="text-slate-600">${escapeHtml(n.a)}</p></div>`).join("") : '<div class="text-slate-500">No notes uploaded yet.</div>'}
     </div>
     <div class="bg-emerald-50 border border-emerald-200 rounded-2xl p-4 text-xs space-y-2">
-      <div class="font-black text-emerald-900">📄 Study PDFs (${data.pdfs.length})</div>
-      ${data.pdfs.length ? data.pdfs.map(p => `<a href="${escapeHtml(p.url)}" target="_blank" class="block font-bold text-emerald-800 hover:underline">📄 ${escapeHtml(p.title)}</a>`).join("") : '<div class="text-slate-500">No PDFs uploaded yet.</div>'}
+      <div class="flex items-center justify-between gap-2">
+        <div class="font-black text-emerald-900">📄 Study PDFs (${(data.pdfs || []).length})</div>
+        ${currentUser && currentUser.isAdmin ? `<button type="button" onclick="openUniversalPdfUpload('${paperKey}', '${escapeHtml(meta.title).replace(/'/g, "\'")}')" class="btn-3d bg-emerald-600 text-white font-black text-[10px] px-2.5 py-1 rounded-lg">➕ Upload PDF</button>` : ''}
+      </div>
+      <div class="grid gap-2">${buildPdfCardsHtml(paperKey, data.pdfs || [])}</div>
     </div>
   `;
   const units = PAPER_UNITS[paperKey] || [];
@@ -2262,6 +2439,7 @@ async function initFirebaseCloud(customCfg = null) {
     if (pill) pill.textContent = "☁️ Cloud Live Connected";
     if (badge) badge.textContent = "☁️ Connected";
     attachRealtimeCloudListeners();
+    await loadHostingConfigFromCloud();
     await refreshPaymentsFromCloud(false);
   } catch (err) {
     console.error("Firebase init failed:", err);
@@ -2277,6 +2455,7 @@ window.addEventListener("rks-fb-ready", () => initFirebaseCloud());
 window.onload = function () {
   try { history.replaceState({ rksView: "view-dashboard", t: Date.now() }, "", window.location.href); } catch {}
   loadLocalPaymentsAndNotifs();
+  applyBrandMediaUI();
   initLivePaymentChannel();
   restoreSessionFromMemory();
   renderPgDashboardCards();
@@ -2471,7 +2650,51 @@ function renderCurrentViewPdfs() {
   if (activeViewId === "view-unit-sets") renderUnitPdfsSection(activePaperKey, activeUnitIndex);
   else if (activeViewId === "view-bed-hub") renderBedPdfsSection();
   else if (activeViewId === "view-pg-hub") openPgHub(activePaperKey);
-  else if (activeViewId === "view-plus3-hub") renderPlus3Hub();
+  else if (activeViewId === "view-plus3-hub") {
+    renderPlus3Hub();
+    const mod = document.getElementById("chse-syllabus-modal");
+    if (mod && !mod.classList.contains("hidden") && activePlus3ModalCtx.unitKey) {
+      openPlus3UnitContent(activePlus3ModalCtx.unitKey, activePlus3ModalCtx.title);
+    }
+  } else if (activeViewId === "view-plus2-hub") {
+    const mod = document.getElementById("chse-syllabus-modal");
+    if (mod && !mod.classList.contains("hidden") && activeChseModalCtx.subjId) {
+      openChseSubjectModal(activeChseModalCtx.yr, activeChseModalCtx.subjId);
+    }
+  }
+}
+
+function applyBrandMediaUI() {
+  if (HOSTING_CONFIG.founderPhoto) {
+    const img = document.getElementById("founder-profile-img");
+    const fb = document.getElementById("founder-profile-fallback");
+    if (img) { img.src = HOSTING_CONFIG.founderPhoto; img.style.display = "block"; }
+    if (fb) fb.style.display = "none";
+  }
+  if (HOSTING_CONFIG.paymentQr) {
+    const prev = document.getElementById("admin-qr-preview");
+    if (prev) { prev.src = HOSTING_CONFIG.paymentQr; prev.classList.remove("hidden"); }
+  }
+  const upiDisp = document.getElementById("pay-upi-display");
+  if (upiDisp && HOSTING_CONFIG.upiId) upiDisp.textContent = HOSTING_CONFIG.upiId;
+}
+
+async function loadHostingConfigFromCloud() {
+  if (isCloudReady && db && window._FB_SDK) {
+    try {
+      const snap = await window._FB_SDK.getDoc(cloudDocRef("app_meta", "hosting_config"));
+      if (snap.exists()) {
+        const cloudCfg = snap.data() || {};
+        HOSTING_CONFIG = {
+          ...HOSTING_CONFIG,
+          ...cloudCfg,
+          firebaseConfig: (cloudCfg.firebaseConfig && cloudCfg.firebaseConfig.apiKey) ? cloudCfg.firebaseConfig : HOSTING_CONFIG.firebaseConfig
+        };
+        try { localStorage.setItem(LOCAL_CONFIG_KEY, JSON.stringify(HOSTING_CONFIG)); } catch {}
+      }
+    } catch {}
+  }
+  applyBrandMediaUI();
 }
 
 async function loadCourseContentFromCloud() {
