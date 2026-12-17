@@ -291,16 +291,27 @@ const ALL_VIEWS = [
   "view-result", "view-admin"
 ];
 
+let isHandlingPopState = false;
+
 function showView(viewId, pushToHistory = true) {
   ALL_VIEWS.forEach(id => {
     const el = document.getElementById(id);
     if (el) el.classList.toggle("hidden", id !== viewId);
   });
-  if (pushToHistory && activeViewId !== viewId) {
-    viewHistoryStack.push(viewId);
-    try { history.pushState({ rksView: viewId, t: Date.now() }, "", window.location.href); } catch {}
-  }
+  const changed = activeViewId !== viewId;
   activeViewId = viewId;
+  if (pushToHistory && changed && !isHandlingPopState) {
+    // Prevent duplicate adjacent entries
+    if (viewHistoryStack[viewHistoryStack.length - 1] !== viewId) {
+      viewHistoryStack.push(viewId);
+    }
+    try {
+      const targetHash = viewId === "view-dashboard" ? "#home" : "#" + viewId;
+      if (window.location.hash !== targetHash) {
+        history.pushState({ rksView: viewId }, "", targetHash);
+      }
+    } catch {}
+  }
   const backBtn = document.getElementById("nav-back-btn");
   if (backBtn) backBtn.classList.toggle("hidden", viewId === "view-dashboard");
   window.scrollTo({ top: 0, behavior: "smooth" });
@@ -310,16 +321,24 @@ function goHome() {
   if (quizState.timerId) { clearInterval(quizState.timerId); quizState.timerId = null; }
   viewHistoryStack = ["view-dashboard"];
   showView("view-dashboard", false);
+  try { history.replaceState({ rksView: "view-dashboard" }, "", "#home"); } catch {}
 }
 
 function handleSmartBack() {
   if (quizState.timerId) { clearInterval(quizState.timerId); quizState.timerId = null; }
+  // Deterministic parent mapping so back never loops!
   if (activeViewId === "view-quiz" || activeViewId === "view-result") {
+    viewHistoryStack = viewHistoryStack.filter(v => v !== "view-quiz" && v !== "view-result");
     openUnitSets(activePaperKey, activeUnitIndex);
     return;
   }
   if (activeViewId === "view-unit-sets") {
+    viewHistoryStack = viewHistoryStack.filter(v => v !== "view-unit-sets");
     backToPaperHub();
+    return;
+  }
+  if (["view-paper-hub", "view-plus2-hub", "view-plus3-hub", "view-pg-hub", "view-bed-hub", "view-admin"].includes(activeViewId)) {
+    goHome();
     return;
   }
   if (viewHistoryStack.length > 1) {
@@ -331,13 +350,21 @@ function handleSmartBack() {
   }
 }
 
-window.addEventListener("popstate", () => {
-  if (activeViewId !== "view-dashboard") {
-    handleSmartBack();
-    try { history.pushState({ rksView: activeViewId, t: Date.now() }, "", window.location.href); } catch {}
-  } else {
-    try { history.pushState({ rksView: "view-dashboard", t: Date.now() }, "", window.location.href); } catch {}
-    showToast("You are on the RKS study Home Dashboard.", "🏠");
+window.addEventListener("popstate", (ev) => {
+  isHandlingPopState = true;
+  try {
+    const stateView = ev.state && ev.state.rksView;
+    if (stateView && ALL_VIEWS.includes(stateView) && stateView !== activeViewId) {
+      if (quizState.timerId && stateView !== "view-quiz") {
+        clearInterval(quizState.timerId);
+        quizState.timerId = null;
+      }
+      showView(stateView, false);
+    } else if (activeViewId !== "view-dashboard") {
+      handleSmartBack();
+    }
+  } finally {
+    isHandlingPopState = false;
   }
 });
 
@@ -2041,7 +2068,7 @@ async function handleAISubmit(ev) {
   if (!msg) return;
   inp.value = "";
   const box = document.getElementById("ai-messages");
-  box.innerHTML += `<div class="bg-indigo-600 text-white rounded-2xl p-3 text-xs sm:text-sm ml-8">${escapeHtml(msg)}</div>`;
+  box.innerHTML += `<div class="bg-indigo-600 text-white rounded-2xl p-3 text-xs sm:text-sm ml-8 shadow-sm">${escapeHtml(msg)}</div>`;
   const loadId = "ai_load_" + Date.now();
   box.innerHTML += `<div id="${loadId}" class="bg-white border border-sky-100 rounded-2xl p-3 text-xs text-slate-500 mr-8">🤖 Thinking...</div>`;
   box.scrollTop = box.scrollHeight;
@@ -2053,24 +2080,48 @@ async function handleAISubmit(ev) {
       const res = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent?key=${encodeURIComponent(key)}`, {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ contents: [{ parts: [{ text: `You are RKS Universal AI Tutor for UGC NET & Odisha exams. Answer clearly and concisely: ${msg}` }] }] })
+        body: JSON.stringify({ contents: [{ parts: [{ text: `You are RKS Universal AI Tutor for UGC NET, Odia Literature, CHSE +2, +3, PG CPET & Odisha B.Ed. Answer clearly in the user's language (English, Hindi, or Odia): ${msg}` }] }] })
       });
-      const data = await res.json();
-      reply = data?.candidates?.[0]?.content?.parts?.[0]?.text || "";
-    } catch {}
-  }
-  if (!reply) {
-    try {
-      const wRes = await fetch(`https://en.wikipedia.org/api/rest_v1/page/summary/${encodeURIComponent(msg)}`);
-      if (wRes.ok) {
-        const wData = await wRes.json();
-        if (wData.extract) reply = wData.extract;
+      if (res.ok) {
+        const data = await res.json();
+        reply = data?.candidates?.[0]?.content?.parts?.[0]?.text || "";
       }
     } catch {}
   }
-  if (!reply) reply = "Please configure your Gemini API Key in Admin Tab 3 for full AI answers, or try asking a specific topic name.";
+
+  // Smart fallback 1: Wikipedia Search API (works for natural sentences too)
+  if (!reply) {
+    try {
+      const cleanQ = msg.replace(/explain|what is|define|tell me about|please|question|clearly|kya hai|batao/gi, "").trim() || msg;
+      const sRes = await fetch(`https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=${encodeURIComponent(cleanQ)}&format=json&origin=*&srlimit=1`);
+      if (sRes.ok) {
+        const sData = await sRes.json();
+        const title = sData?.query?.search?.[0]?.title;
+        if (title) {
+          const sumRes = await fetch(`https://en.wikipedia.org/api/rest_v1/page/summary/${encodeURIComponent(title)}`);
+          if (sumRes.ok) {
+            const sumData = await sumRes.json();
+            if (sumData.extract) reply = `📚 ${title}\n\n${sumData.extract}`;
+          }
+        }
+      }
+    } catch {}
+  }
+
+  // Smart fallback 2: Helpful instant study response
+  if (!reply) {
+    const low = msg.toLowerCase();
+    if (low.includes("hi") || low.includes("hello") || low.includes("namaste") || low.includes("namaskar")) {
+      reply = "🙏 Namaskar! Main RKS Universal AI Tutor hoon. Aap mujhse UGC NET Paper 1, Odia Sahitya, History, Education, Pol. Science, CHSE +2, +3, PG CPET ya B.Ed ke kisi bhi topic ka sawaal pooch sakte hain!";
+    } else if (low.includes("price") || low.includes("plan") || low.includes("fee") || low.includes("unlock")) {
+      reply = "💳 RKS study Plans:\n• Single Unit: ₹15 / Month\n• Only Paper 1 or Paper 2: ₹100 / Month\n• P1 + P2 Combo: ₹150 (1M) | ₹200 (2M) | ₹400 (6M) | ₹499 (Lifetime)\n• +3 UG: ₹50/1M | ₹180/6M | ₹250/1Y | ₹400 Lifetime\n• PG CPET: ₹100/1M | ₹200/6M | ₹300/1Y | ₹499 Lifetime\n• Odisha B.Ed: ₹100/1M | ₹250/6M | ₹320/1Y";
+    } else {
+      reply = `Maine aapka sawaal note kar liya: "${msg}".\n\nInstant full AI explanation paane ke liye Admin Tab 3 mein Gemini API Key save karein, ya is topic ka exact keyword (jaise "Teaching Aptitude", "Fakir Mohan Senapati", "Indian Constitution") type karein!`;
+    }
+  }
+
   const el = document.getElementById(loadId);
-  if (el) el.innerHTML = `<div class="text-xs sm:text-sm text-slate-800 whitespace-pre-wrap">${escapeHtml(reply)}</div>`;
+  if (el) el.innerHTML = `<div class="text-xs sm:text-sm text-slate-800 whitespace-pre-wrap leading-relaxed">${escapeHtml(reply)}</div>`;
   box.scrollTop = box.scrollHeight;
 }
 
