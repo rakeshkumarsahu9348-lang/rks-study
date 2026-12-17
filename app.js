@@ -852,6 +852,7 @@ async function openUnitSets(paperKey, unitIndex) {
     `;
   }
   document.getElementById("sets-grid").innerHTML = html;
+  renderUnitPdfsSection(paperKey, unitIndex);
 }
 
 function startQuizSet(setNum) {
@@ -1134,6 +1135,7 @@ function openBedHub() {
       <div class="text-xs text-slate-600">${escapeHtml(u.desc)}</div>
     </div>
   `).join("");
+  renderBedPdfsSection();
   showView("view-bed-hub");
 }
 
@@ -2197,6 +2199,8 @@ async function refreshPaymentsFromCloud(showMsg = false) {
       }
     } catch {}
   }
+  await loadCourseContentFromCloud();
+  renderCurrentViewPdfs();
   checkAdminLivePayments();
   if (activeViewId === "view-admin") {
     renderAdminPayments();
@@ -2281,3 +2285,205 @@ window.onload = function () {
   populateAdminUnivTargets();
   if (window._FB_SDK) initFirebaseCloud();
 };
+
+// 18. UNIVERSAL PDF MANAGER (ALL STREAMS: +2, +3, B.Ed, PG CPET & UGC NET UNITS)
+let universalPdfTarget = { key: "", label: "" };
+
+function normalizePdfViewUrl(url) {
+  const s = String(url || "").trim();
+  if (!s) return "";
+  if (s.startsWith("data:application/pdf")) return s;
+  // Convert Google Drive share link to embeddable preview link
+  const m = s.match(/drive\.google\.com\/file\/d\/([^\/]+)/i);
+  if (m && m[1]) return `https://drive.google.com/file/d/${m[1]}/preview`;
+  return s;
+}
+
+function normalizePdfDownloadUrl(url) {
+  const s = String(url || "").trim();
+  if (!s) return "";
+  if (s.startsWith("data:application/pdf")) return s;
+  const m = s.match(/drive\.google\.com\/file\/d\/([^\/]+)/i);
+  if (m && m[1]) return `https://drive.google.com/uc?export=download&id=${m[1]}`;
+  return s;
+}
+
+function openPdfReader(url, title = "Study PDF") {
+  const viewUrl = normalizePdfViewUrl(url);
+  const dlUrl = normalizePdfDownloadUrl(url);
+  if (!viewUrl) { showToast("Invalid PDF link!", "⚠️"); return; }
+  document.getElementById("pdf-reader-title").textContent = title;
+  document.getElementById("pdf-reader-frame").src = viewUrl;
+  const dlBtn = document.getElementById("pdf-reader-download-btn");
+  if (dlBtn) {
+    dlBtn.href = dlUrl;
+    dlBtn.setAttribute("download", String(title).replace(/[^a-zA-Z0-9_-]+/g, "_") + ".pdf");
+  }
+  const m = document.getElementById("pdf-reader-modal");
+  m.classList.remove("hidden");
+  m.classList.add("flex");
+}
+
+function closePdfReader() {
+  const m = document.getElementById("pdf-reader-modal");
+  const frame = document.getElementById("pdf-reader-frame");
+  if (frame) frame.src = "";
+  m.classList.add("hidden");
+  m.classList.remove("flex");
+}
+
+function openUniversalPdfUpload(key, label) {
+  if (!currentUser || !currentUser.isAdmin) { showToast("Admin login required!", "🔒"); return; }
+  universalPdfTarget = { key, label: label || key };
+  document.getElementById("admin-pdf-modal-target").textContent = `Target: ${universalPdfTarget.label}`;
+  document.getElementById("updf-title").value = "";
+  document.getElementById("updf-url").value = "";
+  document.getElementById("updf-file").value = "";
+  const m = document.getElementById("admin-pdf-upload-modal");
+  m.classList.remove("hidden");
+  m.classList.add("flex");
+}
+
+function openUniversalPdfUploadForCurrentUnit() {
+  const unitKey = `${activePaperKey}_u${activeUnitIndex + 1}`;
+  const meta = PAPER_META[activePaperKey] || { title: activePaperKey };
+  const uTitle = ((PAPER_UNITS[activePaperKey] || [])[activeUnitIndex] || {}).title || `Unit ${activeUnitIndex + 1}`;
+  openUniversalPdfUpload(unitKey, `${meta.title} — ${uTitle}`);
+}
+
+function closeUniversalPdfUpload() {
+  const m = document.getElementById("admin-pdf-upload-modal");
+  m.classList.add("hidden");
+  m.classList.remove("flex");
+}
+
+async function saveUniversalPdfFromModal() {
+  const key = universalPdfTarget.key;
+  if (!key) return;
+  const title = (document.getElementById("updf-title").value || "").trim();
+  const urlVal = (document.getElementById("updf-url").value || "").trim();
+  const fileInp = document.getElementById("updf-file");
+  const saveBtn = document.getElementById("updf-save-btn");
+
+  if (!title) { showToast("Please enter PDF Title!", "⚠️"); return; }
+  let finalUrl = urlVal;
+  if (!finalUrl && fileInp.files && fileInp.files[0]) {
+    const file = fileInp.files[0];
+    if (file.size > 750000) {
+      showToast("File > 700 KB! Please upload to Google Drive and paste the link.", "⚠️");
+      return;
+    }
+    if (saveBtn) { saveBtn.disabled = true; saveBtn.textContent = "⏳ Uploading PDF..."; }
+    finalUrl = await new Promise((resolve) => {
+      const r = new FileReader();
+      r.onload = () => resolve(r.result || "");
+      r.onerror = () => resolve("");
+      r.readAsDataURL(file);
+    });
+  }
+  if (!finalUrl) {
+    if (saveBtn) { saveBtn.disabled = false; saveBtn.textContent = "🚀 Save & Publish PDF Live"; }
+    showToast("Paste a PDF link or attach a PDF file!", "⚠️");
+    return;
+  }
+
+  if (!courseCloudContent[key]) courseCloudContent[key] = { notes: [], pdfs: [] };
+  if (!Array.isArray(courseCloudContent[key].pdfs)) courseCloudContent[key].pdfs = [];
+  courseCloudContent[key].pdfs.unshift({
+    id: "pdf_" + Date.now(),
+    title,
+    url: finalUrl,
+    addedAt: Date.now()
+  });
+
+  if (isCloudReady && db && window._FB_SDK) {
+    try { await window._FB_SDK.setDoc(cloudDocRef("course_content", key), courseCloudContent[key]); } catch (e) { console.error(e); }
+  }
+  try { localStorage.setItem("rks_course_pdfs_cache_v1", JSON.stringify(courseCloudContent)); } catch {}
+
+  if (saveBtn) { saveBtn.disabled = false; saveBtn.textContent = "🚀 Save & Publish PDF Live"; }
+  closeUniversalPdfUpload();
+  renderCurrentViewPdfs();
+  showToast("✅ PDF published live for students!", "📄");
+}
+
+async function deleteCoursePdf(key, pdfId) {
+  if (!currentUser || !currentUser.isAdmin) return;
+  if (!courseCloudContent[key] || !Array.isArray(courseCloudContent[key].pdfs)) return;
+  courseCloudContent[key].pdfs = courseCloudContent[key].pdfs.filter(p => p.id !== pdfId);
+  if (isCloudReady && db && window._FB_SDK) {
+    try { await window._FB_SDK.setDoc(cloudDocRef("course_content", key), courseCloudContent[key]); } catch {}
+  }
+  try { localStorage.setItem("rks_course_pdfs_cache_v1", JSON.stringify(courseCloudContent)); } catch {}
+  renderCurrentViewPdfs();
+  showToast("PDF removed.", "🗑️");
+}
+
+function buildPdfCardsHtml(key, pdfs) {
+  const isAdm = currentUser && currentUser.isAdmin;
+  if (!pdfs || !pdfs.length) {
+    return '<div class="col-span-full text-xs text-slate-500 py-2">No PDFs uploaded yet for this section.</div>';
+  }
+  return pdfs.map((p, idx) => {
+    const pid = p.id || `legacy_${idx}`;
+    const safeTitle = escapeHtml(p.title || "Study PDF");
+    const safeUrl = escapeHtml(p.url || "");
+    const dlUrl = escapeHtml(normalizePdfDownloadUrl(p.url || ""));
+    return `
+      <div class="bg-white border border-slate-200 rounded-2xl p-3.5 flex flex-col justify-between gap-2.5 shadow-sm">
+        <div class="flex items-start gap-2.5">
+          <span class="text-xl shrink-0">📄</span>
+          <div class="min-w-0">
+            <div class="text-xs sm:text-sm font-black text-slate-900 break-words">${safeTitle}</div>
+            ${p.addedAt ? `<div class="text-[10px] text-slate-400 font-semibold">${new Date(p.addedAt).toLocaleDateString()}</div>` : ""}
+          </div>
+        </div>
+        <div class="flex flex-wrap items-center gap-1.5">
+          <button type="button" onclick="openPdfReader('${safeUrl.replace(/'/g, "\\'")}', '${safeTitle.replace(/'/g, "\\'")}')" class="btn-3d flex-1 bg-indigo-600 hover:bg-indigo-700 text-white font-black text-[11px] px-3 py-1.5 rounded-xl">📖 Read PDF</button>
+          <a href="${dlUrl}" target="_blank" download class="btn-3d bg-emerald-500 hover:bg-emerald-600 text-slate-950 font-black text-[11px] px-3 py-1.5 rounded-xl">⬇️ Download</a>
+          ${isAdm ? `<button type="button" onclick="deleteCoursePdf('${key}', '${pid}')" class="bg-rose-100 hover:bg-rose-200 text-rose-800 font-black text-[11px] px-2.5 py-1.5 rounded-xl" title="Delete PDF">🗑️</button>` : ""}
+        </div>
+      </div>
+    `;
+  }).join("");
+}
+
+function renderUnitPdfsSection(paperKey, unitIndex) {
+  const key = `${paperKey}_u${unitIndex + 1}`;
+  const upBtn = document.getElementById("unit-admin-upload-pdf-btn");
+  if (upBtn) upBtn.classList.toggle("hidden", !(currentUser && currentUser.isAdmin));
+  const listEl = document.getElementById("unit-pdfs-list");
+  if (!listEl) return;
+  const pdfs = (courseCloudContent[key] && courseCloudContent[key].pdfs) || [];
+  listEl.innerHTML = buildPdfCardsHtml(key, pdfs);
+}
+
+function renderBedPdfsSection() {
+  const upBtn = document.getElementById("bed-admin-upload-pdf-btn");
+  if (upBtn) upBtn.classList.toggle("hidden", !(currentUser && currentUser.isAdmin));
+  const listEl = document.getElementById("bed-pdfs-list");
+  if (!listEl) return;
+  const pdfs = (courseCloudContent["bed_odisha"] && courseCloudContent["bed_odisha"].pdfs) || [];
+  listEl.innerHTML = buildPdfCardsHtml("bed_odisha", pdfs);
+}
+
+function renderCurrentViewPdfs() {
+  if (activeViewId === "view-unit-sets") renderUnitPdfsSection(activePaperKey, activeUnitIndex);
+  else if (activeViewId === "view-bed-hub") renderBedPdfsSection();
+  else if (activeViewId === "view-pg-hub") openPgHub(activePaperKey);
+  else if (activeViewId === "view-plus3-hub") renderPlus3Hub();
+}
+
+async function loadCourseContentFromCloud() {
+  try {
+    const localCache = JSON.parse(localStorage.getItem("rks_course_pdfs_cache_v1") || "{}");
+    if (localCache && typeof localCache === "object") courseCloudContent = { ...localCache, ...courseCloudContent };
+  } catch {}
+  if (isCloudReady && db && window._FB_SDK) {
+    try {
+      const snap = await window._FB_SDK.getDocs(cloudColRef("course_content"));
+      snap.forEach(d => { courseCloudContent[d.id] = d.data(); });
+      try { localStorage.setItem("rks_course_pdfs_cache_v1", JSON.stringify(courseCloudContent)); } catch {}
+    } catch {}
+  }
+}
