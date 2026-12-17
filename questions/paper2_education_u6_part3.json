@@ -1,0 +1,2808 @@
+{
+  "app": "RKS study (UGC/NET/JRF)",
+  "paperKey": "paper2_education",
+  "unitNumber": 6,
+  "unitTitle": "Education Unit 6 — Part 3 (Sets 51–75)",
+  "sets": {
+    "51": [
+      {
+        "q": "Part 3 concept check: what distinguishes 'Scientific Method' in research from casual opinion?",
+        "opts": [
+          "Systematic problem definition, empirical evidence, testable hypotheses, transparent procedures, and verification",
+          "Personal authority alone",
+          "Guessing without evidence",
+          "Ignoring contrary data"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 concept check: what is the primary aim of 'Mixed-Methods Research'?",
+        "opts": [
+          "Combining quantitative and qualitative strands purposefully for complementary breadth and depth",
+          "Mixing two unrelated topics",
+          "Avoiding all data analysis",
+          "Skipping research questions"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 concept check: what is the difference between a 'Directional' and 'Non-Directional' hypothesis?",
+        "opts": [
+          "Directional specifies the expected direction (e.g., A > B); non-directional predicts a difference/relation without specifying direction",
+          "Non-directional never uses statistics",
+          "Directional applies only to interviews",
+          "Both mean zero effect"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 concept check: in experiments, how does 'Random Assignment' differ from 'Random Selection'?",
+        "opts": [
+          "Random assignment assigns participants to groups to balance pre-existing differences; random selection draws a sample from a population",
+          "Both mean choosing friends",
+          "Random selection is only for lab rats",
+          "Neither reduces bias"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 concept check: what is 'Probability Sampling' characterized by?",
+        "opts": [
+          "Every population unit has a known, non-zero chance of selection, supporting statistical generalization",
+          "Picking convenience volunteers only",
+          "Zero sampling frame",
+          "Guessing sample size"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 concept check: what does 'Test-Retest Reliability' assess?",
+        "opts": [
+          "Consistency/stability of scores from the same instrument across time",
+          "Whether a test has ten pages",
+          "Average class age",
+          "Exam hall lighting"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 concept check: in item analysis, what does 'Item Difficulty (p)' indicate?",
+        "opts": [
+          "Proportion of examinees answering the item correctly",
+          "Cost of printing the paper",
+          "Length of the question stem",
+          "Number of test centers"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 concept check: in a Normal Probability Curve, roughly what percentage of scores lies within ±1 SD of the mean?",
+        "opts": [
+          "About 68.26% (roughly 68%)",
+          "About 10%",
+          "About 25%",
+          "About 99.9%"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 concept check: what does a 'p-value' indicate in null hypothesis testing?",
+        "opts": [
+          "Probability of obtaining results at least as extreme as observed assuming the null hypothesis is true",
+          "Probability the researcher is a hero",
+          "Pass percentage of a school",
+          "Sample size"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 concept check: why is 'Informed Consent' essential in research with human participants?",
+        "opts": [
+          "Participants understand purpose, procedures, risks/benefits, voluntariness, and withdrawal rights before agreeing",
+          "Forcing participation secretly",
+          "Hiding study risks",
+          "Skipping consent for children"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "52": [
+      {
+        "q": "Part 3 exam focus: what distinguishes 'Scientific Method' in research from casual opinion?",
+        "opts": [
+          "Systematic problem definition, empirical evidence, testable hypotheses, transparent procedures, and verification",
+          "Personal authority alone",
+          "Guessing without evidence",
+          "Ignoring contrary data"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 exam focus: what is the primary aim of 'Mixed-Methods Research'?",
+        "opts": [
+          "Combining quantitative and qualitative strands purposefully for complementary breadth and depth",
+          "Mixing two unrelated topics",
+          "Avoiding all data analysis",
+          "Skipping research questions"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 exam focus: what is the difference between a 'Directional' and 'Non-Directional' hypothesis?",
+        "opts": [
+          "Directional specifies the expected direction (e.g., A > B); non-directional predicts a difference/relation without specifying direction",
+          "Non-directional never uses statistics",
+          "Directional applies only to interviews",
+          "Both mean zero effect"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 exam focus: in experiments, how does 'Random Assignment' differ from 'Random Selection'?",
+        "opts": [
+          "Random assignment assigns participants to groups to balance pre-existing differences; random selection draws a sample from a population",
+          "Both mean choosing friends",
+          "Random selection is only for lab rats",
+          "Neither reduces bias"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 exam focus: what is 'Probability Sampling' characterized by?",
+        "opts": [
+          "Every population unit has a known, non-zero chance of selection, supporting statistical generalization",
+          "Picking convenience volunteers only",
+          "Zero sampling frame",
+          "Guessing sample size"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 exam focus: what does 'Test-Retest Reliability' assess?",
+        "opts": [
+          "Consistency/stability of scores from the same instrument across time",
+          "Whether a test has ten pages",
+          "Average class age",
+          "Exam hall lighting"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 exam focus: in item analysis, what does 'Item Difficulty (p)' indicate?",
+        "opts": [
+          "Proportion of examinees answering the item correctly",
+          "Cost of printing the paper",
+          "Length of the question stem",
+          "Number of test centers"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 exam focus: in a Normal Probability Curve, roughly what percentage of scores lies within ±1 SD of the mean?",
+        "opts": [
+          "About 68.26% (roughly 68%)",
+          "About 10%",
+          "About 25%",
+          "About 99.9%"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 exam focus: what does a 'p-value' indicate in null hypothesis testing?",
+        "opts": [
+          "Probability of obtaining results at least as extreme as observed assuming the null hypothesis is true",
+          "Probability the researcher is a hero",
+          "Pass percentage of a school",
+          "Sample size"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 exam focus: why is 'Informed Consent' essential in research with human participants?",
+        "opts": [
+          "Participants understand purpose, procedures, risks/benefits, voluntariness, and withdrawal rights before agreeing",
+          "Forcing participation secretly",
+          "Hiding study risks",
+          "Skipping consent for children"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "53": [
+      {
+        "q": "Part 3 application check: what distinguishes 'Scientific Method' in research from casual opinion?",
+        "opts": [
+          "Systematic problem definition, empirical evidence, testable hypotheses, transparent procedures, and verification",
+          "Personal authority alone",
+          "Guessing without evidence",
+          "Ignoring contrary data"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 application check: what is the primary aim of 'Mixed-Methods Research'?",
+        "opts": [
+          "Combining quantitative and qualitative strands purposefully for complementary breadth and depth",
+          "Mixing two unrelated topics",
+          "Avoiding all data analysis",
+          "Skipping research questions"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 application check: what is the difference between a 'Directional' and 'Non-Directional' hypothesis?",
+        "opts": [
+          "Directional specifies the expected direction (e.g., A > B); non-directional predicts a difference/relation without specifying direction",
+          "Non-directional never uses statistics",
+          "Directional applies only to interviews",
+          "Both mean zero effect"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 application check: in experiments, how does 'Random Assignment' differ from 'Random Selection'?",
+        "opts": [
+          "Random assignment assigns participants to groups to balance pre-existing differences; random selection draws a sample from a population",
+          "Both mean choosing friends",
+          "Random selection is only for lab rats",
+          "Neither reduces bias"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 application check: what is 'Probability Sampling' characterized by?",
+        "opts": [
+          "Every population unit has a known, non-zero chance of selection, supporting statistical generalization",
+          "Picking convenience volunteers only",
+          "Zero sampling frame",
+          "Guessing sample size"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 application check: what does 'Test-Retest Reliability' assess?",
+        "opts": [
+          "Consistency/stability of scores from the same instrument across time",
+          "Whether a test has ten pages",
+          "Average class age",
+          "Exam hall lighting"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 application check: in item analysis, what does 'Item Difficulty (p)' indicate?",
+        "opts": [
+          "Proportion of examinees answering the item correctly",
+          "Cost of printing the paper",
+          "Length of the question stem",
+          "Number of test centers"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 application check: in a Normal Probability Curve, roughly what percentage of scores lies within ±1 SD of the mean?",
+        "opts": [
+          "About 68.26% (roughly 68%)",
+          "About 10%",
+          "About 25%",
+          "About 99.9%"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 application check: what does a 'p-value' indicate in null hypothesis testing?",
+        "opts": [
+          "Probability of obtaining results at least as extreme as observed assuming the null hypothesis is true",
+          "Probability the researcher is a hero",
+          "Pass percentage of a school",
+          "Sample size"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 application check: why is 'Informed Consent' essential in research with human participants?",
+        "opts": [
+          "Participants understand purpose, procedures, risks/benefits, voluntariness, and withdrawal rights before agreeing",
+          "Forcing participation secretly",
+          "Hiding study risks",
+          "Skipping consent for children"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "54": [
+      {
+        "q": "Part 3 theory review: what distinguishes 'Scientific Method' in research from casual opinion?",
+        "opts": [
+          "Systematic problem definition, empirical evidence, testable hypotheses, transparent procedures, and verification",
+          "Personal authority alone",
+          "Guessing without evidence",
+          "Ignoring contrary data"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 theory review: what is the primary aim of 'Mixed-Methods Research'?",
+        "opts": [
+          "Combining quantitative and qualitative strands purposefully for complementary breadth and depth",
+          "Mixing two unrelated topics",
+          "Avoiding all data analysis",
+          "Skipping research questions"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 theory review: what is the difference between a 'Directional' and 'Non-Directional' hypothesis?",
+        "opts": [
+          "Directional specifies the expected direction (e.g., A > B); non-directional predicts a difference/relation without specifying direction",
+          "Non-directional never uses statistics",
+          "Directional applies only to interviews",
+          "Both mean zero effect"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 theory review: in experiments, how does 'Random Assignment' differ from 'Random Selection'?",
+        "opts": [
+          "Random assignment assigns participants to groups to balance pre-existing differences; random selection draws a sample from a population",
+          "Both mean choosing friends",
+          "Random selection is only for lab rats",
+          "Neither reduces bias"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 theory review: what is 'Probability Sampling' characterized by?",
+        "opts": [
+          "Every population unit has a known, non-zero chance of selection, supporting statistical generalization",
+          "Picking convenience volunteers only",
+          "Zero sampling frame",
+          "Guessing sample size"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 theory review: what does 'Test-Retest Reliability' assess?",
+        "opts": [
+          "Consistency/stability of scores from the same instrument across time",
+          "Whether a test has ten pages",
+          "Average class age",
+          "Exam hall lighting"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 theory review: in item analysis, what does 'Item Difficulty (p)' indicate?",
+        "opts": [
+          "Proportion of examinees answering the item correctly",
+          "Cost of printing the paper",
+          "Length of the question stem",
+          "Number of test centers"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 theory review: in a Normal Probability Curve, roughly what percentage of scores lies within ±1 SD of the mean?",
+        "opts": [
+          "About 68.26% (roughly 68%)",
+          "About 10%",
+          "About 25%",
+          "About 99.9%"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 theory review: what does a 'p-value' indicate in null hypothesis testing?",
+        "opts": [
+          "Probability of obtaining results at least as extreme as observed assuming the null hypothesis is true",
+          "Probability the researcher is a hero",
+          "Pass percentage of a school",
+          "Sample size"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 theory review: why is 'Informed Consent' essential in research with human participants?",
+        "opts": [
+          "Participants understand purpose, procedures, risks/benefits, voluntariness, and withdrawal rights before agreeing",
+          "Forcing participation secretly",
+          "Hiding study risks",
+          "Skipping consent for children"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "55": [
+      {
+        "q": "Part 3 distinction item: what distinguishes 'Scientific Method' in research from casual opinion?",
+        "opts": [
+          "Systematic problem definition, empirical evidence, testable hypotheses, transparent procedures, and verification",
+          "Personal authority alone",
+          "Guessing without evidence",
+          "Ignoring contrary data"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 distinction item: what is the primary aim of 'Mixed-Methods Research'?",
+        "opts": [
+          "Combining quantitative and qualitative strands purposefully for complementary breadth and depth",
+          "Mixing two unrelated topics",
+          "Avoiding all data analysis",
+          "Skipping research questions"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 distinction item: what is the difference between a 'Directional' and 'Non-Directional' hypothesis?",
+        "opts": [
+          "Directional specifies the expected direction (e.g., A > B); non-directional predicts a difference/relation without specifying direction",
+          "Non-directional never uses statistics",
+          "Directional applies only to interviews",
+          "Both mean zero effect"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 distinction item: in experiments, how does 'Random Assignment' differ from 'Random Selection'?",
+        "opts": [
+          "Random assignment assigns participants to groups to balance pre-existing differences; random selection draws a sample from a population",
+          "Both mean choosing friends",
+          "Random selection is only for lab rats",
+          "Neither reduces bias"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 distinction item: what is 'Probability Sampling' characterized by?",
+        "opts": [
+          "Every population unit has a known, non-zero chance of selection, supporting statistical generalization",
+          "Picking convenience volunteers only",
+          "Zero sampling frame",
+          "Guessing sample size"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 distinction item: what does 'Test-Retest Reliability' assess?",
+        "opts": [
+          "Consistency/stability of scores from the same instrument across time",
+          "Whether a test has ten pages",
+          "Average class age",
+          "Exam hall lighting"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 distinction item: in item analysis, what does 'Item Difficulty (p)' indicate?",
+        "opts": [
+          "Proportion of examinees answering the item correctly",
+          "Cost of printing the paper",
+          "Length of the question stem",
+          "Number of test centers"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 distinction item: in a Normal Probability Curve, roughly what percentage of scores lies within ±1 SD of the mean?",
+        "opts": [
+          "About 68.26% (roughly 68%)",
+          "About 10%",
+          "About 25%",
+          "About 99.9%"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 distinction item: what does a 'p-value' indicate in null hypothesis testing?",
+        "opts": [
+          "Probability of obtaining results at least as extreme as observed assuming the null hypothesis is true",
+          "Probability the researcher is a hero",
+          "Pass percentage of a school",
+          "Sample size"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 distinction item: why is 'Informed Consent' essential in research with human participants?",
+        "opts": [
+          "Participants understand purpose, procedures, risks/benefits, voluntariness, and withdrawal rights before agreeing",
+          "Forcing participation secretly",
+          "Hiding study risks",
+          "Skipping consent for children"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "56": [
+      {
+        "q": "Part 3 classroom link: what distinguishes 'Scientific Method' in research from casual opinion?",
+        "opts": [
+          "Systematic problem definition, empirical evidence, testable hypotheses, transparent procedures, and verification",
+          "Personal authority alone",
+          "Guessing without evidence",
+          "Ignoring contrary data"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 classroom link: what is the primary aim of 'Mixed-Methods Research'?",
+        "opts": [
+          "Combining quantitative and qualitative strands purposefully for complementary breadth and depth",
+          "Mixing two unrelated topics",
+          "Avoiding all data analysis",
+          "Skipping research questions"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 classroom link: what is the difference between a 'Directional' and 'Non-Directional' hypothesis?",
+        "opts": [
+          "Directional specifies the expected direction (e.g., A > B); non-directional predicts a difference/relation without specifying direction",
+          "Non-directional never uses statistics",
+          "Directional applies only to interviews",
+          "Both mean zero effect"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 classroom link: in experiments, how does 'Random Assignment' differ from 'Random Selection'?",
+        "opts": [
+          "Random assignment assigns participants to groups to balance pre-existing differences; random selection draws a sample from a population",
+          "Both mean choosing friends",
+          "Random selection is only for lab rats",
+          "Neither reduces bias"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 classroom link: what is 'Probability Sampling' characterized by?",
+        "opts": [
+          "Every population unit has a known, non-zero chance of selection, supporting statistical generalization",
+          "Picking convenience volunteers only",
+          "Zero sampling frame",
+          "Guessing sample size"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 classroom link: what does 'Test-Retest Reliability' assess?",
+        "opts": [
+          "Consistency/stability of scores from the same instrument across time",
+          "Whether a test has ten pages",
+          "Average class age",
+          "Exam hall lighting"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 classroom link: in item analysis, what does 'Item Difficulty (p)' indicate?",
+        "opts": [
+          "Proportion of examinees answering the item correctly",
+          "Cost of printing the paper",
+          "Length of the question stem",
+          "Number of test centers"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 classroom link: in a Normal Probability Curve, roughly what percentage of scores lies within ±1 SD of the mean?",
+        "opts": [
+          "About 68.26% (roughly 68%)",
+          "About 10%",
+          "About 25%",
+          "About 99.9%"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 classroom link: what does a 'p-value' indicate in null hypothesis testing?",
+        "opts": [
+          "Probability of obtaining results at least as extreme as observed assuming the null hypothesis is true",
+          "Probability the researcher is a hero",
+          "Pass percentage of a school",
+          "Sample size"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 classroom link: why is 'Informed Consent' essential in research with human participants?",
+        "opts": [
+          "Participants understand purpose, procedures, risks/benefits, voluntariness, and withdrawal rights before agreeing",
+          "Forcing participation secretly",
+          "Hiding study risks",
+          "Skipping consent for children"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "57": [
+      {
+        "q": "Part 3 foundation check: what distinguishes 'Scientific Method' in research from casual opinion?",
+        "opts": [
+          "Systematic problem definition, empirical evidence, testable hypotheses, transparent procedures, and verification",
+          "Personal authority alone",
+          "Guessing without evidence",
+          "Ignoring contrary data"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 foundation check: what is the primary aim of 'Mixed-Methods Research'?",
+        "opts": [
+          "Combining quantitative and qualitative strands purposefully for complementary breadth and depth",
+          "Mixing two unrelated topics",
+          "Avoiding all data analysis",
+          "Skipping research questions"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 foundation check: what is the difference between a 'Directional' and 'Non-Directional' hypothesis?",
+        "opts": [
+          "Directional specifies the expected direction (e.g., A > B); non-directional predicts a difference/relation without specifying direction",
+          "Non-directional never uses statistics",
+          "Directional applies only to interviews",
+          "Both mean zero effect"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 foundation check: in experiments, how does 'Random Assignment' differ from 'Random Selection'?",
+        "opts": [
+          "Random assignment assigns participants to groups to balance pre-existing differences; random selection draws a sample from a population",
+          "Both mean choosing friends",
+          "Random selection is only for lab rats",
+          "Neither reduces bias"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 foundation check: what is 'Probability Sampling' characterized by?",
+        "opts": [
+          "Every population unit has a known, non-zero chance of selection, supporting statistical generalization",
+          "Picking convenience volunteers only",
+          "Zero sampling frame",
+          "Guessing sample size"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 foundation check: what does 'Test-Retest Reliability' assess?",
+        "opts": [
+          "Consistency/stability of scores from the same instrument across time",
+          "Whether a test has ten pages",
+          "Average class age",
+          "Exam hall lighting"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 foundation check: in item analysis, what does 'Item Difficulty (p)' indicate?",
+        "opts": [
+          "Proportion of examinees answering the item correctly",
+          "Cost of printing the paper",
+          "Length of the question stem",
+          "Number of test centers"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 foundation check: in a Normal Probability Curve, roughly what percentage of scores lies within ±1 SD of the mean?",
+        "opts": [
+          "About 68.26% (roughly 68%)",
+          "About 10%",
+          "About 25%",
+          "About 99.9%"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 foundation check: what does a 'p-value' indicate in null hypothesis testing?",
+        "opts": [
+          "Probability of obtaining results at least as extreme as observed assuming the null hypothesis is true",
+          "Probability the researcher is a hero",
+          "Pass percentage of a school",
+          "Sample size"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 foundation check: why is 'Informed Consent' essential in research with human participants?",
+        "opts": [
+          "Participants understand purpose, procedures, risks/benefits, voluntariness, and withdrawal rights before agreeing",
+          "Forcing participation secretly",
+          "Hiding study risks",
+          "Skipping consent for children"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "58": [
+      {
+        "q": "Part 3 recall test: what distinguishes 'Scientific Method' in research from casual opinion?",
+        "opts": [
+          "Systematic problem definition, empirical evidence, testable hypotheses, transparent procedures, and verification",
+          "Personal authority alone",
+          "Guessing without evidence",
+          "Ignoring contrary data"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 recall test: what is the primary aim of 'Mixed-Methods Research'?",
+        "opts": [
+          "Combining quantitative and qualitative strands purposefully for complementary breadth and depth",
+          "Mixing two unrelated topics",
+          "Avoiding all data analysis",
+          "Skipping research questions"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 recall test: what is the difference between a 'Directional' and 'Non-Directional' hypothesis?",
+        "opts": [
+          "Directional specifies the expected direction (e.g., A > B); non-directional predicts a difference/relation without specifying direction",
+          "Non-directional never uses statistics",
+          "Directional applies only to interviews",
+          "Both mean zero effect"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 recall test: in experiments, how does 'Random Assignment' differ from 'Random Selection'?",
+        "opts": [
+          "Random assignment assigns participants to groups to balance pre-existing differences; random selection draws a sample from a population",
+          "Both mean choosing friends",
+          "Random selection is only for lab rats",
+          "Neither reduces bias"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 recall test: what is 'Probability Sampling' characterized by?",
+        "opts": [
+          "Every population unit has a known, non-zero chance of selection, supporting statistical generalization",
+          "Picking convenience volunteers only",
+          "Zero sampling frame",
+          "Guessing sample size"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 recall test: what does 'Test-Retest Reliability' assess?",
+        "opts": [
+          "Consistency/stability of scores from the same instrument across time",
+          "Whether a test has ten pages",
+          "Average class age",
+          "Exam hall lighting"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 recall test: in item analysis, what does 'Item Difficulty (p)' indicate?",
+        "opts": [
+          "Proportion of examinees answering the item correctly",
+          "Cost of printing the paper",
+          "Length of the question stem",
+          "Number of test centers"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 recall test: in a Normal Probability Curve, roughly what percentage of scores lies within ±1 SD of the mean?",
+        "opts": [
+          "About 68.26% (roughly 68%)",
+          "About 10%",
+          "About 25%",
+          "About 99.9%"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 recall test: what does a 'p-value' indicate in null hypothesis testing?",
+        "opts": [
+          "Probability of obtaining results at least as extreme as observed assuming the null hypothesis is true",
+          "Probability the researcher is a hero",
+          "Pass percentage of a school",
+          "Sample size"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 recall test: why is 'Informed Consent' essential in research with human participants?",
+        "opts": [
+          "Participants understand purpose, procedures, risks/benefits, voluntariness, and withdrawal rights before agreeing",
+          "Forcing participation secretly",
+          "Hiding study risks",
+          "Skipping consent for children"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "59": [
+      {
+        "q": "Part 3 revision set: what distinguishes 'Scientific Method' in research from casual opinion?",
+        "opts": [
+          "Systematic problem definition, empirical evidence, testable hypotheses, transparent procedures, and verification",
+          "Personal authority alone",
+          "Guessing without evidence",
+          "Ignoring contrary data"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 revision set: what is the primary aim of 'Mixed-Methods Research'?",
+        "opts": [
+          "Combining quantitative and qualitative strands purposefully for complementary breadth and depth",
+          "Mixing two unrelated topics",
+          "Avoiding all data analysis",
+          "Skipping research questions"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 revision set: what is the difference between a 'Directional' and 'Non-Directional' hypothesis?",
+        "opts": [
+          "Directional specifies the expected direction (e.g., A > B); non-directional predicts a difference/relation without specifying direction",
+          "Non-directional never uses statistics",
+          "Directional applies only to interviews",
+          "Both mean zero effect"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 revision set: in experiments, how does 'Random Assignment' differ from 'Random Selection'?",
+        "opts": [
+          "Random assignment assigns participants to groups to balance pre-existing differences; random selection draws a sample from a population",
+          "Both mean choosing friends",
+          "Random selection is only for lab rats",
+          "Neither reduces bias"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 revision set: what is 'Probability Sampling' characterized by?",
+        "opts": [
+          "Every population unit has a known, non-zero chance of selection, supporting statistical generalization",
+          "Picking convenience volunteers only",
+          "Zero sampling frame",
+          "Guessing sample size"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 revision set: what does 'Test-Retest Reliability' assess?",
+        "opts": [
+          "Consistency/stability of scores from the same instrument across time",
+          "Whether a test has ten pages",
+          "Average class age",
+          "Exam hall lighting"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 revision set: in item analysis, what does 'Item Difficulty (p)' indicate?",
+        "opts": [
+          "Proportion of examinees answering the item correctly",
+          "Cost of printing the paper",
+          "Length of the question stem",
+          "Number of test centers"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 revision set: in a Normal Probability Curve, roughly what percentage of scores lies within ±1 SD of the mean?",
+        "opts": [
+          "About 68.26% (roughly 68%)",
+          "About 10%",
+          "About 25%",
+          "About 99.9%"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 revision set: what does a 'p-value' indicate in null hypothesis testing?",
+        "opts": [
+          "Probability of obtaining results at least as extreme as observed assuming the null hypothesis is true",
+          "Probability the researcher is a hero",
+          "Pass percentage of a school",
+          "Sample size"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 revision set: why is 'Informed Consent' essential in research with human participants?",
+        "opts": [
+          "Participants understand purpose, procedures, risks/benefits, voluntariness, and withdrawal rights before agreeing",
+          "Forcing participation secretly",
+          "Hiding study risks",
+          "Skipping consent for children"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "60": [
+      {
+        "q": "Part 3 JRF drill: what distinguishes 'Scientific Method' in research from casual opinion?",
+        "opts": [
+          "Systematic problem definition, empirical evidence, testable hypotheses, transparent procedures, and verification",
+          "Personal authority alone",
+          "Guessing without evidence",
+          "Ignoring contrary data"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 JRF drill: what is the primary aim of 'Mixed-Methods Research'?",
+        "opts": [
+          "Combining quantitative and qualitative strands purposefully for complementary breadth and depth",
+          "Mixing two unrelated topics",
+          "Avoiding all data analysis",
+          "Skipping research questions"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 JRF drill: what is the difference between a 'Directional' and 'Non-Directional' hypothesis?",
+        "opts": [
+          "Directional specifies the expected direction (e.g., A > B); non-directional predicts a difference/relation without specifying direction",
+          "Non-directional never uses statistics",
+          "Directional applies only to interviews",
+          "Both mean zero effect"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 JRF drill: in experiments, how does 'Random Assignment' differ from 'Random Selection'?",
+        "opts": [
+          "Random assignment assigns participants to groups to balance pre-existing differences; random selection draws a sample from a population",
+          "Both mean choosing friends",
+          "Random selection is only for lab rats",
+          "Neither reduces bias"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 JRF drill: what is 'Probability Sampling' characterized by?",
+        "opts": [
+          "Every population unit has a known, non-zero chance of selection, supporting statistical generalization",
+          "Picking convenience volunteers only",
+          "Zero sampling frame",
+          "Guessing sample size"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 JRF drill: what does 'Test-Retest Reliability' assess?",
+        "opts": [
+          "Consistency/stability of scores from the same instrument across time",
+          "Whether a test has ten pages",
+          "Average class age",
+          "Exam hall lighting"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 JRF drill: in item analysis, what does 'Item Difficulty (p)' indicate?",
+        "opts": [
+          "Proportion of examinees answering the item correctly",
+          "Cost of printing the paper",
+          "Length of the question stem",
+          "Number of test centers"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 JRF drill: in a Normal Probability Curve, roughly what percentage of scores lies within ±1 SD of the mean?",
+        "opts": [
+          "About 68.26% (roughly 68%)",
+          "About 10%",
+          "About 25%",
+          "About 99.9%"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 JRF drill: what does a 'p-value' indicate in null hypothesis testing?",
+        "opts": [
+          "Probability of obtaining results at least as extreme as observed assuming the null hypothesis is true",
+          "Probability the researcher is a hero",
+          "Pass percentage of a school",
+          "Sample size"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 JRF drill: why is 'Informed Consent' essential in research with human participants?",
+        "opts": [
+          "Participants understand purpose, procedures, risks/benefits, voluntariness, and withdrawal rights before agreeing",
+          "Forcing participation secretly",
+          "Hiding study risks",
+          "Skipping consent for children"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "61": [
+      {
+        "q": "Part 3 mastery item: what distinguishes 'Scientific Method' in research from casual opinion?",
+        "opts": [
+          "Systematic problem definition, empirical evidence, testable hypotheses, transparent procedures, and verification",
+          "Personal authority alone",
+          "Guessing without evidence",
+          "Ignoring contrary data"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 mastery item: what is the primary aim of 'Mixed-Methods Research'?",
+        "opts": [
+          "Combining quantitative and qualitative strands purposefully for complementary breadth and depth",
+          "Mixing two unrelated topics",
+          "Avoiding all data analysis",
+          "Skipping research questions"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 mastery item: what is the difference between a 'Directional' and 'Non-Directional' hypothesis?",
+        "opts": [
+          "Directional specifies the expected direction (e.g., A > B); non-directional predicts a difference/relation without specifying direction",
+          "Non-directional never uses statistics",
+          "Directional applies only to interviews",
+          "Both mean zero effect"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 mastery item: in experiments, how does 'Random Assignment' differ from 'Random Selection'?",
+        "opts": [
+          "Random assignment assigns participants to groups to balance pre-existing differences; random selection draws a sample from a population",
+          "Both mean choosing friends",
+          "Random selection is only for lab rats",
+          "Neither reduces bias"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 mastery item: what is 'Probability Sampling' characterized by?",
+        "opts": [
+          "Every population unit has a known, non-zero chance of selection, supporting statistical generalization",
+          "Picking convenience volunteers only",
+          "Zero sampling frame",
+          "Guessing sample size"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 mastery item: what does 'Test-Retest Reliability' assess?",
+        "opts": [
+          "Consistency/stability of scores from the same instrument across time",
+          "Whether a test has ten pages",
+          "Average class age",
+          "Exam hall lighting"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 mastery item: in item analysis, what does 'Item Difficulty (p)' indicate?",
+        "opts": [
+          "Proportion of examinees answering the item correctly",
+          "Cost of printing the paper",
+          "Length of the question stem",
+          "Number of test centers"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 mastery item: in a Normal Probability Curve, roughly what percentage of scores lies within ±1 SD of the mean?",
+        "opts": [
+          "About 68.26% (roughly 68%)",
+          "About 10%",
+          "About 25%",
+          "About 99.9%"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 mastery item: what does a 'p-value' indicate in null hypothesis testing?",
+        "opts": [
+          "Probability of obtaining results at least as extreme as observed assuming the null hypothesis is true",
+          "Probability the researcher is a hero",
+          "Pass percentage of a school",
+          "Sample size"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 mastery item: why is 'Informed Consent' essential in research with human participants?",
+        "opts": [
+          "Participants understand purpose, procedures, risks/benefits, voluntariness, and withdrawal rights before agreeing",
+          "Forcing participation secretly",
+          "Hiding study risks",
+          "Skipping consent for children"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "62": [
+      {
+        "q": "Part 3 synthesis check: what distinguishes 'Scientific Method' in research from casual opinion?",
+        "opts": [
+          "Systematic problem definition, empirical evidence, testable hypotheses, transparent procedures, and verification",
+          "Personal authority alone",
+          "Guessing without evidence",
+          "Ignoring contrary data"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 synthesis check: what is the primary aim of 'Mixed-Methods Research'?",
+        "opts": [
+          "Combining quantitative and qualitative strands purposefully for complementary breadth and depth",
+          "Mixing two unrelated topics",
+          "Avoiding all data analysis",
+          "Skipping research questions"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 synthesis check: what is the difference between a 'Directional' and 'Non-Directional' hypothesis?",
+        "opts": [
+          "Directional specifies the expected direction (e.g., A > B); non-directional predicts a difference/relation without specifying direction",
+          "Non-directional never uses statistics",
+          "Directional applies only to interviews",
+          "Both mean zero effect"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 synthesis check: in experiments, how does 'Random Assignment' differ from 'Random Selection'?",
+        "opts": [
+          "Random assignment assigns participants to groups to balance pre-existing differences; random selection draws a sample from a population",
+          "Both mean choosing friends",
+          "Random selection is only for lab rats",
+          "Neither reduces bias"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 synthesis check: what is 'Probability Sampling' characterized by?",
+        "opts": [
+          "Every population unit has a known, non-zero chance of selection, supporting statistical generalization",
+          "Picking convenience volunteers only",
+          "Zero sampling frame",
+          "Guessing sample size"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 synthesis check: what does 'Test-Retest Reliability' assess?",
+        "opts": [
+          "Consistency/stability of scores from the same instrument across time",
+          "Whether a test has ten pages",
+          "Average class age",
+          "Exam hall lighting"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 synthesis check: in item analysis, what does 'Item Difficulty (p)' indicate?",
+        "opts": [
+          "Proportion of examinees answering the item correctly",
+          "Cost of printing the paper",
+          "Length of the question stem",
+          "Number of test centers"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 synthesis check: in a Normal Probability Curve, roughly what percentage of scores lies within ±1 SD of the mean?",
+        "opts": [
+          "About 68.26% (roughly 68%)",
+          "About 10%",
+          "About 25%",
+          "About 99.9%"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 synthesis check: what does a 'p-value' indicate in null hypothesis testing?",
+        "opts": [
+          "Probability of obtaining results at least as extreme as observed assuming the null hypothesis is true",
+          "Probability the researcher is a hero",
+          "Pass percentage of a school",
+          "Sample size"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 synthesis check: why is 'Informed Consent' essential in research with human participants?",
+        "opts": [
+          "Participants understand purpose, procedures, risks/benefits, voluntariness, and withdrawal rights before agreeing",
+          "Forcing participation secretly",
+          "Hiding study risks",
+          "Skipping consent for children"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "63": [
+      {
+        "q": "Part 3 framework drill: what distinguishes 'Scientific Method' in research from casual opinion?",
+        "opts": [
+          "Systematic problem definition, empirical evidence, testable hypotheses, transparent procedures, and verification",
+          "Personal authority alone",
+          "Guessing without evidence",
+          "Ignoring contrary data"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 framework drill: what is the primary aim of 'Mixed-Methods Research'?",
+        "opts": [
+          "Combining quantitative and qualitative strands purposefully for complementary breadth and depth",
+          "Mixing two unrelated topics",
+          "Avoiding all data analysis",
+          "Skipping research questions"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 framework drill: what is the difference between a 'Directional' and 'Non-Directional' hypothesis?",
+        "opts": [
+          "Directional specifies the expected direction (e.g., A > B); non-directional predicts a difference/relation without specifying direction",
+          "Non-directional never uses statistics",
+          "Directional applies only to interviews",
+          "Both mean zero effect"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 framework drill: in experiments, how does 'Random Assignment' differ from 'Random Selection'?",
+        "opts": [
+          "Random assignment assigns participants to groups to balance pre-existing differences; random selection draws a sample from a population",
+          "Both mean choosing friends",
+          "Random selection is only for lab rats",
+          "Neither reduces bias"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 framework drill: what is 'Probability Sampling' characterized by?",
+        "opts": [
+          "Every population unit has a known, non-zero chance of selection, supporting statistical generalization",
+          "Picking convenience volunteers only",
+          "Zero sampling frame",
+          "Guessing sample size"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 framework drill: what does 'Test-Retest Reliability' assess?",
+        "opts": [
+          "Consistency/stability of scores from the same instrument across time",
+          "Whether a test has ten pages",
+          "Average class age",
+          "Exam hall lighting"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 framework drill: in item analysis, what does 'Item Difficulty (p)' indicate?",
+        "opts": [
+          "Proportion of examinees answering the item correctly",
+          "Cost of printing the paper",
+          "Length of the question stem",
+          "Number of test centers"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 framework drill: in a Normal Probability Curve, roughly what percentage of scores lies within ±1 SD of the mean?",
+        "opts": [
+          "About 68.26% (roughly 68%)",
+          "About 10%",
+          "About 25%",
+          "About 99.9%"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 framework drill: what does a 'p-value' indicate in null hypothesis testing?",
+        "opts": [
+          "Probability of obtaining results at least as extreme as observed assuming the null hypothesis is true",
+          "Probability the researcher is a hero",
+          "Pass percentage of a school",
+          "Sample size"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 framework drill: why is 'Informed Consent' essential in research with human participants?",
+        "opts": [
+          "Participants understand purpose, procedures, risks/benefits, voluntariness, and withdrawal rights before agreeing",
+          "Forcing participation secretly",
+          "Hiding study risks",
+          "Skipping consent for children"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "64": [
+      {
+        "q": "Part 3 precision item: what distinguishes 'Scientific Method' in research from casual opinion?",
+        "opts": [
+          "Systematic problem definition, empirical evidence, testable hypotheses, transparent procedures, and verification",
+          "Personal authority alone",
+          "Guessing without evidence",
+          "Ignoring contrary data"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 precision item: what is the primary aim of 'Mixed-Methods Research'?",
+        "opts": [
+          "Combining quantitative and qualitative strands purposefully for complementary breadth and depth",
+          "Mixing two unrelated topics",
+          "Avoiding all data analysis",
+          "Skipping research questions"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 precision item: what is the difference between a 'Directional' and 'Non-Directional' hypothesis?",
+        "opts": [
+          "Directional specifies the expected direction (e.g., A > B); non-directional predicts a difference/relation without specifying direction",
+          "Non-directional never uses statistics",
+          "Directional applies only to interviews",
+          "Both mean zero effect"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 precision item: in experiments, how does 'Random Assignment' differ from 'Random Selection'?",
+        "opts": [
+          "Random assignment assigns participants to groups to balance pre-existing differences; random selection draws a sample from a population",
+          "Both mean choosing friends",
+          "Random selection is only for lab rats",
+          "Neither reduces bias"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 precision item: what is 'Probability Sampling' characterized by?",
+        "opts": [
+          "Every population unit has a known, non-zero chance of selection, supporting statistical generalization",
+          "Picking convenience volunteers only",
+          "Zero sampling frame",
+          "Guessing sample size"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 precision item: what does 'Test-Retest Reliability' assess?",
+        "opts": [
+          "Consistency/stability of scores from the same instrument across time",
+          "Whether a test has ten pages",
+          "Average class age",
+          "Exam hall lighting"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 precision item: in item analysis, what does 'Item Difficulty (p)' indicate?",
+        "opts": [
+          "Proportion of examinees answering the item correctly",
+          "Cost of printing the paper",
+          "Length of the question stem",
+          "Number of test centers"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 precision item: in a Normal Probability Curve, roughly what percentage of scores lies within ±1 SD of the mean?",
+        "opts": [
+          "About 68.26% (roughly 68%)",
+          "About 10%",
+          "About 25%",
+          "About 99.9%"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 precision item: what does a 'p-value' indicate in null hypothesis testing?",
+        "opts": [
+          "Probability of obtaining results at least as extreme as observed assuming the null hypothesis is true",
+          "Probability the researcher is a hero",
+          "Pass percentage of a school",
+          "Sample size"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 precision item: why is 'Informed Consent' essential in research with human participants?",
+        "opts": [
+          "Participants understand purpose, procedures, risks/benefits, voluntariness, and withdrawal rights before agreeing",
+          "Forcing participation secretly",
+          "Hiding study risks",
+          "Skipping consent for children"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "65": [
+      {
+        "q": "Part 3 applied scenario: what distinguishes 'Scientific Method' in research from casual opinion?",
+        "opts": [
+          "Systematic problem definition, empirical evidence, testable hypotheses, transparent procedures, and verification",
+          "Personal authority alone",
+          "Guessing without evidence",
+          "Ignoring contrary data"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 applied scenario: what is the primary aim of 'Mixed-Methods Research'?",
+        "opts": [
+          "Combining quantitative and qualitative strands purposefully for complementary breadth and depth",
+          "Mixing two unrelated topics",
+          "Avoiding all data analysis",
+          "Skipping research questions"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 applied scenario: what is the difference between a 'Directional' and 'Non-Directional' hypothesis?",
+        "opts": [
+          "Directional specifies the expected direction (e.g., A > B); non-directional predicts a difference/relation without specifying direction",
+          "Non-directional never uses statistics",
+          "Directional applies only to interviews",
+          "Both mean zero effect"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 applied scenario: in experiments, how does 'Random Assignment' differ from 'Random Selection'?",
+        "opts": [
+          "Random assignment assigns participants to groups to balance pre-existing differences; random selection draws a sample from a population",
+          "Both mean choosing friends",
+          "Random selection is only for lab rats",
+          "Neither reduces bias"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 applied scenario: what is 'Probability Sampling' characterized by?",
+        "opts": [
+          "Every population unit has a known, non-zero chance of selection, supporting statistical generalization",
+          "Picking convenience volunteers only",
+          "Zero sampling frame",
+          "Guessing sample size"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 applied scenario: what does 'Test-Retest Reliability' assess?",
+        "opts": [
+          "Consistency/stability of scores from the same instrument across time",
+          "Whether a test has ten pages",
+          "Average class age",
+          "Exam hall lighting"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 applied scenario: in item analysis, what does 'Item Difficulty (p)' indicate?",
+        "opts": [
+          "Proportion of examinees answering the item correctly",
+          "Cost of printing the paper",
+          "Length of the question stem",
+          "Number of test centers"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 applied scenario: in a Normal Probability Curve, roughly what percentage of scores lies within ±1 SD of the mean?",
+        "opts": [
+          "About 68.26% (roughly 68%)",
+          "About 10%",
+          "About 25%",
+          "About 99.9%"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 applied scenario: what does a 'p-value' indicate in null hypothesis testing?",
+        "opts": [
+          "Probability of obtaining results at least as extreme as observed assuming the null hypothesis is true",
+          "Probability the researcher is a hero",
+          "Pass percentage of a school",
+          "Sample size"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 applied scenario: why is 'Informed Consent' essential in research with human participants?",
+        "opts": [
+          "Participants understand purpose, procedures, risks/benefits, voluntariness, and withdrawal rights before agreeing",
+          "Forcing participation secretly",
+          "Hiding study risks",
+          "Skipping consent for children"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "66": [
+      {
+        "q": "Part 3 comparison item: what distinguishes 'Scientific Method' in research from casual opinion?",
+        "opts": [
+          "Systematic problem definition, empirical evidence, testable hypotheses, transparent procedures, and verification",
+          "Personal authority alone",
+          "Guessing without evidence",
+          "Ignoring contrary data"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 comparison item: what is the primary aim of 'Mixed-Methods Research'?",
+        "opts": [
+          "Combining quantitative and qualitative strands purposefully for complementary breadth and depth",
+          "Mixing two unrelated topics",
+          "Avoiding all data analysis",
+          "Skipping research questions"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 comparison item: what is the difference between a 'Directional' and 'Non-Directional' hypothesis?",
+        "opts": [
+          "Directional specifies the expected direction (e.g., A > B); non-directional predicts a difference/relation without specifying direction",
+          "Non-directional never uses statistics",
+          "Directional applies only to interviews",
+          "Both mean zero effect"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 comparison item: in experiments, how does 'Random Assignment' differ from 'Random Selection'?",
+        "opts": [
+          "Random assignment assigns participants to groups to balance pre-existing differences; random selection draws a sample from a population",
+          "Both mean choosing friends",
+          "Random selection is only for lab rats",
+          "Neither reduces bias"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 comparison item: what is 'Probability Sampling' characterized by?",
+        "opts": [
+          "Every population unit has a known, non-zero chance of selection, supporting statistical generalization",
+          "Picking convenience volunteers only",
+          "Zero sampling frame",
+          "Guessing sample size"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 comparison item: what does 'Test-Retest Reliability' assess?",
+        "opts": [
+          "Consistency/stability of scores from the same instrument across time",
+          "Whether a test has ten pages",
+          "Average class age",
+          "Exam hall lighting"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 comparison item: in item analysis, what does 'Item Difficulty (p)' indicate?",
+        "opts": [
+          "Proportion of examinees answering the item correctly",
+          "Cost of printing the paper",
+          "Length of the question stem",
+          "Number of test centers"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 comparison item: in a Normal Probability Curve, roughly what percentage of scores lies within ±1 SD of the mean?",
+        "opts": [
+          "About 68.26% (roughly 68%)",
+          "About 10%",
+          "About 25%",
+          "About 99.9%"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 comparison item: what does a 'p-value' indicate in null hypothesis testing?",
+        "opts": [
+          "Probability of obtaining results at least as extreme as observed assuming the null hypothesis is true",
+          "Probability the researcher is a hero",
+          "Pass percentage of a school",
+          "Sample size"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 comparison item: why is 'Informed Consent' essential in research with human participants?",
+        "opts": [
+          "Participants understand purpose, procedures, risks/benefits, voluntariness, and withdrawal rights before agreeing",
+          "Forcing participation secretly",
+          "Hiding study risks",
+          "Skipping consent for children"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "67": [
+      {
+        "q": "Part 3 key check: what distinguishes 'Scientific Method' in research from casual opinion?",
+        "opts": [
+          "Systematic problem definition, empirical evidence, testable hypotheses, transparent procedures, and verification",
+          "Personal authority alone",
+          "Guessing without evidence",
+          "Ignoring contrary data"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 key check: what is the primary aim of 'Mixed-Methods Research'?",
+        "opts": [
+          "Combining quantitative and qualitative strands purposefully for complementary breadth and depth",
+          "Mixing two unrelated topics",
+          "Avoiding all data analysis",
+          "Skipping research questions"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 key check: what is the difference between a 'Directional' and 'Non-Directional' hypothesis?",
+        "opts": [
+          "Directional specifies the expected direction (e.g., A > B); non-directional predicts a difference/relation without specifying direction",
+          "Non-directional never uses statistics",
+          "Directional applies only to interviews",
+          "Both mean zero effect"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 key check: in experiments, how does 'Random Assignment' differ from 'Random Selection'?",
+        "opts": [
+          "Random assignment assigns participants to groups to balance pre-existing differences; random selection draws a sample from a population",
+          "Both mean choosing friends",
+          "Random selection is only for lab rats",
+          "Neither reduces bias"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 key check: what is 'Probability Sampling' characterized by?",
+        "opts": [
+          "Every population unit has a known, non-zero chance of selection, supporting statistical generalization",
+          "Picking convenience volunteers only",
+          "Zero sampling frame",
+          "Guessing sample size"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 key check: what does 'Test-Retest Reliability' assess?",
+        "opts": [
+          "Consistency/stability of scores from the same instrument across time",
+          "Whether a test has ten pages",
+          "Average class age",
+          "Exam hall lighting"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 key check: in item analysis, what does 'Item Difficulty (p)' indicate?",
+        "opts": [
+          "Proportion of examinees answering the item correctly",
+          "Cost of printing the paper",
+          "Length of the question stem",
+          "Number of test centers"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 key check: in a Normal Probability Curve, roughly what percentage of scores lies within ±1 SD of the mean?",
+        "opts": [
+          "About 68.26% (roughly 68%)",
+          "About 10%",
+          "About 25%",
+          "About 99.9%"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 key check: what does a 'p-value' indicate in null hypothesis testing?",
+        "opts": [
+          "Probability of obtaining results at least as extreme as observed assuming the null hypothesis is true",
+          "Probability the researcher is a hero",
+          "Pass percentage of a school",
+          "Sample size"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 key check: why is 'Informed Consent' essential in research with human participants?",
+        "opts": [
+          "Participants understand purpose, procedures, risks/benefits, voluntariness, and withdrawal rights before agreeing",
+          "Forcing participation secretly",
+          "Hiding study risks",
+          "Skipping consent for children"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "68": [
+      {
+        "q": "Part 3 model review: what distinguishes 'Scientific Method' in research from casual opinion?",
+        "opts": [
+          "Systematic problem definition, empirical evidence, testable hypotheses, transparent procedures, and verification",
+          "Personal authority alone",
+          "Guessing without evidence",
+          "Ignoring contrary data"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 model review: what is the primary aim of 'Mixed-Methods Research'?",
+        "opts": [
+          "Combining quantitative and qualitative strands purposefully for complementary breadth and depth",
+          "Mixing two unrelated topics",
+          "Avoiding all data analysis",
+          "Skipping research questions"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 model review: what is the difference between a 'Directional' and 'Non-Directional' hypothesis?",
+        "opts": [
+          "Directional specifies the expected direction (e.g., A > B); non-directional predicts a difference/relation without specifying direction",
+          "Non-directional never uses statistics",
+          "Directional applies only to interviews",
+          "Both mean zero effect"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 model review: in experiments, how does 'Random Assignment' differ from 'Random Selection'?",
+        "opts": [
+          "Random assignment assigns participants to groups to balance pre-existing differences; random selection draws a sample from a population",
+          "Both mean choosing friends",
+          "Random selection is only for lab rats",
+          "Neither reduces bias"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 model review: what is 'Probability Sampling' characterized by?",
+        "opts": [
+          "Every population unit has a known, non-zero chance of selection, supporting statistical generalization",
+          "Picking convenience volunteers only",
+          "Zero sampling frame",
+          "Guessing sample size"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 model review: what does 'Test-Retest Reliability' assess?",
+        "opts": [
+          "Consistency/stability of scores from the same instrument across time",
+          "Whether a test has ten pages",
+          "Average class age",
+          "Exam hall lighting"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 model review: in item analysis, what does 'Item Difficulty (p)' indicate?",
+        "opts": [
+          "Proportion of examinees answering the item correctly",
+          "Cost of printing the paper",
+          "Length of the question stem",
+          "Number of test centers"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 model review: in a Normal Probability Curve, roughly what percentage of scores lies within ±1 SD of the mean?",
+        "opts": [
+          "About 68.26% (roughly 68%)",
+          "About 10%",
+          "About 25%",
+          "About 99.9%"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 model review: what does a 'p-value' indicate in null hypothesis testing?",
+        "opts": [
+          "Probability of obtaining results at least as extreme as observed assuming the null hypothesis is true",
+          "Probability the researcher is a hero",
+          "Pass percentage of a school",
+          "Sample size"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 model review: why is 'Informed Consent' essential in research with human participants?",
+        "opts": [
+          "Participants understand purpose, procedures, risks/benefits, voluntariness, and withdrawal rights before agreeing",
+          "Forcing participation secretly",
+          "Hiding study risks",
+          "Skipping consent for children"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "69": [
+      {
+        "q": "Part 3 practice check: what distinguishes 'Scientific Method' in research from casual opinion?",
+        "opts": [
+          "Systematic problem definition, empirical evidence, testable hypotheses, transparent procedures, and verification",
+          "Personal authority alone",
+          "Guessing without evidence",
+          "Ignoring contrary data"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 practice check: what is the primary aim of 'Mixed-Methods Research'?",
+        "opts": [
+          "Combining quantitative and qualitative strands purposefully for complementary breadth and depth",
+          "Mixing two unrelated topics",
+          "Avoiding all data analysis",
+          "Skipping research questions"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 practice check: what is the difference between a 'Directional' and 'Non-Directional' hypothesis?",
+        "opts": [
+          "Directional specifies the expected direction (e.g., A > B); non-directional predicts a difference/relation without specifying direction",
+          "Non-directional never uses statistics",
+          "Directional applies only to interviews",
+          "Both mean zero effect"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 practice check: in experiments, how does 'Random Assignment' differ from 'Random Selection'?",
+        "opts": [
+          "Random assignment assigns participants to groups to balance pre-existing differences; random selection draws a sample from a population",
+          "Both mean choosing friends",
+          "Random selection is only for lab rats",
+          "Neither reduces bias"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 practice check: what is 'Probability Sampling' characterized by?",
+        "opts": [
+          "Every population unit has a known, non-zero chance of selection, supporting statistical generalization",
+          "Picking convenience volunteers only",
+          "Zero sampling frame",
+          "Guessing sample size"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 practice check: what does 'Test-Retest Reliability' assess?",
+        "opts": [
+          "Consistency/stability of scores from the same instrument across time",
+          "Whether a test has ten pages",
+          "Average class age",
+          "Exam hall lighting"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 practice check: in item analysis, what does 'Item Difficulty (p)' indicate?",
+        "opts": [
+          "Proportion of examinees answering the item correctly",
+          "Cost of printing the paper",
+          "Length of the question stem",
+          "Number of test centers"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 practice check: in a Normal Probability Curve, roughly what percentage of scores lies within ±1 SD of the mean?",
+        "opts": [
+          "About 68.26% (roughly 68%)",
+          "About 10%",
+          "About 25%",
+          "About 99.9%"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 practice check: what does a 'p-value' indicate in null hypothesis testing?",
+        "opts": [
+          "Probability of obtaining results at least as extreme as observed assuming the null hypothesis is true",
+          "Probability the researcher is a hero",
+          "Pass percentage of a school",
+          "Sample size"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 practice check: why is 'Informed Consent' essential in research with human participants?",
+        "opts": [
+          "Participants understand purpose, procedures, risks/benefits, voluntariness, and withdrawal rights before agreeing",
+          "Forcing participation secretly",
+          "Hiding study risks",
+          "Skipping consent for children"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "70": [
+      {
+        "q": "Part 3 deep item: what distinguishes 'Scientific Method' in research from casual opinion?",
+        "opts": [
+          "Systematic problem definition, empirical evidence, testable hypotheses, transparent procedures, and verification",
+          "Personal authority alone",
+          "Guessing without evidence",
+          "Ignoring contrary data"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 deep item: what is the primary aim of 'Mixed-Methods Research'?",
+        "opts": [
+          "Combining quantitative and qualitative strands purposefully for complementary breadth and depth",
+          "Mixing two unrelated topics",
+          "Avoiding all data analysis",
+          "Skipping research questions"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 deep item: what is the difference between a 'Directional' and 'Non-Directional' hypothesis?",
+        "opts": [
+          "Directional specifies the expected direction (e.g., A > B); non-directional predicts a difference/relation without specifying direction",
+          "Non-directional never uses statistics",
+          "Directional applies only to interviews",
+          "Both mean zero effect"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 deep item: in experiments, how does 'Random Assignment' differ from 'Random Selection'?",
+        "opts": [
+          "Random assignment assigns participants to groups to balance pre-existing differences; random selection draws a sample from a population",
+          "Both mean choosing friends",
+          "Random selection is only for lab rats",
+          "Neither reduces bias"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 deep item: what is 'Probability Sampling' characterized by?",
+        "opts": [
+          "Every population unit has a known, non-zero chance of selection, supporting statistical generalization",
+          "Picking convenience volunteers only",
+          "Zero sampling frame",
+          "Guessing sample size"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 deep item: what does 'Test-Retest Reliability' assess?",
+        "opts": [
+          "Consistency/stability of scores from the same instrument across time",
+          "Whether a test has ten pages",
+          "Average class age",
+          "Exam hall lighting"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 deep item: in item analysis, what does 'Item Difficulty (p)' indicate?",
+        "opts": [
+          "Proportion of examinees answering the item correctly",
+          "Cost of printing the paper",
+          "Length of the question stem",
+          "Number of test centers"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 deep item: in a Normal Probability Curve, roughly what percentage of scores lies within ±1 SD of the mean?",
+        "opts": [
+          "About 68.26% (roughly 68%)",
+          "About 10%",
+          "About 25%",
+          "About 99.9%"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 deep item: what does a 'p-value' indicate in null hypothesis testing?",
+        "opts": [
+          "Probability of obtaining results at least as extreme as observed assuming the null hypothesis is true",
+          "Probability the researcher is a hero",
+          "Pass percentage of a school",
+          "Sample size"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 deep item: why is 'Informed Consent' essential in research with human participants?",
+        "opts": [
+          "Participants understand purpose, procedures, risks/benefits, voluntariness, and withdrawal rights before agreeing",
+          "Forcing participation secretly",
+          "Hiding study risks",
+          "Skipping consent for children"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "71": [
+      {
+        "q": "Part 3 focus drill: what distinguishes 'Scientific Method' in research from casual opinion?",
+        "opts": [
+          "Systematic problem definition, empirical evidence, testable hypotheses, transparent procedures, and verification",
+          "Personal authority alone",
+          "Guessing without evidence",
+          "Ignoring contrary data"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 focus drill: what is the primary aim of 'Mixed-Methods Research'?",
+        "opts": [
+          "Combining quantitative and qualitative strands purposefully for complementary breadth and depth",
+          "Mixing two unrelated topics",
+          "Avoiding all data analysis",
+          "Skipping research questions"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 focus drill: what is the difference between a 'Directional' and 'Non-Directional' hypothesis?",
+        "opts": [
+          "Directional specifies the expected direction (e.g., A > B); non-directional predicts a difference/relation without specifying direction",
+          "Non-directional never uses statistics",
+          "Directional applies only to interviews",
+          "Both mean zero effect"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 focus drill: in experiments, how does 'Random Assignment' differ from 'Random Selection'?",
+        "opts": [
+          "Random assignment assigns participants to groups to balance pre-existing differences; random selection draws a sample from a population",
+          "Both mean choosing friends",
+          "Random selection is only for lab rats",
+          "Neither reduces bias"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 focus drill: what is 'Probability Sampling' characterized by?",
+        "opts": [
+          "Every population unit has a known, non-zero chance of selection, supporting statistical generalization",
+          "Picking convenience volunteers only",
+          "Zero sampling frame",
+          "Guessing sample size"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 focus drill: what does 'Test-Retest Reliability' assess?",
+        "opts": [
+          "Consistency/stability of scores from the same instrument across time",
+          "Whether a test has ten pages",
+          "Average class age",
+          "Exam hall lighting"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 focus drill: in item analysis, what does 'Item Difficulty (p)' indicate?",
+        "opts": [
+          "Proportion of examinees answering the item correctly",
+          "Cost of printing the paper",
+          "Length of the question stem",
+          "Number of test centers"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 focus drill: in a Normal Probability Curve, roughly what percentage of scores lies within ±1 SD of the mean?",
+        "opts": [
+          "About 68.26% (roughly 68%)",
+          "About 10%",
+          "About 25%",
+          "About 99.9%"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 focus drill: what does a 'p-value' indicate in null hypothesis testing?",
+        "opts": [
+          "Probability of obtaining results at least as extreme as observed assuming the null hypothesis is true",
+          "Probability the researcher is a hero",
+          "Pass percentage of a school",
+          "Sample size"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 focus drill: why is 'Informed Consent' essential in research with human participants?",
+        "opts": [
+          "Participants understand purpose, procedures, risks/benefits, voluntariness, and withdrawal rights before agreeing",
+          "Forcing participation secretly",
+          "Hiding study risks",
+          "Skipping consent for children"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "72": [
+      {
+        "q": "Part 3 concept test: what distinguishes 'Scientific Method' in research from casual opinion?",
+        "opts": [
+          "Systematic problem definition, empirical evidence, testable hypotheses, transparent procedures, and verification",
+          "Personal authority alone",
+          "Guessing without evidence",
+          "Ignoring contrary data"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 concept test: what is the primary aim of 'Mixed-Methods Research'?",
+        "opts": [
+          "Combining quantitative and qualitative strands purposefully for complementary breadth and depth",
+          "Mixing two unrelated topics",
+          "Avoiding all data analysis",
+          "Skipping research questions"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 concept test: what is the difference between a 'Directional' and 'Non-Directional' hypothesis?",
+        "opts": [
+          "Directional specifies the expected direction (e.g., A > B); non-directional predicts a difference/relation without specifying direction",
+          "Non-directional never uses statistics",
+          "Directional applies only to interviews",
+          "Both mean zero effect"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 concept test: in experiments, how does 'Random Assignment' differ from 'Random Selection'?",
+        "opts": [
+          "Random assignment assigns participants to groups to balance pre-existing differences; random selection draws a sample from a population",
+          "Both mean choosing friends",
+          "Random selection is only for lab rats",
+          "Neither reduces bias"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 concept test: what is 'Probability Sampling' characterized by?",
+        "opts": [
+          "Every population unit has a known, non-zero chance of selection, supporting statistical generalization",
+          "Picking convenience volunteers only",
+          "Zero sampling frame",
+          "Guessing sample size"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 concept test: what does 'Test-Retest Reliability' assess?",
+        "opts": [
+          "Consistency/stability of scores from the same instrument across time",
+          "Whether a test has ten pages",
+          "Average class age",
+          "Exam hall lighting"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 concept test: in item analysis, what does 'Item Difficulty (p)' indicate?",
+        "opts": [
+          "Proportion of examinees answering the item correctly",
+          "Cost of printing the paper",
+          "Length of the question stem",
+          "Number of test centers"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 concept test: in a Normal Probability Curve, roughly what percentage of scores lies within ±1 SD of the mean?",
+        "opts": [
+          "About 68.26% (roughly 68%)",
+          "About 10%",
+          "About 25%",
+          "About 99.9%"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 concept test: what does a 'p-value' indicate in null hypothesis testing?",
+        "opts": [
+          "Probability of obtaining results at least as extreme as observed assuming the null hypothesis is true",
+          "Probability the researcher is a hero",
+          "Pass percentage of a school",
+          "Sample size"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 concept test: why is 'Informed Consent' essential in research with human participants?",
+        "opts": [
+          "Participants understand purpose, procedures, risks/benefits, voluntariness, and withdrawal rights before agreeing",
+          "Forcing participation secretly",
+          "Hiding study risks",
+          "Skipping consent for children"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "73": [
+      {
+        "q": "Part 3 analytical check: what distinguishes 'Scientific Method' in research from casual opinion?",
+        "opts": [
+          "Systematic problem definition, empirical evidence, testable hypotheses, transparent procedures, and verification",
+          "Personal authority alone",
+          "Guessing without evidence",
+          "Ignoring contrary data"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 analytical check: what is the primary aim of 'Mixed-Methods Research'?",
+        "opts": [
+          "Combining quantitative and qualitative strands purposefully for complementary breadth and depth",
+          "Mixing two unrelated topics",
+          "Avoiding all data analysis",
+          "Skipping research questions"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 analytical check: what is the difference between a 'Directional' and 'Non-Directional' hypothesis?",
+        "opts": [
+          "Directional specifies the expected direction (e.g., A > B); non-directional predicts a difference/relation without specifying direction",
+          "Non-directional never uses statistics",
+          "Directional applies only to interviews",
+          "Both mean zero effect"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 analytical check: in experiments, how does 'Random Assignment' differ from 'Random Selection'?",
+        "opts": [
+          "Random assignment assigns participants to groups to balance pre-existing differences; random selection draws a sample from a population",
+          "Both mean choosing friends",
+          "Random selection is only for lab rats",
+          "Neither reduces bias"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 analytical check: what is 'Probability Sampling' characterized by?",
+        "opts": [
+          "Every population unit has a known, non-zero chance of selection, supporting statistical generalization",
+          "Picking convenience volunteers only",
+          "Zero sampling frame",
+          "Guessing sample size"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 analytical check: what does 'Test-Retest Reliability' assess?",
+        "opts": [
+          "Consistency/stability of scores from the same instrument across time",
+          "Whether a test has ten pages",
+          "Average class age",
+          "Exam hall lighting"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 analytical check: in item analysis, what does 'Item Difficulty (p)' indicate?",
+        "opts": [
+          "Proportion of examinees answering the item correctly",
+          "Cost of printing the paper",
+          "Length of the question stem",
+          "Number of test centers"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 analytical check: in a Normal Probability Curve, roughly what percentage of scores lies within ±1 SD of the mean?",
+        "opts": [
+          "About 68.26% (roughly 68%)",
+          "About 10%",
+          "About 25%",
+          "About 99.9%"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 analytical check: what does a 'p-value' indicate in null hypothesis testing?",
+        "opts": [
+          "Probability of obtaining results at least as extreme as observed assuming the null hypothesis is true",
+          "Probability the researcher is a hero",
+          "Pass percentage of a school",
+          "Sample size"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 analytical check: why is 'Informed Consent' essential in research with human participants?",
+        "opts": [
+          "Participants understand purpose, procedures, risks/benefits, voluntariness, and withdrawal rights before agreeing",
+          "Forcing participation secretly",
+          "Hiding study risks",
+          "Skipping consent for children"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "74": [
+      {
+        "q": "Part 3 exam drill: what distinguishes 'Scientific Method' in research from casual opinion?",
+        "opts": [
+          "Systematic problem definition, empirical evidence, testable hypotheses, transparent procedures, and verification",
+          "Personal authority alone",
+          "Guessing without evidence",
+          "Ignoring contrary data"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 exam drill: what is the primary aim of 'Mixed-Methods Research'?",
+        "opts": [
+          "Combining quantitative and qualitative strands purposefully for complementary breadth and depth",
+          "Mixing two unrelated topics",
+          "Avoiding all data analysis",
+          "Skipping research questions"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 exam drill: what is the difference between a 'Directional' and 'Non-Directional' hypothesis?",
+        "opts": [
+          "Directional specifies the expected direction (e.g., A > B); non-directional predicts a difference/relation without specifying direction",
+          "Non-directional never uses statistics",
+          "Directional applies only to interviews",
+          "Both mean zero effect"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 exam drill: in experiments, how does 'Random Assignment' differ from 'Random Selection'?",
+        "opts": [
+          "Random assignment assigns participants to groups to balance pre-existing differences; random selection draws a sample from a population",
+          "Both mean choosing friends",
+          "Random selection is only for lab rats",
+          "Neither reduces bias"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 exam drill: what is 'Probability Sampling' characterized by?",
+        "opts": [
+          "Every population unit has a known, non-zero chance of selection, supporting statistical generalization",
+          "Picking convenience volunteers only",
+          "Zero sampling frame",
+          "Guessing sample size"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 exam drill: what does 'Test-Retest Reliability' assess?",
+        "opts": [
+          "Consistency/stability of scores from the same instrument across time",
+          "Whether a test has ten pages",
+          "Average class age",
+          "Exam hall lighting"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 exam drill: in item analysis, what does 'Item Difficulty (p)' indicate?",
+        "opts": [
+          "Proportion of examinees answering the item correctly",
+          "Cost of printing the paper",
+          "Length of the question stem",
+          "Number of test centers"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 exam drill: in a Normal Probability Curve, roughly what percentage of scores lies within ±1 SD of the mean?",
+        "opts": [
+          "About 68.26% (roughly 68%)",
+          "About 10%",
+          "About 25%",
+          "About 99.9%"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 exam drill: what does a 'p-value' indicate in null hypothesis testing?",
+        "opts": [
+          "Probability of obtaining results at least as extreme as observed assuming the null hypothesis is true",
+          "Probability the researcher is a hero",
+          "Pass percentage of a school",
+          "Sample size"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 exam drill: why is 'Informed Consent' essential in research with human participants?",
+        "opts": [
+          "Participants understand purpose, procedures, risks/benefits, voluntariness, and withdrawal rights before agreeing",
+          "Forcing participation secretly",
+          "Hiding study risks",
+          "Skipping consent for children"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "75": [
+      {
+        "q": "Part 3 final check: what distinguishes 'Scientific Method' in research from casual opinion?",
+        "opts": [
+          "Systematic problem definition, empirical evidence, testable hypotheses, transparent procedures, and verification",
+          "Personal authority alone",
+          "Guessing without evidence",
+          "Ignoring contrary data"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 final check: what is the primary aim of 'Mixed-Methods Research'?",
+        "opts": [
+          "Combining quantitative and qualitative strands purposefully for complementary breadth and depth",
+          "Mixing two unrelated topics",
+          "Avoiding all data analysis",
+          "Skipping research questions"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 final check: what is the difference between a 'Directional' and 'Non-Directional' hypothesis?",
+        "opts": [
+          "Directional specifies the expected direction (e.g., A > B); non-directional predicts a difference/relation without specifying direction",
+          "Non-directional never uses statistics",
+          "Directional applies only to interviews",
+          "Both mean zero effect"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 final check: in experiments, how does 'Random Assignment' differ from 'Random Selection'?",
+        "opts": [
+          "Random assignment assigns participants to groups to balance pre-existing differences; random selection draws a sample from a population",
+          "Both mean choosing friends",
+          "Random selection is only for lab rats",
+          "Neither reduces bias"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 final check: what is 'Probability Sampling' characterized by?",
+        "opts": [
+          "Every population unit has a known, non-zero chance of selection, supporting statistical generalization",
+          "Picking convenience volunteers only",
+          "Zero sampling frame",
+          "Guessing sample size"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 final check: what does 'Test-Retest Reliability' assess?",
+        "opts": [
+          "Consistency/stability of scores from the same instrument across time",
+          "Whether a test has ten pages",
+          "Average class age",
+          "Exam hall lighting"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 final check: in item analysis, what does 'Item Difficulty (p)' indicate?",
+        "opts": [
+          "Proportion of examinees answering the item correctly",
+          "Cost of printing the paper",
+          "Length of the question stem",
+          "Number of test centers"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 final check: in a Normal Probability Curve, roughly what percentage of scores lies within ±1 SD of the mean?",
+        "opts": [
+          "About 68.26% (roughly 68%)",
+          "About 10%",
+          "About 25%",
+          "About 99.9%"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 final check: what does a 'p-value' indicate in null hypothesis testing?",
+        "opts": [
+          "Probability of obtaining results at least as extreme as observed assuming the null hypothesis is true",
+          "Probability the researcher is a hero",
+          "Pass percentage of a school",
+          "Sample size"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 final check: why is 'Informed Consent' essential in research with human participants?",
+        "opts": [
+          "Participants understand purpose, procedures, risks/benefits, voluntariness, and withdrawal rights before agreeing",
+          "Forcing participation secretly",
+          "Hiding study risks",
+          "Skipping consent for children"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ]
+  }
+}

@@ -1,0 +1,2808 @@
+{
+  "app": "RKS study (UGC/NET/JRF)",
+  "paperKey": "paper2_education",
+  "unitNumber": 3,
+  "unitTitle": "Education Unit 3 — Part 3 (Sets 51–75)",
+  "sets": {
+    "51": [
+      {
+        "q": "Part 3 concept check: how does 'Maturation' differ from 'Learning' in developmental psychology?",
+        "opts": [
+          "Maturation reflects biologically guided readiness/unfolding, whereas learning reflects relatively lasting change from experience/practice",
+          "Both mean forgetting old memories",
+          "Learning happens only in sleep",
+          "Maturation happens only after age forty"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 concept check: what does the 'Cephalocaudal' developmental trend describe?",
+        "opts": [
+          "Growth and motor control progressing from head downward toward feet",
+          "From spine outward to fingers",
+          "From fingers inward to shoulder",
+          "Randomly across organs"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 concept check: what does the 'Proximodistal' developmental trend describe?",
+        "opts": [
+          "Development progressing from central axis of the body outward toward limbs/extremities",
+          "From toes up to neck",
+          "From left ear to right ear",
+          "From age sixty backward"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 concept check: in Erik Erikson's theory, what is the central conflict of adolescence?",
+        "opts": [
+          "Identity vs. Role Confusion",
+          "Trust vs. Mistrust",
+          "Generativity vs. Stagnation",
+          "Autonomy vs. Shame"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 concept check: in Piaget's theory, what does 'Conservation' mean?",
+        "opts": [
+          "Understanding that quantity/mass/volume stays constant despite changes in shape or arrangement",
+          "Saving paper in exams",
+          "Memorizing formulas",
+          "Counting fingers"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 concept check: in Vygotsky's theory, what is the 'Zone of Proximal Development (ZPD)'?",
+        "opts": [
+          "What a learner can achieve with skilled guidance/scaffolding beyond unassisted independent performance",
+          "A school playground zone",
+          "A memory test score",
+          "A forgetting curve"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 concept check: what is 'Scaffolding' in constructivist teaching?",
+        "opts": [
+          "Temporary, adaptive support gradually withdrawn as learner independence grows",
+          "Permanent answer key on the board",
+          "Punishing errors in class",
+          "Ignoring learner questions"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 concept check: what is 'Extinction' in classical conditioning?",
+        "opts": [
+          "Gradual weakening of a conditioned response when CS appears repeatedly without UCS",
+          "Permanent loss of vision",
+          "Instant mastery of a skill",
+          "Rewarding every mistake"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 concept check: which reinforcement schedule yields steady high responding and strong resistance to extinction?",
+        "opts": [
+          "Variable-ratio schedule",
+          "Fixed one-time reward",
+          "Random punishment",
+          "Zero feedback"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 concept check: what is 'Self-Efficacy' in Albert Bandura's social cognitive theory?",
+        "opts": [
+          "Belief in one's capability to organize and execute actions needed for a task or goal",
+          "General popularity alone",
+          "Inherited eye color",
+          "Height in centimeters"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "52": [
+      {
+        "q": "Part 3 exam focus: how does 'Maturation' differ from 'Learning' in developmental psychology?",
+        "opts": [
+          "Maturation reflects biologically guided readiness/unfolding, whereas learning reflects relatively lasting change from experience/practice",
+          "Both mean forgetting old memories",
+          "Learning happens only in sleep",
+          "Maturation happens only after age forty"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 exam focus: what does the 'Cephalocaudal' developmental trend describe?",
+        "opts": [
+          "Growth and motor control progressing from head downward toward feet",
+          "From spine outward to fingers",
+          "From fingers inward to shoulder",
+          "Randomly across organs"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 exam focus: what does the 'Proximodistal' developmental trend describe?",
+        "opts": [
+          "Development progressing from central axis of the body outward toward limbs/extremities",
+          "From toes up to neck",
+          "From left ear to right ear",
+          "From age sixty backward"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 exam focus: in Erik Erikson's theory, what is the central conflict of adolescence?",
+        "opts": [
+          "Identity vs. Role Confusion",
+          "Trust vs. Mistrust",
+          "Generativity vs. Stagnation",
+          "Autonomy vs. Shame"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 exam focus: in Piaget's theory, what does 'Conservation' mean?",
+        "opts": [
+          "Understanding that quantity/mass/volume stays constant despite changes in shape or arrangement",
+          "Saving paper in exams",
+          "Memorizing formulas",
+          "Counting fingers"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 exam focus: in Vygotsky's theory, what is the 'Zone of Proximal Development (ZPD)'?",
+        "opts": [
+          "What a learner can achieve with skilled guidance/scaffolding beyond unassisted independent performance",
+          "A school playground zone",
+          "A memory test score",
+          "A forgetting curve"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 exam focus: what is 'Scaffolding' in constructivist teaching?",
+        "opts": [
+          "Temporary, adaptive support gradually withdrawn as learner independence grows",
+          "Permanent answer key on the board",
+          "Punishing errors in class",
+          "Ignoring learner questions"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 exam focus: what is 'Extinction' in classical conditioning?",
+        "opts": [
+          "Gradual weakening of a conditioned response when CS appears repeatedly without UCS",
+          "Permanent loss of vision",
+          "Instant mastery of a skill",
+          "Rewarding every mistake"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 exam focus: which reinforcement schedule yields steady high responding and strong resistance to extinction?",
+        "opts": [
+          "Variable-ratio schedule",
+          "Fixed one-time reward",
+          "Random punishment",
+          "Zero feedback"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 exam focus: what is 'Self-Efficacy' in Albert Bandura's social cognitive theory?",
+        "opts": [
+          "Belief in one's capability to organize and execute actions needed for a task or goal",
+          "General popularity alone",
+          "Inherited eye color",
+          "Height in centimeters"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "53": [
+      {
+        "q": "Part 3 application check: how does 'Maturation' differ from 'Learning' in developmental psychology?",
+        "opts": [
+          "Maturation reflects biologically guided readiness/unfolding, whereas learning reflects relatively lasting change from experience/practice",
+          "Both mean forgetting old memories",
+          "Learning happens only in sleep",
+          "Maturation happens only after age forty"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 application check: what does the 'Cephalocaudal' developmental trend describe?",
+        "opts": [
+          "Growth and motor control progressing from head downward toward feet",
+          "From spine outward to fingers",
+          "From fingers inward to shoulder",
+          "Randomly across organs"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 application check: what does the 'Proximodistal' developmental trend describe?",
+        "opts": [
+          "Development progressing from central axis of the body outward toward limbs/extremities",
+          "From toes up to neck",
+          "From left ear to right ear",
+          "From age sixty backward"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 application check: in Erik Erikson's theory, what is the central conflict of adolescence?",
+        "opts": [
+          "Identity vs. Role Confusion",
+          "Trust vs. Mistrust",
+          "Generativity vs. Stagnation",
+          "Autonomy vs. Shame"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 application check: in Piaget's theory, what does 'Conservation' mean?",
+        "opts": [
+          "Understanding that quantity/mass/volume stays constant despite changes in shape or arrangement",
+          "Saving paper in exams",
+          "Memorizing formulas",
+          "Counting fingers"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 application check: in Vygotsky's theory, what is the 'Zone of Proximal Development (ZPD)'?",
+        "opts": [
+          "What a learner can achieve with skilled guidance/scaffolding beyond unassisted independent performance",
+          "A school playground zone",
+          "A memory test score",
+          "A forgetting curve"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 application check: what is 'Scaffolding' in constructivist teaching?",
+        "opts": [
+          "Temporary, adaptive support gradually withdrawn as learner independence grows",
+          "Permanent answer key on the board",
+          "Punishing errors in class",
+          "Ignoring learner questions"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 application check: what is 'Extinction' in classical conditioning?",
+        "opts": [
+          "Gradual weakening of a conditioned response when CS appears repeatedly without UCS",
+          "Permanent loss of vision",
+          "Instant mastery of a skill",
+          "Rewarding every mistake"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 application check: which reinforcement schedule yields steady high responding and strong resistance to extinction?",
+        "opts": [
+          "Variable-ratio schedule",
+          "Fixed one-time reward",
+          "Random punishment",
+          "Zero feedback"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 application check: what is 'Self-Efficacy' in Albert Bandura's social cognitive theory?",
+        "opts": [
+          "Belief in one's capability to organize and execute actions needed for a task or goal",
+          "General popularity alone",
+          "Inherited eye color",
+          "Height in centimeters"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "54": [
+      {
+        "q": "Part 3 theory review: how does 'Maturation' differ from 'Learning' in developmental psychology?",
+        "opts": [
+          "Maturation reflects biologically guided readiness/unfolding, whereas learning reflects relatively lasting change from experience/practice",
+          "Both mean forgetting old memories",
+          "Learning happens only in sleep",
+          "Maturation happens only after age forty"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 theory review: what does the 'Cephalocaudal' developmental trend describe?",
+        "opts": [
+          "Growth and motor control progressing from head downward toward feet",
+          "From spine outward to fingers",
+          "From fingers inward to shoulder",
+          "Randomly across organs"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 theory review: what does the 'Proximodistal' developmental trend describe?",
+        "opts": [
+          "Development progressing from central axis of the body outward toward limbs/extremities",
+          "From toes up to neck",
+          "From left ear to right ear",
+          "From age sixty backward"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 theory review: in Erik Erikson's theory, what is the central conflict of adolescence?",
+        "opts": [
+          "Identity vs. Role Confusion",
+          "Trust vs. Mistrust",
+          "Generativity vs. Stagnation",
+          "Autonomy vs. Shame"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 theory review: in Piaget's theory, what does 'Conservation' mean?",
+        "opts": [
+          "Understanding that quantity/mass/volume stays constant despite changes in shape or arrangement",
+          "Saving paper in exams",
+          "Memorizing formulas",
+          "Counting fingers"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 theory review: in Vygotsky's theory, what is the 'Zone of Proximal Development (ZPD)'?",
+        "opts": [
+          "What a learner can achieve with skilled guidance/scaffolding beyond unassisted independent performance",
+          "A school playground zone",
+          "A memory test score",
+          "A forgetting curve"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 theory review: what is 'Scaffolding' in constructivist teaching?",
+        "opts": [
+          "Temporary, adaptive support gradually withdrawn as learner independence grows",
+          "Permanent answer key on the board",
+          "Punishing errors in class",
+          "Ignoring learner questions"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 theory review: what is 'Extinction' in classical conditioning?",
+        "opts": [
+          "Gradual weakening of a conditioned response when CS appears repeatedly without UCS",
+          "Permanent loss of vision",
+          "Instant mastery of a skill",
+          "Rewarding every mistake"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 theory review: which reinforcement schedule yields steady high responding and strong resistance to extinction?",
+        "opts": [
+          "Variable-ratio schedule",
+          "Fixed one-time reward",
+          "Random punishment",
+          "Zero feedback"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 theory review: what is 'Self-Efficacy' in Albert Bandura's social cognitive theory?",
+        "opts": [
+          "Belief in one's capability to organize and execute actions needed for a task or goal",
+          "General popularity alone",
+          "Inherited eye color",
+          "Height in centimeters"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "55": [
+      {
+        "q": "Part 3 distinction item: how does 'Maturation' differ from 'Learning' in developmental psychology?",
+        "opts": [
+          "Maturation reflects biologically guided readiness/unfolding, whereas learning reflects relatively lasting change from experience/practice",
+          "Both mean forgetting old memories",
+          "Learning happens only in sleep",
+          "Maturation happens only after age forty"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 distinction item: what does the 'Cephalocaudal' developmental trend describe?",
+        "opts": [
+          "Growth and motor control progressing from head downward toward feet",
+          "From spine outward to fingers",
+          "From fingers inward to shoulder",
+          "Randomly across organs"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 distinction item: what does the 'Proximodistal' developmental trend describe?",
+        "opts": [
+          "Development progressing from central axis of the body outward toward limbs/extremities",
+          "From toes up to neck",
+          "From left ear to right ear",
+          "From age sixty backward"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 distinction item: in Erik Erikson's theory, what is the central conflict of adolescence?",
+        "opts": [
+          "Identity vs. Role Confusion",
+          "Trust vs. Mistrust",
+          "Generativity vs. Stagnation",
+          "Autonomy vs. Shame"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 distinction item: in Piaget's theory, what does 'Conservation' mean?",
+        "opts": [
+          "Understanding that quantity/mass/volume stays constant despite changes in shape or arrangement",
+          "Saving paper in exams",
+          "Memorizing formulas",
+          "Counting fingers"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 distinction item: in Vygotsky's theory, what is the 'Zone of Proximal Development (ZPD)'?",
+        "opts": [
+          "What a learner can achieve with skilled guidance/scaffolding beyond unassisted independent performance",
+          "A school playground zone",
+          "A memory test score",
+          "A forgetting curve"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 distinction item: what is 'Scaffolding' in constructivist teaching?",
+        "opts": [
+          "Temporary, adaptive support gradually withdrawn as learner independence grows",
+          "Permanent answer key on the board",
+          "Punishing errors in class",
+          "Ignoring learner questions"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 distinction item: what is 'Extinction' in classical conditioning?",
+        "opts": [
+          "Gradual weakening of a conditioned response when CS appears repeatedly without UCS",
+          "Permanent loss of vision",
+          "Instant mastery of a skill",
+          "Rewarding every mistake"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 distinction item: which reinforcement schedule yields steady high responding and strong resistance to extinction?",
+        "opts": [
+          "Variable-ratio schedule",
+          "Fixed one-time reward",
+          "Random punishment",
+          "Zero feedback"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 distinction item: what is 'Self-Efficacy' in Albert Bandura's social cognitive theory?",
+        "opts": [
+          "Belief in one's capability to organize and execute actions needed for a task or goal",
+          "General popularity alone",
+          "Inherited eye color",
+          "Height in centimeters"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "56": [
+      {
+        "q": "Part 3 classroom link: how does 'Maturation' differ from 'Learning' in developmental psychology?",
+        "opts": [
+          "Maturation reflects biologically guided readiness/unfolding, whereas learning reflects relatively lasting change from experience/practice",
+          "Both mean forgetting old memories",
+          "Learning happens only in sleep",
+          "Maturation happens only after age forty"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 classroom link: what does the 'Cephalocaudal' developmental trend describe?",
+        "opts": [
+          "Growth and motor control progressing from head downward toward feet",
+          "From spine outward to fingers",
+          "From fingers inward to shoulder",
+          "Randomly across organs"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 classroom link: what does the 'Proximodistal' developmental trend describe?",
+        "opts": [
+          "Development progressing from central axis of the body outward toward limbs/extremities",
+          "From toes up to neck",
+          "From left ear to right ear",
+          "From age sixty backward"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 classroom link: in Erik Erikson's theory, what is the central conflict of adolescence?",
+        "opts": [
+          "Identity vs. Role Confusion",
+          "Trust vs. Mistrust",
+          "Generativity vs. Stagnation",
+          "Autonomy vs. Shame"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 classroom link: in Piaget's theory, what does 'Conservation' mean?",
+        "opts": [
+          "Understanding that quantity/mass/volume stays constant despite changes in shape or arrangement",
+          "Saving paper in exams",
+          "Memorizing formulas",
+          "Counting fingers"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 classroom link: in Vygotsky's theory, what is the 'Zone of Proximal Development (ZPD)'?",
+        "opts": [
+          "What a learner can achieve with skilled guidance/scaffolding beyond unassisted independent performance",
+          "A school playground zone",
+          "A memory test score",
+          "A forgetting curve"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 classroom link: what is 'Scaffolding' in constructivist teaching?",
+        "opts": [
+          "Temporary, adaptive support gradually withdrawn as learner independence grows",
+          "Permanent answer key on the board",
+          "Punishing errors in class",
+          "Ignoring learner questions"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 classroom link: what is 'Extinction' in classical conditioning?",
+        "opts": [
+          "Gradual weakening of a conditioned response when CS appears repeatedly without UCS",
+          "Permanent loss of vision",
+          "Instant mastery of a skill",
+          "Rewarding every mistake"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 classroom link: which reinforcement schedule yields steady high responding and strong resistance to extinction?",
+        "opts": [
+          "Variable-ratio schedule",
+          "Fixed one-time reward",
+          "Random punishment",
+          "Zero feedback"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 classroom link: what is 'Self-Efficacy' in Albert Bandura's social cognitive theory?",
+        "opts": [
+          "Belief in one's capability to organize and execute actions needed for a task or goal",
+          "General popularity alone",
+          "Inherited eye color",
+          "Height in centimeters"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "57": [
+      {
+        "q": "Part 3 foundation check: how does 'Maturation' differ from 'Learning' in developmental psychology?",
+        "opts": [
+          "Maturation reflects biologically guided readiness/unfolding, whereas learning reflects relatively lasting change from experience/practice",
+          "Both mean forgetting old memories",
+          "Learning happens only in sleep",
+          "Maturation happens only after age forty"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 foundation check: what does the 'Cephalocaudal' developmental trend describe?",
+        "opts": [
+          "Growth and motor control progressing from head downward toward feet",
+          "From spine outward to fingers",
+          "From fingers inward to shoulder",
+          "Randomly across organs"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 foundation check: what does the 'Proximodistal' developmental trend describe?",
+        "opts": [
+          "Development progressing from central axis of the body outward toward limbs/extremities",
+          "From toes up to neck",
+          "From left ear to right ear",
+          "From age sixty backward"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 foundation check: in Erik Erikson's theory, what is the central conflict of adolescence?",
+        "opts": [
+          "Identity vs. Role Confusion",
+          "Trust vs. Mistrust",
+          "Generativity vs. Stagnation",
+          "Autonomy vs. Shame"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 foundation check: in Piaget's theory, what does 'Conservation' mean?",
+        "opts": [
+          "Understanding that quantity/mass/volume stays constant despite changes in shape or arrangement",
+          "Saving paper in exams",
+          "Memorizing formulas",
+          "Counting fingers"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 foundation check: in Vygotsky's theory, what is the 'Zone of Proximal Development (ZPD)'?",
+        "opts": [
+          "What a learner can achieve with skilled guidance/scaffolding beyond unassisted independent performance",
+          "A school playground zone",
+          "A memory test score",
+          "A forgetting curve"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 foundation check: what is 'Scaffolding' in constructivist teaching?",
+        "opts": [
+          "Temporary, adaptive support gradually withdrawn as learner independence grows",
+          "Permanent answer key on the board",
+          "Punishing errors in class",
+          "Ignoring learner questions"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 foundation check: what is 'Extinction' in classical conditioning?",
+        "opts": [
+          "Gradual weakening of a conditioned response when CS appears repeatedly without UCS",
+          "Permanent loss of vision",
+          "Instant mastery of a skill",
+          "Rewarding every mistake"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 foundation check: which reinforcement schedule yields steady high responding and strong resistance to extinction?",
+        "opts": [
+          "Variable-ratio schedule",
+          "Fixed one-time reward",
+          "Random punishment",
+          "Zero feedback"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 foundation check: what is 'Self-Efficacy' in Albert Bandura's social cognitive theory?",
+        "opts": [
+          "Belief in one's capability to organize and execute actions needed for a task or goal",
+          "General popularity alone",
+          "Inherited eye color",
+          "Height in centimeters"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "58": [
+      {
+        "q": "Part 3 recall test: how does 'Maturation' differ from 'Learning' in developmental psychology?",
+        "opts": [
+          "Maturation reflects biologically guided readiness/unfolding, whereas learning reflects relatively lasting change from experience/practice",
+          "Both mean forgetting old memories",
+          "Learning happens only in sleep",
+          "Maturation happens only after age forty"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 recall test: what does the 'Cephalocaudal' developmental trend describe?",
+        "opts": [
+          "Growth and motor control progressing from head downward toward feet",
+          "From spine outward to fingers",
+          "From fingers inward to shoulder",
+          "Randomly across organs"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 recall test: what does the 'Proximodistal' developmental trend describe?",
+        "opts": [
+          "Development progressing from central axis of the body outward toward limbs/extremities",
+          "From toes up to neck",
+          "From left ear to right ear",
+          "From age sixty backward"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 recall test: in Erik Erikson's theory, what is the central conflict of adolescence?",
+        "opts": [
+          "Identity vs. Role Confusion",
+          "Trust vs. Mistrust",
+          "Generativity vs. Stagnation",
+          "Autonomy vs. Shame"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 recall test: in Piaget's theory, what does 'Conservation' mean?",
+        "opts": [
+          "Understanding that quantity/mass/volume stays constant despite changes in shape or arrangement",
+          "Saving paper in exams",
+          "Memorizing formulas",
+          "Counting fingers"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 recall test: in Vygotsky's theory, what is the 'Zone of Proximal Development (ZPD)'?",
+        "opts": [
+          "What a learner can achieve with skilled guidance/scaffolding beyond unassisted independent performance",
+          "A school playground zone",
+          "A memory test score",
+          "A forgetting curve"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 recall test: what is 'Scaffolding' in constructivist teaching?",
+        "opts": [
+          "Temporary, adaptive support gradually withdrawn as learner independence grows",
+          "Permanent answer key on the board",
+          "Punishing errors in class",
+          "Ignoring learner questions"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 recall test: what is 'Extinction' in classical conditioning?",
+        "opts": [
+          "Gradual weakening of a conditioned response when CS appears repeatedly without UCS",
+          "Permanent loss of vision",
+          "Instant mastery of a skill",
+          "Rewarding every mistake"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 recall test: which reinforcement schedule yields steady high responding and strong resistance to extinction?",
+        "opts": [
+          "Variable-ratio schedule",
+          "Fixed one-time reward",
+          "Random punishment",
+          "Zero feedback"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 recall test: what is 'Self-Efficacy' in Albert Bandura's social cognitive theory?",
+        "opts": [
+          "Belief in one's capability to organize and execute actions needed for a task or goal",
+          "General popularity alone",
+          "Inherited eye color",
+          "Height in centimeters"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "59": [
+      {
+        "q": "Part 3 revision set: how does 'Maturation' differ from 'Learning' in developmental psychology?",
+        "opts": [
+          "Maturation reflects biologically guided readiness/unfolding, whereas learning reflects relatively lasting change from experience/practice",
+          "Both mean forgetting old memories",
+          "Learning happens only in sleep",
+          "Maturation happens only after age forty"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 revision set: what does the 'Cephalocaudal' developmental trend describe?",
+        "opts": [
+          "Growth and motor control progressing from head downward toward feet",
+          "From spine outward to fingers",
+          "From fingers inward to shoulder",
+          "Randomly across organs"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 revision set: what does the 'Proximodistal' developmental trend describe?",
+        "opts": [
+          "Development progressing from central axis of the body outward toward limbs/extremities",
+          "From toes up to neck",
+          "From left ear to right ear",
+          "From age sixty backward"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 revision set: in Erik Erikson's theory, what is the central conflict of adolescence?",
+        "opts": [
+          "Identity vs. Role Confusion",
+          "Trust vs. Mistrust",
+          "Generativity vs. Stagnation",
+          "Autonomy vs. Shame"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 revision set: in Piaget's theory, what does 'Conservation' mean?",
+        "opts": [
+          "Understanding that quantity/mass/volume stays constant despite changes in shape or arrangement",
+          "Saving paper in exams",
+          "Memorizing formulas",
+          "Counting fingers"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 revision set: in Vygotsky's theory, what is the 'Zone of Proximal Development (ZPD)'?",
+        "opts": [
+          "What a learner can achieve with skilled guidance/scaffolding beyond unassisted independent performance",
+          "A school playground zone",
+          "A memory test score",
+          "A forgetting curve"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 revision set: what is 'Scaffolding' in constructivist teaching?",
+        "opts": [
+          "Temporary, adaptive support gradually withdrawn as learner independence grows",
+          "Permanent answer key on the board",
+          "Punishing errors in class",
+          "Ignoring learner questions"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 revision set: what is 'Extinction' in classical conditioning?",
+        "opts": [
+          "Gradual weakening of a conditioned response when CS appears repeatedly without UCS",
+          "Permanent loss of vision",
+          "Instant mastery of a skill",
+          "Rewarding every mistake"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 revision set: which reinforcement schedule yields steady high responding and strong resistance to extinction?",
+        "opts": [
+          "Variable-ratio schedule",
+          "Fixed one-time reward",
+          "Random punishment",
+          "Zero feedback"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 revision set: what is 'Self-Efficacy' in Albert Bandura's social cognitive theory?",
+        "opts": [
+          "Belief in one's capability to organize and execute actions needed for a task or goal",
+          "General popularity alone",
+          "Inherited eye color",
+          "Height in centimeters"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "60": [
+      {
+        "q": "Part 3 JRF drill: how does 'Maturation' differ from 'Learning' in developmental psychology?",
+        "opts": [
+          "Maturation reflects biologically guided readiness/unfolding, whereas learning reflects relatively lasting change from experience/practice",
+          "Both mean forgetting old memories",
+          "Learning happens only in sleep",
+          "Maturation happens only after age forty"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 JRF drill: what does the 'Cephalocaudal' developmental trend describe?",
+        "opts": [
+          "Growth and motor control progressing from head downward toward feet",
+          "From spine outward to fingers",
+          "From fingers inward to shoulder",
+          "Randomly across organs"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 JRF drill: what does the 'Proximodistal' developmental trend describe?",
+        "opts": [
+          "Development progressing from central axis of the body outward toward limbs/extremities",
+          "From toes up to neck",
+          "From left ear to right ear",
+          "From age sixty backward"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 JRF drill: in Erik Erikson's theory, what is the central conflict of adolescence?",
+        "opts": [
+          "Identity vs. Role Confusion",
+          "Trust vs. Mistrust",
+          "Generativity vs. Stagnation",
+          "Autonomy vs. Shame"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 JRF drill: in Piaget's theory, what does 'Conservation' mean?",
+        "opts": [
+          "Understanding that quantity/mass/volume stays constant despite changes in shape or arrangement",
+          "Saving paper in exams",
+          "Memorizing formulas",
+          "Counting fingers"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 JRF drill: in Vygotsky's theory, what is the 'Zone of Proximal Development (ZPD)'?",
+        "opts": [
+          "What a learner can achieve with skilled guidance/scaffolding beyond unassisted independent performance",
+          "A school playground zone",
+          "A memory test score",
+          "A forgetting curve"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 JRF drill: what is 'Scaffolding' in constructivist teaching?",
+        "opts": [
+          "Temporary, adaptive support gradually withdrawn as learner independence grows",
+          "Permanent answer key on the board",
+          "Punishing errors in class",
+          "Ignoring learner questions"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 JRF drill: what is 'Extinction' in classical conditioning?",
+        "opts": [
+          "Gradual weakening of a conditioned response when CS appears repeatedly without UCS",
+          "Permanent loss of vision",
+          "Instant mastery of a skill",
+          "Rewarding every mistake"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 JRF drill: which reinforcement schedule yields steady high responding and strong resistance to extinction?",
+        "opts": [
+          "Variable-ratio schedule",
+          "Fixed one-time reward",
+          "Random punishment",
+          "Zero feedback"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 JRF drill: what is 'Self-Efficacy' in Albert Bandura's social cognitive theory?",
+        "opts": [
+          "Belief in one's capability to organize and execute actions needed for a task or goal",
+          "General popularity alone",
+          "Inherited eye color",
+          "Height in centimeters"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "61": [
+      {
+        "q": "Part 3 mastery item: how does 'Maturation' differ from 'Learning' in developmental psychology?",
+        "opts": [
+          "Maturation reflects biologically guided readiness/unfolding, whereas learning reflects relatively lasting change from experience/practice",
+          "Both mean forgetting old memories",
+          "Learning happens only in sleep",
+          "Maturation happens only after age forty"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 mastery item: what does the 'Cephalocaudal' developmental trend describe?",
+        "opts": [
+          "Growth and motor control progressing from head downward toward feet",
+          "From spine outward to fingers",
+          "From fingers inward to shoulder",
+          "Randomly across organs"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 mastery item: what does the 'Proximodistal' developmental trend describe?",
+        "opts": [
+          "Development progressing from central axis of the body outward toward limbs/extremities",
+          "From toes up to neck",
+          "From left ear to right ear",
+          "From age sixty backward"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 mastery item: in Erik Erikson's theory, what is the central conflict of adolescence?",
+        "opts": [
+          "Identity vs. Role Confusion",
+          "Trust vs. Mistrust",
+          "Generativity vs. Stagnation",
+          "Autonomy vs. Shame"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 mastery item: in Piaget's theory, what does 'Conservation' mean?",
+        "opts": [
+          "Understanding that quantity/mass/volume stays constant despite changes in shape or arrangement",
+          "Saving paper in exams",
+          "Memorizing formulas",
+          "Counting fingers"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 mastery item: in Vygotsky's theory, what is the 'Zone of Proximal Development (ZPD)'?",
+        "opts": [
+          "What a learner can achieve with skilled guidance/scaffolding beyond unassisted independent performance",
+          "A school playground zone",
+          "A memory test score",
+          "A forgetting curve"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 mastery item: what is 'Scaffolding' in constructivist teaching?",
+        "opts": [
+          "Temporary, adaptive support gradually withdrawn as learner independence grows",
+          "Permanent answer key on the board",
+          "Punishing errors in class",
+          "Ignoring learner questions"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 mastery item: what is 'Extinction' in classical conditioning?",
+        "opts": [
+          "Gradual weakening of a conditioned response when CS appears repeatedly without UCS",
+          "Permanent loss of vision",
+          "Instant mastery of a skill",
+          "Rewarding every mistake"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 mastery item: which reinforcement schedule yields steady high responding and strong resistance to extinction?",
+        "opts": [
+          "Variable-ratio schedule",
+          "Fixed one-time reward",
+          "Random punishment",
+          "Zero feedback"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 mastery item: what is 'Self-Efficacy' in Albert Bandura's social cognitive theory?",
+        "opts": [
+          "Belief in one's capability to organize and execute actions needed for a task or goal",
+          "General popularity alone",
+          "Inherited eye color",
+          "Height in centimeters"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "62": [
+      {
+        "q": "Part 3 synthesis check: how does 'Maturation' differ from 'Learning' in developmental psychology?",
+        "opts": [
+          "Maturation reflects biologically guided readiness/unfolding, whereas learning reflects relatively lasting change from experience/practice",
+          "Both mean forgetting old memories",
+          "Learning happens only in sleep",
+          "Maturation happens only after age forty"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 synthesis check: what does the 'Cephalocaudal' developmental trend describe?",
+        "opts": [
+          "Growth and motor control progressing from head downward toward feet",
+          "From spine outward to fingers",
+          "From fingers inward to shoulder",
+          "Randomly across organs"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 synthesis check: what does the 'Proximodistal' developmental trend describe?",
+        "opts": [
+          "Development progressing from central axis of the body outward toward limbs/extremities",
+          "From toes up to neck",
+          "From left ear to right ear",
+          "From age sixty backward"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 synthesis check: in Erik Erikson's theory, what is the central conflict of adolescence?",
+        "opts": [
+          "Identity vs. Role Confusion",
+          "Trust vs. Mistrust",
+          "Generativity vs. Stagnation",
+          "Autonomy vs. Shame"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 synthesis check: in Piaget's theory, what does 'Conservation' mean?",
+        "opts": [
+          "Understanding that quantity/mass/volume stays constant despite changes in shape or arrangement",
+          "Saving paper in exams",
+          "Memorizing formulas",
+          "Counting fingers"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 synthesis check: in Vygotsky's theory, what is the 'Zone of Proximal Development (ZPD)'?",
+        "opts": [
+          "What a learner can achieve with skilled guidance/scaffolding beyond unassisted independent performance",
+          "A school playground zone",
+          "A memory test score",
+          "A forgetting curve"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 synthesis check: what is 'Scaffolding' in constructivist teaching?",
+        "opts": [
+          "Temporary, adaptive support gradually withdrawn as learner independence grows",
+          "Permanent answer key on the board",
+          "Punishing errors in class",
+          "Ignoring learner questions"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 synthesis check: what is 'Extinction' in classical conditioning?",
+        "opts": [
+          "Gradual weakening of a conditioned response when CS appears repeatedly without UCS",
+          "Permanent loss of vision",
+          "Instant mastery of a skill",
+          "Rewarding every mistake"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 synthesis check: which reinforcement schedule yields steady high responding and strong resistance to extinction?",
+        "opts": [
+          "Variable-ratio schedule",
+          "Fixed one-time reward",
+          "Random punishment",
+          "Zero feedback"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 synthesis check: what is 'Self-Efficacy' in Albert Bandura's social cognitive theory?",
+        "opts": [
+          "Belief in one's capability to organize and execute actions needed for a task or goal",
+          "General popularity alone",
+          "Inherited eye color",
+          "Height in centimeters"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "63": [
+      {
+        "q": "Part 3 framework drill: how does 'Maturation' differ from 'Learning' in developmental psychology?",
+        "opts": [
+          "Maturation reflects biologically guided readiness/unfolding, whereas learning reflects relatively lasting change from experience/practice",
+          "Both mean forgetting old memories",
+          "Learning happens only in sleep",
+          "Maturation happens only after age forty"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 framework drill: what does the 'Cephalocaudal' developmental trend describe?",
+        "opts": [
+          "Growth and motor control progressing from head downward toward feet",
+          "From spine outward to fingers",
+          "From fingers inward to shoulder",
+          "Randomly across organs"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 framework drill: what does the 'Proximodistal' developmental trend describe?",
+        "opts": [
+          "Development progressing from central axis of the body outward toward limbs/extremities",
+          "From toes up to neck",
+          "From left ear to right ear",
+          "From age sixty backward"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 framework drill: in Erik Erikson's theory, what is the central conflict of adolescence?",
+        "opts": [
+          "Identity vs. Role Confusion",
+          "Trust vs. Mistrust",
+          "Generativity vs. Stagnation",
+          "Autonomy vs. Shame"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 framework drill: in Piaget's theory, what does 'Conservation' mean?",
+        "opts": [
+          "Understanding that quantity/mass/volume stays constant despite changes in shape or arrangement",
+          "Saving paper in exams",
+          "Memorizing formulas",
+          "Counting fingers"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 framework drill: in Vygotsky's theory, what is the 'Zone of Proximal Development (ZPD)'?",
+        "opts": [
+          "What a learner can achieve with skilled guidance/scaffolding beyond unassisted independent performance",
+          "A school playground zone",
+          "A memory test score",
+          "A forgetting curve"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 framework drill: what is 'Scaffolding' in constructivist teaching?",
+        "opts": [
+          "Temporary, adaptive support gradually withdrawn as learner independence grows",
+          "Permanent answer key on the board",
+          "Punishing errors in class",
+          "Ignoring learner questions"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 framework drill: what is 'Extinction' in classical conditioning?",
+        "opts": [
+          "Gradual weakening of a conditioned response when CS appears repeatedly without UCS",
+          "Permanent loss of vision",
+          "Instant mastery of a skill",
+          "Rewarding every mistake"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 framework drill: which reinforcement schedule yields steady high responding and strong resistance to extinction?",
+        "opts": [
+          "Variable-ratio schedule",
+          "Fixed one-time reward",
+          "Random punishment",
+          "Zero feedback"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 framework drill: what is 'Self-Efficacy' in Albert Bandura's social cognitive theory?",
+        "opts": [
+          "Belief in one's capability to organize and execute actions needed for a task or goal",
+          "General popularity alone",
+          "Inherited eye color",
+          "Height in centimeters"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "64": [
+      {
+        "q": "Part 3 precision item: how does 'Maturation' differ from 'Learning' in developmental psychology?",
+        "opts": [
+          "Maturation reflects biologically guided readiness/unfolding, whereas learning reflects relatively lasting change from experience/practice",
+          "Both mean forgetting old memories",
+          "Learning happens only in sleep",
+          "Maturation happens only after age forty"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 precision item: what does the 'Cephalocaudal' developmental trend describe?",
+        "opts": [
+          "Growth and motor control progressing from head downward toward feet",
+          "From spine outward to fingers",
+          "From fingers inward to shoulder",
+          "Randomly across organs"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 precision item: what does the 'Proximodistal' developmental trend describe?",
+        "opts": [
+          "Development progressing from central axis of the body outward toward limbs/extremities",
+          "From toes up to neck",
+          "From left ear to right ear",
+          "From age sixty backward"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 precision item: in Erik Erikson's theory, what is the central conflict of adolescence?",
+        "opts": [
+          "Identity vs. Role Confusion",
+          "Trust vs. Mistrust",
+          "Generativity vs. Stagnation",
+          "Autonomy vs. Shame"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 precision item: in Piaget's theory, what does 'Conservation' mean?",
+        "opts": [
+          "Understanding that quantity/mass/volume stays constant despite changes in shape or arrangement",
+          "Saving paper in exams",
+          "Memorizing formulas",
+          "Counting fingers"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 precision item: in Vygotsky's theory, what is the 'Zone of Proximal Development (ZPD)'?",
+        "opts": [
+          "What a learner can achieve with skilled guidance/scaffolding beyond unassisted independent performance",
+          "A school playground zone",
+          "A memory test score",
+          "A forgetting curve"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 precision item: what is 'Scaffolding' in constructivist teaching?",
+        "opts": [
+          "Temporary, adaptive support gradually withdrawn as learner independence grows",
+          "Permanent answer key on the board",
+          "Punishing errors in class",
+          "Ignoring learner questions"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 precision item: what is 'Extinction' in classical conditioning?",
+        "opts": [
+          "Gradual weakening of a conditioned response when CS appears repeatedly without UCS",
+          "Permanent loss of vision",
+          "Instant mastery of a skill",
+          "Rewarding every mistake"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 precision item: which reinforcement schedule yields steady high responding and strong resistance to extinction?",
+        "opts": [
+          "Variable-ratio schedule",
+          "Fixed one-time reward",
+          "Random punishment",
+          "Zero feedback"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 precision item: what is 'Self-Efficacy' in Albert Bandura's social cognitive theory?",
+        "opts": [
+          "Belief in one's capability to organize and execute actions needed for a task or goal",
+          "General popularity alone",
+          "Inherited eye color",
+          "Height in centimeters"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "65": [
+      {
+        "q": "Part 3 applied scenario: how does 'Maturation' differ from 'Learning' in developmental psychology?",
+        "opts": [
+          "Maturation reflects biologically guided readiness/unfolding, whereas learning reflects relatively lasting change from experience/practice",
+          "Both mean forgetting old memories",
+          "Learning happens only in sleep",
+          "Maturation happens only after age forty"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 applied scenario: what does the 'Cephalocaudal' developmental trend describe?",
+        "opts": [
+          "Growth and motor control progressing from head downward toward feet",
+          "From spine outward to fingers",
+          "From fingers inward to shoulder",
+          "Randomly across organs"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 applied scenario: what does the 'Proximodistal' developmental trend describe?",
+        "opts": [
+          "Development progressing from central axis of the body outward toward limbs/extremities",
+          "From toes up to neck",
+          "From left ear to right ear",
+          "From age sixty backward"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 applied scenario: in Erik Erikson's theory, what is the central conflict of adolescence?",
+        "opts": [
+          "Identity vs. Role Confusion",
+          "Trust vs. Mistrust",
+          "Generativity vs. Stagnation",
+          "Autonomy vs. Shame"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 applied scenario: in Piaget's theory, what does 'Conservation' mean?",
+        "opts": [
+          "Understanding that quantity/mass/volume stays constant despite changes in shape or arrangement",
+          "Saving paper in exams",
+          "Memorizing formulas",
+          "Counting fingers"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 applied scenario: in Vygotsky's theory, what is the 'Zone of Proximal Development (ZPD)'?",
+        "opts": [
+          "What a learner can achieve with skilled guidance/scaffolding beyond unassisted independent performance",
+          "A school playground zone",
+          "A memory test score",
+          "A forgetting curve"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 applied scenario: what is 'Scaffolding' in constructivist teaching?",
+        "opts": [
+          "Temporary, adaptive support gradually withdrawn as learner independence grows",
+          "Permanent answer key on the board",
+          "Punishing errors in class",
+          "Ignoring learner questions"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 applied scenario: what is 'Extinction' in classical conditioning?",
+        "opts": [
+          "Gradual weakening of a conditioned response when CS appears repeatedly without UCS",
+          "Permanent loss of vision",
+          "Instant mastery of a skill",
+          "Rewarding every mistake"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 applied scenario: which reinforcement schedule yields steady high responding and strong resistance to extinction?",
+        "opts": [
+          "Variable-ratio schedule",
+          "Fixed one-time reward",
+          "Random punishment",
+          "Zero feedback"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 applied scenario: what is 'Self-Efficacy' in Albert Bandura's social cognitive theory?",
+        "opts": [
+          "Belief in one's capability to organize and execute actions needed for a task or goal",
+          "General popularity alone",
+          "Inherited eye color",
+          "Height in centimeters"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "66": [
+      {
+        "q": "Part 3 comparison item: how does 'Maturation' differ from 'Learning' in developmental psychology?",
+        "opts": [
+          "Maturation reflects biologically guided readiness/unfolding, whereas learning reflects relatively lasting change from experience/practice",
+          "Both mean forgetting old memories",
+          "Learning happens only in sleep",
+          "Maturation happens only after age forty"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 comparison item: what does the 'Cephalocaudal' developmental trend describe?",
+        "opts": [
+          "Growth and motor control progressing from head downward toward feet",
+          "From spine outward to fingers",
+          "From fingers inward to shoulder",
+          "Randomly across organs"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 comparison item: what does the 'Proximodistal' developmental trend describe?",
+        "opts": [
+          "Development progressing from central axis of the body outward toward limbs/extremities",
+          "From toes up to neck",
+          "From left ear to right ear",
+          "From age sixty backward"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 comparison item: in Erik Erikson's theory, what is the central conflict of adolescence?",
+        "opts": [
+          "Identity vs. Role Confusion",
+          "Trust vs. Mistrust",
+          "Generativity vs. Stagnation",
+          "Autonomy vs. Shame"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 comparison item: in Piaget's theory, what does 'Conservation' mean?",
+        "opts": [
+          "Understanding that quantity/mass/volume stays constant despite changes in shape or arrangement",
+          "Saving paper in exams",
+          "Memorizing formulas",
+          "Counting fingers"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 comparison item: in Vygotsky's theory, what is the 'Zone of Proximal Development (ZPD)'?",
+        "opts": [
+          "What a learner can achieve with skilled guidance/scaffolding beyond unassisted independent performance",
+          "A school playground zone",
+          "A memory test score",
+          "A forgetting curve"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 comparison item: what is 'Scaffolding' in constructivist teaching?",
+        "opts": [
+          "Temporary, adaptive support gradually withdrawn as learner independence grows",
+          "Permanent answer key on the board",
+          "Punishing errors in class",
+          "Ignoring learner questions"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 comparison item: what is 'Extinction' in classical conditioning?",
+        "opts": [
+          "Gradual weakening of a conditioned response when CS appears repeatedly without UCS",
+          "Permanent loss of vision",
+          "Instant mastery of a skill",
+          "Rewarding every mistake"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 comparison item: which reinforcement schedule yields steady high responding and strong resistance to extinction?",
+        "opts": [
+          "Variable-ratio schedule",
+          "Fixed one-time reward",
+          "Random punishment",
+          "Zero feedback"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 comparison item: what is 'Self-Efficacy' in Albert Bandura's social cognitive theory?",
+        "opts": [
+          "Belief in one's capability to organize and execute actions needed for a task or goal",
+          "General popularity alone",
+          "Inherited eye color",
+          "Height in centimeters"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "67": [
+      {
+        "q": "Part 3 key check: how does 'Maturation' differ from 'Learning' in developmental psychology?",
+        "opts": [
+          "Maturation reflects biologically guided readiness/unfolding, whereas learning reflects relatively lasting change from experience/practice",
+          "Both mean forgetting old memories",
+          "Learning happens only in sleep",
+          "Maturation happens only after age forty"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 key check: what does the 'Cephalocaudal' developmental trend describe?",
+        "opts": [
+          "Growth and motor control progressing from head downward toward feet",
+          "From spine outward to fingers",
+          "From fingers inward to shoulder",
+          "Randomly across organs"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 key check: what does the 'Proximodistal' developmental trend describe?",
+        "opts": [
+          "Development progressing from central axis of the body outward toward limbs/extremities",
+          "From toes up to neck",
+          "From left ear to right ear",
+          "From age sixty backward"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 key check: in Erik Erikson's theory, what is the central conflict of adolescence?",
+        "opts": [
+          "Identity vs. Role Confusion",
+          "Trust vs. Mistrust",
+          "Generativity vs. Stagnation",
+          "Autonomy vs. Shame"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 key check: in Piaget's theory, what does 'Conservation' mean?",
+        "opts": [
+          "Understanding that quantity/mass/volume stays constant despite changes in shape or arrangement",
+          "Saving paper in exams",
+          "Memorizing formulas",
+          "Counting fingers"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 key check: in Vygotsky's theory, what is the 'Zone of Proximal Development (ZPD)'?",
+        "opts": [
+          "What a learner can achieve with skilled guidance/scaffolding beyond unassisted independent performance",
+          "A school playground zone",
+          "A memory test score",
+          "A forgetting curve"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 key check: what is 'Scaffolding' in constructivist teaching?",
+        "opts": [
+          "Temporary, adaptive support gradually withdrawn as learner independence grows",
+          "Permanent answer key on the board",
+          "Punishing errors in class",
+          "Ignoring learner questions"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 key check: what is 'Extinction' in classical conditioning?",
+        "opts": [
+          "Gradual weakening of a conditioned response when CS appears repeatedly without UCS",
+          "Permanent loss of vision",
+          "Instant mastery of a skill",
+          "Rewarding every mistake"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 key check: which reinforcement schedule yields steady high responding and strong resistance to extinction?",
+        "opts": [
+          "Variable-ratio schedule",
+          "Fixed one-time reward",
+          "Random punishment",
+          "Zero feedback"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 key check: what is 'Self-Efficacy' in Albert Bandura's social cognitive theory?",
+        "opts": [
+          "Belief in one's capability to organize and execute actions needed for a task or goal",
+          "General popularity alone",
+          "Inherited eye color",
+          "Height in centimeters"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "68": [
+      {
+        "q": "Part 3 model review: how does 'Maturation' differ from 'Learning' in developmental psychology?",
+        "opts": [
+          "Maturation reflects biologically guided readiness/unfolding, whereas learning reflects relatively lasting change from experience/practice",
+          "Both mean forgetting old memories",
+          "Learning happens only in sleep",
+          "Maturation happens only after age forty"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 model review: what does the 'Cephalocaudal' developmental trend describe?",
+        "opts": [
+          "Growth and motor control progressing from head downward toward feet",
+          "From spine outward to fingers",
+          "From fingers inward to shoulder",
+          "Randomly across organs"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 model review: what does the 'Proximodistal' developmental trend describe?",
+        "opts": [
+          "Development progressing from central axis of the body outward toward limbs/extremities",
+          "From toes up to neck",
+          "From left ear to right ear",
+          "From age sixty backward"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 model review: in Erik Erikson's theory, what is the central conflict of adolescence?",
+        "opts": [
+          "Identity vs. Role Confusion",
+          "Trust vs. Mistrust",
+          "Generativity vs. Stagnation",
+          "Autonomy vs. Shame"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 model review: in Piaget's theory, what does 'Conservation' mean?",
+        "opts": [
+          "Understanding that quantity/mass/volume stays constant despite changes in shape or arrangement",
+          "Saving paper in exams",
+          "Memorizing formulas",
+          "Counting fingers"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 model review: in Vygotsky's theory, what is the 'Zone of Proximal Development (ZPD)'?",
+        "opts": [
+          "What a learner can achieve with skilled guidance/scaffolding beyond unassisted independent performance",
+          "A school playground zone",
+          "A memory test score",
+          "A forgetting curve"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 model review: what is 'Scaffolding' in constructivist teaching?",
+        "opts": [
+          "Temporary, adaptive support gradually withdrawn as learner independence grows",
+          "Permanent answer key on the board",
+          "Punishing errors in class",
+          "Ignoring learner questions"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 model review: what is 'Extinction' in classical conditioning?",
+        "opts": [
+          "Gradual weakening of a conditioned response when CS appears repeatedly without UCS",
+          "Permanent loss of vision",
+          "Instant mastery of a skill",
+          "Rewarding every mistake"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 model review: which reinforcement schedule yields steady high responding and strong resistance to extinction?",
+        "opts": [
+          "Variable-ratio schedule",
+          "Fixed one-time reward",
+          "Random punishment",
+          "Zero feedback"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 model review: what is 'Self-Efficacy' in Albert Bandura's social cognitive theory?",
+        "opts": [
+          "Belief in one's capability to organize and execute actions needed for a task or goal",
+          "General popularity alone",
+          "Inherited eye color",
+          "Height in centimeters"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "69": [
+      {
+        "q": "Part 3 practice check: how does 'Maturation' differ from 'Learning' in developmental psychology?",
+        "opts": [
+          "Maturation reflects biologically guided readiness/unfolding, whereas learning reflects relatively lasting change from experience/practice",
+          "Both mean forgetting old memories",
+          "Learning happens only in sleep",
+          "Maturation happens only after age forty"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 practice check: what does the 'Cephalocaudal' developmental trend describe?",
+        "opts": [
+          "Growth and motor control progressing from head downward toward feet",
+          "From spine outward to fingers",
+          "From fingers inward to shoulder",
+          "Randomly across organs"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 practice check: what does the 'Proximodistal' developmental trend describe?",
+        "opts": [
+          "Development progressing from central axis of the body outward toward limbs/extremities",
+          "From toes up to neck",
+          "From left ear to right ear",
+          "From age sixty backward"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 practice check: in Erik Erikson's theory, what is the central conflict of adolescence?",
+        "opts": [
+          "Identity vs. Role Confusion",
+          "Trust vs. Mistrust",
+          "Generativity vs. Stagnation",
+          "Autonomy vs. Shame"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 practice check: in Piaget's theory, what does 'Conservation' mean?",
+        "opts": [
+          "Understanding that quantity/mass/volume stays constant despite changes in shape or arrangement",
+          "Saving paper in exams",
+          "Memorizing formulas",
+          "Counting fingers"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 practice check: in Vygotsky's theory, what is the 'Zone of Proximal Development (ZPD)'?",
+        "opts": [
+          "What a learner can achieve with skilled guidance/scaffolding beyond unassisted independent performance",
+          "A school playground zone",
+          "A memory test score",
+          "A forgetting curve"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 practice check: what is 'Scaffolding' in constructivist teaching?",
+        "opts": [
+          "Temporary, adaptive support gradually withdrawn as learner independence grows",
+          "Permanent answer key on the board",
+          "Punishing errors in class",
+          "Ignoring learner questions"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 practice check: what is 'Extinction' in classical conditioning?",
+        "opts": [
+          "Gradual weakening of a conditioned response when CS appears repeatedly without UCS",
+          "Permanent loss of vision",
+          "Instant mastery of a skill",
+          "Rewarding every mistake"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 practice check: which reinforcement schedule yields steady high responding and strong resistance to extinction?",
+        "opts": [
+          "Variable-ratio schedule",
+          "Fixed one-time reward",
+          "Random punishment",
+          "Zero feedback"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 practice check: what is 'Self-Efficacy' in Albert Bandura's social cognitive theory?",
+        "opts": [
+          "Belief in one's capability to organize and execute actions needed for a task or goal",
+          "General popularity alone",
+          "Inherited eye color",
+          "Height in centimeters"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "70": [
+      {
+        "q": "Part 3 deep item: how does 'Maturation' differ from 'Learning' in developmental psychology?",
+        "opts": [
+          "Maturation reflects biologically guided readiness/unfolding, whereas learning reflects relatively lasting change from experience/practice",
+          "Both mean forgetting old memories",
+          "Learning happens only in sleep",
+          "Maturation happens only after age forty"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 deep item: what does the 'Cephalocaudal' developmental trend describe?",
+        "opts": [
+          "Growth and motor control progressing from head downward toward feet",
+          "From spine outward to fingers",
+          "From fingers inward to shoulder",
+          "Randomly across organs"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 deep item: what does the 'Proximodistal' developmental trend describe?",
+        "opts": [
+          "Development progressing from central axis of the body outward toward limbs/extremities",
+          "From toes up to neck",
+          "From left ear to right ear",
+          "From age sixty backward"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 deep item: in Erik Erikson's theory, what is the central conflict of adolescence?",
+        "opts": [
+          "Identity vs. Role Confusion",
+          "Trust vs. Mistrust",
+          "Generativity vs. Stagnation",
+          "Autonomy vs. Shame"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 deep item: in Piaget's theory, what does 'Conservation' mean?",
+        "opts": [
+          "Understanding that quantity/mass/volume stays constant despite changes in shape or arrangement",
+          "Saving paper in exams",
+          "Memorizing formulas",
+          "Counting fingers"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 deep item: in Vygotsky's theory, what is the 'Zone of Proximal Development (ZPD)'?",
+        "opts": [
+          "What a learner can achieve with skilled guidance/scaffolding beyond unassisted independent performance",
+          "A school playground zone",
+          "A memory test score",
+          "A forgetting curve"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 deep item: what is 'Scaffolding' in constructivist teaching?",
+        "opts": [
+          "Temporary, adaptive support gradually withdrawn as learner independence grows",
+          "Permanent answer key on the board",
+          "Punishing errors in class",
+          "Ignoring learner questions"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 deep item: what is 'Extinction' in classical conditioning?",
+        "opts": [
+          "Gradual weakening of a conditioned response when CS appears repeatedly without UCS",
+          "Permanent loss of vision",
+          "Instant mastery of a skill",
+          "Rewarding every mistake"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 deep item: which reinforcement schedule yields steady high responding and strong resistance to extinction?",
+        "opts": [
+          "Variable-ratio schedule",
+          "Fixed one-time reward",
+          "Random punishment",
+          "Zero feedback"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 deep item: what is 'Self-Efficacy' in Albert Bandura's social cognitive theory?",
+        "opts": [
+          "Belief in one's capability to organize and execute actions needed for a task or goal",
+          "General popularity alone",
+          "Inherited eye color",
+          "Height in centimeters"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "71": [
+      {
+        "q": "Part 3 focus drill: how does 'Maturation' differ from 'Learning' in developmental psychology?",
+        "opts": [
+          "Maturation reflects biologically guided readiness/unfolding, whereas learning reflects relatively lasting change from experience/practice",
+          "Both mean forgetting old memories",
+          "Learning happens only in sleep",
+          "Maturation happens only after age forty"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 focus drill: what does the 'Cephalocaudal' developmental trend describe?",
+        "opts": [
+          "Growth and motor control progressing from head downward toward feet",
+          "From spine outward to fingers",
+          "From fingers inward to shoulder",
+          "Randomly across organs"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 focus drill: what does the 'Proximodistal' developmental trend describe?",
+        "opts": [
+          "Development progressing from central axis of the body outward toward limbs/extremities",
+          "From toes up to neck",
+          "From left ear to right ear",
+          "From age sixty backward"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 focus drill: in Erik Erikson's theory, what is the central conflict of adolescence?",
+        "opts": [
+          "Identity vs. Role Confusion",
+          "Trust vs. Mistrust",
+          "Generativity vs. Stagnation",
+          "Autonomy vs. Shame"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 focus drill: in Piaget's theory, what does 'Conservation' mean?",
+        "opts": [
+          "Understanding that quantity/mass/volume stays constant despite changes in shape or arrangement",
+          "Saving paper in exams",
+          "Memorizing formulas",
+          "Counting fingers"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 focus drill: in Vygotsky's theory, what is the 'Zone of Proximal Development (ZPD)'?",
+        "opts": [
+          "What a learner can achieve with skilled guidance/scaffolding beyond unassisted independent performance",
+          "A school playground zone",
+          "A memory test score",
+          "A forgetting curve"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 focus drill: what is 'Scaffolding' in constructivist teaching?",
+        "opts": [
+          "Temporary, adaptive support gradually withdrawn as learner independence grows",
+          "Permanent answer key on the board",
+          "Punishing errors in class",
+          "Ignoring learner questions"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 focus drill: what is 'Extinction' in classical conditioning?",
+        "opts": [
+          "Gradual weakening of a conditioned response when CS appears repeatedly without UCS",
+          "Permanent loss of vision",
+          "Instant mastery of a skill",
+          "Rewarding every mistake"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 focus drill: which reinforcement schedule yields steady high responding and strong resistance to extinction?",
+        "opts": [
+          "Variable-ratio schedule",
+          "Fixed one-time reward",
+          "Random punishment",
+          "Zero feedback"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 focus drill: what is 'Self-Efficacy' in Albert Bandura's social cognitive theory?",
+        "opts": [
+          "Belief in one's capability to organize and execute actions needed for a task or goal",
+          "General popularity alone",
+          "Inherited eye color",
+          "Height in centimeters"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "72": [
+      {
+        "q": "Part 3 concept test: how does 'Maturation' differ from 'Learning' in developmental psychology?",
+        "opts": [
+          "Maturation reflects biologically guided readiness/unfolding, whereas learning reflects relatively lasting change from experience/practice",
+          "Both mean forgetting old memories",
+          "Learning happens only in sleep",
+          "Maturation happens only after age forty"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 concept test: what does the 'Cephalocaudal' developmental trend describe?",
+        "opts": [
+          "Growth and motor control progressing from head downward toward feet",
+          "From spine outward to fingers",
+          "From fingers inward to shoulder",
+          "Randomly across organs"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 concept test: what does the 'Proximodistal' developmental trend describe?",
+        "opts": [
+          "Development progressing from central axis of the body outward toward limbs/extremities",
+          "From toes up to neck",
+          "From left ear to right ear",
+          "From age sixty backward"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 concept test: in Erik Erikson's theory, what is the central conflict of adolescence?",
+        "opts": [
+          "Identity vs. Role Confusion",
+          "Trust vs. Mistrust",
+          "Generativity vs. Stagnation",
+          "Autonomy vs. Shame"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 concept test: in Piaget's theory, what does 'Conservation' mean?",
+        "opts": [
+          "Understanding that quantity/mass/volume stays constant despite changes in shape or arrangement",
+          "Saving paper in exams",
+          "Memorizing formulas",
+          "Counting fingers"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 concept test: in Vygotsky's theory, what is the 'Zone of Proximal Development (ZPD)'?",
+        "opts": [
+          "What a learner can achieve with skilled guidance/scaffolding beyond unassisted independent performance",
+          "A school playground zone",
+          "A memory test score",
+          "A forgetting curve"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 concept test: what is 'Scaffolding' in constructivist teaching?",
+        "opts": [
+          "Temporary, adaptive support gradually withdrawn as learner independence grows",
+          "Permanent answer key on the board",
+          "Punishing errors in class",
+          "Ignoring learner questions"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 concept test: what is 'Extinction' in classical conditioning?",
+        "opts": [
+          "Gradual weakening of a conditioned response when CS appears repeatedly without UCS",
+          "Permanent loss of vision",
+          "Instant mastery of a skill",
+          "Rewarding every mistake"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 concept test: which reinforcement schedule yields steady high responding and strong resistance to extinction?",
+        "opts": [
+          "Variable-ratio schedule",
+          "Fixed one-time reward",
+          "Random punishment",
+          "Zero feedback"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 concept test: what is 'Self-Efficacy' in Albert Bandura's social cognitive theory?",
+        "opts": [
+          "Belief in one's capability to organize and execute actions needed for a task or goal",
+          "General popularity alone",
+          "Inherited eye color",
+          "Height in centimeters"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "73": [
+      {
+        "q": "Part 3 analytical check: how does 'Maturation' differ from 'Learning' in developmental psychology?",
+        "opts": [
+          "Maturation reflects biologically guided readiness/unfolding, whereas learning reflects relatively lasting change from experience/practice",
+          "Both mean forgetting old memories",
+          "Learning happens only in sleep",
+          "Maturation happens only after age forty"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 analytical check: what does the 'Cephalocaudal' developmental trend describe?",
+        "opts": [
+          "Growth and motor control progressing from head downward toward feet",
+          "From spine outward to fingers",
+          "From fingers inward to shoulder",
+          "Randomly across organs"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 analytical check: what does the 'Proximodistal' developmental trend describe?",
+        "opts": [
+          "Development progressing from central axis of the body outward toward limbs/extremities",
+          "From toes up to neck",
+          "From left ear to right ear",
+          "From age sixty backward"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 analytical check: in Erik Erikson's theory, what is the central conflict of adolescence?",
+        "opts": [
+          "Identity vs. Role Confusion",
+          "Trust vs. Mistrust",
+          "Generativity vs. Stagnation",
+          "Autonomy vs. Shame"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 analytical check: in Piaget's theory, what does 'Conservation' mean?",
+        "opts": [
+          "Understanding that quantity/mass/volume stays constant despite changes in shape or arrangement",
+          "Saving paper in exams",
+          "Memorizing formulas",
+          "Counting fingers"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 analytical check: in Vygotsky's theory, what is the 'Zone of Proximal Development (ZPD)'?",
+        "opts": [
+          "What a learner can achieve with skilled guidance/scaffolding beyond unassisted independent performance",
+          "A school playground zone",
+          "A memory test score",
+          "A forgetting curve"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 analytical check: what is 'Scaffolding' in constructivist teaching?",
+        "opts": [
+          "Temporary, adaptive support gradually withdrawn as learner independence grows",
+          "Permanent answer key on the board",
+          "Punishing errors in class",
+          "Ignoring learner questions"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 analytical check: what is 'Extinction' in classical conditioning?",
+        "opts": [
+          "Gradual weakening of a conditioned response when CS appears repeatedly without UCS",
+          "Permanent loss of vision",
+          "Instant mastery of a skill",
+          "Rewarding every mistake"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 analytical check: which reinforcement schedule yields steady high responding and strong resistance to extinction?",
+        "opts": [
+          "Variable-ratio schedule",
+          "Fixed one-time reward",
+          "Random punishment",
+          "Zero feedback"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 analytical check: what is 'Self-Efficacy' in Albert Bandura's social cognitive theory?",
+        "opts": [
+          "Belief in one's capability to organize and execute actions needed for a task or goal",
+          "General popularity alone",
+          "Inherited eye color",
+          "Height in centimeters"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "74": [
+      {
+        "q": "Part 3 exam drill: how does 'Maturation' differ from 'Learning' in developmental psychology?",
+        "opts": [
+          "Maturation reflects biologically guided readiness/unfolding, whereas learning reflects relatively lasting change from experience/practice",
+          "Both mean forgetting old memories",
+          "Learning happens only in sleep",
+          "Maturation happens only after age forty"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 exam drill: what does the 'Cephalocaudal' developmental trend describe?",
+        "opts": [
+          "Growth and motor control progressing from head downward toward feet",
+          "From spine outward to fingers",
+          "From fingers inward to shoulder",
+          "Randomly across organs"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 exam drill: what does the 'Proximodistal' developmental trend describe?",
+        "opts": [
+          "Development progressing from central axis of the body outward toward limbs/extremities",
+          "From toes up to neck",
+          "From left ear to right ear",
+          "From age sixty backward"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 exam drill: in Erik Erikson's theory, what is the central conflict of adolescence?",
+        "opts": [
+          "Identity vs. Role Confusion",
+          "Trust vs. Mistrust",
+          "Generativity vs. Stagnation",
+          "Autonomy vs. Shame"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 exam drill: in Piaget's theory, what does 'Conservation' mean?",
+        "opts": [
+          "Understanding that quantity/mass/volume stays constant despite changes in shape or arrangement",
+          "Saving paper in exams",
+          "Memorizing formulas",
+          "Counting fingers"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 exam drill: in Vygotsky's theory, what is the 'Zone of Proximal Development (ZPD)'?",
+        "opts": [
+          "What a learner can achieve with skilled guidance/scaffolding beyond unassisted independent performance",
+          "A school playground zone",
+          "A memory test score",
+          "A forgetting curve"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 exam drill: what is 'Scaffolding' in constructivist teaching?",
+        "opts": [
+          "Temporary, adaptive support gradually withdrawn as learner independence grows",
+          "Permanent answer key on the board",
+          "Punishing errors in class",
+          "Ignoring learner questions"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 exam drill: what is 'Extinction' in classical conditioning?",
+        "opts": [
+          "Gradual weakening of a conditioned response when CS appears repeatedly without UCS",
+          "Permanent loss of vision",
+          "Instant mastery of a skill",
+          "Rewarding every mistake"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 exam drill: which reinforcement schedule yields steady high responding and strong resistance to extinction?",
+        "opts": [
+          "Variable-ratio schedule",
+          "Fixed one-time reward",
+          "Random punishment",
+          "Zero feedback"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 exam drill: what is 'Self-Efficacy' in Albert Bandura's social cognitive theory?",
+        "opts": [
+          "Belief in one's capability to organize and execute actions needed for a task or goal",
+          "General popularity alone",
+          "Inherited eye color",
+          "Height in centimeters"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "75": [
+      {
+        "q": "Part 3 final check: how does 'Maturation' differ from 'Learning' in developmental psychology?",
+        "opts": [
+          "Maturation reflects biologically guided readiness/unfolding, whereas learning reflects relatively lasting change from experience/practice",
+          "Both mean forgetting old memories",
+          "Learning happens only in sleep",
+          "Maturation happens only after age forty"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 final check: what does the 'Cephalocaudal' developmental trend describe?",
+        "opts": [
+          "Growth and motor control progressing from head downward toward feet",
+          "From spine outward to fingers",
+          "From fingers inward to shoulder",
+          "Randomly across organs"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 final check: what does the 'Proximodistal' developmental trend describe?",
+        "opts": [
+          "Development progressing from central axis of the body outward toward limbs/extremities",
+          "From toes up to neck",
+          "From left ear to right ear",
+          "From age sixty backward"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 final check: in Erik Erikson's theory, what is the central conflict of adolescence?",
+        "opts": [
+          "Identity vs. Role Confusion",
+          "Trust vs. Mistrust",
+          "Generativity vs. Stagnation",
+          "Autonomy vs. Shame"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 final check: in Piaget's theory, what does 'Conservation' mean?",
+        "opts": [
+          "Understanding that quantity/mass/volume stays constant despite changes in shape or arrangement",
+          "Saving paper in exams",
+          "Memorizing formulas",
+          "Counting fingers"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 final check: in Vygotsky's theory, what is the 'Zone of Proximal Development (ZPD)'?",
+        "opts": [
+          "What a learner can achieve with skilled guidance/scaffolding beyond unassisted independent performance",
+          "A school playground zone",
+          "A memory test score",
+          "A forgetting curve"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 final check: what is 'Scaffolding' in constructivist teaching?",
+        "opts": [
+          "Temporary, adaptive support gradually withdrawn as learner independence grows",
+          "Permanent answer key on the board",
+          "Punishing errors in class",
+          "Ignoring learner questions"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 final check: what is 'Extinction' in classical conditioning?",
+        "opts": [
+          "Gradual weakening of a conditioned response when CS appears repeatedly without UCS",
+          "Permanent loss of vision",
+          "Instant mastery of a skill",
+          "Rewarding every mistake"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 final check: which reinforcement schedule yields steady high responding and strong resistance to extinction?",
+        "opts": [
+          "Variable-ratio schedule",
+          "Fixed one-time reward",
+          "Random punishment",
+          "Zero feedback"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 final check: what is 'Self-Efficacy' in Albert Bandura's social cognitive theory?",
+        "opts": [
+          "Belief in one's capability to organize and execute actions needed for a task or goal",
+          "General popularity alone",
+          "Inherited eye color",
+          "Height in centimeters"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ]
+  }
+}

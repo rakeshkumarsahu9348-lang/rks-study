@@ -1,0 +1,2808 @@
+{
+  "app": "RKS study (UGC/NET/JRF)",
+  "paperKey": "paper2_education",
+  "unitNumber": 2,
+  "unitTitle": "Education Unit 2 — Part 3 (Sets 51–75)",
+  "sets": {
+    "51": [
+      {
+        "q": "Part 3 concept check: which curriculum design organizes content around core societal issues and real-world problem solving?",
+        "opts": [
+          "Problem-centered curriculum",
+          "Subject-centered drill alone",
+          "Isolated rote list",
+          "Unplanned random notes"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 concept check: who is most closely linked with the concept of a 'Spiral Curriculum' revisiting ideas at deeper levels?",
+        "opts": [
+          "Jerome Bruner",
+          "Ivan Pavlov",
+          "Edward Thorndike",
+          "Herbert Spencer"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 concept check: what does Elliot Eisner's 'Null Curriculum' refer to?",
+        "opts": [
+          "Topics, perspectives, or skills intentionally or unintentionally omitted from school teaching",
+          "Zero marks in an exam",
+          "A blank register",
+          "A sports rulebook"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 concept check: which evaluation model covers Context, Input, Process, and Product?",
+        "opts": [
+          "Stufflebeam's CIPP Model",
+          "Pavlovian model",
+          "Montessori apparatus",
+          "Dalton contract"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 concept check: who advocated a 'Grass-Roots' approach placing classroom teachers centrally in curriculum building?",
+        "opts": [
+          "Hilda Taba",
+          "Lord Macaulay",
+          "James Mill",
+          "B.F. Skinner"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 concept check: what does 'Vertical Articulation' align across grade levels?",
+        "opts": [
+          "Progressive sequence of concepts and competencies from lower to higher grades",
+          "Desk heights in one room",
+          "School bus routes",
+          "Fee receipts"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 concept check: what does 'Horizontal Integration' connect within the same grade/stage?",
+        "opts": [
+          "Ideas and skills across different subjects taught at the same level",
+          "Annual sports winners",
+          "Library fine rules",
+          "Exam hall seating"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 concept check: who distinguished adult learning ('Andragogy') from child-centered pedagogy?",
+        "opts": [
+          "Malcolm Knowles",
+          "John B. Watson",
+          "Max Wertheimer",
+          "Kurt Koffka"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 concept check: in Gagné's instructional framework, what does a 'Learning Hierarchy' show?",
+        "opts": [
+          "Prerequisite simpler skills needed before mastering higher-order intellectual skills",
+          "Staff seniority order",
+          "Building floor plan",
+          "Holiday calendar"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 concept check: what is the defining feature of 'Flipped Classroom' instruction?",
+        "opts": [
+          "Foundational content engagement before class and active discussion/application during class",
+          "Teaching without textbooks",
+          "Skipping student interaction",
+          "Testing before every sentence"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "52": [
+      {
+        "q": "Part 3 exam focus: which curriculum design organizes content around core societal issues and real-world problem solving?",
+        "opts": [
+          "Problem-centered curriculum",
+          "Subject-centered drill alone",
+          "Isolated rote list",
+          "Unplanned random notes"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 exam focus: who is most closely linked with the concept of a 'Spiral Curriculum' revisiting ideas at deeper levels?",
+        "opts": [
+          "Jerome Bruner",
+          "Ivan Pavlov",
+          "Edward Thorndike",
+          "Herbert Spencer"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 exam focus: what does Elliot Eisner's 'Null Curriculum' refer to?",
+        "opts": [
+          "Topics, perspectives, or skills intentionally or unintentionally omitted from school teaching",
+          "Zero marks in an exam",
+          "A blank register",
+          "A sports rulebook"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 exam focus: which evaluation model covers Context, Input, Process, and Product?",
+        "opts": [
+          "Stufflebeam's CIPP Model",
+          "Pavlovian model",
+          "Montessori apparatus",
+          "Dalton contract"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 exam focus: who advocated a 'Grass-Roots' approach placing classroom teachers centrally in curriculum building?",
+        "opts": [
+          "Hilda Taba",
+          "Lord Macaulay",
+          "James Mill",
+          "B.F. Skinner"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 exam focus: what does 'Vertical Articulation' align across grade levels?",
+        "opts": [
+          "Progressive sequence of concepts and competencies from lower to higher grades",
+          "Desk heights in one room",
+          "School bus routes",
+          "Fee receipts"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 exam focus: what does 'Horizontal Integration' connect within the same grade/stage?",
+        "opts": [
+          "Ideas and skills across different subjects taught at the same level",
+          "Annual sports winners",
+          "Library fine rules",
+          "Exam hall seating"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 exam focus: who distinguished adult learning ('Andragogy') from child-centered pedagogy?",
+        "opts": [
+          "Malcolm Knowles",
+          "John B. Watson",
+          "Max Wertheimer",
+          "Kurt Koffka"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 exam focus: in Gagné's instructional framework, what does a 'Learning Hierarchy' show?",
+        "opts": [
+          "Prerequisite simpler skills needed before mastering higher-order intellectual skills",
+          "Staff seniority order",
+          "Building floor plan",
+          "Holiday calendar"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 exam focus: what is the defining feature of 'Flipped Classroom' instruction?",
+        "opts": [
+          "Foundational content engagement before class and active discussion/application during class",
+          "Teaching without textbooks",
+          "Skipping student interaction",
+          "Testing before every sentence"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "53": [
+      {
+        "q": "Part 3 application check: which curriculum design organizes content around core societal issues and real-world problem solving?",
+        "opts": [
+          "Problem-centered curriculum",
+          "Subject-centered drill alone",
+          "Isolated rote list",
+          "Unplanned random notes"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 application check: who is most closely linked with the concept of a 'Spiral Curriculum' revisiting ideas at deeper levels?",
+        "opts": [
+          "Jerome Bruner",
+          "Ivan Pavlov",
+          "Edward Thorndike",
+          "Herbert Spencer"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 application check: what does Elliot Eisner's 'Null Curriculum' refer to?",
+        "opts": [
+          "Topics, perspectives, or skills intentionally or unintentionally omitted from school teaching",
+          "Zero marks in an exam",
+          "A blank register",
+          "A sports rulebook"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 application check: which evaluation model covers Context, Input, Process, and Product?",
+        "opts": [
+          "Stufflebeam's CIPP Model",
+          "Pavlovian model",
+          "Montessori apparatus",
+          "Dalton contract"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 application check: who advocated a 'Grass-Roots' approach placing classroom teachers centrally in curriculum building?",
+        "opts": [
+          "Hilda Taba",
+          "Lord Macaulay",
+          "James Mill",
+          "B.F. Skinner"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 application check: what does 'Vertical Articulation' align across grade levels?",
+        "opts": [
+          "Progressive sequence of concepts and competencies from lower to higher grades",
+          "Desk heights in one room",
+          "School bus routes",
+          "Fee receipts"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 application check: what does 'Horizontal Integration' connect within the same grade/stage?",
+        "opts": [
+          "Ideas and skills across different subjects taught at the same level",
+          "Annual sports winners",
+          "Library fine rules",
+          "Exam hall seating"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 application check: who distinguished adult learning ('Andragogy') from child-centered pedagogy?",
+        "opts": [
+          "Malcolm Knowles",
+          "John B. Watson",
+          "Max Wertheimer",
+          "Kurt Koffka"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 application check: in Gagné's instructional framework, what does a 'Learning Hierarchy' show?",
+        "opts": [
+          "Prerequisite simpler skills needed before mastering higher-order intellectual skills",
+          "Staff seniority order",
+          "Building floor plan",
+          "Holiday calendar"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 application check: what is the defining feature of 'Flipped Classroom' instruction?",
+        "opts": [
+          "Foundational content engagement before class and active discussion/application during class",
+          "Teaching without textbooks",
+          "Skipping student interaction",
+          "Testing before every sentence"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "54": [
+      {
+        "q": "Part 3 theory review: which curriculum design organizes content around core societal issues and real-world problem solving?",
+        "opts": [
+          "Problem-centered curriculum",
+          "Subject-centered drill alone",
+          "Isolated rote list",
+          "Unplanned random notes"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 theory review: who is most closely linked with the concept of a 'Spiral Curriculum' revisiting ideas at deeper levels?",
+        "opts": [
+          "Jerome Bruner",
+          "Ivan Pavlov",
+          "Edward Thorndike",
+          "Herbert Spencer"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 theory review: what does Elliot Eisner's 'Null Curriculum' refer to?",
+        "opts": [
+          "Topics, perspectives, or skills intentionally or unintentionally omitted from school teaching",
+          "Zero marks in an exam",
+          "A blank register",
+          "A sports rulebook"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 theory review: which evaluation model covers Context, Input, Process, and Product?",
+        "opts": [
+          "Stufflebeam's CIPP Model",
+          "Pavlovian model",
+          "Montessori apparatus",
+          "Dalton contract"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 theory review: who advocated a 'Grass-Roots' approach placing classroom teachers centrally in curriculum building?",
+        "opts": [
+          "Hilda Taba",
+          "Lord Macaulay",
+          "James Mill",
+          "B.F. Skinner"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 theory review: what does 'Vertical Articulation' align across grade levels?",
+        "opts": [
+          "Progressive sequence of concepts and competencies from lower to higher grades",
+          "Desk heights in one room",
+          "School bus routes",
+          "Fee receipts"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 theory review: what does 'Horizontal Integration' connect within the same grade/stage?",
+        "opts": [
+          "Ideas and skills across different subjects taught at the same level",
+          "Annual sports winners",
+          "Library fine rules",
+          "Exam hall seating"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 theory review: who distinguished adult learning ('Andragogy') from child-centered pedagogy?",
+        "opts": [
+          "Malcolm Knowles",
+          "John B. Watson",
+          "Max Wertheimer",
+          "Kurt Koffka"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 theory review: in Gagné's instructional framework, what does a 'Learning Hierarchy' show?",
+        "opts": [
+          "Prerequisite simpler skills needed before mastering higher-order intellectual skills",
+          "Staff seniority order",
+          "Building floor plan",
+          "Holiday calendar"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 theory review: what is the defining feature of 'Flipped Classroom' instruction?",
+        "opts": [
+          "Foundational content engagement before class and active discussion/application during class",
+          "Teaching without textbooks",
+          "Skipping student interaction",
+          "Testing before every sentence"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "55": [
+      {
+        "q": "Part 3 distinction item: which curriculum design organizes content around core societal issues and real-world problem solving?",
+        "opts": [
+          "Problem-centered curriculum",
+          "Subject-centered drill alone",
+          "Isolated rote list",
+          "Unplanned random notes"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 distinction item: who is most closely linked with the concept of a 'Spiral Curriculum' revisiting ideas at deeper levels?",
+        "opts": [
+          "Jerome Bruner",
+          "Ivan Pavlov",
+          "Edward Thorndike",
+          "Herbert Spencer"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 distinction item: what does Elliot Eisner's 'Null Curriculum' refer to?",
+        "opts": [
+          "Topics, perspectives, or skills intentionally or unintentionally omitted from school teaching",
+          "Zero marks in an exam",
+          "A blank register",
+          "A sports rulebook"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 distinction item: which evaluation model covers Context, Input, Process, and Product?",
+        "opts": [
+          "Stufflebeam's CIPP Model",
+          "Pavlovian model",
+          "Montessori apparatus",
+          "Dalton contract"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 distinction item: who advocated a 'Grass-Roots' approach placing classroom teachers centrally in curriculum building?",
+        "opts": [
+          "Hilda Taba",
+          "Lord Macaulay",
+          "James Mill",
+          "B.F. Skinner"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 distinction item: what does 'Vertical Articulation' align across grade levels?",
+        "opts": [
+          "Progressive sequence of concepts and competencies from lower to higher grades",
+          "Desk heights in one room",
+          "School bus routes",
+          "Fee receipts"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 distinction item: what does 'Horizontal Integration' connect within the same grade/stage?",
+        "opts": [
+          "Ideas and skills across different subjects taught at the same level",
+          "Annual sports winners",
+          "Library fine rules",
+          "Exam hall seating"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 distinction item: who distinguished adult learning ('Andragogy') from child-centered pedagogy?",
+        "opts": [
+          "Malcolm Knowles",
+          "John B. Watson",
+          "Max Wertheimer",
+          "Kurt Koffka"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 distinction item: in Gagné's instructional framework, what does a 'Learning Hierarchy' show?",
+        "opts": [
+          "Prerequisite simpler skills needed before mastering higher-order intellectual skills",
+          "Staff seniority order",
+          "Building floor plan",
+          "Holiday calendar"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 distinction item: what is the defining feature of 'Flipped Classroom' instruction?",
+        "opts": [
+          "Foundational content engagement before class and active discussion/application during class",
+          "Teaching without textbooks",
+          "Skipping student interaction",
+          "Testing before every sentence"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "56": [
+      {
+        "q": "Part 3 classroom link: which curriculum design organizes content around core societal issues and real-world problem solving?",
+        "opts": [
+          "Problem-centered curriculum",
+          "Subject-centered drill alone",
+          "Isolated rote list",
+          "Unplanned random notes"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 classroom link: who is most closely linked with the concept of a 'Spiral Curriculum' revisiting ideas at deeper levels?",
+        "opts": [
+          "Jerome Bruner",
+          "Ivan Pavlov",
+          "Edward Thorndike",
+          "Herbert Spencer"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 classroom link: what does Elliot Eisner's 'Null Curriculum' refer to?",
+        "opts": [
+          "Topics, perspectives, or skills intentionally or unintentionally omitted from school teaching",
+          "Zero marks in an exam",
+          "A blank register",
+          "A sports rulebook"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 classroom link: which evaluation model covers Context, Input, Process, and Product?",
+        "opts": [
+          "Stufflebeam's CIPP Model",
+          "Pavlovian model",
+          "Montessori apparatus",
+          "Dalton contract"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 classroom link: who advocated a 'Grass-Roots' approach placing classroom teachers centrally in curriculum building?",
+        "opts": [
+          "Hilda Taba",
+          "Lord Macaulay",
+          "James Mill",
+          "B.F. Skinner"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 classroom link: what does 'Vertical Articulation' align across grade levels?",
+        "opts": [
+          "Progressive sequence of concepts and competencies from lower to higher grades",
+          "Desk heights in one room",
+          "School bus routes",
+          "Fee receipts"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 classroom link: what does 'Horizontal Integration' connect within the same grade/stage?",
+        "opts": [
+          "Ideas and skills across different subjects taught at the same level",
+          "Annual sports winners",
+          "Library fine rules",
+          "Exam hall seating"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 classroom link: who distinguished adult learning ('Andragogy') from child-centered pedagogy?",
+        "opts": [
+          "Malcolm Knowles",
+          "John B. Watson",
+          "Max Wertheimer",
+          "Kurt Koffka"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 classroom link: in Gagné's instructional framework, what does a 'Learning Hierarchy' show?",
+        "opts": [
+          "Prerequisite simpler skills needed before mastering higher-order intellectual skills",
+          "Staff seniority order",
+          "Building floor plan",
+          "Holiday calendar"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 classroom link: what is the defining feature of 'Flipped Classroom' instruction?",
+        "opts": [
+          "Foundational content engagement before class and active discussion/application during class",
+          "Teaching without textbooks",
+          "Skipping student interaction",
+          "Testing before every sentence"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "57": [
+      {
+        "q": "Part 3 foundation check: which curriculum design organizes content around core societal issues and real-world problem solving?",
+        "opts": [
+          "Problem-centered curriculum",
+          "Subject-centered drill alone",
+          "Isolated rote list",
+          "Unplanned random notes"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 foundation check: who is most closely linked with the concept of a 'Spiral Curriculum' revisiting ideas at deeper levels?",
+        "opts": [
+          "Jerome Bruner",
+          "Ivan Pavlov",
+          "Edward Thorndike",
+          "Herbert Spencer"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 foundation check: what does Elliot Eisner's 'Null Curriculum' refer to?",
+        "opts": [
+          "Topics, perspectives, or skills intentionally or unintentionally omitted from school teaching",
+          "Zero marks in an exam",
+          "A blank register",
+          "A sports rulebook"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 foundation check: which evaluation model covers Context, Input, Process, and Product?",
+        "opts": [
+          "Stufflebeam's CIPP Model",
+          "Pavlovian model",
+          "Montessori apparatus",
+          "Dalton contract"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 foundation check: who advocated a 'Grass-Roots' approach placing classroom teachers centrally in curriculum building?",
+        "opts": [
+          "Hilda Taba",
+          "Lord Macaulay",
+          "James Mill",
+          "B.F. Skinner"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 foundation check: what does 'Vertical Articulation' align across grade levels?",
+        "opts": [
+          "Progressive sequence of concepts and competencies from lower to higher grades",
+          "Desk heights in one room",
+          "School bus routes",
+          "Fee receipts"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 foundation check: what does 'Horizontal Integration' connect within the same grade/stage?",
+        "opts": [
+          "Ideas and skills across different subjects taught at the same level",
+          "Annual sports winners",
+          "Library fine rules",
+          "Exam hall seating"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 foundation check: who distinguished adult learning ('Andragogy') from child-centered pedagogy?",
+        "opts": [
+          "Malcolm Knowles",
+          "John B. Watson",
+          "Max Wertheimer",
+          "Kurt Koffka"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 foundation check: in Gagné's instructional framework, what does a 'Learning Hierarchy' show?",
+        "opts": [
+          "Prerequisite simpler skills needed before mastering higher-order intellectual skills",
+          "Staff seniority order",
+          "Building floor plan",
+          "Holiday calendar"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 foundation check: what is the defining feature of 'Flipped Classroom' instruction?",
+        "opts": [
+          "Foundational content engagement before class and active discussion/application during class",
+          "Teaching without textbooks",
+          "Skipping student interaction",
+          "Testing before every sentence"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "58": [
+      {
+        "q": "Part 3 recall test: which curriculum design organizes content around core societal issues and real-world problem solving?",
+        "opts": [
+          "Problem-centered curriculum",
+          "Subject-centered drill alone",
+          "Isolated rote list",
+          "Unplanned random notes"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 recall test: who is most closely linked with the concept of a 'Spiral Curriculum' revisiting ideas at deeper levels?",
+        "opts": [
+          "Jerome Bruner",
+          "Ivan Pavlov",
+          "Edward Thorndike",
+          "Herbert Spencer"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 recall test: what does Elliot Eisner's 'Null Curriculum' refer to?",
+        "opts": [
+          "Topics, perspectives, or skills intentionally or unintentionally omitted from school teaching",
+          "Zero marks in an exam",
+          "A blank register",
+          "A sports rulebook"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 recall test: which evaluation model covers Context, Input, Process, and Product?",
+        "opts": [
+          "Stufflebeam's CIPP Model",
+          "Pavlovian model",
+          "Montessori apparatus",
+          "Dalton contract"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 recall test: who advocated a 'Grass-Roots' approach placing classroom teachers centrally in curriculum building?",
+        "opts": [
+          "Hilda Taba",
+          "Lord Macaulay",
+          "James Mill",
+          "B.F. Skinner"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 recall test: what does 'Vertical Articulation' align across grade levels?",
+        "opts": [
+          "Progressive sequence of concepts and competencies from lower to higher grades",
+          "Desk heights in one room",
+          "School bus routes",
+          "Fee receipts"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 recall test: what does 'Horizontal Integration' connect within the same grade/stage?",
+        "opts": [
+          "Ideas and skills across different subjects taught at the same level",
+          "Annual sports winners",
+          "Library fine rules",
+          "Exam hall seating"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 recall test: who distinguished adult learning ('Andragogy') from child-centered pedagogy?",
+        "opts": [
+          "Malcolm Knowles",
+          "John B. Watson",
+          "Max Wertheimer",
+          "Kurt Koffka"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 recall test: in Gagné's instructional framework, what does a 'Learning Hierarchy' show?",
+        "opts": [
+          "Prerequisite simpler skills needed before mastering higher-order intellectual skills",
+          "Staff seniority order",
+          "Building floor plan",
+          "Holiday calendar"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 recall test: what is the defining feature of 'Flipped Classroom' instruction?",
+        "opts": [
+          "Foundational content engagement before class and active discussion/application during class",
+          "Teaching without textbooks",
+          "Skipping student interaction",
+          "Testing before every sentence"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "59": [
+      {
+        "q": "Part 3 revision set: which curriculum design organizes content around core societal issues and real-world problem solving?",
+        "opts": [
+          "Problem-centered curriculum",
+          "Subject-centered drill alone",
+          "Isolated rote list",
+          "Unplanned random notes"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 revision set: who is most closely linked with the concept of a 'Spiral Curriculum' revisiting ideas at deeper levels?",
+        "opts": [
+          "Jerome Bruner",
+          "Ivan Pavlov",
+          "Edward Thorndike",
+          "Herbert Spencer"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 revision set: what does Elliot Eisner's 'Null Curriculum' refer to?",
+        "opts": [
+          "Topics, perspectives, or skills intentionally or unintentionally omitted from school teaching",
+          "Zero marks in an exam",
+          "A blank register",
+          "A sports rulebook"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 revision set: which evaluation model covers Context, Input, Process, and Product?",
+        "opts": [
+          "Stufflebeam's CIPP Model",
+          "Pavlovian model",
+          "Montessori apparatus",
+          "Dalton contract"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 revision set: who advocated a 'Grass-Roots' approach placing classroom teachers centrally in curriculum building?",
+        "opts": [
+          "Hilda Taba",
+          "Lord Macaulay",
+          "James Mill",
+          "B.F. Skinner"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 revision set: what does 'Vertical Articulation' align across grade levels?",
+        "opts": [
+          "Progressive sequence of concepts and competencies from lower to higher grades",
+          "Desk heights in one room",
+          "School bus routes",
+          "Fee receipts"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 revision set: what does 'Horizontal Integration' connect within the same grade/stage?",
+        "opts": [
+          "Ideas and skills across different subjects taught at the same level",
+          "Annual sports winners",
+          "Library fine rules",
+          "Exam hall seating"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 revision set: who distinguished adult learning ('Andragogy') from child-centered pedagogy?",
+        "opts": [
+          "Malcolm Knowles",
+          "John B. Watson",
+          "Max Wertheimer",
+          "Kurt Koffka"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 revision set: in Gagné's instructional framework, what does a 'Learning Hierarchy' show?",
+        "opts": [
+          "Prerequisite simpler skills needed before mastering higher-order intellectual skills",
+          "Staff seniority order",
+          "Building floor plan",
+          "Holiday calendar"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 revision set: what is the defining feature of 'Flipped Classroom' instruction?",
+        "opts": [
+          "Foundational content engagement before class and active discussion/application during class",
+          "Teaching without textbooks",
+          "Skipping student interaction",
+          "Testing before every sentence"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "60": [
+      {
+        "q": "Part 3 JRF drill: which curriculum design organizes content around core societal issues and real-world problem solving?",
+        "opts": [
+          "Problem-centered curriculum",
+          "Subject-centered drill alone",
+          "Isolated rote list",
+          "Unplanned random notes"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 JRF drill: who is most closely linked with the concept of a 'Spiral Curriculum' revisiting ideas at deeper levels?",
+        "opts": [
+          "Jerome Bruner",
+          "Ivan Pavlov",
+          "Edward Thorndike",
+          "Herbert Spencer"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 JRF drill: what does Elliot Eisner's 'Null Curriculum' refer to?",
+        "opts": [
+          "Topics, perspectives, or skills intentionally or unintentionally omitted from school teaching",
+          "Zero marks in an exam",
+          "A blank register",
+          "A sports rulebook"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 JRF drill: which evaluation model covers Context, Input, Process, and Product?",
+        "opts": [
+          "Stufflebeam's CIPP Model",
+          "Pavlovian model",
+          "Montessori apparatus",
+          "Dalton contract"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 JRF drill: who advocated a 'Grass-Roots' approach placing classroom teachers centrally in curriculum building?",
+        "opts": [
+          "Hilda Taba",
+          "Lord Macaulay",
+          "James Mill",
+          "B.F. Skinner"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 JRF drill: what does 'Vertical Articulation' align across grade levels?",
+        "opts": [
+          "Progressive sequence of concepts and competencies from lower to higher grades",
+          "Desk heights in one room",
+          "School bus routes",
+          "Fee receipts"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 JRF drill: what does 'Horizontal Integration' connect within the same grade/stage?",
+        "opts": [
+          "Ideas and skills across different subjects taught at the same level",
+          "Annual sports winners",
+          "Library fine rules",
+          "Exam hall seating"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 JRF drill: who distinguished adult learning ('Andragogy') from child-centered pedagogy?",
+        "opts": [
+          "Malcolm Knowles",
+          "John B. Watson",
+          "Max Wertheimer",
+          "Kurt Koffka"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 JRF drill: in Gagné's instructional framework, what does a 'Learning Hierarchy' show?",
+        "opts": [
+          "Prerequisite simpler skills needed before mastering higher-order intellectual skills",
+          "Staff seniority order",
+          "Building floor plan",
+          "Holiday calendar"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 JRF drill: what is the defining feature of 'Flipped Classroom' instruction?",
+        "opts": [
+          "Foundational content engagement before class and active discussion/application during class",
+          "Teaching without textbooks",
+          "Skipping student interaction",
+          "Testing before every sentence"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "61": [
+      {
+        "q": "Part 3 mastery item: which curriculum design organizes content around core societal issues and real-world problem solving?",
+        "opts": [
+          "Problem-centered curriculum",
+          "Subject-centered drill alone",
+          "Isolated rote list",
+          "Unplanned random notes"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 mastery item: who is most closely linked with the concept of a 'Spiral Curriculum' revisiting ideas at deeper levels?",
+        "opts": [
+          "Jerome Bruner",
+          "Ivan Pavlov",
+          "Edward Thorndike",
+          "Herbert Spencer"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 mastery item: what does Elliot Eisner's 'Null Curriculum' refer to?",
+        "opts": [
+          "Topics, perspectives, or skills intentionally or unintentionally omitted from school teaching",
+          "Zero marks in an exam",
+          "A blank register",
+          "A sports rulebook"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 mastery item: which evaluation model covers Context, Input, Process, and Product?",
+        "opts": [
+          "Stufflebeam's CIPP Model",
+          "Pavlovian model",
+          "Montessori apparatus",
+          "Dalton contract"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 mastery item: who advocated a 'Grass-Roots' approach placing classroom teachers centrally in curriculum building?",
+        "opts": [
+          "Hilda Taba",
+          "Lord Macaulay",
+          "James Mill",
+          "B.F. Skinner"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 mastery item: what does 'Vertical Articulation' align across grade levels?",
+        "opts": [
+          "Progressive sequence of concepts and competencies from lower to higher grades",
+          "Desk heights in one room",
+          "School bus routes",
+          "Fee receipts"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 mastery item: what does 'Horizontal Integration' connect within the same grade/stage?",
+        "opts": [
+          "Ideas and skills across different subjects taught at the same level",
+          "Annual sports winners",
+          "Library fine rules",
+          "Exam hall seating"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 mastery item: who distinguished adult learning ('Andragogy') from child-centered pedagogy?",
+        "opts": [
+          "Malcolm Knowles",
+          "John B. Watson",
+          "Max Wertheimer",
+          "Kurt Koffka"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 mastery item: in Gagné's instructional framework, what does a 'Learning Hierarchy' show?",
+        "opts": [
+          "Prerequisite simpler skills needed before mastering higher-order intellectual skills",
+          "Staff seniority order",
+          "Building floor plan",
+          "Holiday calendar"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 mastery item: what is the defining feature of 'Flipped Classroom' instruction?",
+        "opts": [
+          "Foundational content engagement before class and active discussion/application during class",
+          "Teaching without textbooks",
+          "Skipping student interaction",
+          "Testing before every sentence"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "62": [
+      {
+        "q": "Part 3 synthesis check: which curriculum design organizes content around core societal issues and real-world problem solving?",
+        "opts": [
+          "Problem-centered curriculum",
+          "Subject-centered drill alone",
+          "Isolated rote list",
+          "Unplanned random notes"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 synthesis check: who is most closely linked with the concept of a 'Spiral Curriculum' revisiting ideas at deeper levels?",
+        "opts": [
+          "Jerome Bruner",
+          "Ivan Pavlov",
+          "Edward Thorndike",
+          "Herbert Spencer"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 synthesis check: what does Elliot Eisner's 'Null Curriculum' refer to?",
+        "opts": [
+          "Topics, perspectives, or skills intentionally or unintentionally omitted from school teaching",
+          "Zero marks in an exam",
+          "A blank register",
+          "A sports rulebook"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 synthesis check: which evaluation model covers Context, Input, Process, and Product?",
+        "opts": [
+          "Stufflebeam's CIPP Model",
+          "Pavlovian model",
+          "Montessori apparatus",
+          "Dalton contract"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 synthesis check: who advocated a 'Grass-Roots' approach placing classroom teachers centrally in curriculum building?",
+        "opts": [
+          "Hilda Taba",
+          "Lord Macaulay",
+          "James Mill",
+          "B.F. Skinner"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 synthesis check: what does 'Vertical Articulation' align across grade levels?",
+        "opts": [
+          "Progressive sequence of concepts and competencies from lower to higher grades",
+          "Desk heights in one room",
+          "School bus routes",
+          "Fee receipts"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 synthesis check: what does 'Horizontal Integration' connect within the same grade/stage?",
+        "opts": [
+          "Ideas and skills across different subjects taught at the same level",
+          "Annual sports winners",
+          "Library fine rules",
+          "Exam hall seating"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 synthesis check: who distinguished adult learning ('Andragogy') from child-centered pedagogy?",
+        "opts": [
+          "Malcolm Knowles",
+          "John B. Watson",
+          "Max Wertheimer",
+          "Kurt Koffka"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 synthesis check: in Gagné's instructional framework, what does a 'Learning Hierarchy' show?",
+        "opts": [
+          "Prerequisite simpler skills needed before mastering higher-order intellectual skills",
+          "Staff seniority order",
+          "Building floor plan",
+          "Holiday calendar"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 synthesis check: what is the defining feature of 'Flipped Classroom' instruction?",
+        "opts": [
+          "Foundational content engagement before class and active discussion/application during class",
+          "Teaching without textbooks",
+          "Skipping student interaction",
+          "Testing before every sentence"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "63": [
+      {
+        "q": "Part 3 framework drill: which curriculum design organizes content around core societal issues and real-world problem solving?",
+        "opts": [
+          "Problem-centered curriculum",
+          "Subject-centered drill alone",
+          "Isolated rote list",
+          "Unplanned random notes"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 framework drill: who is most closely linked with the concept of a 'Spiral Curriculum' revisiting ideas at deeper levels?",
+        "opts": [
+          "Jerome Bruner",
+          "Ivan Pavlov",
+          "Edward Thorndike",
+          "Herbert Spencer"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 framework drill: what does Elliot Eisner's 'Null Curriculum' refer to?",
+        "opts": [
+          "Topics, perspectives, or skills intentionally or unintentionally omitted from school teaching",
+          "Zero marks in an exam",
+          "A blank register",
+          "A sports rulebook"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 framework drill: which evaluation model covers Context, Input, Process, and Product?",
+        "opts": [
+          "Stufflebeam's CIPP Model",
+          "Pavlovian model",
+          "Montessori apparatus",
+          "Dalton contract"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 framework drill: who advocated a 'Grass-Roots' approach placing classroom teachers centrally in curriculum building?",
+        "opts": [
+          "Hilda Taba",
+          "Lord Macaulay",
+          "James Mill",
+          "B.F. Skinner"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 framework drill: what does 'Vertical Articulation' align across grade levels?",
+        "opts": [
+          "Progressive sequence of concepts and competencies from lower to higher grades",
+          "Desk heights in one room",
+          "School bus routes",
+          "Fee receipts"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 framework drill: what does 'Horizontal Integration' connect within the same grade/stage?",
+        "opts": [
+          "Ideas and skills across different subjects taught at the same level",
+          "Annual sports winners",
+          "Library fine rules",
+          "Exam hall seating"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 framework drill: who distinguished adult learning ('Andragogy') from child-centered pedagogy?",
+        "opts": [
+          "Malcolm Knowles",
+          "John B. Watson",
+          "Max Wertheimer",
+          "Kurt Koffka"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 framework drill: in Gagné's instructional framework, what does a 'Learning Hierarchy' show?",
+        "opts": [
+          "Prerequisite simpler skills needed before mastering higher-order intellectual skills",
+          "Staff seniority order",
+          "Building floor plan",
+          "Holiday calendar"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 framework drill: what is the defining feature of 'Flipped Classroom' instruction?",
+        "opts": [
+          "Foundational content engagement before class and active discussion/application during class",
+          "Teaching without textbooks",
+          "Skipping student interaction",
+          "Testing before every sentence"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "64": [
+      {
+        "q": "Part 3 precision item: which curriculum design organizes content around core societal issues and real-world problem solving?",
+        "opts": [
+          "Problem-centered curriculum",
+          "Subject-centered drill alone",
+          "Isolated rote list",
+          "Unplanned random notes"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 precision item: who is most closely linked with the concept of a 'Spiral Curriculum' revisiting ideas at deeper levels?",
+        "opts": [
+          "Jerome Bruner",
+          "Ivan Pavlov",
+          "Edward Thorndike",
+          "Herbert Spencer"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 precision item: what does Elliot Eisner's 'Null Curriculum' refer to?",
+        "opts": [
+          "Topics, perspectives, or skills intentionally or unintentionally omitted from school teaching",
+          "Zero marks in an exam",
+          "A blank register",
+          "A sports rulebook"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 precision item: which evaluation model covers Context, Input, Process, and Product?",
+        "opts": [
+          "Stufflebeam's CIPP Model",
+          "Pavlovian model",
+          "Montessori apparatus",
+          "Dalton contract"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 precision item: who advocated a 'Grass-Roots' approach placing classroom teachers centrally in curriculum building?",
+        "opts": [
+          "Hilda Taba",
+          "Lord Macaulay",
+          "James Mill",
+          "B.F. Skinner"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 precision item: what does 'Vertical Articulation' align across grade levels?",
+        "opts": [
+          "Progressive sequence of concepts and competencies from lower to higher grades",
+          "Desk heights in one room",
+          "School bus routes",
+          "Fee receipts"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 precision item: what does 'Horizontal Integration' connect within the same grade/stage?",
+        "opts": [
+          "Ideas and skills across different subjects taught at the same level",
+          "Annual sports winners",
+          "Library fine rules",
+          "Exam hall seating"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 precision item: who distinguished adult learning ('Andragogy') from child-centered pedagogy?",
+        "opts": [
+          "Malcolm Knowles",
+          "John B. Watson",
+          "Max Wertheimer",
+          "Kurt Koffka"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 precision item: in Gagné's instructional framework, what does a 'Learning Hierarchy' show?",
+        "opts": [
+          "Prerequisite simpler skills needed before mastering higher-order intellectual skills",
+          "Staff seniority order",
+          "Building floor plan",
+          "Holiday calendar"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 precision item: what is the defining feature of 'Flipped Classroom' instruction?",
+        "opts": [
+          "Foundational content engagement before class and active discussion/application during class",
+          "Teaching without textbooks",
+          "Skipping student interaction",
+          "Testing before every sentence"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "65": [
+      {
+        "q": "Part 3 applied scenario: which curriculum design organizes content around core societal issues and real-world problem solving?",
+        "opts": [
+          "Problem-centered curriculum",
+          "Subject-centered drill alone",
+          "Isolated rote list",
+          "Unplanned random notes"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 applied scenario: who is most closely linked with the concept of a 'Spiral Curriculum' revisiting ideas at deeper levels?",
+        "opts": [
+          "Jerome Bruner",
+          "Ivan Pavlov",
+          "Edward Thorndike",
+          "Herbert Spencer"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 applied scenario: what does Elliot Eisner's 'Null Curriculum' refer to?",
+        "opts": [
+          "Topics, perspectives, or skills intentionally or unintentionally omitted from school teaching",
+          "Zero marks in an exam",
+          "A blank register",
+          "A sports rulebook"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 applied scenario: which evaluation model covers Context, Input, Process, and Product?",
+        "opts": [
+          "Stufflebeam's CIPP Model",
+          "Pavlovian model",
+          "Montessori apparatus",
+          "Dalton contract"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 applied scenario: who advocated a 'Grass-Roots' approach placing classroom teachers centrally in curriculum building?",
+        "opts": [
+          "Hilda Taba",
+          "Lord Macaulay",
+          "James Mill",
+          "B.F. Skinner"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 applied scenario: what does 'Vertical Articulation' align across grade levels?",
+        "opts": [
+          "Progressive sequence of concepts and competencies from lower to higher grades",
+          "Desk heights in one room",
+          "School bus routes",
+          "Fee receipts"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 applied scenario: what does 'Horizontal Integration' connect within the same grade/stage?",
+        "opts": [
+          "Ideas and skills across different subjects taught at the same level",
+          "Annual sports winners",
+          "Library fine rules",
+          "Exam hall seating"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 applied scenario: who distinguished adult learning ('Andragogy') from child-centered pedagogy?",
+        "opts": [
+          "Malcolm Knowles",
+          "John B. Watson",
+          "Max Wertheimer",
+          "Kurt Koffka"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 applied scenario: in Gagné's instructional framework, what does a 'Learning Hierarchy' show?",
+        "opts": [
+          "Prerequisite simpler skills needed before mastering higher-order intellectual skills",
+          "Staff seniority order",
+          "Building floor plan",
+          "Holiday calendar"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 applied scenario: what is the defining feature of 'Flipped Classroom' instruction?",
+        "opts": [
+          "Foundational content engagement before class and active discussion/application during class",
+          "Teaching without textbooks",
+          "Skipping student interaction",
+          "Testing before every sentence"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "66": [
+      {
+        "q": "Part 3 comparison item: which curriculum design organizes content around core societal issues and real-world problem solving?",
+        "opts": [
+          "Problem-centered curriculum",
+          "Subject-centered drill alone",
+          "Isolated rote list",
+          "Unplanned random notes"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 comparison item: who is most closely linked with the concept of a 'Spiral Curriculum' revisiting ideas at deeper levels?",
+        "opts": [
+          "Jerome Bruner",
+          "Ivan Pavlov",
+          "Edward Thorndike",
+          "Herbert Spencer"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 comparison item: what does Elliot Eisner's 'Null Curriculum' refer to?",
+        "opts": [
+          "Topics, perspectives, or skills intentionally or unintentionally omitted from school teaching",
+          "Zero marks in an exam",
+          "A blank register",
+          "A sports rulebook"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 comparison item: which evaluation model covers Context, Input, Process, and Product?",
+        "opts": [
+          "Stufflebeam's CIPP Model",
+          "Pavlovian model",
+          "Montessori apparatus",
+          "Dalton contract"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 comparison item: who advocated a 'Grass-Roots' approach placing classroom teachers centrally in curriculum building?",
+        "opts": [
+          "Hilda Taba",
+          "Lord Macaulay",
+          "James Mill",
+          "B.F. Skinner"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 comparison item: what does 'Vertical Articulation' align across grade levels?",
+        "opts": [
+          "Progressive sequence of concepts and competencies from lower to higher grades",
+          "Desk heights in one room",
+          "School bus routes",
+          "Fee receipts"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 comparison item: what does 'Horizontal Integration' connect within the same grade/stage?",
+        "opts": [
+          "Ideas and skills across different subjects taught at the same level",
+          "Annual sports winners",
+          "Library fine rules",
+          "Exam hall seating"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 comparison item: who distinguished adult learning ('Andragogy') from child-centered pedagogy?",
+        "opts": [
+          "Malcolm Knowles",
+          "John B. Watson",
+          "Max Wertheimer",
+          "Kurt Koffka"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 comparison item: in Gagné's instructional framework, what does a 'Learning Hierarchy' show?",
+        "opts": [
+          "Prerequisite simpler skills needed before mastering higher-order intellectual skills",
+          "Staff seniority order",
+          "Building floor plan",
+          "Holiday calendar"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 comparison item: what is the defining feature of 'Flipped Classroom' instruction?",
+        "opts": [
+          "Foundational content engagement before class and active discussion/application during class",
+          "Teaching without textbooks",
+          "Skipping student interaction",
+          "Testing before every sentence"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "67": [
+      {
+        "q": "Part 3 key check: which curriculum design organizes content around core societal issues and real-world problem solving?",
+        "opts": [
+          "Problem-centered curriculum",
+          "Subject-centered drill alone",
+          "Isolated rote list",
+          "Unplanned random notes"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 key check: who is most closely linked with the concept of a 'Spiral Curriculum' revisiting ideas at deeper levels?",
+        "opts": [
+          "Jerome Bruner",
+          "Ivan Pavlov",
+          "Edward Thorndike",
+          "Herbert Spencer"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 key check: what does Elliot Eisner's 'Null Curriculum' refer to?",
+        "opts": [
+          "Topics, perspectives, or skills intentionally or unintentionally omitted from school teaching",
+          "Zero marks in an exam",
+          "A blank register",
+          "A sports rulebook"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 key check: which evaluation model covers Context, Input, Process, and Product?",
+        "opts": [
+          "Stufflebeam's CIPP Model",
+          "Pavlovian model",
+          "Montessori apparatus",
+          "Dalton contract"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 key check: who advocated a 'Grass-Roots' approach placing classroom teachers centrally in curriculum building?",
+        "opts": [
+          "Hilda Taba",
+          "Lord Macaulay",
+          "James Mill",
+          "B.F. Skinner"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 key check: what does 'Vertical Articulation' align across grade levels?",
+        "opts": [
+          "Progressive sequence of concepts and competencies from lower to higher grades",
+          "Desk heights in one room",
+          "School bus routes",
+          "Fee receipts"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 key check: what does 'Horizontal Integration' connect within the same grade/stage?",
+        "opts": [
+          "Ideas and skills across different subjects taught at the same level",
+          "Annual sports winners",
+          "Library fine rules",
+          "Exam hall seating"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 key check: who distinguished adult learning ('Andragogy') from child-centered pedagogy?",
+        "opts": [
+          "Malcolm Knowles",
+          "John B. Watson",
+          "Max Wertheimer",
+          "Kurt Koffka"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 key check: in Gagné's instructional framework, what does a 'Learning Hierarchy' show?",
+        "opts": [
+          "Prerequisite simpler skills needed before mastering higher-order intellectual skills",
+          "Staff seniority order",
+          "Building floor plan",
+          "Holiday calendar"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 key check: what is the defining feature of 'Flipped Classroom' instruction?",
+        "opts": [
+          "Foundational content engagement before class and active discussion/application during class",
+          "Teaching without textbooks",
+          "Skipping student interaction",
+          "Testing before every sentence"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "68": [
+      {
+        "q": "Part 3 model review: which curriculum design organizes content around core societal issues and real-world problem solving?",
+        "opts": [
+          "Problem-centered curriculum",
+          "Subject-centered drill alone",
+          "Isolated rote list",
+          "Unplanned random notes"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 model review: who is most closely linked with the concept of a 'Spiral Curriculum' revisiting ideas at deeper levels?",
+        "opts": [
+          "Jerome Bruner",
+          "Ivan Pavlov",
+          "Edward Thorndike",
+          "Herbert Spencer"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 model review: what does Elliot Eisner's 'Null Curriculum' refer to?",
+        "opts": [
+          "Topics, perspectives, or skills intentionally or unintentionally omitted from school teaching",
+          "Zero marks in an exam",
+          "A blank register",
+          "A sports rulebook"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 model review: which evaluation model covers Context, Input, Process, and Product?",
+        "opts": [
+          "Stufflebeam's CIPP Model",
+          "Pavlovian model",
+          "Montessori apparatus",
+          "Dalton contract"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 model review: who advocated a 'Grass-Roots' approach placing classroom teachers centrally in curriculum building?",
+        "opts": [
+          "Hilda Taba",
+          "Lord Macaulay",
+          "James Mill",
+          "B.F. Skinner"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 model review: what does 'Vertical Articulation' align across grade levels?",
+        "opts": [
+          "Progressive sequence of concepts and competencies from lower to higher grades",
+          "Desk heights in one room",
+          "School bus routes",
+          "Fee receipts"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 model review: what does 'Horizontal Integration' connect within the same grade/stage?",
+        "opts": [
+          "Ideas and skills across different subjects taught at the same level",
+          "Annual sports winners",
+          "Library fine rules",
+          "Exam hall seating"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 model review: who distinguished adult learning ('Andragogy') from child-centered pedagogy?",
+        "opts": [
+          "Malcolm Knowles",
+          "John B. Watson",
+          "Max Wertheimer",
+          "Kurt Koffka"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 model review: in Gagné's instructional framework, what does a 'Learning Hierarchy' show?",
+        "opts": [
+          "Prerequisite simpler skills needed before mastering higher-order intellectual skills",
+          "Staff seniority order",
+          "Building floor plan",
+          "Holiday calendar"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 model review: what is the defining feature of 'Flipped Classroom' instruction?",
+        "opts": [
+          "Foundational content engagement before class and active discussion/application during class",
+          "Teaching without textbooks",
+          "Skipping student interaction",
+          "Testing before every sentence"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "69": [
+      {
+        "q": "Part 3 practice check: which curriculum design organizes content around core societal issues and real-world problem solving?",
+        "opts": [
+          "Problem-centered curriculum",
+          "Subject-centered drill alone",
+          "Isolated rote list",
+          "Unplanned random notes"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 practice check: who is most closely linked with the concept of a 'Spiral Curriculum' revisiting ideas at deeper levels?",
+        "opts": [
+          "Jerome Bruner",
+          "Ivan Pavlov",
+          "Edward Thorndike",
+          "Herbert Spencer"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 practice check: what does Elliot Eisner's 'Null Curriculum' refer to?",
+        "opts": [
+          "Topics, perspectives, or skills intentionally or unintentionally omitted from school teaching",
+          "Zero marks in an exam",
+          "A blank register",
+          "A sports rulebook"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 practice check: which evaluation model covers Context, Input, Process, and Product?",
+        "opts": [
+          "Stufflebeam's CIPP Model",
+          "Pavlovian model",
+          "Montessori apparatus",
+          "Dalton contract"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 practice check: who advocated a 'Grass-Roots' approach placing classroom teachers centrally in curriculum building?",
+        "opts": [
+          "Hilda Taba",
+          "Lord Macaulay",
+          "James Mill",
+          "B.F. Skinner"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 practice check: what does 'Vertical Articulation' align across grade levels?",
+        "opts": [
+          "Progressive sequence of concepts and competencies from lower to higher grades",
+          "Desk heights in one room",
+          "School bus routes",
+          "Fee receipts"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 practice check: what does 'Horizontal Integration' connect within the same grade/stage?",
+        "opts": [
+          "Ideas and skills across different subjects taught at the same level",
+          "Annual sports winners",
+          "Library fine rules",
+          "Exam hall seating"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 practice check: who distinguished adult learning ('Andragogy') from child-centered pedagogy?",
+        "opts": [
+          "Malcolm Knowles",
+          "John B. Watson",
+          "Max Wertheimer",
+          "Kurt Koffka"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 practice check: in Gagné's instructional framework, what does a 'Learning Hierarchy' show?",
+        "opts": [
+          "Prerequisite simpler skills needed before mastering higher-order intellectual skills",
+          "Staff seniority order",
+          "Building floor plan",
+          "Holiday calendar"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 practice check: what is the defining feature of 'Flipped Classroom' instruction?",
+        "opts": [
+          "Foundational content engagement before class and active discussion/application during class",
+          "Teaching without textbooks",
+          "Skipping student interaction",
+          "Testing before every sentence"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "70": [
+      {
+        "q": "Part 3 deep item: which curriculum design organizes content around core societal issues and real-world problem solving?",
+        "opts": [
+          "Problem-centered curriculum",
+          "Subject-centered drill alone",
+          "Isolated rote list",
+          "Unplanned random notes"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 deep item: who is most closely linked with the concept of a 'Spiral Curriculum' revisiting ideas at deeper levels?",
+        "opts": [
+          "Jerome Bruner",
+          "Ivan Pavlov",
+          "Edward Thorndike",
+          "Herbert Spencer"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 deep item: what does Elliot Eisner's 'Null Curriculum' refer to?",
+        "opts": [
+          "Topics, perspectives, or skills intentionally or unintentionally omitted from school teaching",
+          "Zero marks in an exam",
+          "A blank register",
+          "A sports rulebook"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 deep item: which evaluation model covers Context, Input, Process, and Product?",
+        "opts": [
+          "Stufflebeam's CIPP Model",
+          "Pavlovian model",
+          "Montessori apparatus",
+          "Dalton contract"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 deep item: who advocated a 'Grass-Roots' approach placing classroom teachers centrally in curriculum building?",
+        "opts": [
+          "Hilda Taba",
+          "Lord Macaulay",
+          "James Mill",
+          "B.F. Skinner"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 deep item: what does 'Vertical Articulation' align across grade levels?",
+        "opts": [
+          "Progressive sequence of concepts and competencies from lower to higher grades",
+          "Desk heights in one room",
+          "School bus routes",
+          "Fee receipts"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 deep item: what does 'Horizontal Integration' connect within the same grade/stage?",
+        "opts": [
+          "Ideas and skills across different subjects taught at the same level",
+          "Annual sports winners",
+          "Library fine rules",
+          "Exam hall seating"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 deep item: who distinguished adult learning ('Andragogy') from child-centered pedagogy?",
+        "opts": [
+          "Malcolm Knowles",
+          "John B. Watson",
+          "Max Wertheimer",
+          "Kurt Koffka"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 deep item: in Gagné's instructional framework, what does a 'Learning Hierarchy' show?",
+        "opts": [
+          "Prerequisite simpler skills needed before mastering higher-order intellectual skills",
+          "Staff seniority order",
+          "Building floor plan",
+          "Holiday calendar"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 deep item: what is the defining feature of 'Flipped Classroom' instruction?",
+        "opts": [
+          "Foundational content engagement before class and active discussion/application during class",
+          "Teaching without textbooks",
+          "Skipping student interaction",
+          "Testing before every sentence"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "71": [
+      {
+        "q": "Part 3 focus drill: which curriculum design organizes content around core societal issues and real-world problem solving?",
+        "opts": [
+          "Problem-centered curriculum",
+          "Subject-centered drill alone",
+          "Isolated rote list",
+          "Unplanned random notes"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 focus drill: who is most closely linked with the concept of a 'Spiral Curriculum' revisiting ideas at deeper levels?",
+        "opts": [
+          "Jerome Bruner",
+          "Ivan Pavlov",
+          "Edward Thorndike",
+          "Herbert Spencer"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 focus drill: what does Elliot Eisner's 'Null Curriculum' refer to?",
+        "opts": [
+          "Topics, perspectives, or skills intentionally or unintentionally omitted from school teaching",
+          "Zero marks in an exam",
+          "A blank register",
+          "A sports rulebook"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 focus drill: which evaluation model covers Context, Input, Process, and Product?",
+        "opts": [
+          "Stufflebeam's CIPP Model",
+          "Pavlovian model",
+          "Montessori apparatus",
+          "Dalton contract"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 focus drill: who advocated a 'Grass-Roots' approach placing classroom teachers centrally in curriculum building?",
+        "opts": [
+          "Hilda Taba",
+          "Lord Macaulay",
+          "James Mill",
+          "B.F. Skinner"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 focus drill: what does 'Vertical Articulation' align across grade levels?",
+        "opts": [
+          "Progressive sequence of concepts and competencies from lower to higher grades",
+          "Desk heights in one room",
+          "School bus routes",
+          "Fee receipts"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 focus drill: what does 'Horizontal Integration' connect within the same grade/stage?",
+        "opts": [
+          "Ideas and skills across different subjects taught at the same level",
+          "Annual sports winners",
+          "Library fine rules",
+          "Exam hall seating"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 focus drill: who distinguished adult learning ('Andragogy') from child-centered pedagogy?",
+        "opts": [
+          "Malcolm Knowles",
+          "John B. Watson",
+          "Max Wertheimer",
+          "Kurt Koffka"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 focus drill: in Gagné's instructional framework, what does a 'Learning Hierarchy' show?",
+        "opts": [
+          "Prerequisite simpler skills needed before mastering higher-order intellectual skills",
+          "Staff seniority order",
+          "Building floor plan",
+          "Holiday calendar"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 focus drill: what is the defining feature of 'Flipped Classroom' instruction?",
+        "opts": [
+          "Foundational content engagement before class and active discussion/application during class",
+          "Teaching without textbooks",
+          "Skipping student interaction",
+          "Testing before every sentence"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "72": [
+      {
+        "q": "Part 3 concept test: which curriculum design organizes content around core societal issues and real-world problem solving?",
+        "opts": [
+          "Problem-centered curriculum",
+          "Subject-centered drill alone",
+          "Isolated rote list",
+          "Unplanned random notes"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 concept test: who is most closely linked with the concept of a 'Spiral Curriculum' revisiting ideas at deeper levels?",
+        "opts": [
+          "Jerome Bruner",
+          "Ivan Pavlov",
+          "Edward Thorndike",
+          "Herbert Spencer"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 concept test: what does Elliot Eisner's 'Null Curriculum' refer to?",
+        "opts": [
+          "Topics, perspectives, or skills intentionally or unintentionally omitted from school teaching",
+          "Zero marks in an exam",
+          "A blank register",
+          "A sports rulebook"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 concept test: which evaluation model covers Context, Input, Process, and Product?",
+        "opts": [
+          "Stufflebeam's CIPP Model",
+          "Pavlovian model",
+          "Montessori apparatus",
+          "Dalton contract"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 concept test: who advocated a 'Grass-Roots' approach placing classroom teachers centrally in curriculum building?",
+        "opts": [
+          "Hilda Taba",
+          "Lord Macaulay",
+          "James Mill",
+          "B.F. Skinner"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 concept test: what does 'Vertical Articulation' align across grade levels?",
+        "opts": [
+          "Progressive sequence of concepts and competencies from lower to higher grades",
+          "Desk heights in one room",
+          "School bus routes",
+          "Fee receipts"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 concept test: what does 'Horizontal Integration' connect within the same grade/stage?",
+        "opts": [
+          "Ideas and skills across different subjects taught at the same level",
+          "Annual sports winners",
+          "Library fine rules",
+          "Exam hall seating"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 concept test: who distinguished adult learning ('Andragogy') from child-centered pedagogy?",
+        "opts": [
+          "Malcolm Knowles",
+          "John B. Watson",
+          "Max Wertheimer",
+          "Kurt Koffka"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 concept test: in Gagné's instructional framework, what does a 'Learning Hierarchy' show?",
+        "opts": [
+          "Prerequisite simpler skills needed before mastering higher-order intellectual skills",
+          "Staff seniority order",
+          "Building floor plan",
+          "Holiday calendar"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 concept test: what is the defining feature of 'Flipped Classroom' instruction?",
+        "opts": [
+          "Foundational content engagement before class and active discussion/application during class",
+          "Teaching without textbooks",
+          "Skipping student interaction",
+          "Testing before every sentence"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "73": [
+      {
+        "q": "Part 3 analytical check: which curriculum design organizes content around core societal issues and real-world problem solving?",
+        "opts": [
+          "Problem-centered curriculum",
+          "Subject-centered drill alone",
+          "Isolated rote list",
+          "Unplanned random notes"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 analytical check: who is most closely linked with the concept of a 'Spiral Curriculum' revisiting ideas at deeper levels?",
+        "opts": [
+          "Jerome Bruner",
+          "Ivan Pavlov",
+          "Edward Thorndike",
+          "Herbert Spencer"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 analytical check: what does Elliot Eisner's 'Null Curriculum' refer to?",
+        "opts": [
+          "Topics, perspectives, or skills intentionally or unintentionally omitted from school teaching",
+          "Zero marks in an exam",
+          "A blank register",
+          "A sports rulebook"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 analytical check: which evaluation model covers Context, Input, Process, and Product?",
+        "opts": [
+          "Stufflebeam's CIPP Model",
+          "Pavlovian model",
+          "Montessori apparatus",
+          "Dalton contract"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 analytical check: who advocated a 'Grass-Roots' approach placing classroom teachers centrally in curriculum building?",
+        "opts": [
+          "Hilda Taba",
+          "Lord Macaulay",
+          "James Mill",
+          "B.F. Skinner"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 analytical check: what does 'Vertical Articulation' align across grade levels?",
+        "opts": [
+          "Progressive sequence of concepts and competencies from lower to higher grades",
+          "Desk heights in one room",
+          "School bus routes",
+          "Fee receipts"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 analytical check: what does 'Horizontal Integration' connect within the same grade/stage?",
+        "opts": [
+          "Ideas and skills across different subjects taught at the same level",
+          "Annual sports winners",
+          "Library fine rules",
+          "Exam hall seating"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 analytical check: who distinguished adult learning ('Andragogy') from child-centered pedagogy?",
+        "opts": [
+          "Malcolm Knowles",
+          "John B. Watson",
+          "Max Wertheimer",
+          "Kurt Koffka"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 analytical check: in Gagné's instructional framework, what does a 'Learning Hierarchy' show?",
+        "opts": [
+          "Prerequisite simpler skills needed before mastering higher-order intellectual skills",
+          "Staff seniority order",
+          "Building floor plan",
+          "Holiday calendar"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 analytical check: what is the defining feature of 'Flipped Classroom' instruction?",
+        "opts": [
+          "Foundational content engagement before class and active discussion/application during class",
+          "Teaching without textbooks",
+          "Skipping student interaction",
+          "Testing before every sentence"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "74": [
+      {
+        "q": "Part 3 exam drill: which curriculum design organizes content around core societal issues and real-world problem solving?",
+        "opts": [
+          "Problem-centered curriculum",
+          "Subject-centered drill alone",
+          "Isolated rote list",
+          "Unplanned random notes"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 exam drill: who is most closely linked with the concept of a 'Spiral Curriculum' revisiting ideas at deeper levels?",
+        "opts": [
+          "Jerome Bruner",
+          "Ivan Pavlov",
+          "Edward Thorndike",
+          "Herbert Spencer"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 exam drill: what does Elliot Eisner's 'Null Curriculum' refer to?",
+        "opts": [
+          "Topics, perspectives, or skills intentionally or unintentionally omitted from school teaching",
+          "Zero marks in an exam",
+          "A blank register",
+          "A sports rulebook"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 exam drill: which evaluation model covers Context, Input, Process, and Product?",
+        "opts": [
+          "Stufflebeam's CIPP Model",
+          "Pavlovian model",
+          "Montessori apparatus",
+          "Dalton contract"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 exam drill: who advocated a 'Grass-Roots' approach placing classroom teachers centrally in curriculum building?",
+        "opts": [
+          "Hilda Taba",
+          "Lord Macaulay",
+          "James Mill",
+          "B.F. Skinner"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 exam drill: what does 'Vertical Articulation' align across grade levels?",
+        "opts": [
+          "Progressive sequence of concepts and competencies from lower to higher grades",
+          "Desk heights in one room",
+          "School bus routes",
+          "Fee receipts"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 exam drill: what does 'Horizontal Integration' connect within the same grade/stage?",
+        "opts": [
+          "Ideas and skills across different subjects taught at the same level",
+          "Annual sports winners",
+          "Library fine rules",
+          "Exam hall seating"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 exam drill: who distinguished adult learning ('Andragogy') from child-centered pedagogy?",
+        "opts": [
+          "Malcolm Knowles",
+          "John B. Watson",
+          "Max Wertheimer",
+          "Kurt Koffka"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 exam drill: in Gagné's instructional framework, what does a 'Learning Hierarchy' show?",
+        "opts": [
+          "Prerequisite simpler skills needed before mastering higher-order intellectual skills",
+          "Staff seniority order",
+          "Building floor plan",
+          "Holiday calendar"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 exam drill: what is the defining feature of 'Flipped Classroom' instruction?",
+        "opts": [
+          "Foundational content engagement before class and active discussion/application during class",
+          "Teaching without textbooks",
+          "Skipping student interaction",
+          "Testing before every sentence"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "75": [
+      {
+        "q": "Part 3 final check: which curriculum design organizes content around core societal issues and real-world problem solving?",
+        "opts": [
+          "Problem-centered curriculum",
+          "Subject-centered drill alone",
+          "Isolated rote list",
+          "Unplanned random notes"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 final check: who is most closely linked with the concept of a 'Spiral Curriculum' revisiting ideas at deeper levels?",
+        "opts": [
+          "Jerome Bruner",
+          "Ivan Pavlov",
+          "Edward Thorndike",
+          "Herbert Spencer"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 final check: what does Elliot Eisner's 'Null Curriculum' refer to?",
+        "opts": [
+          "Topics, perspectives, or skills intentionally or unintentionally omitted from school teaching",
+          "Zero marks in an exam",
+          "A blank register",
+          "A sports rulebook"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 final check: which evaluation model covers Context, Input, Process, and Product?",
+        "opts": [
+          "Stufflebeam's CIPP Model",
+          "Pavlovian model",
+          "Montessori apparatus",
+          "Dalton contract"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 final check: who advocated a 'Grass-Roots' approach placing classroom teachers centrally in curriculum building?",
+        "opts": [
+          "Hilda Taba",
+          "Lord Macaulay",
+          "James Mill",
+          "B.F. Skinner"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 final check: what does 'Vertical Articulation' align across grade levels?",
+        "opts": [
+          "Progressive sequence of concepts and competencies from lower to higher grades",
+          "Desk heights in one room",
+          "School bus routes",
+          "Fee receipts"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 final check: what does 'Horizontal Integration' connect within the same grade/stage?",
+        "opts": [
+          "Ideas and skills across different subjects taught at the same level",
+          "Annual sports winners",
+          "Library fine rules",
+          "Exam hall seating"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 final check: who distinguished adult learning ('Andragogy') from child-centered pedagogy?",
+        "opts": [
+          "Malcolm Knowles",
+          "John B. Watson",
+          "Max Wertheimer",
+          "Kurt Koffka"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 final check: in Gagné's instructional framework, what does a 'Learning Hierarchy' show?",
+        "opts": [
+          "Prerequisite simpler skills needed before mastering higher-order intellectual skills",
+          "Staff seniority order",
+          "Building floor plan",
+          "Holiday calendar"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 final check: what is the defining feature of 'Flipped Classroom' instruction?",
+        "opts": [
+          "Foundational content engagement before class and active discussion/application during class",
+          "Teaching without textbooks",
+          "Skipping student interaction",
+          "Testing before every sentence"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ]
+  }
+}

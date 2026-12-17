@@ -1,0 +1,2808 @@
+{
+  "app": "RKS study (UGC/NET/JRF)",
+  "paperKey": "paper2_education",
+  "unitNumber": 4,
+  "unitTitle": "Education Unit 4 — Part 3 (Sets 51–75)",
+  "sets": {
+    "51": [
+      {
+        "q": "Part 3 concept check: how does 'Pre-Service Teacher Education' differ from 'In-Service Teacher Education'?",
+        "opts": [
+          "Pre-service prepares prospective teachers prior to entry; in-service supports practicing teachers during their career",
+          "Both happen only after retirement",
+          "Pre-service is for clerks alone",
+          "In-service is a single quiz"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 concept check: which statutory body coordinates norms and standards of teacher education in India?",
+        "opts": [
+          "National Council for Teacher Education (NCTE)",
+          "Reserve Bank of India",
+          "Election Commission",
+          "ISRO"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 concept check: what is the primary level of institutional support represented by 'DIET'?",
+        "opts": [
+          "District Institute of Education and Training (elementary education & district support)",
+          "International space agency",
+          "High court bench",
+          "Railway zone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 concept check: in teacher competency, what is Lee Shulman's 'Pedagogical Content Knowledge (PCK)'?",
+        "opts": [
+          "Blending subject knowledge with pedagogy to make ideas understandable and address learner misconceptions",
+          "Budget auditing alone",
+          "Attendance register upkeep",
+          "Building maintenance"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 concept check: in educational administration, what is 'Institutional Planning'?",
+        "opts": [
+          "Local participatory planning shaped by an institution's own needs, strengths, and goals within policy norms",
+          "Copying another country's timetable blindly",
+          "Ignoring staff and community",
+          "Exam scheduling alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 concept check: in educational finance, how does 'Recurring Expenditure' differ from 'Capital Expenditure'?",
+        "opts": [
+          "Recurring covers ongoing operational costs (salaries, utilities); capital covers long-term assets (buildings, equipment)",
+          "Both mean buying chalk alone",
+          "Capital means daily snacks",
+          "Recurring means buying land once"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 concept check: what does 'Gross Enrolment Ratio (GER)' measure in educational statistics?",
+        "opts": [
+          "Total enrolment in a level (regardless of age) as a percentage of eligible official age-group population",
+          "Pass percentage in one class",
+          "Number of school buses",
+          "Teacher retirement count"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 concept check: what does 'Net Enrolment Ratio (NER)' measure?",
+        "opts": [
+          "Enrolment of the official school-age group in a level as a percentage of total population in that same age group",
+          "Total library books",
+          "School compound area",
+          "Exam fee amount"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 concept check: in Herzberg's Two-Factor Theory, what are 'Hygiene Factors'?",
+        "opts": [
+          "Job context conditions (pay, working conditions, policies) whose absence causes dissatisfaction, though presence alone does not guarantee intrinsic motivation",
+          "High exam marks alone",
+          "Classroom seating charts",
+          "Sports medals"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 concept check: what is 'Academic Autonomy' in higher education governance?",
+        "opts": [
+          "Institutional and faculty freedom to shape curricula, inquiry, and academic governance responsibly within public accountability",
+          "Freedom to ignore all laws and ethics",
+          "Absence of peer review",
+          "Zero faculty voice"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "52": [
+      {
+        "q": "Part 3 exam focus: how does 'Pre-Service Teacher Education' differ from 'In-Service Teacher Education'?",
+        "opts": [
+          "Pre-service prepares prospective teachers prior to entry; in-service supports practicing teachers during their career",
+          "Both happen only after retirement",
+          "Pre-service is for clerks alone",
+          "In-service is a single quiz"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 exam focus: which statutory body coordinates norms and standards of teacher education in India?",
+        "opts": [
+          "National Council for Teacher Education (NCTE)",
+          "Reserve Bank of India",
+          "Election Commission",
+          "ISRO"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 exam focus: what is the primary level of institutional support represented by 'DIET'?",
+        "opts": [
+          "District Institute of Education and Training (elementary education & district support)",
+          "International space agency",
+          "High court bench",
+          "Railway zone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 exam focus: in teacher competency, what is Lee Shulman's 'Pedagogical Content Knowledge (PCK)'?",
+        "opts": [
+          "Blending subject knowledge with pedagogy to make ideas understandable and address learner misconceptions",
+          "Budget auditing alone",
+          "Attendance register upkeep",
+          "Building maintenance"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 exam focus: in educational administration, what is 'Institutional Planning'?",
+        "opts": [
+          "Local participatory planning shaped by an institution's own needs, strengths, and goals within policy norms",
+          "Copying another country's timetable blindly",
+          "Ignoring staff and community",
+          "Exam scheduling alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 exam focus: in educational finance, how does 'Recurring Expenditure' differ from 'Capital Expenditure'?",
+        "opts": [
+          "Recurring covers ongoing operational costs (salaries, utilities); capital covers long-term assets (buildings, equipment)",
+          "Both mean buying chalk alone",
+          "Capital means daily snacks",
+          "Recurring means buying land once"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 exam focus: what does 'Gross Enrolment Ratio (GER)' measure in educational statistics?",
+        "opts": [
+          "Total enrolment in a level (regardless of age) as a percentage of eligible official age-group population",
+          "Pass percentage in one class",
+          "Number of school buses",
+          "Teacher retirement count"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 exam focus: what does 'Net Enrolment Ratio (NER)' measure?",
+        "opts": [
+          "Enrolment of the official school-age group in a level as a percentage of total population in that same age group",
+          "Total library books",
+          "School compound area",
+          "Exam fee amount"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 exam focus: in Herzberg's Two-Factor Theory, what are 'Hygiene Factors'?",
+        "opts": [
+          "Job context conditions (pay, working conditions, policies) whose absence causes dissatisfaction, though presence alone does not guarantee intrinsic motivation",
+          "High exam marks alone",
+          "Classroom seating charts",
+          "Sports medals"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 exam focus: what is 'Academic Autonomy' in higher education governance?",
+        "opts": [
+          "Institutional and faculty freedom to shape curricula, inquiry, and academic governance responsibly within public accountability",
+          "Freedom to ignore all laws and ethics",
+          "Absence of peer review",
+          "Zero faculty voice"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "53": [
+      {
+        "q": "Part 3 application check: how does 'Pre-Service Teacher Education' differ from 'In-Service Teacher Education'?",
+        "opts": [
+          "Pre-service prepares prospective teachers prior to entry; in-service supports practicing teachers during their career",
+          "Both happen only after retirement",
+          "Pre-service is for clerks alone",
+          "In-service is a single quiz"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 application check: which statutory body coordinates norms and standards of teacher education in India?",
+        "opts": [
+          "National Council for Teacher Education (NCTE)",
+          "Reserve Bank of India",
+          "Election Commission",
+          "ISRO"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 application check: what is the primary level of institutional support represented by 'DIET'?",
+        "opts": [
+          "District Institute of Education and Training (elementary education & district support)",
+          "International space agency",
+          "High court bench",
+          "Railway zone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 application check: in teacher competency, what is Lee Shulman's 'Pedagogical Content Knowledge (PCK)'?",
+        "opts": [
+          "Blending subject knowledge with pedagogy to make ideas understandable and address learner misconceptions",
+          "Budget auditing alone",
+          "Attendance register upkeep",
+          "Building maintenance"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 application check: in educational administration, what is 'Institutional Planning'?",
+        "opts": [
+          "Local participatory planning shaped by an institution's own needs, strengths, and goals within policy norms",
+          "Copying another country's timetable blindly",
+          "Ignoring staff and community",
+          "Exam scheduling alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 application check: in educational finance, how does 'Recurring Expenditure' differ from 'Capital Expenditure'?",
+        "opts": [
+          "Recurring covers ongoing operational costs (salaries, utilities); capital covers long-term assets (buildings, equipment)",
+          "Both mean buying chalk alone",
+          "Capital means daily snacks",
+          "Recurring means buying land once"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 application check: what does 'Gross Enrolment Ratio (GER)' measure in educational statistics?",
+        "opts": [
+          "Total enrolment in a level (regardless of age) as a percentage of eligible official age-group population",
+          "Pass percentage in one class",
+          "Number of school buses",
+          "Teacher retirement count"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 application check: what does 'Net Enrolment Ratio (NER)' measure?",
+        "opts": [
+          "Enrolment of the official school-age group in a level as a percentage of total population in that same age group",
+          "Total library books",
+          "School compound area",
+          "Exam fee amount"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 application check: in Herzberg's Two-Factor Theory, what are 'Hygiene Factors'?",
+        "opts": [
+          "Job context conditions (pay, working conditions, policies) whose absence causes dissatisfaction, though presence alone does not guarantee intrinsic motivation",
+          "High exam marks alone",
+          "Classroom seating charts",
+          "Sports medals"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 application check: what is 'Academic Autonomy' in higher education governance?",
+        "opts": [
+          "Institutional and faculty freedom to shape curricula, inquiry, and academic governance responsibly within public accountability",
+          "Freedom to ignore all laws and ethics",
+          "Absence of peer review",
+          "Zero faculty voice"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "54": [
+      {
+        "q": "Part 3 theory review: how does 'Pre-Service Teacher Education' differ from 'In-Service Teacher Education'?",
+        "opts": [
+          "Pre-service prepares prospective teachers prior to entry; in-service supports practicing teachers during their career",
+          "Both happen only after retirement",
+          "Pre-service is for clerks alone",
+          "In-service is a single quiz"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 theory review: which statutory body coordinates norms and standards of teacher education in India?",
+        "opts": [
+          "National Council for Teacher Education (NCTE)",
+          "Reserve Bank of India",
+          "Election Commission",
+          "ISRO"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 theory review: what is the primary level of institutional support represented by 'DIET'?",
+        "opts": [
+          "District Institute of Education and Training (elementary education & district support)",
+          "International space agency",
+          "High court bench",
+          "Railway zone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 theory review: in teacher competency, what is Lee Shulman's 'Pedagogical Content Knowledge (PCK)'?",
+        "opts": [
+          "Blending subject knowledge with pedagogy to make ideas understandable and address learner misconceptions",
+          "Budget auditing alone",
+          "Attendance register upkeep",
+          "Building maintenance"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 theory review: in educational administration, what is 'Institutional Planning'?",
+        "opts": [
+          "Local participatory planning shaped by an institution's own needs, strengths, and goals within policy norms",
+          "Copying another country's timetable blindly",
+          "Ignoring staff and community",
+          "Exam scheduling alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 theory review: in educational finance, how does 'Recurring Expenditure' differ from 'Capital Expenditure'?",
+        "opts": [
+          "Recurring covers ongoing operational costs (salaries, utilities); capital covers long-term assets (buildings, equipment)",
+          "Both mean buying chalk alone",
+          "Capital means daily snacks",
+          "Recurring means buying land once"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 theory review: what does 'Gross Enrolment Ratio (GER)' measure in educational statistics?",
+        "opts": [
+          "Total enrolment in a level (regardless of age) as a percentage of eligible official age-group population",
+          "Pass percentage in one class",
+          "Number of school buses",
+          "Teacher retirement count"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 theory review: what does 'Net Enrolment Ratio (NER)' measure?",
+        "opts": [
+          "Enrolment of the official school-age group in a level as a percentage of total population in that same age group",
+          "Total library books",
+          "School compound area",
+          "Exam fee amount"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 theory review: in Herzberg's Two-Factor Theory, what are 'Hygiene Factors'?",
+        "opts": [
+          "Job context conditions (pay, working conditions, policies) whose absence causes dissatisfaction, though presence alone does not guarantee intrinsic motivation",
+          "High exam marks alone",
+          "Classroom seating charts",
+          "Sports medals"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 theory review: what is 'Academic Autonomy' in higher education governance?",
+        "opts": [
+          "Institutional and faculty freedom to shape curricula, inquiry, and academic governance responsibly within public accountability",
+          "Freedom to ignore all laws and ethics",
+          "Absence of peer review",
+          "Zero faculty voice"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "55": [
+      {
+        "q": "Part 3 distinction item: how does 'Pre-Service Teacher Education' differ from 'In-Service Teacher Education'?",
+        "opts": [
+          "Pre-service prepares prospective teachers prior to entry; in-service supports practicing teachers during their career",
+          "Both happen only after retirement",
+          "Pre-service is for clerks alone",
+          "In-service is a single quiz"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 distinction item: which statutory body coordinates norms and standards of teacher education in India?",
+        "opts": [
+          "National Council for Teacher Education (NCTE)",
+          "Reserve Bank of India",
+          "Election Commission",
+          "ISRO"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 distinction item: what is the primary level of institutional support represented by 'DIET'?",
+        "opts": [
+          "District Institute of Education and Training (elementary education & district support)",
+          "International space agency",
+          "High court bench",
+          "Railway zone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 distinction item: in teacher competency, what is Lee Shulman's 'Pedagogical Content Knowledge (PCK)'?",
+        "opts": [
+          "Blending subject knowledge with pedagogy to make ideas understandable and address learner misconceptions",
+          "Budget auditing alone",
+          "Attendance register upkeep",
+          "Building maintenance"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 distinction item: in educational administration, what is 'Institutional Planning'?",
+        "opts": [
+          "Local participatory planning shaped by an institution's own needs, strengths, and goals within policy norms",
+          "Copying another country's timetable blindly",
+          "Ignoring staff and community",
+          "Exam scheduling alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 distinction item: in educational finance, how does 'Recurring Expenditure' differ from 'Capital Expenditure'?",
+        "opts": [
+          "Recurring covers ongoing operational costs (salaries, utilities); capital covers long-term assets (buildings, equipment)",
+          "Both mean buying chalk alone",
+          "Capital means daily snacks",
+          "Recurring means buying land once"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 distinction item: what does 'Gross Enrolment Ratio (GER)' measure in educational statistics?",
+        "opts": [
+          "Total enrolment in a level (regardless of age) as a percentage of eligible official age-group population",
+          "Pass percentage in one class",
+          "Number of school buses",
+          "Teacher retirement count"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 distinction item: what does 'Net Enrolment Ratio (NER)' measure?",
+        "opts": [
+          "Enrolment of the official school-age group in a level as a percentage of total population in that same age group",
+          "Total library books",
+          "School compound area",
+          "Exam fee amount"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 distinction item: in Herzberg's Two-Factor Theory, what are 'Hygiene Factors'?",
+        "opts": [
+          "Job context conditions (pay, working conditions, policies) whose absence causes dissatisfaction, though presence alone does not guarantee intrinsic motivation",
+          "High exam marks alone",
+          "Classroom seating charts",
+          "Sports medals"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 distinction item: what is 'Academic Autonomy' in higher education governance?",
+        "opts": [
+          "Institutional and faculty freedom to shape curricula, inquiry, and academic governance responsibly within public accountability",
+          "Freedom to ignore all laws and ethics",
+          "Absence of peer review",
+          "Zero faculty voice"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "56": [
+      {
+        "q": "Part 3 classroom link: how does 'Pre-Service Teacher Education' differ from 'In-Service Teacher Education'?",
+        "opts": [
+          "Pre-service prepares prospective teachers prior to entry; in-service supports practicing teachers during their career",
+          "Both happen only after retirement",
+          "Pre-service is for clerks alone",
+          "In-service is a single quiz"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 classroom link: which statutory body coordinates norms and standards of teacher education in India?",
+        "opts": [
+          "National Council for Teacher Education (NCTE)",
+          "Reserve Bank of India",
+          "Election Commission",
+          "ISRO"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 classroom link: what is the primary level of institutional support represented by 'DIET'?",
+        "opts": [
+          "District Institute of Education and Training (elementary education & district support)",
+          "International space agency",
+          "High court bench",
+          "Railway zone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 classroom link: in teacher competency, what is Lee Shulman's 'Pedagogical Content Knowledge (PCK)'?",
+        "opts": [
+          "Blending subject knowledge with pedagogy to make ideas understandable and address learner misconceptions",
+          "Budget auditing alone",
+          "Attendance register upkeep",
+          "Building maintenance"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 classroom link: in educational administration, what is 'Institutional Planning'?",
+        "opts": [
+          "Local participatory planning shaped by an institution's own needs, strengths, and goals within policy norms",
+          "Copying another country's timetable blindly",
+          "Ignoring staff and community",
+          "Exam scheduling alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 classroom link: in educational finance, how does 'Recurring Expenditure' differ from 'Capital Expenditure'?",
+        "opts": [
+          "Recurring covers ongoing operational costs (salaries, utilities); capital covers long-term assets (buildings, equipment)",
+          "Both mean buying chalk alone",
+          "Capital means daily snacks",
+          "Recurring means buying land once"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 classroom link: what does 'Gross Enrolment Ratio (GER)' measure in educational statistics?",
+        "opts": [
+          "Total enrolment in a level (regardless of age) as a percentage of eligible official age-group population",
+          "Pass percentage in one class",
+          "Number of school buses",
+          "Teacher retirement count"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 classroom link: what does 'Net Enrolment Ratio (NER)' measure?",
+        "opts": [
+          "Enrolment of the official school-age group in a level as a percentage of total population in that same age group",
+          "Total library books",
+          "School compound area",
+          "Exam fee amount"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 classroom link: in Herzberg's Two-Factor Theory, what are 'Hygiene Factors'?",
+        "opts": [
+          "Job context conditions (pay, working conditions, policies) whose absence causes dissatisfaction, though presence alone does not guarantee intrinsic motivation",
+          "High exam marks alone",
+          "Classroom seating charts",
+          "Sports medals"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 classroom link: what is 'Academic Autonomy' in higher education governance?",
+        "opts": [
+          "Institutional and faculty freedom to shape curricula, inquiry, and academic governance responsibly within public accountability",
+          "Freedom to ignore all laws and ethics",
+          "Absence of peer review",
+          "Zero faculty voice"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "57": [
+      {
+        "q": "Part 3 foundation check: how does 'Pre-Service Teacher Education' differ from 'In-Service Teacher Education'?",
+        "opts": [
+          "Pre-service prepares prospective teachers prior to entry; in-service supports practicing teachers during their career",
+          "Both happen only after retirement",
+          "Pre-service is for clerks alone",
+          "In-service is a single quiz"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 foundation check: which statutory body coordinates norms and standards of teacher education in India?",
+        "opts": [
+          "National Council for Teacher Education (NCTE)",
+          "Reserve Bank of India",
+          "Election Commission",
+          "ISRO"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 foundation check: what is the primary level of institutional support represented by 'DIET'?",
+        "opts": [
+          "District Institute of Education and Training (elementary education & district support)",
+          "International space agency",
+          "High court bench",
+          "Railway zone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 foundation check: in teacher competency, what is Lee Shulman's 'Pedagogical Content Knowledge (PCK)'?",
+        "opts": [
+          "Blending subject knowledge with pedagogy to make ideas understandable and address learner misconceptions",
+          "Budget auditing alone",
+          "Attendance register upkeep",
+          "Building maintenance"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 foundation check: in educational administration, what is 'Institutional Planning'?",
+        "opts": [
+          "Local participatory planning shaped by an institution's own needs, strengths, and goals within policy norms",
+          "Copying another country's timetable blindly",
+          "Ignoring staff and community",
+          "Exam scheduling alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 foundation check: in educational finance, how does 'Recurring Expenditure' differ from 'Capital Expenditure'?",
+        "opts": [
+          "Recurring covers ongoing operational costs (salaries, utilities); capital covers long-term assets (buildings, equipment)",
+          "Both mean buying chalk alone",
+          "Capital means daily snacks",
+          "Recurring means buying land once"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 foundation check: what does 'Gross Enrolment Ratio (GER)' measure in educational statistics?",
+        "opts": [
+          "Total enrolment in a level (regardless of age) as a percentage of eligible official age-group population",
+          "Pass percentage in one class",
+          "Number of school buses",
+          "Teacher retirement count"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 foundation check: what does 'Net Enrolment Ratio (NER)' measure?",
+        "opts": [
+          "Enrolment of the official school-age group in a level as a percentage of total population in that same age group",
+          "Total library books",
+          "School compound area",
+          "Exam fee amount"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 foundation check: in Herzberg's Two-Factor Theory, what are 'Hygiene Factors'?",
+        "opts": [
+          "Job context conditions (pay, working conditions, policies) whose absence causes dissatisfaction, though presence alone does not guarantee intrinsic motivation",
+          "High exam marks alone",
+          "Classroom seating charts",
+          "Sports medals"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 foundation check: what is 'Academic Autonomy' in higher education governance?",
+        "opts": [
+          "Institutional and faculty freedom to shape curricula, inquiry, and academic governance responsibly within public accountability",
+          "Freedom to ignore all laws and ethics",
+          "Absence of peer review",
+          "Zero faculty voice"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "58": [
+      {
+        "q": "Part 3 recall test: how does 'Pre-Service Teacher Education' differ from 'In-Service Teacher Education'?",
+        "opts": [
+          "Pre-service prepares prospective teachers prior to entry; in-service supports practicing teachers during their career",
+          "Both happen only after retirement",
+          "Pre-service is for clerks alone",
+          "In-service is a single quiz"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 recall test: which statutory body coordinates norms and standards of teacher education in India?",
+        "opts": [
+          "National Council for Teacher Education (NCTE)",
+          "Reserve Bank of India",
+          "Election Commission",
+          "ISRO"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 recall test: what is the primary level of institutional support represented by 'DIET'?",
+        "opts": [
+          "District Institute of Education and Training (elementary education & district support)",
+          "International space agency",
+          "High court bench",
+          "Railway zone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 recall test: in teacher competency, what is Lee Shulman's 'Pedagogical Content Knowledge (PCK)'?",
+        "opts": [
+          "Blending subject knowledge with pedagogy to make ideas understandable and address learner misconceptions",
+          "Budget auditing alone",
+          "Attendance register upkeep",
+          "Building maintenance"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 recall test: in educational administration, what is 'Institutional Planning'?",
+        "opts": [
+          "Local participatory planning shaped by an institution's own needs, strengths, and goals within policy norms",
+          "Copying another country's timetable blindly",
+          "Ignoring staff and community",
+          "Exam scheduling alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 recall test: in educational finance, how does 'Recurring Expenditure' differ from 'Capital Expenditure'?",
+        "opts": [
+          "Recurring covers ongoing operational costs (salaries, utilities); capital covers long-term assets (buildings, equipment)",
+          "Both mean buying chalk alone",
+          "Capital means daily snacks",
+          "Recurring means buying land once"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 recall test: what does 'Gross Enrolment Ratio (GER)' measure in educational statistics?",
+        "opts": [
+          "Total enrolment in a level (regardless of age) as a percentage of eligible official age-group population",
+          "Pass percentage in one class",
+          "Number of school buses",
+          "Teacher retirement count"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 recall test: what does 'Net Enrolment Ratio (NER)' measure?",
+        "opts": [
+          "Enrolment of the official school-age group in a level as a percentage of total population in that same age group",
+          "Total library books",
+          "School compound area",
+          "Exam fee amount"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 recall test: in Herzberg's Two-Factor Theory, what are 'Hygiene Factors'?",
+        "opts": [
+          "Job context conditions (pay, working conditions, policies) whose absence causes dissatisfaction, though presence alone does not guarantee intrinsic motivation",
+          "High exam marks alone",
+          "Classroom seating charts",
+          "Sports medals"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 recall test: what is 'Academic Autonomy' in higher education governance?",
+        "opts": [
+          "Institutional and faculty freedom to shape curricula, inquiry, and academic governance responsibly within public accountability",
+          "Freedom to ignore all laws and ethics",
+          "Absence of peer review",
+          "Zero faculty voice"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "59": [
+      {
+        "q": "Part 3 revision set: how does 'Pre-Service Teacher Education' differ from 'In-Service Teacher Education'?",
+        "opts": [
+          "Pre-service prepares prospective teachers prior to entry; in-service supports practicing teachers during their career",
+          "Both happen only after retirement",
+          "Pre-service is for clerks alone",
+          "In-service is a single quiz"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 revision set: which statutory body coordinates norms and standards of teacher education in India?",
+        "opts": [
+          "National Council for Teacher Education (NCTE)",
+          "Reserve Bank of India",
+          "Election Commission",
+          "ISRO"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 revision set: what is the primary level of institutional support represented by 'DIET'?",
+        "opts": [
+          "District Institute of Education and Training (elementary education & district support)",
+          "International space agency",
+          "High court bench",
+          "Railway zone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 revision set: in teacher competency, what is Lee Shulman's 'Pedagogical Content Knowledge (PCK)'?",
+        "opts": [
+          "Blending subject knowledge with pedagogy to make ideas understandable and address learner misconceptions",
+          "Budget auditing alone",
+          "Attendance register upkeep",
+          "Building maintenance"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 revision set: in educational administration, what is 'Institutional Planning'?",
+        "opts": [
+          "Local participatory planning shaped by an institution's own needs, strengths, and goals within policy norms",
+          "Copying another country's timetable blindly",
+          "Ignoring staff and community",
+          "Exam scheduling alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 revision set: in educational finance, how does 'Recurring Expenditure' differ from 'Capital Expenditure'?",
+        "opts": [
+          "Recurring covers ongoing operational costs (salaries, utilities); capital covers long-term assets (buildings, equipment)",
+          "Both mean buying chalk alone",
+          "Capital means daily snacks",
+          "Recurring means buying land once"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 revision set: what does 'Gross Enrolment Ratio (GER)' measure in educational statistics?",
+        "opts": [
+          "Total enrolment in a level (regardless of age) as a percentage of eligible official age-group population",
+          "Pass percentage in one class",
+          "Number of school buses",
+          "Teacher retirement count"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 revision set: what does 'Net Enrolment Ratio (NER)' measure?",
+        "opts": [
+          "Enrolment of the official school-age group in a level as a percentage of total population in that same age group",
+          "Total library books",
+          "School compound area",
+          "Exam fee amount"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 revision set: in Herzberg's Two-Factor Theory, what are 'Hygiene Factors'?",
+        "opts": [
+          "Job context conditions (pay, working conditions, policies) whose absence causes dissatisfaction, though presence alone does not guarantee intrinsic motivation",
+          "High exam marks alone",
+          "Classroom seating charts",
+          "Sports medals"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 revision set: what is 'Academic Autonomy' in higher education governance?",
+        "opts": [
+          "Institutional and faculty freedom to shape curricula, inquiry, and academic governance responsibly within public accountability",
+          "Freedom to ignore all laws and ethics",
+          "Absence of peer review",
+          "Zero faculty voice"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "60": [
+      {
+        "q": "Part 3 JRF drill: how does 'Pre-Service Teacher Education' differ from 'In-Service Teacher Education'?",
+        "opts": [
+          "Pre-service prepares prospective teachers prior to entry; in-service supports practicing teachers during their career",
+          "Both happen only after retirement",
+          "Pre-service is for clerks alone",
+          "In-service is a single quiz"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 JRF drill: which statutory body coordinates norms and standards of teacher education in India?",
+        "opts": [
+          "National Council for Teacher Education (NCTE)",
+          "Reserve Bank of India",
+          "Election Commission",
+          "ISRO"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 JRF drill: what is the primary level of institutional support represented by 'DIET'?",
+        "opts": [
+          "District Institute of Education and Training (elementary education & district support)",
+          "International space agency",
+          "High court bench",
+          "Railway zone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 JRF drill: in teacher competency, what is Lee Shulman's 'Pedagogical Content Knowledge (PCK)'?",
+        "opts": [
+          "Blending subject knowledge with pedagogy to make ideas understandable and address learner misconceptions",
+          "Budget auditing alone",
+          "Attendance register upkeep",
+          "Building maintenance"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 JRF drill: in educational administration, what is 'Institutional Planning'?",
+        "opts": [
+          "Local participatory planning shaped by an institution's own needs, strengths, and goals within policy norms",
+          "Copying another country's timetable blindly",
+          "Ignoring staff and community",
+          "Exam scheduling alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 JRF drill: in educational finance, how does 'Recurring Expenditure' differ from 'Capital Expenditure'?",
+        "opts": [
+          "Recurring covers ongoing operational costs (salaries, utilities); capital covers long-term assets (buildings, equipment)",
+          "Both mean buying chalk alone",
+          "Capital means daily snacks",
+          "Recurring means buying land once"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 JRF drill: what does 'Gross Enrolment Ratio (GER)' measure in educational statistics?",
+        "opts": [
+          "Total enrolment in a level (regardless of age) as a percentage of eligible official age-group population",
+          "Pass percentage in one class",
+          "Number of school buses",
+          "Teacher retirement count"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 JRF drill: what does 'Net Enrolment Ratio (NER)' measure?",
+        "opts": [
+          "Enrolment of the official school-age group in a level as a percentage of total population in that same age group",
+          "Total library books",
+          "School compound area",
+          "Exam fee amount"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 JRF drill: in Herzberg's Two-Factor Theory, what are 'Hygiene Factors'?",
+        "opts": [
+          "Job context conditions (pay, working conditions, policies) whose absence causes dissatisfaction, though presence alone does not guarantee intrinsic motivation",
+          "High exam marks alone",
+          "Classroom seating charts",
+          "Sports medals"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 JRF drill: what is 'Academic Autonomy' in higher education governance?",
+        "opts": [
+          "Institutional and faculty freedom to shape curricula, inquiry, and academic governance responsibly within public accountability",
+          "Freedom to ignore all laws and ethics",
+          "Absence of peer review",
+          "Zero faculty voice"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "61": [
+      {
+        "q": "Part 3 mastery item: how does 'Pre-Service Teacher Education' differ from 'In-Service Teacher Education'?",
+        "opts": [
+          "Pre-service prepares prospective teachers prior to entry; in-service supports practicing teachers during their career",
+          "Both happen only after retirement",
+          "Pre-service is for clerks alone",
+          "In-service is a single quiz"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 mastery item: which statutory body coordinates norms and standards of teacher education in India?",
+        "opts": [
+          "National Council for Teacher Education (NCTE)",
+          "Reserve Bank of India",
+          "Election Commission",
+          "ISRO"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 mastery item: what is the primary level of institutional support represented by 'DIET'?",
+        "opts": [
+          "District Institute of Education and Training (elementary education & district support)",
+          "International space agency",
+          "High court bench",
+          "Railway zone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 mastery item: in teacher competency, what is Lee Shulman's 'Pedagogical Content Knowledge (PCK)'?",
+        "opts": [
+          "Blending subject knowledge with pedagogy to make ideas understandable and address learner misconceptions",
+          "Budget auditing alone",
+          "Attendance register upkeep",
+          "Building maintenance"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 mastery item: in educational administration, what is 'Institutional Planning'?",
+        "opts": [
+          "Local participatory planning shaped by an institution's own needs, strengths, and goals within policy norms",
+          "Copying another country's timetable blindly",
+          "Ignoring staff and community",
+          "Exam scheduling alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 mastery item: in educational finance, how does 'Recurring Expenditure' differ from 'Capital Expenditure'?",
+        "opts": [
+          "Recurring covers ongoing operational costs (salaries, utilities); capital covers long-term assets (buildings, equipment)",
+          "Both mean buying chalk alone",
+          "Capital means daily snacks",
+          "Recurring means buying land once"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 mastery item: what does 'Gross Enrolment Ratio (GER)' measure in educational statistics?",
+        "opts": [
+          "Total enrolment in a level (regardless of age) as a percentage of eligible official age-group population",
+          "Pass percentage in one class",
+          "Number of school buses",
+          "Teacher retirement count"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 mastery item: what does 'Net Enrolment Ratio (NER)' measure?",
+        "opts": [
+          "Enrolment of the official school-age group in a level as a percentage of total population in that same age group",
+          "Total library books",
+          "School compound area",
+          "Exam fee amount"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 mastery item: in Herzberg's Two-Factor Theory, what are 'Hygiene Factors'?",
+        "opts": [
+          "Job context conditions (pay, working conditions, policies) whose absence causes dissatisfaction, though presence alone does not guarantee intrinsic motivation",
+          "High exam marks alone",
+          "Classroom seating charts",
+          "Sports medals"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 mastery item: what is 'Academic Autonomy' in higher education governance?",
+        "opts": [
+          "Institutional and faculty freedom to shape curricula, inquiry, and academic governance responsibly within public accountability",
+          "Freedom to ignore all laws and ethics",
+          "Absence of peer review",
+          "Zero faculty voice"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "62": [
+      {
+        "q": "Part 3 synthesis check: how does 'Pre-Service Teacher Education' differ from 'In-Service Teacher Education'?",
+        "opts": [
+          "Pre-service prepares prospective teachers prior to entry; in-service supports practicing teachers during their career",
+          "Both happen only after retirement",
+          "Pre-service is for clerks alone",
+          "In-service is a single quiz"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 synthesis check: which statutory body coordinates norms and standards of teacher education in India?",
+        "opts": [
+          "National Council for Teacher Education (NCTE)",
+          "Reserve Bank of India",
+          "Election Commission",
+          "ISRO"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 synthesis check: what is the primary level of institutional support represented by 'DIET'?",
+        "opts": [
+          "District Institute of Education and Training (elementary education & district support)",
+          "International space agency",
+          "High court bench",
+          "Railway zone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 synthesis check: in teacher competency, what is Lee Shulman's 'Pedagogical Content Knowledge (PCK)'?",
+        "opts": [
+          "Blending subject knowledge with pedagogy to make ideas understandable and address learner misconceptions",
+          "Budget auditing alone",
+          "Attendance register upkeep",
+          "Building maintenance"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 synthesis check: in educational administration, what is 'Institutional Planning'?",
+        "opts": [
+          "Local participatory planning shaped by an institution's own needs, strengths, and goals within policy norms",
+          "Copying another country's timetable blindly",
+          "Ignoring staff and community",
+          "Exam scheduling alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 synthesis check: in educational finance, how does 'Recurring Expenditure' differ from 'Capital Expenditure'?",
+        "opts": [
+          "Recurring covers ongoing operational costs (salaries, utilities); capital covers long-term assets (buildings, equipment)",
+          "Both mean buying chalk alone",
+          "Capital means daily snacks",
+          "Recurring means buying land once"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 synthesis check: what does 'Gross Enrolment Ratio (GER)' measure in educational statistics?",
+        "opts": [
+          "Total enrolment in a level (regardless of age) as a percentage of eligible official age-group population",
+          "Pass percentage in one class",
+          "Number of school buses",
+          "Teacher retirement count"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 synthesis check: what does 'Net Enrolment Ratio (NER)' measure?",
+        "opts": [
+          "Enrolment of the official school-age group in a level as a percentage of total population in that same age group",
+          "Total library books",
+          "School compound area",
+          "Exam fee amount"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 synthesis check: in Herzberg's Two-Factor Theory, what are 'Hygiene Factors'?",
+        "opts": [
+          "Job context conditions (pay, working conditions, policies) whose absence causes dissatisfaction, though presence alone does not guarantee intrinsic motivation",
+          "High exam marks alone",
+          "Classroom seating charts",
+          "Sports medals"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 synthesis check: what is 'Academic Autonomy' in higher education governance?",
+        "opts": [
+          "Institutional and faculty freedom to shape curricula, inquiry, and academic governance responsibly within public accountability",
+          "Freedom to ignore all laws and ethics",
+          "Absence of peer review",
+          "Zero faculty voice"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "63": [
+      {
+        "q": "Part 3 framework drill: how does 'Pre-Service Teacher Education' differ from 'In-Service Teacher Education'?",
+        "opts": [
+          "Pre-service prepares prospective teachers prior to entry; in-service supports practicing teachers during their career",
+          "Both happen only after retirement",
+          "Pre-service is for clerks alone",
+          "In-service is a single quiz"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 framework drill: which statutory body coordinates norms and standards of teacher education in India?",
+        "opts": [
+          "National Council for Teacher Education (NCTE)",
+          "Reserve Bank of India",
+          "Election Commission",
+          "ISRO"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 framework drill: what is the primary level of institutional support represented by 'DIET'?",
+        "opts": [
+          "District Institute of Education and Training (elementary education & district support)",
+          "International space agency",
+          "High court bench",
+          "Railway zone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 framework drill: in teacher competency, what is Lee Shulman's 'Pedagogical Content Knowledge (PCK)'?",
+        "opts": [
+          "Blending subject knowledge with pedagogy to make ideas understandable and address learner misconceptions",
+          "Budget auditing alone",
+          "Attendance register upkeep",
+          "Building maintenance"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 framework drill: in educational administration, what is 'Institutional Planning'?",
+        "opts": [
+          "Local participatory planning shaped by an institution's own needs, strengths, and goals within policy norms",
+          "Copying another country's timetable blindly",
+          "Ignoring staff and community",
+          "Exam scheduling alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 framework drill: in educational finance, how does 'Recurring Expenditure' differ from 'Capital Expenditure'?",
+        "opts": [
+          "Recurring covers ongoing operational costs (salaries, utilities); capital covers long-term assets (buildings, equipment)",
+          "Both mean buying chalk alone",
+          "Capital means daily snacks",
+          "Recurring means buying land once"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 framework drill: what does 'Gross Enrolment Ratio (GER)' measure in educational statistics?",
+        "opts": [
+          "Total enrolment in a level (regardless of age) as a percentage of eligible official age-group population",
+          "Pass percentage in one class",
+          "Number of school buses",
+          "Teacher retirement count"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 framework drill: what does 'Net Enrolment Ratio (NER)' measure?",
+        "opts": [
+          "Enrolment of the official school-age group in a level as a percentage of total population in that same age group",
+          "Total library books",
+          "School compound area",
+          "Exam fee amount"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 framework drill: in Herzberg's Two-Factor Theory, what are 'Hygiene Factors'?",
+        "opts": [
+          "Job context conditions (pay, working conditions, policies) whose absence causes dissatisfaction, though presence alone does not guarantee intrinsic motivation",
+          "High exam marks alone",
+          "Classroom seating charts",
+          "Sports medals"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 framework drill: what is 'Academic Autonomy' in higher education governance?",
+        "opts": [
+          "Institutional and faculty freedom to shape curricula, inquiry, and academic governance responsibly within public accountability",
+          "Freedom to ignore all laws and ethics",
+          "Absence of peer review",
+          "Zero faculty voice"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "64": [
+      {
+        "q": "Part 3 precision item: how does 'Pre-Service Teacher Education' differ from 'In-Service Teacher Education'?",
+        "opts": [
+          "Pre-service prepares prospective teachers prior to entry; in-service supports practicing teachers during their career",
+          "Both happen only after retirement",
+          "Pre-service is for clerks alone",
+          "In-service is a single quiz"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 precision item: which statutory body coordinates norms and standards of teacher education in India?",
+        "opts": [
+          "National Council for Teacher Education (NCTE)",
+          "Reserve Bank of India",
+          "Election Commission",
+          "ISRO"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 precision item: what is the primary level of institutional support represented by 'DIET'?",
+        "opts": [
+          "District Institute of Education and Training (elementary education & district support)",
+          "International space agency",
+          "High court bench",
+          "Railway zone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 precision item: in teacher competency, what is Lee Shulman's 'Pedagogical Content Knowledge (PCK)'?",
+        "opts": [
+          "Blending subject knowledge with pedagogy to make ideas understandable and address learner misconceptions",
+          "Budget auditing alone",
+          "Attendance register upkeep",
+          "Building maintenance"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 precision item: in educational administration, what is 'Institutional Planning'?",
+        "opts": [
+          "Local participatory planning shaped by an institution's own needs, strengths, and goals within policy norms",
+          "Copying another country's timetable blindly",
+          "Ignoring staff and community",
+          "Exam scheduling alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 precision item: in educational finance, how does 'Recurring Expenditure' differ from 'Capital Expenditure'?",
+        "opts": [
+          "Recurring covers ongoing operational costs (salaries, utilities); capital covers long-term assets (buildings, equipment)",
+          "Both mean buying chalk alone",
+          "Capital means daily snacks",
+          "Recurring means buying land once"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 precision item: what does 'Gross Enrolment Ratio (GER)' measure in educational statistics?",
+        "opts": [
+          "Total enrolment in a level (regardless of age) as a percentage of eligible official age-group population",
+          "Pass percentage in one class",
+          "Number of school buses",
+          "Teacher retirement count"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 precision item: what does 'Net Enrolment Ratio (NER)' measure?",
+        "opts": [
+          "Enrolment of the official school-age group in a level as a percentage of total population in that same age group",
+          "Total library books",
+          "School compound area",
+          "Exam fee amount"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 precision item: in Herzberg's Two-Factor Theory, what are 'Hygiene Factors'?",
+        "opts": [
+          "Job context conditions (pay, working conditions, policies) whose absence causes dissatisfaction, though presence alone does not guarantee intrinsic motivation",
+          "High exam marks alone",
+          "Classroom seating charts",
+          "Sports medals"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 precision item: what is 'Academic Autonomy' in higher education governance?",
+        "opts": [
+          "Institutional and faculty freedom to shape curricula, inquiry, and academic governance responsibly within public accountability",
+          "Freedom to ignore all laws and ethics",
+          "Absence of peer review",
+          "Zero faculty voice"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "65": [
+      {
+        "q": "Part 3 applied scenario: how does 'Pre-Service Teacher Education' differ from 'In-Service Teacher Education'?",
+        "opts": [
+          "Pre-service prepares prospective teachers prior to entry; in-service supports practicing teachers during their career",
+          "Both happen only after retirement",
+          "Pre-service is for clerks alone",
+          "In-service is a single quiz"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 applied scenario: which statutory body coordinates norms and standards of teacher education in India?",
+        "opts": [
+          "National Council for Teacher Education (NCTE)",
+          "Reserve Bank of India",
+          "Election Commission",
+          "ISRO"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 applied scenario: what is the primary level of institutional support represented by 'DIET'?",
+        "opts": [
+          "District Institute of Education and Training (elementary education & district support)",
+          "International space agency",
+          "High court bench",
+          "Railway zone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 applied scenario: in teacher competency, what is Lee Shulman's 'Pedagogical Content Knowledge (PCK)'?",
+        "opts": [
+          "Blending subject knowledge with pedagogy to make ideas understandable and address learner misconceptions",
+          "Budget auditing alone",
+          "Attendance register upkeep",
+          "Building maintenance"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 applied scenario: in educational administration, what is 'Institutional Planning'?",
+        "opts": [
+          "Local participatory planning shaped by an institution's own needs, strengths, and goals within policy norms",
+          "Copying another country's timetable blindly",
+          "Ignoring staff and community",
+          "Exam scheduling alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 applied scenario: in educational finance, how does 'Recurring Expenditure' differ from 'Capital Expenditure'?",
+        "opts": [
+          "Recurring covers ongoing operational costs (salaries, utilities); capital covers long-term assets (buildings, equipment)",
+          "Both mean buying chalk alone",
+          "Capital means daily snacks",
+          "Recurring means buying land once"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 applied scenario: what does 'Gross Enrolment Ratio (GER)' measure in educational statistics?",
+        "opts": [
+          "Total enrolment in a level (regardless of age) as a percentage of eligible official age-group population",
+          "Pass percentage in one class",
+          "Number of school buses",
+          "Teacher retirement count"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 applied scenario: what does 'Net Enrolment Ratio (NER)' measure?",
+        "opts": [
+          "Enrolment of the official school-age group in a level as a percentage of total population in that same age group",
+          "Total library books",
+          "School compound area",
+          "Exam fee amount"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 applied scenario: in Herzberg's Two-Factor Theory, what are 'Hygiene Factors'?",
+        "opts": [
+          "Job context conditions (pay, working conditions, policies) whose absence causes dissatisfaction, though presence alone does not guarantee intrinsic motivation",
+          "High exam marks alone",
+          "Classroom seating charts",
+          "Sports medals"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 applied scenario: what is 'Academic Autonomy' in higher education governance?",
+        "opts": [
+          "Institutional and faculty freedom to shape curricula, inquiry, and academic governance responsibly within public accountability",
+          "Freedom to ignore all laws and ethics",
+          "Absence of peer review",
+          "Zero faculty voice"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "66": [
+      {
+        "q": "Part 3 comparison item: how does 'Pre-Service Teacher Education' differ from 'In-Service Teacher Education'?",
+        "opts": [
+          "Pre-service prepares prospective teachers prior to entry; in-service supports practicing teachers during their career",
+          "Both happen only after retirement",
+          "Pre-service is for clerks alone",
+          "In-service is a single quiz"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 comparison item: which statutory body coordinates norms and standards of teacher education in India?",
+        "opts": [
+          "National Council for Teacher Education (NCTE)",
+          "Reserve Bank of India",
+          "Election Commission",
+          "ISRO"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 comparison item: what is the primary level of institutional support represented by 'DIET'?",
+        "opts": [
+          "District Institute of Education and Training (elementary education & district support)",
+          "International space agency",
+          "High court bench",
+          "Railway zone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 comparison item: in teacher competency, what is Lee Shulman's 'Pedagogical Content Knowledge (PCK)'?",
+        "opts": [
+          "Blending subject knowledge with pedagogy to make ideas understandable and address learner misconceptions",
+          "Budget auditing alone",
+          "Attendance register upkeep",
+          "Building maintenance"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 comparison item: in educational administration, what is 'Institutional Planning'?",
+        "opts": [
+          "Local participatory planning shaped by an institution's own needs, strengths, and goals within policy norms",
+          "Copying another country's timetable blindly",
+          "Ignoring staff and community",
+          "Exam scheduling alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 comparison item: in educational finance, how does 'Recurring Expenditure' differ from 'Capital Expenditure'?",
+        "opts": [
+          "Recurring covers ongoing operational costs (salaries, utilities); capital covers long-term assets (buildings, equipment)",
+          "Both mean buying chalk alone",
+          "Capital means daily snacks",
+          "Recurring means buying land once"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 comparison item: what does 'Gross Enrolment Ratio (GER)' measure in educational statistics?",
+        "opts": [
+          "Total enrolment in a level (regardless of age) as a percentage of eligible official age-group population",
+          "Pass percentage in one class",
+          "Number of school buses",
+          "Teacher retirement count"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 comparison item: what does 'Net Enrolment Ratio (NER)' measure?",
+        "opts": [
+          "Enrolment of the official school-age group in a level as a percentage of total population in that same age group",
+          "Total library books",
+          "School compound area",
+          "Exam fee amount"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 comparison item: in Herzberg's Two-Factor Theory, what are 'Hygiene Factors'?",
+        "opts": [
+          "Job context conditions (pay, working conditions, policies) whose absence causes dissatisfaction, though presence alone does not guarantee intrinsic motivation",
+          "High exam marks alone",
+          "Classroom seating charts",
+          "Sports medals"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 comparison item: what is 'Academic Autonomy' in higher education governance?",
+        "opts": [
+          "Institutional and faculty freedom to shape curricula, inquiry, and academic governance responsibly within public accountability",
+          "Freedom to ignore all laws and ethics",
+          "Absence of peer review",
+          "Zero faculty voice"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "67": [
+      {
+        "q": "Part 3 key check: how does 'Pre-Service Teacher Education' differ from 'In-Service Teacher Education'?",
+        "opts": [
+          "Pre-service prepares prospective teachers prior to entry; in-service supports practicing teachers during their career",
+          "Both happen only after retirement",
+          "Pre-service is for clerks alone",
+          "In-service is a single quiz"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 key check: which statutory body coordinates norms and standards of teacher education in India?",
+        "opts": [
+          "National Council for Teacher Education (NCTE)",
+          "Reserve Bank of India",
+          "Election Commission",
+          "ISRO"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 key check: what is the primary level of institutional support represented by 'DIET'?",
+        "opts": [
+          "District Institute of Education and Training (elementary education & district support)",
+          "International space agency",
+          "High court bench",
+          "Railway zone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 key check: in teacher competency, what is Lee Shulman's 'Pedagogical Content Knowledge (PCK)'?",
+        "opts": [
+          "Blending subject knowledge with pedagogy to make ideas understandable and address learner misconceptions",
+          "Budget auditing alone",
+          "Attendance register upkeep",
+          "Building maintenance"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 key check: in educational administration, what is 'Institutional Planning'?",
+        "opts": [
+          "Local participatory planning shaped by an institution's own needs, strengths, and goals within policy norms",
+          "Copying another country's timetable blindly",
+          "Ignoring staff and community",
+          "Exam scheduling alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 key check: in educational finance, how does 'Recurring Expenditure' differ from 'Capital Expenditure'?",
+        "opts": [
+          "Recurring covers ongoing operational costs (salaries, utilities); capital covers long-term assets (buildings, equipment)",
+          "Both mean buying chalk alone",
+          "Capital means daily snacks",
+          "Recurring means buying land once"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 key check: what does 'Gross Enrolment Ratio (GER)' measure in educational statistics?",
+        "opts": [
+          "Total enrolment in a level (regardless of age) as a percentage of eligible official age-group population",
+          "Pass percentage in one class",
+          "Number of school buses",
+          "Teacher retirement count"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 key check: what does 'Net Enrolment Ratio (NER)' measure?",
+        "opts": [
+          "Enrolment of the official school-age group in a level as a percentage of total population in that same age group",
+          "Total library books",
+          "School compound area",
+          "Exam fee amount"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 key check: in Herzberg's Two-Factor Theory, what are 'Hygiene Factors'?",
+        "opts": [
+          "Job context conditions (pay, working conditions, policies) whose absence causes dissatisfaction, though presence alone does not guarantee intrinsic motivation",
+          "High exam marks alone",
+          "Classroom seating charts",
+          "Sports medals"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 key check: what is 'Academic Autonomy' in higher education governance?",
+        "opts": [
+          "Institutional and faculty freedom to shape curricula, inquiry, and academic governance responsibly within public accountability",
+          "Freedom to ignore all laws and ethics",
+          "Absence of peer review",
+          "Zero faculty voice"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "68": [
+      {
+        "q": "Part 3 model review: how does 'Pre-Service Teacher Education' differ from 'In-Service Teacher Education'?",
+        "opts": [
+          "Pre-service prepares prospective teachers prior to entry; in-service supports practicing teachers during their career",
+          "Both happen only after retirement",
+          "Pre-service is for clerks alone",
+          "In-service is a single quiz"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 model review: which statutory body coordinates norms and standards of teacher education in India?",
+        "opts": [
+          "National Council for Teacher Education (NCTE)",
+          "Reserve Bank of India",
+          "Election Commission",
+          "ISRO"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 model review: what is the primary level of institutional support represented by 'DIET'?",
+        "opts": [
+          "District Institute of Education and Training (elementary education & district support)",
+          "International space agency",
+          "High court bench",
+          "Railway zone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 model review: in teacher competency, what is Lee Shulman's 'Pedagogical Content Knowledge (PCK)'?",
+        "opts": [
+          "Blending subject knowledge with pedagogy to make ideas understandable and address learner misconceptions",
+          "Budget auditing alone",
+          "Attendance register upkeep",
+          "Building maintenance"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 model review: in educational administration, what is 'Institutional Planning'?",
+        "opts": [
+          "Local participatory planning shaped by an institution's own needs, strengths, and goals within policy norms",
+          "Copying another country's timetable blindly",
+          "Ignoring staff and community",
+          "Exam scheduling alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 model review: in educational finance, how does 'Recurring Expenditure' differ from 'Capital Expenditure'?",
+        "opts": [
+          "Recurring covers ongoing operational costs (salaries, utilities); capital covers long-term assets (buildings, equipment)",
+          "Both mean buying chalk alone",
+          "Capital means daily snacks",
+          "Recurring means buying land once"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 model review: what does 'Gross Enrolment Ratio (GER)' measure in educational statistics?",
+        "opts": [
+          "Total enrolment in a level (regardless of age) as a percentage of eligible official age-group population",
+          "Pass percentage in one class",
+          "Number of school buses",
+          "Teacher retirement count"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 model review: what does 'Net Enrolment Ratio (NER)' measure?",
+        "opts": [
+          "Enrolment of the official school-age group in a level as a percentage of total population in that same age group",
+          "Total library books",
+          "School compound area",
+          "Exam fee amount"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 model review: in Herzberg's Two-Factor Theory, what are 'Hygiene Factors'?",
+        "opts": [
+          "Job context conditions (pay, working conditions, policies) whose absence causes dissatisfaction, though presence alone does not guarantee intrinsic motivation",
+          "High exam marks alone",
+          "Classroom seating charts",
+          "Sports medals"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 model review: what is 'Academic Autonomy' in higher education governance?",
+        "opts": [
+          "Institutional and faculty freedom to shape curricula, inquiry, and academic governance responsibly within public accountability",
+          "Freedom to ignore all laws and ethics",
+          "Absence of peer review",
+          "Zero faculty voice"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "69": [
+      {
+        "q": "Part 3 practice check: how does 'Pre-Service Teacher Education' differ from 'In-Service Teacher Education'?",
+        "opts": [
+          "Pre-service prepares prospective teachers prior to entry; in-service supports practicing teachers during their career",
+          "Both happen only after retirement",
+          "Pre-service is for clerks alone",
+          "In-service is a single quiz"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 practice check: which statutory body coordinates norms and standards of teacher education in India?",
+        "opts": [
+          "National Council for Teacher Education (NCTE)",
+          "Reserve Bank of India",
+          "Election Commission",
+          "ISRO"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 practice check: what is the primary level of institutional support represented by 'DIET'?",
+        "opts": [
+          "District Institute of Education and Training (elementary education & district support)",
+          "International space agency",
+          "High court bench",
+          "Railway zone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 practice check: in teacher competency, what is Lee Shulman's 'Pedagogical Content Knowledge (PCK)'?",
+        "opts": [
+          "Blending subject knowledge with pedagogy to make ideas understandable and address learner misconceptions",
+          "Budget auditing alone",
+          "Attendance register upkeep",
+          "Building maintenance"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 practice check: in educational administration, what is 'Institutional Planning'?",
+        "opts": [
+          "Local participatory planning shaped by an institution's own needs, strengths, and goals within policy norms",
+          "Copying another country's timetable blindly",
+          "Ignoring staff and community",
+          "Exam scheduling alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 practice check: in educational finance, how does 'Recurring Expenditure' differ from 'Capital Expenditure'?",
+        "opts": [
+          "Recurring covers ongoing operational costs (salaries, utilities); capital covers long-term assets (buildings, equipment)",
+          "Both mean buying chalk alone",
+          "Capital means daily snacks",
+          "Recurring means buying land once"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 practice check: what does 'Gross Enrolment Ratio (GER)' measure in educational statistics?",
+        "opts": [
+          "Total enrolment in a level (regardless of age) as a percentage of eligible official age-group population",
+          "Pass percentage in one class",
+          "Number of school buses",
+          "Teacher retirement count"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 practice check: what does 'Net Enrolment Ratio (NER)' measure?",
+        "opts": [
+          "Enrolment of the official school-age group in a level as a percentage of total population in that same age group",
+          "Total library books",
+          "School compound area",
+          "Exam fee amount"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 practice check: in Herzberg's Two-Factor Theory, what are 'Hygiene Factors'?",
+        "opts": [
+          "Job context conditions (pay, working conditions, policies) whose absence causes dissatisfaction, though presence alone does not guarantee intrinsic motivation",
+          "High exam marks alone",
+          "Classroom seating charts",
+          "Sports medals"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 practice check: what is 'Academic Autonomy' in higher education governance?",
+        "opts": [
+          "Institutional and faculty freedom to shape curricula, inquiry, and academic governance responsibly within public accountability",
+          "Freedom to ignore all laws and ethics",
+          "Absence of peer review",
+          "Zero faculty voice"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "70": [
+      {
+        "q": "Part 3 deep item: how does 'Pre-Service Teacher Education' differ from 'In-Service Teacher Education'?",
+        "opts": [
+          "Pre-service prepares prospective teachers prior to entry; in-service supports practicing teachers during their career",
+          "Both happen only after retirement",
+          "Pre-service is for clerks alone",
+          "In-service is a single quiz"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 deep item: which statutory body coordinates norms and standards of teacher education in India?",
+        "opts": [
+          "National Council for Teacher Education (NCTE)",
+          "Reserve Bank of India",
+          "Election Commission",
+          "ISRO"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 deep item: what is the primary level of institutional support represented by 'DIET'?",
+        "opts": [
+          "District Institute of Education and Training (elementary education & district support)",
+          "International space agency",
+          "High court bench",
+          "Railway zone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 deep item: in teacher competency, what is Lee Shulman's 'Pedagogical Content Knowledge (PCK)'?",
+        "opts": [
+          "Blending subject knowledge with pedagogy to make ideas understandable and address learner misconceptions",
+          "Budget auditing alone",
+          "Attendance register upkeep",
+          "Building maintenance"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 deep item: in educational administration, what is 'Institutional Planning'?",
+        "opts": [
+          "Local participatory planning shaped by an institution's own needs, strengths, and goals within policy norms",
+          "Copying another country's timetable blindly",
+          "Ignoring staff and community",
+          "Exam scheduling alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 deep item: in educational finance, how does 'Recurring Expenditure' differ from 'Capital Expenditure'?",
+        "opts": [
+          "Recurring covers ongoing operational costs (salaries, utilities); capital covers long-term assets (buildings, equipment)",
+          "Both mean buying chalk alone",
+          "Capital means daily snacks",
+          "Recurring means buying land once"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 deep item: what does 'Gross Enrolment Ratio (GER)' measure in educational statistics?",
+        "opts": [
+          "Total enrolment in a level (regardless of age) as a percentage of eligible official age-group population",
+          "Pass percentage in one class",
+          "Number of school buses",
+          "Teacher retirement count"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 deep item: what does 'Net Enrolment Ratio (NER)' measure?",
+        "opts": [
+          "Enrolment of the official school-age group in a level as a percentage of total population in that same age group",
+          "Total library books",
+          "School compound area",
+          "Exam fee amount"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 deep item: in Herzberg's Two-Factor Theory, what are 'Hygiene Factors'?",
+        "opts": [
+          "Job context conditions (pay, working conditions, policies) whose absence causes dissatisfaction, though presence alone does not guarantee intrinsic motivation",
+          "High exam marks alone",
+          "Classroom seating charts",
+          "Sports medals"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 deep item: what is 'Academic Autonomy' in higher education governance?",
+        "opts": [
+          "Institutional and faculty freedom to shape curricula, inquiry, and academic governance responsibly within public accountability",
+          "Freedom to ignore all laws and ethics",
+          "Absence of peer review",
+          "Zero faculty voice"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "71": [
+      {
+        "q": "Part 3 focus drill: how does 'Pre-Service Teacher Education' differ from 'In-Service Teacher Education'?",
+        "opts": [
+          "Pre-service prepares prospective teachers prior to entry; in-service supports practicing teachers during their career",
+          "Both happen only after retirement",
+          "Pre-service is for clerks alone",
+          "In-service is a single quiz"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 focus drill: which statutory body coordinates norms and standards of teacher education in India?",
+        "opts": [
+          "National Council for Teacher Education (NCTE)",
+          "Reserve Bank of India",
+          "Election Commission",
+          "ISRO"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 focus drill: what is the primary level of institutional support represented by 'DIET'?",
+        "opts": [
+          "District Institute of Education and Training (elementary education & district support)",
+          "International space agency",
+          "High court bench",
+          "Railway zone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 focus drill: in teacher competency, what is Lee Shulman's 'Pedagogical Content Knowledge (PCK)'?",
+        "opts": [
+          "Blending subject knowledge with pedagogy to make ideas understandable and address learner misconceptions",
+          "Budget auditing alone",
+          "Attendance register upkeep",
+          "Building maintenance"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 focus drill: in educational administration, what is 'Institutional Planning'?",
+        "opts": [
+          "Local participatory planning shaped by an institution's own needs, strengths, and goals within policy norms",
+          "Copying another country's timetable blindly",
+          "Ignoring staff and community",
+          "Exam scheduling alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 focus drill: in educational finance, how does 'Recurring Expenditure' differ from 'Capital Expenditure'?",
+        "opts": [
+          "Recurring covers ongoing operational costs (salaries, utilities); capital covers long-term assets (buildings, equipment)",
+          "Both mean buying chalk alone",
+          "Capital means daily snacks",
+          "Recurring means buying land once"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 focus drill: what does 'Gross Enrolment Ratio (GER)' measure in educational statistics?",
+        "opts": [
+          "Total enrolment in a level (regardless of age) as a percentage of eligible official age-group population",
+          "Pass percentage in one class",
+          "Number of school buses",
+          "Teacher retirement count"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 focus drill: what does 'Net Enrolment Ratio (NER)' measure?",
+        "opts": [
+          "Enrolment of the official school-age group in a level as a percentage of total population in that same age group",
+          "Total library books",
+          "School compound area",
+          "Exam fee amount"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 focus drill: in Herzberg's Two-Factor Theory, what are 'Hygiene Factors'?",
+        "opts": [
+          "Job context conditions (pay, working conditions, policies) whose absence causes dissatisfaction, though presence alone does not guarantee intrinsic motivation",
+          "High exam marks alone",
+          "Classroom seating charts",
+          "Sports medals"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 focus drill: what is 'Academic Autonomy' in higher education governance?",
+        "opts": [
+          "Institutional and faculty freedom to shape curricula, inquiry, and academic governance responsibly within public accountability",
+          "Freedom to ignore all laws and ethics",
+          "Absence of peer review",
+          "Zero faculty voice"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "72": [
+      {
+        "q": "Part 3 concept test: how does 'Pre-Service Teacher Education' differ from 'In-Service Teacher Education'?",
+        "opts": [
+          "Pre-service prepares prospective teachers prior to entry; in-service supports practicing teachers during their career",
+          "Both happen only after retirement",
+          "Pre-service is for clerks alone",
+          "In-service is a single quiz"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 concept test: which statutory body coordinates norms and standards of teacher education in India?",
+        "opts": [
+          "National Council for Teacher Education (NCTE)",
+          "Reserve Bank of India",
+          "Election Commission",
+          "ISRO"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 concept test: what is the primary level of institutional support represented by 'DIET'?",
+        "opts": [
+          "District Institute of Education and Training (elementary education & district support)",
+          "International space agency",
+          "High court bench",
+          "Railway zone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 concept test: in teacher competency, what is Lee Shulman's 'Pedagogical Content Knowledge (PCK)'?",
+        "opts": [
+          "Blending subject knowledge with pedagogy to make ideas understandable and address learner misconceptions",
+          "Budget auditing alone",
+          "Attendance register upkeep",
+          "Building maintenance"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 concept test: in educational administration, what is 'Institutional Planning'?",
+        "opts": [
+          "Local participatory planning shaped by an institution's own needs, strengths, and goals within policy norms",
+          "Copying another country's timetable blindly",
+          "Ignoring staff and community",
+          "Exam scheduling alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 concept test: in educational finance, how does 'Recurring Expenditure' differ from 'Capital Expenditure'?",
+        "opts": [
+          "Recurring covers ongoing operational costs (salaries, utilities); capital covers long-term assets (buildings, equipment)",
+          "Both mean buying chalk alone",
+          "Capital means daily snacks",
+          "Recurring means buying land once"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 concept test: what does 'Gross Enrolment Ratio (GER)' measure in educational statistics?",
+        "opts": [
+          "Total enrolment in a level (regardless of age) as a percentage of eligible official age-group population",
+          "Pass percentage in one class",
+          "Number of school buses",
+          "Teacher retirement count"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 concept test: what does 'Net Enrolment Ratio (NER)' measure?",
+        "opts": [
+          "Enrolment of the official school-age group in a level as a percentage of total population in that same age group",
+          "Total library books",
+          "School compound area",
+          "Exam fee amount"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 concept test: in Herzberg's Two-Factor Theory, what are 'Hygiene Factors'?",
+        "opts": [
+          "Job context conditions (pay, working conditions, policies) whose absence causes dissatisfaction, though presence alone does not guarantee intrinsic motivation",
+          "High exam marks alone",
+          "Classroom seating charts",
+          "Sports medals"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 concept test: what is 'Academic Autonomy' in higher education governance?",
+        "opts": [
+          "Institutional and faculty freedom to shape curricula, inquiry, and academic governance responsibly within public accountability",
+          "Freedom to ignore all laws and ethics",
+          "Absence of peer review",
+          "Zero faculty voice"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "73": [
+      {
+        "q": "Part 3 analytical check: how does 'Pre-Service Teacher Education' differ from 'In-Service Teacher Education'?",
+        "opts": [
+          "Pre-service prepares prospective teachers prior to entry; in-service supports practicing teachers during their career",
+          "Both happen only after retirement",
+          "Pre-service is for clerks alone",
+          "In-service is a single quiz"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 analytical check: which statutory body coordinates norms and standards of teacher education in India?",
+        "opts": [
+          "National Council for Teacher Education (NCTE)",
+          "Reserve Bank of India",
+          "Election Commission",
+          "ISRO"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 analytical check: what is the primary level of institutional support represented by 'DIET'?",
+        "opts": [
+          "District Institute of Education and Training (elementary education & district support)",
+          "International space agency",
+          "High court bench",
+          "Railway zone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 analytical check: in teacher competency, what is Lee Shulman's 'Pedagogical Content Knowledge (PCK)'?",
+        "opts": [
+          "Blending subject knowledge with pedagogy to make ideas understandable and address learner misconceptions",
+          "Budget auditing alone",
+          "Attendance register upkeep",
+          "Building maintenance"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 analytical check: in educational administration, what is 'Institutional Planning'?",
+        "opts": [
+          "Local participatory planning shaped by an institution's own needs, strengths, and goals within policy norms",
+          "Copying another country's timetable blindly",
+          "Ignoring staff and community",
+          "Exam scheduling alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 analytical check: in educational finance, how does 'Recurring Expenditure' differ from 'Capital Expenditure'?",
+        "opts": [
+          "Recurring covers ongoing operational costs (salaries, utilities); capital covers long-term assets (buildings, equipment)",
+          "Both mean buying chalk alone",
+          "Capital means daily snacks",
+          "Recurring means buying land once"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 analytical check: what does 'Gross Enrolment Ratio (GER)' measure in educational statistics?",
+        "opts": [
+          "Total enrolment in a level (regardless of age) as a percentage of eligible official age-group population",
+          "Pass percentage in one class",
+          "Number of school buses",
+          "Teacher retirement count"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 analytical check: what does 'Net Enrolment Ratio (NER)' measure?",
+        "opts": [
+          "Enrolment of the official school-age group in a level as a percentage of total population in that same age group",
+          "Total library books",
+          "School compound area",
+          "Exam fee amount"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 analytical check: in Herzberg's Two-Factor Theory, what are 'Hygiene Factors'?",
+        "opts": [
+          "Job context conditions (pay, working conditions, policies) whose absence causes dissatisfaction, though presence alone does not guarantee intrinsic motivation",
+          "High exam marks alone",
+          "Classroom seating charts",
+          "Sports medals"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 analytical check: what is 'Academic Autonomy' in higher education governance?",
+        "opts": [
+          "Institutional and faculty freedom to shape curricula, inquiry, and academic governance responsibly within public accountability",
+          "Freedom to ignore all laws and ethics",
+          "Absence of peer review",
+          "Zero faculty voice"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "74": [
+      {
+        "q": "Part 3 exam drill: how does 'Pre-Service Teacher Education' differ from 'In-Service Teacher Education'?",
+        "opts": [
+          "Pre-service prepares prospective teachers prior to entry; in-service supports practicing teachers during their career",
+          "Both happen only after retirement",
+          "Pre-service is for clerks alone",
+          "In-service is a single quiz"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 exam drill: which statutory body coordinates norms and standards of teacher education in India?",
+        "opts": [
+          "National Council for Teacher Education (NCTE)",
+          "Reserve Bank of India",
+          "Election Commission",
+          "ISRO"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 exam drill: what is the primary level of institutional support represented by 'DIET'?",
+        "opts": [
+          "District Institute of Education and Training (elementary education & district support)",
+          "International space agency",
+          "High court bench",
+          "Railway zone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 exam drill: in teacher competency, what is Lee Shulman's 'Pedagogical Content Knowledge (PCK)'?",
+        "opts": [
+          "Blending subject knowledge with pedagogy to make ideas understandable and address learner misconceptions",
+          "Budget auditing alone",
+          "Attendance register upkeep",
+          "Building maintenance"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 exam drill: in educational administration, what is 'Institutional Planning'?",
+        "opts": [
+          "Local participatory planning shaped by an institution's own needs, strengths, and goals within policy norms",
+          "Copying another country's timetable blindly",
+          "Ignoring staff and community",
+          "Exam scheduling alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 exam drill: in educational finance, how does 'Recurring Expenditure' differ from 'Capital Expenditure'?",
+        "opts": [
+          "Recurring covers ongoing operational costs (salaries, utilities); capital covers long-term assets (buildings, equipment)",
+          "Both mean buying chalk alone",
+          "Capital means daily snacks",
+          "Recurring means buying land once"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 exam drill: what does 'Gross Enrolment Ratio (GER)' measure in educational statistics?",
+        "opts": [
+          "Total enrolment in a level (regardless of age) as a percentage of eligible official age-group population",
+          "Pass percentage in one class",
+          "Number of school buses",
+          "Teacher retirement count"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 exam drill: what does 'Net Enrolment Ratio (NER)' measure?",
+        "opts": [
+          "Enrolment of the official school-age group in a level as a percentage of total population in that same age group",
+          "Total library books",
+          "School compound area",
+          "Exam fee amount"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 exam drill: in Herzberg's Two-Factor Theory, what are 'Hygiene Factors'?",
+        "opts": [
+          "Job context conditions (pay, working conditions, policies) whose absence causes dissatisfaction, though presence alone does not guarantee intrinsic motivation",
+          "High exam marks alone",
+          "Classroom seating charts",
+          "Sports medals"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 exam drill: what is 'Academic Autonomy' in higher education governance?",
+        "opts": [
+          "Institutional and faculty freedom to shape curricula, inquiry, and academic governance responsibly within public accountability",
+          "Freedom to ignore all laws and ethics",
+          "Absence of peer review",
+          "Zero faculty voice"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "75": [
+      {
+        "q": "Part 3 final check: how does 'Pre-Service Teacher Education' differ from 'In-Service Teacher Education'?",
+        "opts": [
+          "Pre-service prepares prospective teachers prior to entry; in-service supports practicing teachers during their career",
+          "Both happen only after retirement",
+          "Pre-service is for clerks alone",
+          "In-service is a single quiz"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 final check: which statutory body coordinates norms and standards of teacher education in India?",
+        "opts": [
+          "National Council for Teacher Education (NCTE)",
+          "Reserve Bank of India",
+          "Election Commission",
+          "ISRO"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 final check: what is the primary level of institutional support represented by 'DIET'?",
+        "opts": [
+          "District Institute of Education and Training (elementary education & district support)",
+          "International space agency",
+          "High court bench",
+          "Railway zone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 final check: in teacher competency, what is Lee Shulman's 'Pedagogical Content Knowledge (PCK)'?",
+        "opts": [
+          "Blending subject knowledge with pedagogy to make ideas understandable and address learner misconceptions",
+          "Budget auditing alone",
+          "Attendance register upkeep",
+          "Building maintenance"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 final check: in educational administration, what is 'Institutional Planning'?",
+        "opts": [
+          "Local participatory planning shaped by an institution's own needs, strengths, and goals within policy norms",
+          "Copying another country's timetable blindly",
+          "Ignoring staff and community",
+          "Exam scheduling alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 final check: in educational finance, how does 'Recurring Expenditure' differ from 'Capital Expenditure'?",
+        "opts": [
+          "Recurring covers ongoing operational costs (salaries, utilities); capital covers long-term assets (buildings, equipment)",
+          "Both mean buying chalk alone",
+          "Capital means daily snacks",
+          "Recurring means buying land once"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 final check: what does 'Gross Enrolment Ratio (GER)' measure in educational statistics?",
+        "opts": [
+          "Total enrolment in a level (regardless of age) as a percentage of eligible official age-group population",
+          "Pass percentage in one class",
+          "Number of school buses",
+          "Teacher retirement count"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 final check: what does 'Net Enrolment Ratio (NER)' measure?",
+        "opts": [
+          "Enrolment of the official school-age group in a level as a percentage of total population in that same age group",
+          "Total library books",
+          "School compound area",
+          "Exam fee amount"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 final check: in Herzberg's Two-Factor Theory, what are 'Hygiene Factors'?",
+        "opts": [
+          "Job context conditions (pay, working conditions, policies) whose absence causes dissatisfaction, though presence alone does not guarantee intrinsic motivation",
+          "High exam marks alone",
+          "Classroom seating charts",
+          "Sports medals"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Part 3 final check: what is 'Academic Autonomy' in higher education governance?",
+        "opts": [
+          "Institutional and faculty freedom to shape curricula, inquiry, and academic governance responsibly within public accountability",
+          "Freedom to ignore all laws and ethics",
+          "Absence of peer review",
+          "Zero faculty voice"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ]
+  }
+}
