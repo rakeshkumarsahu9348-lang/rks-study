@@ -1,0 +1,2808 @@
+{
+  "app": "RKS study (UGC/NET/JRF)",
+  "paperKey": "paper2_education",
+  "unitNumber": 5,
+  "unitTitle": "Education Unit 5 — Part 1 (Sets 1–25)",
+  "sets": {
+    "1": [
+      {
+        "q": "What is the core philosophy of 'Inclusive Education' compared to 'Special Education' or 'Integration'?",
+        "opts": [
+          "Inclusive education transforms the regular school system and classroom pedagogy so all learners—regardless of disability, background, or need—participate and learn together with tailored supports, rather than forcing the child to fit a rigid system or segregating them",
+          "Inclusive education means placing all children with disabilities in separate distant hostels",
+          "Integration means changing the entire school curriculum while keeping children in separate rooms",
+          "Special education means teaching without any trained educators"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Which landmark Indian legislation aligned with the UNCRPD replaced the Persons with Disabilities Act of 1995 and expanded recognized disability categories to 21?",
+        "opts": [
+          "Rights of Persons with Disabilities (RPwD) Act, 2016",
+          "Mental Health Act of 1987",
+          "Child Labour Act of 1986",
+          "Pre-Conception and Pre-Natal Diagnostic Techniques Act"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Under India's RPwD Act, 2016, what is the minimum percentage threshold defining a 'Person with Benchmark Disability'?",
+        "opts": [
+          "40% of a specified disability where measurable in quantifiable terms (and certified by the certifying authority)",
+          "5% without certification",
+          "95% across all organs simultaneously",
+          "There is no benchmark concept in the RPwD Act"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Which international convention adopted by the United Nations in 2006 affirmed inclusive education at all levels for persons with disabilities?",
+        "opts": [
+          "UN Convention on the Rights of Persons with Disabilities (UNCRPD)",
+          "Geneva Convention on Maritime Trade",
+          "Kyoto Protocol on Emissions",
+          "Bretton Woods Agreement"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Which 1994 international conference statement became a foundational milestone for inclusive schooling worldwide?",
+        "opts": [
+          "Salamanca Statement and Framework for Action on Special Needs Education (1994)",
+          "Treaty of Versailles (1919)",
+          "Bandung Conference Communique (1955)",
+          "Rio Earth Summit Charter (1992)"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "What is the difference between an 'Accommodation' and a 'Modification' for a learner with a disability?",
+        "opts": [
+          "An accommodation changes how a learner accesses learning or demonstrates knowledge without altering core curriculum standards (e.g., extra time, large print, audio), whereas a modification alters what is expected or taught in curriculum scope/level",
+          "Accommodation changes the grading scale to zero and modification changes school uniforms",
+          "Both mean lowering every student's score by half",
+          "Modifications apply only to physical exercise"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Why is 'Barrier-Free Access' in inclusive education understood more broadly than ramps and lifts alone?",
+        "opts": [
+          "Because barriers can be physical/environmental, curricular/pedagogical, linguistic, attitudinal, or systemic/attitudinal stigma—requiring whole-school accessibility",
+          "Because ramps alone solve all language or attitudinal barriers",
+          "Because buildings do not have doorways",
+          "Because attitudinal barriers never exist in schools"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "What is 'Screen Reader' software commonly used by learners with visual impairment?",
+        "opts": [
+          "Assistive technology that converts on-screen text and interface elements into synthesized speech or Braille output",
+          "A projector that displays movies on ceilings",
+          "A camera that measures classroom temperature",
+          "A grading machine for handwritten essays"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "What is 'Augmentative and Alternative Communication (AAC)'?",
+        "opts": [
+          "Communication methods, symbols, boards, or speech-generating devices that supplement or replace speech for individuals with severe speech or language impairments",
+          "A method of teaching foreign languages through grammar translation alone",
+          "A school bus route schedule",
+          "A textbook printing standard"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "How does 'Universal Design for Learning (UDL)' proactively support inclusion in mainstream classrooms?",
+        "opts": [
+          "By building multiple means of engagement, representation, and action/expression into lesson design from the outset so fewer students hit avoidable roadblocks later",
+          "By designing separate secret lessons for only one child",
+          "By eliminating all visual, auditory, and hands-on options",
+          "By testing students only through oral exams"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "2": [
+      {
+        "q": "Which disability category is primarily characterized by persistent difficulties in accurate/fluent word recognition, decoding, spelling, or reading comprehension despite adequate intelligence and instruction?",
+        "opts": [
+          "Dyslexia / Specific Learning Disability in reading",
+          "Color blindness alone",
+          "Conductive hearing loss alone",
+          "Cerebral palsy alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Which specific learning difficulty primarily affects number sense, arithmetic facts, calculation, or mathematical reasoning?",
+        "opts": [
+          "Dyscalculia / Specific Learning Disability in mathematics",
+          "Dysgraphia alone",
+          "Aphasia in adults",
+          "Astigmatism"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Which term is commonly associated with persistent difficulties in handwriting mechanics, orthographic motor coordination, or written expression?",
+        "opts": [
+          "Dysgraphia",
+          "Dyscalculia",
+          "Presbycusis",
+          "Polydactyly"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "What is 'Cerebral Palsy' primarily related to?",
+        "opts": [
+          "A group of permanent disorders of movement and posture caused by non-progressive disturbance/injury in the developing brain, often before, during, or shortly after birth",
+          "A contagious bacterial infection spread by touch",
+          "A temporary vitamin deficiency cured in two days",
+          "A disorder of vocabulary spelling alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In supporting learners with 'Hearing Impairment' or deafness in a classroom, which practice helps communication?",
+        "opts": [
+          "Facing the learner clearly when speaking, reducing background noise, using visual cues/captions/sign language or interpreter support where appropriate, and checking comprehension naturally",
+          "Speaking rapidly with your back turned to the class while shouting",
+          "Turning off all classroom lights during explanation",
+          "Ignoring non-verbal cues completely"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "What is 'Low Vision' in visual impairment contexts?",
+        "opts": [
+          "Visual impairment that cannot be fully corrected by standard glasses/contact lenses alone, yet the person has usable vision that can be supported with magnifiers, contrast, lighting, or assistive tools",
+          "Complete absence of light perception in every case",
+          "Having 20/20 vision in both eyes",
+          "A temporary eye strain after reading for ten minutes"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "How should teachers respond to 'Autism Spectrum' learners in schools?",
+        "opts": [
+          "By providing predictable structure, clear and concrete communication, sensory-friendly adjustments, respect for special interests/strengths, and supportive social inclusion",
+          "By forcing sensory overload and punishing stimming/self-regulation harmlessly used to cope",
+          "By assuming lack of inner thought or capacity",
+          "By isolating them from peer routines"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Why is 'Early Intervention' critical for children with developmental delays or disabilities?",
+        "opts": [
+          "Because timely identification and family-centered, developmental support in early childhood can build foundational skills, prevent secondary difficulties, and strengthen school readiness",
+          "Because waiting until adulthood always makes skill-building easier",
+          "Because early childhood has no developmental window",
+          "Because intervention is only useful after age twenty-five"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "What is a 'Multidisciplinary / Transdisciplinary Team' in inclusive and special education?",
+        "opts": [
+          "Collaboration among classroom teachers, special educators, parents, counsellors, speech/occupational therapists, and health professionals around the child's holistic needs",
+          "A single clerk filing papers in a district office",
+          "A sports referee panel",
+          "A textbook sales team"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Why is 'Positive Behavior Support (PBS)' preferred over punitive exclusion in inclusive schools?",
+        "opts": [
+          "Because PBS focuses on understanding triggers/functions of behavior, teaching replacement skills, adjusting environment, and reinforcing positive behavior rather than relying primarily on punishment or exclusion",
+          "Because children never need boundaries or guidance",
+          "Because exclusion improves learning and belonging",
+          "Because behavior has no causes"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "3": [
+      {
+        "q": "What is 'Curricular Adaptation' in an inclusive classroom?",
+        "opts": [
+          "Adjusting instructional strategies, materials, pacing, or assessment formats so learners with diverse needs can access meaningful learning goals",
+          "Throwing away the curriculum completely for everyone",
+          "Forcing every learner through identical rigid tasks regardless of barriers",
+          "Teaching only one topic for the entire year"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Which assessment practice aligns well with inclusive classrooms?",
+        "opts": [
+          "Using varied, flexible formats—such as oral responses, demonstrations, portfolios, extended time, or scribe/reader accommodations where appropriate—alongside clear rubrics",
+          "Using only one timed written test with no accommodations for anyone",
+          "Grading students on handwriting neatness alone in physics",
+          "Refusing feedback until the end of the year"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "How does 'Peer-Mediated Instruction and Intervention (PMII)' support inclusive learning?",
+        "opts": [
+          "By structuring supportive peer partnerships or small-group activities where trained/guided peers encourage participation, communication, and academic engagement",
+          "By allowing bullying or domination by stronger students",
+          "By removing the teacher from all planning",
+          "By separating students by disability labels"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Why is 'Culturally Responsive / Culturally Sustaining Pedagogy' important for inclusion?",
+        "opts": [
+          "Because validating learners' languages, family knowledge, cultural backgrounds, and lived realities affirms identity, reduces alienation, and deepens meaningful learning",
+          "Because treating one dominant culture as the only norm promotes equity",
+          "Because students' home cultures are irrelevant to school",
+          "Because culture means only festival decorations"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "What role does 'Parent and Family Partnership' play in inclusive education?",
+        "opts": [
+          "Parents hold vital knowledge of their child's strengths, routines, preferences, and needs, and home-school collaboration supports consistency across settings",
+          "Parents should never be consulted about their child's education",
+          "Schools should blame families without working together",
+          "Family partnership applies only to fee payment"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In Indian school education policy (such as NEP 2020 and RPwD Act 2016), what is a key principle regarding children with disabilities?",
+        "opts": [
+          "Enabling children with disabilities to study in regular/inclusive schools with adequate support, assistive devices, trained educators, and barrier-free environments",
+          "Mandating segregation of all children with disabilities into separate institutions",
+          "Excluding children with disabilities from foundational learning",
+          "Charging higher fees for accessible facilities"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "What does 'Socio-Economic Inclusion' in education address?",
+        "opts": [
+          "Removing economic, geographic, first-generation, caste, or gender barriers—such as costs, transport, nutrition, and stigma—that hinder equitable access, participation, and completion",
+          "Ignoring poverty or rural remoteness in school planning",
+          "Limiting quality schooling to wealthy urban neighborhoods",
+          "Assuming merit exists in a vacuum without opportunity"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Why is 'Anti-Bullying and Safe School Climate' essential for genuine inclusion?",
+        "opts": [
+          "Because fear, harassment, exclusion, or discrimination undermines psychological safety, mental health, attendance, and learning for all students",
+          "Because bullying is a harmless rite of passage",
+          "Because school safety is only about locked gates",
+          "Because emotional safety has no link to learning"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "What is 'Co-Teaching' in an inclusive classroom model?",
+        "opts": [
+          "Two educators (such as a general educator and a special educator) sharing planning, instruction, differentiation, and support for a diverse group of learners in a shared classroom",
+          "Two teachers reading from two different books at the same time in opposite corners",
+          "Having no lesson plan at all",
+          "Replacing students with assistants"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Why is 'Language of Instruction' a critical equity and inclusion factor in multilingual regions like India?",
+        "opts": [
+          "Because starting early learning in a language familiar to the child—while supporting multilingualism—helps children understand concepts, express ideas, and stay engaged in school",
+          "Because forcing an unfamiliar language from day one always helps every child",
+          "Because India has only one single home language across all states",
+          "Because language does not affect comprehension"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "4": [
+      {
+        "q": "What is a foundational principle of 'Guidance' in education?",
+        "opts": [
+          "Guidance is a continuous, developmental process aimed at helping individuals understand themselves, their opportunities, and make wise educational, vocational, and personal choices—rather than forcing decisions on them",
+          "Guidance means dictating a fixed career to every student by force",
+          "Guidance is needed only once when a student fails an exam",
+          "Guidance applies only to adults above sixty"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "How does 'Counselling' differ in depth and focus from general 'Information/Educational Guidance'?",
+        "opts": [
+          "Counselling involves a confidential, structured, supportive relationship helping a person explore feelings, conflicts, stress, identity, or personal/educational choices and build coping/decision skills",
+          "Counselling means giving a two-line college address and closing the door",
+          "Guidance is therapy for psychiatric hospitals alone",
+          "Both mean administering IQ tests"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Which type of counselling is most closely associated with 'Carl Rogers'?",
+        "opts": [
+          "Non-Directive / Person-Centered Counselling",
+          "Directive / Trait-and-Factor Counselling alone",
+          "Psychoanalysis alone",
+          "Behavior modification alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In 'Non-Directive (Person-Centered) Counselling', what is the counsellor's primary stance?",
+        "opts": [
+          "Empathy, congruence/genuineness, and unconditional positive regard, enabling the client to clarify feelings and make autonomous, self-directed choices",
+          "Lecturing, judging, and commanding the client what to do",
+          "Ignoring the client's emotions completely",
+          "Giving ready-made answers to every question"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Which counselling approach is often associated with 'E.G. Williamson' and structured assessment/advice?",
+        "opts": [
+          "Directive Counselling",
+          "Non-Directive Counselling",
+          "Gestalt dream analysis alone",
+          "Art therapy alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "What is 'Eclectic Counselling' (discussed by figures like Bordin or Thorne)?",
+        "opts": [
+          "Selectively drawing on techniques and insights from multiple counselling approaches according to the client's specific needs, context, and readiness rather than rigid dogma",
+          "Using random techniques without rationale",
+          "Refusing to adapt to the client",
+          "Limiting counselling to one single phrase"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "What are the core 'Guidance Services' typically organized in schools/colleges?",
+        "opts": [
+          "Individual inventory/orientation service, educational & occupational information service, counselling service, placement/follow-up service, and research/evaluation",
+          "Collecting tuition fees and issuing transfer certificates alone",
+          "Organizing annual sports and exams alone",
+          "Maintaining attendance registers alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Why is 'Confidentiality' vital in counselling relationships (subject to clear ethical/safety exceptions such as imminent harm)?",
+        "opts": [
+          "Because trust and psychological safety depend on knowing personal disclosures will be handled respectfully and privately rather than gossiped about",
+          "Because counsellors have no ethical duties",
+          "Because records should be posted on notice boards",
+          "Because trust does not matter in helping relationships"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "What is 'Career / Vocational Guidance' aimed at helping students do?",
+        "opts": [
+          "Explore interests, aptitudes, values, realistic opportunities, and decision-making pathways—moving beyond narrow stereotypes or unexamined pressure",
+          "Choose a career blindly based on peer rumor alone",
+          "Avoid thinking about future work or skills",
+          "Pick only one single occupation for everyone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Why is 'Group Guidance and Group Counselling' helpful in schools and colleges?",
+        "opts": [
+          "Because shared peer experiences, normalization of common concerns, mutual support, and collective problem-solving help many students at once while respecting individual privacy",
+          "Because groups eliminate the need for individual attention when deep personal distress exists",
+          "Because all students share identical private problems",
+          "Because group talk replaces all planning"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "5": [
+      {
+        "q": "In school and college settings, what does 'Mental Health Promotion' involve?",
+        "opts": [
+          "Cultivating supportive relationships, emotional literacy, stress management, healthy study-life balance, anti-bullying norms, and timely access to help rather than waiting only for crises",
+          "Treating mental health as taboo or ignoring student stress",
+          "Increasing exam fear to motivate students",
+          "Eliminating play, rest, and social support"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "What is 'Eustress' vs. 'Distress' in stress psychology (a distinction associated with Hans Selye)?",
+        "opts": [
+          "Eustress is moderate, motivating, constructive stress that can sharpen focus and challenge growth, whereas distress is overwhelming, prolonged, or harmful stress that impairs functioning and well-being",
+          "Eustress is harmful and distress is healthy",
+          "Both mean physical injury",
+          "Stress never affects health or attention"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Which coping strategy is generally considered 'problem-focused coping'?",
+        "opts": [
+          "Taking direct, practical steps to address or manage the stressor itself—such as making a realistic study schedule, seeking clarification on a tough topic, or breaking a big task into steps",
+          "Denying a problem exists while ignoring deadlines",
+          "Blaming everyone else without taking any constructive action",
+          "Relying solely on substance escape"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Which coping strategy is generally considered 'emotion-focused coping'?",
+        "opts": [
+          "Regulating emotional distress tied to a situation—such as calming breathing, reframing perspective, talking with a trusted mentor, or seeking emotional support—especially when a stressor cannot be changed immediately",
+          "Avoiding all emotions forever",
+          "Escalating anger toward innocent bystanders",
+          "Refusing any help during grief or crisis"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "How can teachers recognize early warning signs of student distress or disengagement?",
+        "opts": [
+          "By noticing sudden drops in participation or grades, persistent withdrawal/isolation, irritability or tearfulness, chronic fatigue, or changes in attendance—and responding with care and appropriate referral",
+          "By ignoring changes in behavior completely",
+          "By publicly shaming struggling students",
+          "By assuming every quiet student is fine"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "What is the role of 'Life Skills Education' (such as self-awareness, empathy, critical thinking, decision-making, communication, and coping with stress/emotions)?",
+        "opts": [
+          "Equipping young people with practical psychosocial competencies for everyday challenges, healthy relationships, and informed choices",
+          "Replacing academic subjects with trivia",
+          "Teaching students how to manipulate others",
+          "Limiting learning to rote memorization"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Why is 'Peer Support / Gatekeeper Awareness' valuable on school and college campuses?",
+        "opts": [
+          "Because students often confide in peers first, and basic awareness helps peers listen empathetically, avoid harmful advice, and connect someone in distress with qualified counsellors or trusted adults",
+          "Because untrained students should act as clinical therapists",
+          "Because peer relationships have no influence on well-being",
+          "Because help is only needed after a severe breakdown"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "How do 'Inclusive Education' and 'Guidance & Counselling' complement each other in schools?",
+        "opts": [
+          "Inclusive education removes systemic/pedagogical barriers so every learner belongs and learns, while guidance and counselling support individual self-understanding, adjustment, career planning, and emotional well-being",
+          "They have no connection to each other",
+          "Guidance replaces inclusive teaching",
+          "Inclusion replaces personal counselling"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Why must guidance and counselling practice respect cultural and social diversity?",
+        "opts": [
+          "Because family structures, communication norms, values, and stressors vary across communities, and culturally sensitive practice avoids imposing alien assumptions",
+          "Because every family has identical customs and pressures",
+          "Because culture has no bearing on identity or stress",
+          "Because counselling happens outside any social context"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Taken together, what is the core mission of Unit 5 ('Inclusive Education, Guidance and Counselling') for UGC NET / JRF aspirants?",
+        "opts": [
+          "Understanding frameworks, practices, and ethics that make learning environments genuinely welcoming, equitable, and supportive for every learner's growth and well-being",
+          "Memorizing disability or counselling terms without applying human rights, empathy, or evidence",
+          "Treating inclusion as charity rather than a right",
+          "Separating emotional well-being from education"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "6": [
+      {
+        "q": "In UGC NET Education Unit 5 (question 51): what is the core philosophy of 'Inclusive Education' compared to 'Special Education' or 'Integration'?",
+        "opts": [
+          "Inclusive education transforms the regular school system and classroom pedagogy so all learners—regardless of disability, background, or need—participate and learn together with tailored supports, rather than forcing the child to fit a rigid system or segregating them",
+          "Inclusive education means placing all children with disabilities in separate distant hostels",
+          "Integration means changing the entire school curriculum while keeping children in separate rooms",
+          "Special education means teaching without any trained educators"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 5 (question 52): which landmark Indian legislation aligned with the UNCRPD replaced the Persons with Disabilities Act of 1995 and expanded recognized disability categories to 21?",
+        "opts": [
+          "Rights of Persons with Disabilities (RPwD) Act, 2016",
+          "Mental Health Act of 1987",
+          "Child Labour Act of 1986",
+          "Pre-Conception and Pre-Natal Diagnostic Techniques Act"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 5 (question 53): under India's RPwD Act, 2016, what is the minimum percentage threshold defining a 'Person with Benchmark Disability'?",
+        "opts": [
+          "40% of a specified disability where measurable in quantifiable terms (and certified by the certifying authority)",
+          "5% without certification",
+          "95% across all organs simultaneously",
+          "There is no benchmark concept in the RPwD Act"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 5 (question 54): which international convention adopted by the United Nations in 2006 affirmed inclusive education at all levels for persons with disabilities?",
+        "opts": [
+          "UN Convention on the Rights of Persons with Disabilities (UNCRPD)",
+          "Geneva Convention on Maritime Trade",
+          "Kyoto Protocol on Emissions",
+          "Bretton Woods Agreement"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 5 (question 55): which 1994 international conference statement became a foundational milestone for inclusive schooling worldwide?",
+        "opts": [
+          "Salamanca Statement and Framework for Action on Special Needs Education (1994)",
+          "Treaty of Versailles (1919)",
+          "Bandung Conference Communique (1955)",
+          "Rio Earth Summit Charter (1992)"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 5 (question 56): what is the difference between an 'Accommodation' and a 'Modification' for a learner with a disability?",
+        "opts": [
+          "An accommodation changes how a learner accesses learning or demonstrates knowledge without altering core curriculum standards (e.g., extra time, large print, audio), whereas a modification alters what is expected or taught in curriculum scope/level",
+          "Accommodation changes the grading scale to zero and modification changes school uniforms",
+          "Both mean lowering every student's score by half",
+          "Modifications apply only to physical exercise"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 5 (question 57): why is 'Barrier-Free Access' in inclusive education understood more broadly than ramps and lifts alone?",
+        "opts": [
+          "Because barriers can be physical/environmental, curricular/pedagogical, linguistic, attitudinal, or systemic/attitudinal stigma—requiring whole-school accessibility",
+          "Because ramps alone solve all language or attitudinal barriers",
+          "Because buildings do not have doorways",
+          "Because attitudinal barriers never exist in schools"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 5 (question 58): what is 'Screen Reader' software commonly used by learners with visual impairment?",
+        "opts": [
+          "Assistive technology that converts on-screen text and interface elements into synthesized speech or Braille output",
+          "A projector that displays movies on ceilings",
+          "A camera that measures classroom temperature",
+          "A grading machine for handwritten essays"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 5 (question 59): what is 'Augmentative and Alternative Communication (AAC)'?",
+        "opts": [
+          "Communication methods, symbols, boards, or speech-generating devices that supplement or replace speech for individuals with severe speech or language impairments",
+          "A method of teaching foreign languages through grammar translation alone",
+          "A school bus route schedule",
+          "A textbook printing standard"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 5 (question 60): how does 'Universal Design for Learning (UDL)' proactively support inclusion in mainstream classrooms?",
+        "opts": [
+          "By building multiple means of engagement, representation, and action/expression into lesson design from the outset so fewer students hit avoidable roadblocks later",
+          "By designing separate secret lessons for only one child",
+          "By eliminating all visual, auditory, and hands-on options",
+          "By testing students only through oral exams"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "7": [
+      {
+        "q": "In UGC NET Education Unit 5 (question 61): which disability category is primarily characterized by persistent difficulties in accurate/fluent word recognition, decoding, spelling, or reading comprehension despite adequate intelligence and instruction?",
+        "opts": [
+          "Dyslexia / Specific Learning Disability in reading",
+          "Color blindness alone",
+          "Conductive hearing loss alone",
+          "Cerebral palsy alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 5 (question 62): which specific learning difficulty primarily affects number sense, arithmetic facts, calculation, or mathematical reasoning?",
+        "opts": [
+          "Dyscalculia / Specific Learning Disability in mathematics",
+          "Dysgraphia alone",
+          "Aphasia in adults",
+          "Astigmatism"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 5 (question 63): which term is commonly associated with persistent difficulties in handwriting mechanics, orthographic motor coordination, or written expression?",
+        "opts": [
+          "Dysgraphia",
+          "Dyscalculia",
+          "Presbycusis",
+          "Polydactyly"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 5 (question 64): what is 'Cerebral Palsy' primarily related to?",
+        "opts": [
+          "A group of permanent disorders of movement and posture caused by non-progressive disturbance/injury in the developing brain, often before, during, or shortly after birth",
+          "A contagious bacterial infection spread by touch",
+          "A temporary vitamin deficiency cured in two days",
+          "A disorder of vocabulary spelling alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 5 (question 65): in supporting learners with 'Hearing Impairment' or deafness in a classroom, which practice helps communication?",
+        "opts": [
+          "Facing the learner clearly when speaking, reducing background noise, using visual cues/captions/sign language or interpreter support where appropriate, and checking comprehension naturally",
+          "Speaking rapidly with your back turned to the class while shouting",
+          "Turning off all classroom lights during explanation",
+          "Ignoring non-verbal cues completely"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 5 (question 66): what is 'Low Vision' in visual impairment contexts?",
+        "opts": [
+          "Visual impairment that cannot be fully corrected by standard glasses/contact lenses alone, yet the person has usable vision that can be supported with magnifiers, contrast, lighting, or assistive tools",
+          "Complete absence of light perception in every case",
+          "Having 20/20 vision in both eyes",
+          "A temporary eye strain after reading for ten minutes"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 5 (question 67): how should teachers respond to 'Autism Spectrum' learners in schools?",
+        "opts": [
+          "By providing predictable structure, clear and concrete communication, sensory-friendly adjustments, respect for special interests/strengths, and supportive social inclusion",
+          "By forcing sensory overload and punishing stimming/self-regulation harmlessly used to cope",
+          "By assuming lack of inner thought or capacity",
+          "By isolating them from peer routines"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 5 (question 68): why is 'Early Intervention' critical for children with developmental delays or disabilities?",
+        "opts": [
+          "Because timely identification and family-centered, developmental support in early childhood can build foundational skills, prevent secondary difficulties, and strengthen school readiness",
+          "Because waiting until adulthood always makes skill-building easier",
+          "Because early childhood has no developmental window",
+          "Because intervention is only useful after age twenty-five"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 5 (question 69): what is a 'Multidisciplinary / Transdisciplinary Team' in inclusive and special education?",
+        "opts": [
+          "Collaboration among classroom teachers, special educators, parents, counsellors, speech/occupational therapists, and health professionals around the child's holistic needs",
+          "A single clerk filing papers in a district office",
+          "A sports referee panel",
+          "A textbook sales team"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 5 (question 70): why is 'Positive Behavior Support (PBS)' preferred over punitive exclusion in inclusive schools?",
+        "opts": [
+          "Because PBS focuses on understanding triggers/functions of behavior, teaching replacement skills, adjusting environment, and reinforcing positive behavior rather than relying primarily on punishment or exclusion",
+          "Because children never need boundaries or guidance",
+          "Because exclusion improves learning and belonging",
+          "Because behavior has no causes"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "8": [
+      {
+        "q": "In UGC NET Education Unit 5 (question 71): what is 'Curricular Adaptation' in an inclusive classroom?",
+        "opts": [
+          "Adjusting instructional strategies, materials, pacing, or assessment formats so learners with diverse needs can access meaningful learning goals",
+          "Throwing away the curriculum completely for everyone",
+          "Forcing every learner through identical rigid tasks regardless of barriers",
+          "Teaching only one topic for the entire year"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 5 (question 72): which assessment practice aligns well with inclusive classrooms?",
+        "opts": [
+          "Using varied, flexible formats—such as oral responses, demonstrations, portfolios, extended time, or scribe/reader accommodations where appropriate—alongside clear rubrics",
+          "Using only one timed written test with no accommodations for anyone",
+          "Grading students on handwriting neatness alone in physics",
+          "Refusing feedback until the end of the year"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 5 (question 73): how does 'Peer-Mediated Instruction and Intervention (PMII)' support inclusive learning?",
+        "opts": [
+          "By structuring supportive peer partnerships or small-group activities where trained/guided peers encourage participation, communication, and academic engagement",
+          "By allowing bullying or domination by stronger students",
+          "By removing the teacher from all planning",
+          "By separating students by disability labels"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 5 (question 74): why is 'Culturally Responsive / Culturally Sustaining Pedagogy' important for inclusion?",
+        "opts": [
+          "Because validating learners' languages, family knowledge, cultural backgrounds, and lived realities affirms identity, reduces alienation, and deepens meaningful learning",
+          "Because treating one dominant culture as the only norm promotes equity",
+          "Because students' home cultures are irrelevant to school",
+          "Because culture means only festival decorations"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 5 (question 75): what role does 'Parent and Family Partnership' play in inclusive education?",
+        "opts": [
+          "Parents hold vital knowledge of their child's strengths, routines, preferences, and needs, and home-school collaboration supports consistency across settings",
+          "Parents should never be consulted about their child's education",
+          "Schools should blame families without working together",
+          "Family partnership applies only to fee payment"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 5 (question 76): in Indian school education policy (such as NEP 2020 and RPwD Act 2016), what is a key principle regarding children with disabilities?",
+        "opts": [
+          "Enabling children with disabilities to study in regular/inclusive schools with adequate support, assistive devices, trained educators, and barrier-free environments",
+          "Mandating segregation of all children with disabilities into separate institutions",
+          "Excluding children with disabilities from foundational learning",
+          "Charging higher fees for accessible facilities"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 5 (question 77): what does 'Socio-Economic Inclusion' in education address?",
+        "opts": [
+          "Removing economic, geographic, first-generation, caste, or gender barriers—such as costs, transport, nutrition, and stigma—that hinder equitable access, participation, and completion",
+          "Ignoring poverty or rural remoteness in school planning",
+          "Limiting quality schooling to wealthy urban neighborhoods",
+          "Assuming merit exists in a vacuum without opportunity"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 5 (question 78): why is 'Anti-Bullying and Safe School Climate' essential for genuine inclusion?",
+        "opts": [
+          "Because fear, harassment, exclusion, or discrimination undermines psychological safety, mental health, attendance, and learning for all students",
+          "Because bullying is a harmless rite of passage",
+          "Because school safety is only about locked gates",
+          "Because emotional safety has no link to learning"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 5 (question 79): what is 'Co-Teaching' in an inclusive classroom model?",
+        "opts": [
+          "Two educators (such as a general educator and a special educator) sharing planning, instruction, differentiation, and support for a diverse group of learners in a shared classroom",
+          "Two teachers reading from two different books at the same time in opposite corners",
+          "Having no lesson plan at all",
+          "Replacing students with assistants"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 5 (question 80): why is 'Language of Instruction' a critical equity and inclusion factor in multilingual regions like India?",
+        "opts": [
+          "Because starting early learning in a language familiar to the child—while supporting multilingualism—helps children understand concepts, express ideas, and stay engaged in school",
+          "Because forcing an unfamiliar language from day one always helps every child",
+          "Because India has only one single home language across all states",
+          "Because language does not affect comprehension"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "9": [
+      {
+        "q": "In UGC NET Education Unit 5 (question 81): what is a foundational principle of 'Guidance' in education?",
+        "opts": [
+          "Guidance is a continuous, developmental process aimed at helping individuals understand themselves, their opportunities, and make wise educational, vocational, and personal choices—rather than forcing decisions on them",
+          "Guidance means dictating a fixed career to every student by force",
+          "Guidance is needed only once when a student fails an exam",
+          "Guidance applies only to adults above sixty"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 5 (question 82): how does 'Counselling' differ in depth and focus from general 'Information/Educational Guidance'?",
+        "opts": [
+          "Counselling involves a confidential, structured, supportive relationship helping a person explore feelings, conflicts, stress, identity, or personal/educational choices and build coping/decision skills",
+          "Counselling means giving a two-line college address and closing the door",
+          "Guidance is therapy for psychiatric hospitals alone",
+          "Both mean administering IQ tests"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 5 (question 83): which type of counselling is most closely associated with 'Carl Rogers'?",
+        "opts": [
+          "Non-Directive / Person-Centered Counselling",
+          "Directive / Trait-and-Factor Counselling alone",
+          "Psychoanalysis alone",
+          "Behavior modification alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 5 (question 84): in 'Non-Directive (Person-Centered) Counselling', what is the counsellor's primary stance?",
+        "opts": [
+          "Empathy, congruence/genuineness, and unconditional positive regard, enabling the client to clarify feelings and make autonomous, self-directed choices",
+          "Lecturing, judging, and commanding the client what to do",
+          "Ignoring the client's emotions completely",
+          "Giving ready-made answers to every question"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 5 (question 85): which counselling approach is often associated with 'E.G. Williamson' and structured assessment/advice?",
+        "opts": [
+          "Directive Counselling",
+          "Non-Directive Counselling",
+          "Gestalt dream analysis alone",
+          "Art therapy alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 5 (question 86): what is 'Eclectic Counselling' (discussed by figures like Bordin or Thorne)?",
+        "opts": [
+          "Selectively drawing on techniques and insights from multiple counselling approaches according to the client's specific needs, context, and readiness rather than rigid dogma",
+          "Using random techniques without rationale",
+          "Refusing to adapt to the client",
+          "Limiting counselling to one single phrase"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 5 (question 87): what are the core 'Guidance Services' typically organized in schools/colleges?",
+        "opts": [
+          "Individual inventory/orientation service, educational & occupational information service, counselling service, placement/follow-up service, and research/evaluation",
+          "Collecting tuition fees and issuing transfer certificates alone",
+          "Organizing annual sports and exams alone",
+          "Maintaining attendance registers alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 5 (question 88): why is 'Confidentiality' vital in counselling relationships (subject to clear ethical/safety exceptions such as imminent harm)?",
+        "opts": [
+          "Because trust and psychological safety depend on knowing personal disclosures will be handled respectfully and privately rather than gossiped about",
+          "Because counsellors have no ethical duties",
+          "Because records should be posted on notice boards",
+          "Because trust does not matter in helping relationships"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 5 (question 89): what is 'Career / Vocational Guidance' aimed at helping students do?",
+        "opts": [
+          "Explore interests, aptitudes, values, realistic opportunities, and decision-making pathways—moving beyond narrow stereotypes or unexamined pressure",
+          "Choose a career blindly based on peer rumor alone",
+          "Avoid thinking about future work or skills",
+          "Pick only one single occupation for everyone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 5 (question 90): why is 'Group Guidance and Group Counselling' helpful in schools and colleges?",
+        "opts": [
+          "Because shared peer experiences, normalization of common concerns, mutual support, and collective problem-solving help many students at once while respecting individual privacy",
+          "Because groups eliminate the need for individual attention when deep personal distress exists",
+          "Because all students share identical private problems",
+          "Because group talk replaces all planning"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "10": [
+      {
+        "q": "In UGC NET Education Unit 5 (question 91): in school and college settings, what does 'Mental Health Promotion' involve?",
+        "opts": [
+          "Cultivating supportive relationships, emotional literacy, stress management, healthy study-life balance, anti-bullying norms, and timely access to help rather than waiting only for crises",
+          "Treating mental health as taboo or ignoring student stress",
+          "Increasing exam fear to motivate students",
+          "Eliminating play, rest, and social support"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 5 (question 92): what is 'Eustress' vs. 'Distress' in stress psychology (a distinction associated with Hans Selye)?",
+        "opts": [
+          "Eustress is moderate, motivating, constructive stress that can sharpen focus and challenge growth, whereas distress is overwhelming, prolonged, or harmful stress that impairs functioning and well-being",
+          "Eustress is harmful and distress is healthy",
+          "Both mean physical injury",
+          "Stress never affects health or attention"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 5 (question 93): which coping strategy is generally considered 'problem-focused coping'?",
+        "opts": [
+          "Taking direct, practical steps to address or manage the stressor itself—such as making a realistic study schedule, seeking clarification on a tough topic, or breaking a big task into steps",
+          "Denying a problem exists while ignoring deadlines",
+          "Blaming everyone else without taking any constructive action",
+          "Relying solely on substance escape"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 5 (question 94): which coping strategy is generally considered 'emotion-focused coping'?",
+        "opts": [
+          "Regulating emotional distress tied to a situation—such as calming breathing, reframing perspective, talking with a trusted mentor, or seeking emotional support—especially when a stressor cannot be changed immediately",
+          "Avoiding all emotions forever",
+          "Escalating anger toward innocent bystanders",
+          "Refusing any help during grief or crisis"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 5 (question 95): how can teachers recognize early warning signs of student distress or disengagement?",
+        "opts": [
+          "By noticing sudden drops in participation or grades, persistent withdrawal/isolation, irritability or tearfulness, chronic fatigue, or changes in attendance—and responding with care and appropriate referral",
+          "By ignoring changes in behavior completely",
+          "By publicly shaming struggling students",
+          "By assuming every quiet student is fine"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 5 (question 96): what is the role of 'Life Skills Education' (such as self-awareness, empathy, critical thinking, decision-making, communication, and coping with stress/emotions)?",
+        "opts": [
+          "Equipping young people with practical psychosocial competencies for everyday challenges, healthy relationships, and informed choices",
+          "Replacing academic subjects with trivia",
+          "Teaching students how to manipulate others",
+          "Limiting learning to rote memorization"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 5 (question 97): why is 'Peer Support / Gatekeeper Awareness' valuable on school and college campuses?",
+        "opts": [
+          "Because students often confide in peers first, and basic awareness helps peers listen empathetically, avoid harmful advice, and connect someone in distress with qualified counsellors or trusted adults",
+          "Because untrained students should act as clinical therapists",
+          "Because peer relationships have no influence on well-being",
+          "Because help is only needed after a severe breakdown"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 5 (question 98): how do 'Inclusive Education' and 'Guidance & Counselling' complement each other in schools?",
+        "opts": [
+          "Inclusive education removes systemic/pedagogical barriers so every learner belongs and learns, while guidance and counselling support individual self-understanding, adjustment, career planning, and emotional well-being",
+          "They have no connection to each other",
+          "Guidance replaces inclusive teaching",
+          "Inclusion replaces personal counselling"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 5 (question 99): why must guidance and counselling practice respect cultural and social diversity?",
+        "opts": [
+          "Because family structures, communication norms, values, and stressors vary across communities, and culturally sensitive practice avoids imposing alien assumptions",
+          "Because every family has identical customs and pressures",
+          "Because culture has no bearing on identity or stress",
+          "Because counselling happens outside any social context"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 5 (question 100): taken together, what is the core mission of Unit 5 ('Inclusive Education, Guidance and Counselling') for UGC NET / JRF aspirants?",
+        "opts": [
+          "Understanding frameworks, practices, and ethics that make learning environments genuinely welcoming, equitable, and supportive for every learner's growth and well-being",
+          "Memorizing disability or counselling terms without applying human rights, empathy, or evidence",
+          "Treating inclusion as charity rather than a right",
+          "Separating emotional well-being from education"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "11": [
+      {
+        "q": "In UGC NET Education Unit 5 (question 101): what is the core philosophy of 'Inclusive Education' compared to 'Special Education' or 'Integration'?",
+        "opts": [
+          "Inclusive education transforms the regular school system and classroom pedagogy so all learners—regardless of disability, background, or need—participate and learn together with tailored supports, rather than forcing the child to fit a rigid system or segregating them",
+          "Inclusive education means placing all children with disabilities in separate distant hostels",
+          "Integration means changing the entire school curriculum while keeping children in separate rooms",
+          "Special education means teaching without any trained educators"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 5 (question 102): which landmark Indian legislation aligned with the UNCRPD replaced the Persons with Disabilities Act of 1995 and expanded recognized disability categories to 21?",
+        "opts": [
+          "Rights of Persons with Disabilities (RPwD) Act, 2016",
+          "Mental Health Act of 1987",
+          "Child Labour Act of 1986",
+          "Pre-Conception and Pre-Natal Diagnostic Techniques Act"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 5 (question 103): under India's RPwD Act, 2016, what is the minimum percentage threshold defining a 'Person with Benchmark Disability'?",
+        "opts": [
+          "40% of a specified disability where measurable in quantifiable terms (and certified by the certifying authority)",
+          "5% without certification",
+          "95% across all organs simultaneously",
+          "There is no benchmark concept in the RPwD Act"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 5 (question 104): which international convention adopted by the United Nations in 2006 affirmed inclusive education at all levels for persons with disabilities?",
+        "opts": [
+          "UN Convention on the Rights of Persons with Disabilities (UNCRPD)",
+          "Geneva Convention on Maritime Trade",
+          "Kyoto Protocol on Emissions",
+          "Bretton Woods Agreement"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 5 (question 105): which 1994 international conference statement became a foundational milestone for inclusive schooling worldwide?",
+        "opts": [
+          "Salamanca Statement and Framework for Action on Special Needs Education (1994)",
+          "Treaty of Versailles (1919)",
+          "Bandung Conference Communique (1955)",
+          "Rio Earth Summit Charter (1992)"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 5 (question 106): what is the difference between an 'Accommodation' and a 'Modification' for a learner with a disability?",
+        "opts": [
+          "An accommodation changes how a learner accesses learning or demonstrates knowledge without altering core curriculum standards (e.g., extra time, large print, audio), whereas a modification alters what is expected or taught in curriculum scope/level",
+          "Accommodation changes the grading scale to zero and modification changes school uniforms",
+          "Both mean lowering every student's score by half",
+          "Modifications apply only to physical exercise"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 5 (question 107): why is 'Barrier-Free Access' in inclusive education understood more broadly than ramps and lifts alone?",
+        "opts": [
+          "Because barriers can be physical/environmental, curricular/pedagogical, linguistic, attitudinal, or systemic/attitudinal stigma—requiring whole-school accessibility",
+          "Because ramps alone solve all language or attitudinal barriers",
+          "Because buildings do not have doorways",
+          "Because attitudinal barriers never exist in schools"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 5 (question 108): what is 'Screen Reader' software commonly used by learners with visual impairment?",
+        "opts": [
+          "Assistive technology that converts on-screen text and interface elements into synthesized speech or Braille output",
+          "A projector that displays movies on ceilings",
+          "A camera that measures classroom temperature",
+          "A grading machine for handwritten essays"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 5 (question 109): what is 'Augmentative and Alternative Communication (AAC)'?",
+        "opts": [
+          "Communication methods, symbols, boards, or speech-generating devices that supplement or replace speech for individuals with severe speech or language impairments",
+          "A method of teaching foreign languages through grammar translation alone",
+          "A school bus route schedule",
+          "A textbook printing standard"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 5 (question 110): how does 'Universal Design for Learning (UDL)' proactively support inclusion in mainstream classrooms?",
+        "opts": [
+          "By building multiple means of engagement, representation, and action/expression into lesson design from the outset so fewer students hit avoidable roadblocks later",
+          "By designing separate secret lessons for only one child",
+          "By eliminating all visual, auditory, and hands-on options",
+          "By testing students only through oral exams"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "12": [
+      {
+        "q": "In UGC NET Education Unit 5 (question 111): which disability category is primarily characterized by persistent difficulties in accurate/fluent word recognition, decoding, spelling, or reading comprehension despite adequate intelligence and instruction?",
+        "opts": [
+          "Dyslexia / Specific Learning Disability in reading",
+          "Color blindness alone",
+          "Conductive hearing loss alone",
+          "Cerebral palsy alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 5 (question 112): which specific learning difficulty primarily affects number sense, arithmetic facts, calculation, or mathematical reasoning?",
+        "opts": [
+          "Dyscalculia / Specific Learning Disability in mathematics",
+          "Dysgraphia alone",
+          "Aphasia in adults",
+          "Astigmatism"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 5 (question 113): which term is commonly associated with persistent difficulties in handwriting mechanics, orthographic motor coordination, or written expression?",
+        "opts": [
+          "Dysgraphia",
+          "Dyscalculia",
+          "Presbycusis",
+          "Polydactyly"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 5 (question 114): what is 'Cerebral Palsy' primarily related to?",
+        "opts": [
+          "A group of permanent disorders of movement and posture caused by non-progressive disturbance/injury in the developing brain, often before, during, or shortly after birth",
+          "A contagious bacterial infection spread by touch",
+          "A temporary vitamin deficiency cured in two days",
+          "A disorder of vocabulary spelling alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 5 (question 115): in supporting learners with 'Hearing Impairment' or deafness in a classroom, which practice helps communication?",
+        "opts": [
+          "Facing the learner clearly when speaking, reducing background noise, using visual cues/captions/sign language or interpreter support where appropriate, and checking comprehension naturally",
+          "Speaking rapidly with your back turned to the class while shouting",
+          "Turning off all classroom lights during explanation",
+          "Ignoring non-verbal cues completely"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 5 (question 116): what is 'Low Vision' in visual impairment contexts?",
+        "opts": [
+          "Visual impairment that cannot be fully corrected by standard glasses/contact lenses alone, yet the person has usable vision that can be supported with magnifiers, contrast, lighting, or assistive tools",
+          "Complete absence of light perception in every case",
+          "Having 20/20 vision in both eyes",
+          "A temporary eye strain after reading for ten minutes"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 5 (question 117): how should teachers respond to 'Autism Spectrum' learners in schools?",
+        "opts": [
+          "By providing predictable structure, clear and concrete communication, sensory-friendly adjustments, respect for special interests/strengths, and supportive social inclusion",
+          "By forcing sensory overload and punishing stimming/self-regulation harmlessly used to cope",
+          "By assuming lack of inner thought or capacity",
+          "By isolating them from peer routines"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 5 (question 118): why is 'Early Intervention' critical for children with developmental delays or disabilities?",
+        "opts": [
+          "Because timely identification and family-centered, developmental support in early childhood can build foundational skills, prevent secondary difficulties, and strengthen school readiness",
+          "Because waiting until adulthood always makes skill-building easier",
+          "Because early childhood has no developmental window",
+          "Because intervention is only useful after age twenty-five"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 5 (question 119): what is a 'Multidisciplinary / Transdisciplinary Team' in inclusive and special education?",
+        "opts": [
+          "Collaboration among classroom teachers, special educators, parents, counsellors, speech/occupational therapists, and health professionals around the child's holistic needs",
+          "A single clerk filing papers in a district office",
+          "A sports referee panel",
+          "A textbook sales team"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 5 (question 120): why is 'Positive Behavior Support (PBS)' preferred over punitive exclusion in inclusive schools?",
+        "opts": [
+          "Because PBS focuses on understanding triggers/functions of behavior, teaching replacement skills, adjusting environment, and reinforcing positive behavior rather than relying primarily on punishment or exclusion",
+          "Because children never need boundaries or guidance",
+          "Because exclusion improves learning and belonging",
+          "Because behavior has no causes"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "13": [
+      {
+        "q": "In UGC NET Education Unit 5 (question 121): what is 'Curricular Adaptation' in an inclusive classroom?",
+        "opts": [
+          "Adjusting instructional strategies, materials, pacing, or assessment formats so learners with diverse needs can access meaningful learning goals",
+          "Throwing away the curriculum completely for everyone",
+          "Forcing every learner through identical rigid tasks regardless of barriers",
+          "Teaching only one topic for the entire year"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 5 (question 122): which assessment practice aligns well with inclusive classrooms?",
+        "opts": [
+          "Using varied, flexible formats—such as oral responses, demonstrations, portfolios, extended time, or scribe/reader accommodations where appropriate—alongside clear rubrics",
+          "Using only one timed written test with no accommodations for anyone",
+          "Grading students on handwriting neatness alone in physics",
+          "Refusing feedback until the end of the year"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 5 (question 123): how does 'Peer-Mediated Instruction and Intervention (PMII)' support inclusive learning?",
+        "opts": [
+          "By structuring supportive peer partnerships or small-group activities where trained/guided peers encourage participation, communication, and academic engagement",
+          "By allowing bullying or domination by stronger students",
+          "By removing the teacher from all planning",
+          "By separating students by disability labels"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 5 (question 124): why is 'Culturally Responsive / Culturally Sustaining Pedagogy' important for inclusion?",
+        "opts": [
+          "Because validating learners' languages, family knowledge, cultural backgrounds, and lived realities affirms identity, reduces alienation, and deepens meaningful learning",
+          "Because treating one dominant culture as the only norm promotes equity",
+          "Because students' home cultures are irrelevant to school",
+          "Because culture means only festival decorations"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 5 (question 125): what role does 'Parent and Family Partnership' play in inclusive education?",
+        "opts": [
+          "Parents hold vital knowledge of their child's strengths, routines, preferences, and needs, and home-school collaboration supports consistency across settings",
+          "Parents should never be consulted about their child's education",
+          "Schools should blame families without working together",
+          "Family partnership applies only to fee payment"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 5 (question 126): in Indian school education policy (such as NEP 2020 and RPwD Act 2016), what is a key principle regarding children with disabilities?",
+        "opts": [
+          "Enabling children with disabilities to study in regular/inclusive schools with adequate support, assistive devices, trained educators, and barrier-free environments",
+          "Mandating segregation of all children with disabilities into separate institutions",
+          "Excluding children with disabilities from foundational learning",
+          "Charging higher fees for accessible facilities"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 5 (question 127): what does 'Socio-Economic Inclusion' in education address?",
+        "opts": [
+          "Removing economic, geographic, first-generation, caste, or gender barriers—such as costs, transport, nutrition, and stigma—that hinder equitable access, participation, and completion",
+          "Ignoring poverty or rural remoteness in school planning",
+          "Limiting quality schooling to wealthy urban neighborhoods",
+          "Assuming merit exists in a vacuum without opportunity"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 5 (question 128): why is 'Anti-Bullying and Safe School Climate' essential for genuine inclusion?",
+        "opts": [
+          "Because fear, harassment, exclusion, or discrimination undermines psychological safety, mental health, attendance, and learning for all students",
+          "Because bullying is a harmless rite of passage",
+          "Because school safety is only about locked gates",
+          "Because emotional safety has no link to learning"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 5 (question 129): what is 'Co-Teaching' in an inclusive classroom model?",
+        "opts": [
+          "Two educators (such as a general educator and a special educator) sharing planning, instruction, differentiation, and support for a diverse group of learners in a shared classroom",
+          "Two teachers reading from two different books at the same time in opposite corners",
+          "Having no lesson plan at all",
+          "Replacing students with assistants"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 5 (question 130): why is 'Language of Instruction' a critical equity and inclusion factor in multilingual regions like India?",
+        "opts": [
+          "Because starting early learning in a language familiar to the child—while supporting multilingualism—helps children understand concepts, express ideas, and stay engaged in school",
+          "Because forcing an unfamiliar language from day one always helps every child",
+          "Because India has only one single home language across all states",
+          "Because language does not affect comprehension"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "14": [
+      {
+        "q": "In UGC NET Education Unit 5 (question 131): what is a foundational principle of 'Guidance' in education?",
+        "opts": [
+          "Guidance is a continuous, developmental process aimed at helping individuals understand themselves, their opportunities, and make wise educational, vocational, and personal choices—rather than forcing decisions on them",
+          "Guidance means dictating a fixed career to every student by force",
+          "Guidance is needed only once when a student fails an exam",
+          "Guidance applies only to adults above sixty"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 5 (question 132): how does 'Counselling' differ in depth and focus from general 'Information/Educational Guidance'?",
+        "opts": [
+          "Counselling involves a confidential, structured, supportive relationship helping a person explore feelings, conflicts, stress, identity, or personal/educational choices and build coping/decision skills",
+          "Counselling means giving a two-line college address and closing the door",
+          "Guidance is therapy for psychiatric hospitals alone",
+          "Both mean administering IQ tests"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 5 (question 133): which type of counselling is most closely associated with 'Carl Rogers'?",
+        "opts": [
+          "Non-Directive / Person-Centered Counselling",
+          "Directive / Trait-and-Factor Counselling alone",
+          "Psychoanalysis alone",
+          "Behavior modification alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 5 (question 134): in 'Non-Directive (Person-Centered) Counselling', what is the counsellor's primary stance?",
+        "opts": [
+          "Empathy, congruence/genuineness, and unconditional positive regard, enabling the client to clarify feelings and make autonomous, self-directed choices",
+          "Lecturing, judging, and commanding the client what to do",
+          "Ignoring the client's emotions completely",
+          "Giving ready-made answers to every question"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 5 (question 135): which counselling approach is often associated with 'E.G. Williamson' and structured assessment/advice?",
+        "opts": [
+          "Directive Counselling",
+          "Non-Directive Counselling",
+          "Gestalt dream analysis alone",
+          "Art therapy alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 5 (question 136): what is 'Eclectic Counselling' (discussed by figures like Bordin or Thorne)?",
+        "opts": [
+          "Selectively drawing on techniques and insights from multiple counselling approaches according to the client's specific needs, context, and readiness rather than rigid dogma",
+          "Using random techniques without rationale",
+          "Refusing to adapt to the client",
+          "Limiting counselling to one single phrase"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 5 (question 137): what are the core 'Guidance Services' typically organized in schools/colleges?",
+        "opts": [
+          "Individual inventory/orientation service, educational & occupational information service, counselling service, placement/follow-up service, and research/evaluation",
+          "Collecting tuition fees and issuing transfer certificates alone",
+          "Organizing annual sports and exams alone",
+          "Maintaining attendance registers alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 5 (question 138): why is 'Confidentiality' vital in counselling relationships (subject to clear ethical/safety exceptions such as imminent harm)?",
+        "opts": [
+          "Because trust and psychological safety depend on knowing personal disclosures will be handled respectfully and privately rather than gossiped about",
+          "Because counsellors have no ethical duties",
+          "Because records should be posted on notice boards",
+          "Because trust does not matter in helping relationships"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 5 (question 139): what is 'Career / Vocational Guidance' aimed at helping students do?",
+        "opts": [
+          "Explore interests, aptitudes, values, realistic opportunities, and decision-making pathways—moving beyond narrow stereotypes or unexamined pressure",
+          "Choose a career blindly based on peer rumor alone",
+          "Avoid thinking about future work or skills",
+          "Pick only one single occupation for everyone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 5 (question 140): why is 'Group Guidance and Group Counselling' helpful in schools and colleges?",
+        "opts": [
+          "Because shared peer experiences, normalization of common concerns, mutual support, and collective problem-solving help many students at once while respecting individual privacy",
+          "Because groups eliminate the need for individual attention when deep personal distress exists",
+          "Because all students share identical private problems",
+          "Because group talk replaces all planning"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "15": [
+      {
+        "q": "In UGC NET Education Unit 5 (question 141): in school and college settings, what does 'Mental Health Promotion' involve?",
+        "opts": [
+          "Cultivating supportive relationships, emotional literacy, stress management, healthy study-life balance, anti-bullying norms, and timely access to help rather than waiting only for crises",
+          "Treating mental health as taboo or ignoring student stress",
+          "Increasing exam fear to motivate students",
+          "Eliminating play, rest, and social support"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 5 (question 142): what is 'Eustress' vs. 'Distress' in stress psychology (a distinction associated with Hans Selye)?",
+        "opts": [
+          "Eustress is moderate, motivating, constructive stress that can sharpen focus and challenge growth, whereas distress is overwhelming, prolonged, or harmful stress that impairs functioning and well-being",
+          "Eustress is harmful and distress is healthy",
+          "Both mean physical injury",
+          "Stress never affects health or attention"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 5 (question 143): which coping strategy is generally considered 'problem-focused coping'?",
+        "opts": [
+          "Taking direct, practical steps to address or manage the stressor itself—such as making a realistic study schedule, seeking clarification on a tough topic, or breaking a big task into steps",
+          "Denying a problem exists while ignoring deadlines",
+          "Blaming everyone else without taking any constructive action",
+          "Relying solely on substance escape"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 5 (question 144): which coping strategy is generally considered 'emotion-focused coping'?",
+        "opts": [
+          "Regulating emotional distress tied to a situation—such as calming breathing, reframing perspective, talking with a trusted mentor, or seeking emotional support—especially when a stressor cannot be changed immediately",
+          "Avoiding all emotions forever",
+          "Escalating anger toward innocent bystanders",
+          "Refusing any help during grief or crisis"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 5 (question 145): how can teachers recognize early warning signs of student distress or disengagement?",
+        "opts": [
+          "By noticing sudden drops in participation or grades, persistent withdrawal/isolation, irritability or tearfulness, chronic fatigue, or changes in attendance—and responding with care and appropriate referral",
+          "By ignoring changes in behavior completely",
+          "By publicly shaming struggling students",
+          "By assuming every quiet student is fine"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 5 (question 146): what is the role of 'Life Skills Education' (such as self-awareness, empathy, critical thinking, decision-making, communication, and coping with stress/emotions)?",
+        "opts": [
+          "Equipping young people with practical psychosocial competencies for everyday challenges, healthy relationships, and informed choices",
+          "Replacing academic subjects with trivia",
+          "Teaching students how to manipulate others",
+          "Limiting learning to rote memorization"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 5 (question 147): why is 'Peer Support / Gatekeeper Awareness' valuable on school and college campuses?",
+        "opts": [
+          "Because students often confide in peers first, and basic awareness helps peers listen empathetically, avoid harmful advice, and connect someone in distress with qualified counsellors or trusted adults",
+          "Because untrained students should act as clinical therapists",
+          "Because peer relationships have no influence on well-being",
+          "Because help is only needed after a severe breakdown"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 5 (question 148): how do 'Inclusive Education' and 'Guidance & Counselling' complement each other in schools?",
+        "opts": [
+          "Inclusive education removes systemic/pedagogical barriers so every learner belongs and learns, while guidance and counselling support individual self-understanding, adjustment, career planning, and emotional well-being",
+          "They have no connection to each other",
+          "Guidance replaces inclusive teaching",
+          "Inclusion replaces personal counselling"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 5 (question 149): why must guidance and counselling practice respect cultural and social diversity?",
+        "opts": [
+          "Because family structures, communication norms, values, and stressors vary across communities, and culturally sensitive practice avoids imposing alien assumptions",
+          "Because every family has identical customs and pressures",
+          "Because culture has no bearing on identity or stress",
+          "Because counselling happens outside any social context"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 5 (question 150): taken together, what is the core mission of Unit 5 ('Inclusive Education, Guidance and Counselling') for UGC NET / JRF aspirants?",
+        "opts": [
+          "Understanding frameworks, practices, and ethics that make learning environments genuinely welcoming, equitable, and supportive for every learner's growth and well-being",
+          "Memorizing disability or counselling terms without applying human rights, empathy, or evidence",
+          "Treating inclusion as charity rather than a right",
+          "Separating emotional well-being from education"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "16": [
+      {
+        "q": "In UGC NET Education Unit 5 (question 151): what is the core philosophy of 'Inclusive Education' compared to 'Special Education' or 'Integration'?",
+        "opts": [
+          "Inclusive education transforms the regular school system and classroom pedagogy so all learners—regardless of disability, background, or need—participate and learn together with tailored supports, rather than forcing the child to fit a rigid system or segregating them",
+          "Inclusive education means placing all children with disabilities in separate distant hostels",
+          "Integration means changing the entire school curriculum while keeping children in separate rooms",
+          "Special education means teaching without any trained educators"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 5 (question 152): which landmark Indian legislation aligned with the UNCRPD replaced the Persons with Disabilities Act of 1995 and expanded recognized disability categories to 21?",
+        "opts": [
+          "Rights of Persons with Disabilities (RPwD) Act, 2016",
+          "Mental Health Act of 1987",
+          "Child Labour Act of 1986",
+          "Pre-Conception and Pre-Natal Diagnostic Techniques Act"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 5 (question 153): under India's RPwD Act, 2016, what is the minimum percentage threshold defining a 'Person with Benchmark Disability'?",
+        "opts": [
+          "40% of a specified disability where measurable in quantifiable terms (and certified by the certifying authority)",
+          "5% without certification",
+          "95% across all organs simultaneously",
+          "There is no benchmark concept in the RPwD Act"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 5 (question 154): which international convention adopted by the United Nations in 2006 affirmed inclusive education at all levels for persons with disabilities?",
+        "opts": [
+          "UN Convention on the Rights of Persons with Disabilities (UNCRPD)",
+          "Geneva Convention on Maritime Trade",
+          "Kyoto Protocol on Emissions",
+          "Bretton Woods Agreement"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 5 (question 155): which 1994 international conference statement became a foundational milestone for inclusive schooling worldwide?",
+        "opts": [
+          "Salamanca Statement and Framework for Action on Special Needs Education (1994)",
+          "Treaty of Versailles (1919)",
+          "Bandung Conference Communique (1955)",
+          "Rio Earth Summit Charter (1992)"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 5 (question 156): what is the difference between an 'Accommodation' and a 'Modification' for a learner with a disability?",
+        "opts": [
+          "An accommodation changes how a learner accesses learning or demonstrates knowledge without altering core curriculum standards (e.g., extra time, large print, audio), whereas a modification alters what is expected or taught in curriculum scope/level",
+          "Accommodation changes the grading scale to zero and modification changes school uniforms",
+          "Both mean lowering every student's score by half",
+          "Modifications apply only to physical exercise"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 5 (question 157): why is 'Barrier-Free Access' in inclusive education understood more broadly than ramps and lifts alone?",
+        "opts": [
+          "Because barriers can be physical/environmental, curricular/pedagogical, linguistic, attitudinal, or systemic/attitudinal stigma—requiring whole-school accessibility",
+          "Because ramps alone solve all language or attitudinal barriers",
+          "Because buildings do not have doorways",
+          "Because attitudinal barriers never exist in schools"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 5 (question 158): what is 'Screen Reader' software commonly used by learners with visual impairment?",
+        "opts": [
+          "Assistive technology that converts on-screen text and interface elements into synthesized speech or Braille output",
+          "A projector that displays movies on ceilings",
+          "A camera that measures classroom temperature",
+          "A grading machine for handwritten essays"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 5 (question 159): what is 'Augmentative and Alternative Communication (AAC)'?",
+        "opts": [
+          "Communication methods, symbols, boards, or speech-generating devices that supplement or replace speech for individuals with severe speech or language impairments",
+          "A method of teaching foreign languages through grammar translation alone",
+          "A school bus route schedule",
+          "A textbook printing standard"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 5 (question 160): how does 'Universal Design for Learning (UDL)' proactively support inclusion in mainstream classrooms?",
+        "opts": [
+          "By building multiple means of engagement, representation, and action/expression into lesson design from the outset so fewer students hit avoidable roadblocks later",
+          "By designing separate secret lessons for only one child",
+          "By eliminating all visual, auditory, and hands-on options",
+          "By testing students only through oral exams"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "17": [
+      {
+        "q": "In UGC NET Education Unit 5 (question 161): which disability category is primarily characterized by persistent difficulties in accurate/fluent word recognition, decoding, spelling, or reading comprehension despite adequate intelligence and instruction?",
+        "opts": [
+          "Dyslexia / Specific Learning Disability in reading",
+          "Color blindness alone",
+          "Conductive hearing loss alone",
+          "Cerebral palsy alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 5 (question 162): which specific learning difficulty primarily affects number sense, arithmetic facts, calculation, or mathematical reasoning?",
+        "opts": [
+          "Dyscalculia / Specific Learning Disability in mathematics",
+          "Dysgraphia alone",
+          "Aphasia in adults",
+          "Astigmatism"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 5 (question 163): which term is commonly associated with persistent difficulties in handwriting mechanics, orthographic motor coordination, or written expression?",
+        "opts": [
+          "Dysgraphia",
+          "Dyscalculia",
+          "Presbycusis",
+          "Polydactyly"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 5 (question 164): what is 'Cerebral Palsy' primarily related to?",
+        "opts": [
+          "A group of permanent disorders of movement and posture caused by non-progressive disturbance/injury in the developing brain, often before, during, or shortly after birth",
+          "A contagious bacterial infection spread by touch",
+          "A temporary vitamin deficiency cured in two days",
+          "A disorder of vocabulary spelling alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 5 (question 165): in supporting learners with 'Hearing Impairment' or deafness in a classroom, which practice helps communication?",
+        "opts": [
+          "Facing the learner clearly when speaking, reducing background noise, using visual cues/captions/sign language or interpreter support where appropriate, and checking comprehension naturally",
+          "Speaking rapidly with your back turned to the class while shouting",
+          "Turning off all classroom lights during explanation",
+          "Ignoring non-verbal cues completely"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 5 (question 166): what is 'Low Vision' in visual impairment contexts?",
+        "opts": [
+          "Visual impairment that cannot be fully corrected by standard glasses/contact lenses alone, yet the person has usable vision that can be supported with magnifiers, contrast, lighting, or assistive tools",
+          "Complete absence of light perception in every case",
+          "Having 20/20 vision in both eyes",
+          "A temporary eye strain after reading for ten minutes"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 5 (question 167): how should teachers respond to 'Autism Spectrum' learners in schools?",
+        "opts": [
+          "By providing predictable structure, clear and concrete communication, sensory-friendly adjustments, respect for special interests/strengths, and supportive social inclusion",
+          "By forcing sensory overload and punishing stimming/self-regulation harmlessly used to cope",
+          "By assuming lack of inner thought or capacity",
+          "By isolating them from peer routines"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 5 (question 168): why is 'Early Intervention' critical for children with developmental delays or disabilities?",
+        "opts": [
+          "Because timely identification and family-centered, developmental support in early childhood can build foundational skills, prevent secondary difficulties, and strengthen school readiness",
+          "Because waiting until adulthood always makes skill-building easier",
+          "Because early childhood has no developmental window",
+          "Because intervention is only useful after age twenty-five"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 5 (question 169): what is a 'Multidisciplinary / Transdisciplinary Team' in inclusive and special education?",
+        "opts": [
+          "Collaboration among classroom teachers, special educators, parents, counsellors, speech/occupational therapists, and health professionals around the child's holistic needs",
+          "A single clerk filing papers in a district office",
+          "A sports referee panel",
+          "A textbook sales team"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 5 (question 170): why is 'Positive Behavior Support (PBS)' preferred over punitive exclusion in inclusive schools?",
+        "opts": [
+          "Because PBS focuses on understanding triggers/functions of behavior, teaching replacement skills, adjusting environment, and reinforcing positive behavior rather than relying primarily on punishment or exclusion",
+          "Because children never need boundaries or guidance",
+          "Because exclusion improves learning and belonging",
+          "Because behavior has no causes"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "18": [
+      {
+        "q": "In UGC NET Education Unit 5 (question 171): what is 'Curricular Adaptation' in an inclusive classroom?",
+        "opts": [
+          "Adjusting instructional strategies, materials, pacing, or assessment formats so learners with diverse needs can access meaningful learning goals",
+          "Throwing away the curriculum completely for everyone",
+          "Forcing every learner through identical rigid tasks regardless of barriers",
+          "Teaching only one topic for the entire year"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 5 (question 172): which assessment practice aligns well with inclusive classrooms?",
+        "opts": [
+          "Using varied, flexible formats—such as oral responses, demonstrations, portfolios, extended time, or scribe/reader accommodations where appropriate—alongside clear rubrics",
+          "Using only one timed written test with no accommodations for anyone",
+          "Grading students on handwriting neatness alone in physics",
+          "Refusing feedback until the end of the year"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 5 (question 173): how does 'Peer-Mediated Instruction and Intervention (PMII)' support inclusive learning?",
+        "opts": [
+          "By structuring supportive peer partnerships or small-group activities where trained/guided peers encourage participation, communication, and academic engagement",
+          "By allowing bullying or domination by stronger students",
+          "By removing the teacher from all planning",
+          "By separating students by disability labels"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 5 (question 174): why is 'Culturally Responsive / Culturally Sustaining Pedagogy' important for inclusion?",
+        "opts": [
+          "Because validating learners' languages, family knowledge, cultural backgrounds, and lived realities affirms identity, reduces alienation, and deepens meaningful learning",
+          "Because treating one dominant culture as the only norm promotes equity",
+          "Because students' home cultures are irrelevant to school",
+          "Because culture means only festival decorations"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 5 (question 175): what role does 'Parent and Family Partnership' play in inclusive education?",
+        "opts": [
+          "Parents hold vital knowledge of their child's strengths, routines, preferences, and needs, and home-school collaboration supports consistency across settings",
+          "Parents should never be consulted about their child's education",
+          "Schools should blame families without working together",
+          "Family partnership applies only to fee payment"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 5 (question 176): in Indian school education policy (such as NEP 2020 and RPwD Act 2016), what is a key principle regarding children with disabilities?",
+        "opts": [
+          "Enabling children with disabilities to study in regular/inclusive schools with adequate support, assistive devices, trained educators, and barrier-free environments",
+          "Mandating segregation of all children with disabilities into separate institutions",
+          "Excluding children with disabilities from foundational learning",
+          "Charging higher fees for accessible facilities"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 5 (question 177): what does 'Socio-Economic Inclusion' in education address?",
+        "opts": [
+          "Removing economic, geographic, first-generation, caste, or gender barriers—such as costs, transport, nutrition, and stigma—that hinder equitable access, participation, and completion",
+          "Ignoring poverty or rural remoteness in school planning",
+          "Limiting quality schooling to wealthy urban neighborhoods",
+          "Assuming merit exists in a vacuum without opportunity"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 5 (question 178): why is 'Anti-Bullying and Safe School Climate' essential for genuine inclusion?",
+        "opts": [
+          "Because fear, harassment, exclusion, or discrimination undermines psychological safety, mental health, attendance, and learning for all students",
+          "Because bullying is a harmless rite of passage",
+          "Because school safety is only about locked gates",
+          "Because emotional safety has no link to learning"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 5 (question 179): what is 'Co-Teaching' in an inclusive classroom model?",
+        "opts": [
+          "Two educators (such as a general educator and a special educator) sharing planning, instruction, differentiation, and support for a diverse group of learners in a shared classroom",
+          "Two teachers reading from two different books at the same time in opposite corners",
+          "Having no lesson plan at all",
+          "Replacing students with assistants"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 5 (question 180): why is 'Language of Instruction' a critical equity and inclusion factor in multilingual regions like India?",
+        "opts": [
+          "Because starting early learning in a language familiar to the child—while supporting multilingualism—helps children understand concepts, express ideas, and stay engaged in school",
+          "Because forcing an unfamiliar language from day one always helps every child",
+          "Because India has only one single home language across all states",
+          "Because language does not affect comprehension"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "19": [
+      {
+        "q": "In UGC NET Education Unit 5 (question 181): what is a foundational principle of 'Guidance' in education?",
+        "opts": [
+          "Guidance is a continuous, developmental process aimed at helping individuals understand themselves, their opportunities, and make wise educational, vocational, and personal choices—rather than forcing decisions on them",
+          "Guidance means dictating a fixed career to every student by force",
+          "Guidance is needed only once when a student fails an exam",
+          "Guidance applies only to adults above sixty"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 5 (question 182): how does 'Counselling' differ in depth and focus from general 'Information/Educational Guidance'?",
+        "opts": [
+          "Counselling involves a confidential, structured, supportive relationship helping a person explore feelings, conflicts, stress, identity, or personal/educational choices and build coping/decision skills",
+          "Counselling means giving a two-line college address and closing the door",
+          "Guidance is therapy for psychiatric hospitals alone",
+          "Both mean administering IQ tests"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 5 (question 183): which type of counselling is most closely associated with 'Carl Rogers'?",
+        "opts": [
+          "Non-Directive / Person-Centered Counselling",
+          "Directive / Trait-and-Factor Counselling alone",
+          "Psychoanalysis alone",
+          "Behavior modification alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 5 (question 184): in 'Non-Directive (Person-Centered) Counselling', what is the counsellor's primary stance?",
+        "opts": [
+          "Empathy, congruence/genuineness, and unconditional positive regard, enabling the client to clarify feelings and make autonomous, self-directed choices",
+          "Lecturing, judging, and commanding the client what to do",
+          "Ignoring the client's emotions completely",
+          "Giving ready-made answers to every question"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 5 (question 185): which counselling approach is often associated with 'E.G. Williamson' and structured assessment/advice?",
+        "opts": [
+          "Directive Counselling",
+          "Non-Directive Counselling",
+          "Gestalt dream analysis alone",
+          "Art therapy alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 5 (question 186): what is 'Eclectic Counselling' (discussed by figures like Bordin or Thorne)?",
+        "opts": [
+          "Selectively drawing on techniques and insights from multiple counselling approaches according to the client's specific needs, context, and readiness rather than rigid dogma",
+          "Using random techniques without rationale",
+          "Refusing to adapt to the client",
+          "Limiting counselling to one single phrase"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 5 (question 187): what are the core 'Guidance Services' typically organized in schools/colleges?",
+        "opts": [
+          "Individual inventory/orientation service, educational & occupational information service, counselling service, placement/follow-up service, and research/evaluation",
+          "Collecting tuition fees and issuing transfer certificates alone",
+          "Organizing annual sports and exams alone",
+          "Maintaining attendance registers alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 5 (question 188): why is 'Confidentiality' vital in counselling relationships (subject to clear ethical/safety exceptions such as imminent harm)?",
+        "opts": [
+          "Because trust and psychological safety depend on knowing personal disclosures will be handled respectfully and privately rather than gossiped about",
+          "Because counsellors have no ethical duties",
+          "Because records should be posted on notice boards",
+          "Because trust does not matter in helping relationships"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 5 (question 189): what is 'Career / Vocational Guidance' aimed at helping students do?",
+        "opts": [
+          "Explore interests, aptitudes, values, realistic opportunities, and decision-making pathways—moving beyond narrow stereotypes or unexamined pressure",
+          "Choose a career blindly based on peer rumor alone",
+          "Avoid thinking about future work or skills",
+          "Pick only one single occupation for everyone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 5 (question 190): why is 'Group Guidance and Group Counselling' helpful in schools and colleges?",
+        "opts": [
+          "Because shared peer experiences, normalization of common concerns, mutual support, and collective problem-solving help many students at once while respecting individual privacy",
+          "Because groups eliminate the need for individual attention when deep personal distress exists",
+          "Because all students share identical private problems",
+          "Because group talk replaces all planning"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "20": [
+      {
+        "q": "In UGC NET Education Unit 5 (question 191): in school and college settings, what does 'Mental Health Promotion' involve?",
+        "opts": [
+          "Cultivating supportive relationships, emotional literacy, stress management, healthy study-life balance, anti-bullying norms, and timely access to help rather than waiting only for crises",
+          "Treating mental health as taboo or ignoring student stress",
+          "Increasing exam fear to motivate students",
+          "Eliminating play, rest, and social support"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 5 (question 192): what is 'Eustress' vs. 'Distress' in stress psychology (a distinction associated with Hans Selye)?",
+        "opts": [
+          "Eustress is moderate, motivating, constructive stress that can sharpen focus and challenge growth, whereas distress is overwhelming, prolonged, or harmful stress that impairs functioning and well-being",
+          "Eustress is harmful and distress is healthy",
+          "Both mean physical injury",
+          "Stress never affects health or attention"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 5 (question 193): which coping strategy is generally considered 'problem-focused coping'?",
+        "opts": [
+          "Taking direct, practical steps to address or manage the stressor itself—such as making a realistic study schedule, seeking clarification on a tough topic, or breaking a big task into steps",
+          "Denying a problem exists while ignoring deadlines",
+          "Blaming everyone else without taking any constructive action",
+          "Relying solely on substance escape"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 5 (question 194): which coping strategy is generally considered 'emotion-focused coping'?",
+        "opts": [
+          "Regulating emotional distress tied to a situation—such as calming breathing, reframing perspective, talking with a trusted mentor, or seeking emotional support—especially when a stressor cannot be changed immediately",
+          "Avoiding all emotions forever",
+          "Escalating anger toward innocent bystanders",
+          "Refusing any help during grief or crisis"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 5 (question 195): how can teachers recognize early warning signs of student distress or disengagement?",
+        "opts": [
+          "By noticing sudden drops in participation or grades, persistent withdrawal/isolation, irritability or tearfulness, chronic fatigue, or changes in attendance—and responding with care and appropriate referral",
+          "By ignoring changes in behavior completely",
+          "By publicly shaming struggling students",
+          "By assuming every quiet student is fine"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 5 (question 196): what is the role of 'Life Skills Education' (such as self-awareness, empathy, critical thinking, decision-making, communication, and coping with stress/emotions)?",
+        "opts": [
+          "Equipping young people with practical psychosocial competencies for everyday challenges, healthy relationships, and informed choices",
+          "Replacing academic subjects with trivia",
+          "Teaching students how to manipulate others",
+          "Limiting learning to rote memorization"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 5 (question 197): why is 'Peer Support / Gatekeeper Awareness' valuable on school and college campuses?",
+        "opts": [
+          "Because students often confide in peers first, and basic awareness helps peers listen empathetically, avoid harmful advice, and connect someone in distress with qualified counsellors or trusted adults",
+          "Because untrained students should act as clinical therapists",
+          "Because peer relationships have no influence on well-being",
+          "Because help is only needed after a severe breakdown"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 5 (question 198): how do 'Inclusive Education' and 'Guidance & Counselling' complement each other in schools?",
+        "opts": [
+          "Inclusive education removes systemic/pedagogical barriers so every learner belongs and learns, while guidance and counselling support individual self-understanding, adjustment, career planning, and emotional well-being",
+          "They have no connection to each other",
+          "Guidance replaces inclusive teaching",
+          "Inclusion replaces personal counselling"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 5 (question 199): why must guidance and counselling practice respect cultural and social diversity?",
+        "opts": [
+          "Because family structures, communication norms, values, and stressors vary across communities, and culturally sensitive practice avoids imposing alien assumptions",
+          "Because every family has identical customs and pressures",
+          "Because culture has no bearing on identity or stress",
+          "Because counselling happens outside any social context"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 5 (question 200): taken together, what is the core mission of Unit 5 ('Inclusive Education, Guidance and Counselling') for UGC NET / JRF aspirants?",
+        "opts": [
+          "Understanding frameworks, practices, and ethics that make learning environments genuinely welcoming, equitable, and supportive for every learner's growth and well-being",
+          "Memorizing disability or counselling terms without applying human rights, empathy, or evidence",
+          "Treating inclusion as charity rather than a right",
+          "Separating emotional well-being from education"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "21": [
+      {
+        "q": "In UGC NET Education Unit 5 (question 201): what is the core philosophy of 'Inclusive Education' compared to 'Special Education' or 'Integration'?",
+        "opts": [
+          "Inclusive education transforms the regular school system and classroom pedagogy so all learners—regardless of disability, background, or need—participate and learn together with tailored supports, rather than forcing the child to fit a rigid system or segregating them",
+          "Inclusive education means placing all children with disabilities in separate distant hostels",
+          "Integration means changing the entire school curriculum while keeping children in separate rooms",
+          "Special education means teaching without any trained educators"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 5 (question 202): which landmark Indian legislation aligned with the UNCRPD replaced the Persons with Disabilities Act of 1995 and expanded recognized disability categories to 21?",
+        "opts": [
+          "Rights of Persons with Disabilities (RPwD) Act, 2016",
+          "Mental Health Act of 1987",
+          "Child Labour Act of 1986",
+          "Pre-Conception and Pre-Natal Diagnostic Techniques Act"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 5 (question 203): under India's RPwD Act, 2016, what is the minimum percentage threshold defining a 'Person with Benchmark Disability'?",
+        "opts": [
+          "40% of a specified disability where measurable in quantifiable terms (and certified by the certifying authority)",
+          "5% without certification",
+          "95% across all organs simultaneously",
+          "There is no benchmark concept in the RPwD Act"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 5 (question 204): which international convention adopted by the United Nations in 2006 affirmed inclusive education at all levels for persons with disabilities?",
+        "opts": [
+          "UN Convention on the Rights of Persons with Disabilities (UNCRPD)",
+          "Geneva Convention on Maritime Trade",
+          "Kyoto Protocol on Emissions",
+          "Bretton Woods Agreement"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 5 (question 205): which 1994 international conference statement became a foundational milestone for inclusive schooling worldwide?",
+        "opts": [
+          "Salamanca Statement and Framework for Action on Special Needs Education (1994)",
+          "Treaty of Versailles (1919)",
+          "Bandung Conference Communique (1955)",
+          "Rio Earth Summit Charter (1992)"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 5 (question 206): what is the difference between an 'Accommodation' and a 'Modification' for a learner with a disability?",
+        "opts": [
+          "An accommodation changes how a learner accesses learning or demonstrates knowledge without altering core curriculum standards (e.g., extra time, large print, audio), whereas a modification alters what is expected or taught in curriculum scope/level",
+          "Accommodation changes the grading scale to zero and modification changes school uniforms",
+          "Both mean lowering every student's score by half",
+          "Modifications apply only to physical exercise"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 5 (question 207): why is 'Barrier-Free Access' in inclusive education understood more broadly than ramps and lifts alone?",
+        "opts": [
+          "Because barriers can be physical/environmental, curricular/pedagogical, linguistic, attitudinal, or systemic/attitudinal stigma—requiring whole-school accessibility",
+          "Because ramps alone solve all language or attitudinal barriers",
+          "Because buildings do not have doorways",
+          "Because attitudinal barriers never exist in schools"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 5 (question 208): what is 'Screen Reader' software commonly used by learners with visual impairment?",
+        "opts": [
+          "Assistive technology that converts on-screen text and interface elements into synthesized speech or Braille output",
+          "A projector that displays movies on ceilings",
+          "A camera that measures classroom temperature",
+          "A grading machine for handwritten essays"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 5 (question 209): what is 'Augmentative and Alternative Communication (AAC)'?",
+        "opts": [
+          "Communication methods, symbols, boards, or speech-generating devices that supplement or replace speech for individuals with severe speech or language impairments",
+          "A method of teaching foreign languages through grammar translation alone",
+          "A school bus route schedule",
+          "A textbook printing standard"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 5 (question 210): how does 'Universal Design for Learning (UDL)' proactively support inclusion in mainstream classrooms?",
+        "opts": [
+          "By building multiple means of engagement, representation, and action/expression into lesson design from the outset so fewer students hit avoidable roadblocks later",
+          "By designing separate secret lessons for only one child",
+          "By eliminating all visual, auditory, and hands-on options",
+          "By testing students only through oral exams"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "22": [
+      {
+        "q": "In UGC NET Education Unit 5 (question 211): which disability category is primarily characterized by persistent difficulties in accurate/fluent word recognition, decoding, spelling, or reading comprehension despite adequate intelligence and instruction?",
+        "opts": [
+          "Dyslexia / Specific Learning Disability in reading",
+          "Color blindness alone",
+          "Conductive hearing loss alone",
+          "Cerebral palsy alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 5 (question 212): which specific learning difficulty primarily affects number sense, arithmetic facts, calculation, or mathematical reasoning?",
+        "opts": [
+          "Dyscalculia / Specific Learning Disability in mathematics",
+          "Dysgraphia alone",
+          "Aphasia in adults",
+          "Astigmatism"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 5 (question 213): which term is commonly associated with persistent difficulties in handwriting mechanics, orthographic motor coordination, or written expression?",
+        "opts": [
+          "Dysgraphia",
+          "Dyscalculia",
+          "Presbycusis",
+          "Polydactyly"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 5 (question 214): what is 'Cerebral Palsy' primarily related to?",
+        "opts": [
+          "A group of permanent disorders of movement and posture caused by non-progressive disturbance/injury in the developing brain, often before, during, or shortly after birth",
+          "A contagious bacterial infection spread by touch",
+          "A temporary vitamin deficiency cured in two days",
+          "A disorder of vocabulary spelling alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 5 (question 215): in supporting learners with 'Hearing Impairment' or deafness in a classroom, which practice helps communication?",
+        "opts": [
+          "Facing the learner clearly when speaking, reducing background noise, using visual cues/captions/sign language or interpreter support where appropriate, and checking comprehension naturally",
+          "Speaking rapidly with your back turned to the class while shouting",
+          "Turning off all classroom lights during explanation",
+          "Ignoring non-verbal cues completely"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 5 (question 216): what is 'Low Vision' in visual impairment contexts?",
+        "opts": [
+          "Visual impairment that cannot be fully corrected by standard glasses/contact lenses alone, yet the person has usable vision that can be supported with magnifiers, contrast, lighting, or assistive tools",
+          "Complete absence of light perception in every case",
+          "Having 20/20 vision in both eyes",
+          "A temporary eye strain after reading for ten minutes"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 5 (question 217): how should teachers respond to 'Autism Spectrum' learners in schools?",
+        "opts": [
+          "By providing predictable structure, clear and concrete communication, sensory-friendly adjustments, respect for special interests/strengths, and supportive social inclusion",
+          "By forcing sensory overload and punishing stimming/self-regulation harmlessly used to cope",
+          "By assuming lack of inner thought or capacity",
+          "By isolating them from peer routines"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 5 (question 218): why is 'Early Intervention' critical for children with developmental delays or disabilities?",
+        "opts": [
+          "Because timely identification and family-centered, developmental support in early childhood can build foundational skills, prevent secondary difficulties, and strengthen school readiness",
+          "Because waiting until adulthood always makes skill-building easier",
+          "Because early childhood has no developmental window",
+          "Because intervention is only useful after age twenty-five"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 5 (question 219): what is a 'Multidisciplinary / Transdisciplinary Team' in inclusive and special education?",
+        "opts": [
+          "Collaboration among classroom teachers, special educators, parents, counsellors, speech/occupational therapists, and health professionals around the child's holistic needs",
+          "A single clerk filing papers in a district office",
+          "A sports referee panel",
+          "A textbook sales team"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 5 (question 220): why is 'Positive Behavior Support (PBS)' preferred over punitive exclusion in inclusive schools?",
+        "opts": [
+          "Because PBS focuses on understanding triggers/functions of behavior, teaching replacement skills, adjusting environment, and reinforcing positive behavior rather than relying primarily on punishment or exclusion",
+          "Because children never need boundaries or guidance",
+          "Because exclusion improves learning and belonging",
+          "Because behavior has no causes"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "23": [
+      {
+        "q": "In UGC NET Education Unit 5 (question 221): what is 'Curricular Adaptation' in an inclusive classroom?",
+        "opts": [
+          "Adjusting instructional strategies, materials, pacing, or assessment formats so learners with diverse needs can access meaningful learning goals",
+          "Throwing away the curriculum completely for everyone",
+          "Forcing every learner through identical rigid tasks regardless of barriers",
+          "Teaching only one topic for the entire year"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 5 (question 222): which assessment practice aligns well with inclusive classrooms?",
+        "opts": [
+          "Using varied, flexible formats—such as oral responses, demonstrations, portfolios, extended time, or scribe/reader accommodations where appropriate—alongside clear rubrics",
+          "Using only one timed written test with no accommodations for anyone",
+          "Grading students on handwriting neatness alone in physics",
+          "Refusing feedback until the end of the year"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 5 (question 223): how does 'Peer-Mediated Instruction and Intervention (PMII)' support inclusive learning?",
+        "opts": [
+          "By structuring supportive peer partnerships or small-group activities where trained/guided peers encourage participation, communication, and academic engagement",
+          "By allowing bullying or domination by stronger students",
+          "By removing the teacher from all planning",
+          "By separating students by disability labels"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 5 (question 224): why is 'Culturally Responsive / Culturally Sustaining Pedagogy' important for inclusion?",
+        "opts": [
+          "Because validating learners' languages, family knowledge, cultural backgrounds, and lived realities affirms identity, reduces alienation, and deepens meaningful learning",
+          "Because treating one dominant culture as the only norm promotes equity",
+          "Because students' home cultures are irrelevant to school",
+          "Because culture means only festival decorations"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 5 (question 225): what role does 'Parent and Family Partnership' play in inclusive education?",
+        "opts": [
+          "Parents hold vital knowledge of their child's strengths, routines, preferences, and needs, and home-school collaboration supports consistency across settings",
+          "Parents should never be consulted about their child's education",
+          "Schools should blame families without working together",
+          "Family partnership applies only to fee payment"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 5 (question 226): in Indian school education policy (such as NEP 2020 and RPwD Act 2016), what is a key principle regarding children with disabilities?",
+        "opts": [
+          "Enabling children with disabilities to study in regular/inclusive schools with adequate support, assistive devices, trained educators, and barrier-free environments",
+          "Mandating segregation of all children with disabilities into separate institutions",
+          "Excluding children with disabilities from foundational learning",
+          "Charging higher fees for accessible facilities"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 5 (question 227): what does 'Socio-Economic Inclusion' in education address?",
+        "opts": [
+          "Removing economic, geographic, first-generation, caste, or gender barriers—such as costs, transport, nutrition, and stigma—that hinder equitable access, participation, and completion",
+          "Ignoring poverty or rural remoteness in school planning",
+          "Limiting quality schooling to wealthy urban neighborhoods",
+          "Assuming merit exists in a vacuum without opportunity"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 5 (question 228): why is 'Anti-Bullying and Safe School Climate' essential for genuine inclusion?",
+        "opts": [
+          "Because fear, harassment, exclusion, or discrimination undermines psychological safety, mental health, attendance, and learning for all students",
+          "Because bullying is a harmless rite of passage",
+          "Because school safety is only about locked gates",
+          "Because emotional safety has no link to learning"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 5 (question 229): what is 'Co-Teaching' in an inclusive classroom model?",
+        "opts": [
+          "Two educators (such as a general educator and a special educator) sharing planning, instruction, differentiation, and support for a diverse group of learners in a shared classroom",
+          "Two teachers reading from two different books at the same time in opposite corners",
+          "Having no lesson plan at all",
+          "Replacing students with assistants"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 5 (question 230): why is 'Language of Instruction' a critical equity and inclusion factor in multilingual regions like India?",
+        "opts": [
+          "Because starting early learning in a language familiar to the child—while supporting multilingualism—helps children understand concepts, express ideas, and stay engaged in school",
+          "Because forcing an unfamiliar language from day one always helps every child",
+          "Because India has only one single home language across all states",
+          "Because language does not affect comprehension"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "24": [
+      {
+        "q": "In UGC NET Education Unit 5 (question 231): what is a foundational principle of 'Guidance' in education?",
+        "opts": [
+          "Guidance is a continuous, developmental process aimed at helping individuals understand themselves, their opportunities, and make wise educational, vocational, and personal choices—rather than forcing decisions on them",
+          "Guidance means dictating a fixed career to every student by force",
+          "Guidance is needed only once when a student fails an exam",
+          "Guidance applies only to adults above sixty"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 5 (question 232): how does 'Counselling' differ in depth and focus from general 'Information/Educational Guidance'?",
+        "opts": [
+          "Counselling involves a confidential, structured, supportive relationship helping a person explore feelings, conflicts, stress, identity, or personal/educational choices and build coping/decision skills",
+          "Counselling means giving a two-line college address and closing the door",
+          "Guidance is therapy for psychiatric hospitals alone",
+          "Both mean administering IQ tests"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 5 (question 233): which type of counselling is most closely associated with 'Carl Rogers'?",
+        "opts": [
+          "Non-Directive / Person-Centered Counselling",
+          "Directive / Trait-and-Factor Counselling alone",
+          "Psychoanalysis alone",
+          "Behavior modification alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 5 (question 234): in 'Non-Directive (Person-Centered) Counselling', what is the counsellor's primary stance?",
+        "opts": [
+          "Empathy, congruence/genuineness, and unconditional positive regard, enabling the client to clarify feelings and make autonomous, self-directed choices",
+          "Lecturing, judging, and commanding the client what to do",
+          "Ignoring the client's emotions completely",
+          "Giving ready-made answers to every question"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 5 (question 235): which counselling approach is often associated with 'E.G. Williamson' and structured assessment/advice?",
+        "opts": [
+          "Directive Counselling",
+          "Non-Directive Counselling",
+          "Gestalt dream analysis alone",
+          "Art therapy alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 5 (question 236): what is 'Eclectic Counselling' (discussed by figures like Bordin or Thorne)?",
+        "opts": [
+          "Selectively drawing on techniques and insights from multiple counselling approaches according to the client's specific needs, context, and readiness rather than rigid dogma",
+          "Using random techniques without rationale",
+          "Refusing to adapt to the client",
+          "Limiting counselling to one single phrase"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 5 (question 237): what are the core 'Guidance Services' typically organized in schools/colleges?",
+        "opts": [
+          "Individual inventory/orientation service, educational & occupational information service, counselling service, placement/follow-up service, and research/evaluation",
+          "Collecting tuition fees and issuing transfer certificates alone",
+          "Organizing annual sports and exams alone",
+          "Maintaining attendance registers alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 5 (question 238): why is 'Confidentiality' vital in counselling relationships (subject to clear ethical/safety exceptions such as imminent harm)?",
+        "opts": [
+          "Because trust and psychological safety depend on knowing personal disclosures will be handled respectfully and privately rather than gossiped about",
+          "Because counsellors have no ethical duties",
+          "Because records should be posted on notice boards",
+          "Because trust does not matter in helping relationships"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 5 (question 239): what is 'Career / Vocational Guidance' aimed at helping students do?",
+        "opts": [
+          "Explore interests, aptitudes, values, realistic opportunities, and decision-making pathways—moving beyond narrow stereotypes or unexamined pressure",
+          "Choose a career blindly based on peer rumor alone",
+          "Avoid thinking about future work or skills",
+          "Pick only one single occupation for everyone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 5 (question 240): why is 'Group Guidance and Group Counselling' helpful in schools and colleges?",
+        "opts": [
+          "Because shared peer experiences, normalization of common concerns, mutual support, and collective problem-solving help many students at once while respecting individual privacy",
+          "Because groups eliminate the need for individual attention when deep personal distress exists",
+          "Because all students share identical private problems",
+          "Because group talk replaces all planning"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "25": [
+      {
+        "q": "In UGC NET Education Unit 5 (question 241): in school and college settings, what does 'Mental Health Promotion' involve?",
+        "opts": [
+          "Cultivating supportive relationships, emotional literacy, stress management, healthy study-life balance, anti-bullying norms, and timely access to help rather than waiting only for crises",
+          "Treating mental health as taboo or ignoring student stress",
+          "Increasing exam fear to motivate students",
+          "Eliminating play, rest, and social support"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 5 (question 242): what is 'Eustress' vs. 'Distress' in stress psychology (a distinction associated with Hans Selye)?",
+        "opts": [
+          "Eustress is moderate, motivating, constructive stress that can sharpen focus and challenge growth, whereas distress is overwhelming, prolonged, or harmful stress that impairs functioning and well-being",
+          "Eustress is harmful and distress is healthy",
+          "Both mean physical injury",
+          "Stress never affects health or attention"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 5 (question 243): which coping strategy is generally considered 'problem-focused coping'?",
+        "opts": [
+          "Taking direct, practical steps to address or manage the stressor itself—such as making a realistic study schedule, seeking clarification on a tough topic, or breaking a big task into steps",
+          "Denying a problem exists while ignoring deadlines",
+          "Blaming everyone else without taking any constructive action",
+          "Relying solely on substance escape"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 5 (question 244): which coping strategy is generally considered 'emotion-focused coping'?",
+        "opts": [
+          "Regulating emotional distress tied to a situation—such as calming breathing, reframing perspective, talking with a trusted mentor, or seeking emotional support—especially when a stressor cannot be changed immediately",
+          "Avoiding all emotions forever",
+          "Escalating anger toward innocent bystanders",
+          "Refusing any help during grief or crisis"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 5 (question 245): how can teachers recognize early warning signs of student distress or disengagement?",
+        "opts": [
+          "By noticing sudden drops in participation or grades, persistent withdrawal/isolation, irritability or tearfulness, chronic fatigue, or changes in attendance—and responding with care and appropriate referral",
+          "By ignoring changes in behavior completely",
+          "By publicly shaming struggling students",
+          "By assuming every quiet student is fine"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 5 (question 246): what is the role of 'Life Skills Education' (such as self-awareness, empathy, critical thinking, decision-making, communication, and coping with stress/emotions)?",
+        "opts": [
+          "Equipping young people with practical psychosocial competencies for everyday challenges, healthy relationships, and informed choices",
+          "Replacing academic subjects with trivia",
+          "Teaching students how to manipulate others",
+          "Limiting learning to rote memorization"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 5 (question 247): why is 'Peer Support / Gatekeeper Awareness' valuable on school and college campuses?",
+        "opts": [
+          "Because students often confide in peers first, and basic awareness helps peers listen empathetically, avoid harmful advice, and connect someone in distress with qualified counsellors or trusted adults",
+          "Because untrained students should act as clinical therapists",
+          "Because peer relationships have no influence on well-being",
+          "Because help is only needed after a severe breakdown"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 5 (question 248): how do 'Inclusive Education' and 'Guidance & Counselling' complement each other in schools?",
+        "opts": [
+          "Inclusive education removes systemic/pedagogical barriers so every learner belongs and learns, while guidance and counselling support individual self-understanding, adjustment, career planning, and emotional well-being",
+          "They have no connection to each other",
+          "Guidance replaces inclusive teaching",
+          "Inclusion replaces personal counselling"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 5 (question 249): why must guidance and counselling practice respect cultural and social diversity?",
+        "opts": [
+          "Because family structures, communication norms, values, and stressors vary across communities, and culturally sensitive practice avoids imposing alien assumptions",
+          "Because every family has identical customs and pressures",
+          "Because culture has no bearing on identity or stress",
+          "Because counselling happens outside any social context"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 5 (question 250): taken together, what is the core mission of Unit 5 ('Inclusive Education, Guidance and Counselling') for UGC NET / JRF aspirants?",
+        "opts": [
+          "Understanding frameworks, practices, and ethics that make learning environments genuinely welcoming, equitable, and supportive for every learner's growth and well-being",
+          "Memorizing disability or counselling terms without applying human rights, empathy, or evidence",
+          "Treating inclusion as charity rather than a right",
+          "Separating emotional well-being from education"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ]
+  }
+}

@@ -1,0 +1,2808 @@
+{
+  "app": "RKS study (UGC/NET/JRF)",
+  "paperKey": "paper2_education",
+  "unitNumber": 2,
+  "unitTitle": "Education Unit 2 — Part 2 (Sets 26–50)",
+  "sets": {
+    "26": [
+      {
+        "q": "Which Indian educational thinker formulated the 'Nai Talim' (Basic Education) scheme centered on productive craft work, mother tongue, and holistic development?",
+        "opts": [
+          "Mahatma Gandhi (Wardha Scheme, 1937)",
+          "Lord Macaulay",
+          "Henry Vivian Derozio",
+          "Lord Curzon"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Which Indian thinker established 'Visva-Bharati' at Santiniketan emphasizing harmony with nature, creativity, internationalism, and experiential learning?",
+        "opts": [
+          "Rabindranath Tagore",
+          "Swami Dayanand Saraswati",
+          "Sir Syed Ahmad Khan",
+          "Gopal Krishna Gokhale"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Which Indian thinker emphasized 'Integral Education'—harmonizing physical, vital, mental, psychic, and spiritual dimensions of human growth?",
+        "opts": [
+          "Sri Aurobindo",
+          "John Dewey",
+          "B.F. Skinner",
+          "Edward Thorndike"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Which Indian educator/philosopher articulated the vision of 'Man-Making Education' rooted in strength, character, self-reliance, and service to humanity?",
+        "opts": [
+          "Swami Vivekananda",
+          "Lord Dalhousie",
+          "Thomas Munro",
+          "Holt Mackenzie"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In curriculum studies, what is 'Tyler's Rationale' primarily organized around?",
+        "opts": [
+          "Four fundamental questions: purposes/objectives, educational experiences to attain them, effective organization of experiences, and determining whether purposes are attained",
+          "Only school building dimensions and hostel rules",
+          "Memorizing grammar tables without context",
+          "Conducting entrance tests for jobs"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "What is 'Backward Design' (associated with Grant Wiggins and Jay McTighe) in curriculum and instructional planning?",
+        "opts": [
+          "Starting with desired learning results/enduring understandings and acceptable assessment evidence first, and then planning learning activities/instruction backward",
+          "Teaching chapters from the last page of a book to the first page",
+          "Writing lesson plans only after final exams end",
+          "Selecting activities randomly without goals"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In teaching and learning, what is 'Metacognition'?",
+        "opts": [
+          "Awareness, monitoring, and regulation of one's own thinking and learning processes ('thinking about one's own thinking')",
+          "Forgetting facts immediately after a test",
+          "Repeating words without understanding",
+          "Measuring classroom temperature"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "What is 'Self-Regulated Learning (SRL)' (studied by Barry Zimmerman and others)?",
+        "opts": [
+          "Learners actively setting goals, monitoring progress, regulating motivation/strategies, and reflecting on outcomes across forethought, performance, and self-reflection phases",
+          "Following a teacher's every single step without any personal goal or reflection",
+          "Studying only one night before an exam by rote",
+          "Avoiding all feedback"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In educational psychology, what is 'Cognitive Load Theory' (associated with John Sweller)?",
+        "opts": [
+          "Designing instruction to respect the limited capacity of working memory by managing intrinsic, extraneous, and germane cognitive load",
+          "Increasing textbook length as much as possible",
+          "Giving ten unrelated tasks at once to overload students",
+          "Eliminating all visual diagrams"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "What is 'Programmed Instruction' (linked with B.F. Skinner and Norman Crowder)?",
+        "opts": [
+          "Self-paced, structured instructional sequences with small steps, active learner response, and immediate feedback",
+          "Unstructured free play with no feedback",
+          "Reading aloud from a single encyclopedia",
+          "Group debate without a topic"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "27": [
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 1): in teacher education and classroom observation, what is 'Micro-Teaching'?",
+        "opts": [
+          "A scaled-down, focused teaching practice session (typically short duration, small group/peers, and specific teaching skill such as questioning, reinforcement, or stimulus variation) followed by feedback and re-teach",
+          "Teaching a university lecture of five hundred students",
+          "Writing a 300-page doctoral thesis",
+          "Conducting a national census"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 2): what is 'Reflective Practice' in teacher education (associated with Donald Schön)?",
+        "opts": [
+          "Teachers critically analyzing their own assumptions, classroom decisions, and experiences—both 'reflection-in-action' and 'reflection-on-action'—to grow professionally",
+          "Repeating the same unchanged routine for thirty years without examination",
+          "Following a script blindly without observing student understanding",
+          "Avoiding peer discussion"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 3): in educational technology, what is 'CAI'?",
+        "opts": [
+          "Computer-Assisted Instruction",
+          "Central Academic Inspectorate",
+          "Curriculum Assessment Index",
+          "Classroom Attendance Interface"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 4): what does 'ICT' stand for in educational planning and pedagogy?",
+        "opts": [
+          "Information and Communication Technology",
+          "Indian Council of Teachers",
+          "Integrated Curriculum Test",
+          "Instructional Content Transfer"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 5): in digital and blended learning, what does 'Synchronous' vs. 'Asynchronous' learning mean?",
+        "opts": [
+          "Synchronous learning occurs in real time (live class/session), whereas asynchronous learning allows learners to engage with materials/tasks at their own pace and schedule",
+          "Synchronous is offline and asynchronous is only video games",
+          "Both mean taking exams in a hall",
+          "Synchronous requires no network and asynchronous requires satellites alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 6): what is 'Portfolio Assessment' in student evaluation?",
+        "opts": [
+          "A purposeful collection of a student's work over time showing effort, progress, growth, and achievement across criteria",
+          "A single multiple-choice sheet filled in twenty minutes",
+          "A list of school fees paid",
+          "A teacher's salary slip"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 7): in testing and psychometrics, what does 'Standard Error of Measurement (SEM)' indicate?",
+        "opts": [
+          "The expected margin/spread of measurement error around an observed test score due to reliability limits",
+          "A spelling mistake in a question paper",
+          "The average age of test administrators",
+          "The total number of test centers"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 8): what is the difference between 'Parametric' and 'Non-Parametric' statistical tests?",
+        "opts": [
+          "Parametric tests (such as t-test or ANOVA) typically assume interval/ratio data and specific distributional assumptions like normality, whereas non-parametric tests make fewer distributional assumptions and suit nominal/ordinal or skewed data",
+          "Parametric tests never use numbers and non-parametric tests use only calculus",
+          "Both require identical assumptions in every case",
+          "Non-parametric tests cannot test categorical data"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 9): in educational research, what is 'Experimental Research' distinguished by?",
+        "opts": [
+          "Deliberate manipulation/intervention on at least one independent variable, control of extraneous factors, and comparison (often with random assignment) to test cause-and-effect relationships",
+          "Describing past events without any intervention or comparison",
+          "Counting books in a library without a hypothesis",
+          "Writing a biography of a poet"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 10): what is 'Ex-Post-Facto Research' in education?",
+        "opts": [
+          "Investigating possible causes or relationships after an event or condition has already occurred, without researcher manipulation of the independent variable",
+          "Conducting a laboratory experiment before a theory exists",
+          "Predicting lottery numbers",
+          "Writing fiction"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "28": [
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 11): in educational management and leadership, what is 'Transformational Leadership' vs. 'Transactional Leadership'?",
+        "opts": [
+          "Transformational leadership inspires shared vision, intellectual stimulation, and growth, while transactional leadership focuses on clear exchanges, routines, rewards, and compliance",
+          "Transactional leadership bans all rules and transformational leadership bans all goals",
+          "Both mean authoritarian punishment alone",
+          "Neither applies to schools or universities"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 12): in Indian higher education, what does 'UGC' stand for?",
+        "opts": [
+          "University Grants Commission",
+          "Union Governance Council",
+          "Undergraduate Grading Committee",
+          "United Graduates Confederation"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 13): in Indian school education, which national apex body develops the National Curriculum Framework (NCF) and school textbooks/resources?",
+        "opts": [
+          "NCERT (National Council of Educational Research and Training)",
+          "ISRO",
+          "SEBI",
+          "DRDO"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 14): in Indian teacher education, which statutory body regulates norms and standards for teacher education programs?",
+        "opts": [
+          "NCTE (National Council for Teacher Education)",
+          "ICMR",
+          "BARC",
+          "TRAI"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 15): why is continuous alignment of curriculum, pedagogy, assessment, and teacher preparation vital in Unit 2?",
+        "opts": [
+          "Because meaningful learning depends on coherent goals, engaging teaching-learning processes, fair and formative assessment, and supportive institutional practices working together",
+          "Because exams should test topics never taught",
+          "Because pedagogy is separate from curriculum goals",
+          "Because learners do not benefit from aligned feedback"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 16): which Indian educational thinker formulated the 'Nai Talim' (Basic Education) scheme centered on productive craft work, mother tongue, and holistic development?",
+        "opts": [
+          "Mahatma Gandhi (Wardha Scheme, 1937)",
+          "Lord Macaulay",
+          "Henry Vivian Derozio",
+          "Lord Curzon"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 17): which Indian thinker established 'Visva-Bharati' at Santiniketan emphasizing harmony with nature, creativity, internationalism, and experiential learning?",
+        "opts": [
+          "Rabindranath Tagore",
+          "Swami Dayanand Saraswati",
+          "Sir Syed Ahmad Khan",
+          "Gopal Krishna Gokhale"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 18): which Indian thinker emphasized 'Integral Education'—harmonizing physical, vital, mental, psychic, and spiritual dimensions of human growth?",
+        "opts": [
+          "Sri Aurobindo",
+          "John Dewey",
+          "B.F. Skinner",
+          "Edward Thorndike"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 19): which Indian educator/philosopher articulated the vision of 'Man-Making Education' rooted in strength, character, self-reliance, and service to humanity?",
+        "opts": [
+          "Swami Vivekananda",
+          "Lord Dalhousie",
+          "Thomas Munro",
+          "Holt Mackenzie"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 20): in curriculum studies, what is 'Tyler's Rationale' primarily organized around?",
+        "opts": [
+          "Four fundamental questions: purposes/objectives, educational experiences to attain them, effective organization of experiences, and determining whether purposes are attained",
+          "Only school building dimensions and hostel rules",
+          "Memorizing grammar tables without context",
+          "Conducting entrance tests for jobs"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "29": [
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 21): what is 'Backward Design' (associated with Grant Wiggins and Jay McTighe) in curriculum and instructional planning?",
+        "opts": [
+          "Starting with desired learning results/enduring understandings and acceptable assessment evidence first, and then planning learning activities/instruction backward",
+          "Teaching chapters from the last page of a book to the first page",
+          "Writing lesson plans only after final exams end",
+          "Selecting activities randomly without goals"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 22): in teaching and learning, what is 'Metacognition'?",
+        "opts": [
+          "Awareness, monitoring, and regulation of one's own thinking and learning processes ('thinking about one's own thinking')",
+          "Forgetting facts immediately after a test",
+          "Repeating words without understanding",
+          "Measuring classroom temperature"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 23): what is 'Self-Regulated Learning (SRL)' (studied by Barry Zimmerman and others)?",
+        "opts": [
+          "Learners actively setting goals, monitoring progress, regulating motivation/strategies, and reflecting on outcomes across forethought, performance, and self-reflection phases",
+          "Following a teacher's every single step without any personal goal or reflection",
+          "Studying only one night before an exam by rote",
+          "Avoiding all feedback"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 24): in educational psychology, what is 'Cognitive Load Theory' (associated with John Sweller)?",
+        "opts": [
+          "Designing instruction to respect the limited capacity of working memory by managing intrinsic, extraneous, and germane cognitive load",
+          "Increasing textbook length as much as possible",
+          "Giving ten unrelated tasks at once to overload students",
+          "Eliminating all visual diagrams"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 25): what is 'Programmed Instruction' (linked with B.F. Skinner and Norman Crowder)?",
+        "opts": [
+          "Self-paced, structured instructional sequences with small steps, active learner response, and immediate feedback",
+          "Unstructured free play with no feedback",
+          "Reading aloud from a single encyclopedia",
+          "Group debate without a topic"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 26): in teacher education and classroom observation, what is 'Micro-Teaching'?",
+        "opts": [
+          "A scaled-down, focused teaching practice session (typically short duration, small group/peers, and specific teaching skill such as questioning, reinforcement, or stimulus variation) followed by feedback and re-teach",
+          "Teaching a university lecture of five hundred students",
+          "Writing a 300-page doctoral thesis",
+          "Conducting a national census"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 27): what is 'Reflective Practice' in teacher education (associated with Donald Schön)?",
+        "opts": [
+          "Teachers critically analyzing their own assumptions, classroom decisions, and experiences—both 'reflection-in-action' and 'reflection-on-action'—to grow professionally",
+          "Repeating the same unchanged routine for thirty years without examination",
+          "Following a script blindly without observing student understanding",
+          "Avoiding peer discussion"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 28): in educational technology, what is 'CAI'?",
+        "opts": [
+          "Computer-Assisted Instruction",
+          "Central Academic Inspectorate",
+          "Curriculum Assessment Index",
+          "Classroom Attendance Interface"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 29): what does 'ICT' stand for in educational planning and pedagogy?",
+        "opts": [
+          "Information and Communication Technology",
+          "Indian Council of Teachers",
+          "Integrated Curriculum Test",
+          "Instructional Content Transfer"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 30): in digital and blended learning, what does 'Synchronous' vs. 'Asynchronous' learning mean?",
+        "opts": [
+          "Synchronous learning occurs in real time (live class/session), whereas asynchronous learning allows learners to engage with materials/tasks at their own pace and schedule",
+          "Synchronous is offline and asynchronous is only video games",
+          "Both mean taking exams in a hall",
+          "Synchronous requires no network and asynchronous requires satellites alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "30": [
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 31): what is 'Portfolio Assessment' in student evaluation?",
+        "opts": [
+          "A purposeful collection of a student's work over time showing effort, progress, growth, and achievement across criteria",
+          "A single multiple-choice sheet filled in twenty minutes",
+          "A list of school fees paid",
+          "A teacher's salary slip"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 32): in testing and psychometrics, what does 'Standard Error of Measurement (SEM)' indicate?",
+        "opts": [
+          "The expected margin/spread of measurement error around an observed test score due to reliability limits",
+          "A spelling mistake in a question paper",
+          "The average age of test administrators",
+          "The total number of test centers"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 33): what is the difference between 'Parametric' and 'Non-Parametric' statistical tests?",
+        "opts": [
+          "Parametric tests (such as t-test or ANOVA) typically assume interval/ratio data and specific distributional assumptions like normality, whereas non-parametric tests make fewer distributional assumptions and suit nominal/ordinal or skewed data",
+          "Parametric tests never use numbers and non-parametric tests use only calculus",
+          "Both require identical assumptions in every case",
+          "Non-parametric tests cannot test categorical data"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 34): in educational research, what is 'Experimental Research' distinguished by?",
+        "opts": [
+          "Deliberate manipulation/intervention on at least one independent variable, control of extraneous factors, and comparison (often with random assignment) to test cause-and-effect relationships",
+          "Describing past events without any intervention or comparison",
+          "Counting books in a library without a hypothesis",
+          "Writing a biography of a poet"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 35): what is 'Ex-Post-Facto Research' in education?",
+        "opts": [
+          "Investigating possible causes or relationships after an event or condition has already occurred, without researcher manipulation of the independent variable",
+          "Conducting a laboratory experiment before a theory exists",
+          "Predicting lottery numbers",
+          "Writing fiction"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 36): in educational management and leadership, what is 'Transformational Leadership' vs. 'Transactional Leadership'?",
+        "opts": [
+          "Transformational leadership inspires shared vision, intellectual stimulation, and growth, while transactional leadership focuses on clear exchanges, routines, rewards, and compliance",
+          "Transactional leadership bans all rules and transformational leadership bans all goals",
+          "Both mean authoritarian punishment alone",
+          "Neither applies to schools or universities"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 37): in Indian higher education, what does 'UGC' stand for?",
+        "opts": [
+          "University Grants Commission",
+          "Union Governance Council",
+          "Undergraduate Grading Committee",
+          "United Graduates Confederation"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 38): in Indian school education, which national apex body develops the National Curriculum Framework (NCF) and school textbooks/resources?",
+        "opts": [
+          "NCERT (National Council of Educational Research and Training)",
+          "ISRO",
+          "SEBI",
+          "DRDO"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 39): in Indian teacher education, which statutory body regulates norms and standards for teacher education programs?",
+        "opts": [
+          "NCTE (National Council for Teacher Education)",
+          "ICMR",
+          "BARC",
+          "TRAI"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 40): why is continuous alignment of curriculum, pedagogy, assessment, and teacher preparation vital in Unit 2?",
+        "opts": [
+          "Because meaningful learning depends on coherent goals, engaging teaching-learning processes, fair and formative assessment, and supportive institutional practices working together",
+          "Because exams should test topics never taught",
+          "Because pedagogy is separate from curriculum goals",
+          "Because learners do not benefit from aligned feedback"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "31": [
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 41): which Indian educational thinker formulated the 'Nai Talim' (Basic Education) scheme centered on productive craft work, mother tongue, and holistic development?",
+        "opts": [
+          "Mahatma Gandhi (Wardha Scheme, 1937)",
+          "Lord Macaulay",
+          "Henry Vivian Derozio",
+          "Lord Curzon"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 42): which Indian thinker established 'Visva-Bharati' at Santiniketan emphasizing harmony with nature, creativity, internationalism, and experiential learning?",
+        "opts": [
+          "Rabindranath Tagore",
+          "Swami Dayanand Saraswati",
+          "Sir Syed Ahmad Khan",
+          "Gopal Krishna Gokhale"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 43): which Indian thinker emphasized 'Integral Education'—harmonizing physical, vital, mental, psychic, and spiritual dimensions of human growth?",
+        "opts": [
+          "Sri Aurobindo",
+          "John Dewey",
+          "B.F. Skinner",
+          "Edward Thorndike"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 44): which Indian educator/philosopher articulated the vision of 'Man-Making Education' rooted in strength, character, self-reliance, and service to humanity?",
+        "opts": [
+          "Swami Vivekananda",
+          "Lord Dalhousie",
+          "Thomas Munro",
+          "Holt Mackenzie"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 45): in curriculum studies, what is 'Tyler's Rationale' primarily organized around?",
+        "opts": [
+          "Four fundamental questions: purposes/objectives, educational experiences to attain them, effective organization of experiences, and determining whether purposes are attained",
+          "Only school building dimensions and hostel rules",
+          "Memorizing grammar tables without context",
+          "Conducting entrance tests for jobs"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 46): what is 'Backward Design' (associated with Grant Wiggins and Jay McTighe) in curriculum and instructional planning?",
+        "opts": [
+          "Starting with desired learning results/enduring understandings and acceptable assessment evidence first, and then planning learning activities/instruction backward",
+          "Teaching chapters from the last page of a book to the first page",
+          "Writing lesson plans only after final exams end",
+          "Selecting activities randomly without goals"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 47): in teaching and learning, what is 'Metacognition'?",
+        "opts": [
+          "Awareness, monitoring, and regulation of one's own thinking and learning processes ('thinking about one's own thinking')",
+          "Forgetting facts immediately after a test",
+          "Repeating words without understanding",
+          "Measuring classroom temperature"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 48): what is 'Self-Regulated Learning (SRL)' (studied by Barry Zimmerman and others)?",
+        "opts": [
+          "Learners actively setting goals, monitoring progress, regulating motivation/strategies, and reflecting on outcomes across forethought, performance, and self-reflection phases",
+          "Following a teacher's every single step without any personal goal or reflection",
+          "Studying only one night before an exam by rote",
+          "Avoiding all feedback"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 49): in educational psychology, what is 'Cognitive Load Theory' (associated with John Sweller)?",
+        "opts": [
+          "Designing instruction to respect the limited capacity of working memory by managing intrinsic, extraneous, and germane cognitive load",
+          "Increasing textbook length as much as possible",
+          "Giving ten unrelated tasks at once to overload students",
+          "Eliminating all visual diagrams"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 50): what is 'Programmed Instruction' (linked with B.F. Skinner and Norman Crowder)?",
+        "opts": [
+          "Self-paced, structured instructional sequences with small steps, active learner response, and immediate feedback",
+          "Unstructured free play with no feedback",
+          "Reading aloud from a single encyclopedia",
+          "Group debate without a topic"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "32": [
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 51): in teacher education and classroom observation, what is 'Micro-Teaching'?",
+        "opts": [
+          "A scaled-down, focused teaching practice session (typically short duration, small group/peers, and specific teaching skill such as questioning, reinforcement, or stimulus variation) followed by feedback and re-teach",
+          "Teaching a university lecture of five hundred students",
+          "Writing a 300-page doctoral thesis",
+          "Conducting a national census"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 52): what is 'Reflective Practice' in teacher education (associated with Donald Schön)?",
+        "opts": [
+          "Teachers critically analyzing their own assumptions, classroom decisions, and experiences—both 'reflection-in-action' and 'reflection-on-action'—to grow professionally",
+          "Repeating the same unchanged routine for thirty years without examination",
+          "Following a script blindly without observing student understanding",
+          "Avoiding peer discussion"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 53): in educational technology, what is 'CAI'?",
+        "opts": [
+          "Computer-Assisted Instruction",
+          "Central Academic Inspectorate",
+          "Curriculum Assessment Index",
+          "Classroom Attendance Interface"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 54): what does 'ICT' stand for in educational planning and pedagogy?",
+        "opts": [
+          "Information and Communication Technology",
+          "Indian Council of Teachers",
+          "Integrated Curriculum Test",
+          "Instructional Content Transfer"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 55): in digital and blended learning, what does 'Synchronous' vs. 'Asynchronous' learning mean?",
+        "opts": [
+          "Synchronous learning occurs in real time (live class/session), whereas asynchronous learning allows learners to engage with materials/tasks at their own pace and schedule",
+          "Synchronous is offline and asynchronous is only video games",
+          "Both mean taking exams in a hall",
+          "Synchronous requires no network and asynchronous requires satellites alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 56): what is 'Portfolio Assessment' in student evaluation?",
+        "opts": [
+          "A purposeful collection of a student's work over time showing effort, progress, growth, and achievement across criteria",
+          "A single multiple-choice sheet filled in twenty minutes",
+          "A list of school fees paid",
+          "A teacher's salary slip"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 57): in testing and psychometrics, what does 'Standard Error of Measurement (SEM)' indicate?",
+        "opts": [
+          "The expected margin/spread of measurement error around an observed test score due to reliability limits",
+          "A spelling mistake in a question paper",
+          "The average age of test administrators",
+          "The total number of test centers"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 58): what is the difference between 'Parametric' and 'Non-Parametric' statistical tests?",
+        "opts": [
+          "Parametric tests (such as t-test or ANOVA) typically assume interval/ratio data and specific distributional assumptions like normality, whereas non-parametric tests make fewer distributional assumptions and suit nominal/ordinal or skewed data",
+          "Parametric tests never use numbers and non-parametric tests use only calculus",
+          "Both require identical assumptions in every case",
+          "Non-parametric tests cannot test categorical data"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 59): in educational research, what is 'Experimental Research' distinguished by?",
+        "opts": [
+          "Deliberate manipulation/intervention on at least one independent variable, control of extraneous factors, and comparison (often with random assignment) to test cause-and-effect relationships",
+          "Describing past events without any intervention or comparison",
+          "Counting books in a library without a hypothesis",
+          "Writing a biography of a poet"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 60): what is 'Ex-Post-Facto Research' in education?",
+        "opts": [
+          "Investigating possible causes or relationships after an event or condition has already occurred, without researcher manipulation of the independent variable",
+          "Conducting a laboratory experiment before a theory exists",
+          "Predicting lottery numbers",
+          "Writing fiction"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "33": [
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 61): in educational management and leadership, what is 'Transformational Leadership' vs. 'Transactional Leadership'?",
+        "opts": [
+          "Transformational leadership inspires shared vision, intellectual stimulation, and growth, while transactional leadership focuses on clear exchanges, routines, rewards, and compliance",
+          "Transactional leadership bans all rules and transformational leadership bans all goals",
+          "Both mean authoritarian punishment alone",
+          "Neither applies to schools or universities"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 62): in Indian higher education, what does 'UGC' stand for?",
+        "opts": [
+          "University Grants Commission",
+          "Union Governance Council",
+          "Undergraduate Grading Committee",
+          "United Graduates Confederation"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 63): in Indian school education, which national apex body develops the National Curriculum Framework (NCF) and school textbooks/resources?",
+        "opts": [
+          "NCERT (National Council of Educational Research and Training)",
+          "ISRO",
+          "SEBI",
+          "DRDO"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 64): in Indian teacher education, which statutory body regulates norms and standards for teacher education programs?",
+        "opts": [
+          "NCTE (National Council for Teacher Education)",
+          "ICMR",
+          "BARC",
+          "TRAI"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 65): why is continuous alignment of curriculum, pedagogy, assessment, and teacher preparation vital in Unit 2?",
+        "opts": [
+          "Because meaningful learning depends on coherent goals, engaging teaching-learning processes, fair and formative assessment, and supportive institutional practices working together",
+          "Because exams should test topics never taught",
+          "Because pedagogy is separate from curriculum goals",
+          "Because learners do not benefit from aligned feedback"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 66): which Indian educational thinker formulated the 'Nai Talim' (Basic Education) scheme centered on productive craft work, mother tongue, and holistic development?",
+        "opts": [
+          "Mahatma Gandhi (Wardha Scheme, 1937)",
+          "Lord Macaulay",
+          "Henry Vivian Derozio",
+          "Lord Curzon"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 67): which Indian thinker established 'Visva-Bharati' at Santiniketan emphasizing harmony with nature, creativity, internationalism, and experiential learning?",
+        "opts": [
+          "Rabindranath Tagore",
+          "Swami Dayanand Saraswati",
+          "Sir Syed Ahmad Khan",
+          "Gopal Krishna Gokhale"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 68): which Indian thinker emphasized 'Integral Education'—harmonizing physical, vital, mental, psychic, and spiritual dimensions of human growth?",
+        "opts": [
+          "Sri Aurobindo",
+          "John Dewey",
+          "B.F. Skinner",
+          "Edward Thorndike"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 69): which Indian educator/philosopher articulated the vision of 'Man-Making Education' rooted in strength, character, self-reliance, and service to humanity?",
+        "opts": [
+          "Swami Vivekananda",
+          "Lord Dalhousie",
+          "Thomas Munro",
+          "Holt Mackenzie"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 70): in curriculum studies, what is 'Tyler's Rationale' primarily organized around?",
+        "opts": [
+          "Four fundamental questions: purposes/objectives, educational experiences to attain them, effective organization of experiences, and determining whether purposes are attained",
+          "Only school building dimensions and hostel rules",
+          "Memorizing grammar tables without context",
+          "Conducting entrance tests for jobs"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "34": [
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 71): what is 'Backward Design' (associated with Grant Wiggins and Jay McTighe) in curriculum and instructional planning?",
+        "opts": [
+          "Starting with desired learning results/enduring understandings and acceptable assessment evidence first, and then planning learning activities/instruction backward",
+          "Teaching chapters from the last page of a book to the first page",
+          "Writing lesson plans only after final exams end",
+          "Selecting activities randomly without goals"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 72): in teaching and learning, what is 'Metacognition'?",
+        "opts": [
+          "Awareness, monitoring, and regulation of one's own thinking and learning processes ('thinking about one's own thinking')",
+          "Forgetting facts immediately after a test",
+          "Repeating words without understanding",
+          "Measuring classroom temperature"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 73): what is 'Self-Regulated Learning (SRL)' (studied by Barry Zimmerman and others)?",
+        "opts": [
+          "Learners actively setting goals, monitoring progress, regulating motivation/strategies, and reflecting on outcomes across forethought, performance, and self-reflection phases",
+          "Following a teacher's every single step without any personal goal or reflection",
+          "Studying only one night before an exam by rote",
+          "Avoiding all feedback"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 74): in educational psychology, what is 'Cognitive Load Theory' (associated with John Sweller)?",
+        "opts": [
+          "Designing instruction to respect the limited capacity of working memory by managing intrinsic, extraneous, and germane cognitive load",
+          "Increasing textbook length as much as possible",
+          "Giving ten unrelated tasks at once to overload students",
+          "Eliminating all visual diagrams"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 75): what is 'Programmed Instruction' (linked with B.F. Skinner and Norman Crowder)?",
+        "opts": [
+          "Self-paced, structured instructional sequences with small steps, active learner response, and immediate feedback",
+          "Unstructured free play with no feedback",
+          "Reading aloud from a single encyclopedia",
+          "Group debate without a topic"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 76): in teacher education and classroom observation, what is 'Micro-Teaching'?",
+        "opts": [
+          "A scaled-down, focused teaching practice session (typically short duration, small group/peers, and specific teaching skill such as questioning, reinforcement, or stimulus variation) followed by feedback and re-teach",
+          "Teaching a university lecture of five hundred students",
+          "Writing a 300-page doctoral thesis",
+          "Conducting a national census"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 77): what is 'Reflective Practice' in teacher education (associated with Donald Schön)?",
+        "opts": [
+          "Teachers critically analyzing their own assumptions, classroom decisions, and experiences—both 'reflection-in-action' and 'reflection-on-action'—to grow professionally",
+          "Repeating the same unchanged routine for thirty years without examination",
+          "Following a script blindly without observing student understanding",
+          "Avoiding peer discussion"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 78): in educational technology, what is 'CAI'?",
+        "opts": [
+          "Computer-Assisted Instruction",
+          "Central Academic Inspectorate",
+          "Curriculum Assessment Index",
+          "Classroom Attendance Interface"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 79): what does 'ICT' stand for in educational planning and pedagogy?",
+        "opts": [
+          "Information and Communication Technology",
+          "Indian Council of Teachers",
+          "Integrated Curriculum Test",
+          "Instructional Content Transfer"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 80): in digital and blended learning, what does 'Synchronous' vs. 'Asynchronous' learning mean?",
+        "opts": [
+          "Synchronous learning occurs in real time (live class/session), whereas asynchronous learning allows learners to engage with materials/tasks at their own pace and schedule",
+          "Synchronous is offline and asynchronous is only video games",
+          "Both mean taking exams in a hall",
+          "Synchronous requires no network and asynchronous requires satellites alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "35": [
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 81): what is 'Portfolio Assessment' in student evaluation?",
+        "opts": [
+          "A purposeful collection of a student's work over time showing effort, progress, growth, and achievement across criteria",
+          "A single multiple-choice sheet filled in twenty minutes",
+          "A list of school fees paid",
+          "A teacher's salary slip"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 82): in testing and psychometrics, what does 'Standard Error of Measurement (SEM)' indicate?",
+        "opts": [
+          "The expected margin/spread of measurement error around an observed test score due to reliability limits",
+          "A spelling mistake in a question paper",
+          "The average age of test administrators",
+          "The total number of test centers"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 83): what is the difference between 'Parametric' and 'Non-Parametric' statistical tests?",
+        "opts": [
+          "Parametric tests (such as t-test or ANOVA) typically assume interval/ratio data and specific distributional assumptions like normality, whereas non-parametric tests make fewer distributional assumptions and suit nominal/ordinal or skewed data",
+          "Parametric tests never use numbers and non-parametric tests use only calculus",
+          "Both require identical assumptions in every case",
+          "Non-parametric tests cannot test categorical data"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 84): in educational research, what is 'Experimental Research' distinguished by?",
+        "opts": [
+          "Deliberate manipulation/intervention on at least one independent variable, control of extraneous factors, and comparison (often with random assignment) to test cause-and-effect relationships",
+          "Describing past events without any intervention or comparison",
+          "Counting books in a library without a hypothesis",
+          "Writing a biography of a poet"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 85): what is 'Ex-Post-Facto Research' in education?",
+        "opts": [
+          "Investigating possible causes or relationships after an event or condition has already occurred, without researcher manipulation of the independent variable",
+          "Conducting a laboratory experiment before a theory exists",
+          "Predicting lottery numbers",
+          "Writing fiction"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 86): in educational management and leadership, what is 'Transformational Leadership' vs. 'Transactional Leadership'?",
+        "opts": [
+          "Transformational leadership inspires shared vision, intellectual stimulation, and growth, while transactional leadership focuses on clear exchanges, routines, rewards, and compliance",
+          "Transactional leadership bans all rules and transformational leadership bans all goals",
+          "Both mean authoritarian punishment alone",
+          "Neither applies to schools or universities"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 87): in Indian higher education, what does 'UGC' stand for?",
+        "opts": [
+          "University Grants Commission",
+          "Union Governance Council",
+          "Undergraduate Grading Committee",
+          "United Graduates Confederation"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 88): in Indian school education, which national apex body develops the National Curriculum Framework (NCF) and school textbooks/resources?",
+        "opts": [
+          "NCERT (National Council of Educational Research and Training)",
+          "ISRO",
+          "SEBI",
+          "DRDO"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 89): in Indian teacher education, which statutory body regulates norms and standards for teacher education programs?",
+        "opts": [
+          "NCTE (National Council for Teacher Education)",
+          "ICMR",
+          "BARC",
+          "TRAI"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 90): why is continuous alignment of curriculum, pedagogy, assessment, and teacher preparation vital in Unit 2?",
+        "opts": [
+          "Because meaningful learning depends on coherent goals, engaging teaching-learning processes, fair and formative assessment, and supportive institutional practices working together",
+          "Because exams should test topics never taught",
+          "Because pedagogy is separate from curriculum goals",
+          "Because learners do not benefit from aligned feedback"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "36": [
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 91): which Indian educational thinker formulated the 'Nai Talim' (Basic Education) scheme centered on productive craft work, mother tongue, and holistic development?",
+        "opts": [
+          "Mahatma Gandhi (Wardha Scheme, 1937)",
+          "Lord Macaulay",
+          "Henry Vivian Derozio",
+          "Lord Curzon"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 92): which Indian thinker established 'Visva-Bharati' at Santiniketan emphasizing harmony with nature, creativity, internationalism, and experiential learning?",
+        "opts": [
+          "Rabindranath Tagore",
+          "Swami Dayanand Saraswati",
+          "Sir Syed Ahmad Khan",
+          "Gopal Krishna Gokhale"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 93): which Indian thinker emphasized 'Integral Education'—harmonizing physical, vital, mental, psychic, and spiritual dimensions of human growth?",
+        "opts": [
+          "Sri Aurobindo",
+          "John Dewey",
+          "B.F. Skinner",
+          "Edward Thorndike"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 94): which Indian educator/philosopher articulated the vision of 'Man-Making Education' rooted in strength, character, self-reliance, and service to humanity?",
+        "opts": [
+          "Swami Vivekananda",
+          "Lord Dalhousie",
+          "Thomas Munro",
+          "Holt Mackenzie"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 95): in curriculum studies, what is 'Tyler's Rationale' primarily organized around?",
+        "opts": [
+          "Four fundamental questions: purposes/objectives, educational experiences to attain them, effective organization of experiences, and determining whether purposes are attained",
+          "Only school building dimensions and hostel rules",
+          "Memorizing grammar tables without context",
+          "Conducting entrance tests for jobs"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 96): what is 'Backward Design' (associated with Grant Wiggins and Jay McTighe) in curriculum and instructional planning?",
+        "opts": [
+          "Starting with desired learning results/enduring understandings and acceptable assessment evidence first, and then planning learning activities/instruction backward",
+          "Teaching chapters from the last page of a book to the first page",
+          "Writing lesson plans only after final exams end",
+          "Selecting activities randomly without goals"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 97): in teaching and learning, what is 'Metacognition'?",
+        "opts": [
+          "Awareness, monitoring, and regulation of one's own thinking and learning processes ('thinking about one's own thinking')",
+          "Forgetting facts immediately after a test",
+          "Repeating words without understanding",
+          "Measuring classroom temperature"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 98): what is 'Self-Regulated Learning (SRL)' (studied by Barry Zimmerman and others)?",
+        "opts": [
+          "Learners actively setting goals, monitoring progress, regulating motivation/strategies, and reflecting on outcomes across forethought, performance, and self-reflection phases",
+          "Following a teacher's every single step without any personal goal or reflection",
+          "Studying only one night before an exam by rote",
+          "Avoiding all feedback"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 99): in educational psychology, what is 'Cognitive Load Theory' (associated with John Sweller)?",
+        "opts": [
+          "Designing instruction to respect the limited capacity of working memory by managing intrinsic, extraneous, and germane cognitive load",
+          "Increasing textbook length as much as possible",
+          "Giving ten unrelated tasks at once to overload students",
+          "Eliminating all visual diagrams"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 100): what is 'Programmed Instruction' (linked with B.F. Skinner and Norman Crowder)?",
+        "opts": [
+          "Self-paced, structured instructional sequences with small steps, active learner response, and immediate feedback",
+          "Unstructured free play with no feedback",
+          "Reading aloud from a single encyclopedia",
+          "Group debate without a topic"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "37": [
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 101): in teacher education and classroom observation, what is 'Micro-Teaching'?",
+        "opts": [
+          "A scaled-down, focused teaching practice session (typically short duration, small group/peers, and specific teaching skill such as questioning, reinforcement, or stimulus variation) followed by feedback and re-teach",
+          "Teaching a university lecture of five hundred students",
+          "Writing a 300-page doctoral thesis",
+          "Conducting a national census"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 102): what is 'Reflective Practice' in teacher education (associated with Donald Schön)?",
+        "opts": [
+          "Teachers critically analyzing their own assumptions, classroom decisions, and experiences—both 'reflection-in-action' and 'reflection-on-action'—to grow professionally",
+          "Repeating the same unchanged routine for thirty years without examination",
+          "Following a script blindly without observing student understanding",
+          "Avoiding peer discussion"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 103): in educational technology, what is 'CAI'?",
+        "opts": [
+          "Computer-Assisted Instruction",
+          "Central Academic Inspectorate",
+          "Curriculum Assessment Index",
+          "Classroom Attendance Interface"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 104): what does 'ICT' stand for in educational planning and pedagogy?",
+        "opts": [
+          "Information and Communication Technology",
+          "Indian Council of Teachers",
+          "Integrated Curriculum Test",
+          "Instructional Content Transfer"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 105): in digital and blended learning, what does 'Synchronous' vs. 'Asynchronous' learning mean?",
+        "opts": [
+          "Synchronous learning occurs in real time (live class/session), whereas asynchronous learning allows learners to engage with materials/tasks at their own pace and schedule",
+          "Synchronous is offline and asynchronous is only video games",
+          "Both mean taking exams in a hall",
+          "Synchronous requires no network and asynchronous requires satellites alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 106): what is 'Portfolio Assessment' in student evaluation?",
+        "opts": [
+          "A purposeful collection of a student's work over time showing effort, progress, growth, and achievement across criteria",
+          "A single multiple-choice sheet filled in twenty minutes",
+          "A list of school fees paid",
+          "A teacher's salary slip"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 107): in testing and psychometrics, what does 'Standard Error of Measurement (SEM)' indicate?",
+        "opts": [
+          "The expected margin/spread of measurement error around an observed test score due to reliability limits",
+          "A spelling mistake in a question paper",
+          "The average age of test administrators",
+          "The total number of test centers"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 108): what is the difference between 'Parametric' and 'Non-Parametric' statistical tests?",
+        "opts": [
+          "Parametric tests (such as t-test or ANOVA) typically assume interval/ratio data and specific distributional assumptions like normality, whereas non-parametric tests make fewer distributional assumptions and suit nominal/ordinal or skewed data",
+          "Parametric tests never use numbers and non-parametric tests use only calculus",
+          "Both require identical assumptions in every case",
+          "Non-parametric tests cannot test categorical data"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 109): in educational research, what is 'Experimental Research' distinguished by?",
+        "opts": [
+          "Deliberate manipulation/intervention on at least one independent variable, control of extraneous factors, and comparison (often with random assignment) to test cause-and-effect relationships",
+          "Describing past events without any intervention or comparison",
+          "Counting books in a library without a hypothesis",
+          "Writing a biography of a poet"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 110): what is 'Ex-Post-Facto Research' in education?",
+        "opts": [
+          "Investigating possible causes or relationships after an event or condition has already occurred, without researcher manipulation of the independent variable",
+          "Conducting a laboratory experiment before a theory exists",
+          "Predicting lottery numbers",
+          "Writing fiction"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "38": [
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 111): in educational management and leadership, what is 'Transformational Leadership' vs. 'Transactional Leadership'?",
+        "opts": [
+          "Transformational leadership inspires shared vision, intellectual stimulation, and growth, while transactional leadership focuses on clear exchanges, routines, rewards, and compliance",
+          "Transactional leadership bans all rules and transformational leadership bans all goals",
+          "Both mean authoritarian punishment alone",
+          "Neither applies to schools or universities"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 112): in Indian higher education, what does 'UGC' stand for?",
+        "opts": [
+          "University Grants Commission",
+          "Union Governance Council",
+          "Undergraduate Grading Committee",
+          "United Graduates Confederation"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 113): in Indian school education, which national apex body develops the National Curriculum Framework (NCF) and school textbooks/resources?",
+        "opts": [
+          "NCERT (National Council of Educational Research and Training)",
+          "ISRO",
+          "SEBI",
+          "DRDO"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 114): in Indian teacher education, which statutory body regulates norms and standards for teacher education programs?",
+        "opts": [
+          "NCTE (National Council for Teacher Education)",
+          "ICMR",
+          "BARC",
+          "TRAI"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 115): why is continuous alignment of curriculum, pedagogy, assessment, and teacher preparation vital in Unit 2?",
+        "opts": [
+          "Because meaningful learning depends on coherent goals, engaging teaching-learning processes, fair and formative assessment, and supportive institutional practices working together",
+          "Because exams should test topics never taught",
+          "Because pedagogy is separate from curriculum goals",
+          "Because learners do not benefit from aligned feedback"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 116): which Indian educational thinker formulated the 'Nai Talim' (Basic Education) scheme centered on productive craft work, mother tongue, and holistic development?",
+        "opts": [
+          "Mahatma Gandhi (Wardha Scheme, 1937)",
+          "Lord Macaulay",
+          "Henry Vivian Derozio",
+          "Lord Curzon"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 117): which Indian thinker established 'Visva-Bharati' at Santiniketan emphasizing harmony with nature, creativity, internationalism, and experiential learning?",
+        "opts": [
+          "Rabindranath Tagore",
+          "Swami Dayanand Saraswati",
+          "Sir Syed Ahmad Khan",
+          "Gopal Krishna Gokhale"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 118): which Indian thinker emphasized 'Integral Education'—harmonizing physical, vital, mental, psychic, and spiritual dimensions of human growth?",
+        "opts": [
+          "Sri Aurobindo",
+          "John Dewey",
+          "B.F. Skinner",
+          "Edward Thorndike"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 119): which Indian educator/philosopher articulated the vision of 'Man-Making Education' rooted in strength, character, self-reliance, and service to humanity?",
+        "opts": [
+          "Swami Vivekananda",
+          "Lord Dalhousie",
+          "Thomas Munro",
+          "Holt Mackenzie"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 120): in curriculum studies, what is 'Tyler's Rationale' primarily organized around?",
+        "opts": [
+          "Four fundamental questions: purposes/objectives, educational experiences to attain them, effective organization of experiences, and determining whether purposes are attained",
+          "Only school building dimensions and hostel rules",
+          "Memorizing grammar tables without context",
+          "Conducting entrance tests for jobs"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "39": [
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 121): what is 'Backward Design' (associated with Grant Wiggins and Jay McTighe) in curriculum and instructional planning?",
+        "opts": [
+          "Starting with desired learning results/enduring understandings and acceptable assessment evidence first, and then planning learning activities/instruction backward",
+          "Teaching chapters from the last page of a book to the first page",
+          "Writing lesson plans only after final exams end",
+          "Selecting activities randomly without goals"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 122): in teaching and learning, what is 'Metacognition'?",
+        "opts": [
+          "Awareness, monitoring, and regulation of one's own thinking and learning processes ('thinking about one's own thinking')",
+          "Forgetting facts immediately after a test",
+          "Repeating words without understanding",
+          "Measuring classroom temperature"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 123): what is 'Self-Regulated Learning (SRL)' (studied by Barry Zimmerman and others)?",
+        "opts": [
+          "Learners actively setting goals, monitoring progress, regulating motivation/strategies, and reflecting on outcomes across forethought, performance, and self-reflection phases",
+          "Following a teacher's every single step without any personal goal or reflection",
+          "Studying only one night before an exam by rote",
+          "Avoiding all feedback"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 124): in educational psychology, what is 'Cognitive Load Theory' (associated with John Sweller)?",
+        "opts": [
+          "Designing instruction to respect the limited capacity of working memory by managing intrinsic, extraneous, and germane cognitive load",
+          "Increasing textbook length as much as possible",
+          "Giving ten unrelated tasks at once to overload students",
+          "Eliminating all visual diagrams"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 125): what is 'Programmed Instruction' (linked with B.F. Skinner and Norman Crowder)?",
+        "opts": [
+          "Self-paced, structured instructional sequences with small steps, active learner response, and immediate feedback",
+          "Unstructured free play with no feedback",
+          "Reading aloud from a single encyclopedia",
+          "Group debate without a topic"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 126): in teacher education and classroom observation, what is 'Micro-Teaching'?",
+        "opts": [
+          "A scaled-down, focused teaching practice session (typically short duration, small group/peers, and specific teaching skill such as questioning, reinforcement, or stimulus variation) followed by feedback and re-teach",
+          "Teaching a university lecture of five hundred students",
+          "Writing a 300-page doctoral thesis",
+          "Conducting a national census"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 127): what is 'Reflective Practice' in teacher education (associated with Donald Schön)?",
+        "opts": [
+          "Teachers critically analyzing their own assumptions, classroom decisions, and experiences—both 'reflection-in-action' and 'reflection-on-action'—to grow professionally",
+          "Repeating the same unchanged routine for thirty years without examination",
+          "Following a script blindly without observing student understanding",
+          "Avoiding peer discussion"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 128): in educational technology, what is 'CAI'?",
+        "opts": [
+          "Computer-Assisted Instruction",
+          "Central Academic Inspectorate",
+          "Curriculum Assessment Index",
+          "Classroom Attendance Interface"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 129): what does 'ICT' stand for in educational planning and pedagogy?",
+        "opts": [
+          "Information and Communication Technology",
+          "Indian Council of Teachers",
+          "Integrated Curriculum Test",
+          "Instructional Content Transfer"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 130): in digital and blended learning, what does 'Synchronous' vs. 'Asynchronous' learning mean?",
+        "opts": [
+          "Synchronous learning occurs in real time (live class/session), whereas asynchronous learning allows learners to engage with materials/tasks at their own pace and schedule",
+          "Synchronous is offline and asynchronous is only video games",
+          "Both mean taking exams in a hall",
+          "Synchronous requires no network and asynchronous requires satellites alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "40": [
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 131): what is 'Portfolio Assessment' in student evaluation?",
+        "opts": [
+          "A purposeful collection of a student's work over time showing effort, progress, growth, and achievement across criteria",
+          "A single multiple-choice sheet filled in twenty minutes",
+          "A list of school fees paid",
+          "A teacher's salary slip"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 132): in testing and psychometrics, what does 'Standard Error of Measurement (SEM)' indicate?",
+        "opts": [
+          "The expected margin/spread of measurement error around an observed test score due to reliability limits",
+          "A spelling mistake in a question paper",
+          "The average age of test administrators",
+          "The total number of test centers"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 133): what is the difference between 'Parametric' and 'Non-Parametric' statistical tests?",
+        "opts": [
+          "Parametric tests (such as t-test or ANOVA) typically assume interval/ratio data and specific distributional assumptions like normality, whereas non-parametric tests make fewer distributional assumptions and suit nominal/ordinal or skewed data",
+          "Parametric tests never use numbers and non-parametric tests use only calculus",
+          "Both require identical assumptions in every case",
+          "Non-parametric tests cannot test categorical data"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 134): in educational research, what is 'Experimental Research' distinguished by?",
+        "opts": [
+          "Deliberate manipulation/intervention on at least one independent variable, control of extraneous factors, and comparison (often with random assignment) to test cause-and-effect relationships",
+          "Describing past events without any intervention or comparison",
+          "Counting books in a library without a hypothesis",
+          "Writing a biography of a poet"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 135): what is 'Ex-Post-Facto Research' in education?",
+        "opts": [
+          "Investigating possible causes or relationships after an event or condition has already occurred, without researcher manipulation of the independent variable",
+          "Conducting a laboratory experiment before a theory exists",
+          "Predicting lottery numbers",
+          "Writing fiction"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 136): in educational management and leadership, what is 'Transformational Leadership' vs. 'Transactional Leadership'?",
+        "opts": [
+          "Transformational leadership inspires shared vision, intellectual stimulation, and growth, while transactional leadership focuses on clear exchanges, routines, rewards, and compliance",
+          "Transactional leadership bans all rules and transformational leadership bans all goals",
+          "Both mean authoritarian punishment alone",
+          "Neither applies to schools or universities"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 137): in Indian higher education, what does 'UGC' stand for?",
+        "opts": [
+          "University Grants Commission",
+          "Union Governance Council",
+          "Undergraduate Grading Committee",
+          "United Graduates Confederation"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 138): in Indian school education, which national apex body develops the National Curriculum Framework (NCF) and school textbooks/resources?",
+        "opts": [
+          "NCERT (National Council of Educational Research and Training)",
+          "ISRO",
+          "SEBI",
+          "DRDO"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 139): in Indian teacher education, which statutory body regulates norms and standards for teacher education programs?",
+        "opts": [
+          "NCTE (National Council for Teacher Education)",
+          "ICMR",
+          "BARC",
+          "TRAI"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 140): why is continuous alignment of curriculum, pedagogy, assessment, and teacher preparation vital in Unit 2?",
+        "opts": [
+          "Because meaningful learning depends on coherent goals, engaging teaching-learning processes, fair and formative assessment, and supportive institutional practices working together",
+          "Because exams should test topics never taught",
+          "Because pedagogy is separate from curriculum goals",
+          "Because learners do not benefit from aligned feedback"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "41": [
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 141): which Indian educational thinker formulated the 'Nai Talim' (Basic Education) scheme centered on productive craft work, mother tongue, and holistic development?",
+        "opts": [
+          "Mahatma Gandhi (Wardha Scheme, 1937)",
+          "Lord Macaulay",
+          "Henry Vivian Derozio",
+          "Lord Curzon"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 142): which Indian thinker established 'Visva-Bharati' at Santiniketan emphasizing harmony with nature, creativity, internationalism, and experiential learning?",
+        "opts": [
+          "Rabindranath Tagore",
+          "Swami Dayanand Saraswati",
+          "Sir Syed Ahmad Khan",
+          "Gopal Krishna Gokhale"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 143): which Indian thinker emphasized 'Integral Education'—harmonizing physical, vital, mental, psychic, and spiritual dimensions of human growth?",
+        "opts": [
+          "Sri Aurobindo",
+          "John Dewey",
+          "B.F. Skinner",
+          "Edward Thorndike"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 144): which Indian educator/philosopher articulated the vision of 'Man-Making Education' rooted in strength, character, self-reliance, and service to humanity?",
+        "opts": [
+          "Swami Vivekananda",
+          "Lord Dalhousie",
+          "Thomas Munro",
+          "Holt Mackenzie"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 145): in curriculum studies, what is 'Tyler's Rationale' primarily organized around?",
+        "opts": [
+          "Four fundamental questions: purposes/objectives, educational experiences to attain them, effective organization of experiences, and determining whether purposes are attained",
+          "Only school building dimensions and hostel rules",
+          "Memorizing grammar tables without context",
+          "Conducting entrance tests for jobs"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 146): what is 'Backward Design' (associated with Grant Wiggins and Jay McTighe) in curriculum and instructional planning?",
+        "opts": [
+          "Starting with desired learning results/enduring understandings and acceptable assessment evidence first, and then planning learning activities/instruction backward",
+          "Teaching chapters from the last page of a book to the first page",
+          "Writing lesson plans only after final exams end",
+          "Selecting activities randomly without goals"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 147): in teaching and learning, what is 'Metacognition'?",
+        "opts": [
+          "Awareness, monitoring, and regulation of one's own thinking and learning processes ('thinking about one's own thinking')",
+          "Forgetting facts immediately after a test",
+          "Repeating words without understanding",
+          "Measuring classroom temperature"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 148): what is 'Self-Regulated Learning (SRL)' (studied by Barry Zimmerman and others)?",
+        "opts": [
+          "Learners actively setting goals, monitoring progress, regulating motivation/strategies, and reflecting on outcomes across forethought, performance, and self-reflection phases",
+          "Following a teacher's every single step without any personal goal or reflection",
+          "Studying only one night before an exam by rote",
+          "Avoiding all feedback"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 149): in educational psychology, what is 'Cognitive Load Theory' (associated with John Sweller)?",
+        "opts": [
+          "Designing instruction to respect the limited capacity of working memory by managing intrinsic, extraneous, and germane cognitive load",
+          "Increasing textbook length as much as possible",
+          "Giving ten unrelated tasks at once to overload students",
+          "Eliminating all visual diagrams"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 150): what is 'Programmed Instruction' (linked with B.F. Skinner and Norman Crowder)?",
+        "opts": [
+          "Self-paced, structured instructional sequences with small steps, active learner response, and immediate feedback",
+          "Unstructured free play with no feedback",
+          "Reading aloud from a single encyclopedia",
+          "Group debate without a topic"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "42": [
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 151): in teacher education and classroom observation, what is 'Micro-Teaching'?",
+        "opts": [
+          "A scaled-down, focused teaching practice session (typically short duration, small group/peers, and specific teaching skill such as questioning, reinforcement, or stimulus variation) followed by feedback and re-teach",
+          "Teaching a university lecture of five hundred students",
+          "Writing a 300-page doctoral thesis",
+          "Conducting a national census"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 152): what is 'Reflective Practice' in teacher education (associated with Donald Schön)?",
+        "opts": [
+          "Teachers critically analyzing their own assumptions, classroom decisions, and experiences—both 'reflection-in-action' and 'reflection-on-action'—to grow professionally",
+          "Repeating the same unchanged routine for thirty years without examination",
+          "Following a script blindly without observing student understanding",
+          "Avoiding peer discussion"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 153): in educational technology, what is 'CAI'?",
+        "opts": [
+          "Computer-Assisted Instruction",
+          "Central Academic Inspectorate",
+          "Curriculum Assessment Index",
+          "Classroom Attendance Interface"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 154): what does 'ICT' stand for in educational planning and pedagogy?",
+        "opts": [
+          "Information and Communication Technology",
+          "Indian Council of Teachers",
+          "Integrated Curriculum Test",
+          "Instructional Content Transfer"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 155): in digital and blended learning, what does 'Synchronous' vs. 'Asynchronous' learning mean?",
+        "opts": [
+          "Synchronous learning occurs in real time (live class/session), whereas asynchronous learning allows learners to engage with materials/tasks at their own pace and schedule",
+          "Synchronous is offline and asynchronous is only video games",
+          "Both mean taking exams in a hall",
+          "Synchronous requires no network and asynchronous requires satellites alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 156): what is 'Portfolio Assessment' in student evaluation?",
+        "opts": [
+          "A purposeful collection of a student's work over time showing effort, progress, growth, and achievement across criteria",
+          "A single multiple-choice sheet filled in twenty minutes",
+          "A list of school fees paid",
+          "A teacher's salary slip"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 157): in testing and psychometrics, what does 'Standard Error of Measurement (SEM)' indicate?",
+        "opts": [
+          "The expected margin/spread of measurement error around an observed test score due to reliability limits",
+          "A spelling mistake in a question paper",
+          "The average age of test administrators",
+          "The total number of test centers"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 158): what is the difference between 'Parametric' and 'Non-Parametric' statistical tests?",
+        "opts": [
+          "Parametric tests (such as t-test or ANOVA) typically assume interval/ratio data and specific distributional assumptions like normality, whereas non-parametric tests make fewer distributional assumptions and suit nominal/ordinal or skewed data",
+          "Parametric tests never use numbers and non-parametric tests use only calculus",
+          "Both require identical assumptions in every case",
+          "Non-parametric tests cannot test categorical data"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 159): in educational research, what is 'Experimental Research' distinguished by?",
+        "opts": [
+          "Deliberate manipulation/intervention on at least one independent variable, control of extraneous factors, and comparison (often with random assignment) to test cause-and-effect relationships",
+          "Describing past events without any intervention or comparison",
+          "Counting books in a library without a hypothesis",
+          "Writing a biography of a poet"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 160): what is 'Ex-Post-Facto Research' in education?",
+        "opts": [
+          "Investigating possible causes or relationships after an event or condition has already occurred, without researcher manipulation of the independent variable",
+          "Conducting a laboratory experiment before a theory exists",
+          "Predicting lottery numbers",
+          "Writing fiction"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "43": [
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 161): in educational management and leadership, what is 'Transformational Leadership' vs. 'Transactional Leadership'?",
+        "opts": [
+          "Transformational leadership inspires shared vision, intellectual stimulation, and growth, while transactional leadership focuses on clear exchanges, routines, rewards, and compliance",
+          "Transactional leadership bans all rules and transformational leadership bans all goals",
+          "Both mean authoritarian punishment alone",
+          "Neither applies to schools or universities"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 162): in Indian higher education, what does 'UGC' stand for?",
+        "opts": [
+          "University Grants Commission",
+          "Union Governance Council",
+          "Undergraduate Grading Committee",
+          "United Graduates Confederation"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 163): in Indian school education, which national apex body develops the National Curriculum Framework (NCF) and school textbooks/resources?",
+        "opts": [
+          "NCERT (National Council of Educational Research and Training)",
+          "ISRO",
+          "SEBI",
+          "DRDO"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 164): in Indian teacher education, which statutory body regulates norms and standards for teacher education programs?",
+        "opts": [
+          "NCTE (National Council for Teacher Education)",
+          "ICMR",
+          "BARC",
+          "TRAI"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 165): why is continuous alignment of curriculum, pedagogy, assessment, and teacher preparation vital in Unit 2?",
+        "opts": [
+          "Because meaningful learning depends on coherent goals, engaging teaching-learning processes, fair and formative assessment, and supportive institutional practices working together",
+          "Because exams should test topics never taught",
+          "Because pedagogy is separate from curriculum goals",
+          "Because learners do not benefit from aligned feedback"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 166): which Indian educational thinker formulated the 'Nai Talim' (Basic Education) scheme centered on productive craft work, mother tongue, and holistic development?",
+        "opts": [
+          "Mahatma Gandhi (Wardha Scheme, 1937)",
+          "Lord Macaulay",
+          "Henry Vivian Derozio",
+          "Lord Curzon"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 167): which Indian thinker established 'Visva-Bharati' at Santiniketan emphasizing harmony with nature, creativity, internationalism, and experiential learning?",
+        "opts": [
+          "Rabindranath Tagore",
+          "Swami Dayanand Saraswati",
+          "Sir Syed Ahmad Khan",
+          "Gopal Krishna Gokhale"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 168): which Indian thinker emphasized 'Integral Education'—harmonizing physical, vital, mental, psychic, and spiritual dimensions of human growth?",
+        "opts": [
+          "Sri Aurobindo",
+          "John Dewey",
+          "B.F. Skinner",
+          "Edward Thorndike"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 169): which Indian educator/philosopher articulated the vision of 'Man-Making Education' rooted in strength, character, self-reliance, and service to humanity?",
+        "opts": [
+          "Swami Vivekananda",
+          "Lord Dalhousie",
+          "Thomas Munro",
+          "Holt Mackenzie"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 170): in curriculum studies, what is 'Tyler's Rationale' primarily organized around?",
+        "opts": [
+          "Four fundamental questions: purposes/objectives, educational experiences to attain them, effective organization of experiences, and determining whether purposes are attained",
+          "Only school building dimensions and hostel rules",
+          "Memorizing grammar tables without context",
+          "Conducting entrance tests for jobs"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "44": [
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 171): what is 'Backward Design' (associated with Grant Wiggins and Jay McTighe) in curriculum and instructional planning?",
+        "opts": [
+          "Starting with desired learning results/enduring understandings and acceptable assessment evidence first, and then planning learning activities/instruction backward",
+          "Teaching chapters from the last page of a book to the first page",
+          "Writing lesson plans only after final exams end",
+          "Selecting activities randomly without goals"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 172): in teaching and learning, what is 'Metacognition'?",
+        "opts": [
+          "Awareness, monitoring, and regulation of one's own thinking and learning processes ('thinking about one's own thinking')",
+          "Forgetting facts immediately after a test",
+          "Repeating words without understanding",
+          "Measuring classroom temperature"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 173): what is 'Self-Regulated Learning (SRL)' (studied by Barry Zimmerman and others)?",
+        "opts": [
+          "Learners actively setting goals, monitoring progress, regulating motivation/strategies, and reflecting on outcomes across forethought, performance, and self-reflection phases",
+          "Following a teacher's every single step without any personal goal or reflection",
+          "Studying only one night before an exam by rote",
+          "Avoiding all feedback"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 174): in educational psychology, what is 'Cognitive Load Theory' (associated with John Sweller)?",
+        "opts": [
+          "Designing instruction to respect the limited capacity of working memory by managing intrinsic, extraneous, and germane cognitive load",
+          "Increasing textbook length as much as possible",
+          "Giving ten unrelated tasks at once to overload students",
+          "Eliminating all visual diagrams"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 175): what is 'Programmed Instruction' (linked with B.F. Skinner and Norman Crowder)?",
+        "opts": [
+          "Self-paced, structured instructional sequences with small steps, active learner response, and immediate feedback",
+          "Unstructured free play with no feedback",
+          "Reading aloud from a single encyclopedia",
+          "Group debate without a topic"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 176): in teacher education and classroom observation, what is 'Micro-Teaching'?",
+        "opts": [
+          "A scaled-down, focused teaching practice session (typically short duration, small group/peers, and specific teaching skill such as questioning, reinforcement, or stimulus variation) followed by feedback and re-teach",
+          "Teaching a university lecture of five hundred students",
+          "Writing a 300-page doctoral thesis",
+          "Conducting a national census"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 177): what is 'Reflective Practice' in teacher education (associated with Donald Schön)?",
+        "opts": [
+          "Teachers critically analyzing their own assumptions, classroom decisions, and experiences—both 'reflection-in-action' and 'reflection-on-action'—to grow professionally",
+          "Repeating the same unchanged routine for thirty years without examination",
+          "Following a script blindly without observing student understanding",
+          "Avoiding peer discussion"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 178): in educational technology, what is 'CAI'?",
+        "opts": [
+          "Computer-Assisted Instruction",
+          "Central Academic Inspectorate",
+          "Curriculum Assessment Index",
+          "Classroom Attendance Interface"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 179): what does 'ICT' stand for in educational planning and pedagogy?",
+        "opts": [
+          "Information and Communication Technology",
+          "Indian Council of Teachers",
+          "Integrated Curriculum Test",
+          "Instructional Content Transfer"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 180): in digital and blended learning, what does 'Synchronous' vs. 'Asynchronous' learning mean?",
+        "opts": [
+          "Synchronous learning occurs in real time (live class/session), whereas asynchronous learning allows learners to engage with materials/tasks at their own pace and schedule",
+          "Synchronous is offline and asynchronous is only video games",
+          "Both mean taking exams in a hall",
+          "Synchronous requires no network and asynchronous requires satellites alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "45": [
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 181): what is 'Portfolio Assessment' in student evaluation?",
+        "opts": [
+          "A purposeful collection of a student's work over time showing effort, progress, growth, and achievement across criteria",
+          "A single multiple-choice sheet filled in twenty minutes",
+          "A list of school fees paid",
+          "A teacher's salary slip"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 182): in testing and psychometrics, what does 'Standard Error of Measurement (SEM)' indicate?",
+        "opts": [
+          "The expected margin/spread of measurement error around an observed test score due to reliability limits",
+          "A spelling mistake in a question paper",
+          "The average age of test administrators",
+          "The total number of test centers"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 183): what is the difference between 'Parametric' and 'Non-Parametric' statistical tests?",
+        "opts": [
+          "Parametric tests (such as t-test or ANOVA) typically assume interval/ratio data and specific distributional assumptions like normality, whereas non-parametric tests make fewer distributional assumptions and suit nominal/ordinal or skewed data",
+          "Parametric tests never use numbers and non-parametric tests use only calculus",
+          "Both require identical assumptions in every case",
+          "Non-parametric tests cannot test categorical data"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 184): in educational research, what is 'Experimental Research' distinguished by?",
+        "opts": [
+          "Deliberate manipulation/intervention on at least one independent variable, control of extraneous factors, and comparison (often with random assignment) to test cause-and-effect relationships",
+          "Describing past events without any intervention or comparison",
+          "Counting books in a library without a hypothesis",
+          "Writing a biography of a poet"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 185): what is 'Ex-Post-Facto Research' in education?",
+        "opts": [
+          "Investigating possible causes or relationships after an event or condition has already occurred, without researcher manipulation of the independent variable",
+          "Conducting a laboratory experiment before a theory exists",
+          "Predicting lottery numbers",
+          "Writing fiction"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 186): in educational management and leadership, what is 'Transformational Leadership' vs. 'Transactional Leadership'?",
+        "opts": [
+          "Transformational leadership inspires shared vision, intellectual stimulation, and growth, while transactional leadership focuses on clear exchanges, routines, rewards, and compliance",
+          "Transactional leadership bans all rules and transformational leadership bans all goals",
+          "Both mean authoritarian punishment alone",
+          "Neither applies to schools or universities"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 187): in Indian higher education, what does 'UGC' stand for?",
+        "opts": [
+          "University Grants Commission",
+          "Union Governance Council",
+          "Undergraduate Grading Committee",
+          "United Graduates Confederation"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 188): in Indian school education, which national apex body develops the National Curriculum Framework (NCF) and school textbooks/resources?",
+        "opts": [
+          "NCERT (National Council of Educational Research and Training)",
+          "ISRO",
+          "SEBI",
+          "DRDO"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 189): in Indian teacher education, which statutory body regulates norms and standards for teacher education programs?",
+        "opts": [
+          "NCTE (National Council for Teacher Education)",
+          "ICMR",
+          "BARC",
+          "TRAI"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 190): why is continuous alignment of curriculum, pedagogy, assessment, and teacher preparation vital in Unit 2?",
+        "opts": [
+          "Because meaningful learning depends on coherent goals, engaging teaching-learning processes, fair and formative assessment, and supportive institutional practices working together",
+          "Because exams should test topics never taught",
+          "Because pedagogy is separate from curriculum goals",
+          "Because learners do not benefit from aligned feedback"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "46": [
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 191): which Indian educational thinker formulated the 'Nai Talim' (Basic Education) scheme centered on productive craft work, mother tongue, and holistic development?",
+        "opts": [
+          "Mahatma Gandhi (Wardha Scheme, 1937)",
+          "Lord Macaulay",
+          "Henry Vivian Derozio",
+          "Lord Curzon"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 192): which Indian thinker established 'Visva-Bharati' at Santiniketan emphasizing harmony with nature, creativity, internationalism, and experiential learning?",
+        "opts": [
+          "Rabindranath Tagore",
+          "Swami Dayanand Saraswati",
+          "Sir Syed Ahmad Khan",
+          "Gopal Krishna Gokhale"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 193): which Indian thinker emphasized 'Integral Education'—harmonizing physical, vital, mental, psychic, and spiritual dimensions of human growth?",
+        "opts": [
+          "Sri Aurobindo",
+          "John Dewey",
+          "B.F. Skinner",
+          "Edward Thorndike"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 194): which Indian educator/philosopher articulated the vision of 'Man-Making Education' rooted in strength, character, self-reliance, and service to humanity?",
+        "opts": [
+          "Swami Vivekananda",
+          "Lord Dalhousie",
+          "Thomas Munro",
+          "Holt Mackenzie"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 195): in curriculum studies, what is 'Tyler's Rationale' primarily organized around?",
+        "opts": [
+          "Four fundamental questions: purposes/objectives, educational experiences to attain them, effective organization of experiences, and determining whether purposes are attained",
+          "Only school building dimensions and hostel rules",
+          "Memorizing grammar tables without context",
+          "Conducting entrance tests for jobs"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 196): what is 'Backward Design' (associated with Grant Wiggins and Jay McTighe) in curriculum and instructional planning?",
+        "opts": [
+          "Starting with desired learning results/enduring understandings and acceptable assessment evidence first, and then planning learning activities/instruction backward",
+          "Teaching chapters from the last page of a book to the first page",
+          "Writing lesson plans only after final exams end",
+          "Selecting activities randomly without goals"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 197): in teaching and learning, what is 'Metacognition'?",
+        "opts": [
+          "Awareness, monitoring, and regulation of one's own thinking and learning processes ('thinking about one's own thinking')",
+          "Forgetting facts immediately after a test",
+          "Repeating words without understanding",
+          "Measuring classroom temperature"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 198): what is 'Self-Regulated Learning (SRL)' (studied by Barry Zimmerman and others)?",
+        "opts": [
+          "Learners actively setting goals, monitoring progress, regulating motivation/strategies, and reflecting on outcomes across forethought, performance, and self-reflection phases",
+          "Following a teacher's every single step without any personal goal or reflection",
+          "Studying only one night before an exam by rote",
+          "Avoiding all feedback"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 199): in educational psychology, what is 'Cognitive Load Theory' (associated with John Sweller)?",
+        "opts": [
+          "Designing instruction to respect the limited capacity of working memory by managing intrinsic, extraneous, and germane cognitive load",
+          "Increasing textbook length as much as possible",
+          "Giving ten unrelated tasks at once to overload students",
+          "Eliminating all visual diagrams"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 200): what is 'Programmed Instruction' (linked with B.F. Skinner and Norman Crowder)?",
+        "opts": [
+          "Self-paced, structured instructional sequences with small steps, active learner response, and immediate feedback",
+          "Unstructured free play with no feedback",
+          "Reading aloud from a single encyclopedia",
+          "Group debate without a topic"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "47": [
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 201): in teacher education and classroom observation, what is 'Micro-Teaching'?",
+        "opts": [
+          "A scaled-down, focused teaching practice session (typically short duration, small group/peers, and specific teaching skill such as questioning, reinforcement, or stimulus variation) followed by feedback and re-teach",
+          "Teaching a university lecture of five hundred students",
+          "Writing a 300-page doctoral thesis",
+          "Conducting a national census"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 202): what is 'Reflective Practice' in teacher education (associated with Donald Schön)?",
+        "opts": [
+          "Teachers critically analyzing their own assumptions, classroom decisions, and experiences—both 'reflection-in-action' and 'reflection-on-action'—to grow professionally",
+          "Repeating the same unchanged routine for thirty years without examination",
+          "Following a script blindly without observing student understanding",
+          "Avoiding peer discussion"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 203): in educational technology, what is 'CAI'?",
+        "opts": [
+          "Computer-Assisted Instruction",
+          "Central Academic Inspectorate",
+          "Curriculum Assessment Index",
+          "Classroom Attendance Interface"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 204): what does 'ICT' stand for in educational planning and pedagogy?",
+        "opts": [
+          "Information and Communication Technology",
+          "Indian Council of Teachers",
+          "Integrated Curriculum Test",
+          "Instructional Content Transfer"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 205): in digital and blended learning, what does 'Synchronous' vs. 'Asynchronous' learning mean?",
+        "opts": [
+          "Synchronous learning occurs in real time (live class/session), whereas asynchronous learning allows learners to engage with materials/tasks at their own pace and schedule",
+          "Synchronous is offline and asynchronous is only video games",
+          "Both mean taking exams in a hall",
+          "Synchronous requires no network and asynchronous requires satellites alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 206): what is 'Portfolio Assessment' in student evaluation?",
+        "opts": [
+          "A purposeful collection of a student's work over time showing effort, progress, growth, and achievement across criteria",
+          "A single multiple-choice sheet filled in twenty minutes",
+          "A list of school fees paid",
+          "A teacher's salary slip"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 207): in testing and psychometrics, what does 'Standard Error of Measurement (SEM)' indicate?",
+        "opts": [
+          "The expected margin/spread of measurement error around an observed test score due to reliability limits",
+          "A spelling mistake in a question paper",
+          "The average age of test administrators",
+          "The total number of test centers"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 208): what is the difference between 'Parametric' and 'Non-Parametric' statistical tests?",
+        "opts": [
+          "Parametric tests (such as t-test or ANOVA) typically assume interval/ratio data and specific distributional assumptions like normality, whereas non-parametric tests make fewer distributional assumptions and suit nominal/ordinal or skewed data",
+          "Parametric tests never use numbers and non-parametric tests use only calculus",
+          "Both require identical assumptions in every case",
+          "Non-parametric tests cannot test categorical data"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 209): in educational research, what is 'Experimental Research' distinguished by?",
+        "opts": [
+          "Deliberate manipulation/intervention on at least one independent variable, control of extraneous factors, and comparison (often with random assignment) to test cause-and-effect relationships",
+          "Describing past events without any intervention or comparison",
+          "Counting books in a library without a hypothesis",
+          "Writing a biography of a poet"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 210): what is 'Ex-Post-Facto Research' in education?",
+        "opts": [
+          "Investigating possible causes or relationships after an event or condition has already occurred, without researcher manipulation of the independent variable",
+          "Conducting a laboratory experiment before a theory exists",
+          "Predicting lottery numbers",
+          "Writing fiction"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "48": [
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 211): in educational management and leadership, what is 'Transformational Leadership' vs. 'Transactional Leadership'?",
+        "opts": [
+          "Transformational leadership inspires shared vision, intellectual stimulation, and growth, while transactional leadership focuses on clear exchanges, routines, rewards, and compliance",
+          "Transactional leadership bans all rules and transformational leadership bans all goals",
+          "Both mean authoritarian punishment alone",
+          "Neither applies to schools or universities"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 212): in Indian higher education, what does 'UGC' stand for?",
+        "opts": [
+          "University Grants Commission",
+          "Union Governance Council",
+          "Undergraduate Grading Committee",
+          "United Graduates Confederation"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 213): in Indian school education, which national apex body develops the National Curriculum Framework (NCF) and school textbooks/resources?",
+        "opts": [
+          "NCERT (National Council of Educational Research and Training)",
+          "ISRO",
+          "SEBI",
+          "DRDO"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 214): in Indian teacher education, which statutory body regulates norms and standards for teacher education programs?",
+        "opts": [
+          "NCTE (National Council for Teacher Education)",
+          "ICMR",
+          "BARC",
+          "TRAI"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 215): why is continuous alignment of curriculum, pedagogy, assessment, and teacher preparation vital in Unit 2?",
+        "opts": [
+          "Because meaningful learning depends on coherent goals, engaging teaching-learning processes, fair and formative assessment, and supportive institutional practices working together",
+          "Because exams should test topics never taught",
+          "Because pedagogy is separate from curriculum goals",
+          "Because learners do not benefit from aligned feedback"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 216): which Indian educational thinker formulated the 'Nai Talim' (Basic Education) scheme centered on productive craft work, mother tongue, and holistic development?",
+        "opts": [
+          "Mahatma Gandhi (Wardha Scheme, 1937)",
+          "Lord Macaulay",
+          "Henry Vivian Derozio",
+          "Lord Curzon"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 217): which Indian thinker established 'Visva-Bharati' at Santiniketan emphasizing harmony with nature, creativity, internationalism, and experiential learning?",
+        "opts": [
+          "Rabindranath Tagore",
+          "Swami Dayanand Saraswati",
+          "Sir Syed Ahmad Khan",
+          "Gopal Krishna Gokhale"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 218): which Indian thinker emphasized 'Integral Education'—harmonizing physical, vital, mental, psychic, and spiritual dimensions of human growth?",
+        "opts": [
+          "Sri Aurobindo",
+          "John Dewey",
+          "B.F. Skinner",
+          "Edward Thorndike"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 219): which Indian educator/philosopher articulated the vision of 'Man-Making Education' rooted in strength, character, self-reliance, and service to humanity?",
+        "opts": [
+          "Swami Vivekananda",
+          "Lord Dalhousie",
+          "Thomas Munro",
+          "Holt Mackenzie"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 220): in curriculum studies, what is 'Tyler's Rationale' primarily organized around?",
+        "opts": [
+          "Four fundamental questions: purposes/objectives, educational experiences to attain them, effective organization of experiences, and determining whether purposes are attained",
+          "Only school building dimensions and hostel rules",
+          "Memorizing grammar tables without context",
+          "Conducting entrance tests for jobs"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "49": [
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 221): what is 'Backward Design' (associated with Grant Wiggins and Jay McTighe) in curriculum and instructional planning?",
+        "opts": [
+          "Starting with desired learning results/enduring understandings and acceptable assessment evidence first, and then planning learning activities/instruction backward",
+          "Teaching chapters from the last page of a book to the first page",
+          "Writing lesson plans only after final exams end",
+          "Selecting activities randomly without goals"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 222): in teaching and learning, what is 'Metacognition'?",
+        "opts": [
+          "Awareness, monitoring, and regulation of one's own thinking and learning processes ('thinking about one's own thinking')",
+          "Forgetting facts immediately after a test",
+          "Repeating words without understanding",
+          "Measuring classroom temperature"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 223): what is 'Self-Regulated Learning (SRL)' (studied by Barry Zimmerman and others)?",
+        "opts": [
+          "Learners actively setting goals, monitoring progress, regulating motivation/strategies, and reflecting on outcomes across forethought, performance, and self-reflection phases",
+          "Following a teacher's every single step without any personal goal or reflection",
+          "Studying only one night before an exam by rote",
+          "Avoiding all feedback"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 224): in educational psychology, what is 'Cognitive Load Theory' (associated with John Sweller)?",
+        "opts": [
+          "Designing instruction to respect the limited capacity of working memory by managing intrinsic, extraneous, and germane cognitive load",
+          "Increasing textbook length as much as possible",
+          "Giving ten unrelated tasks at once to overload students",
+          "Eliminating all visual diagrams"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 225): what is 'Programmed Instruction' (linked with B.F. Skinner and Norman Crowder)?",
+        "opts": [
+          "Self-paced, structured instructional sequences with small steps, active learner response, and immediate feedback",
+          "Unstructured free play with no feedback",
+          "Reading aloud from a single encyclopedia",
+          "Group debate without a topic"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 226): in teacher education and classroom observation, what is 'Micro-Teaching'?",
+        "opts": [
+          "A scaled-down, focused teaching practice session (typically short duration, small group/peers, and specific teaching skill such as questioning, reinforcement, or stimulus variation) followed by feedback and re-teach",
+          "Teaching a university lecture of five hundred students",
+          "Writing a 300-page doctoral thesis",
+          "Conducting a national census"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 227): what is 'Reflective Practice' in teacher education (associated with Donald Schön)?",
+        "opts": [
+          "Teachers critically analyzing their own assumptions, classroom decisions, and experiences—both 'reflection-in-action' and 'reflection-on-action'—to grow professionally",
+          "Repeating the same unchanged routine for thirty years without examination",
+          "Following a script blindly without observing student understanding",
+          "Avoiding peer discussion"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 228): in educational technology, what is 'CAI'?",
+        "opts": [
+          "Computer-Assisted Instruction",
+          "Central Academic Inspectorate",
+          "Curriculum Assessment Index",
+          "Classroom Attendance Interface"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 229): what does 'ICT' stand for in educational planning and pedagogy?",
+        "opts": [
+          "Information and Communication Technology",
+          "Indian Council of Teachers",
+          "Integrated Curriculum Test",
+          "Instructional Content Transfer"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 230): in digital and blended learning, what does 'Synchronous' vs. 'Asynchronous' learning mean?",
+        "opts": [
+          "Synchronous learning occurs in real time (live class/session), whereas asynchronous learning allows learners to engage with materials/tasks at their own pace and schedule",
+          "Synchronous is offline and asynchronous is only video games",
+          "Both mean taking exams in a hall",
+          "Synchronous requires no network and asynchronous requires satellites alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "50": [
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 231): what is 'Portfolio Assessment' in student evaluation?",
+        "opts": [
+          "A purposeful collection of a student's work over time showing effort, progress, growth, and achievement across criteria",
+          "A single multiple-choice sheet filled in twenty minutes",
+          "A list of school fees paid",
+          "A teacher's salary slip"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 232): in testing and psychometrics, what does 'Standard Error of Measurement (SEM)' indicate?",
+        "opts": [
+          "The expected margin/spread of measurement error around an observed test score due to reliability limits",
+          "A spelling mistake in a question paper",
+          "The average age of test administrators",
+          "The total number of test centers"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 233): what is the difference between 'Parametric' and 'Non-Parametric' statistical tests?",
+        "opts": [
+          "Parametric tests (such as t-test or ANOVA) typically assume interval/ratio data and specific distributional assumptions like normality, whereas non-parametric tests make fewer distributional assumptions and suit nominal/ordinal or skewed data",
+          "Parametric tests never use numbers and non-parametric tests use only calculus",
+          "Both require identical assumptions in every case",
+          "Non-parametric tests cannot test categorical data"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 234): in educational research, what is 'Experimental Research' distinguished by?",
+        "opts": [
+          "Deliberate manipulation/intervention on at least one independent variable, control of extraneous factors, and comparison (often with random assignment) to test cause-and-effect relationships",
+          "Describing past events without any intervention or comparison",
+          "Counting books in a library without a hypothesis",
+          "Writing a biography of a poet"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 235): what is 'Ex-Post-Facto Research' in education?",
+        "opts": [
+          "Investigating possible causes or relationships after an event or condition has already occurred, without researcher manipulation of the independent variable",
+          "Conducting a laboratory experiment before a theory exists",
+          "Predicting lottery numbers",
+          "Writing fiction"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 236): in educational management and leadership, what is 'Transformational Leadership' vs. 'Transactional Leadership'?",
+        "opts": [
+          "Transformational leadership inspires shared vision, intellectual stimulation, and growth, while transactional leadership focuses on clear exchanges, routines, rewards, and compliance",
+          "Transactional leadership bans all rules and transformational leadership bans all goals",
+          "Both mean authoritarian punishment alone",
+          "Neither applies to schools or universities"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 237): in Indian higher education, what does 'UGC' stand for?",
+        "opts": [
+          "University Grants Commission",
+          "Union Governance Council",
+          "Undergraduate Grading Committee",
+          "United Graduates Confederation"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 238): in Indian school education, which national apex body develops the National Curriculum Framework (NCF) and school textbooks/resources?",
+        "opts": [
+          "NCERT (National Council of Educational Research and Training)",
+          "ISRO",
+          "SEBI",
+          "DRDO"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 239): in Indian teacher education, which statutory body regulates norms and standards for teacher education programs?",
+        "opts": [
+          "NCTE (National Council for Teacher Education)",
+          "ICMR",
+          "BARC",
+          "TRAI"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 part 2 (question 240): why is continuous alignment of curriculum, pedagogy, assessment, and teacher preparation vital in Unit 2?",
+        "opts": [
+          "Because meaningful learning depends on coherent goals, engaging teaching-learning processes, fair and formative assessment, and supportive institutional practices working together",
+          "Because exams should test topics never taught",
+          "Because pedagogy is separate from curriculum goals",
+          "Because learners do not benefit from aligned feedback"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ]
+  }
+}

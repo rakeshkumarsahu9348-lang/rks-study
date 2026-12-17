@@ -1,0 +1,2808 @@
+{
+  "app": "RKS study (UGC/NET/JRF)",
+  "paperKey": "paper2_education",
+  "unitNumber": 1,
+  "unitTitle": "Education Practice Bank — Part 1 (Sets 1–25)",
+  "sets": {
+    "1": [
+      {
+        "q": "Which Indian philosophical school is based on the doctrine of 'Neti, Neti' (Not this, Not this) and non-dualistic consciousness (Advaita)?",
+        "opts": [
+          "Advaita Vedanta (Adi Shankara)",
+          "Samkhya",
+          "Nyaya",
+          "Mimamsa"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In Samkhya philosophy, what are the two ultimate realities that explain cosmic evolution?",
+        "opts": [
+          "Purusha (consciousness) and Prakriti (primordial matter)",
+          "Atman and Maya",
+          "Sattva and Asat",
+          "Jiva and Ajiva"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Which three Gunas constitute 'Prakriti' in Samkhya philosophy?",
+        "opts": [
+          "Sattva, Rajas, and Tamas",
+          "Dharma, Artha, and Kama",
+          "Shraddha, Virya, and Smriti",
+          "Sat, Chit, and Ananda"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Which school of Indian philosophy places special emphasis on valid means of knowledge ('Pramanas': Pratyaksha, Anumana, Upamana, Shabda)?",
+        "opts": [
+          "Nyaya philosophy (Gautama)",
+          "Charvaka philosophy",
+          "Ajivika philosophy",
+          "Jaina Syadvada"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In Yoga philosophy (Patanjali), what does 'Chitta-Vritti-Nirodha' refer to?",
+        "opts": [
+          "Restraining or calming the fluctuations/modifications of the mind",
+          "Memorizing Vedic hymns",
+          "Performing fire sacrifices",
+          "Debating logic in assemblies"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In Buddhism, what are the 'Four Noble Truths' (Chatvari Arya Satyani) centered on?",
+        "opts": [
+          "Suffering (Dukkha), its cause (Samudaya), its cessation (Nirodha), and the eightfold path leading to cessation (Magga)",
+          "Four varnas, four ashramas, four Vedas, and four purusharthas",
+          "Four yugas of cosmic time",
+          "Four Buddhist councils"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In Jainism, what does the doctrine of 'Anekantavada' emphasize?",
+        "opts": [
+          "Reality is complex and many-sided, so no single partial viewpoint captures the whole truth",
+          "Only material atoms exist and consciousness is an illusion",
+          "Destiny is fixed with zero human effort",
+          "Only rituals lead to liberation"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Which Western educational philosophy emphasizes timeless truth, classic works, and disciplined mental training of rational faculties?",
+        "opts": [
+          "Perennialism",
+          "Reconstructionism",
+          "Existentialism",
+          "Romanticism"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Which philosophy holds that reality is in constant change, truth is tested by practical consequences, and education should foster problem-solving and democratic experience?",
+        "opts": [
+          "Pragmatism (associated with John Dewey, William James, and Charles Sanders Peirce)",
+          "Idealism",
+          "Perennialism",
+          "Essentialism"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Which philosophy stresses individual freedom, authentic choice, subjective existence, and personal responsibility in learning?",
+        "opts": [
+          "Existentialism (associated with Kierkegaard, Sartre, and Jaspers)",
+          "Behaviorism",
+          "Essentialism",
+          "Positivism"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "2": [
+      {
+        "q": "Who defined education as 'the socialization of the younger generation' and examined its role in social solidarity and moral integration?",
+        "opts": [
+          "Émile Durkheim",
+          "Jean Piaget",
+          "Ivan Pavlov",
+          "B.F. Skinner"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "What is the distinction between 'Social Mobility' and 'Social Stratification' in educational sociology?",
+        "opts": [
+          "Social stratification is hierarchical ranking of groups in society, while social mobility is movement of individuals/groups up or down that hierarchy",
+          "Both mean identical school grading systems",
+          "Social mobility means banning schools",
+          "Social stratification means only rural literacy"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In sociology of education, what is meant by the 'Hidden Curriculum'?",
+        "opts": [
+          "Unwritten norms, values, routines, power relations, and expectations transmitted through school culture beyond formal syllabi",
+          "Secret exam question papers",
+          "A textbook kept in the principal's office",
+          "Extracurricular sports rules alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Which concept did Pierre Bourdieu use to explain how cultural habits, language, and credentials advantage certain social classes in education?",
+        "opts": [
+          "Cultural capital (alongside social and economic capital)",
+          "Classical conditioning",
+          "Zone of proximal development",
+          "Operant reinforcement"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "What is 'Cultural Lag', a term coined by William F. Ogburn?",
+        "opts": [
+          "When material/technological changes occur faster than adaptive changes in non-material culture, values, laws, or institutions",
+          "Delay in printing textbooks",
+          "A student arriving late to class",
+          "Lower marks in mathematics"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In educational sociology, what is 'Sanskritization' (a concept analyzed by M.N. Srinivas)?",
+        "opts": [
+          "A process by which lower or middle castes/groups adopt customs, rituals, or lifestyles of higher/dominant castes to claim upward social status",
+          "Translating all English books into Sanskrit",
+          "Abolishing village panchayats",
+          "Building only Sanskrit universities"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "How does 'Secularism' in Indian education function according to constitutional principles?",
+        "opts": [
+          "Equal respect and neutrality of the state toward all religions without favoring or discriminating against any faith in public institutions",
+          "Banning all religious festivals in private homes",
+          "Making one religion compulsory in government schools",
+          "Eliminating moral ethics from education"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "What is 'Socialization' in the context of child and adolescent development?",
+        "opts": [
+          "The lifelong process by which individuals learn social norms, roles, values, language, and behaviors of their culture",
+          "Memorizing historical dates alone",
+          "Taking an IQ test",
+          "Isolating children from peers"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Which two major agencies of socialization operate alongside family and peer groups in shaping learners?",
+        "opts": [
+          "Schools/educational institutions and media/community institutions",
+          "Only banks and courts",
+          "Only railways and post offices",
+          "Only factories"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Why is 'Inclusive Education' important from a sociological and human-rights perspective?",
+        "opts": [
+          "It ensures learners with diverse abilities, backgrounds, and needs participate meaningfully in shared classrooms with appropriate support rather than facing exclusion",
+          "It segregates students permanently by test scores",
+          "It removes all teaching aids",
+          "It applies only to higher education"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "3": [
+      {
+        "q": "In Ivan Pavlov's classical conditioning experiment, what is the salivating response to the conditioned stimulus (bell) after pairing called?",
+        "opts": [
+          "Conditioned Response (CR)",
+          "Unconditioned Stimulus (UCS)",
+          "Unconditioned Response (UCR)",
+          "Spontaneous recovery of UCS"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Which psychologist formulated the 'Laws of Exercise, Effect, and Readiness' through trial-and-error learning experiments?",
+        "opts": [
+          "Edward L. Thorndike",
+          "Kurt Lewin",
+          "Albert Bandura",
+          "Jerome Bruner"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In B.F. Skinner's operant conditioning, what does 'Negative Reinforcement' mean?",
+        "opts": [
+          "Strengthening a desired behavior by removing or avoiding an aversive/unpleasant stimulus",
+          "Punishing a student with scolding to weaken behavior",
+          "Ignoring a student completely",
+          "Giving a surprise quiz"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "How does 'Punishment' differ functionally from 'Negative Reinforcement' in operant conditioning?",
+        "opts": [
+          "Punishment aims to weaken or suppress a behavior, whereas negative reinforcement strengthens a behavior by removing an aversive condition",
+          "Both always increase behavior",
+          "Punishment is a reward and negative reinforcement is a penalty",
+          "There is no functional difference"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Which psychologist is best known for 'Social Cognitive Theory' and 'Observational Learning' (modeling, self-efficacy, and Bobo doll studies)?",
+        "opts": [
+          "Albert Bandura",
+          "Ivan Pavlov",
+          "John B. Watson",
+          "Clark Hull"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In Jean Piaget's theory of cognitive development, what is 'Assimilation' vs. 'Accommodation'?",
+        "opts": [
+          "Assimilation fits new experiences into existing mental schemas, while accommodation modifies existing schemas when new information does not fit",
+          "Both mean forgetting old memories",
+          "Assimilation is physical growth and accommodation is language",
+          "Neither relates to schemas"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "During which stage of Piaget's cognitive development do children typically develop 'Object Permanence'?",
+        "opts": [
+          "Sensorimotor stage (birth to ~2 years)",
+          "Formal operational stage",
+          "Preoperational stage only",
+          "Concrete operational stage only"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Which Piagetian stage is marked by logical thinking about concrete events, conservation, and reversibility, though abstract hypothetical reasoning is still maturing?",
+        "opts": [
+          "Concrete operational stage (~7–11 years)",
+          "Sensorimotor stage",
+          "Preoperational stage",
+          "Infancy"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Which psychologist emphasized social interaction, language, culture, and the 'Zone of Proximal Development (ZPD)' and 'Scaffolding'?",
+        "opts": [
+          "Lev Vygotsky",
+          "Sigmund Freud",
+          "B.F. Skinner",
+          "Carl Rogers"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In Carl Rogers' humanistic psychology, what does 'Unconditional Positive Regard' in a learning environment foster?",
+        "opts": [
+          "Acceptance, psychological safety, trust, and self-directed growth in the learner",
+          "Rigid rote memorization under fear",
+          "Comparison and humiliation",
+          "Strict mechanical conditioning"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "4": [
+      {
+        "q": "Which psychologist proposed the 'Triarchic Theory of Intelligence' comprising analytical, creative, and practical intelligence?",
+        "opts": [
+          "Robert J. Sternberg",
+          "Howard Gardner",
+          "Louis Thurstone",
+          "Alfred Binet"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Who proposed the theory of 'Multiple Intelligences' (such as linguistic, logical-mathematical, spatial, musical, bodily-kinesthetic, interpersonal, intrapersonal, and naturalist)?",
+        "opts": [
+          "Howard Gardner",
+          "Charles Spearman",
+          "Lewis Terman",
+          "Raymond Cattell"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In Charles Spearman's two-factor theory of intelligence, what do 'g' and 's' represent?",
+        "opts": [
+          "'g' is general mental ability and 's' represents specific task-related abilities",
+          "'g' is grading and 's' is syllabus",
+          "'g' is growth and 's' is stamina",
+          "'g' is grammar and 's' is speech"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "What does 'IQ' (Intelligence Quotient) formula in classical mental testing express?",
+        "opts": [
+          "(Mental Age / Chronological Age) × 100",
+          "(Chronological Age / Mental Age) × 100",
+          "(Raw Score + Age) × 10",
+          "(Percentile × 100) / Age"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Which projective test uses ten inkblot cards to explore personality dynamics and perception?",
+        "opts": [
+          "Rorschach Inkblot Test",
+          "Raven's Progressive Matrices",
+          "WAIS",
+          "Snellen Chart"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Which test is a well-known non-verbal / culture-fair measure of fluid/abstract reasoning using geometric patterns?",
+        "opts": [
+          "Raven's Progressive Matrices",
+          "Thematic Apperception Test (TAT)",
+          "MMPI",
+          "Stanford-Binet alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In educational guidance, what is the key difference between 'Guidance' and 'Counselling'?",
+        "opts": [
+          "Guidance is a broader ongoing process helping individuals make choices and adjustments, while counselling is a deeper, more focused one-to-one helping relationship addressing personal/emotional/decision concerns",
+          "Guidance is only for teachers and counselling is only for doctors",
+          "Both mean administering IQ tests",
+          "Guidance never involves career or educational choice"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "What is 'Directive' vs. 'Non-Directive' (Client-Centered) counselling primarily associated with?",
+        "opts": [
+          "E.G. Williamson (directive/eclectic traditions) and Carl Rogers (non-directive / person-centered counselling)",
+          "Sigmund Freud and Ivan Pavlov",
+          "John Dewey and Maria Montessori",
+          "Radhakrishnan and Mudaliar"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In mental health and school psychology, what is 'Defense Mechanism' (such as projection, rationalization, or sublimation) associated with?",
+        "opts": [
+          "Psychodynamic theory (initiated by Sigmund Freud and elaborated by Anna Freud)",
+          "Classical conditioning",
+          "Gestalt closure",
+          "Operant shaping"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "What does 'Reliability' of a psychological or educational test mean?",
+        "opts": [
+          "Consistency, stability, or repeatability of test scores across time, items, or scorers",
+          "Whether the test measures what it claims to measure",
+          "Whether the test is printed in color",
+          "Whether all students score 100%"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "5": [
+      {
+        "q": "In educational research, what is the difference between 'Type I Error' (α) and 'Type II Error' (β)?",
+        "opts": [
+          "Type I error is rejecting a true null hypothesis (false positive), while Type II error is failing to reject a false null hypothesis (false negative)",
+          "Type I is using mean and Type II is using median",
+          "Both mean making a calculation mistake with a calculator",
+          "Type I applies only to qualitative interviews"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Which measure of central tendency is least affected by extreme outlier scores in a skewed distribution?",
+        "opts": [
+          "Median",
+          "Mean",
+          "Range",
+          "Variance"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In descriptive statistics, what does 'Standard Deviation' measure?",
+        "opts": [
+          "The dispersion or spread of scores around the mean in the same units as the data",
+          "The highest single score minus the lowest score alone",
+          "The total number of test items",
+          "The correlation coefficient"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Which scale of measurement has a true/absolute zero point where zero means complete absence of the attribute (such as physical weight or reaction time)?",
+        "opts": [
+          "Ratio scale",
+          "Nominal scale",
+          "Ordinal scale",
+          "Interval scale"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Which educational commission in post-independence India (1948–49) focused primarily on university and higher education reform?",
+        "opts": [
+          "University Education Commission (Radhakrishnan Commission, 1948–49)",
+          "Kothari Commission (1964–66)",
+          "Hunter Commission (1882)",
+          "Hartog Committee (1929)"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Which commission (1952–53) examined secondary education in India and recommended diversification of courses and multipurpose schools?",
+        "opts": [
+          "Secondary Education Commission (Mudaliar Commission, 1952–53)",
+          "Radhakrishnan Commission",
+          "Sargent Plan",
+          "Zakir Husain Committee"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Which landmark commission (1964–66) surveyed the entire spectrum of Indian education and emphasized 'Education and National Development', common school system, and work experience?",
+        "opts": [
+          "Indian Education Commission (Kothari Commission, 1964–66)",
+          "Hunter Commission",
+          "Wood's Despatch",
+          "Hartog Committee"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In curriculum theory, what is the difference between 'Tyler's Objectives Model' and 'Stenhouse's Process Model'?",
+        "opts": [
+          "Tyler's model starts with clearly defined behavioral objectives, selection/organization of learning experiences, and evaluation, whereas Stenhouse emphasizes worthwhile principles, inquiry, and classroom processes",
+          "Both reject any curriculum planning",
+          "Tyler's model applies only to sports",
+          "Stenhouse's model is a statistical formula"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In Bloom's revised cognitive taxonomy, which sequence correctly orders thinking skills from lower-order to higher-order?",
+        "opts": [
+          "Remember -> Understand -> Apply -> Analyze -> Evaluate -> Create",
+          "Create -> Evaluate -> Analyze -> Apply -> Understand -> Remember",
+          "Evaluate -> Remember -> Create -> Apply",
+          "Understand -> Create -> Remember -> Analyze"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "What is the core difference between 'Formative Assessment' and 'Summative Assessment'?",
+        "opts": [
+          "Formative assessment occurs during learning to guide feedback and improvement, whereas summative assessment evaluates achievement at the end of a unit/course/term",
+          "Formative assessment never gives feedback and summative assessment happens every minute",
+          "Both are conducted only after graduation",
+          "Formative assessment is only oral and summative is only drawing"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "6": [
+      {
+        "q": "In UGC NET Education study (question 51): which Indian philosophical school is based on the doctrine of 'Neti, Neti' (Not this, Not this) and non-dualistic consciousness (Advaita)?",
+        "opts": [
+          "Advaita Vedanta (Adi Shankara)",
+          "Samkhya",
+          "Nyaya",
+          "Mimamsa"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education study (question 52): in Samkhya philosophy, what are the two ultimate realities that explain cosmic evolution?",
+        "opts": [
+          "Purusha (consciousness) and Prakriti (primordial matter)",
+          "Atman and Maya",
+          "Sattva and Asat",
+          "Jiva and Ajiva"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education study (question 53): which three Gunas constitute 'Prakriti' in Samkhya philosophy?",
+        "opts": [
+          "Sattva, Rajas, and Tamas",
+          "Dharma, Artha, and Kama",
+          "Shraddha, Virya, and Smriti",
+          "Sat, Chit, and Ananda"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education study (question 54): which school of Indian philosophy places special emphasis on valid means of knowledge ('Pramanas': Pratyaksha, Anumana, Upamana, Shabda)?",
+        "opts": [
+          "Nyaya philosophy (Gautama)",
+          "Charvaka philosophy",
+          "Ajivika philosophy",
+          "Jaina Syadvada"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education study (question 55): in Yoga philosophy (Patanjali), what does 'Chitta-Vritti-Nirodha' refer to?",
+        "opts": [
+          "Restraining or calming the fluctuations/modifications of the mind",
+          "Memorizing Vedic hymns",
+          "Performing fire sacrifices",
+          "Debating logic in assemblies"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education study (question 56): in Buddhism, what are the 'Four Noble Truths' (Chatvari Arya Satyani) centered on?",
+        "opts": [
+          "Suffering (Dukkha), its cause (Samudaya), its cessation (Nirodha), and the eightfold path leading to cessation (Magga)",
+          "Four varnas, four ashramas, four Vedas, and four purusharthas",
+          "Four yugas of cosmic time",
+          "Four Buddhist councils"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education study (question 57): in Jainism, what does the doctrine of 'Anekantavada' emphasize?",
+        "opts": [
+          "Reality is complex and many-sided, so no single partial viewpoint captures the whole truth",
+          "Only material atoms exist and consciousness is an illusion",
+          "Destiny is fixed with zero human effort",
+          "Only rituals lead to liberation"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education study (question 58): which Western educational philosophy emphasizes timeless truth, classic works, and disciplined mental training of rational faculties?",
+        "opts": [
+          "Perennialism",
+          "Reconstructionism",
+          "Existentialism",
+          "Romanticism"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education study (question 59): which philosophy holds that reality is in constant change, truth is tested by practical consequences, and education should foster problem-solving and democratic experience?",
+        "opts": [
+          "Pragmatism (associated with John Dewey, William James, and Charles Sanders Peirce)",
+          "Idealism",
+          "Perennialism",
+          "Essentialism"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education study (question 60): which philosophy stresses individual freedom, authentic choice, subjective existence, and personal responsibility in learning?",
+        "opts": [
+          "Existentialism (associated with Kierkegaard, Sartre, and Jaspers)",
+          "Behaviorism",
+          "Essentialism",
+          "Positivism"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "7": [
+      {
+        "q": "In UGC NET Education study (question 61): who defined education as 'the socialization of the younger generation' and examined its role in social solidarity and moral integration?",
+        "opts": [
+          "Émile Durkheim",
+          "Jean Piaget",
+          "Ivan Pavlov",
+          "B.F. Skinner"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education study (question 62): what is the distinction between 'Social Mobility' and 'Social Stratification' in educational sociology?",
+        "opts": [
+          "Social stratification is hierarchical ranking of groups in society, while social mobility is movement of individuals/groups up or down that hierarchy",
+          "Both mean identical school grading systems",
+          "Social mobility means banning schools",
+          "Social stratification means only rural literacy"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education study (question 63): in sociology of education, what is meant by the 'Hidden Curriculum'?",
+        "opts": [
+          "Unwritten norms, values, routines, power relations, and expectations transmitted through school culture beyond formal syllabi",
+          "Secret exam question papers",
+          "A textbook kept in the principal's office",
+          "Extracurricular sports rules alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education study (question 64): which concept did Pierre Bourdieu use to explain how cultural habits, language, and credentials advantage certain social classes in education?",
+        "opts": [
+          "Cultural capital (alongside social and economic capital)",
+          "Classical conditioning",
+          "Zone of proximal development",
+          "Operant reinforcement"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education study (question 65): what is 'Cultural Lag', a term coined by William F. Ogburn?",
+        "opts": [
+          "When material/technological changes occur faster than adaptive changes in non-material culture, values, laws, or institutions",
+          "Delay in printing textbooks",
+          "A student arriving late to class",
+          "Lower marks in mathematics"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education study (question 66): in educational sociology, what is 'Sanskritization' (a concept analyzed by M.N. Srinivas)?",
+        "opts": [
+          "A process by which lower or middle castes/groups adopt customs, rituals, or lifestyles of higher/dominant castes to claim upward social status",
+          "Translating all English books into Sanskrit",
+          "Abolishing village panchayats",
+          "Building only Sanskrit universities"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education study (question 67): how does 'Secularism' in Indian education function according to constitutional principles?",
+        "opts": [
+          "Equal respect and neutrality of the state toward all religions without favoring or discriminating against any faith in public institutions",
+          "Banning all religious festivals in private homes",
+          "Making one religion compulsory in government schools",
+          "Eliminating moral ethics from education"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education study (question 68): what is 'Socialization' in the context of child and adolescent development?",
+        "opts": [
+          "The lifelong process by which individuals learn social norms, roles, values, language, and behaviors of their culture",
+          "Memorizing historical dates alone",
+          "Taking an IQ test",
+          "Isolating children from peers"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education study (question 69): which two major agencies of socialization operate alongside family and peer groups in shaping learners?",
+        "opts": [
+          "Schools/educational institutions and media/community institutions",
+          "Only banks and courts",
+          "Only railways and post offices",
+          "Only factories"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education study (question 70): why is 'Inclusive Education' important from a sociological and human-rights perspective?",
+        "opts": [
+          "It ensures learners with diverse abilities, backgrounds, and needs participate meaningfully in shared classrooms with appropriate support rather than facing exclusion",
+          "It segregates students permanently by test scores",
+          "It removes all teaching aids",
+          "It applies only to higher education"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "8": [
+      {
+        "q": "In UGC NET Education study (question 71): in Ivan Pavlov's classical conditioning experiment, what is the salivating response to the conditioned stimulus (bell) after pairing called?",
+        "opts": [
+          "Conditioned Response (CR)",
+          "Unconditioned Stimulus (UCS)",
+          "Unconditioned Response (UCR)",
+          "Spontaneous recovery of UCS"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education study (question 72): which psychologist formulated the 'Laws of Exercise, Effect, and Readiness' through trial-and-error learning experiments?",
+        "opts": [
+          "Edward L. Thorndike",
+          "Kurt Lewin",
+          "Albert Bandura",
+          "Jerome Bruner"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education study (question 73): in B.F. Skinner's operant conditioning, what does 'Negative Reinforcement' mean?",
+        "opts": [
+          "Strengthening a desired behavior by removing or avoiding an aversive/unpleasant stimulus",
+          "Punishing a student with scolding to weaken behavior",
+          "Ignoring a student completely",
+          "Giving a surprise quiz"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education study (question 74): how does 'Punishment' differ functionally from 'Negative Reinforcement' in operant conditioning?",
+        "opts": [
+          "Punishment aims to weaken or suppress a behavior, whereas negative reinforcement strengthens a behavior by removing an aversive condition",
+          "Both always increase behavior",
+          "Punishment is a reward and negative reinforcement is a penalty",
+          "There is no functional difference"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education study (question 75): which psychologist is best known for 'Social Cognitive Theory' and 'Observational Learning' (modeling, self-efficacy, and Bobo doll studies)?",
+        "opts": [
+          "Albert Bandura",
+          "Ivan Pavlov",
+          "John B. Watson",
+          "Clark Hull"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education study (question 76): in Jean Piaget's theory of cognitive development, what is 'Assimilation' vs. 'Accommodation'?",
+        "opts": [
+          "Assimilation fits new experiences into existing mental schemas, while accommodation modifies existing schemas when new information does not fit",
+          "Both mean forgetting old memories",
+          "Assimilation is physical growth and accommodation is language",
+          "Neither relates to schemas"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education study (question 77): during which stage of Piaget's cognitive development do children typically develop 'Object Permanence'?",
+        "opts": [
+          "Sensorimotor stage (birth to ~2 years)",
+          "Formal operational stage",
+          "Preoperational stage only",
+          "Concrete operational stage only"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education study (question 78): which Piagetian stage is marked by logical thinking about concrete events, conservation, and reversibility, though abstract hypothetical reasoning is still maturing?",
+        "opts": [
+          "Concrete operational stage (~7–11 years)",
+          "Sensorimotor stage",
+          "Preoperational stage",
+          "Infancy"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education study (question 79): which psychologist emphasized social interaction, language, culture, and the 'Zone of Proximal Development (ZPD)' and 'Scaffolding'?",
+        "opts": [
+          "Lev Vygotsky",
+          "Sigmund Freud",
+          "B.F. Skinner",
+          "Carl Rogers"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education study (question 80): in Carl Rogers' humanistic psychology, what does 'Unconditional Positive Regard' in a learning environment foster?",
+        "opts": [
+          "Acceptance, psychological safety, trust, and self-directed growth in the learner",
+          "Rigid rote memorization under fear",
+          "Comparison and humiliation",
+          "Strict mechanical conditioning"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "9": [
+      {
+        "q": "In UGC NET Education study (question 81): which psychologist proposed the 'Triarchic Theory of Intelligence' comprising analytical, creative, and practical intelligence?",
+        "opts": [
+          "Robert J. Sternberg",
+          "Howard Gardner",
+          "Louis Thurstone",
+          "Alfred Binet"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education study (question 82): who proposed the theory of 'Multiple Intelligences' (such as linguistic, logical-mathematical, spatial, musical, bodily-kinesthetic, interpersonal, intrapersonal, and naturalist)?",
+        "opts": [
+          "Howard Gardner",
+          "Charles Spearman",
+          "Lewis Terman",
+          "Raymond Cattell"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education study (question 83): in Charles Spearman's two-factor theory of intelligence, what do 'g' and 's' represent?",
+        "opts": [
+          "'g' is general mental ability and 's' represents specific task-related abilities",
+          "'g' is grading and 's' is syllabus",
+          "'g' is growth and 's' is stamina",
+          "'g' is grammar and 's' is speech"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education study (question 84): what does 'IQ' (Intelligence Quotient) formula in classical mental testing express?",
+        "opts": [
+          "(Mental Age / Chronological Age) × 100",
+          "(Chronological Age / Mental Age) × 100",
+          "(Raw Score + Age) × 10",
+          "(Percentile × 100) / Age"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education study (question 85): which projective test uses ten inkblot cards to explore personality dynamics and perception?",
+        "opts": [
+          "Rorschach Inkblot Test",
+          "Raven's Progressive Matrices",
+          "WAIS",
+          "Snellen Chart"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education study (question 86): which test is a well-known non-verbal / culture-fair measure of fluid/abstract reasoning using geometric patterns?",
+        "opts": [
+          "Raven's Progressive Matrices",
+          "Thematic Apperception Test (TAT)",
+          "MMPI",
+          "Stanford-Binet alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education study (question 87): in educational guidance, what is the key difference between 'Guidance' and 'Counselling'?",
+        "opts": [
+          "Guidance is a broader ongoing process helping individuals make choices and adjustments, while counselling is a deeper, more focused one-to-one helping relationship addressing personal/emotional/decision concerns",
+          "Guidance is only for teachers and counselling is only for doctors",
+          "Both mean administering IQ tests",
+          "Guidance never involves career or educational choice"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education study (question 88): what is 'Directive' vs. 'Non-Directive' (Client-Centered) counselling primarily associated with?",
+        "opts": [
+          "E.G. Williamson (directive/eclectic traditions) and Carl Rogers (non-directive / person-centered counselling)",
+          "Sigmund Freud and Ivan Pavlov",
+          "John Dewey and Maria Montessori",
+          "Radhakrishnan and Mudaliar"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education study (question 89): in mental health and school psychology, what is 'Defense Mechanism' (such as projection, rationalization, or sublimation) associated with?",
+        "opts": [
+          "Psychodynamic theory (initiated by Sigmund Freud and elaborated by Anna Freud)",
+          "Classical conditioning",
+          "Gestalt closure",
+          "Operant shaping"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education study (question 90): what does 'Reliability' of a psychological or educational test mean?",
+        "opts": [
+          "Consistency, stability, or repeatability of test scores across time, items, or scorers",
+          "Whether the test measures what it claims to measure",
+          "Whether the test is printed in color",
+          "Whether all students score 100%"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "10": [
+      {
+        "q": "In UGC NET Education study (question 91): in educational research, what is the difference between 'Type I Error' (α) and 'Type II Error' (β)?",
+        "opts": [
+          "Type I error is rejecting a true null hypothesis (false positive), while Type II error is failing to reject a false null hypothesis (false negative)",
+          "Type I is using mean and Type II is using median",
+          "Both mean making a calculation mistake with a calculator",
+          "Type I applies only to qualitative interviews"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education study (question 92): which measure of central tendency is least affected by extreme outlier scores in a skewed distribution?",
+        "opts": [
+          "Median",
+          "Mean",
+          "Range",
+          "Variance"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education study (question 93): in descriptive statistics, what does 'Standard Deviation' measure?",
+        "opts": [
+          "The dispersion or spread of scores around the mean in the same units as the data",
+          "The highest single score minus the lowest score alone",
+          "The total number of test items",
+          "The correlation coefficient"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education study (question 94): which scale of measurement has a true/absolute zero point where zero means complete absence of the attribute (such as physical weight or reaction time)?",
+        "opts": [
+          "Ratio scale",
+          "Nominal scale",
+          "Ordinal scale",
+          "Interval scale"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education study (question 95): which educational commission in post-independence India (1948–49) focused primarily on university and higher education reform?",
+        "opts": [
+          "University Education Commission (Radhakrishnan Commission, 1948–49)",
+          "Kothari Commission (1964–66)",
+          "Hunter Commission (1882)",
+          "Hartog Committee (1929)"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education study (question 96): which commission (1952–53) examined secondary education in India and recommended diversification of courses and multipurpose schools?",
+        "opts": [
+          "Secondary Education Commission (Mudaliar Commission, 1952–53)",
+          "Radhakrishnan Commission",
+          "Sargent Plan",
+          "Zakir Husain Committee"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education study (question 97): which landmark commission (1964–66) surveyed the entire spectrum of Indian education and emphasized 'Education and National Development', common school system, and work experience?",
+        "opts": [
+          "Indian Education Commission (Kothari Commission, 1964–66)",
+          "Hunter Commission",
+          "Wood's Despatch",
+          "Hartog Committee"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education study (question 98): in curriculum theory, what is the difference between 'Tyler's Objectives Model' and 'Stenhouse's Process Model'?",
+        "opts": [
+          "Tyler's model starts with clearly defined behavioral objectives, selection/organization of learning experiences, and evaluation, whereas Stenhouse emphasizes worthwhile principles, inquiry, and classroom processes",
+          "Both reject any curriculum planning",
+          "Tyler's model applies only to sports",
+          "Stenhouse's model is a statistical formula"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education study (question 99): in Bloom's revised cognitive taxonomy, which sequence correctly orders thinking skills from lower-order to higher-order?",
+        "opts": [
+          "Remember -> Understand -> Apply -> Analyze -> Evaluate -> Create",
+          "Create -> Evaluate -> Analyze -> Apply -> Understand -> Remember",
+          "Evaluate -> Remember -> Create -> Apply",
+          "Understand -> Create -> Remember -> Analyze"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education study (question 100): what is the core difference between 'Formative Assessment' and 'Summative Assessment'?",
+        "opts": [
+          "Formative assessment occurs during learning to guide feedback and improvement, whereas summative assessment evaluates achievement at the end of a unit/course/term",
+          "Formative assessment never gives feedback and summative assessment happens every minute",
+          "Both are conducted only after graduation",
+          "Formative assessment is only oral and summative is only drawing"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "11": [
+      {
+        "q": "In UGC NET Education study (question 101): which Indian philosophical school is based on the doctrine of 'Neti, Neti' (Not this, Not this) and non-dualistic consciousness (Advaita)?",
+        "opts": [
+          "Advaita Vedanta (Adi Shankara)",
+          "Samkhya",
+          "Nyaya",
+          "Mimamsa"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education study (question 102): in Samkhya philosophy, what are the two ultimate realities that explain cosmic evolution?",
+        "opts": [
+          "Purusha (consciousness) and Prakriti (primordial matter)",
+          "Atman and Maya",
+          "Sattva and Asat",
+          "Jiva and Ajiva"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education study (question 103): which three Gunas constitute 'Prakriti' in Samkhya philosophy?",
+        "opts": [
+          "Sattva, Rajas, and Tamas",
+          "Dharma, Artha, and Kama",
+          "Shraddha, Virya, and Smriti",
+          "Sat, Chit, and Ananda"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education study (question 104): which school of Indian philosophy places special emphasis on valid means of knowledge ('Pramanas': Pratyaksha, Anumana, Upamana, Shabda)?",
+        "opts": [
+          "Nyaya philosophy (Gautama)",
+          "Charvaka philosophy",
+          "Ajivika philosophy",
+          "Jaina Syadvada"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education study (question 105): in Yoga philosophy (Patanjali), what does 'Chitta-Vritti-Nirodha' refer to?",
+        "opts": [
+          "Restraining or calming the fluctuations/modifications of the mind",
+          "Memorizing Vedic hymns",
+          "Performing fire sacrifices",
+          "Debating logic in assemblies"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education study (question 106): in Buddhism, what are the 'Four Noble Truths' (Chatvari Arya Satyani) centered on?",
+        "opts": [
+          "Suffering (Dukkha), its cause (Samudaya), its cessation (Nirodha), and the eightfold path leading to cessation (Magga)",
+          "Four varnas, four ashramas, four Vedas, and four purusharthas",
+          "Four yugas of cosmic time",
+          "Four Buddhist councils"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education study (question 107): in Jainism, what does the doctrine of 'Anekantavada' emphasize?",
+        "opts": [
+          "Reality is complex and many-sided, so no single partial viewpoint captures the whole truth",
+          "Only material atoms exist and consciousness is an illusion",
+          "Destiny is fixed with zero human effort",
+          "Only rituals lead to liberation"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education study (question 108): which Western educational philosophy emphasizes timeless truth, classic works, and disciplined mental training of rational faculties?",
+        "opts": [
+          "Perennialism",
+          "Reconstructionism",
+          "Existentialism",
+          "Romanticism"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education study (question 109): which philosophy holds that reality is in constant change, truth is tested by practical consequences, and education should foster problem-solving and democratic experience?",
+        "opts": [
+          "Pragmatism (associated with John Dewey, William James, and Charles Sanders Peirce)",
+          "Idealism",
+          "Perennialism",
+          "Essentialism"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education study (question 110): which philosophy stresses individual freedom, authentic choice, subjective existence, and personal responsibility in learning?",
+        "opts": [
+          "Existentialism (associated with Kierkegaard, Sartre, and Jaspers)",
+          "Behaviorism",
+          "Essentialism",
+          "Positivism"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "12": [
+      {
+        "q": "In UGC NET Education study (question 111): who defined education as 'the socialization of the younger generation' and examined its role in social solidarity and moral integration?",
+        "opts": [
+          "Émile Durkheim",
+          "Jean Piaget",
+          "Ivan Pavlov",
+          "B.F. Skinner"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education study (question 112): what is the distinction between 'Social Mobility' and 'Social Stratification' in educational sociology?",
+        "opts": [
+          "Social stratification is hierarchical ranking of groups in society, while social mobility is movement of individuals/groups up or down that hierarchy",
+          "Both mean identical school grading systems",
+          "Social mobility means banning schools",
+          "Social stratification means only rural literacy"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education study (question 113): in sociology of education, what is meant by the 'Hidden Curriculum'?",
+        "opts": [
+          "Unwritten norms, values, routines, power relations, and expectations transmitted through school culture beyond formal syllabi",
+          "Secret exam question papers",
+          "A textbook kept in the principal's office",
+          "Extracurricular sports rules alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education study (question 114): which concept did Pierre Bourdieu use to explain how cultural habits, language, and credentials advantage certain social classes in education?",
+        "opts": [
+          "Cultural capital (alongside social and economic capital)",
+          "Classical conditioning",
+          "Zone of proximal development",
+          "Operant reinforcement"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education study (question 115): what is 'Cultural Lag', a term coined by William F. Ogburn?",
+        "opts": [
+          "When material/technological changes occur faster than adaptive changes in non-material culture, values, laws, or institutions",
+          "Delay in printing textbooks",
+          "A student arriving late to class",
+          "Lower marks in mathematics"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education study (question 116): in educational sociology, what is 'Sanskritization' (a concept analyzed by M.N. Srinivas)?",
+        "opts": [
+          "A process by which lower or middle castes/groups adopt customs, rituals, or lifestyles of higher/dominant castes to claim upward social status",
+          "Translating all English books into Sanskrit",
+          "Abolishing village panchayats",
+          "Building only Sanskrit universities"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education study (question 117): how does 'Secularism' in Indian education function according to constitutional principles?",
+        "opts": [
+          "Equal respect and neutrality of the state toward all religions without favoring or discriminating against any faith in public institutions",
+          "Banning all religious festivals in private homes",
+          "Making one religion compulsory in government schools",
+          "Eliminating moral ethics from education"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education study (question 118): what is 'Socialization' in the context of child and adolescent development?",
+        "opts": [
+          "The lifelong process by which individuals learn social norms, roles, values, language, and behaviors of their culture",
+          "Memorizing historical dates alone",
+          "Taking an IQ test",
+          "Isolating children from peers"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education study (question 119): which two major agencies of socialization operate alongside family and peer groups in shaping learners?",
+        "opts": [
+          "Schools/educational institutions and media/community institutions",
+          "Only banks and courts",
+          "Only railways and post offices",
+          "Only factories"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education study (question 120): why is 'Inclusive Education' important from a sociological and human-rights perspective?",
+        "opts": [
+          "It ensures learners with diverse abilities, backgrounds, and needs participate meaningfully in shared classrooms with appropriate support rather than facing exclusion",
+          "It segregates students permanently by test scores",
+          "It removes all teaching aids",
+          "It applies only to higher education"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "13": [
+      {
+        "q": "In UGC NET Education study (question 121): in Ivan Pavlov's classical conditioning experiment, what is the salivating response to the conditioned stimulus (bell) after pairing called?",
+        "opts": [
+          "Conditioned Response (CR)",
+          "Unconditioned Stimulus (UCS)",
+          "Unconditioned Response (UCR)",
+          "Spontaneous recovery of UCS"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education study (question 122): which psychologist formulated the 'Laws of Exercise, Effect, and Readiness' through trial-and-error learning experiments?",
+        "opts": [
+          "Edward L. Thorndike",
+          "Kurt Lewin",
+          "Albert Bandura",
+          "Jerome Bruner"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education study (question 123): in B.F. Skinner's operant conditioning, what does 'Negative Reinforcement' mean?",
+        "opts": [
+          "Strengthening a desired behavior by removing or avoiding an aversive/unpleasant stimulus",
+          "Punishing a student with scolding to weaken behavior",
+          "Ignoring a student completely",
+          "Giving a surprise quiz"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education study (question 124): how does 'Punishment' differ functionally from 'Negative Reinforcement' in operant conditioning?",
+        "opts": [
+          "Punishment aims to weaken or suppress a behavior, whereas negative reinforcement strengthens a behavior by removing an aversive condition",
+          "Both always increase behavior",
+          "Punishment is a reward and negative reinforcement is a penalty",
+          "There is no functional difference"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education study (question 125): which psychologist is best known for 'Social Cognitive Theory' and 'Observational Learning' (modeling, self-efficacy, and Bobo doll studies)?",
+        "opts": [
+          "Albert Bandura",
+          "Ivan Pavlov",
+          "John B. Watson",
+          "Clark Hull"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education study (question 126): in Jean Piaget's theory of cognitive development, what is 'Assimilation' vs. 'Accommodation'?",
+        "opts": [
+          "Assimilation fits new experiences into existing mental schemas, while accommodation modifies existing schemas when new information does not fit",
+          "Both mean forgetting old memories",
+          "Assimilation is physical growth and accommodation is language",
+          "Neither relates to schemas"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education study (question 127): during which stage of Piaget's cognitive development do children typically develop 'Object Permanence'?",
+        "opts": [
+          "Sensorimotor stage (birth to ~2 years)",
+          "Formal operational stage",
+          "Preoperational stage only",
+          "Concrete operational stage only"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education study (question 128): which Piagetian stage is marked by logical thinking about concrete events, conservation, and reversibility, though abstract hypothetical reasoning is still maturing?",
+        "opts": [
+          "Concrete operational stage (~7–11 years)",
+          "Sensorimotor stage",
+          "Preoperational stage",
+          "Infancy"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education study (question 129): which psychologist emphasized social interaction, language, culture, and the 'Zone of Proximal Development (ZPD)' and 'Scaffolding'?",
+        "opts": [
+          "Lev Vygotsky",
+          "Sigmund Freud",
+          "B.F. Skinner",
+          "Carl Rogers"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education study (question 130): in Carl Rogers' humanistic psychology, what does 'Unconditional Positive Regard' in a learning environment foster?",
+        "opts": [
+          "Acceptance, psychological safety, trust, and self-directed growth in the learner",
+          "Rigid rote memorization under fear",
+          "Comparison and humiliation",
+          "Strict mechanical conditioning"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "14": [
+      {
+        "q": "In UGC NET Education study (question 131): which psychologist proposed the 'Triarchic Theory of Intelligence' comprising analytical, creative, and practical intelligence?",
+        "opts": [
+          "Robert J. Sternberg",
+          "Howard Gardner",
+          "Louis Thurstone",
+          "Alfred Binet"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education study (question 132): who proposed the theory of 'Multiple Intelligences' (such as linguistic, logical-mathematical, spatial, musical, bodily-kinesthetic, interpersonal, intrapersonal, and naturalist)?",
+        "opts": [
+          "Howard Gardner",
+          "Charles Spearman",
+          "Lewis Terman",
+          "Raymond Cattell"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education study (question 133): in Charles Spearman's two-factor theory of intelligence, what do 'g' and 's' represent?",
+        "opts": [
+          "'g' is general mental ability and 's' represents specific task-related abilities",
+          "'g' is grading and 's' is syllabus",
+          "'g' is growth and 's' is stamina",
+          "'g' is grammar and 's' is speech"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education study (question 134): what does 'IQ' (Intelligence Quotient) formula in classical mental testing express?",
+        "opts": [
+          "(Mental Age / Chronological Age) × 100",
+          "(Chronological Age / Mental Age) × 100",
+          "(Raw Score + Age) × 10",
+          "(Percentile × 100) / Age"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education study (question 135): which projective test uses ten inkblot cards to explore personality dynamics and perception?",
+        "opts": [
+          "Rorschach Inkblot Test",
+          "Raven's Progressive Matrices",
+          "WAIS",
+          "Snellen Chart"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education study (question 136): which test is a well-known non-verbal / culture-fair measure of fluid/abstract reasoning using geometric patterns?",
+        "opts": [
+          "Raven's Progressive Matrices",
+          "Thematic Apperception Test (TAT)",
+          "MMPI",
+          "Stanford-Binet alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education study (question 137): in educational guidance, what is the key difference between 'Guidance' and 'Counselling'?",
+        "opts": [
+          "Guidance is a broader ongoing process helping individuals make choices and adjustments, while counselling is a deeper, more focused one-to-one helping relationship addressing personal/emotional/decision concerns",
+          "Guidance is only for teachers and counselling is only for doctors",
+          "Both mean administering IQ tests",
+          "Guidance never involves career or educational choice"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education study (question 138): what is 'Directive' vs. 'Non-Directive' (Client-Centered) counselling primarily associated with?",
+        "opts": [
+          "E.G. Williamson (directive/eclectic traditions) and Carl Rogers (non-directive / person-centered counselling)",
+          "Sigmund Freud and Ivan Pavlov",
+          "John Dewey and Maria Montessori",
+          "Radhakrishnan and Mudaliar"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education study (question 139): in mental health and school psychology, what is 'Defense Mechanism' (such as projection, rationalization, or sublimation) associated with?",
+        "opts": [
+          "Psychodynamic theory (initiated by Sigmund Freud and elaborated by Anna Freud)",
+          "Classical conditioning",
+          "Gestalt closure",
+          "Operant shaping"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education study (question 140): what does 'Reliability' of a psychological or educational test mean?",
+        "opts": [
+          "Consistency, stability, or repeatability of test scores across time, items, or scorers",
+          "Whether the test measures what it claims to measure",
+          "Whether the test is printed in color",
+          "Whether all students score 100%"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "15": [
+      {
+        "q": "In UGC NET Education study (question 141): in educational research, what is the difference between 'Type I Error' (α) and 'Type II Error' (β)?",
+        "opts": [
+          "Type I error is rejecting a true null hypothesis (false positive), while Type II error is failing to reject a false null hypothesis (false negative)",
+          "Type I is using mean and Type II is using median",
+          "Both mean making a calculation mistake with a calculator",
+          "Type I applies only to qualitative interviews"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education study (question 142): which measure of central tendency is least affected by extreme outlier scores in a skewed distribution?",
+        "opts": [
+          "Median",
+          "Mean",
+          "Range",
+          "Variance"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education study (question 143): in descriptive statistics, what does 'Standard Deviation' measure?",
+        "opts": [
+          "The dispersion or spread of scores around the mean in the same units as the data",
+          "The highest single score minus the lowest score alone",
+          "The total number of test items",
+          "The correlation coefficient"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education study (question 144): which scale of measurement has a true/absolute zero point where zero means complete absence of the attribute (such as physical weight or reaction time)?",
+        "opts": [
+          "Ratio scale",
+          "Nominal scale",
+          "Ordinal scale",
+          "Interval scale"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education study (question 145): which educational commission in post-independence India (1948–49) focused primarily on university and higher education reform?",
+        "opts": [
+          "University Education Commission (Radhakrishnan Commission, 1948–49)",
+          "Kothari Commission (1964–66)",
+          "Hunter Commission (1882)",
+          "Hartog Committee (1929)"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education study (question 146): which commission (1952–53) examined secondary education in India and recommended diversification of courses and multipurpose schools?",
+        "opts": [
+          "Secondary Education Commission (Mudaliar Commission, 1952–53)",
+          "Radhakrishnan Commission",
+          "Sargent Plan",
+          "Zakir Husain Committee"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education study (question 147): which landmark commission (1964–66) surveyed the entire spectrum of Indian education and emphasized 'Education and National Development', common school system, and work experience?",
+        "opts": [
+          "Indian Education Commission (Kothari Commission, 1964–66)",
+          "Hunter Commission",
+          "Wood's Despatch",
+          "Hartog Committee"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education study (question 148): in curriculum theory, what is the difference between 'Tyler's Objectives Model' and 'Stenhouse's Process Model'?",
+        "opts": [
+          "Tyler's model starts with clearly defined behavioral objectives, selection/organization of learning experiences, and evaluation, whereas Stenhouse emphasizes worthwhile principles, inquiry, and classroom processes",
+          "Both reject any curriculum planning",
+          "Tyler's model applies only to sports",
+          "Stenhouse's model is a statistical formula"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education study (question 149): in Bloom's revised cognitive taxonomy, which sequence correctly orders thinking skills from lower-order to higher-order?",
+        "opts": [
+          "Remember -> Understand -> Apply -> Analyze -> Evaluate -> Create",
+          "Create -> Evaluate -> Analyze -> Apply -> Understand -> Remember",
+          "Evaluate -> Remember -> Create -> Apply",
+          "Understand -> Create -> Remember -> Analyze"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education study (question 150): what is the core difference between 'Formative Assessment' and 'Summative Assessment'?",
+        "opts": [
+          "Formative assessment occurs during learning to guide feedback and improvement, whereas summative assessment evaluates achievement at the end of a unit/course/term",
+          "Formative assessment never gives feedback and summative assessment happens every minute",
+          "Both are conducted only after graduation",
+          "Formative assessment is only oral and summative is only drawing"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "16": [
+      {
+        "q": "In UGC NET Education study (question 151): which Indian philosophical school is based on the doctrine of 'Neti, Neti' (Not this, Not this) and non-dualistic consciousness (Advaita)?",
+        "opts": [
+          "Advaita Vedanta (Adi Shankara)",
+          "Samkhya",
+          "Nyaya",
+          "Mimamsa"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education study (question 152): in Samkhya philosophy, what are the two ultimate realities that explain cosmic evolution?",
+        "opts": [
+          "Purusha (consciousness) and Prakriti (primordial matter)",
+          "Atman and Maya",
+          "Sattva and Asat",
+          "Jiva and Ajiva"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education study (question 153): which three Gunas constitute 'Prakriti' in Samkhya philosophy?",
+        "opts": [
+          "Sattva, Rajas, and Tamas",
+          "Dharma, Artha, and Kama",
+          "Shraddha, Virya, and Smriti",
+          "Sat, Chit, and Ananda"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education study (question 154): which school of Indian philosophy places special emphasis on valid means of knowledge ('Pramanas': Pratyaksha, Anumana, Upamana, Shabda)?",
+        "opts": [
+          "Nyaya philosophy (Gautama)",
+          "Charvaka philosophy",
+          "Ajivika philosophy",
+          "Jaina Syadvada"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education study (question 155): in Yoga philosophy (Patanjali), what does 'Chitta-Vritti-Nirodha' refer to?",
+        "opts": [
+          "Restraining or calming the fluctuations/modifications of the mind",
+          "Memorizing Vedic hymns",
+          "Performing fire sacrifices",
+          "Debating logic in assemblies"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education study (question 156): in Buddhism, what are the 'Four Noble Truths' (Chatvari Arya Satyani) centered on?",
+        "opts": [
+          "Suffering (Dukkha), its cause (Samudaya), its cessation (Nirodha), and the eightfold path leading to cessation (Magga)",
+          "Four varnas, four ashramas, four Vedas, and four purusharthas",
+          "Four yugas of cosmic time",
+          "Four Buddhist councils"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education study (question 157): in Jainism, what does the doctrine of 'Anekantavada' emphasize?",
+        "opts": [
+          "Reality is complex and many-sided, so no single partial viewpoint captures the whole truth",
+          "Only material atoms exist and consciousness is an illusion",
+          "Destiny is fixed with zero human effort",
+          "Only rituals lead to liberation"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education study (question 158): which Western educational philosophy emphasizes timeless truth, classic works, and disciplined mental training of rational faculties?",
+        "opts": [
+          "Perennialism",
+          "Reconstructionism",
+          "Existentialism",
+          "Romanticism"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education study (question 159): which philosophy holds that reality is in constant change, truth is tested by practical consequences, and education should foster problem-solving and democratic experience?",
+        "opts": [
+          "Pragmatism (associated with John Dewey, William James, and Charles Sanders Peirce)",
+          "Idealism",
+          "Perennialism",
+          "Essentialism"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education study (question 160): which philosophy stresses individual freedom, authentic choice, subjective existence, and personal responsibility in learning?",
+        "opts": [
+          "Existentialism (associated with Kierkegaard, Sartre, and Jaspers)",
+          "Behaviorism",
+          "Essentialism",
+          "Positivism"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "17": [
+      {
+        "q": "In UGC NET Education study (question 161): who defined education as 'the socialization of the younger generation' and examined its role in social solidarity and moral integration?",
+        "opts": [
+          "Émile Durkheim",
+          "Jean Piaget",
+          "Ivan Pavlov",
+          "B.F. Skinner"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education study (question 162): what is the distinction between 'Social Mobility' and 'Social Stratification' in educational sociology?",
+        "opts": [
+          "Social stratification is hierarchical ranking of groups in society, while social mobility is movement of individuals/groups up or down that hierarchy",
+          "Both mean identical school grading systems",
+          "Social mobility means banning schools",
+          "Social stratification means only rural literacy"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education study (question 163): in sociology of education, what is meant by the 'Hidden Curriculum'?",
+        "opts": [
+          "Unwritten norms, values, routines, power relations, and expectations transmitted through school culture beyond formal syllabi",
+          "Secret exam question papers",
+          "A textbook kept in the principal's office",
+          "Extracurricular sports rules alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education study (question 164): which concept did Pierre Bourdieu use to explain how cultural habits, language, and credentials advantage certain social classes in education?",
+        "opts": [
+          "Cultural capital (alongside social and economic capital)",
+          "Classical conditioning",
+          "Zone of proximal development",
+          "Operant reinforcement"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education study (question 165): what is 'Cultural Lag', a term coined by William F. Ogburn?",
+        "opts": [
+          "When material/technological changes occur faster than adaptive changes in non-material culture, values, laws, or institutions",
+          "Delay in printing textbooks",
+          "A student arriving late to class",
+          "Lower marks in mathematics"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education study (question 166): in educational sociology, what is 'Sanskritization' (a concept analyzed by M.N. Srinivas)?",
+        "opts": [
+          "A process by which lower or middle castes/groups adopt customs, rituals, or lifestyles of higher/dominant castes to claim upward social status",
+          "Translating all English books into Sanskrit",
+          "Abolishing village panchayats",
+          "Building only Sanskrit universities"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education study (question 167): how does 'Secularism' in Indian education function according to constitutional principles?",
+        "opts": [
+          "Equal respect and neutrality of the state toward all religions without favoring or discriminating against any faith in public institutions",
+          "Banning all religious festivals in private homes",
+          "Making one religion compulsory in government schools",
+          "Eliminating moral ethics from education"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education study (question 168): what is 'Socialization' in the context of child and adolescent development?",
+        "opts": [
+          "The lifelong process by which individuals learn social norms, roles, values, language, and behaviors of their culture",
+          "Memorizing historical dates alone",
+          "Taking an IQ test",
+          "Isolating children from peers"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education study (question 169): which two major agencies of socialization operate alongside family and peer groups in shaping learners?",
+        "opts": [
+          "Schools/educational institutions and media/community institutions",
+          "Only banks and courts",
+          "Only railways and post offices",
+          "Only factories"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education study (question 170): why is 'Inclusive Education' important from a sociological and human-rights perspective?",
+        "opts": [
+          "It ensures learners with diverse abilities, backgrounds, and needs participate meaningfully in shared classrooms with appropriate support rather than facing exclusion",
+          "It segregates students permanently by test scores",
+          "It removes all teaching aids",
+          "It applies only to higher education"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "18": [
+      {
+        "q": "In UGC NET Education study (question 171): in Ivan Pavlov's classical conditioning experiment, what is the salivating response to the conditioned stimulus (bell) after pairing called?",
+        "opts": [
+          "Conditioned Response (CR)",
+          "Unconditioned Stimulus (UCS)",
+          "Unconditioned Response (UCR)",
+          "Spontaneous recovery of UCS"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education study (question 172): which psychologist formulated the 'Laws of Exercise, Effect, and Readiness' through trial-and-error learning experiments?",
+        "opts": [
+          "Edward L. Thorndike",
+          "Kurt Lewin",
+          "Albert Bandura",
+          "Jerome Bruner"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education study (question 173): in B.F. Skinner's operant conditioning, what does 'Negative Reinforcement' mean?",
+        "opts": [
+          "Strengthening a desired behavior by removing or avoiding an aversive/unpleasant stimulus",
+          "Punishing a student with scolding to weaken behavior",
+          "Ignoring a student completely",
+          "Giving a surprise quiz"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education study (question 174): how does 'Punishment' differ functionally from 'Negative Reinforcement' in operant conditioning?",
+        "opts": [
+          "Punishment aims to weaken or suppress a behavior, whereas negative reinforcement strengthens a behavior by removing an aversive condition",
+          "Both always increase behavior",
+          "Punishment is a reward and negative reinforcement is a penalty",
+          "There is no functional difference"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education study (question 175): which psychologist is best known for 'Social Cognitive Theory' and 'Observational Learning' (modeling, self-efficacy, and Bobo doll studies)?",
+        "opts": [
+          "Albert Bandura",
+          "Ivan Pavlov",
+          "John B. Watson",
+          "Clark Hull"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education study (question 176): in Jean Piaget's theory of cognitive development, what is 'Assimilation' vs. 'Accommodation'?",
+        "opts": [
+          "Assimilation fits new experiences into existing mental schemas, while accommodation modifies existing schemas when new information does not fit",
+          "Both mean forgetting old memories",
+          "Assimilation is physical growth and accommodation is language",
+          "Neither relates to schemas"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education study (question 177): during which stage of Piaget's cognitive development do children typically develop 'Object Permanence'?",
+        "opts": [
+          "Sensorimotor stage (birth to ~2 years)",
+          "Formal operational stage",
+          "Preoperational stage only",
+          "Concrete operational stage only"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education study (question 178): which Piagetian stage is marked by logical thinking about concrete events, conservation, and reversibility, though abstract hypothetical reasoning is still maturing?",
+        "opts": [
+          "Concrete operational stage (~7–11 years)",
+          "Sensorimotor stage",
+          "Preoperational stage",
+          "Infancy"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education study (question 179): which psychologist emphasized social interaction, language, culture, and the 'Zone of Proximal Development (ZPD)' and 'Scaffolding'?",
+        "opts": [
+          "Lev Vygotsky",
+          "Sigmund Freud",
+          "B.F. Skinner",
+          "Carl Rogers"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education study (question 180): in Carl Rogers' humanistic psychology, what does 'Unconditional Positive Regard' in a learning environment foster?",
+        "opts": [
+          "Acceptance, psychological safety, trust, and self-directed growth in the learner",
+          "Rigid rote memorization under fear",
+          "Comparison and humiliation",
+          "Strict mechanical conditioning"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "19": [
+      {
+        "q": "In UGC NET Education study (question 181): which psychologist proposed the 'Triarchic Theory of Intelligence' comprising analytical, creative, and practical intelligence?",
+        "opts": [
+          "Robert J. Sternberg",
+          "Howard Gardner",
+          "Louis Thurstone",
+          "Alfred Binet"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education study (question 182): who proposed the theory of 'Multiple Intelligences' (such as linguistic, logical-mathematical, spatial, musical, bodily-kinesthetic, interpersonal, intrapersonal, and naturalist)?",
+        "opts": [
+          "Howard Gardner",
+          "Charles Spearman",
+          "Lewis Terman",
+          "Raymond Cattell"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education study (question 183): in Charles Spearman's two-factor theory of intelligence, what do 'g' and 's' represent?",
+        "opts": [
+          "'g' is general mental ability and 's' represents specific task-related abilities",
+          "'g' is grading and 's' is syllabus",
+          "'g' is growth and 's' is stamina",
+          "'g' is grammar and 's' is speech"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education study (question 184): what does 'IQ' (Intelligence Quotient) formula in classical mental testing express?",
+        "opts": [
+          "(Mental Age / Chronological Age) × 100",
+          "(Chronological Age / Mental Age) × 100",
+          "(Raw Score + Age) × 10",
+          "(Percentile × 100) / Age"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education study (question 185): which projective test uses ten inkblot cards to explore personality dynamics and perception?",
+        "opts": [
+          "Rorschach Inkblot Test",
+          "Raven's Progressive Matrices",
+          "WAIS",
+          "Snellen Chart"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education study (question 186): which test is a well-known non-verbal / culture-fair measure of fluid/abstract reasoning using geometric patterns?",
+        "opts": [
+          "Raven's Progressive Matrices",
+          "Thematic Apperception Test (TAT)",
+          "MMPI",
+          "Stanford-Binet alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education study (question 187): in educational guidance, what is the key difference between 'Guidance' and 'Counselling'?",
+        "opts": [
+          "Guidance is a broader ongoing process helping individuals make choices and adjustments, while counselling is a deeper, more focused one-to-one helping relationship addressing personal/emotional/decision concerns",
+          "Guidance is only for teachers and counselling is only for doctors",
+          "Both mean administering IQ tests",
+          "Guidance never involves career or educational choice"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education study (question 188): what is 'Directive' vs. 'Non-Directive' (Client-Centered) counselling primarily associated with?",
+        "opts": [
+          "E.G. Williamson (directive/eclectic traditions) and Carl Rogers (non-directive / person-centered counselling)",
+          "Sigmund Freud and Ivan Pavlov",
+          "John Dewey and Maria Montessori",
+          "Radhakrishnan and Mudaliar"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education study (question 189): in mental health and school psychology, what is 'Defense Mechanism' (such as projection, rationalization, or sublimation) associated with?",
+        "opts": [
+          "Psychodynamic theory (initiated by Sigmund Freud and elaborated by Anna Freud)",
+          "Classical conditioning",
+          "Gestalt closure",
+          "Operant shaping"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education study (question 190): what does 'Reliability' of a psychological or educational test mean?",
+        "opts": [
+          "Consistency, stability, or repeatability of test scores across time, items, or scorers",
+          "Whether the test measures what it claims to measure",
+          "Whether the test is printed in color",
+          "Whether all students score 100%"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "20": [
+      {
+        "q": "In UGC NET Education study (question 191): in educational research, what is the difference between 'Type I Error' (α) and 'Type II Error' (β)?",
+        "opts": [
+          "Type I error is rejecting a true null hypothesis (false positive), while Type II error is failing to reject a false null hypothesis (false negative)",
+          "Type I is using mean and Type II is using median",
+          "Both mean making a calculation mistake with a calculator",
+          "Type I applies only to qualitative interviews"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education study (question 192): which measure of central tendency is least affected by extreme outlier scores in a skewed distribution?",
+        "opts": [
+          "Median",
+          "Mean",
+          "Range",
+          "Variance"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education study (question 193): in descriptive statistics, what does 'Standard Deviation' measure?",
+        "opts": [
+          "The dispersion or spread of scores around the mean in the same units as the data",
+          "The highest single score minus the lowest score alone",
+          "The total number of test items",
+          "The correlation coefficient"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education study (question 194): which scale of measurement has a true/absolute zero point where zero means complete absence of the attribute (such as physical weight or reaction time)?",
+        "opts": [
+          "Ratio scale",
+          "Nominal scale",
+          "Ordinal scale",
+          "Interval scale"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education study (question 195): which educational commission in post-independence India (1948–49) focused primarily on university and higher education reform?",
+        "opts": [
+          "University Education Commission (Radhakrishnan Commission, 1948–49)",
+          "Kothari Commission (1964–66)",
+          "Hunter Commission (1882)",
+          "Hartog Committee (1929)"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education study (question 196): which commission (1952–53) examined secondary education in India and recommended diversification of courses and multipurpose schools?",
+        "opts": [
+          "Secondary Education Commission (Mudaliar Commission, 1952–53)",
+          "Radhakrishnan Commission",
+          "Sargent Plan",
+          "Zakir Husain Committee"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education study (question 197): which landmark commission (1964–66) surveyed the entire spectrum of Indian education and emphasized 'Education and National Development', common school system, and work experience?",
+        "opts": [
+          "Indian Education Commission (Kothari Commission, 1964–66)",
+          "Hunter Commission",
+          "Wood's Despatch",
+          "Hartog Committee"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education study (question 198): in curriculum theory, what is the difference between 'Tyler's Objectives Model' and 'Stenhouse's Process Model'?",
+        "opts": [
+          "Tyler's model starts with clearly defined behavioral objectives, selection/organization of learning experiences, and evaluation, whereas Stenhouse emphasizes worthwhile principles, inquiry, and classroom processes",
+          "Both reject any curriculum planning",
+          "Tyler's model applies only to sports",
+          "Stenhouse's model is a statistical formula"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education study (question 199): in Bloom's revised cognitive taxonomy, which sequence correctly orders thinking skills from lower-order to higher-order?",
+        "opts": [
+          "Remember -> Understand -> Apply -> Analyze -> Evaluate -> Create",
+          "Create -> Evaluate -> Analyze -> Apply -> Understand -> Remember",
+          "Evaluate -> Remember -> Create -> Apply",
+          "Understand -> Create -> Remember -> Analyze"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education study (question 200): what is the core difference between 'Formative Assessment' and 'Summative Assessment'?",
+        "opts": [
+          "Formative assessment occurs during learning to guide feedback and improvement, whereas summative assessment evaluates achievement at the end of a unit/course/term",
+          "Formative assessment never gives feedback and summative assessment happens every minute",
+          "Both are conducted only after graduation",
+          "Formative assessment is only oral and summative is only drawing"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "21": [
+      {
+        "q": "In UGC NET Education study (question 201): which Indian philosophical school is based on the doctrine of 'Neti, Neti' (Not this, Not this) and non-dualistic consciousness (Advaita)?",
+        "opts": [
+          "Advaita Vedanta (Adi Shankara)",
+          "Samkhya",
+          "Nyaya",
+          "Mimamsa"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education study (question 202): in Samkhya philosophy, what are the two ultimate realities that explain cosmic evolution?",
+        "opts": [
+          "Purusha (consciousness) and Prakriti (primordial matter)",
+          "Atman and Maya",
+          "Sattva and Asat",
+          "Jiva and Ajiva"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education study (question 203): which three Gunas constitute 'Prakriti' in Samkhya philosophy?",
+        "opts": [
+          "Sattva, Rajas, and Tamas",
+          "Dharma, Artha, and Kama",
+          "Shraddha, Virya, and Smriti",
+          "Sat, Chit, and Ananda"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education study (question 204): which school of Indian philosophy places special emphasis on valid means of knowledge ('Pramanas': Pratyaksha, Anumana, Upamana, Shabda)?",
+        "opts": [
+          "Nyaya philosophy (Gautama)",
+          "Charvaka philosophy",
+          "Ajivika philosophy",
+          "Jaina Syadvada"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education study (question 205): in Yoga philosophy (Patanjali), what does 'Chitta-Vritti-Nirodha' refer to?",
+        "opts": [
+          "Restraining or calming the fluctuations/modifications of the mind",
+          "Memorizing Vedic hymns",
+          "Performing fire sacrifices",
+          "Debating logic in assemblies"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education study (question 206): in Buddhism, what are the 'Four Noble Truths' (Chatvari Arya Satyani) centered on?",
+        "opts": [
+          "Suffering (Dukkha), its cause (Samudaya), its cessation (Nirodha), and the eightfold path leading to cessation (Magga)",
+          "Four varnas, four ashramas, four Vedas, and four purusharthas",
+          "Four yugas of cosmic time",
+          "Four Buddhist councils"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education study (question 207): in Jainism, what does the doctrine of 'Anekantavada' emphasize?",
+        "opts": [
+          "Reality is complex and many-sided, so no single partial viewpoint captures the whole truth",
+          "Only material atoms exist and consciousness is an illusion",
+          "Destiny is fixed with zero human effort",
+          "Only rituals lead to liberation"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education study (question 208): which Western educational philosophy emphasizes timeless truth, classic works, and disciplined mental training of rational faculties?",
+        "opts": [
+          "Perennialism",
+          "Reconstructionism",
+          "Existentialism",
+          "Romanticism"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education study (question 209): which philosophy holds that reality is in constant change, truth is tested by practical consequences, and education should foster problem-solving and democratic experience?",
+        "opts": [
+          "Pragmatism (associated with John Dewey, William James, and Charles Sanders Peirce)",
+          "Idealism",
+          "Perennialism",
+          "Essentialism"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education study (question 210): which philosophy stresses individual freedom, authentic choice, subjective existence, and personal responsibility in learning?",
+        "opts": [
+          "Existentialism (associated with Kierkegaard, Sartre, and Jaspers)",
+          "Behaviorism",
+          "Essentialism",
+          "Positivism"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "22": [
+      {
+        "q": "In UGC NET Education study (question 211): who defined education as 'the socialization of the younger generation' and examined its role in social solidarity and moral integration?",
+        "opts": [
+          "Émile Durkheim",
+          "Jean Piaget",
+          "Ivan Pavlov",
+          "B.F. Skinner"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education study (question 212): what is the distinction between 'Social Mobility' and 'Social Stratification' in educational sociology?",
+        "opts": [
+          "Social stratification is hierarchical ranking of groups in society, while social mobility is movement of individuals/groups up or down that hierarchy",
+          "Both mean identical school grading systems",
+          "Social mobility means banning schools",
+          "Social stratification means only rural literacy"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education study (question 213): in sociology of education, what is meant by the 'Hidden Curriculum'?",
+        "opts": [
+          "Unwritten norms, values, routines, power relations, and expectations transmitted through school culture beyond formal syllabi",
+          "Secret exam question papers",
+          "A textbook kept in the principal's office",
+          "Extracurricular sports rules alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education study (question 214): which concept did Pierre Bourdieu use to explain how cultural habits, language, and credentials advantage certain social classes in education?",
+        "opts": [
+          "Cultural capital (alongside social and economic capital)",
+          "Classical conditioning",
+          "Zone of proximal development",
+          "Operant reinforcement"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education study (question 215): what is 'Cultural Lag', a term coined by William F. Ogburn?",
+        "opts": [
+          "When material/technological changes occur faster than adaptive changes in non-material culture, values, laws, or institutions",
+          "Delay in printing textbooks",
+          "A student arriving late to class",
+          "Lower marks in mathematics"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education study (question 216): in educational sociology, what is 'Sanskritization' (a concept analyzed by M.N. Srinivas)?",
+        "opts": [
+          "A process by which lower or middle castes/groups adopt customs, rituals, or lifestyles of higher/dominant castes to claim upward social status",
+          "Translating all English books into Sanskrit",
+          "Abolishing village panchayats",
+          "Building only Sanskrit universities"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education study (question 217): how does 'Secularism' in Indian education function according to constitutional principles?",
+        "opts": [
+          "Equal respect and neutrality of the state toward all religions without favoring or discriminating against any faith in public institutions",
+          "Banning all religious festivals in private homes",
+          "Making one religion compulsory in government schools",
+          "Eliminating moral ethics from education"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education study (question 218): what is 'Socialization' in the context of child and adolescent development?",
+        "opts": [
+          "The lifelong process by which individuals learn social norms, roles, values, language, and behaviors of their culture",
+          "Memorizing historical dates alone",
+          "Taking an IQ test",
+          "Isolating children from peers"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education study (question 219): which two major agencies of socialization operate alongside family and peer groups in shaping learners?",
+        "opts": [
+          "Schools/educational institutions and media/community institutions",
+          "Only banks and courts",
+          "Only railways and post offices",
+          "Only factories"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education study (question 220): why is 'Inclusive Education' important from a sociological and human-rights perspective?",
+        "opts": [
+          "It ensures learners with diverse abilities, backgrounds, and needs participate meaningfully in shared classrooms with appropriate support rather than facing exclusion",
+          "It segregates students permanently by test scores",
+          "It removes all teaching aids",
+          "It applies only to higher education"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "23": [
+      {
+        "q": "In UGC NET Education study (question 221): in Ivan Pavlov's classical conditioning experiment, what is the salivating response to the conditioned stimulus (bell) after pairing called?",
+        "opts": [
+          "Conditioned Response (CR)",
+          "Unconditioned Stimulus (UCS)",
+          "Unconditioned Response (UCR)",
+          "Spontaneous recovery of UCS"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education study (question 222): which psychologist formulated the 'Laws of Exercise, Effect, and Readiness' through trial-and-error learning experiments?",
+        "opts": [
+          "Edward L. Thorndike",
+          "Kurt Lewin",
+          "Albert Bandura",
+          "Jerome Bruner"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education study (question 223): in B.F. Skinner's operant conditioning, what does 'Negative Reinforcement' mean?",
+        "opts": [
+          "Strengthening a desired behavior by removing or avoiding an aversive/unpleasant stimulus",
+          "Punishing a student with scolding to weaken behavior",
+          "Ignoring a student completely",
+          "Giving a surprise quiz"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education study (question 224): how does 'Punishment' differ functionally from 'Negative Reinforcement' in operant conditioning?",
+        "opts": [
+          "Punishment aims to weaken or suppress a behavior, whereas negative reinforcement strengthens a behavior by removing an aversive condition",
+          "Both always increase behavior",
+          "Punishment is a reward and negative reinforcement is a penalty",
+          "There is no functional difference"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education study (question 225): which psychologist is best known for 'Social Cognitive Theory' and 'Observational Learning' (modeling, self-efficacy, and Bobo doll studies)?",
+        "opts": [
+          "Albert Bandura",
+          "Ivan Pavlov",
+          "John B. Watson",
+          "Clark Hull"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education study (question 226): in Jean Piaget's theory of cognitive development, what is 'Assimilation' vs. 'Accommodation'?",
+        "opts": [
+          "Assimilation fits new experiences into existing mental schemas, while accommodation modifies existing schemas when new information does not fit",
+          "Both mean forgetting old memories",
+          "Assimilation is physical growth and accommodation is language",
+          "Neither relates to schemas"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education study (question 227): during which stage of Piaget's cognitive development do children typically develop 'Object Permanence'?",
+        "opts": [
+          "Sensorimotor stage (birth to ~2 years)",
+          "Formal operational stage",
+          "Preoperational stage only",
+          "Concrete operational stage only"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education study (question 228): which Piagetian stage is marked by logical thinking about concrete events, conservation, and reversibility, though abstract hypothetical reasoning is still maturing?",
+        "opts": [
+          "Concrete operational stage (~7–11 years)",
+          "Sensorimotor stage",
+          "Preoperational stage",
+          "Infancy"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education study (question 229): which psychologist emphasized social interaction, language, culture, and the 'Zone of Proximal Development (ZPD)' and 'Scaffolding'?",
+        "opts": [
+          "Lev Vygotsky",
+          "Sigmund Freud",
+          "B.F. Skinner",
+          "Carl Rogers"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education study (question 230): in Carl Rogers' humanistic psychology, what does 'Unconditional Positive Regard' in a learning environment foster?",
+        "opts": [
+          "Acceptance, psychological safety, trust, and self-directed growth in the learner",
+          "Rigid rote memorization under fear",
+          "Comparison and humiliation",
+          "Strict mechanical conditioning"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "24": [
+      {
+        "q": "In UGC NET Education study (question 231): which psychologist proposed the 'Triarchic Theory of Intelligence' comprising analytical, creative, and practical intelligence?",
+        "opts": [
+          "Robert J. Sternberg",
+          "Howard Gardner",
+          "Louis Thurstone",
+          "Alfred Binet"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education study (question 232): who proposed the theory of 'Multiple Intelligences' (such as linguistic, logical-mathematical, spatial, musical, bodily-kinesthetic, interpersonal, intrapersonal, and naturalist)?",
+        "opts": [
+          "Howard Gardner",
+          "Charles Spearman",
+          "Lewis Terman",
+          "Raymond Cattell"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education study (question 233): in Charles Spearman's two-factor theory of intelligence, what do 'g' and 's' represent?",
+        "opts": [
+          "'g' is general mental ability and 's' represents specific task-related abilities",
+          "'g' is grading and 's' is syllabus",
+          "'g' is growth and 's' is stamina",
+          "'g' is grammar and 's' is speech"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education study (question 234): what does 'IQ' (Intelligence Quotient) formula in classical mental testing express?",
+        "opts": [
+          "(Mental Age / Chronological Age) × 100",
+          "(Chronological Age / Mental Age) × 100",
+          "(Raw Score + Age) × 10",
+          "(Percentile × 100) / Age"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education study (question 235): which projective test uses ten inkblot cards to explore personality dynamics and perception?",
+        "opts": [
+          "Rorschach Inkblot Test",
+          "Raven's Progressive Matrices",
+          "WAIS",
+          "Snellen Chart"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education study (question 236): which test is a well-known non-verbal / culture-fair measure of fluid/abstract reasoning using geometric patterns?",
+        "opts": [
+          "Raven's Progressive Matrices",
+          "Thematic Apperception Test (TAT)",
+          "MMPI",
+          "Stanford-Binet alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education study (question 237): in educational guidance, what is the key difference between 'Guidance' and 'Counselling'?",
+        "opts": [
+          "Guidance is a broader ongoing process helping individuals make choices and adjustments, while counselling is a deeper, more focused one-to-one helping relationship addressing personal/emotional/decision concerns",
+          "Guidance is only for teachers and counselling is only for doctors",
+          "Both mean administering IQ tests",
+          "Guidance never involves career or educational choice"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education study (question 238): what is 'Directive' vs. 'Non-Directive' (Client-Centered) counselling primarily associated with?",
+        "opts": [
+          "E.G. Williamson (directive/eclectic traditions) and Carl Rogers (non-directive / person-centered counselling)",
+          "Sigmund Freud and Ivan Pavlov",
+          "John Dewey and Maria Montessori",
+          "Radhakrishnan and Mudaliar"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education study (question 239): in mental health and school psychology, what is 'Defense Mechanism' (such as projection, rationalization, or sublimation) associated with?",
+        "opts": [
+          "Psychodynamic theory (initiated by Sigmund Freud and elaborated by Anna Freud)",
+          "Classical conditioning",
+          "Gestalt closure",
+          "Operant shaping"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education study (question 240): what does 'Reliability' of a psychological or educational test mean?",
+        "opts": [
+          "Consistency, stability, or repeatability of test scores across time, items, or scorers",
+          "Whether the test measures what it claims to measure",
+          "Whether the test is printed in color",
+          "Whether all students score 100%"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "25": [
+      {
+        "q": "In UGC NET Education study (question 241): in educational research, what is the difference between 'Type I Error' (α) and 'Type II Error' (β)?",
+        "opts": [
+          "Type I error is rejecting a true null hypothesis (false positive), while Type II error is failing to reject a false null hypothesis (false negative)",
+          "Type I is using mean and Type II is using median",
+          "Both mean making a calculation mistake with a calculator",
+          "Type I applies only to qualitative interviews"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education study (question 242): which measure of central tendency is least affected by extreme outlier scores in a skewed distribution?",
+        "opts": [
+          "Median",
+          "Mean",
+          "Range",
+          "Variance"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education study (question 243): in descriptive statistics, what does 'Standard Deviation' measure?",
+        "opts": [
+          "The dispersion or spread of scores around the mean in the same units as the data",
+          "The highest single score minus the lowest score alone",
+          "The total number of test items",
+          "The correlation coefficient"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education study (question 244): which scale of measurement has a true/absolute zero point where zero means complete absence of the attribute (such as physical weight or reaction time)?",
+        "opts": [
+          "Ratio scale",
+          "Nominal scale",
+          "Ordinal scale",
+          "Interval scale"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education study (question 245): which educational commission in post-independence India (1948–49) focused primarily on university and higher education reform?",
+        "opts": [
+          "University Education Commission (Radhakrishnan Commission, 1948–49)",
+          "Kothari Commission (1964–66)",
+          "Hunter Commission (1882)",
+          "Hartog Committee (1929)"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education study (question 246): which commission (1952–53) examined secondary education in India and recommended diversification of courses and multipurpose schools?",
+        "opts": [
+          "Secondary Education Commission (Mudaliar Commission, 1952–53)",
+          "Radhakrishnan Commission",
+          "Sargent Plan",
+          "Zakir Husain Committee"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education study (question 247): which landmark commission (1964–66) surveyed the entire spectrum of Indian education and emphasized 'Education and National Development', common school system, and work experience?",
+        "opts": [
+          "Indian Education Commission (Kothari Commission, 1964–66)",
+          "Hunter Commission",
+          "Wood's Despatch",
+          "Hartog Committee"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education study (question 248): in curriculum theory, what is the difference between 'Tyler's Objectives Model' and 'Stenhouse's Process Model'?",
+        "opts": [
+          "Tyler's model starts with clearly defined behavioral objectives, selection/organization of learning experiences, and evaluation, whereas Stenhouse emphasizes worthwhile principles, inquiry, and classroom processes",
+          "Both reject any curriculum planning",
+          "Tyler's model applies only to sports",
+          "Stenhouse's model is a statistical formula"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education study (question 249): in Bloom's revised cognitive taxonomy, which sequence correctly orders thinking skills from lower-order to higher-order?",
+        "opts": [
+          "Remember -> Understand -> Apply -> Analyze -> Evaluate -> Create",
+          "Create -> Evaluate -> Analyze -> Apply -> Understand -> Remember",
+          "Evaluate -> Remember -> Create -> Apply",
+          "Understand -> Create -> Remember -> Analyze"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education study (question 250): what is the core difference between 'Formative Assessment' and 'Summative Assessment'?",
+        "opts": [
+          "Formative assessment occurs during learning to guide feedback and improvement, whereas summative assessment evaluates achievement at the end of a unit/course/term",
+          "Formative assessment never gives feedback and summative assessment happens every minute",
+          "Both are conducted only after graduation",
+          "Formative assessment is only oral and summative is only drawing"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ]
+  }
+}

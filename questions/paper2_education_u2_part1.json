@@ -1,0 +1,2808 @@
+{
+  "app": "RKS study (UGC/NET/JRF)",
+  "paperKey": "paper2_education",
+  "unitNumber": 2,
+  "unitTitle": "Education Unit 2 — Part 1 (Sets 1–25)",
+  "sets": {
+    "1": [
+      {
+        "q": "In curriculum studies, what is the distinction between 'Curriculum' and 'Syllabus'?",
+        "opts": [
+          "Curriculum encompasses all planned learning experiences, objectives, pedagogy, co-curricular activities, and evaluation of a program, whereas a syllabus is a narrower outline/list of topics or units for a subject",
+          "Syllabus is broader than curriculum and includes school buildings and budgets",
+          "Curriculum means only the final examination timetable",
+          "There is no conceptual difference between them"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Which curriculum design organizes learning around core societal problems, real-life challenges, and cross-disciplinary inquiry rather than isolated academic subjects?",
+        "opts": [
+          "Problem-Centered / Reconstructionist curriculum design",
+          "Subject-Centered grammar drill curriculum alone",
+          "Rote-memorization textbook curriculum",
+          "Isolated vocational workshop without theory"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "What is a 'Spiral Curriculum', a concept strongly associated with Jerome Bruner?",
+        "opts": [
+          "A curriculum design where key concepts and topics are revisited repeatedly across grade levels with increasing depth, complexity, and abstraction",
+          "A circular seating arrangement in classrooms",
+          "A syllabus printed on spiral-bound paper",
+          "A curriculum with only one topic per year"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In curriculum development, what is a 'Null Curriculum' (a term popularized by Elliot Eisner)?",
+        "opts": [
+          "What schools do not teach—subjects, perspectives, or skills intentionally or unintentionally omitted from schooling",
+          "A curriculum with zero marks in exams",
+          "A blank timetable",
+          "An unapproved extracurricular club"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Which model of curriculum evaluation focuses on Context, Input, Process, and Product?",
+        "opts": [
+          "CIPP Model (developed by Daniel Stufflebeam)",
+          "Taba's Grass-Roots Model",
+          "Gagne's Nine Events of Instruction",
+          "Dalton Plan"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Who proposed the 'Grass-Roots' approach to curriculum development, emphasizing that teachers who implement the curriculum should play a central role in designing it?",
+        "opts": [
+          "Hilda Taba",
+          "Ralph Tyler",
+          "Lawrence Stenhouse",
+          "Benjamin Bloom"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In curriculum theory, what does 'Vertical Articulation' mean?",
+        "opts": [
+          "Sequencing and alignment of content and competencies progressively across successive grade levels or stages",
+          "Connecting mathematics with music in the same grade",
+          "Conducting parent-teacher meetings",
+          "Setting exam question papers"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "What does 'Horizontal Integration' in curriculum design refer to?",
+        "opts": [
+          "Linking or correlating concepts and skills across different subjects or learning areas at the same stage/level",
+          "Ranking students from highest to lowest marks",
+          "Moving classrooms from ground floor to first floor",
+          "Conducting annual sports day"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Which educational philosophy views curriculum primarily as an instrument for social reform and addressing inequitable social structures?",
+        "opts": [
+          "Social Reconstructionism (associated with thinkers like George Counts and Theodore Brameld)",
+          "Strict Perennialism",
+          "Pure Essentialism",
+          "Classical Stoicism"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Which philosophy emphasizes core foundational knowledge and skills—such as reading, writing, mathematics, science, and history—with structured teacher guidance?",
+        "opts": [
+          "Essentialism (associated with William Bagley)",
+          "Existentialism",
+          "Deschooling",
+          "Laissez-faire romanticism alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "2": [
+      {
+        "q": "Who popularized the concept of 'Andragogy' to distinguish adult learning principles (self-directedness, prior experience, problem-centered relevance) from child-centered pedagogy?",
+        "opts": [
+          "Malcolm Knowles",
+          "Ivan Pavlov",
+          "B.F. Skinner",
+          "Edward Thorndike"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In Robert Gagné's 'Conditions of Learning', what is a 'Learning Hierarchy'?",
+        "opts": [
+          "An arrangement of prerequisite intellectual skills showing which simpler capabilities must be mastered before higher-order rules or problem-solving can be learned",
+          "A ranking of school principals by seniority",
+          "A list of classroom furniture items",
+          "A timetable of lunch breaks"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Which of the following is one of Gagné's 'Nine Events of Instruction'?",
+        "opts": [
+          "Gaining attention, informing learners of objectives, stimulating recall of prior learning, presenting stimulus, providing learning guidance, eliciting performance, providing feedback, assessing performance, and enhancing retention/transfer",
+          "Assigning random roll numbers and collecting fees",
+          "Locking the library after ten minutes",
+          "Giving identical marks to every student"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "What is 'Flipped Classroom' pedagogy?",
+        "opts": [
+          "Learners first engage with foundational instruction/videos/readings outside class time and use interactive classroom time for discussion, problem-solving, and guided application",
+          "Students teach the principal while teachers sit on benches",
+          "Turning chairs upside down during lectures",
+          "Eliminating all classroom interaction"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "What is 'Blended Learning' in instructional design?",
+        "opts": [
+          "Combining face-to-face classroom instruction with structured online/digital learning elements in a purposeful, integrated manner",
+          "Mixing two different textbooks into one bag",
+          "Teaching two unrelated subjects simultaneously in one voice",
+          "Conducting exams without teaching"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In 'Concept Attainment Model' (associated with Jerome Bruner, Goodnow, and Austin), how do learners typically build a concept?",
+        "opts": [
+          "By comparing positive exemplars (instances that have the concept's attributes) and negative exemplars (non-instances) to identify defining criteria",
+          "By memorizing dictionary definitions verbatim without examples",
+          "By guessing answers without looking at data",
+          "By repeating spelling ten times"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "What is the core idea behind 'Inquiry-Based Learning'?",
+        "opts": [
+          "Students investigate questions, analyze evidence, formulate hypotheses, and draw conclusions rather than merely receiving pre-packaged answers",
+          "Teachers dictating notes silently for forty minutes",
+          "Memorizing answers before reading the question",
+          "Avoiding all student questions in class"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In 'Cooperative Learning' (as analyzed by David & Roger Johnson or Slavin), what makes a group genuinely cooperative rather than merely sitting together?",
+        "opts": [
+          "Positive interdependence, individual accountability, promotive interaction, social/collaborative skills, and group processing",
+          "One student doing all work while others remain idle",
+          "Competing secretly against teammates for higher grades",
+          "Silent individual work without shared goals"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "What is 'Differentiated Instruction'?",
+        "opts": [
+          "Adapting content, process, product, or learning environment to address diverse learner readiness, interests, and learning profiles",
+          "Giving the exact same single task regardless of readiness or barrier",
+          "Ignoring learning differences in the classroom",
+          "Testing only memorization"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In classroom communication, what is 'Wait Time' (a concept studied by Mary Budd Rowe)?",
+        "opts": [
+          "The deliberate pause a teacher allows after asking a question (or after a student responds) so students can think and formulate fuller answers",
+          "Time spent waiting for the school bell to ring",
+          "Delay in publishing annual results",
+          "Time spent queuing at the canteen"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "3": [
+      {
+        "q": "What does 'TPACK' stand for in educational technology and teacher knowledge frameworks (Mishra and Koehler)?",
+        "opts": [
+          "Technological Pedagogical Content Knowledge",
+          "Technical Programme for Academic Certification and Knowledge",
+          "Teaching Plan for Automated Classroom Kinetics",
+          "Total Pedagogy and Curriculum Knowledge"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Why is 'TPACK' important in integrating technology into teaching?",
+        "opts": [
+          "Because effective tech-enabled teaching requires understanding how technology, pedagogy, and subject content interact dynamically rather than treating technology in isolation",
+          "Because buying expensive gadgets automatically improves every lesson",
+          "Because content knowledge is unnecessary when using slides",
+          "Because pedagogy only matters in offline classes"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "What does 'OER' stand for in open education?",
+        "opts": [
+          "Open Educational Resources",
+          "Official Examination Regulations",
+          "Online Enrolment Registry",
+          "Operational Education Report"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "What key characteristic defines 'Open Educational Resources (OER)'?",
+        "opts": [
+          "Learning, teaching, and research materials in any medium that reside in the public domain or are released under an open license permitting no-cost access, reuse, adaptation, and redistribution",
+          "Paid proprietary textbooks locked behind strict paywalls",
+          "Confidential university exam papers",
+          "Private coaching notes sold only to one batch"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "What does 'MOOC' stand for in online higher education?",
+        "opts": [
+          "Massive Open Online Course",
+          "Modern Offline Orientation Class",
+          "Manual Observation of Classroom",
+          "Ministry of Online Curriculum"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In India, which national digital initiative hosts online courses, video lectures, self-assessment, and discussion forums across school and higher education levels?",
+        "opts": [
+          "SWAYAM (Study Webs of Active-Learning for Young Aspiring Minds)",
+          "Bhimbetka Rock Portal",
+          "Survey of India Map Store",
+          "Reserve Bank Bulletin"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "What does 'LMS' stand for in digital learning environments?",
+        "opts": [
+          "Learning Management System",
+          "Library Maintenance Schedule",
+          "Lecture Monitoring Sheet",
+          "Linguistic Measurement Scale"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In instructional design, what is 'ADDIE'?",
+        "opts": [
+          "A widely used instructional design model standing for Analysis, Design, Development, Implementation, and Evaluation",
+          "An ancient Indian grammatical sutra",
+          "A statistical correlation test",
+          "A school building blueprint"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "What is 'Universal Design for Learning (UDL)'?",
+        "opts": [
+          "A framework guiding flexible learning environments and multiple means of engagement, representation, and action/expression to support diverse learners from the start",
+          "Designing buildings only for architects",
+          "A single rigid exam format for everyone",
+          "A software programming language alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Why must educators exercise critical caution when using generative AI or automated digital tools in learning and assessment?",
+        "opts": [
+          "To guard against factual inaccuracies ('hallucinations'), bias, academic dishonesty/plagiarism, privacy risks, and over-reliance that weakens independent thinking",
+          "Because digital tools never make mistakes",
+          "Because students should never verify information",
+          "Because critical thinking is not needed in digital learning"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "4": [
+      {
+        "q": "What is the difference between 'Measurement' and 'Evaluation' in education?",
+        "opts": [
+          "Measurement assigns numbers or quantitative descriptions to attributes/performance according to rules, whereas evaluation makes value judgments or decisions about worth/effectiveness against criteria or goals",
+          "Measurement is subjective opinion and evaluation is a ruler",
+          "Both mean assigning letter grades without criteria",
+          "Evaluation never uses any data or observation"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "What is 'Norm-Referenced Assessment' vs. 'Criterion-Referenced Assessment'?",
+        "opts": [
+          "Norm-referenced compares an examinee's performance against a reference group/norm, whereas criterion-referenced measures performance against defined learning standards or criteria regardless of how peers score",
+          "Criterion-referenced grades only on a curve and norm-referenced uses pass/fail alone",
+          "Both mean grading essays by word count",
+          "Norm-referenced tests have no scoring key"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "What is 'Continuous and Comprehensive Evaluation (CCE)' intended to achieve in school education?",
+        "opts": [
+          "Ongoing assessment of both scholastic and co-scholastic/holistic aspects of learner development to reduce single-exam pressure and support timely feedback",
+          "Replacing all classroom teaching with weekly multiple-choice tests",
+          "Testing only handwriting speed once in five years",
+          "Eliminating teacher observation"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In test item analysis, what does 'Difficulty Index (p)' of a multiple-choice item indicate?",
+        "opts": [
+          "The proportion of examinees who answered the item correctly (higher 'p' means easier item for that group)",
+          "How expensive the paper was to print",
+          "How many words are in the passage",
+          "The reliability coefficient of the whole test"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In item analysis, what does 'Discrimination Index' measure?",
+        "opts": [
+          "How well an item differentiates between higher-performing and lower-performing test-takers",
+          "Bias against a specific language",
+          "Number of options on a question",
+          "Time taken to distribute answer sheets"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "What is 'Content Validity' of an achievement test?",
+        "opts": [
+          "The extent to which test items adequately and representatively sample the intended syllabus/domain and cognitive objectives",
+          "Correlation with a test taken ten years later",
+          "Whether students like the invigilator",
+          "Speed of grading"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "What is 'Construct Validity'?",
+        "opts": [
+          "The degree to which a test measures the theoretical psychological construct or trait it purports to measure",
+          "Physical durability of the test booklet",
+          "Number of pages in the answer sheet",
+          "Whether the test is given on Monday"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "What does 'Split-Half Reliability' (often adjusted with the Spearman-Brown formula) estimate?",
+        "opts": [
+          "Internal consistency of a test by comparing two equivalent halves of the test",
+          "Changes in height over ten years",
+          "Inflation rate in the economy",
+          "School attendance percentage"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "What is a 'Rubric' in performance and portfolio assessment?",
+        "opts": [
+          "Explicit scoring criteria and performance level descriptors used to evaluate complex tasks, projects, essays, or presentations consistently",
+          "A type of compass used in geometry",
+          "A school attendance register",
+          "A government education grant"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Why is 'Diagnostic Testing' valuable before remedial teaching?",
+        "opts": [
+          "Because it pinpoints specific learning gaps, misconceptions, or skill bottlenecks so targeted support can address root causes rather than repeating instruction blindly",
+          "Because it gives final degree certificates",
+          "Because it ranks schools nationally",
+          "Because it replaces all classroom teaching"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "5": [
+      {
+        "q": "What is the primary purpose of formulating a 'Null Hypothesis (H0)' in quantitative research?",
+        "opts": [
+          "To state a baseline claim of no effect, no difference, or no relationship that can be statistically tested and potentially rejected in favor of an alternative hypothesis",
+          "To prove a personal belief without collecting data",
+          "To replace the research problem",
+          "To avoid using any statistical test"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In educational research, what is an 'Independent Variable' vs. a 'Dependent Variable'?",
+        "opts": [
+          "The independent variable is manipulated, selected, or studied as a presumed cause/predictor, while the dependent variable is the measured outcome/response observed for change",
+          "Both are always identical in every study",
+          "The dependent variable is always a person's name",
+          "Neither can be measured or observed"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "What is an 'Extraneous / Confounding Variable'?",
+        "opts": [
+          "An uncontrolled factor outside the independent variable that can influence the dependent variable and distort causal interpretation",
+          "The main research question itself",
+          "The sample size number",
+          "The bibliography at the end of a thesis"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "What is 'Internal Validity' of an experimental research design?",
+        "opts": [
+          "The confidence that observed changes in the dependent variable were genuinely caused by the independent variable rather than confounding factors or history/maturation effects",
+          "Whether findings apply to every country on Earth",
+          "Whether the font size in the report is 12 pt",
+          "Number of references cited"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "What is 'External Validity' of a study?",
+        "opts": [
+          "The extent to which research findings can be generalized across other settings, populations, times, or conditions",
+          "Consistency of items within one questionnaire",
+          "Calculation of the arithmetic mean",
+          "Printing quality of charts"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In sampling, what is 'Cluster Sampling'?",
+        "opts": [
+          "Dividing the population into natural/geographic clusters (such as schools, blocks, or villages), randomly selecting clusters, and studying all or sampled units within chosen clusters",
+          "Selecting every 5th name on a list",
+          "Choosing only volunteers who respond to an ad",
+          "Picking respondents based on personal convenience alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "When is a non-parametric test like the 'Chi-Square (χ²) test' commonly used in educational research?",
+        "opts": [
+          "When analyzing frequency/categorical data or testing association/goodness-of-fit across nominal/ordinal categories",
+          "Only when data is continuous ratio data with zero variance",
+          "To draw bar graphs of school holidays",
+          "To calculate mental age"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "What does a 'Correlation Coefficient (r)' between -1.00 and +1.00 indicate?",
+        "opts": [
+          "The direction and strength of a linear relationship between two variables—not automatic proof of cause and effect",
+          "The exact percentage of students who passed",
+          "The number of chapters in a textbook",
+          "The age of the participant"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In qualitative research, what is 'Triangulation'?",
+        "opts": [
+          "Using multiple sources, methods, investigators, or theoretical perspectives to cross-check findings and deepen understanding",
+          "Drawing triangles on graph paper",
+          "Limiting data to a single survey item",
+          "Eliminating participant voices"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "What is 'Research Ethics' in education?",
+        "opts": [
+          "Principles such as informed consent, voluntary participation, confidentiality/anonymity, protection from harm, honesty in reporting, and proper attribution/avoidance of plagiarism",
+          "Finishing a thesis as fast as possible regardless of accuracy",
+          "Copying paragraphs without citation",
+          "Disclosing participant identities publicly without consent"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "6": [
+      {
+        "q": "In UGC NET Education Unit 2 (question 51): in curriculum studies, what is the distinction between 'Curriculum' and 'Syllabus'?",
+        "opts": [
+          "Curriculum encompasses all planned learning experiences, objectives, pedagogy, co-curricular activities, and evaluation of a program, whereas a syllabus is a narrower outline/list of topics or units for a subject",
+          "Syllabus is broader than curriculum and includes school buildings and budgets",
+          "Curriculum means only the final examination timetable",
+          "There is no conceptual difference between them"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 (question 52): which curriculum design organizes learning around core societal problems, real-life challenges, and cross-disciplinary inquiry rather than isolated academic subjects?",
+        "opts": [
+          "Problem-Centered / Reconstructionist curriculum design",
+          "Subject-Centered grammar drill curriculum alone",
+          "Rote-memorization textbook curriculum",
+          "Isolated vocational workshop without theory"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 (question 53): what is a 'Spiral Curriculum', a concept strongly associated with Jerome Bruner?",
+        "opts": [
+          "A curriculum design where key concepts and topics are revisited repeatedly across grade levels with increasing depth, complexity, and abstraction",
+          "A circular seating arrangement in classrooms",
+          "A syllabus printed on spiral-bound paper",
+          "A curriculum with only one topic per year"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 (question 54): in curriculum development, what is a 'Null Curriculum' (a term popularized by Elliot Eisner)?",
+        "opts": [
+          "What schools do not teach—subjects, perspectives, or skills intentionally or unintentionally omitted from schooling",
+          "A curriculum with zero marks in exams",
+          "A blank timetable",
+          "An unapproved extracurricular club"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 (question 55): which model of curriculum evaluation focuses on Context, Input, Process, and Product?",
+        "opts": [
+          "CIPP Model (developed by Daniel Stufflebeam)",
+          "Taba's Grass-Roots Model",
+          "Gagne's Nine Events of Instruction",
+          "Dalton Plan"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 (question 56): who proposed the 'Grass-Roots' approach to curriculum development, emphasizing that teachers who implement the curriculum should play a central role in designing it?",
+        "opts": [
+          "Hilda Taba",
+          "Ralph Tyler",
+          "Lawrence Stenhouse",
+          "Benjamin Bloom"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 (question 57): in curriculum theory, what does 'Vertical Articulation' mean?",
+        "opts": [
+          "Sequencing and alignment of content and competencies progressively across successive grade levels or stages",
+          "Connecting mathematics with music in the same grade",
+          "Conducting parent-teacher meetings",
+          "Setting exam question papers"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 (question 58): what does 'Horizontal Integration' in curriculum design refer to?",
+        "opts": [
+          "Linking or correlating concepts and skills across different subjects or learning areas at the same stage/level",
+          "Ranking students from highest to lowest marks",
+          "Moving classrooms from ground floor to first floor",
+          "Conducting annual sports day"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 (question 59): which educational philosophy views curriculum primarily as an instrument for social reform and addressing inequitable social structures?",
+        "opts": [
+          "Social Reconstructionism (associated with thinkers like George Counts and Theodore Brameld)",
+          "Strict Perennialism",
+          "Pure Essentialism",
+          "Classical Stoicism"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 (question 60): which philosophy emphasizes core foundational knowledge and skills—such as reading, writing, mathematics, science, and history—with structured teacher guidance?",
+        "opts": [
+          "Essentialism (associated with William Bagley)",
+          "Existentialism",
+          "Deschooling",
+          "Laissez-faire romanticism alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "7": [
+      {
+        "q": "In UGC NET Education Unit 2 (question 61): who popularized the concept of 'Andragogy' to distinguish adult learning principles (self-directedness, prior experience, problem-centered relevance) from child-centered pedagogy?",
+        "opts": [
+          "Malcolm Knowles",
+          "Ivan Pavlov",
+          "B.F. Skinner",
+          "Edward Thorndike"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 (question 62): in Robert Gagné's 'Conditions of Learning', what is a 'Learning Hierarchy'?",
+        "opts": [
+          "An arrangement of prerequisite intellectual skills showing which simpler capabilities must be mastered before higher-order rules or problem-solving can be learned",
+          "A ranking of school principals by seniority",
+          "A list of classroom furniture items",
+          "A timetable of lunch breaks"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 (question 63): which of the following is one of Gagné's 'Nine Events of Instruction'?",
+        "opts": [
+          "Gaining attention, informing learners of objectives, stimulating recall of prior learning, presenting stimulus, providing learning guidance, eliciting performance, providing feedback, assessing performance, and enhancing retention/transfer",
+          "Assigning random roll numbers and collecting fees",
+          "Locking the library after ten minutes",
+          "Giving identical marks to every student"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 (question 64): what is 'Flipped Classroom' pedagogy?",
+        "opts": [
+          "Learners first engage with foundational instruction/videos/readings outside class time and use interactive classroom time for discussion, problem-solving, and guided application",
+          "Students teach the principal while teachers sit on benches",
+          "Turning chairs upside down during lectures",
+          "Eliminating all classroom interaction"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 (question 65): what is 'Blended Learning' in instructional design?",
+        "opts": [
+          "Combining face-to-face classroom instruction with structured online/digital learning elements in a purposeful, integrated manner",
+          "Mixing two different textbooks into one bag",
+          "Teaching two unrelated subjects simultaneously in one voice",
+          "Conducting exams without teaching"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 (question 66): in 'Concept Attainment Model' (associated with Jerome Bruner, Goodnow, and Austin), how do learners typically build a concept?",
+        "opts": [
+          "By comparing positive exemplars (instances that have the concept's attributes) and negative exemplars (non-instances) to identify defining criteria",
+          "By memorizing dictionary definitions verbatim without examples",
+          "By guessing answers without looking at data",
+          "By repeating spelling ten times"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 (question 67): what is the core idea behind 'Inquiry-Based Learning'?",
+        "opts": [
+          "Students investigate questions, analyze evidence, formulate hypotheses, and draw conclusions rather than merely receiving pre-packaged answers",
+          "Teachers dictating notes silently for forty minutes",
+          "Memorizing answers before reading the question",
+          "Avoiding all student questions in class"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 (question 68): in 'Cooperative Learning' (as analyzed by David & Roger Johnson or Slavin), what makes a group genuinely cooperative rather than merely sitting together?",
+        "opts": [
+          "Positive interdependence, individual accountability, promotive interaction, social/collaborative skills, and group processing",
+          "One student doing all work while others remain idle",
+          "Competing secretly against teammates for higher grades",
+          "Silent individual work without shared goals"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 (question 69): what is 'Differentiated Instruction'?",
+        "opts": [
+          "Adapting content, process, product, or learning environment to address diverse learner readiness, interests, and learning profiles",
+          "Giving the exact same single task regardless of readiness or barrier",
+          "Ignoring learning differences in the classroom",
+          "Testing only memorization"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 (question 70): in classroom communication, what is 'Wait Time' (a concept studied by Mary Budd Rowe)?",
+        "opts": [
+          "The deliberate pause a teacher allows after asking a question (or after a student responds) so students can think and formulate fuller answers",
+          "Time spent waiting for the school bell to ring",
+          "Delay in publishing annual results",
+          "Time spent queuing at the canteen"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "8": [
+      {
+        "q": "In UGC NET Education Unit 2 (question 71): what does 'TPACK' stand for in educational technology and teacher knowledge frameworks (Mishra and Koehler)?",
+        "opts": [
+          "Technological Pedagogical Content Knowledge",
+          "Technical Programme for Academic Certification and Knowledge",
+          "Teaching Plan for Automated Classroom Kinetics",
+          "Total Pedagogy and Curriculum Knowledge"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 (question 72): why is 'TPACK' important in integrating technology into teaching?",
+        "opts": [
+          "Because effective tech-enabled teaching requires understanding how technology, pedagogy, and subject content interact dynamically rather than treating technology in isolation",
+          "Because buying expensive gadgets automatically improves every lesson",
+          "Because content knowledge is unnecessary when using slides",
+          "Because pedagogy only matters in offline classes"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 (question 73): what does 'OER' stand for in open education?",
+        "opts": [
+          "Open Educational Resources",
+          "Official Examination Regulations",
+          "Online Enrolment Registry",
+          "Operational Education Report"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 (question 74): what key characteristic defines 'Open Educational Resources (OER)'?",
+        "opts": [
+          "Learning, teaching, and research materials in any medium that reside in the public domain or are released under an open license permitting no-cost access, reuse, adaptation, and redistribution",
+          "Paid proprietary textbooks locked behind strict paywalls",
+          "Confidential university exam papers",
+          "Private coaching notes sold only to one batch"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 (question 75): what does 'MOOC' stand for in online higher education?",
+        "opts": [
+          "Massive Open Online Course",
+          "Modern Offline Orientation Class",
+          "Manual Observation of Classroom",
+          "Ministry of Online Curriculum"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 (question 76): in India, which national digital initiative hosts online courses, video lectures, self-assessment, and discussion forums across school and higher education levels?",
+        "opts": [
+          "SWAYAM (Study Webs of Active-Learning for Young Aspiring Minds)",
+          "Bhimbetka Rock Portal",
+          "Survey of India Map Store",
+          "Reserve Bank Bulletin"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 (question 77): what does 'LMS' stand for in digital learning environments?",
+        "opts": [
+          "Learning Management System",
+          "Library Maintenance Schedule",
+          "Lecture Monitoring Sheet",
+          "Linguistic Measurement Scale"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 (question 78): in instructional design, what is 'ADDIE'?",
+        "opts": [
+          "A widely used instructional design model standing for Analysis, Design, Development, Implementation, and Evaluation",
+          "An ancient Indian grammatical sutra",
+          "A statistical correlation test",
+          "A school building blueprint"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 (question 79): what is 'Universal Design for Learning (UDL)'?",
+        "opts": [
+          "A framework guiding flexible learning environments and multiple means of engagement, representation, and action/expression to support diverse learners from the start",
+          "Designing buildings only for architects",
+          "A single rigid exam format for everyone",
+          "A software programming language alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 (question 80): why must educators exercise critical caution when using generative AI or automated digital tools in learning and assessment?",
+        "opts": [
+          "To guard against factual inaccuracies ('hallucinations'), bias, academic dishonesty/plagiarism, privacy risks, and over-reliance that weakens independent thinking",
+          "Because digital tools never make mistakes",
+          "Because students should never verify information",
+          "Because critical thinking is not needed in digital learning"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "9": [
+      {
+        "q": "In UGC NET Education Unit 2 (question 81): what is the difference between 'Measurement' and 'Evaluation' in education?",
+        "opts": [
+          "Measurement assigns numbers or quantitative descriptions to attributes/performance according to rules, whereas evaluation makes value judgments or decisions about worth/effectiveness against criteria or goals",
+          "Measurement is subjective opinion and evaluation is a ruler",
+          "Both mean assigning letter grades without criteria",
+          "Evaluation never uses any data or observation"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 (question 82): what is 'Norm-Referenced Assessment' vs. 'Criterion-Referenced Assessment'?",
+        "opts": [
+          "Norm-referenced compares an examinee's performance against a reference group/norm, whereas criterion-referenced measures performance against defined learning standards or criteria regardless of how peers score",
+          "Criterion-referenced grades only on a curve and norm-referenced uses pass/fail alone",
+          "Both mean grading essays by word count",
+          "Norm-referenced tests have no scoring key"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 (question 83): what is 'Continuous and Comprehensive Evaluation (CCE)' intended to achieve in school education?",
+        "opts": [
+          "Ongoing assessment of both scholastic and co-scholastic/holistic aspects of learner development to reduce single-exam pressure and support timely feedback",
+          "Replacing all classroom teaching with weekly multiple-choice tests",
+          "Testing only handwriting speed once in five years",
+          "Eliminating teacher observation"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 (question 84): in test item analysis, what does 'Difficulty Index (p)' of a multiple-choice item indicate?",
+        "opts": [
+          "The proportion of examinees who answered the item correctly (higher 'p' means easier item for that group)",
+          "How expensive the paper was to print",
+          "How many words are in the passage",
+          "The reliability coefficient of the whole test"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 (question 85): in item analysis, what does 'Discrimination Index' measure?",
+        "opts": [
+          "How well an item differentiates between higher-performing and lower-performing test-takers",
+          "Bias against a specific language",
+          "Number of options on a question",
+          "Time taken to distribute answer sheets"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 (question 86): what is 'Content Validity' of an achievement test?",
+        "opts": [
+          "The extent to which test items adequately and representatively sample the intended syllabus/domain and cognitive objectives",
+          "Correlation with a test taken ten years later",
+          "Whether students like the invigilator",
+          "Speed of grading"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 (question 87): what is 'Construct Validity'?",
+        "opts": [
+          "The degree to which a test measures the theoretical psychological construct or trait it purports to measure",
+          "Physical durability of the test booklet",
+          "Number of pages in the answer sheet",
+          "Whether the test is given on Monday"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 (question 88): what does 'Split-Half Reliability' (often adjusted with the Spearman-Brown formula) estimate?",
+        "opts": [
+          "Internal consistency of a test by comparing two equivalent halves of the test",
+          "Changes in height over ten years",
+          "Inflation rate in the economy",
+          "School attendance percentage"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 (question 89): what is a 'Rubric' in performance and portfolio assessment?",
+        "opts": [
+          "Explicit scoring criteria and performance level descriptors used to evaluate complex tasks, projects, essays, or presentations consistently",
+          "A type of compass used in geometry",
+          "A school attendance register",
+          "A government education grant"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 (question 90): why is 'Diagnostic Testing' valuable before remedial teaching?",
+        "opts": [
+          "Because it pinpoints specific learning gaps, misconceptions, or skill bottlenecks so targeted support can address root causes rather than repeating instruction blindly",
+          "Because it gives final degree certificates",
+          "Because it ranks schools nationally",
+          "Because it replaces all classroom teaching"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "10": [
+      {
+        "q": "In UGC NET Education Unit 2 (question 91): what is the primary purpose of formulating a 'Null Hypothesis (H0)' in quantitative research?",
+        "opts": [
+          "To state a baseline claim of no effect, no difference, or no relationship that can be statistically tested and potentially rejected in favor of an alternative hypothesis",
+          "To prove a personal belief without collecting data",
+          "To replace the research problem",
+          "To avoid using any statistical test"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 (question 92): in educational research, what is an 'Independent Variable' vs. a 'Dependent Variable'?",
+        "opts": [
+          "The independent variable is manipulated, selected, or studied as a presumed cause/predictor, while the dependent variable is the measured outcome/response observed for change",
+          "Both are always identical in every study",
+          "The dependent variable is always a person's name",
+          "Neither can be measured or observed"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 (question 93): what is an 'Extraneous / Confounding Variable'?",
+        "opts": [
+          "An uncontrolled factor outside the independent variable that can influence the dependent variable and distort causal interpretation",
+          "The main research question itself",
+          "The sample size number",
+          "The bibliography at the end of a thesis"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 (question 94): what is 'Internal Validity' of an experimental research design?",
+        "opts": [
+          "The confidence that observed changes in the dependent variable were genuinely caused by the independent variable rather than confounding factors or history/maturation effects",
+          "Whether findings apply to every country on Earth",
+          "Whether the font size in the report is 12 pt",
+          "Number of references cited"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 (question 95): what is 'External Validity' of a study?",
+        "opts": [
+          "The extent to which research findings can be generalized across other settings, populations, times, or conditions",
+          "Consistency of items within one questionnaire",
+          "Calculation of the arithmetic mean",
+          "Printing quality of charts"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 (question 96): in sampling, what is 'Cluster Sampling'?",
+        "opts": [
+          "Dividing the population into natural/geographic clusters (such as schools, blocks, or villages), randomly selecting clusters, and studying all or sampled units within chosen clusters",
+          "Selecting every 5th name on a list",
+          "Choosing only volunteers who respond to an ad",
+          "Picking respondents based on personal convenience alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 (question 97): when is a non-parametric test like the 'Chi-Square (χ²) test' commonly used in educational research?",
+        "opts": [
+          "When analyzing frequency/categorical data or testing association/goodness-of-fit across nominal/ordinal categories",
+          "Only when data is continuous ratio data with zero variance",
+          "To draw bar graphs of school holidays",
+          "To calculate mental age"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 (question 98): what does a 'Correlation Coefficient (r)' between -1.00 and +1.00 indicate?",
+        "opts": [
+          "The direction and strength of a linear relationship between two variables—not automatic proof of cause and effect",
+          "The exact percentage of students who passed",
+          "The number of chapters in a textbook",
+          "The age of the participant"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 (question 99): in qualitative research, what is 'Triangulation'?",
+        "opts": [
+          "Using multiple sources, methods, investigators, or theoretical perspectives to cross-check findings and deepen understanding",
+          "Drawing triangles on graph paper",
+          "Limiting data to a single survey item",
+          "Eliminating participant voices"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 (question 100): what is 'Research Ethics' in education?",
+        "opts": [
+          "Principles such as informed consent, voluntary participation, confidentiality/anonymity, protection from harm, honesty in reporting, and proper attribution/avoidance of plagiarism",
+          "Finishing a thesis as fast as possible regardless of accuracy",
+          "Copying paragraphs without citation",
+          "Disclosing participant identities publicly without consent"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "11": [
+      {
+        "q": "In UGC NET Education Unit 2 (question 101): in curriculum studies, what is the distinction between 'Curriculum' and 'Syllabus'?",
+        "opts": [
+          "Curriculum encompasses all planned learning experiences, objectives, pedagogy, co-curricular activities, and evaluation of a program, whereas a syllabus is a narrower outline/list of topics or units for a subject",
+          "Syllabus is broader than curriculum and includes school buildings and budgets",
+          "Curriculum means only the final examination timetable",
+          "There is no conceptual difference between them"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 (question 102): which curriculum design organizes learning around core societal problems, real-life challenges, and cross-disciplinary inquiry rather than isolated academic subjects?",
+        "opts": [
+          "Problem-Centered / Reconstructionist curriculum design",
+          "Subject-Centered grammar drill curriculum alone",
+          "Rote-memorization textbook curriculum",
+          "Isolated vocational workshop without theory"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 (question 103): what is a 'Spiral Curriculum', a concept strongly associated with Jerome Bruner?",
+        "opts": [
+          "A curriculum design where key concepts and topics are revisited repeatedly across grade levels with increasing depth, complexity, and abstraction",
+          "A circular seating arrangement in classrooms",
+          "A syllabus printed on spiral-bound paper",
+          "A curriculum with only one topic per year"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 (question 104): in curriculum development, what is a 'Null Curriculum' (a term popularized by Elliot Eisner)?",
+        "opts": [
+          "What schools do not teach—subjects, perspectives, or skills intentionally or unintentionally omitted from schooling",
+          "A curriculum with zero marks in exams",
+          "A blank timetable",
+          "An unapproved extracurricular club"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 (question 105): which model of curriculum evaluation focuses on Context, Input, Process, and Product?",
+        "opts": [
+          "CIPP Model (developed by Daniel Stufflebeam)",
+          "Taba's Grass-Roots Model",
+          "Gagne's Nine Events of Instruction",
+          "Dalton Plan"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 (question 106): who proposed the 'Grass-Roots' approach to curriculum development, emphasizing that teachers who implement the curriculum should play a central role in designing it?",
+        "opts": [
+          "Hilda Taba",
+          "Ralph Tyler",
+          "Lawrence Stenhouse",
+          "Benjamin Bloom"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 (question 107): in curriculum theory, what does 'Vertical Articulation' mean?",
+        "opts": [
+          "Sequencing and alignment of content and competencies progressively across successive grade levels or stages",
+          "Connecting mathematics with music in the same grade",
+          "Conducting parent-teacher meetings",
+          "Setting exam question papers"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 (question 108): what does 'Horizontal Integration' in curriculum design refer to?",
+        "opts": [
+          "Linking or correlating concepts and skills across different subjects or learning areas at the same stage/level",
+          "Ranking students from highest to lowest marks",
+          "Moving classrooms from ground floor to first floor",
+          "Conducting annual sports day"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 (question 109): which educational philosophy views curriculum primarily as an instrument for social reform and addressing inequitable social structures?",
+        "opts": [
+          "Social Reconstructionism (associated with thinkers like George Counts and Theodore Brameld)",
+          "Strict Perennialism",
+          "Pure Essentialism",
+          "Classical Stoicism"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 (question 110): which philosophy emphasizes core foundational knowledge and skills—such as reading, writing, mathematics, science, and history—with structured teacher guidance?",
+        "opts": [
+          "Essentialism (associated with William Bagley)",
+          "Existentialism",
+          "Deschooling",
+          "Laissez-faire romanticism alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "12": [
+      {
+        "q": "In UGC NET Education Unit 2 (question 111): who popularized the concept of 'Andragogy' to distinguish adult learning principles (self-directedness, prior experience, problem-centered relevance) from child-centered pedagogy?",
+        "opts": [
+          "Malcolm Knowles",
+          "Ivan Pavlov",
+          "B.F. Skinner",
+          "Edward Thorndike"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 (question 112): in Robert Gagné's 'Conditions of Learning', what is a 'Learning Hierarchy'?",
+        "opts": [
+          "An arrangement of prerequisite intellectual skills showing which simpler capabilities must be mastered before higher-order rules or problem-solving can be learned",
+          "A ranking of school principals by seniority",
+          "A list of classroom furniture items",
+          "A timetable of lunch breaks"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 (question 113): which of the following is one of Gagné's 'Nine Events of Instruction'?",
+        "opts": [
+          "Gaining attention, informing learners of objectives, stimulating recall of prior learning, presenting stimulus, providing learning guidance, eliciting performance, providing feedback, assessing performance, and enhancing retention/transfer",
+          "Assigning random roll numbers and collecting fees",
+          "Locking the library after ten minutes",
+          "Giving identical marks to every student"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 (question 114): what is 'Flipped Classroom' pedagogy?",
+        "opts": [
+          "Learners first engage with foundational instruction/videos/readings outside class time and use interactive classroom time for discussion, problem-solving, and guided application",
+          "Students teach the principal while teachers sit on benches",
+          "Turning chairs upside down during lectures",
+          "Eliminating all classroom interaction"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 (question 115): what is 'Blended Learning' in instructional design?",
+        "opts": [
+          "Combining face-to-face classroom instruction with structured online/digital learning elements in a purposeful, integrated manner",
+          "Mixing two different textbooks into one bag",
+          "Teaching two unrelated subjects simultaneously in one voice",
+          "Conducting exams without teaching"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 (question 116): in 'Concept Attainment Model' (associated with Jerome Bruner, Goodnow, and Austin), how do learners typically build a concept?",
+        "opts": [
+          "By comparing positive exemplars (instances that have the concept's attributes) and negative exemplars (non-instances) to identify defining criteria",
+          "By memorizing dictionary definitions verbatim without examples",
+          "By guessing answers without looking at data",
+          "By repeating spelling ten times"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 (question 117): what is the core idea behind 'Inquiry-Based Learning'?",
+        "opts": [
+          "Students investigate questions, analyze evidence, formulate hypotheses, and draw conclusions rather than merely receiving pre-packaged answers",
+          "Teachers dictating notes silently for forty minutes",
+          "Memorizing answers before reading the question",
+          "Avoiding all student questions in class"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 (question 118): in 'Cooperative Learning' (as analyzed by David & Roger Johnson or Slavin), what makes a group genuinely cooperative rather than merely sitting together?",
+        "opts": [
+          "Positive interdependence, individual accountability, promotive interaction, social/collaborative skills, and group processing",
+          "One student doing all work while others remain idle",
+          "Competing secretly against teammates for higher grades",
+          "Silent individual work without shared goals"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 (question 119): what is 'Differentiated Instruction'?",
+        "opts": [
+          "Adapting content, process, product, or learning environment to address diverse learner readiness, interests, and learning profiles",
+          "Giving the exact same single task regardless of readiness or barrier",
+          "Ignoring learning differences in the classroom",
+          "Testing only memorization"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 (question 120): in classroom communication, what is 'Wait Time' (a concept studied by Mary Budd Rowe)?",
+        "opts": [
+          "The deliberate pause a teacher allows after asking a question (or after a student responds) so students can think and formulate fuller answers",
+          "Time spent waiting for the school bell to ring",
+          "Delay in publishing annual results",
+          "Time spent queuing at the canteen"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "13": [
+      {
+        "q": "In UGC NET Education Unit 2 (question 121): what does 'TPACK' stand for in educational technology and teacher knowledge frameworks (Mishra and Koehler)?",
+        "opts": [
+          "Technological Pedagogical Content Knowledge",
+          "Technical Programme for Academic Certification and Knowledge",
+          "Teaching Plan for Automated Classroom Kinetics",
+          "Total Pedagogy and Curriculum Knowledge"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 (question 122): why is 'TPACK' important in integrating technology into teaching?",
+        "opts": [
+          "Because effective tech-enabled teaching requires understanding how technology, pedagogy, and subject content interact dynamically rather than treating technology in isolation",
+          "Because buying expensive gadgets automatically improves every lesson",
+          "Because content knowledge is unnecessary when using slides",
+          "Because pedagogy only matters in offline classes"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 (question 123): what does 'OER' stand for in open education?",
+        "opts": [
+          "Open Educational Resources",
+          "Official Examination Regulations",
+          "Online Enrolment Registry",
+          "Operational Education Report"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 (question 124): what key characteristic defines 'Open Educational Resources (OER)'?",
+        "opts": [
+          "Learning, teaching, and research materials in any medium that reside in the public domain or are released under an open license permitting no-cost access, reuse, adaptation, and redistribution",
+          "Paid proprietary textbooks locked behind strict paywalls",
+          "Confidential university exam papers",
+          "Private coaching notes sold only to one batch"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 (question 125): what does 'MOOC' stand for in online higher education?",
+        "opts": [
+          "Massive Open Online Course",
+          "Modern Offline Orientation Class",
+          "Manual Observation of Classroom",
+          "Ministry of Online Curriculum"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 (question 126): in India, which national digital initiative hosts online courses, video lectures, self-assessment, and discussion forums across school and higher education levels?",
+        "opts": [
+          "SWAYAM (Study Webs of Active-Learning for Young Aspiring Minds)",
+          "Bhimbetka Rock Portal",
+          "Survey of India Map Store",
+          "Reserve Bank Bulletin"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 (question 127): what does 'LMS' stand for in digital learning environments?",
+        "opts": [
+          "Learning Management System",
+          "Library Maintenance Schedule",
+          "Lecture Monitoring Sheet",
+          "Linguistic Measurement Scale"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 (question 128): in instructional design, what is 'ADDIE'?",
+        "opts": [
+          "A widely used instructional design model standing for Analysis, Design, Development, Implementation, and Evaluation",
+          "An ancient Indian grammatical sutra",
+          "A statistical correlation test",
+          "A school building blueprint"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 (question 129): what is 'Universal Design for Learning (UDL)'?",
+        "opts": [
+          "A framework guiding flexible learning environments and multiple means of engagement, representation, and action/expression to support diverse learners from the start",
+          "Designing buildings only for architects",
+          "A single rigid exam format for everyone",
+          "A software programming language alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 (question 130): why must educators exercise critical caution when using generative AI or automated digital tools in learning and assessment?",
+        "opts": [
+          "To guard against factual inaccuracies ('hallucinations'), bias, academic dishonesty/plagiarism, privacy risks, and over-reliance that weakens independent thinking",
+          "Because digital tools never make mistakes",
+          "Because students should never verify information",
+          "Because critical thinking is not needed in digital learning"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "14": [
+      {
+        "q": "In UGC NET Education Unit 2 (question 131): what is the difference between 'Measurement' and 'Evaluation' in education?",
+        "opts": [
+          "Measurement assigns numbers or quantitative descriptions to attributes/performance according to rules, whereas evaluation makes value judgments or decisions about worth/effectiveness against criteria or goals",
+          "Measurement is subjective opinion and evaluation is a ruler",
+          "Both mean assigning letter grades without criteria",
+          "Evaluation never uses any data or observation"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 (question 132): what is 'Norm-Referenced Assessment' vs. 'Criterion-Referenced Assessment'?",
+        "opts": [
+          "Norm-referenced compares an examinee's performance against a reference group/norm, whereas criterion-referenced measures performance against defined learning standards or criteria regardless of how peers score",
+          "Criterion-referenced grades only on a curve and norm-referenced uses pass/fail alone",
+          "Both mean grading essays by word count",
+          "Norm-referenced tests have no scoring key"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 (question 133): what is 'Continuous and Comprehensive Evaluation (CCE)' intended to achieve in school education?",
+        "opts": [
+          "Ongoing assessment of both scholastic and co-scholastic/holistic aspects of learner development to reduce single-exam pressure and support timely feedback",
+          "Replacing all classroom teaching with weekly multiple-choice tests",
+          "Testing only handwriting speed once in five years",
+          "Eliminating teacher observation"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 (question 134): in test item analysis, what does 'Difficulty Index (p)' of a multiple-choice item indicate?",
+        "opts": [
+          "The proportion of examinees who answered the item correctly (higher 'p' means easier item for that group)",
+          "How expensive the paper was to print",
+          "How many words are in the passage",
+          "The reliability coefficient of the whole test"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 (question 135): in item analysis, what does 'Discrimination Index' measure?",
+        "opts": [
+          "How well an item differentiates between higher-performing and lower-performing test-takers",
+          "Bias against a specific language",
+          "Number of options on a question",
+          "Time taken to distribute answer sheets"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 (question 136): what is 'Content Validity' of an achievement test?",
+        "opts": [
+          "The extent to which test items adequately and representatively sample the intended syllabus/domain and cognitive objectives",
+          "Correlation with a test taken ten years later",
+          "Whether students like the invigilator",
+          "Speed of grading"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 (question 137): what is 'Construct Validity'?",
+        "opts": [
+          "The degree to which a test measures the theoretical psychological construct or trait it purports to measure",
+          "Physical durability of the test booklet",
+          "Number of pages in the answer sheet",
+          "Whether the test is given on Monday"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 (question 138): what does 'Split-Half Reliability' (often adjusted with the Spearman-Brown formula) estimate?",
+        "opts": [
+          "Internal consistency of a test by comparing two equivalent halves of the test",
+          "Changes in height over ten years",
+          "Inflation rate in the economy",
+          "School attendance percentage"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 (question 139): what is a 'Rubric' in performance and portfolio assessment?",
+        "opts": [
+          "Explicit scoring criteria and performance level descriptors used to evaluate complex tasks, projects, essays, or presentations consistently",
+          "A type of compass used in geometry",
+          "A school attendance register",
+          "A government education grant"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 (question 140): why is 'Diagnostic Testing' valuable before remedial teaching?",
+        "opts": [
+          "Because it pinpoints specific learning gaps, misconceptions, or skill bottlenecks so targeted support can address root causes rather than repeating instruction blindly",
+          "Because it gives final degree certificates",
+          "Because it ranks schools nationally",
+          "Because it replaces all classroom teaching"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "15": [
+      {
+        "q": "In UGC NET Education Unit 2 (question 141): what is the primary purpose of formulating a 'Null Hypothesis (H0)' in quantitative research?",
+        "opts": [
+          "To state a baseline claim of no effect, no difference, or no relationship that can be statistically tested and potentially rejected in favor of an alternative hypothesis",
+          "To prove a personal belief without collecting data",
+          "To replace the research problem",
+          "To avoid using any statistical test"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 (question 142): in educational research, what is an 'Independent Variable' vs. a 'Dependent Variable'?",
+        "opts": [
+          "The independent variable is manipulated, selected, or studied as a presumed cause/predictor, while the dependent variable is the measured outcome/response observed for change",
+          "Both are always identical in every study",
+          "The dependent variable is always a person's name",
+          "Neither can be measured or observed"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 (question 143): what is an 'Extraneous / Confounding Variable'?",
+        "opts": [
+          "An uncontrolled factor outside the independent variable that can influence the dependent variable and distort causal interpretation",
+          "The main research question itself",
+          "The sample size number",
+          "The bibliography at the end of a thesis"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 (question 144): what is 'Internal Validity' of an experimental research design?",
+        "opts": [
+          "The confidence that observed changes in the dependent variable were genuinely caused by the independent variable rather than confounding factors or history/maturation effects",
+          "Whether findings apply to every country on Earth",
+          "Whether the font size in the report is 12 pt",
+          "Number of references cited"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 (question 145): what is 'External Validity' of a study?",
+        "opts": [
+          "The extent to which research findings can be generalized across other settings, populations, times, or conditions",
+          "Consistency of items within one questionnaire",
+          "Calculation of the arithmetic mean",
+          "Printing quality of charts"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 (question 146): in sampling, what is 'Cluster Sampling'?",
+        "opts": [
+          "Dividing the population into natural/geographic clusters (such as schools, blocks, or villages), randomly selecting clusters, and studying all or sampled units within chosen clusters",
+          "Selecting every 5th name on a list",
+          "Choosing only volunteers who respond to an ad",
+          "Picking respondents based on personal convenience alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 (question 147): when is a non-parametric test like the 'Chi-Square (χ²) test' commonly used in educational research?",
+        "opts": [
+          "When analyzing frequency/categorical data or testing association/goodness-of-fit across nominal/ordinal categories",
+          "Only when data is continuous ratio data with zero variance",
+          "To draw bar graphs of school holidays",
+          "To calculate mental age"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 (question 148): what does a 'Correlation Coefficient (r)' between -1.00 and +1.00 indicate?",
+        "opts": [
+          "The direction and strength of a linear relationship between two variables—not automatic proof of cause and effect",
+          "The exact percentage of students who passed",
+          "The number of chapters in a textbook",
+          "The age of the participant"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 (question 149): in qualitative research, what is 'Triangulation'?",
+        "opts": [
+          "Using multiple sources, methods, investigators, or theoretical perspectives to cross-check findings and deepen understanding",
+          "Drawing triangles on graph paper",
+          "Limiting data to a single survey item",
+          "Eliminating participant voices"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 (question 150): what is 'Research Ethics' in education?",
+        "opts": [
+          "Principles such as informed consent, voluntary participation, confidentiality/anonymity, protection from harm, honesty in reporting, and proper attribution/avoidance of plagiarism",
+          "Finishing a thesis as fast as possible regardless of accuracy",
+          "Copying paragraphs without citation",
+          "Disclosing participant identities publicly without consent"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "16": [
+      {
+        "q": "In UGC NET Education Unit 2 (question 151): in curriculum studies, what is the distinction between 'Curriculum' and 'Syllabus'?",
+        "opts": [
+          "Curriculum encompasses all planned learning experiences, objectives, pedagogy, co-curricular activities, and evaluation of a program, whereas a syllabus is a narrower outline/list of topics or units for a subject",
+          "Syllabus is broader than curriculum and includes school buildings and budgets",
+          "Curriculum means only the final examination timetable",
+          "There is no conceptual difference between them"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 (question 152): which curriculum design organizes learning around core societal problems, real-life challenges, and cross-disciplinary inquiry rather than isolated academic subjects?",
+        "opts": [
+          "Problem-Centered / Reconstructionist curriculum design",
+          "Subject-Centered grammar drill curriculum alone",
+          "Rote-memorization textbook curriculum",
+          "Isolated vocational workshop without theory"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 (question 153): what is a 'Spiral Curriculum', a concept strongly associated with Jerome Bruner?",
+        "opts": [
+          "A curriculum design where key concepts and topics are revisited repeatedly across grade levels with increasing depth, complexity, and abstraction",
+          "A circular seating arrangement in classrooms",
+          "A syllabus printed on spiral-bound paper",
+          "A curriculum with only one topic per year"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 (question 154): in curriculum development, what is a 'Null Curriculum' (a term popularized by Elliot Eisner)?",
+        "opts": [
+          "What schools do not teach—subjects, perspectives, or skills intentionally or unintentionally omitted from schooling",
+          "A curriculum with zero marks in exams",
+          "A blank timetable",
+          "An unapproved extracurricular club"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 (question 155): which model of curriculum evaluation focuses on Context, Input, Process, and Product?",
+        "opts": [
+          "CIPP Model (developed by Daniel Stufflebeam)",
+          "Taba's Grass-Roots Model",
+          "Gagne's Nine Events of Instruction",
+          "Dalton Plan"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 (question 156): who proposed the 'Grass-Roots' approach to curriculum development, emphasizing that teachers who implement the curriculum should play a central role in designing it?",
+        "opts": [
+          "Hilda Taba",
+          "Ralph Tyler",
+          "Lawrence Stenhouse",
+          "Benjamin Bloom"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 (question 157): in curriculum theory, what does 'Vertical Articulation' mean?",
+        "opts": [
+          "Sequencing and alignment of content and competencies progressively across successive grade levels or stages",
+          "Connecting mathematics with music in the same grade",
+          "Conducting parent-teacher meetings",
+          "Setting exam question papers"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 (question 158): what does 'Horizontal Integration' in curriculum design refer to?",
+        "opts": [
+          "Linking or correlating concepts and skills across different subjects or learning areas at the same stage/level",
+          "Ranking students from highest to lowest marks",
+          "Moving classrooms from ground floor to first floor",
+          "Conducting annual sports day"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 (question 159): which educational philosophy views curriculum primarily as an instrument for social reform and addressing inequitable social structures?",
+        "opts": [
+          "Social Reconstructionism (associated with thinkers like George Counts and Theodore Brameld)",
+          "Strict Perennialism",
+          "Pure Essentialism",
+          "Classical Stoicism"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 (question 160): which philosophy emphasizes core foundational knowledge and skills—such as reading, writing, mathematics, science, and history—with structured teacher guidance?",
+        "opts": [
+          "Essentialism (associated with William Bagley)",
+          "Existentialism",
+          "Deschooling",
+          "Laissez-faire romanticism alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "17": [
+      {
+        "q": "In UGC NET Education Unit 2 (question 161): who popularized the concept of 'Andragogy' to distinguish adult learning principles (self-directedness, prior experience, problem-centered relevance) from child-centered pedagogy?",
+        "opts": [
+          "Malcolm Knowles",
+          "Ivan Pavlov",
+          "B.F. Skinner",
+          "Edward Thorndike"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 (question 162): in Robert Gagné's 'Conditions of Learning', what is a 'Learning Hierarchy'?",
+        "opts": [
+          "An arrangement of prerequisite intellectual skills showing which simpler capabilities must be mastered before higher-order rules or problem-solving can be learned",
+          "A ranking of school principals by seniority",
+          "A list of classroom furniture items",
+          "A timetable of lunch breaks"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 (question 163): which of the following is one of Gagné's 'Nine Events of Instruction'?",
+        "opts": [
+          "Gaining attention, informing learners of objectives, stimulating recall of prior learning, presenting stimulus, providing learning guidance, eliciting performance, providing feedback, assessing performance, and enhancing retention/transfer",
+          "Assigning random roll numbers and collecting fees",
+          "Locking the library after ten minutes",
+          "Giving identical marks to every student"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 (question 164): what is 'Flipped Classroom' pedagogy?",
+        "opts": [
+          "Learners first engage with foundational instruction/videos/readings outside class time and use interactive classroom time for discussion, problem-solving, and guided application",
+          "Students teach the principal while teachers sit on benches",
+          "Turning chairs upside down during lectures",
+          "Eliminating all classroom interaction"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 (question 165): what is 'Blended Learning' in instructional design?",
+        "opts": [
+          "Combining face-to-face classroom instruction with structured online/digital learning elements in a purposeful, integrated manner",
+          "Mixing two different textbooks into one bag",
+          "Teaching two unrelated subjects simultaneously in one voice",
+          "Conducting exams without teaching"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 (question 166): in 'Concept Attainment Model' (associated with Jerome Bruner, Goodnow, and Austin), how do learners typically build a concept?",
+        "opts": [
+          "By comparing positive exemplars (instances that have the concept's attributes) and negative exemplars (non-instances) to identify defining criteria",
+          "By memorizing dictionary definitions verbatim without examples",
+          "By guessing answers without looking at data",
+          "By repeating spelling ten times"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 (question 167): what is the core idea behind 'Inquiry-Based Learning'?",
+        "opts": [
+          "Students investigate questions, analyze evidence, formulate hypotheses, and draw conclusions rather than merely receiving pre-packaged answers",
+          "Teachers dictating notes silently for forty minutes",
+          "Memorizing answers before reading the question",
+          "Avoiding all student questions in class"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 (question 168): in 'Cooperative Learning' (as analyzed by David & Roger Johnson or Slavin), what makes a group genuinely cooperative rather than merely sitting together?",
+        "opts": [
+          "Positive interdependence, individual accountability, promotive interaction, social/collaborative skills, and group processing",
+          "One student doing all work while others remain idle",
+          "Competing secretly against teammates for higher grades",
+          "Silent individual work without shared goals"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 (question 169): what is 'Differentiated Instruction'?",
+        "opts": [
+          "Adapting content, process, product, or learning environment to address diverse learner readiness, interests, and learning profiles",
+          "Giving the exact same single task regardless of readiness or barrier",
+          "Ignoring learning differences in the classroom",
+          "Testing only memorization"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 (question 170): in classroom communication, what is 'Wait Time' (a concept studied by Mary Budd Rowe)?",
+        "opts": [
+          "The deliberate pause a teacher allows after asking a question (or after a student responds) so students can think and formulate fuller answers",
+          "Time spent waiting for the school bell to ring",
+          "Delay in publishing annual results",
+          "Time spent queuing at the canteen"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "18": [
+      {
+        "q": "In UGC NET Education Unit 2 (question 171): what does 'TPACK' stand for in educational technology and teacher knowledge frameworks (Mishra and Koehler)?",
+        "opts": [
+          "Technological Pedagogical Content Knowledge",
+          "Technical Programme for Academic Certification and Knowledge",
+          "Teaching Plan for Automated Classroom Kinetics",
+          "Total Pedagogy and Curriculum Knowledge"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 (question 172): why is 'TPACK' important in integrating technology into teaching?",
+        "opts": [
+          "Because effective tech-enabled teaching requires understanding how technology, pedagogy, and subject content interact dynamically rather than treating technology in isolation",
+          "Because buying expensive gadgets automatically improves every lesson",
+          "Because content knowledge is unnecessary when using slides",
+          "Because pedagogy only matters in offline classes"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 (question 173): what does 'OER' stand for in open education?",
+        "opts": [
+          "Open Educational Resources",
+          "Official Examination Regulations",
+          "Online Enrolment Registry",
+          "Operational Education Report"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 (question 174): what key characteristic defines 'Open Educational Resources (OER)'?",
+        "opts": [
+          "Learning, teaching, and research materials in any medium that reside in the public domain or are released under an open license permitting no-cost access, reuse, adaptation, and redistribution",
+          "Paid proprietary textbooks locked behind strict paywalls",
+          "Confidential university exam papers",
+          "Private coaching notes sold only to one batch"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 (question 175): what does 'MOOC' stand for in online higher education?",
+        "opts": [
+          "Massive Open Online Course",
+          "Modern Offline Orientation Class",
+          "Manual Observation of Classroom",
+          "Ministry of Online Curriculum"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 (question 176): in India, which national digital initiative hosts online courses, video lectures, self-assessment, and discussion forums across school and higher education levels?",
+        "opts": [
+          "SWAYAM (Study Webs of Active-Learning for Young Aspiring Minds)",
+          "Bhimbetka Rock Portal",
+          "Survey of India Map Store",
+          "Reserve Bank Bulletin"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 (question 177): what does 'LMS' stand for in digital learning environments?",
+        "opts": [
+          "Learning Management System",
+          "Library Maintenance Schedule",
+          "Lecture Monitoring Sheet",
+          "Linguistic Measurement Scale"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 (question 178): in instructional design, what is 'ADDIE'?",
+        "opts": [
+          "A widely used instructional design model standing for Analysis, Design, Development, Implementation, and Evaluation",
+          "An ancient Indian grammatical sutra",
+          "A statistical correlation test",
+          "A school building blueprint"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 (question 179): what is 'Universal Design for Learning (UDL)'?",
+        "opts": [
+          "A framework guiding flexible learning environments and multiple means of engagement, representation, and action/expression to support diverse learners from the start",
+          "Designing buildings only for architects",
+          "A single rigid exam format for everyone",
+          "A software programming language alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 (question 180): why must educators exercise critical caution when using generative AI or automated digital tools in learning and assessment?",
+        "opts": [
+          "To guard against factual inaccuracies ('hallucinations'), bias, academic dishonesty/plagiarism, privacy risks, and over-reliance that weakens independent thinking",
+          "Because digital tools never make mistakes",
+          "Because students should never verify information",
+          "Because critical thinking is not needed in digital learning"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "19": [
+      {
+        "q": "In UGC NET Education Unit 2 (question 181): what is the difference between 'Measurement' and 'Evaluation' in education?",
+        "opts": [
+          "Measurement assigns numbers or quantitative descriptions to attributes/performance according to rules, whereas evaluation makes value judgments or decisions about worth/effectiveness against criteria or goals",
+          "Measurement is subjective opinion and evaluation is a ruler",
+          "Both mean assigning letter grades without criteria",
+          "Evaluation never uses any data or observation"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 (question 182): what is 'Norm-Referenced Assessment' vs. 'Criterion-Referenced Assessment'?",
+        "opts": [
+          "Norm-referenced compares an examinee's performance against a reference group/norm, whereas criterion-referenced measures performance against defined learning standards or criteria regardless of how peers score",
+          "Criterion-referenced grades only on a curve and norm-referenced uses pass/fail alone",
+          "Both mean grading essays by word count",
+          "Norm-referenced tests have no scoring key"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 (question 183): what is 'Continuous and Comprehensive Evaluation (CCE)' intended to achieve in school education?",
+        "opts": [
+          "Ongoing assessment of both scholastic and co-scholastic/holistic aspects of learner development to reduce single-exam pressure and support timely feedback",
+          "Replacing all classroom teaching with weekly multiple-choice tests",
+          "Testing only handwriting speed once in five years",
+          "Eliminating teacher observation"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 (question 184): in test item analysis, what does 'Difficulty Index (p)' of a multiple-choice item indicate?",
+        "opts": [
+          "The proportion of examinees who answered the item correctly (higher 'p' means easier item for that group)",
+          "How expensive the paper was to print",
+          "How many words are in the passage",
+          "The reliability coefficient of the whole test"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 (question 185): in item analysis, what does 'Discrimination Index' measure?",
+        "opts": [
+          "How well an item differentiates between higher-performing and lower-performing test-takers",
+          "Bias against a specific language",
+          "Number of options on a question",
+          "Time taken to distribute answer sheets"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 (question 186): what is 'Content Validity' of an achievement test?",
+        "opts": [
+          "The extent to which test items adequately and representatively sample the intended syllabus/domain and cognitive objectives",
+          "Correlation with a test taken ten years later",
+          "Whether students like the invigilator",
+          "Speed of grading"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 (question 187): what is 'Construct Validity'?",
+        "opts": [
+          "The degree to which a test measures the theoretical psychological construct or trait it purports to measure",
+          "Physical durability of the test booklet",
+          "Number of pages in the answer sheet",
+          "Whether the test is given on Monday"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 (question 188): what does 'Split-Half Reliability' (often adjusted with the Spearman-Brown formula) estimate?",
+        "opts": [
+          "Internal consistency of a test by comparing two equivalent halves of the test",
+          "Changes in height over ten years",
+          "Inflation rate in the economy",
+          "School attendance percentage"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 (question 189): what is a 'Rubric' in performance and portfolio assessment?",
+        "opts": [
+          "Explicit scoring criteria and performance level descriptors used to evaluate complex tasks, projects, essays, or presentations consistently",
+          "A type of compass used in geometry",
+          "A school attendance register",
+          "A government education grant"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 (question 190): why is 'Diagnostic Testing' valuable before remedial teaching?",
+        "opts": [
+          "Because it pinpoints specific learning gaps, misconceptions, or skill bottlenecks so targeted support can address root causes rather than repeating instruction blindly",
+          "Because it gives final degree certificates",
+          "Because it ranks schools nationally",
+          "Because it replaces all classroom teaching"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "20": [
+      {
+        "q": "In UGC NET Education Unit 2 (question 191): what is the primary purpose of formulating a 'Null Hypothesis (H0)' in quantitative research?",
+        "opts": [
+          "To state a baseline claim of no effect, no difference, or no relationship that can be statistically tested and potentially rejected in favor of an alternative hypothesis",
+          "To prove a personal belief without collecting data",
+          "To replace the research problem",
+          "To avoid using any statistical test"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 (question 192): in educational research, what is an 'Independent Variable' vs. a 'Dependent Variable'?",
+        "opts": [
+          "The independent variable is manipulated, selected, or studied as a presumed cause/predictor, while the dependent variable is the measured outcome/response observed for change",
+          "Both are always identical in every study",
+          "The dependent variable is always a person's name",
+          "Neither can be measured or observed"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 (question 193): what is an 'Extraneous / Confounding Variable'?",
+        "opts": [
+          "An uncontrolled factor outside the independent variable that can influence the dependent variable and distort causal interpretation",
+          "The main research question itself",
+          "The sample size number",
+          "The bibliography at the end of a thesis"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 (question 194): what is 'Internal Validity' of an experimental research design?",
+        "opts": [
+          "The confidence that observed changes in the dependent variable were genuinely caused by the independent variable rather than confounding factors or history/maturation effects",
+          "Whether findings apply to every country on Earth",
+          "Whether the font size in the report is 12 pt",
+          "Number of references cited"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 (question 195): what is 'External Validity' of a study?",
+        "opts": [
+          "The extent to which research findings can be generalized across other settings, populations, times, or conditions",
+          "Consistency of items within one questionnaire",
+          "Calculation of the arithmetic mean",
+          "Printing quality of charts"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 (question 196): in sampling, what is 'Cluster Sampling'?",
+        "opts": [
+          "Dividing the population into natural/geographic clusters (such as schools, blocks, or villages), randomly selecting clusters, and studying all or sampled units within chosen clusters",
+          "Selecting every 5th name on a list",
+          "Choosing only volunteers who respond to an ad",
+          "Picking respondents based on personal convenience alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 (question 197): when is a non-parametric test like the 'Chi-Square (χ²) test' commonly used in educational research?",
+        "opts": [
+          "When analyzing frequency/categorical data or testing association/goodness-of-fit across nominal/ordinal categories",
+          "Only when data is continuous ratio data with zero variance",
+          "To draw bar graphs of school holidays",
+          "To calculate mental age"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 (question 198): what does a 'Correlation Coefficient (r)' between -1.00 and +1.00 indicate?",
+        "opts": [
+          "The direction and strength of a linear relationship between two variables—not automatic proof of cause and effect",
+          "The exact percentage of students who passed",
+          "The number of chapters in a textbook",
+          "The age of the participant"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 (question 199): in qualitative research, what is 'Triangulation'?",
+        "opts": [
+          "Using multiple sources, methods, investigators, or theoretical perspectives to cross-check findings and deepen understanding",
+          "Drawing triangles on graph paper",
+          "Limiting data to a single survey item",
+          "Eliminating participant voices"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 (question 200): what is 'Research Ethics' in education?",
+        "opts": [
+          "Principles such as informed consent, voluntary participation, confidentiality/anonymity, protection from harm, honesty in reporting, and proper attribution/avoidance of plagiarism",
+          "Finishing a thesis as fast as possible regardless of accuracy",
+          "Copying paragraphs without citation",
+          "Disclosing participant identities publicly without consent"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "21": [
+      {
+        "q": "In UGC NET Education Unit 2 (question 201): in curriculum studies, what is the distinction between 'Curriculum' and 'Syllabus'?",
+        "opts": [
+          "Curriculum encompasses all planned learning experiences, objectives, pedagogy, co-curricular activities, and evaluation of a program, whereas a syllabus is a narrower outline/list of topics or units for a subject",
+          "Syllabus is broader than curriculum and includes school buildings and budgets",
+          "Curriculum means only the final examination timetable",
+          "There is no conceptual difference between them"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 (question 202): which curriculum design organizes learning around core societal problems, real-life challenges, and cross-disciplinary inquiry rather than isolated academic subjects?",
+        "opts": [
+          "Problem-Centered / Reconstructionist curriculum design",
+          "Subject-Centered grammar drill curriculum alone",
+          "Rote-memorization textbook curriculum",
+          "Isolated vocational workshop without theory"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 (question 203): what is a 'Spiral Curriculum', a concept strongly associated with Jerome Bruner?",
+        "opts": [
+          "A curriculum design where key concepts and topics are revisited repeatedly across grade levels with increasing depth, complexity, and abstraction",
+          "A circular seating arrangement in classrooms",
+          "A syllabus printed on spiral-bound paper",
+          "A curriculum with only one topic per year"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 (question 204): in curriculum development, what is a 'Null Curriculum' (a term popularized by Elliot Eisner)?",
+        "opts": [
+          "What schools do not teach—subjects, perspectives, or skills intentionally or unintentionally omitted from schooling",
+          "A curriculum with zero marks in exams",
+          "A blank timetable",
+          "An unapproved extracurricular club"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 (question 205): which model of curriculum evaluation focuses on Context, Input, Process, and Product?",
+        "opts": [
+          "CIPP Model (developed by Daniel Stufflebeam)",
+          "Taba's Grass-Roots Model",
+          "Gagne's Nine Events of Instruction",
+          "Dalton Plan"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 (question 206): who proposed the 'Grass-Roots' approach to curriculum development, emphasizing that teachers who implement the curriculum should play a central role in designing it?",
+        "opts": [
+          "Hilda Taba",
+          "Ralph Tyler",
+          "Lawrence Stenhouse",
+          "Benjamin Bloom"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 (question 207): in curriculum theory, what does 'Vertical Articulation' mean?",
+        "opts": [
+          "Sequencing and alignment of content and competencies progressively across successive grade levels or stages",
+          "Connecting mathematics with music in the same grade",
+          "Conducting parent-teacher meetings",
+          "Setting exam question papers"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 (question 208): what does 'Horizontal Integration' in curriculum design refer to?",
+        "opts": [
+          "Linking or correlating concepts and skills across different subjects or learning areas at the same stage/level",
+          "Ranking students from highest to lowest marks",
+          "Moving classrooms from ground floor to first floor",
+          "Conducting annual sports day"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 (question 209): which educational philosophy views curriculum primarily as an instrument for social reform and addressing inequitable social structures?",
+        "opts": [
+          "Social Reconstructionism (associated with thinkers like George Counts and Theodore Brameld)",
+          "Strict Perennialism",
+          "Pure Essentialism",
+          "Classical Stoicism"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 (question 210): which philosophy emphasizes core foundational knowledge and skills—such as reading, writing, mathematics, science, and history—with structured teacher guidance?",
+        "opts": [
+          "Essentialism (associated with William Bagley)",
+          "Existentialism",
+          "Deschooling",
+          "Laissez-faire romanticism alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "22": [
+      {
+        "q": "In UGC NET Education Unit 2 (question 211): who popularized the concept of 'Andragogy' to distinguish adult learning principles (self-directedness, prior experience, problem-centered relevance) from child-centered pedagogy?",
+        "opts": [
+          "Malcolm Knowles",
+          "Ivan Pavlov",
+          "B.F. Skinner",
+          "Edward Thorndike"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 (question 212): in Robert Gagné's 'Conditions of Learning', what is a 'Learning Hierarchy'?",
+        "opts": [
+          "An arrangement of prerequisite intellectual skills showing which simpler capabilities must be mastered before higher-order rules or problem-solving can be learned",
+          "A ranking of school principals by seniority",
+          "A list of classroom furniture items",
+          "A timetable of lunch breaks"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 (question 213): which of the following is one of Gagné's 'Nine Events of Instruction'?",
+        "opts": [
+          "Gaining attention, informing learners of objectives, stimulating recall of prior learning, presenting stimulus, providing learning guidance, eliciting performance, providing feedback, assessing performance, and enhancing retention/transfer",
+          "Assigning random roll numbers and collecting fees",
+          "Locking the library after ten minutes",
+          "Giving identical marks to every student"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 (question 214): what is 'Flipped Classroom' pedagogy?",
+        "opts": [
+          "Learners first engage with foundational instruction/videos/readings outside class time and use interactive classroom time for discussion, problem-solving, and guided application",
+          "Students teach the principal while teachers sit on benches",
+          "Turning chairs upside down during lectures",
+          "Eliminating all classroom interaction"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 (question 215): what is 'Blended Learning' in instructional design?",
+        "opts": [
+          "Combining face-to-face classroom instruction with structured online/digital learning elements in a purposeful, integrated manner",
+          "Mixing two different textbooks into one bag",
+          "Teaching two unrelated subjects simultaneously in one voice",
+          "Conducting exams without teaching"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 (question 216): in 'Concept Attainment Model' (associated with Jerome Bruner, Goodnow, and Austin), how do learners typically build a concept?",
+        "opts": [
+          "By comparing positive exemplars (instances that have the concept's attributes) and negative exemplars (non-instances) to identify defining criteria",
+          "By memorizing dictionary definitions verbatim without examples",
+          "By guessing answers without looking at data",
+          "By repeating spelling ten times"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 (question 217): what is the core idea behind 'Inquiry-Based Learning'?",
+        "opts": [
+          "Students investigate questions, analyze evidence, formulate hypotheses, and draw conclusions rather than merely receiving pre-packaged answers",
+          "Teachers dictating notes silently for forty minutes",
+          "Memorizing answers before reading the question",
+          "Avoiding all student questions in class"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 (question 218): in 'Cooperative Learning' (as analyzed by David & Roger Johnson or Slavin), what makes a group genuinely cooperative rather than merely sitting together?",
+        "opts": [
+          "Positive interdependence, individual accountability, promotive interaction, social/collaborative skills, and group processing",
+          "One student doing all work while others remain idle",
+          "Competing secretly against teammates for higher grades",
+          "Silent individual work without shared goals"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 (question 219): what is 'Differentiated Instruction'?",
+        "opts": [
+          "Adapting content, process, product, or learning environment to address diverse learner readiness, interests, and learning profiles",
+          "Giving the exact same single task regardless of readiness or barrier",
+          "Ignoring learning differences in the classroom",
+          "Testing only memorization"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 (question 220): in classroom communication, what is 'Wait Time' (a concept studied by Mary Budd Rowe)?",
+        "opts": [
+          "The deliberate pause a teacher allows after asking a question (or after a student responds) so students can think and formulate fuller answers",
+          "Time spent waiting for the school bell to ring",
+          "Delay in publishing annual results",
+          "Time spent queuing at the canteen"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "23": [
+      {
+        "q": "In UGC NET Education Unit 2 (question 221): what does 'TPACK' stand for in educational technology and teacher knowledge frameworks (Mishra and Koehler)?",
+        "opts": [
+          "Technological Pedagogical Content Knowledge",
+          "Technical Programme for Academic Certification and Knowledge",
+          "Teaching Plan for Automated Classroom Kinetics",
+          "Total Pedagogy and Curriculum Knowledge"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 (question 222): why is 'TPACK' important in integrating technology into teaching?",
+        "opts": [
+          "Because effective tech-enabled teaching requires understanding how technology, pedagogy, and subject content interact dynamically rather than treating technology in isolation",
+          "Because buying expensive gadgets automatically improves every lesson",
+          "Because content knowledge is unnecessary when using slides",
+          "Because pedagogy only matters in offline classes"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 (question 223): what does 'OER' stand for in open education?",
+        "opts": [
+          "Open Educational Resources",
+          "Official Examination Regulations",
+          "Online Enrolment Registry",
+          "Operational Education Report"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 (question 224): what key characteristic defines 'Open Educational Resources (OER)'?",
+        "opts": [
+          "Learning, teaching, and research materials in any medium that reside in the public domain or are released under an open license permitting no-cost access, reuse, adaptation, and redistribution",
+          "Paid proprietary textbooks locked behind strict paywalls",
+          "Confidential university exam papers",
+          "Private coaching notes sold only to one batch"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 (question 225): what does 'MOOC' stand for in online higher education?",
+        "opts": [
+          "Massive Open Online Course",
+          "Modern Offline Orientation Class",
+          "Manual Observation of Classroom",
+          "Ministry of Online Curriculum"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 (question 226): in India, which national digital initiative hosts online courses, video lectures, self-assessment, and discussion forums across school and higher education levels?",
+        "opts": [
+          "SWAYAM (Study Webs of Active-Learning for Young Aspiring Minds)",
+          "Bhimbetka Rock Portal",
+          "Survey of India Map Store",
+          "Reserve Bank Bulletin"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 (question 227): what does 'LMS' stand for in digital learning environments?",
+        "opts": [
+          "Learning Management System",
+          "Library Maintenance Schedule",
+          "Lecture Monitoring Sheet",
+          "Linguistic Measurement Scale"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 (question 228): in instructional design, what is 'ADDIE'?",
+        "opts": [
+          "A widely used instructional design model standing for Analysis, Design, Development, Implementation, and Evaluation",
+          "An ancient Indian grammatical sutra",
+          "A statistical correlation test",
+          "A school building blueprint"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 (question 229): what is 'Universal Design for Learning (UDL)'?",
+        "opts": [
+          "A framework guiding flexible learning environments and multiple means of engagement, representation, and action/expression to support diverse learners from the start",
+          "Designing buildings only for architects",
+          "A single rigid exam format for everyone",
+          "A software programming language alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 (question 230): why must educators exercise critical caution when using generative AI or automated digital tools in learning and assessment?",
+        "opts": [
+          "To guard against factual inaccuracies ('hallucinations'), bias, academic dishonesty/plagiarism, privacy risks, and over-reliance that weakens independent thinking",
+          "Because digital tools never make mistakes",
+          "Because students should never verify information",
+          "Because critical thinking is not needed in digital learning"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "24": [
+      {
+        "q": "In UGC NET Education Unit 2 (question 231): what is the difference between 'Measurement' and 'Evaluation' in education?",
+        "opts": [
+          "Measurement assigns numbers or quantitative descriptions to attributes/performance according to rules, whereas evaluation makes value judgments or decisions about worth/effectiveness against criteria or goals",
+          "Measurement is subjective opinion and evaluation is a ruler",
+          "Both mean assigning letter grades without criteria",
+          "Evaluation never uses any data or observation"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 (question 232): what is 'Norm-Referenced Assessment' vs. 'Criterion-Referenced Assessment'?",
+        "opts": [
+          "Norm-referenced compares an examinee's performance against a reference group/norm, whereas criterion-referenced measures performance against defined learning standards or criteria regardless of how peers score",
+          "Criterion-referenced grades only on a curve and norm-referenced uses pass/fail alone",
+          "Both mean grading essays by word count",
+          "Norm-referenced tests have no scoring key"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 (question 233): what is 'Continuous and Comprehensive Evaluation (CCE)' intended to achieve in school education?",
+        "opts": [
+          "Ongoing assessment of both scholastic and co-scholastic/holistic aspects of learner development to reduce single-exam pressure and support timely feedback",
+          "Replacing all classroom teaching with weekly multiple-choice tests",
+          "Testing only handwriting speed once in five years",
+          "Eliminating teacher observation"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 (question 234): in test item analysis, what does 'Difficulty Index (p)' of a multiple-choice item indicate?",
+        "opts": [
+          "The proportion of examinees who answered the item correctly (higher 'p' means easier item for that group)",
+          "How expensive the paper was to print",
+          "How many words are in the passage",
+          "The reliability coefficient of the whole test"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 (question 235): in item analysis, what does 'Discrimination Index' measure?",
+        "opts": [
+          "How well an item differentiates between higher-performing and lower-performing test-takers",
+          "Bias against a specific language",
+          "Number of options on a question",
+          "Time taken to distribute answer sheets"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 (question 236): what is 'Content Validity' of an achievement test?",
+        "opts": [
+          "The extent to which test items adequately and representatively sample the intended syllabus/domain and cognitive objectives",
+          "Correlation with a test taken ten years later",
+          "Whether students like the invigilator",
+          "Speed of grading"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 (question 237): what is 'Construct Validity'?",
+        "opts": [
+          "The degree to which a test measures the theoretical psychological construct or trait it purports to measure",
+          "Physical durability of the test booklet",
+          "Number of pages in the answer sheet",
+          "Whether the test is given on Monday"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 (question 238): what does 'Split-Half Reliability' (often adjusted with the Spearman-Brown formula) estimate?",
+        "opts": [
+          "Internal consistency of a test by comparing two equivalent halves of the test",
+          "Changes in height over ten years",
+          "Inflation rate in the economy",
+          "School attendance percentage"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 (question 239): what is a 'Rubric' in performance and portfolio assessment?",
+        "opts": [
+          "Explicit scoring criteria and performance level descriptors used to evaluate complex tasks, projects, essays, or presentations consistently",
+          "A type of compass used in geometry",
+          "A school attendance register",
+          "A government education grant"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 (question 240): why is 'Diagnostic Testing' valuable before remedial teaching?",
+        "opts": [
+          "Because it pinpoints specific learning gaps, misconceptions, or skill bottlenecks so targeted support can address root causes rather than repeating instruction blindly",
+          "Because it gives final degree certificates",
+          "Because it ranks schools nationally",
+          "Because it replaces all classroom teaching"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "25": [
+      {
+        "q": "In UGC NET Education Unit 2 (question 241): what is the primary purpose of formulating a 'Null Hypothesis (H0)' in quantitative research?",
+        "opts": [
+          "To state a baseline claim of no effect, no difference, or no relationship that can be statistically tested and potentially rejected in favor of an alternative hypothesis",
+          "To prove a personal belief without collecting data",
+          "To replace the research problem",
+          "To avoid using any statistical test"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 (question 242): in educational research, what is an 'Independent Variable' vs. a 'Dependent Variable'?",
+        "opts": [
+          "The independent variable is manipulated, selected, or studied as a presumed cause/predictor, while the dependent variable is the measured outcome/response observed for change",
+          "Both are always identical in every study",
+          "The dependent variable is always a person's name",
+          "Neither can be measured or observed"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 (question 243): what is an 'Extraneous / Confounding Variable'?",
+        "opts": [
+          "An uncontrolled factor outside the independent variable that can influence the dependent variable and distort causal interpretation",
+          "The main research question itself",
+          "The sample size number",
+          "The bibliography at the end of a thesis"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 (question 244): what is 'Internal Validity' of an experimental research design?",
+        "opts": [
+          "The confidence that observed changes in the dependent variable were genuinely caused by the independent variable rather than confounding factors or history/maturation effects",
+          "Whether findings apply to every country on Earth",
+          "Whether the font size in the report is 12 pt",
+          "Number of references cited"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 (question 245): what is 'External Validity' of a study?",
+        "opts": [
+          "The extent to which research findings can be generalized across other settings, populations, times, or conditions",
+          "Consistency of items within one questionnaire",
+          "Calculation of the arithmetic mean",
+          "Printing quality of charts"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 (question 246): in sampling, what is 'Cluster Sampling'?",
+        "opts": [
+          "Dividing the population into natural/geographic clusters (such as schools, blocks, or villages), randomly selecting clusters, and studying all or sampled units within chosen clusters",
+          "Selecting every 5th name on a list",
+          "Choosing only volunteers who respond to an ad",
+          "Picking respondents based on personal convenience alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 (question 247): when is a non-parametric test like the 'Chi-Square (χ²) test' commonly used in educational research?",
+        "opts": [
+          "When analyzing frequency/categorical data or testing association/goodness-of-fit across nominal/ordinal categories",
+          "Only when data is continuous ratio data with zero variance",
+          "To draw bar graphs of school holidays",
+          "To calculate mental age"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 (question 248): what does a 'Correlation Coefficient (r)' between -1.00 and +1.00 indicate?",
+        "opts": [
+          "The direction and strength of a linear relationship between two variables—not automatic proof of cause and effect",
+          "The exact percentage of students who passed",
+          "The number of chapters in a textbook",
+          "The age of the participant"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 (question 249): in qualitative research, what is 'Triangulation'?",
+        "opts": [
+          "Using multiple sources, methods, investigators, or theoretical perspectives to cross-check findings and deepen understanding",
+          "Drawing triangles on graph paper",
+          "Limiting data to a single survey item",
+          "Eliminating participant voices"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 2 (question 250): what is 'Research Ethics' in education?",
+        "opts": [
+          "Principles such as informed consent, voluntary participation, confidentiality/anonymity, protection from harm, honesty in reporting, and proper attribution/avoidance of plagiarism",
+          "Finishing a thesis as fast as possible regardless of accuracy",
+          "Copying paragraphs without citation",
+          "Disclosing participant identities publicly without consent"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ]
+  }
+}

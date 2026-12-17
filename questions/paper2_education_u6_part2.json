@@ -1,0 +1,2808 @@
+{
+  "app": "RKS study (UGC/NET/JRF)",
+  "paperKey": "paper2_education",
+  "unitNumber": 6,
+  "unitTitle": "Education Unit 6 — Part 2 (Sets 26–50)",
+  "sets": {
+    "26": [
+      {
+        "q": "In educational research, what is 'Quasi-Experimental Design' compared to a 'True Experimental Design'?",
+        "opts": [
+          "Quasi-experimental designs examine causal relationships or interventions in intact or non-randomly assigned groups where full random assignment is not feasible, requiring careful control/comparison of threats to validity",
+          "Quasi-experimental designs never use any variables or observations",
+          "True experimental designs never compare groups",
+          "Both require zero data collection"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "What is 'Longitudinal Research' vs. 'Cross-Sectional Research' in human development and education?",
+        "opts": [
+          "Longitudinal research follows the same individuals/cohort repeatedly over time, whereas cross-sectional research compares different age or grade groups at a single point in time",
+          "Cross-sectional research takes fifty years on one person",
+          "Longitudinal research uses only one single question",
+          "Both mean studying only plants"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "What is 'Survey Research' in educational inquiry?",
+        "opts": [
+          "Systematically collecting standardized information—via questionnaires, structured interviews, or scales—from a sample or population to describe attitudes, practices, demographics, or relationships",
+          "Conducting chemical reactions in test tubes",
+          "Excavating ancient pottery shards",
+          "Writing poetry"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In measurement scales, what is the key distinction between 'Interval Scale' and 'Ordinal Scale'?",
+        "opts": [
+          "An ordinal scale orders categories by rank without equal intervals between adjacent ranks, whereas an interval scale has equal intervals between units (such as Celsius temperature or standard scores) but no true/absolute zero",
+          "Interval scale has a true zero and ordinal scale is only for colors",
+          "Both have identical mathematical properties",
+          "Ordinal scale cannot rank anything"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "What is 'Nominal Scale' in statistics and educational research?",
+        "opts": [
+          "Categorizing or naming mutually exclusive groups/labels (such as gender, subject stream, or school type) without numerical magnitude or rank order",
+          "Measuring exact height in centimeters",
+          "Computing a correlation coefficient from ratios",
+          "Finding standard deviation of age"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "What does 'Skewness' describe in a score distribution?",
+        "opts": [
+          "Asymmetry or departure from symmetry around the center—positively skewed has a longer tail toward higher scores, while negatively skewed has a longer tail toward lower scores",
+          "The total number of students in a district",
+          "The reliability of a test item",
+          "The number of options in an MCQ"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "What does 'Kurtosis' describe in a distribution?",
+        "opts": [
+          "The 'peakedness' or tail-heaviness of a distribution relative to a normal curve (leptokurtic, mesokurtic, platykurtic)",
+          "The average salary of teachers",
+          "The spelling accuracy of a survey",
+          "The sampling error alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "When is a 'Spearman Rank-Order Correlation (ρ)' especially useful compared to 'Pearson Product-Moment Correlation (r)'?",
+        "opts": [
+          "When working with ordinal/ranked data or monotonic relationships where Pearson's linear/interval assumptions are not met",
+          "When data is strictly nominal with no order",
+          "When computing arithmetic mean alone",
+          "When drawing a pie chart of school holidays"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "What is 'Regression Analysis' used for in educational research?",
+        "opts": [
+          "Modeling and predicting values of a dependent/criterion variable from one or more independent/predictor variables",
+          "Counting how many pages a book has",
+          "Checking spelling in a title",
+          "Assigning student roll numbers"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In qualitative data analysis, what is 'Thematic Analysis'?",
+        "opts": [
+          "Systematically identifying, analyzing, and interpreting recurring patterns or 'themes' across qualitative data such as interviews, focus groups, or open responses",
+          "Calculating t-values from raw exam marks",
+          "Drawing a normal bell curve",
+          "Measuring reaction time in milliseconds"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "27": [
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 1): what is 'Content Analysis' in educational and social research?",
+        "opts": [
+          "Systematically analyzing communication artifacts—such as textbooks, policy documents, media, syllabi, or classroom discourse—using structured categories or themes",
+          "Testing blood pressure in a clinic",
+          "Measuring soil moisture in a farm",
+          "Counting coins in a vault"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 2): what is a 'Focus Group Discussion (FGD)' in qualitative research?",
+        "opts": [
+          "A guided group interview with a small set of participants sharing relevant experience to explore collective norms, viewpoints, and interactions around a focused topic",
+          "A silent written exam of two hundred questions",
+          "A statistical formula for variance",
+          "A public election rally"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 3): why is 'Member Checking' (respondent validation) used in qualitative research?",
+        "opts": [
+          "To share summaries or interpretations with participants to check whether their perspectives and experiences were represented accurately and fairly",
+          "To force participants to change their honest views",
+          "To replace data analysis completely",
+          "To calculate standard deviation"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 4): what is an 'Audit Trail' in qualitative research?",
+        "opts": [
+          "Transparent documentation of research decisions, raw data, coding steps, field notes, and analytical choices so another researcher can trace how conclusions were reached",
+          "A police investigation record",
+          "A school attendance register",
+          "A financial receipt book"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 5): in experimental designs, what is 'Maturation' as a threat to internal validity?",
+        "opts": [
+          "Biological, psychological, or developmental changes occurring within participants over the course of a study—independent of the experimental treatment—that could explain observed changes",
+          "A student becoming a principal",
+          "Grading papers with a red pen",
+          "Using a digital projector"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 6): what is 'History' as a threat to internal validity in an experiment?",
+        "opts": [
+          "Unplanned external events occurring outside the treatment during the study period (such as a policy change, school strike, or major local event) that affect the dependent variable",
+          "Reading a textbook on ancient history",
+          "Writing a bibliography",
+          "Calculating median"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 7): what is 'Instrumentation' (or instrument decay/change) as a threat to internal validity?",
+        "opts": [
+          "Changes in test difficulty, observer fatigue/consistency, or scoring calibration between pre-test and post-test that create artificial score shifts",
+          "Buying a musical instrument for school",
+          "Using a ruler to draw lines",
+          "Printing admit cards"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 8): what is 'Attrition / Experimental Mortality' in longitudinal or experimental research?",
+        "opts": [
+          "Participants dropping out or being lost before a study concludes, which can bias remaining group comparisons if dropout differs systematically across groups",
+          "Deaths of historical kings in textbooks",
+          "Deleting a computer file by accident",
+          "Lowering passing marks"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 9): what is the 'Hawthorne Effect' in behavioral and educational research?",
+        "opts": [
+          "Changes in participants' behavior resulting from awareness of being observed or studied rather than from the experimental treatment itself",
+          "Forgetting how to read during an exam",
+          "A statistical table of critical values",
+          "A curriculum planning model"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 10): what is 'Publication Bias' (file-drawer problem) in research synthesis and meta-analysis?",
+        "opts": [
+          "The tendency for studies showing statistically significant or positive results to be published more often than null or inconclusive findings, potentially skewing apparent evidence",
+          "Printing books with too many pictures",
+          "Citing too many authors in a thesis",
+          "Using bold headings in reports"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "28": [
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 11): what is a 'Literature Gap' in educational research?",
+        "opts": [
+          "An unanswered question, under-explored context/population, methodological limitation, or conflicting finding identified across prior studies that motivates a new study",
+          "A blank page left intentionally in a book",
+          "A missing footnote number",
+          "A broken internet link"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 12): why is 'Operational Definition' of variables crucial in quantitative educational research?",
+        "opts": [
+          "Because it specifies exact observable/measurable procedures or indicators used to assess a variable in the study rather than leaving it abstract or ambiguous",
+          "Because abstract ideas cannot be discussed in education",
+          "Because operational definitions replace theory",
+          "Because variables never need measurement"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 13): how should an educational researcher handle 'Conflicting Findings' across earlier studies?",
+        "opts": [
+          "Examine differences in sample characteristics, context, instruments, research design, or definitions rather than cherry-picking only studies that match one's hunch",
+          "Ignore all studies that disagree with your view",
+          "Assume every earlier study is false",
+          "Average random numbers together"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 14): why is 'Peer Review' important in scholarly journals and academic research?",
+        "opts": [
+          "Because independent experts evaluate clarity, methodology, evidence, ethics, and contribution before publication to uphold scholarly standards",
+          "Because peer reviewers write the study for the author",
+          "Because peer review guarantees zero errors ever",
+          "Because peer review applies only to fiction"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 15): what is the overarching value of mastering Unit 6 ('Research in Education') for UGC NET / JRF aspirants and researchers?",
+        "opts": [
+          "It builds rigorous, ethical, and context-sensitive research literacy across quantitative, qualitative, and mixed approaches to evaluate evidence critically and advance educational practice",
+          "Memorizing formulas or terms without understanding design, context, or ethics",
+          "Treating research as disconnected from learners and schools",
+          "Ignoring limitations and counter-evidence"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 16): in educational research, what is 'Quasi-Experimental Design' compared to a 'True Experimental Design'?",
+        "opts": [
+          "Quasi-experimental designs examine causal relationships or interventions in intact or non-randomly assigned groups where full random assignment is not feasible, requiring careful control/comparison of threats to validity",
+          "Quasi-experimental designs never use any variables or observations",
+          "True experimental designs never compare groups",
+          "Both require zero data collection"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 17): what is 'Longitudinal Research' vs. 'Cross-Sectional Research' in human development and education?",
+        "opts": [
+          "Longitudinal research follows the same individuals/cohort repeatedly over time, whereas cross-sectional research compares different age or grade groups at a single point in time",
+          "Cross-sectional research takes fifty years on one person",
+          "Longitudinal research uses only one single question",
+          "Both mean studying only plants"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 18): what is 'Survey Research' in educational inquiry?",
+        "opts": [
+          "Systematically collecting standardized information—via questionnaires, structured interviews, or scales—from a sample or population to describe attitudes, practices, demographics, or relationships",
+          "Conducting chemical reactions in test tubes",
+          "Excavating ancient pottery shards",
+          "Writing poetry"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 19): in measurement scales, what is the key distinction between 'Interval Scale' and 'Ordinal Scale'?",
+        "opts": [
+          "An ordinal scale orders categories by rank without equal intervals between adjacent ranks, whereas an interval scale has equal intervals between units (such as Celsius temperature or standard scores) but no true/absolute zero",
+          "Interval scale has a true zero and ordinal scale is only for colors",
+          "Both have identical mathematical properties",
+          "Ordinal scale cannot rank anything"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 20): what is 'Nominal Scale' in statistics and educational research?",
+        "opts": [
+          "Categorizing or naming mutually exclusive groups/labels (such as gender, subject stream, or school type) without numerical magnitude or rank order",
+          "Measuring exact height in centimeters",
+          "Computing a correlation coefficient from ratios",
+          "Finding standard deviation of age"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "29": [
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 21): what does 'Skewness' describe in a score distribution?",
+        "opts": [
+          "Asymmetry or departure from symmetry around the center—positively skewed has a longer tail toward higher scores, while negatively skewed has a longer tail toward lower scores",
+          "The total number of students in a district",
+          "The reliability of a test item",
+          "The number of options in an MCQ"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 22): what does 'Kurtosis' describe in a distribution?",
+        "opts": [
+          "The 'peakedness' or tail-heaviness of a distribution relative to a normal curve (leptokurtic, mesokurtic, platykurtic)",
+          "The average salary of teachers",
+          "The spelling accuracy of a survey",
+          "The sampling error alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 23): when is a 'Spearman Rank-Order Correlation (ρ)' especially useful compared to 'Pearson Product-Moment Correlation (r)'?",
+        "opts": [
+          "When working with ordinal/ranked data or monotonic relationships where Pearson's linear/interval assumptions are not met",
+          "When data is strictly nominal with no order",
+          "When computing arithmetic mean alone",
+          "When drawing a pie chart of school holidays"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 24): what is 'Regression Analysis' used for in educational research?",
+        "opts": [
+          "Modeling and predicting values of a dependent/criterion variable from one or more independent/predictor variables",
+          "Counting how many pages a book has",
+          "Checking spelling in a title",
+          "Assigning student roll numbers"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 25): in qualitative data analysis, what is 'Thematic Analysis'?",
+        "opts": [
+          "Systematically identifying, analyzing, and interpreting recurring patterns or 'themes' across qualitative data such as interviews, focus groups, or open responses",
+          "Calculating t-values from raw exam marks",
+          "Drawing a normal bell curve",
+          "Measuring reaction time in milliseconds"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 26): what is 'Content Analysis' in educational and social research?",
+        "opts": [
+          "Systematically analyzing communication artifacts—such as textbooks, policy documents, media, syllabi, or classroom discourse—using structured categories or themes",
+          "Testing blood pressure in a clinic",
+          "Measuring soil moisture in a farm",
+          "Counting coins in a vault"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 27): what is a 'Focus Group Discussion (FGD)' in qualitative research?",
+        "opts": [
+          "A guided group interview with a small set of participants sharing relevant experience to explore collective norms, viewpoints, and interactions around a focused topic",
+          "A silent written exam of two hundred questions",
+          "A statistical formula for variance",
+          "A public election rally"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 28): why is 'Member Checking' (respondent validation) used in qualitative research?",
+        "opts": [
+          "To share summaries or interpretations with participants to check whether their perspectives and experiences were represented accurately and fairly",
+          "To force participants to change their honest views",
+          "To replace data analysis completely",
+          "To calculate standard deviation"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 29): what is an 'Audit Trail' in qualitative research?",
+        "opts": [
+          "Transparent documentation of research decisions, raw data, coding steps, field notes, and analytical choices so another researcher can trace how conclusions were reached",
+          "A police investigation record",
+          "A school attendance register",
+          "A financial receipt book"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 30): in experimental designs, what is 'Maturation' as a threat to internal validity?",
+        "opts": [
+          "Biological, psychological, or developmental changes occurring within participants over the course of a study—independent of the experimental treatment—that could explain observed changes",
+          "A student becoming a principal",
+          "Grading papers with a red pen",
+          "Using a digital projector"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "30": [
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 31): what is 'History' as a threat to internal validity in an experiment?",
+        "opts": [
+          "Unplanned external events occurring outside the treatment during the study period (such as a policy change, school strike, or major local event) that affect the dependent variable",
+          "Reading a textbook on ancient history",
+          "Writing a bibliography",
+          "Calculating median"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 32): what is 'Instrumentation' (or instrument decay/change) as a threat to internal validity?",
+        "opts": [
+          "Changes in test difficulty, observer fatigue/consistency, or scoring calibration between pre-test and post-test that create artificial score shifts",
+          "Buying a musical instrument for school",
+          "Using a ruler to draw lines",
+          "Printing admit cards"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 33): what is 'Attrition / Experimental Mortality' in longitudinal or experimental research?",
+        "opts": [
+          "Participants dropping out or being lost before a study concludes, which can bias remaining group comparisons if dropout differs systematically across groups",
+          "Deaths of historical kings in textbooks",
+          "Deleting a computer file by accident",
+          "Lowering passing marks"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 34): what is the 'Hawthorne Effect' in behavioral and educational research?",
+        "opts": [
+          "Changes in participants' behavior resulting from awareness of being observed or studied rather than from the experimental treatment itself",
+          "Forgetting how to read during an exam",
+          "A statistical table of critical values",
+          "A curriculum planning model"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 35): what is 'Publication Bias' (file-drawer problem) in research synthesis and meta-analysis?",
+        "opts": [
+          "The tendency for studies showing statistically significant or positive results to be published more often than null or inconclusive findings, potentially skewing apparent evidence",
+          "Printing books with too many pictures",
+          "Citing too many authors in a thesis",
+          "Using bold headings in reports"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 36): what is a 'Literature Gap' in educational research?",
+        "opts": [
+          "An unanswered question, under-explored context/population, methodological limitation, or conflicting finding identified across prior studies that motivates a new study",
+          "A blank page left intentionally in a book",
+          "A missing footnote number",
+          "A broken internet link"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 37): why is 'Operational Definition' of variables crucial in quantitative educational research?",
+        "opts": [
+          "Because it specifies exact observable/measurable procedures or indicators used to assess a variable in the study rather than leaving it abstract or ambiguous",
+          "Because abstract ideas cannot be discussed in education",
+          "Because operational definitions replace theory",
+          "Because variables never need measurement"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 38): how should an educational researcher handle 'Conflicting Findings' across earlier studies?",
+        "opts": [
+          "Examine differences in sample characteristics, context, instruments, research design, or definitions rather than cherry-picking only studies that match one's hunch",
+          "Ignore all studies that disagree with your view",
+          "Assume every earlier study is false",
+          "Average random numbers together"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 39): why is 'Peer Review' important in scholarly journals and academic research?",
+        "opts": [
+          "Because independent experts evaluate clarity, methodology, evidence, ethics, and contribution before publication to uphold scholarly standards",
+          "Because peer reviewers write the study for the author",
+          "Because peer review guarantees zero errors ever",
+          "Because peer review applies only to fiction"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 40): what is the overarching value of mastering Unit 6 ('Research in Education') for UGC NET / JRF aspirants and researchers?",
+        "opts": [
+          "It builds rigorous, ethical, and context-sensitive research literacy across quantitative, qualitative, and mixed approaches to evaluate evidence critically and advance educational practice",
+          "Memorizing formulas or terms without understanding design, context, or ethics",
+          "Treating research as disconnected from learners and schools",
+          "Ignoring limitations and counter-evidence"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "31": [
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 41): in educational research, what is 'Quasi-Experimental Design' compared to a 'True Experimental Design'?",
+        "opts": [
+          "Quasi-experimental designs examine causal relationships or interventions in intact or non-randomly assigned groups where full random assignment is not feasible, requiring careful control/comparison of threats to validity",
+          "Quasi-experimental designs never use any variables or observations",
+          "True experimental designs never compare groups",
+          "Both require zero data collection"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 42): what is 'Longitudinal Research' vs. 'Cross-Sectional Research' in human development and education?",
+        "opts": [
+          "Longitudinal research follows the same individuals/cohort repeatedly over time, whereas cross-sectional research compares different age or grade groups at a single point in time",
+          "Cross-sectional research takes fifty years on one person",
+          "Longitudinal research uses only one single question",
+          "Both mean studying only plants"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 43): what is 'Survey Research' in educational inquiry?",
+        "opts": [
+          "Systematically collecting standardized information—via questionnaires, structured interviews, or scales—from a sample or population to describe attitudes, practices, demographics, or relationships",
+          "Conducting chemical reactions in test tubes",
+          "Excavating ancient pottery shards",
+          "Writing poetry"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 44): in measurement scales, what is the key distinction between 'Interval Scale' and 'Ordinal Scale'?",
+        "opts": [
+          "An ordinal scale orders categories by rank without equal intervals between adjacent ranks, whereas an interval scale has equal intervals between units (such as Celsius temperature or standard scores) but no true/absolute zero",
+          "Interval scale has a true zero and ordinal scale is only for colors",
+          "Both have identical mathematical properties",
+          "Ordinal scale cannot rank anything"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 45): what is 'Nominal Scale' in statistics and educational research?",
+        "opts": [
+          "Categorizing or naming mutually exclusive groups/labels (such as gender, subject stream, or school type) without numerical magnitude or rank order",
+          "Measuring exact height in centimeters",
+          "Computing a correlation coefficient from ratios",
+          "Finding standard deviation of age"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 46): what does 'Skewness' describe in a score distribution?",
+        "opts": [
+          "Asymmetry or departure from symmetry around the center—positively skewed has a longer tail toward higher scores, while negatively skewed has a longer tail toward lower scores",
+          "The total number of students in a district",
+          "The reliability of a test item",
+          "The number of options in an MCQ"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 47): what does 'Kurtosis' describe in a distribution?",
+        "opts": [
+          "The 'peakedness' or tail-heaviness of a distribution relative to a normal curve (leptokurtic, mesokurtic, platykurtic)",
+          "The average salary of teachers",
+          "The spelling accuracy of a survey",
+          "The sampling error alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 48): when is a 'Spearman Rank-Order Correlation (ρ)' especially useful compared to 'Pearson Product-Moment Correlation (r)'?",
+        "opts": [
+          "When working with ordinal/ranked data or monotonic relationships where Pearson's linear/interval assumptions are not met",
+          "When data is strictly nominal with no order",
+          "When computing arithmetic mean alone",
+          "When drawing a pie chart of school holidays"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 49): what is 'Regression Analysis' used for in educational research?",
+        "opts": [
+          "Modeling and predicting values of a dependent/criterion variable from one or more independent/predictor variables",
+          "Counting how many pages a book has",
+          "Checking spelling in a title",
+          "Assigning student roll numbers"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 50): in qualitative data analysis, what is 'Thematic Analysis'?",
+        "opts": [
+          "Systematically identifying, analyzing, and interpreting recurring patterns or 'themes' across qualitative data such as interviews, focus groups, or open responses",
+          "Calculating t-values from raw exam marks",
+          "Drawing a normal bell curve",
+          "Measuring reaction time in milliseconds"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "32": [
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 51): what is 'Content Analysis' in educational and social research?",
+        "opts": [
+          "Systematically analyzing communication artifacts—such as textbooks, policy documents, media, syllabi, or classroom discourse—using structured categories or themes",
+          "Testing blood pressure in a clinic",
+          "Measuring soil moisture in a farm",
+          "Counting coins in a vault"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 52): what is a 'Focus Group Discussion (FGD)' in qualitative research?",
+        "opts": [
+          "A guided group interview with a small set of participants sharing relevant experience to explore collective norms, viewpoints, and interactions around a focused topic",
+          "A silent written exam of two hundred questions",
+          "A statistical formula for variance",
+          "A public election rally"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 53): why is 'Member Checking' (respondent validation) used in qualitative research?",
+        "opts": [
+          "To share summaries or interpretations with participants to check whether their perspectives and experiences were represented accurately and fairly",
+          "To force participants to change their honest views",
+          "To replace data analysis completely",
+          "To calculate standard deviation"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 54): what is an 'Audit Trail' in qualitative research?",
+        "opts": [
+          "Transparent documentation of research decisions, raw data, coding steps, field notes, and analytical choices so another researcher can trace how conclusions were reached",
+          "A police investigation record",
+          "A school attendance register",
+          "A financial receipt book"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 55): in experimental designs, what is 'Maturation' as a threat to internal validity?",
+        "opts": [
+          "Biological, psychological, or developmental changes occurring within participants over the course of a study—independent of the experimental treatment—that could explain observed changes",
+          "A student becoming a principal",
+          "Grading papers with a red pen",
+          "Using a digital projector"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 56): what is 'History' as a threat to internal validity in an experiment?",
+        "opts": [
+          "Unplanned external events occurring outside the treatment during the study period (such as a policy change, school strike, or major local event) that affect the dependent variable",
+          "Reading a textbook on ancient history",
+          "Writing a bibliography",
+          "Calculating median"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 57): what is 'Instrumentation' (or instrument decay/change) as a threat to internal validity?",
+        "opts": [
+          "Changes in test difficulty, observer fatigue/consistency, or scoring calibration between pre-test and post-test that create artificial score shifts",
+          "Buying a musical instrument for school",
+          "Using a ruler to draw lines",
+          "Printing admit cards"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 58): what is 'Attrition / Experimental Mortality' in longitudinal or experimental research?",
+        "opts": [
+          "Participants dropping out or being lost before a study concludes, which can bias remaining group comparisons if dropout differs systematically across groups",
+          "Deaths of historical kings in textbooks",
+          "Deleting a computer file by accident",
+          "Lowering passing marks"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 59): what is the 'Hawthorne Effect' in behavioral and educational research?",
+        "opts": [
+          "Changes in participants' behavior resulting from awareness of being observed or studied rather than from the experimental treatment itself",
+          "Forgetting how to read during an exam",
+          "A statistical table of critical values",
+          "A curriculum planning model"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 60): what is 'Publication Bias' (file-drawer problem) in research synthesis and meta-analysis?",
+        "opts": [
+          "The tendency for studies showing statistically significant or positive results to be published more often than null or inconclusive findings, potentially skewing apparent evidence",
+          "Printing books with too many pictures",
+          "Citing too many authors in a thesis",
+          "Using bold headings in reports"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "33": [
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 61): what is a 'Literature Gap' in educational research?",
+        "opts": [
+          "An unanswered question, under-explored context/population, methodological limitation, or conflicting finding identified across prior studies that motivates a new study",
+          "A blank page left intentionally in a book",
+          "A missing footnote number",
+          "A broken internet link"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 62): why is 'Operational Definition' of variables crucial in quantitative educational research?",
+        "opts": [
+          "Because it specifies exact observable/measurable procedures or indicators used to assess a variable in the study rather than leaving it abstract or ambiguous",
+          "Because abstract ideas cannot be discussed in education",
+          "Because operational definitions replace theory",
+          "Because variables never need measurement"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 63): how should an educational researcher handle 'Conflicting Findings' across earlier studies?",
+        "opts": [
+          "Examine differences in sample characteristics, context, instruments, research design, or definitions rather than cherry-picking only studies that match one's hunch",
+          "Ignore all studies that disagree with your view",
+          "Assume every earlier study is false",
+          "Average random numbers together"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 64): why is 'Peer Review' important in scholarly journals and academic research?",
+        "opts": [
+          "Because independent experts evaluate clarity, methodology, evidence, ethics, and contribution before publication to uphold scholarly standards",
+          "Because peer reviewers write the study for the author",
+          "Because peer review guarantees zero errors ever",
+          "Because peer review applies only to fiction"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 65): what is the overarching value of mastering Unit 6 ('Research in Education') for UGC NET / JRF aspirants and researchers?",
+        "opts": [
+          "It builds rigorous, ethical, and context-sensitive research literacy across quantitative, qualitative, and mixed approaches to evaluate evidence critically and advance educational practice",
+          "Memorizing formulas or terms without understanding design, context, or ethics",
+          "Treating research as disconnected from learners and schools",
+          "Ignoring limitations and counter-evidence"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 66): in educational research, what is 'Quasi-Experimental Design' compared to a 'True Experimental Design'?",
+        "opts": [
+          "Quasi-experimental designs examine causal relationships or interventions in intact or non-randomly assigned groups where full random assignment is not feasible, requiring careful control/comparison of threats to validity",
+          "Quasi-experimental designs never use any variables or observations",
+          "True experimental designs never compare groups",
+          "Both require zero data collection"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 67): what is 'Longitudinal Research' vs. 'Cross-Sectional Research' in human development and education?",
+        "opts": [
+          "Longitudinal research follows the same individuals/cohort repeatedly over time, whereas cross-sectional research compares different age or grade groups at a single point in time",
+          "Cross-sectional research takes fifty years on one person",
+          "Longitudinal research uses only one single question",
+          "Both mean studying only plants"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 68): what is 'Survey Research' in educational inquiry?",
+        "opts": [
+          "Systematically collecting standardized information—via questionnaires, structured interviews, or scales—from a sample or population to describe attitudes, practices, demographics, or relationships",
+          "Conducting chemical reactions in test tubes",
+          "Excavating ancient pottery shards",
+          "Writing poetry"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 69): in measurement scales, what is the key distinction between 'Interval Scale' and 'Ordinal Scale'?",
+        "opts": [
+          "An ordinal scale orders categories by rank without equal intervals between adjacent ranks, whereas an interval scale has equal intervals between units (such as Celsius temperature or standard scores) but no true/absolute zero",
+          "Interval scale has a true zero and ordinal scale is only for colors",
+          "Both have identical mathematical properties",
+          "Ordinal scale cannot rank anything"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 70): what is 'Nominal Scale' in statistics and educational research?",
+        "opts": [
+          "Categorizing or naming mutually exclusive groups/labels (such as gender, subject stream, or school type) without numerical magnitude or rank order",
+          "Measuring exact height in centimeters",
+          "Computing a correlation coefficient from ratios",
+          "Finding standard deviation of age"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "34": [
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 71): what does 'Skewness' describe in a score distribution?",
+        "opts": [
+          "Asymmetry or departure from symmetry around the center—positively skewed has a longer tail toward higher scores, while negatively skewed has a longer tail toward lower scores",
+          "The total number of students in a district",
+          "The reliability of a test item",
+          "The number of options in an MCQ"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 72): what does 'Kurtosis' describe in a distribution?",
+        "opts": [
+          "The 'peakedness' or tail-heaviness of a distribution relative to a normal curve (leptokurtic, mesokurtic, platykurtic)",
+          "The average salary of teachers",
+          "The spelling accuracy of a survey",
+          "The sampling error alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 73): when is a 'Spearman Rank-Order Correlation (ρ)' especially useful compared to 'Pearson Product-Moment Correlation (r)'?",
+        "opts": [
+          "When working with ordinal/ranked data or monotonic relationships where Pearson's linear/interval assumptions are not met",
+          "When data is strictly nominal with no order",
+          "When computing arithmetic mean alone",
+          "When drawing a pie chart of school holidays"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 74): what is 'Regression Analysis' used for in educational research?",
+        "opts": [
+          "Modeling and predicting values of a dependent/criterion variable from one or more independent/predictor variables",
+          "Counting how many pages a book has",
+          "Checking spelling in a title",
+          "Assigning student roll numbers"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 75): in qualitative data analysis, what is 'Thematic Analysis'?",
+        "opts": [
+          "Systematically identifying, analyzing, and interpreting recurring patterns or 'themes' across qualitative data such as interviews, focus groups, or open responses",
+          "Calculating t-values from raw exam marks",
+          "Drawing a normal bell curve",
+          "Measuring reaction time in milliseconds"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 76): what is 'Content Analysis' in educational and social research?",
+        "opts": [
+          "Systematically analyzing communication artifacts—such as textbooks, policy documents, media, syllabi, or classroom discourse—using structured categories or themes",
+          "Testing blood pressure in a clinic",
+          "Measuring soil moisture in a farm",
+          "Counting coins in a vault"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 77): what is a 'Focus Group Discussion (FGD)' in qualitative research?",
+        "opts": [
+          "A guided group interview with a small set of participants sharing relevant experience to explore collective norms, viewpoints, and interactions around a focused topic",
+          "A silent written exam of two hundred questions",
+          "A statistical formula for variance",
+          "A public election rally"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 78): why is 'Member Checking' (respondent validation) used in qualitative research?",
+        "opts": [
+          "To share summaries or interpretations with participants to check whether their perspectives and experiences were represented accurately and fairly",
+          "To force participants to change their honest views",
+          "To replace data analysis completely",
+          "To calculate standard deviation"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 79): what is an 'Audit Trail' in qualitative research?",
+        "opts": [
+          "Transparent documentation of research decisions, raw data, coding steps, field notes, and analytical choices so another researcher can trace how conclusions were reached",
+          "A police investigation record",
+          "A school attendance register",
+          "A financial receipt book"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 80): in experimental designs, what is 'Maturation' as a threat to internal validity?",
+        "opts": [
+          "Biological, psychological, or developmental changes occurring within participants over the course of a study—independent of the experimental treatment—that could explain observed changes",
+          "A student becoming a principal",
+          "Grading papers with a red pen",
+          "Using a digital projector"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "35": [
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 81): what is 'History' as a threat to internal validity in an experiment?",
+        "opts": [
+          "Unplanned external events occurring outside the treatment during the study period (such as a policy change, school strike, or major local event) that affect the dependent variable",
+          "Reading a textbook on ancient history",
+          "Writing a bibliography",
+          "Calculating median"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 82): what is 'Instrumentation' (or instrument decay/change) as a threat to internal validity?",
+        "opts": [
+          "Changes in test difficulty, observer fatigue/consistency, or scoring calibration between pre-test and post-test that create artificial score shifts",
+          "Buying a musical instrument for school",
+          "Using a ruler to draw lines",
+          "Printing admit cards"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 83): what is 'Attrition / Experimental Mortality' in longitudinal or experimental research?",
+        "opts": [
+          "Participants dropping out or being lost before a study concludes, which can bias remaining group comparisons if dropout differs systematically across groups",
+          "Deaths of historical kings in textbooks",
+          "Deleting a computer file by accident",
+          "Lowering passing marks"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 84): what is the 'Hawthorne Effect' in behavioral and educational research?",
+        "opts": [
+          "Changes in participants' behavior resulting from awareness of being observed or studied rather than from the experimental treatment itself",
+          "Forgetting how to read during an exam",
+          "A statistical table of critical values",
+          "A curriculum planning model"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 85): what is 'Publication Bias' (file-drawer problem) in research synthesis and meta-analysis?",
+        "opts": [
+          "The tendency for studies showing statistically significant or positive results to be published more often than null or inconclusive findings, potentially skewing apparent evidence",
+          "Printing books with too many pictures",
+          "Citing too many authors in a thesis",
+          "Using bold headings in reports"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 86): what is a 'Literature Gap' in educational research?",
+        "opts": [
+          "An unanswered question, under-explored context/population, methodological limitation, or conflicting finding identified across prior studies that motivates a new study",
+          "A blank page left intentionally in a book",
+          "A missing footnote number",
+          "A broken internet link"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 87): why is 'Operational Definition' of variables crucial in quantitative educational research?",
+        "opts": [
+          "Because it specifies exact observable/measurable procedures or indicators used to assess a variable in the study rather than leaving it abstract or ambiguous",
+          "Because abstract ideas cannot be discussed in education",
+          "Because operational definitions replace theory",
+          "Because variables never need measurement"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 88): how should an educational researcher handle 'Conflicting Findings' across earlier studies?",
+        "opts": [
+          "Examine differences in sample characteristics, context, instruments, research design, or definitions rather than cherry-picking only studies that match one's hunch",
+          "Ignore all studies that disagree with your view",
+          "Assume every earlier study is false",
+          "Average random numbers together"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 89): why is 'Peer Review' important in scholarly journals and academic research?",
+        "opts": [
+          "Because independent experts evaluate clarity, methodology, evidence, ethics, and contribution before publication to uphold scholarly standards",
+          "Because peer reviewers write the study for the author",
+          "Because peer review guarantees zero errors ever",
+          "Because peer review applies only to fiction"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 90): what is the overarching value of mastering Unit 6 ('Research in Education') for UGC NET / JRF aspirants and researchers?",
+        "opts": [
+          "It builds rigorous, ethical, and context-sensitive research literacy across quantitative, qualitative, and mixed approaches to evaluate evidence critically and advance educational practice",
+          "Memorizing formulas or terms without understanding design, context, or ethics",
+          "Treating research as disconnected from learners and schools",
+          "Ignoring limitations and counter-evidence"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "36": [
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 91): in educational research, what is 'Quasi-Experimental Design' compared to a 'True Experimental Design'?",
+        "opts": [
+          "Quasi-experimental designs examine causal relationships or interventions in intact or non-randomly assigned groups where full random assignment is not feasible, requiring careful control/comparison of threats to validity",
+          "Quasi-experimental designs never use any variables or observations",
+          "True experimental designs never compare groups",
+          "Both require zero data collection"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 92): what is 'Longitudinal Research' vs. 'Cross-Sectional Research' in human development and education?",
+        "opts": [
+          "Longitudinal research follows the same individuals/cohort repeatedly over time, whereas cross-sectional research compares different age or grade groups at a single point in time",
+          "Cross-sectional research takes fifty years on one person",
+          "Longitudinal research uses only one single question",
+          "Both mean studying only plants"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 93): what is 'Survey Research' in educational inquiry?",
+        "opts": [
+          "Systematically collecting standardized information—via questionnaires, structured interviews, or scales—from a sample or population to describe attitudes, practices, demographics, or relationships",
+          "Conducting chemical reactions in test tubes",
+          "Excavating ancient pottery shards",
+          "Writing poetry"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 94): in measurement scales, what is the key distinction between 'Interval Scale' and 'Ordinal Scale'?",
+        "opts": [
+          "An ordinal scale orders categories by rank without equal intervals between adjacent ranks, whereas an interval scale has equal intervals between units (such as Celsius temperature or standard scores) but no true/absolute zero",
+          "Interval scale has a true zero and ordinal scale is only for colors",
+          "Both have identical mathematical properties",
+          "Ordinal scale cannot rank anything"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 95): what is 'Nominal Scale' in statistics and educational research?",
+        "opts": [
+          "Categorizing or naming mutually exclusive groups/labels (such as gender, subject stream, or school type) without numerical magnitude or rank order",
+          "Measuring exact height in centimeters",
+          "Computing a correlation coefficient from ratios",
+          "Finding standard deviation of age"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 96): what does 'Skewness' describe in a score distribution?",
+        "opts": [
+          "Asymmetry or departure from symmetry around the center—positively skewed has a longer tail toward higher scores, while negatively skewed has a longer tail toward lower scores",
+          "The total number of students in a district",
+          "The reliability of a test item",
+          "The number of options in an MCQ"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 97): what does 'Kurtosis' describe in a distribution?",
+        "opts": [
+          "The 'peakedness' or tail-heaviness of a distribution relative to a normal curve (leptokurtic, mesokurtic, platykurtic)",
+          "The average salary of teachers",
+          "The spelling accuracy of a survey",
+          "The sampling error alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 98): when is a 'Spearman Rank-Order Correlation (ρ)' especially useful compared to 'Pearson Product-Moment Correlation (r)'?",
+        "opts": [
+          "When working with ordinal/ranked data or monotonic relationships where Pearson's linear/interval assumptions are not met",
+          "When data is strictly nominal with no order",
+          "When computing arithmetic mean alone",
+          "When drawing a pie chart of school holidays"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 99): what is 'Regression Analysis' used for in educational research?",
+        "opts": [
+          "Modeling and predicting values of a dependent/criterion variable from one or more independent/predictor variables",
+          "Counting how many pages a book has",
+          "Checking spelling in a title",
+          "Assigning student roll numbers"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 100): in qualitative data analysis, what is 'Thematic Analysis'?",
+        "opts": [
+          "Systematically identifying, analyzing, and interpreting recurring patterns or 'themes' across qualitative data such as interviews, focus groups, or open responses",
+          "Calculating t-values from raw exam marks",
+          "Drawing a normal bell curve",
+          "Measuring reaction time in milliseconds"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "37": [
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 101): what is 'Content Analysis' in educational and social research?",
+        "opts": [
+          "Systematically analyzing communication artifacts—such as textbooks, policy documents, media, syllabi, or classroom discourse—using structured categories or themes",
+          "Testing blood pressure in a clinic",
+          "Measuring soil moisture in a farm",
+          "Counting coins in a vault"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 102): what is a 'Focus Group Discussion (FGD)' in qualitative research?",
+        "opts": [
+          "A guided group interview with a small set of participants sharing relevant experience to explore collective norms, viewpoints, and interactions around a focused topic",
+          "A silent written exam of two hundred questions",
+          "A statistical formula for variance",
+          "A public election rally"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 103): why is 'Member Checking' (respondent validation) used in qualitative research?",
+        "opts": [
+          "To share summaries or interpretations with participants to check whether their perspectives and experiences were represented accurately and fairly",
+          "To force participants to change their honest views",
+          "To replace data analysis completely",
+          "To calculate standard deviation"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 104): what is an 'Audit Trail' in qualitative research?",
+        "opts": [
+          "Transparent documentation of research decisions, raw data, coding steps, field notes, and analytical choices so another researcher can trace how conclusions were reached",
+          "A police investigation record",
+          "A school attendance register",
+          "A financial receipt book"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 105): in experimental designs, what is 'Maturation' as a threat to internal validity?",
+        "opts": [
+          "Biological, psychological, or developmental changes occurring within participants over the course of a study—independent of the experimental treatment—that could explain observed changes",
+          "A student becoming a principal",
+          "Grading papers with a red pen",
+          "Using a digital projector"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 106): what is 'History' as a threat to internal validity in an experiment?",
+        "opts": [
+          "Unplanned external events occurring outside the treatment during the study period (such as a policy change, school strike, or major local event) that affect the dependent variable",
+          "Reading a textbook on ancient history",
+          "Writing a bibliography",
+          "Calculating median"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 107): what is 'Instrumentation' (or instrument decay/change) as a threat to internal validity?",
+        "opts": [
+          "Changes in test difficulty, observer fatigue/consistency, or scoring calibration between pre-test and post-test that create artificial score shifts",
+          "Buying a musical instrument for school",
+          "Using a ruler to draw lines",
+          "Printing admit cards"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 108): what is 'Attrition / Experimental Mortality' in longitudinal or experimental research?",
+        "opts": [
+          "Participants dropping out or being lost before a study concludes, which can bias remaining group comparisons if dropout differs systematically across groups",
+          "Deaths of historical kings in textbooks",
+          "Deleting a computer file by accident",
+          "Lowering passing marks"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 109): what is the 'Hawthorne Effect' in behavioral and educational research?",
+        "opts": [
+          "Changes in participants' behavior resulting from awareness of being observed or studied rather than from the experimental treatment itself",
+          "Forgetting how to read during an exam",
+          "A statistical table of critical values",
+          "A curriculum planning model"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 110): what is 'Publication Bias' (file-drawer problem) in research synthesis and meta-analysis?",
+        "opts": [
+          "The tendency for studies showing statistically significant or positive results to be published more often than null or inconclusive findings, potentially skewing apparent evidence",
+          "Printing books with too many pictures",
+          "Citing too many authors in a thesis",
+          "Using bold headings in reports"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "38": [
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 111): what is a 'Literature Gap' in educational research?",
+        "opts": [
+          "An unanswered question, under-explored context/population, methodological limitation, or conflicting finding identified across prior studies that motivates a new study",
+          "A blank page left intentionally in a book",
+          "A missing footnote number",
+          "A broken internet link"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 112): why is 'Operational Definition' of variables crucial in quantitative educational research?",
+        "opts": [
+          "Because it specifies exact observable/measurable procedures or indicators used to assess a variable in the study rather than leaving it abstract or ambiguous",
+          "Because abstract ideas cannot be discussed in education",
+          "Because operational definitions replace theory",
+          "Because variables never need measurement"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 113): how should an educational researcher handle 'Conflicting Findings' across earlier studies?",
+        "opts": [
+          "Examine differences in sample characteristics, context, instruments, research design, or definitions rather than cherry-picking only studies that match one's hunch",
+          "Ignore all studies that disagree with your view",
+          "Assume every earlier study is false",
+          "Average random numbers together"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 114): why is 'Peer Review' important in scholarly journals and academic research?",
+        "opts": [
+          "Because independent experts evaluate clarity, methodology, evidence, ethics, and contribution before publication to uphold scholarly standards",
+          "Because peer reviewers write the study for the author",
+          "Because peer review guarantees zero errors ever",
+          "Because peer review applies only to fiction"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 115): what is the overarching value of mastering Unit 6 ('Research in Education') for UGC NET / JRF aspirants and researchers?",
+        "opts": [
+          "It builds rigorous, ethical, and context-sensitive research literacy across quantitative, qualitative, and mixed approaches to evaluate evidence critically and advance educational practice",
+          "Memorizing formulas or terms without understanding design, context, or ethics",
+          "Treating research as disconnected from learners and schools",
+          "Ignoring limitations and counter-evidence"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 116): in educational research, what is 'Quasi-Experimental Design' compared to a 'True Experimental Design'?",
+        "opts": [
+          "Quasi-experimental designs examine causal relationships or interventions in intact or non-randomly assigned groups where full random assignment is not feasible, requiring careful control/comparison of threats to validity",
+          "Quasi-experimental designs never use any variables or observations",
+          "True experimental designs never compare groups",
+          "Both require zero data collection"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 117): what is 'Longitudinal Research' vs. 'Cross-Sectional Research' in human development and education?",
+        "opts": [
+          "Longitudinal research follows the same individuals/cohort repeatedly over time, whereas cross-sectional research compares different age or grade groups at a single point in time",
+          "Cross-sectional research takes fifty years on one person",
+          "Longitudinal research uses only one single question",
+          "Both mean studying only plants"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 118): what is 'Survey Research' in educational inquiry?",
+        "opts": [
+          "Systematically collecting standardized information—via questionnaires, structured interviews, or scales—from a sample or population to describe attitudes, practices, demographics, or relationships",
+          "Conducting chemical reactions in test tubes",
+          "Excavating ancient pottery shards",
+          "Writing poetry"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 119): in measurement scales, what is the key distinction between 'Interval Scale' and 'Ordinal Scale'?",
+        "opts": [
+          "An ordinal scale orders categories by rank without equal intervals between adjacent ranks, whereas an interval scale has equal intervals between units (such as Celsius temperature or standard scores) but no true/absolute zero",
+          "Interval scale has a true zero and ordinal scale is only for colors",
+          "Both have identical mathematical properties",
+          "Ordinal scale cannot rank anything"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 120): what is 'Nominal Scale' in statistics and educational research?",
+        "opts": [
+          "Categorizing or naming mutually exclusive groups/labels (such as gender, subject stream, or school type) without numerical magnitude or rank order",
+          "Measuring exact height in centimeters",
+          "Computing a correlation coefficient from ratios",
+          "Finding standard deviation of age"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "39": [
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 121): what does 'Skewness' describe in a score distribution?",
+        "opts": [
+          "Asymmetry or departure from symmetry around the center—positively skewed has a longer tail toward higher scores, while negatively skewed has a longer tail toward lower scores",
+          "The total number of students in a district",
+          "The reliability of a test item",
+          "The number of options in an MCQ"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 122): what does 'Kurtosis' describe in a distribution?",
+        "opts": [
+          "The 'peakedness' or tail-heaviness of a distribution relative to a normal curve (leptokurtic, mesokurtic, platykurtic)",
+          "The average salary of teachers",
+          "The spelling accuracy of a survey",
+          "The sampling error alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 123): when is a 'Spearman Rank-Order Correlation (ρ)' especially useful compared to 'Pearson Product-Moment Correlation (r)'?",
+        "opts": [
+          "When working with ordinal/ranked data or monotonic relationships where Pearson's linear/interval assumptions are not met",
+          "When data is strictly nominal with no order",
+          "When computing arithmetic mean alone",
+          "When drawing a pie chart of school holidays"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 124): what is 'Regression Analysis' used for in educational research?",
+        "opts": [
+          "Modeling and predicting values of a dependent/criterion variable from one or more independent/predictor variables",
+          "Counting how many pages a book has",
+          "Checking spelling in a title",
+          "Assigning student roll numbers"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 125): in qualitative data analysis, what is 'Thematic Analysis'?",
+        "opts": [
+          "Systematically identifying, analyzing, and interpreting recurring patterns or 'themes' across qualitative data such as interviews, focus groups, or open responses",
+          "Calculating t-values from raw exam marks",
+          "Drawing a normal bell curve",
+          "Measuring reaction time in milliseconds"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 126): what is 'Content Analysis' in educational and social research?",
+        "opts": [
+          "Systematically analyzing communication artifacts—such as textbooks, policy documents, media, syllabi, or classroom discourse—using structured categories or themes",
+          "Testing blood pressure in a clinic",
+          "Measuring soil moisture in a farm",
+          "Counting coins in a vault"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 127): what is a 'Focus Group Discussion (FGD)' in qualitative research?",
+        "opts": [
+          "A guided group interview with a small set of participants sharing relevant experience to explore collective norms, viewpoints, and interactions around a focused topic",
+          "A silent written exam of two hundred questions",
+          "A statistical formula for variance",
+          "A public election rally"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 128): why is 'Member Checking' (respondent validation) used in qualitative research?",
+        "opts": [
+          "To share summaries or interpretations with participants to check whether their perspectives and experiences were represented accurately and fairly",
+          "To force participants to change their honest views",
+          "To replace data analysis completely",
+          "To calculate standard deviation"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 129): what is an 'Audit Trail' in qualitative research?",
+        "opts": [
+          "Transparent documentation of research decisions, raw data, coding steps, field notes, and analytical choices so another researcher can trace how conclusions were reached",
+          "A police investigation record",
+          "A school attendance register",
+          "A financial receipt book"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 130): in experimental designs, what is 'Maturation' as a threat to internal validity?",
+        "opts": [
+          "Biological, psychological, or developmental changes occurring within participants over the course of a study—independent of the experimental treatment—that could explain observed changes",
+          "A student becoming a principal",
+          "Grading papers with a red pen",
+          "Using a digital projector"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "40": [
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 131): what is 'History' as a threat to internal validity in an experiment?",
+        "opts": [
+          "Unplanned external events occurring outside the treatment during the study period (such as a policy change, school strike, or major local event) that affect the dependent variable",
+          "Reading a textbook on ancient history",
+          "Writing a bibliography",
+          "Calculating median"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 132): what is 'Instrumentation' (or instrument decay/change) as a threat to internal validity?",
+        "opts": [
+          "Changes in test difficulty, observer fatigue/consistency, or scoring calibration between pre-test and post-test that create artificial score shifts",
+          "Buying a musical instrument for school",
+          "Using a ruler to draw lines",
+          "Printing admit cards"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 133): what is 'Attrition / Experimental Mortality' in longitudinal or experimental research?",
+        "opts": [
+          "Participants dropping out or being lost before a study concludes, which can bias remaining group comparisons if dropout differs systematically across groups",
+          "Deaths of historical kings in textbooks",
+          "Deleting a computer file by accident",
+          "Lowering passing marks"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 134): what is the 'Hawthorne Effect' in behavioral and educational research?",
+        "opts": [
+          "Changes in participants' behavior resulting from awareness of being observed or studied rather than from the experimental treatment itself",
+          "Forgetting how to read during an exam",
+          "A statistical table of critical values",
+          "A curriculum planning model"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 135): what is 'Publication Bias' (file-drawer problem) in research synthesis and meta-analysis?",
+        "opts": [
+          "The tendency for studies showing statistically significant or positive results to be published more often than null or inconclusive findings, potentially skewing apparent evidence",
+          "Printing books with too many pictures",
+          "Citing too many authors in a thesis",
+          "Using bold headings in reports"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 136): what is a 'Literature Gap' in educational research?",
+        "opts": [
+          "An unanswered question, under-explored context/population, methodological limitation, or conflicting finding identified across prior studies that motivates a new study",
+          "A blank page left intentionally in a book",
+          "A missing footnote number",
+          "A broken internet link"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 137): why is 'Operational Definition' of variables crucial in quantitative educational research?",
+        "opts": [
+          "Because it specifies exact observable/measurable procedures or indicators used to assess a variable in the study rather than leaving it abstract or ambiguous",
+          "Because abstract ideas cannot be discussed in education",
+          "Because operational definitions replace theory",
+          "Because variables never need measurement"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 138): how should an educational researcher handle 'Conflicting Findings' across earlier studies?",
+        "opts": [
+          "Examine differences in sample characteristics, context, instruments, research design, or definitions rather than cherry-picking only studies that match one's hunch",
+          "Ignore all studies that disagree with your view",
+          "Assume every earlier study is false",
+          "Average random numbers together"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 139): why is 'Peer Review' important in scholarly journals and academic research?",
+        "opts": [
+          "Because independent experts evaluate clarity, methodology, evidence, ethics, and contribution before publication to uphold scholarly standards",
+          "Because peer reviewers write the study for the author",
+          "Because peer review guarantees zero errors ever",
+          "Because peer review applies only to fiction"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 140): what is the overarching value of mastering Unit 6 ('Research in Education') for UGC NET / JRF aspirants and researchers?",
+        "opts": [
+          "It builds rigorous, ethical, and context-sensitive research literacy across quantitative, qualitative, and mixed approaches to evaluate evidence critically and advance educational practice",
+          "Memorizing formulas or terms without understanding design, context, or ethics",
+          "Treating research as disconnected from learners and schools",
+          "Ignoring limitations and counter-evidence"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "41": [
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 141): in educational research, what is 'Quasi-Experimental Design' compared to a 'True Experimental Design'?",
+        "opts": [
+          "Quasi-experimental designs examine causal relationships or interventions in intact or non-randomly assigned groups where full random assignment is not feasible, requiring careful control/comparison of threats to validity",
+          "Quasi-experimental designs never use any variables or observations",
+          "True experimental designs never compare groups",
+          "Both require zero data collection"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 142): what is 'Longitudinal Research' vs. 'Cross-Sectional Research' in human development and education?",
+        "opts": [
+          "Longitudinal research follows the same individuals/cohort repeatedly over time, whereas cross-sectional research compares different age or grade groups at a single point in time",
+          "Cross-sectional research takes fifty years on one person",
+          "Longitudinal research uses only one single question",
+          "Both mean studying only plants"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 143): what is 'Survey Research' in educational inquiry?",
+        "opts": [
+          "Systematically collecting standardized information—via questionnaires, structured interviews, or scales—from a sample or population to describe attitudes, practices, demographics, or relationships",
+          "Conducting chemical reactions in test tubes",
+          "Excavating ancient pottery shards",
+          "Writing poetry"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 144): in measurement scales, what is the key distinction between 'Interval Scale' and 'Ordinal Scale'?",
+        "opts": [
+          "An ordinal scale orders categories by rank without equal intervals between adjacent ranks, whereas an interval scale has equal intervals between units (such as Celsius temperature or standard scores) but no true/absolute zero",
+          "Interval scale has a true zero and ordinal scale is only for colors",
+          "Both have identical mathematical properties",
+          "Ordinal scale cannot rank anything"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 145): what is 'Nominal Scale' in statistics and educational research?",
+        "opts": [
+          "Categorizing or naming mutually exclusive groups/labels (such as gender, subject stream, or school type) without numerical magnitude or rank order",
+          "Measuring exact height in centimeters",
+          "Computing a correlation coefficient from ratios",
+          "Finding standard deviation of age"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 146): what does 'Skewness' describe in a score distribution?",
+        "opts": [
+          "Asymmetry or departure from symmetry around the center—positively skewed has a longer tail toward higher scores, while negatively skewed has a longer tail toward lower scores",
+          "The total number of students in a district",
+          "The reliability of a test item",
+          "The number of options in an MCQ"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 147): what does 'Kurtosis' describe in a distribution?",
+        "opts": [
+          "The 'peakedness' or tail-heaviness of a distribution relative to a normal curve (leptokurtic, mesokurtic, platykurtic)",
+          "The average salary of teachers",
+          "The spelling accuracy of a survey",
+          "The sampling error alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 148): when is a 'Spearman Rank-Order Correlation (ρ)' especially useful compared to 'Pearson Product-Moment Correlation (r)'?",
+        "opts": [
+          "When working with ordinal/ranked data or monotonic relationships where Pearson's linear/interval assumptions are not met",
+          "When data is strictly nominal with no order",
+          "When computing arithmetic mean alone",
+          "When drawing a pie chart of school holidays"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 149): what is 'Regression Analysis' used for in educational research?",
+        "opts": [
+          "Modeling and predicting values of a dependent/criterion variable from one or more independent/predictor variables",
+          "Counting how many pages a book has",
+          "Checking spelling in a title",
+          "Assigning student roll numbers"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 150): in qualitative data analysis, what is 'Thematic Analysis'?",
+        "opts": [
+          "Systematically identifying, analyzing, and interpreting recurring patterns or 'themes' across qualitative data such as interviews, focus groups, or open responses",
+          "Calculating t-values from raw exam marks",
+          "Drawing a normal bell curve",
+          "Measuring reaction time in milliseconds"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "42": [
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 151): what is 'Content Analysis' in educational and social research?",
+        "opts": [
+          "Systematically analyzing communication artifacts—such as textbooks, policy documents, media, syllabi, or classroom discourse—using structured categories or themes",
+          "Testing blood pressure in a clinic",
+          "Measuring soil moisture in a farm",
+          "Counting coins in a vault"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 152): what is a 'Focus Group Discussion (FGD)' in qualitative research?",
+        "opts": [
+          "A guided group interview with a small set of participants sharing relevant experience to explore collective norms, viewpoints, and interactions around a focused topic",
+          "A silent written exam of two hundred questions",
+          "A statistical formula for variance",
+          "A public election rally"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 153): why is 'Member Checking' (respondent validation) used in qualitative research?",
+        "opts": [
+          "To share summaries or interpretations with participants to check whether their perspectives and experiences were represented accurately and fairly",
+          "To force participants to change their honest views",
+          "To replace data analysis completely",
+          "To calculate standard deviation"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 154): what is an 'Audit Trail' in qualitative research?",
+        "opts": [
+          "Transparent documentation of research decisions, raw data, coding steps, field notes, and analytical choices so another researcher can trace how conclusions were reached",
+          "A police investigation record",
+          "A school attendance register",
+          "A financial receipt book"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 155): in experimental designs, what is 'Maturation' as a threat to internal validity?",
+        "opts": [
+          "Biological, psychological, or developmental changes occurring within participants over the course of a study—independent of the experimental treatment—that could explain observed changes",
+          "A student becoming a principal",
+          "Grading papers with a red pen",
+          "Using a digital projector"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 156): what is 'History' as a threat to internal validity in an experiment?",
+        "opts": [
+          "Unplanned external events occurring outside the treatment during the study period (such as a policy change, school strike, or major local event) that affect the dependent variable",
+          "Reading a textbook on ancient history",
+          "Writing a bibliography",
+          "Calculating median"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 157): what is 'Instrumentation' (or instrument decay/change) as a threat to internal validity?",
+        "opts": [
+          "Changes in test difficulty, observer fatigue/consistency, or scoring calibration between pre-test and post-test that create artificial score shifts",
+          "Buying a musical instrument for school",
+          "Using a ruler to draw lines",
+          "Printing admit cards"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 158): what is 'Attrition / Experimental Mortality' in longitudinal or experimental research?",
+        "opts": [
+          "Participants dropping out or being lost before a study concludes, which can bias remaining group comparisons if dropout differs systematically across groups",
+          "Deaths of historical kings in textbooks",
+          "Deleting a computer file by accident",
+          "Lowering passing marks"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 159): what is the 'Hawthorne Effect' in behavioral and educational research?",
+        "opts": [
+          "Changes in participants' behavior resulting from awareness of being observed or studied rather than from the experimental treatment itself",
+          "Forgetting how to read during an exam",
+          "A statistical table of critical values",
+          "A curriculum planning model"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 160): what is 'Publication Bias' (file-drawer problem) in research synthesis and meta-analysis?",
+        "opts": [
+          "The tendency for studies showing statistically significant or positive results to be published more often than null or inconclusive findings, potentially skewing apparent evidence",
+          "Printing books with too many pictures",
+          "Citing too many authors in a thesis",
+          "Using bold headings in reports"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "43": [
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 161): what is a 'Literature Gap' in educational research?",
+        "opts": [
+          "An unanswered question, under-explored context/population, methodological limitation, or conflicting finding identified across prior studies that motivates a new study",
+          "A blank page left intentionally in a book",
+          "A missing footnote number",
+          "A broken internet link"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 162): why is 'Operational Definition' of variables crucial in quantitative educational research?",
+        "opts": [
+          "Because it specifies exact observable/measurable procedures or indicators used to assess a variable in the study rather than leaving it abstract or ambiguous",
+          "Because abstract ideas cannot be discussed in education",
+          "Because operational definitions replace theory",
+          "Because variables never need measurement"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 163): how should an educational researcher handle 'Conflicting Findings' across earlier studies?",
+        "opts": [
+          "Examine differences in sample characteristics, context, instruments, research design, or definitions rather than cherry-picking only studies that match one's hunch",
+          "Ignore all studies that disagree with your view",
+          "Assume every earlier study is false",
+          "Average random numbers together"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 164): why is 'Peer Review' important in scholarly journals and academic research?",
+        "opts": [
+          "Because independent experts evaluate clarity, methodology, evidence, ethics, and contribution before publication to uphold scholarly standards",
+          "Because peer reviewers write the study for the author",
+          "Because peer review guarantees zero errors ever",
+          "Because peer review applies only to fiction"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 165): what is the overarching value of mastering Unit 6 ('Research in Education') for UGC NET / JRF aspirants and researchers?",
+        "opts": [
+          "It builds rigorous, ethical, and context-sensitive research literacy across quantitative, qualitative, and mixed approaches to evaluate evidence critically and advance educational practice",
+          "Memorizing formulas or terms without understanding design, context, or ethics",
+          "Treating research as disconnected from learners and schools",
+          "Ignoring limitations and counter-evidence"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 166): in educational research, what is 'Quasi-Experimental Design' compared to a 'True Experimental Design'?",
+        "opts": [
+          "Quasi-experimental designs examine causal relationships or interventions in intact or non-randomly assigned groups where full random assignment is not feasible, requiring careful control/comparison of threats to validity",
+          "Quasi-experimental designs never use any variables or observations",
+          "True experimental designs never compare groups",
+          "Both require zero data collection"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 167): what is 'Longitudinal Research' vs. 'Cross-Sectional Research' in human development and education?",
+        "opts": [
+          "Longitudinal research follows the same individuals/cohort repeatedly over time, whereas cross-sectional research compares different age or grade groups at a single point in time",
+          "Cross-sectional research takes fifty years on one person",
+          "Longitudinal research uses only one single question",
+          "Both mean studying only plants"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 168): what is 'Survey Research' in educational inquiry?",
+        "opts": [
+          "Systematically collecting standardized information—via questionnaires, structured interviews, or scales—from a sample or population to describe attitudes, practices, demographics, or relationships",
+          "Conducting chemical reactions in test tubes",
+          "Excavating ancient pottery shards",
+          "Writing poetry"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 169): in measurement scales, what is the key distinction between 'Interval Scale' and 'Ordinal Scale'?",
+        "opts": [
+          "An ordinal scale orders categories by rank without equal intervals between adjacent ranks, whereas an interval scale has equal intervals between units (such as Celsius temperature or standard scores) but no true/absolute zero",
+          "Interval scale has a true zero and ordinal scale is only for colors",
+          "Both have identical mathematical properties",
+          "Ordinal scale cannot rank anything"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 170): what is 'Nominal Scale' in statistics and educational research?",
+        "opts": [
+          "Categorizing or naming mutually exclusive groups/labels (such as gender, subject stream, or school type) without numerical magnitude or rank order",
+          "Measuring exact height in centimeters",
+          "Computing a correlation coefficient from ratios",
+          "Finding standard deviation of age"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "44": [
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 171): what does 'Skewness' describe in a score distribution?",
+        "opts": [
+          "Asymmetry or departure from symmetry around the center—positively skewed has a longer tail toward higher scores, while negatively skewed has a longer tail toward lower scores",
+          "The total number of students in a district",
+          "The reliability of a test item",
+          "The number of options in an MCQ"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 172): what does 'Kurtosis' describe in a distribution?",
+        "opts": [
+          "The 'peakedness' or tail-heaviness of a distribution relative to a normal curve (leptokurtic, mesokurtic, platykurtic)",
+          "The average salary of teachers",
+          "The spelling accuracy of a survey",
+          "The sampling error alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 173): when is a 'Spearman Rank-Order Correlation (ρ)' especially useful compared to 'Pearson Product-Moment Correlation (r)'?",
+        "opts": [
+          "When working with ordinal/ranked data or monotonic relationships where Pearson's linear/interval assumptions are not met",
+          "When data is strictly nominal with no order",
+          "When computing arithmetic mean alone",
+          "When drawing a pie chart of school holidays"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 174): what is 'Regression Analysis' used for in educational research?",
+        "opts": [
+          "Modeling and predicting values of a dependent/criterion variable from one or more independent/predictor variables",
+          "Counting how many pages a book has",
+          "Checking spelling in a title",
+          "Assigning student roll numbers"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 175): in qualitative data analysis, what is 'Thematic Analysis'?",
+        "opts": [
+          "Systematically identifying, analyzing, and interpreting recurring patterns or 'themes' across qualitative data such as interviews, focus groups, or open responses",
+          "Calculating t-values from raw exam marks",
+          "Drawing a normal bell curve",
+          "Measuring reaction time in milliseconds"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 176): what is 'Content Analysis' in educational and social research?",
+        "opts": [
+          "Systematically analyzing communication artifacts—such as textbooks, policy documents, media, syllabi, or classroom discourse—using structured categories or themes",
+          "Testing blood pressure in a clinic",
+          "Measuring soil moisture in a farm",
+          "Counting coins in a vault"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 177): what is a 'Focus Group Discussion (FGD)' in qualitative research?",
+        "opts": [
+          "A guided group interview with a small set of participants sharing relevant experience to explore collective norms, viewpoints, and interactions around a focused topic",
+          "A silent written exam of two hundred questions",
+          "A statistical formula for variance",
+          "A public election rally"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 178): why is 'Member Checking' (respondent validation) used in qualitative research?",
+        "opts": [
+          "To share summaries or interpretations with participants to check whether their perspectives and experiences were represented accurately and fairly",
+          "To force participants to change their honest views",
+          "To replace data analysis completely",
+          "To calculate standard deviation"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 179): what is an 'Audit Trail' in qualitative research?",
+        "opts": [
+          "Transparent documentation of research decisions, raw data, coding steps, field notes, and analytical choices so another researcher can trace how conclusions were reached",
+          "A police investigation record",
+          "A school attendance register",
+          "A financial receipt book"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 180): in experimental designs, what is 'Maturation' as a threat to internal validity?",
+        "opts": [
+          "Biological, psychological, or developmental changes occurring within participants over the course of a study—independent of the experimental treatment—that could explain observed changes",
+          "A student becoming a principal",
+          "Grading papers with a red pen",
+          "Using a digital projector"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "45": [
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 181): what is 'History' as a threat to internal validity in an experiment?",
+        "opts": [
+          "Unplanned external events occurring outside the treatment during the study period (such as a policy change, school strike, or major local event) that affect the dependent variable",
+          "Reading a textbook on ancient history",
+          "Writing a bibliography",
+          "Calculating median"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 182): what is 'Instrumentation' (or instrument decay/change) as a threat to internal validity?",
+        "opts": [
+          "Changes in test difficulty, observer fatigue/consistency, or scoring calibration between pre-test and post-test that create artificial score shifts",
+          "Buying a musical instrument for school",
+          "Using a ruler to draw lines",
+          "Printing admit cards"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 183): what is 'Attrition / Experimental Mortality' in longitudinal or experimental research?",
+        "opts": [
+          "Participants dropping out or being lost before a study concludes, which can bias remaining group comparisons if dropout differs systematically across groups",
+          "Deaths of historical kings in textbooks",
+          "Deleting a computer file by accident",
+          "Lowering passing marks"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 184): what is the 'Hawthorne Effect' in behavioral and educational research?",
+        "opts": [
+          "Changes in participants' behavior resulting from awareness of being observed or studied rather than from the experimental treatment itself",
+          "Forgetting how to read during an exam",
+          "A statistical table of critical values",
+          "A curriculum planning model"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 185): what is 'Publication Bias' (file-drawer problem) in research synthesis and meta-analysis?",
+        "opts": [
+          "The tendency for studies showing statistically significant or positive results to be published more often than null or inconclusive findings, potentially skewing apparent evidence",
+          "Printing books with too many pictures",
+          "Citing too many authors in a thesis",
+          "Using bold headings in reports"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 186): what is a 'Literature Gap' in educational research?",
+        "opts": [
+          "An unanswered question, under-explored context/population, methodological limitation, or conflicting finding identified across prior studies that motivates a new study",
+          "A blank page left intentionally in a book",
+          "A missing footnote number",
+          "A broken internet link"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 187): why is 'Operational Definition' of variables crucial in quantitative educational research?",
+        "opts": [
+          "Because it specifies exact observable/measurable procedures or indicators used to assess a variable in the study rather than leaving it abstract or ambiguous",
+          "Because abstract ideas cannot be discussed in education",
+          "Because operational definitions replace theory",
+          "Because variables never need measurement"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 188): how should an educational researcher handle 'Conflicting Findings' across earlier studies?",
+        "opts": [
+          "Examine differences in sample characteristics, context, instruments, research design, or definitions rather than cherry-picking only studies that match one's hunch",
+          "Ignore all studies that disagree with your view",
+          "Assume every earlier study is false",
+          "Average random numbers together"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 189): why is 'Peer Review' important in scholarly journals and academic research?",
+        "opts": [
+          "Because independent experts evaluate clarity, methodology, evidence, ethics, and contribution before publication to uphold scholarly standards",
+          "Because peer reviewers write the study for the author",
+          "Because peer review guarantees zero errors ever",
+          "Because peer review applies only to fiction"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 190): what is the overarching value of mastering Unit 6 ('Research in Education') for UGC NET / JRF aspirants and researchers?",
+        "opts": [
+          "It builds rigorous, ethical, and context-sensitive research literacy across quantitative, qualitative, and mixed approaches to evaluate evidence critically and advance educational practice",
+          "Memorizing formulas or terms without understanding design, context, or ethics",
+          "Treating research as disconnected from learners and schools",
+          "Ignoring limitations and counter-evidence"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "46": [
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 191): in educational research, what is 'Quasi-Experimental Design' compared to a 'True Experimental Design'?",
+        "opts": [
+          "Quasi-experimental designs examine causal relationships or interventions in intact or non-randomly assigned groups where full random assignment is not feasible, requiring careful control/comparison of threats to validity",
+          "Quasi-experimental designs never use any variables or observations",
+          "True experimental designs never compare groups",
+          "Both require zero data collection"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 192): what is 'Longitudinal Research' vs. 'Cross-Sectional Research' in human development and education?",
+        "opts": [
+          "Longitudinal research follows the same individuals/cohort repeatedly over time, whereas cross-sectional research compares different age or grade groups at a single point in time",
+          "Cross-sectional research takes fifty years on one person",
+          "Longitudinal research uses only one single question",
+          "Both mean studying only plants"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 193): what is 'Survey Research' in educational inquiry?",
+        "opts": [
+          "Systematically collecting standardized information—via questionnaires, structured interviews, or scales—from a sample or population to describe attitudes, practices, demographics, or relationships",
+          "Conducting chemical reactions in test tubes",
+          "Excavating ancient pottery shards",
+          "Writing poetry"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 194): in measurement scales, what is the key distinction between 'Interval Scale' and 'Ordinal Scale'?",
+        "opts": [
+          "An ordinal scale orders categories by rank without equal intervals between adjacent ranks, whereas an interval scale has equal intervals between units (such as Celsius temperature or standard scores) but no true/absolute zero",
+          "Interval scale has a true zero and ordinal scale is only for colors",
+          "Both have identical mathematical properties",
+          "Ordinal scale cannot rank anything"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 195): what is 'Nominal Scale' in statistics and educational research?",
+        "opts": [
+          "Categorizing or naming mutually exclusive groups/labels (such as gender, subject stream, or school type) without numerical magnitude or rank order",
+          "Measuring exact height in centimeters",
+          "Computing a correlation coefficient from ratios",
+          "Finding standard deviation of age"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 196): what does 'Skewness' describe in a score distribution?",
+        "opts": [
+          "Asymmetry or departure from symmetry around the center—positively skewed has a longer tail toward higher scores, while negatively skewed has a longer tail toward lower scores",
+          "The total number of students in a district",
+          "The reliability of a test item",
+          "The number of options in an MCQ"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 197): what does 'Kurtosis' describe in a distribution?",
+        "opts": [
+          "The 'peakedness' or tail-heaviness of a distribution relative to a normal curve (leptokurtic, mesokurtic, platykurtic)",
+          "The average salary of teachers",
+          "The spelling accuracy of a survey",
+          "The sampling error alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 198): when is a 'Spearman Rank-Order Correlation (ρ)' especially useful compared to 'Pearson Product-Moment Correlation (r)'?",
+        "opts": [
+          "When working with ordinal/ranked data or monotonic relationships where Pearson's linear/interval assumptions are not met",
+          "When data is strictly nominal with no order",
+          "When computing arithmetic mean alone",
+          "When drawing a pie chart of school holidays"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 199): what is 'Regression Analysis' used for in educational research?",
+        "opts": [
+          "Modeling and predicting values of a dependent/criterion variable from one or more independent/predictor variables",
+          "Counting how many pages a book has",
+          "Checking spelling in a title",
+          "Assigning student roll numbers"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 200): in qualitative data analysis, what is 'Thematic Analysis'?",
+        "opts": [
+          "Systematically identifying, analyzing, and interpreting recurring patterns or 'themes' across qualitative data such as interviews, focus groups, or open responses",
+          "Calculating t-values from raw exam marks",
+          "Drawing a normal bell curve",
+          "Measuring reaction time in milliseconds"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "47": [
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 201): what is 'Content Analysis' in educational and social research?",
+        "opts": [
+          "Systematically analyzing communication artifacts—such as textbooks, policy documents, media, syllabi, or classroom discourse—using structured categories or themes",
+          "Testing blood pressure in a clinic",
+          "Measuring soil moisture in a farm",
+          "Counting coins in a vault"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 202): what is a 'Focus Group Discussion (FGD)' in qualitative research?",
+        "opts": [
+          "A guided group interview with a small set of participants sharing relevant experience to explore collective norms, viewpoints, and interactions around a focused topic",
+          "A silent written exam of two hundred questions",
+          "A statistical formula for variance",
+          "A public election rally"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 203): why is 'Member Checking' (respondent validation) used in qualitative research?",
+        "opts": [
+          "To share summaries or interpretations with participants to check whether their perspectives and experiences were represented accurately and fairly",
+          "To force participants to change their honest views",
+          "To replace data analysis completely",
+          "To calculate standard deviation"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 204): what is an 'Audit Trail' in qualitative research?",
+        "opts": [
+          "Transparent documentation of research decisions, raw data, coding steps, field notes, and analytical choices so another researcher can trace how conclusions were reached",
+          "A police investigation record",
+          "A school attendance register",
+          "A financial receipt book"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 205): in experimental designs, what is 'Maturation' as a threat to internal validity?",
+        "opts": [
+          "Biological, psychological, or developmental changes occurring within participants over the course of a study—independent of the experimental treatment—that could explain observed changes",
+          "A student becoming a principal",
+          "Grading papers with a red pen",
+          "Using a digital projector"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 206): what is 'History' as a threat to internal validity in an experiment?",
+        "opts": [
+          "Unplanned external events occurring outside the treatment during the study period (such as a policy change, school strike, or major local event) that affect the dependent variable",
+          "Reading a textbook on ancient history",
+          "Writing a bibliography",
+          "Calculating median"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 207): what is 'Instrumentation' (or instrument decay/change) as a threat to internal validity?",
+        "opts": [
+          "Changes in test difficulty, observer fatigue/consistency, or scoring calibration between pre-test and post-test that create artificial score shifts",
+          "Buying a musical instrument for school",
+          "Using a ruler to draw lines",
+          "Printing admit cards"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 208): what is 'Attrition / Experimental Mortality' in longitudinal or experimental research?",
+        "opts": [
+          "Participants dropping out or being lost before a study concludes, which can bias remaining group comparisons if dropout differs systematically across groups",
+          "Deaths of historical kings in textbooks",
+          "Deleting a computer file by accident",
+          "Lowering passing marks"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 209): what is the 'Hawthorne Effect' in behavioral and educational research?",
+        "opts": [
+          "Changes in participants' behavior resulting from awareness of being observed or studied rather than from the experimental treatment itself",
+          "Forgetting how to read during an exam",
+          "A statistical table of critical values",
+          "A curriculum planning model"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 210): what is 'Publication Bias' (file-drawer problem) in research synthesis and meta-analysis?",
+        "opts": [
+          "The tendency for studies showing statistically significant or positive results to be published more often than null or inconclusive findings, potentially skewing apparent evidence",
+          "Printing books with too many pictures",
+          "Citing too many authors in a thesis",
+          "Using bold headings in reports"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "48": [
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 211): what is a 'Literature Gap' in educational research?",
+        "opts": [
+          "An unanswered question, under-explored context/population, methodological limitation, or conflicting finding identified across prior studies that motivates a new study",
+          "A blank page left intentionally in a book",
+          "A missing footnote number",
+          "A broken internet link"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 212): why is 'Operational Definition' of variables crucial in quantitative educational research?",
+        "opts": [
+          "Because it specifies exact observable/measurable procedures or indicators used to assess a variable in the study rather than leaving it abstract or ambiguous",
+          "Because abstract ideas cannot be discussed in education",
+          "Because operational definitions replace theory",
+          "Because variables never need measurement"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 213): how should an educational researcher handle 'Conflicting Findings' across earlier studies?",
+        "opts": [
+          "Examine differences in sample characteristics, context, instruments, research design, or definitions rather than cherry-picking only studies that match one's hunch",
+          "Ignore all studies that disagree with your view",
+          "Assume every earlier study is false",
+          "Average random numbers together"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 214): why is 'Peer Review' important in scholarly journals and academic research?",
+        "opts": [
+          "Because independent experts evaluate clarity, methodology, evidence, ethics, and contribution before publication to uphold scholarly standards",
+          "Because peer reviewers write the study for the author",
+          "Because peer review guarantees zero errors ever",
+          "Because peer review applies only to fiction"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 215): what is the overarching value of mastering Unit 6 ('Research in Education') for UGC NET / JRF aspirants and researchers?",
+        "opts": [
+          "It builds rigorous, ethical, and context-sensitive research literacy across quantitative, qualitative, and mixed approaches to evaluate evidence critically and advance educational practice",
+          "Memorizing formulas or terms without understanding design, context, or ethics",
+          "Treating research as disconnected from learners and schools",
+          "Ignoring limitations and counter-evidence"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 216): in educational research, what is 'Quasi-Experimental Design' compared to a 'True Experimental Design'?",
+        "opts": [
+          "Quasi-experimental designs examine causal relationships or interventions in intact or non-randomly assigned groups where full random assignment is not feasible, requiring careful control/comparison of threats to validity",
+          "Quasi-experimental designs never use any variables or observations",
+          "True experimental designs never compare groups",
+          "Both require zero data collection"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 217): what is 'Longitudinal Research' vs. 'Cross-Sectional Research' in human development and education?",
+        "opts": [
+          "Longitudinal research follows the same individuals/cohort repeatedly over time, whereas cross-sectional research compares different age or grade groups at a single point in time",
+          "Cross-sectional research takes fifty years on one person",
+          "Longitudinal research uses only one single question",
+          "Both mean studying only plants"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 218): what is 'Survey Research' in educational inquiry?",
+        "opts": [
+          "Systematically collecting standardized information—via questionnaires, structured interviews, or scales—from a sample or population to describe attitudes, practices, demographics, or relationships",
+          "Conducting chemical reactions in test tubes",
+          "Excavating ancient pottery shards",
+          "Writing poetry"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 219): in measurement scales, what is the key distinction between 'Interval Scale' and 'Ordinal Scale'?",
+        "opts": [
+          "An ordinal scale orders categories by rank without equal intervals between adjacent ranks, whereas an interval scale has equal intervals between units (such as Celsius temperature or standard scores) but no true/absolute zero",
+          "Interval scale has a true zero and ordinal scale is only for colors",
+          "Both have identical mathematical properties",
+          "Ordinal scale cannot rank anything"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 220): what is 'Nominal Scale' in statistics and educational research?",
+        "opts": [
+          "Categorizing or naming mutually exclusive groups/labels (such as gender, subject stream, or school type) without numerical magnitude or rank order",
+          "Measuring exact height in centimeters",
+          "Computing a correlation coefficient from ratios",
+          "Finding standard deviation of age"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "49": [
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 221): what does 'Skewness' describe in a score distribution?",
+        "opts": [
+          "Asymmetry or departure from symmetry around the center—positively skewed has a longer tail toward higher scores, while negatively skewed has a longer tail toward lower scores",
+          "The total number of students in a district",
+          "The reliability of a test item",
+          "The number of options in an MCQ"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 222): what does 'Kurtosis' describe in a distribution?",
+        "opts": [
+          "The 'peakedness' or tail-heaviness of a distribution relative to a normal curve (leptokurtic, mesokurtic, platykurtic)",
+          "The average salary of teachers",
+          "The spelling accuracy of a survey",
+          "The sampling error alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 223): when is a 'Spearman Rank-Order Correlation (ρ)' especially useful compared to 'Pearson Product-Moment Correlation (r)'?",
+        "opts": [
+          "When working with ordinal/ranked data or monotonic relationships where Pearson's linear/interval assumptions are not met",
+          "When data is strictly nominal with no order",
+          "When computing arithmetic mean alone",
+          "When drawing a pie chart of school holidays"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 224): what is 'Regression Analysis' used for in educational research?",
+        "opts": [
+          "Modeling and predicting values of a dependent/criterion variable from one or more independent/predictor variables",
+          "Counting how many pages a book has",
+          "Checking spelling in a title",
+          "Assigning student roll numbers"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 225): in qualitative data analysis, what is 'Thematic Analysis'?",
+        "opts": [
+          "Systematically identifying, analyzing, and interpreting recurring patterns or 'themes' across qualitative data such as interviews, focus groups, or open responses",
+          "Calculating t-values from raw exam marks",
+          "Drawing a normal bell curve",
+          "Measuring reaction time in milliseconds"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 226): what is 'Content Analysis' in educational and social research?",
+        "opts": [
+          "Systematically analyzing communication artifacts—such as textbooks, policy documents, media, syllabi, or classroom discourse—using structured categories or themes",
+          "Testing blood pressure in a clinic",
+          "Measuring soil moisture in a farm",
+          "Counting coins in a vault"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 227): what is a 'Focus Group Discussion (FGD)' in qualitative research?",
+        "opts": [
+          "A guided group interview with a small set of participants sharing relevant experience to explore collective norms, viewpoints, and interactions around a focused topic",
+          "A silent written exam of two hundred questions",
+          "A statistical formula for variance",
+          "A public election rally"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 228): why is 'Member Checking' (respondent validation) used in qualitative research?",
+        "opts": [
+          "To share summaries or interpretations with participants to check whether their perspectives and experiences were represented accurately and fairly",
+          "To force participants to change their honest views",
+          "To replace data analysis completely",
+          "To calculate standard deviation"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 229): what is an 'Audit Trail' in qualitative research?",
+        "opts": [
+          "Transparent documentation of research decisions, raw data, coding steps, field notes, and analytical choices so another researcher can trace how conclusions were reached",
+          "A police investigation record",
+          "A school attendance register",
+          "A financial receipt book"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 230): in experimental designs, what is 'Maturation' as a threat to internal validity?",
+        "opts": [
+          "Biological, psychological, or developmental changes occurring within participants over the course of a study—independent of the experimental treatment—that could explain observed changes",
+          "A student becoming a principal",
+          "Grading papers with a red pen",
+          "Using a digital projector"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "50": [
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 231): what is 'History' as a threat to internal validity in an experiment?",
+        "opts": [
+          "Unplanned external events occurring outside the treatment during the study period (such as a policy change, school strike, or major local event) that affect the dependent variable",
+          "Reading a textbook on ancient history",
+          "Writing a bibliography",
+          "Calculating median"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 232): what is 'Instrumentation' (or instrument decay/change) as a threat to internal validity?",
+        "opts": [
+          "Changes in test difficulty, observer fatigue/consistency, or scoring calibration between pre-test and post-test that create artificial score shifts",
+          "Buying a musical instrument for school",
+          "Using a ruler to draw lines",
+          "Printing admit cards"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 233): what is 'Attrition / Experimental Mortality' in longitudinal or experimental research?",
+        "opts": [
+          "Participants dropping out or being lost before a study concludes, which can bias remaining group comparisons if dropout differs systematically across groups",
+          "Deaths of historical kings in textbooks",
+          "Deleting a computer file by accident",
+          "Lowering passing marks"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 234): what is the 'Hawthorne Effect' in behavioral and educational research?",
+        "opts": [
+          "Changes in participants' behavior resulting from awareness of being observed or studied rather than from the experimental treatment itself",
+          "Forgetting how to read during an exam",
+          "A statistical table of critical values",
+          "A curriculum planning model"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 235): what is 'Publication Bias' (file-drawer problem) in research synthesis and meta-analysis?",
+        "opts": [
+          "The tendency for studies showing statistically significant or positive results to be published more often than null or inconclusive findings, potentially skewing apparent evidence",
+          "Printing books with too many pictures",
+          "Citing too many authors in a thesis",
+          "Using bold headings in reports"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 236): what is a 'Literature Gap' in educational research?",
+        "opts": [
+          "An unanswered question, under-explored context/population, methodological limitation, or conflicting finding identified across prior studies that motivates a new study",
+          "A blank page left intentionally in a book",
+          "A missing footnote number",
+          "A broken internet link"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 237): why is 'Operational Definition' of variables crucial in quantitative educational research?",
+        "opts": [
+          "Because it specifies exact observable/measurable procedures or indicators used to assess a variable in the study rather than leaving it abstract or ambiguous",
+          "Because abstract ideas cannot be discussed in education",
+          "Because operational definitions replace theory",
+          "Because variables never need measurement"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 238): how should an educational researcher handle 'Conflicting Findings' across earlier studies?",
+        "opts": [
+          "Examine differences in sample characteristics, context, instruments, research design, or definitions rather than cherry-picking only studies that match one's hunch",
+          "Ignore all studies that disagree with your view",
+          "Assume every earlier study is false",
+          "Average random numbers together"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 239): why is 'Peer Review' important in scholarly journals and academic research?",
+        "opts": [
+          "Because independent experts evaluate clarity, methodology, evidence, ethics, and contribution before publication to uphold scholarly standards",
+          "Because peer reviewers write the study for the author",
+          "Because peer review guarantees zero errors ever",
+          "Because peer review applies only to fiction"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 part 2 (question 240): what is the overarching value of mastering Unit 6 ('Research in Education') for UGC NET / JRF aspirants and researchers?",
+        "opts": [
+          "It builds rigorous, ethical, and context-sensitive research literacy across quantitative, qualitative, and mixed approaches to evaluate evidence critically and advance educational practice",
+          "Memorizing formulas or terms without understanding design, context, or ethics",
+          "Treating research as disconnected from learners and schools",
+          "Ignoring limitations and counter-evidence"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ]
+  }
+}

@@ -1,0 +1,2808 @@
+{
+  "app": "RKS study (UGC/NET/JRF)",
+  "paperKey": "paper2_education",
+  "unitNumber": 3,
+  "unitTitle": "Education Unit 3 — Part 1 (Sets 1–25)",
+  "sets": {
+    "1": [
+      {
+        "q": "In human development, what is the key conceptual distinction between 'Growth' and 'Development'?",
+        "opts": [
+          "Growth generally refers to quantitative/physical increases such as height, weight, or size, whereas development refers to progressive qualitative and quantitative changes in structure, function, cognition, emotion, and social behavior across the lifespan",
+          "Growth refers only to moral values and development refers only to hair length",
+          "Both terms mean identical things in developmental psychology",
+          "Development stops completely at age five while growth continues until eighty"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "What is 'Maturation' in educational and developmental psychology?",
+        "opts": [
+          "Biologically programmed, genetically guided unfolding of capacities and bodily/neural readiness that occurs largely independently of specific external training, though environment can support or hinder it",
+          "Learning a second language through classroom practice",
+          "Taking a standardized achievement test",
+          "Memorizing multiplication tables"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Which principle of development describes progression from the head/upper region downward toward the feet?",
+        "opts": [
+          "Cephalocaudal principle",
+          "Proximodistal principle",
+          "Orthogenetic principle",
+          "Canalization principle"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Which principle of development describes progression from the center/axis of the body outward toward extremities and fine motor control?",
+        "opts": [
+          "Proximodistal principle",
+          "Cephalocaudal principle",
+          "Recapitulation principle",
+          "Regression principle"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Why is understanding 'Readiness' (or optimal timing) important for teachers planning instruction?",
+        "opts": [
+          "Because introducing complex skills before a learner has sufficient cognitive, motor, or experiential readiness can cause frustration or rote memorization without genuine understanding",
+          "Because students never need prior knowledge or readiness",
+          "Because readiness means delaying all learning until adulthood",
+          "Because every child matures at the exact same speed on every task"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In developmental psychology, what does 'Plasticity' refer to?",
+        "opts": [
+          "The capacity of the brain and individual development to adapt, reorganize, and change in response to experience, learning, and environment across life stages",
+          "Making plastic models in a craft class",
+          "Rigidity that prevents all learning after childhood",
+          "A fixed IQ score that never changes"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Which stage of development is typically characterized by rapid identity exploration, abstract reasoning, peer orientation, and emotional/social transitions?",
+        "opts": [
+          "Adolescence",
+          "Infancy",
+          "Early childhood alone",
+          "Late adulthood alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "According to Erik Erikson's psychosocial theory, what is the central developmental conflict typically associated with adolescence?",
+        "opts": [
+          "Identity vs. Role Confusion",
+          "Trust vs. Mistrust",
+          "Initiative vs. Guilt",
+          "Generativity vs. Stagnation"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "According to Erik Erikson, what psychosocial crisis is central to early childhood (preschool/play age)?",
+        "opts": [
+          "Initiative vs. Guilt (alongside Autonomy vs. Shame and Doubt in toddlerhood)",
+          "Industry vs. Inferiority in late adulthood",
+          "Integrity vs. Despair in infancy",
+          "Identity vs. Role Confusion in infancy"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In middle childhood (elementary school years), which Eriksonian stage becomes particularly salient in school settings?",
+        "opts": [
+          "Industry vs. Inferiority",
+          "Trust vs. Mistrust",
+          "Intimacy vs. Isolation",
+          "Ego Integrity vs. Despair"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "2": [
+      {
+        "q": "In Jean Piaget's cognitive development theory, what does 'Egocentrism' in the preoperational stage mean?",
+        "opts": [
+          "Difficulty viewing a situation or spatial/conceptual perspective from another person's point of view—not selfishness",
+          "Extreme arrogance toward classmates",
+          "Inability to recognize one's own name",
+          "Mastering formal algebraic proofs"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "What is 'Conservation' in Piaget's theory of cognitive development?",
+        "opts": [
+          "Understanding that certain physical properties (such as mass, volume, or number) remain unchanged despite transformations in appearance or arrangement",
+          "Saving electricity in school buildings",
+          "Memorizing historical treaties",
+          "Sorting words alphabetically"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Which stage of Piaget's cognitive development is characterized by hypothetical-deductive reasoning, systematic testing of variables, and abstract logic?",
+        "opts": [
+          "Formal operational stage (typically emerging around ~11–12 years and beyond)",
+          "Sensorimotor stage",
+          "Preoperational stage",
+          "Infancy"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In Lev Vygotsky's sociocultural theory, what is the 'Zone of Proximal Development (ZPD)'?",
+        "opts": [
+          "The gap between what a learner can do independently and what they can achieve with skilled guidance, collaboration, or scaffolding from a more knowledgeable other",
+          "A physical play zone in a school courtyard",
+          "A score on a memory test",
+          "A stage of forgetting"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "What is 'Scaffolding' in Vygotskian and constructivist pedagogy?",
+        "opts": [
+          "Temporary, tailored instructional support—such as hints, modeling, prompts, or breaking tasks into steps—that is gradually removed as learner competence grows",
+          "Building wooden scaffolding around a school wall",
+          "Giving the final answer immediately every time",
+          "Punishing errors during practice"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "How did Vygotsky view 'Private Speech' (children talking aloud to themselves during tasks)?",
+        "opts": [
+          "As a vital self-regulatory and cognitive tool guiding planning, problem-solving, and behavior before becoming inner speech",
+          "As a sign of cognitive deficiency to be silenced immediately",
+          "As mere random noise with no function",
+          "As a foreign language"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In Lawrence Kohlberg's theory of moral development, which level judges right and wrong primarily by external rewards, punishment, or self-interest?",
+        "opts": [
+          "Pre-conventional level",
+          "Conventional level",
+          "Post-conventional level",
+          "Universal ethical level"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "At Kohlberg's 'Conventional level' of moral reasoning, how do individuals typically justify moral choices?",
+        "opts": [
+          "By conforming to social rules, expectations of others/authority, law and order, and maintaining social harmony",
+          "By avoiding physical pain alone",
+          "By appealing solely to self-chosen universal ethical principles above law",
+          "By flipping a coin"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Which linguist proposed the concept of a 'Language Acquisition Device (LAD)' and 'Universal Grammar'?",
+        "opts": [
+          "Noam Chomsky",
+          "B.F. Skinner",
+          "Ivan Pavlov",
+          "Edward Thorndike"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Why do educators value understanding a child's home language/mother tongue in early learning?",
+        "opts": [
+          "Because strong foundations in a familiar language support concept formation, confidence, classroom participation, and bridge smoothly to additional languages",
+          "Because home language prevents children from learning anything else",
+          "Because children have no language before entering school",
+          "Because all textbooks must ignore local languages"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "3": [
+      {
+        "q": "In classical conditioning, what is 'Extinction'?",
+        "opts": [
+          "Gradual weakening and disappearance of a conditioned response when the conditioned stimulus is repeatedly presented without the unconditioned stimulus",
+          "Permanent brain damage",
+          "Immediate doubling of test scores",
+          "Forgetting one's own name"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "What is 'Spontaneous Recovery' in classical conditioning?",
+        "opts": [
+          "The reappearance of an extinguished conditioned response after a rest/time interval following extinction",
+          "Recovering from a cold without medicine",
+          "Remembering a dream in full detail",
+          "Solving a math puzzle instantly"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In operant conditioning, what is 'Shaping' (successive approximations)?",
+        "opts": [
+          "Reinforcing behaviors that progressively approximate a target complex behavior step by step until the desired behavior is performed",
+          "Cutting clay into geometric shapes",
+          "Giving a single exam at the end of five years",
+          "Ignoring all student effort"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Which reinforcement schedule produces high, steady response rates and strong resistance to extinction in operant conditioning?",
+        "opts": [
+          "Variable-ratio schedule",
+          "Fixed-interval schedule with zero variation",
+          "Continuous reinforcement only on Mondays",
+          "Non-contingent random rewards"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In cognitive learning theory, what is 'Insight Learning' (demonstrated by Wolfgang Köhler)?",
+        "opts": [
+          "Sudden, holistic reorganization or comprehension of a problem's structure and solution rather than purely blind trial-and-error",
+          "Memorizing a list of dates by chanting",
+          "Copying a classmate's worksheet",
+          "Guessing randomly without thinking"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "What is 'Meaningful Reception Learning' and 'Advance Organizers' primarily associated with in educational psychology?",
+        "opts": [
+          "David Ausubel",
+          "John B. Watson",
+          "Kurt Lewin",
+          "Sigmund Freud"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Why does an 'Advance Organizer' help learners grasp new material?",
+        "opts": [
+          "Because it provides an introductory conceptual bridge linking new information to relevant existing knowledge structures in the learner's cognitive framework",
+          "Because it replaces reading the chapter entirely",
+          "Because it lists exam roll numbers",
+          "Because it gives answers without explanation"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In motivation theory, what is the difference between 'Intrinsic Motivation' and 'Extrinsic Motivation'?",
+        "opts": [
+          "Intrinsic motivation stems from internal interest, curiosity, mastery, or personal fulfillment in the activity itself, whereas extrinsic motivation is driven by external rewards, grades, approval, or avoiding punishment",
+          "Extrinsic motivation comes from inside the soul and intrinsic motivation comes from money",
+          "Both mean the exact same psychological state",
+          "Intrinsic motivation only occurs in adults"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "What is 'Self-Determination Theory' (associated with Deci and Ryan) particularly known for emphasizing in motivation?",
+        "opts": [
+          "Three basic psychological needs—autonomy, competence, and relatedness—that nurture intrinsic motivation and well-being",
+          "Punishment schedules alone",
+          "IQ scores above 140 alone",
+          "Rote drill without choice"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In attribution theory (associated with Bernard Weiner), how does attributing failure to 'lack of effort' vs. 'fixed unchangeable ability' affect a student's future motivation?",
+        "opts": [
+          "Attributing setbacks to modifiable effort/strategy supports persistence and hope for improvement, whereas attributing failure to fixed unchangeable ability often breeds helplessness",
+          "Attributing failure to fixed ability always increases confidence",
+          "Attributions have no effect on persistence",
+          "Effort never influences learning outcomes"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "4": [
+      {
+        "q": "What is the distinction between 'Convergent Thinking' and 'Divergent Thinking' (a distinction highlighted by J.P. Guilford and creativity researchers)?",
+        "opts": [
+          "Convergent thinking narrows down to a single best or conventional answer, whereas divergent thinking generates multiple varied, original, and flexible ideas or possibilities",
+          "Divergent thinking means using only one formula and convergent thinking means daydreaming",
+          "Both mean memorizing definitions word for word",
+          "Convergent thinking applies only to art and divergent thinking only to arithmetic"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Which four components are commonly associated with measuring or fostering 'Divergent Thinking' / creativity?",
+        "opts": [
+          "Fluency, flexibility, originality, and elaboration",
+          "Speed, height, weight, and attendance",
+          "Fear, silence, obedience, and conformity",
+          "Memory, recall, spelling, and neatness"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In educational psychology, what is 'Emotional Intelligence' (popularized in educational/organizational contexts by Salovey, Mayer, and Daniel Goleman)?",
+        "opts": [
+          "The ability to perceive, understand, regulate, and use emotions constructively in oneself and in relationships with others",
+          "Having a high score on a spatial block test alone",
+          "Suppressing all emotions permanently",
+          "Memorizing dictionary synonyms"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "How does high 'Test Anxiety' often affect a student's performance on complex cognitive tasks?",
+        "opts": [
+          "By consuming working-memory resources with worry and intrusive thoughts, which can interfere with attention, retrieval, and problem-solving",
+          "By automatically increasing working memory capacity",
+          "By eliminating the need to prepare",
+          "By improving eyesight"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "What does 'Learned Helplessness' (studied by Martin Seligman) refer to in learning contexts?",
+        "opts": [
+          "A state in which repeated uncontrollable failures lead a learner to believe nothing they do matters, reducing effort even when opportunities for success arise",
+          "Learning how to swim in deep water",
+          "Asking a teacher for clarification",
+          "Working cooperatively in a study group"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "What is 'Self-Efficacy' in Albert Bandura's theory?",
+        "opts": [
+          "A person's belief in their own capability to organize and execute actions required to manage prospective situations or achieve specific goals",
+          "General self-esteem or popularity alone",
+          "An inherited genetic trait that never changes",
+          "A standardized IQ score"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Which four primary sources shape a learner's 'Self-Efficacy' according to Bandura?",
+        "opts": [
+          "Mastery experiences, vicarious experiences (social modeling), social/verbal persuasion, and physiological/affective states",
+          "Luck, astrology, birth month, and shoe size",
+          "Exam seating row, pen color, weather, and holidays",
+          "IQ test, blood group, height, and weight"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Why should teachers avoid labeling students rigidly with fixed 'learning style' stereotypes (such as claiming a child can ONLY learn visually and never otherwise)?",
+        "opts": [
+          "Because empirical evidence shows learners benefit from multimodal representation and matching instruction to content and task demands rather than locking learners into rigid labels",
+          "Because students never use vision or hearing in class",
+          "Because teaching methods do not matter",
+          "Because all learners are identical"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "How can a teacher support learners with 'Specific Learning Disabilities' (such as dyslexia or dyscalculia) effectively?",
+        "opts": [
+          "Through early identification, structured multisensory instruction, clear step-by-step scaffolding, extra time/accommodations where appropriate, and encouraging strengths",
+          "By public ridicule or assuming lack of intelligence",
+          "By ignoring reading or math difficulties",
+          "By removing all structured support"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "What is 'Giftedness' in modern educational psychology understood to involve beyond a single IQ number?",
+        "opts": [
+          "High potential or performance in intellectual, creative, artistic, leadership, or specific academic domains requiring enriched, challenging, and engaging learning opportunities",
+          "Knowing every fact in the world without effort",
+          "Never making mistakes or needing guidance",
+          "Being older than classmates"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "5": [
+      {
+        "q": "In transfer of learning, what is 'Positive Transfer' vs. 'Negative Transfer'?",
+        "opts": [
+          "Positive transfer occurs when prior learning facilitates new learning/performance, whereas negative transfer occurs when prior habits or rules interfere with or hinder a new task",
+          "Negative transfer means forgetting your name and positive transfer means winning a lottery",
+          "Both mean learning gets easier every time",
+          "Transfer never occurs between subjects"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "What is 'Near Transfer' vs. 'Far Transfer' in learning?",
+        "opts": [
+          "Near transfer applies learning to closely similar contexts or tasks, while far transfer applies principles or strategies to noticeably different or novel contexts",
+          "Near transfer is in the front row and far transfer is in the back row",
+          "Both mean memorizing a poem",
+          "Far transfer is impossible in any situation"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In memory and cognitive psychology, what is 'Elaborative Rehearsal' vs. 'Maintenance Rehearsal'?",
+        "opts": [
+          "Maintenance rehearsal repeats information mechanically to keep it active, whereas elaborative rehearsal connects new information meaningfully to existing knowledge, examples, or personal significance",
+          "Maintenance rehearsal uses mind maps and elaborative rehearsal uses a metronome",
+          "Both mean copying notes from a book",
+          "Elaborative rehearsal causes immediate forgetting"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "What is the 'Spacing Effect' (distributed practice) in learning and retention?",
+        "opts": [
+          "Spacing study/practice sessions over time generally produces stronger long-term retention than cramming the same total time into a single marathon session",
+          "Studying only once for ten hours straight is always superior",
+          "Spacing means leaving blank pages between lines",
+          "Spacing applies only to physical exercise"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "What is 'Retrieval Practice' (testing effect) in effective learning?",
+        "opts": [
+          "Actively recalling information or solving problems from memory—such as through self-quizzing or low-stakes recall—which strengthens long-term retention more than passive re-reading alone",
+          "Re-reading a highlighted chapter silently five times without recalling anything",
+          "Looking at the answer key before reading the question",
+          "Skipping review completely"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In a constructivist classroom, what shifts in the traditional role of the teacher?",
+        "opts": [
+          "From being the sole transmitter of fixed facts to acting as a facilitator/designer of inquiry, dialogue, scaffolding, and meaningful learning tasks",
+          "From guiding students to doing nothing at all",
+          "From planning lessons to letting chaos rule",
+          "From supporting learners to lecturing without interaction"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "What is 'Problem-Based Learning (PBL)'?",
+        "opts": [
+          "An instructional approach where learners work collaboratively to investigate and solve authentic, open-ended real-world problems while building domain knowledge and self-directed skills",
+          "Solving only routine end-of-chapter exercises with one fixed formula",
+          "Listening to a monologue on definitions",
+          "Memorizing lists of dates"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Why is 'Constructive Feedback' essential for student learning?",
+        "opts": [
+          "Because timely, specific, actionable feedback helps learners understand where they stand, what to improve next, and how to refine strategies",
+          "Because vague praise or harsh criticism without guidance helps learners build mastery",
+          "Because feedback should be given only five years later",
+          "Because students learn better without knowing their errors"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "How do 'Peer Learning' and 'Collaborative Dialogue' benefit students in classrooms?",
+        "opts": [
+          "They encourage articulating ideas, testing reasoning, hearing alternative perspectives, and co-constructing understanding",
+          "They prevent students from thinking independently",
+          "They replace all individual reading and reflection",
+          "They work only when one person dominates the group"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Taken together, what is the central goal of Unit 3 ('Learner and Learning Process') for UGC NET / JRF aspirants?",
+        "opts": [
+          "Understanding how learners grow, develop, think, feel, stay motivated, and learn across diverse contexts so pedagogy and assessment support every learner effectively",
+          "Memorizing isolated theorist names without understanding how learning works",
+          "Treating all learners as identical passive machines",
+          "Separating psychology from classroom practice"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "6": [
+      {
+        "q": "In UGC NET Education Unit 3 (question 51): in human development, what is the key conceptual distinction between 'Growth' and 'Development'?",
+        "opts": [
+          "Growth generally refers to quantitative/physical increases such as height, weight, or size, whereas development refers to progressive qualitative and quantitative changes in structure, function, cognition, emotion, and social behavior across the lifespan",
+          "Growth refers only to moral values and development refers only to hair length",
+          "Both terms mean identical things in developmental psychology",
+          "Development stops completely at age five while growth continues until eighty"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 3 (question 52): what is 'Maturation' in educational and developmental psychology?",
+        "opts": [
+          "Biologically programmed, genetically guided unfolding of capacities and bodily/neural readiness that occurs largely independently of specific external training, though environment can support or hinder it",
+          "Learning a second language through classroom practice",
+          "Taking a standardized achievement test",
+          "Memorizing multiplication tables"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 3 (question 53): which principle of development describes progression from the head/upper region downward toward the feet?",
+        "opts": [
+          "Cephalocaudal principle",
+          "Proximodistal principle",
+          "Orthogenetic principle",
+          "Canalization principle"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 3 (question 54): which principle of development describes progression from the center/axis of the body outward toward extremities and fine motor control?",
+        "opts": [
+          "Proximodistal principle",
+          "Cephalocaudal principle",
+          "Recapitulation principle",
+          "Regression principle"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 3 (question 55): why is understanding 'Readiness' (or optimal timing) important for teachers planning instruction?",
+        "opts": [
+          "Because introducing complex skills before a learner has sufficient cognitive, motor, or experiential readiness can cause frustration or rote memorization without genuine understanding",
+          "Because students never need prior knowledge or readiness",
+          "Because readiness means delaying all learning until adulthood",
+          "Because every child matures at the exact same speed on every task"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 3 (question 56): in developmental psychology, what does 'Plasticity' refer to?",
+        "opts": [
+          "The capacity of the brain and individual development to adapt, reorganize, and change in response to experience, learning, and environment across life stages",
+          "Making plastic models in a craft class",
+          "Rigidity that prevents all learning after childhood",
+          "A fixed IQ score that never changes"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 3 (question 57): which stage of development is typically characterized by rapid identity exploration, abstract reasoning, peer orientation, and emotional/social transitions?",
+        "opts": [
+          "Adolescence",
+          "Infancy",
+          "Early childhood alone",
+          "Late adulthood alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 3 (question 58): according to Erik Erikson's psychosocial theory, what is the central developmental conflict typically associated with adolescence?",
+        "opts": [
+          "Identity vs. Role Confusion",
+          "Trust vs. Mistrust",
+          "Initiative vs. Guilt",
+          "Generativity vs. Stagnation"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 3 (question 59): according to Erik Erikson, what psychosocial crisis is central to early childhood (preschool/play age)?",
+        "opts": [
+          "Initiative vs. Guilt (alongside Autonomy vs. Shame and Doubt in toddlerhood)",
+          "Industry vs. Inferiority in late adulthood",
+          "Integrity vs. Despair in infancy",
+          "Identity vs. Role Confusion in infancy"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 3 (question 60): in middle childhood (elementary school years), which Eriksonian stage becomes particularly salient in school settings?",
+        "opts": [
+          "Industry vs. Inferiority",
+          "Trust vs. Mistrust",
+          "Intimacy vs. Isolation",
+          "Ego Integrity vs. Despair"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "7": [
+      {
+        "q": "In UGC NET Education Unit 3 (question 61): in Jean Piaget's cognitive development theory, what does 'Egocentrism' in the preoperational stage mean?",
+        "opts": [
+          "Difficulty viewing a situation or spatial/conceptual perspective from another person's point of view—not selfishness",
+          "Extreme arrogance toward classmates",
+          "Inability to recognize one's own name",
+          "Mastering formal algebraic proofs"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 3 (question 62): what is 'Conservation' in Piaget's theory of cognitive development?",
+        "opts": [
+          "Understanding that certain physical properties (such as mass, volume, or number) remain unchanged despite transformations in appearance or arrangement",
+          "Saving electricity in school buildings",
+          "Memorizing historical treaties",
+          "Sorting words alphabetically"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 3 (question 63): which stage of Piaget's cognitive development is characterized by hypothetical-deductive reasoning, systematic testing of variables, and abstract logic?",
+        "opts": [
+          "Formal operational stage (typically emerging around ~11–12 years and beyond)",
+          "Sensorimotor stage",
+          "Preoperational stage",
+          "Infancy"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 3 (question 64): in Lev Vygotsky's sociocultural theory, what is the 'Zone of Proximal Development (ZPD)'?",
+        "opts": [
+          "The gap between what a learner can do independently and what they can achieve with skilled guidance, collaboration, or scaffolding from a more knowledgeable other",
+          "A physical play zone in a school courtyard",
+          "A score on a memory test",
+          "A stage of forgetting"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 3 (question 65): what is 'Scaffolding' in Vygotskian and constructivist pedagogy?",
+        "opts": [
+          "Temporary, tailored instructional support—such as hints, modeling, prompts, or breaking tasks into steps—that is gradually removed as learner competence grows",
+          "Building wooden scaffolding around a school wall",
+          "Giving the final answer immediately every time",
+          "Punishing errors during practice"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 3 (question 66): how did Vygotsky view 'Private Speech' (children talking aloud to themselves during tasks)?",
+        "opts": [
+          "As a vital self-regulatory and cognitive tool guiding planning, problem-solving, and behavior before becoming inner speech",
+          "As a sign of cognitive deficiency to be silenced immediately",
+          "As mere random noise with no function",
+          "As a foreign language"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 3 (question 67): in Lawrence Kohlberg's theory of moral development, which level judges right and wrong primarily by external rewards, punishment, or self-interest?",
+        "opts": [
+          "Pre-conventional level",
+          "Conventional level",
+          "Post-conventional level",
+          "Universal ethical level"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 3 (question 68): at Kohlberg's 'Conventional level' of moral reasoning, how do individuals typically justify moral choices?",
+        "opts": [
+          "By conforming to social rules, expectations of others/authority, law and order, and maintaining social harmony",
+          "By avoiding physical pain alone",
+          "By appealing solely to self-chosen universal ethical principles above law",
+          "By flipping a coin"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 3 (question 69): which linguist proposed the concept of a 'Language Acquisition Device (LAD)' and 'Universal Grammar'?",
+        "opts": [
+          "Noam Chomsky",
+          "B.F. Skinner",
+          "Ivan Pavlov",
+          "Edward Thorndike"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 3 (question 70): why do educators value understanding a child's home language/mother tongue in early learning?",
+        "opts": [
+          "Because strong foundations in a familiar language support concept formation, confidence, classroom participation, and bridge smoothly to additional languages",
+          "Because home language prevents children from learning anything else",
+          "Because children have no language before entering school",
+          "Because all textbooks must ignore local languages"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "8": [
+      {
+        "q": "In UGC NET Education Unit 3 (question 71): in classical conditioning, what is 'Extinction'?",
+        "opts": [
+          "Gradual weakening and disappearance of a conditioned response when the conditioned stimulus is repeatedly presented without the unconditioned stimulus",
+          "Permanent brain damage",
+          "Immediate doubling of test scores",
+          "Forgetting one's own name"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 3 (question 72): what is 'Spontaneous Recovery' in classical conditioning?",
+        "opts": [
+          "The reappearance of an extinguished conditioned response after a rest/time interval following extinction",
+          "Recovering from a cold without medicine",
+          "Remembering a dream in full detail",
+          "Solving a math puzzle instantly"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 3 (question 73): in operant conditioning, what is 'Shaping' (successive approximations)?",
+        "opts": [
+          "Reinforcing behaviors that progressively approximate a target complex behavior step by step until the desired behavior is performed",
+          "Cutting clay into geometric shapes",
+          "Giving a single exam at the end of five years",
+          "Ignoring all student effort"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 3 (question 74): which reinforcement schedule produces high, steady response rates and strong resistance to extinction in operant conditioning?",
+        "opts": [
+          "Variable-ratio schedule",
+          "Fixed-interval schedule with zero variation",
+          "Continuous reinforcement only on Mondays",
+          "Non-contingent random rewards"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 3 (question 75): in cognitive learning theory, what is 'Insight Learning' (demonstrated by Wolfgang Köhler)?",
+        "opts": [
+          "Sudden, holistic reorganization or comprehension of a problem's structure and solution rather than purely blind trial-and-error",
+          "Memorizing a list of dates by chanting",
+          "Copying a classmate's worksheet",
+          "Guessing randomly without thinking"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 3 (question 76): what is 'Meaningful Reception Learning' and 'Advance Organizers' primarily associated with in educational psychology?",
+        "opts": [
+          "David Ausubel",
+          "John B. Watson",
+          "Kurt Lewin",
+          "Sigmund Freud"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 3 (question 77): why does an 'Advance Organizer' help learners grasp new material?",
+        "opts": [
+          "Because it provides an introductory conceptual bridge linking new information to relevant existing knowledge structures in the learner's cognitive framework",
+          "Because it replaces reading the chapter entirely",
+          "Because it lists exam roll numbers",
+          "Because it gives answers without explanation"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 3 (question 78): in motivation theory, what is the difference between 'Intrinsic Motivation' and 'Extrinsic Motivation'?",
+        "opts": [
+          "Intrinsic motivation stems from internal interest, curiosity, mastery, or personal fulfillment in the activity itself, whereas extrinsic motivation is driven by external rewards, grades, approval, or avoiding punishment",
+          "Extrinsic motivation comes from inside the soul and intrinsic motivation comes from money",
+          "Both mean the exact same psychological state",
+          "Intrinsic motivation only occurs in adults"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 3 (question 79): what is 'Self-Determination Theory' (associated with Deci and Ryan) particularly known for emphasizing in motivation?",
+        "opts": [
+          "Three basic psychological needs—autonomy, competence, and relatedness—that nurture intrinsic motivation and well-being",
+          "Punishment schedules alone",
+          "IQ scores above 140 alone",
+          "Rote drill without choice"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 3 (question 80): in attribution theory (associated with Bernard Weiner), how does attributing failure to 'lack of effort' vs. 'fixed unchangeable ability' affect a student's future motivation?",
+        "opts": [
+          "Attributing setbacks to modifiable effort/strategy supports persistence and hope for improvement, whereas attributing failure to fixed unchangeable ability often breeds helplessness",
+          "Attributing failure to fixed ability always increases confidence",
+          "Attributions have no effect on persistence",
+          "Effort never influences learning outcomes"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "9": [
+      {
+        "q": "In UGC NET Education Unit 3 (question 81): what is the distinction between 'Convergent Thinking' and 'Divergent Thinking' (a distinction highlighted by J.P. Guilford and creativity researchers)?",
+        "opts": [
+          "Convergent thinking narrows down to a single best or conventional answer, whereas divergent thinking generates multiple varied, original, and flexible ideas or possibilities",
+          "Divergent thinking means using only one formula and convergent thinking means daydreaming",
+          "Both mean memorizing definitions word for word",
+          "Convergent thinking applies only to art and divergent thinking only to arithmetic"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 3 (question 82): which four components are commonly associated with measuring or fostering 'Divergent Thinking' / creativity?",
+        "opts": [
+          "Fluency, flexibility, originality, and elaboration",
+          "Speed, height, weight, and attendance",
+          "Fear, silence, obedience, and conformity",
+          "Memory, recall, spelling, and neatness"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 3 (question 83): in educational psychology, what is 'Emotional Intelligence' (popularized in educational/organizational contexts by Salovey, Mayer, and Daniel Goleman)?",
+        "opts": [
+          "The ability to perceive, understand, regulate, and use emotions constructively in oneself and in relationships with others",
+          "Having a high score on a spatial block test alone",
+          "Suppressing all emotions permanently",
+          "Memorizing dictionary synonyms"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 3 (question 84): how does high 'Test Anxiety' often affect a student's performance on complex cognitive tasks?",
+        "opts": [
+          "By consuming working-memory resources with worry and intrusive thoughts, which can interfere with attention, retrieval, and problem-solving",
+          "By automatically increasing working memory capacity",
+          "By eliminating the need to prepare",
+          "By improving eyesight"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 3 (question 85): what does 'Learned Helplessness' (studied by Martin Seligman) refer to in learning contexts?",
+        "opts": [
+          "A state in which repeated uncontrollable failures lead a learner to believe nothing they do matters, reducing effort even when opportunities for success arise",
+          "Learning how to swim in deep water",
+          "Asking a teacher for clarification",
+          "Working cooperatively in a study group"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 3 (question 86): what is 'Self-Efficacy' in Albert Bandura's theory?",
+        "opts": [
+          "A person's belief in their own capability to organize and execute actions required to manage prospective situations or achieve specific goals",
+          "General self-esteem or popularity alone",
+          "An inherited genetic trait that never changes",
+          "A standardized IQ score"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 3 (question 87): which four primary sources shape a learner's 'Self-Efficacy' according to Bandura?",
+        "opts": [
+          "Mastery experiences, vicarious experiences (social modeling), social/verbal persuasion, and physiological/affective states",
+          "Luck, astrology, birth month, and shoe size",
+          "Exam seating row, pen color, weather, and holidays",
+          "IQ test, blood group, height, and weight"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 3 (question 88): why should teachers avoid labeling students rigidly with fixed 'learning style' stereotypes (such as claiming a child can ONLY learn visually and never otherwise)?",
+        "opts": [
+          "Because empirical evidence shows learners benefit from multimodal representation and matching instruction to content and task demands rather than locking learners into rigid labels",
+          "Because students never use vision or hearing in class",
+          "Because teaching methods do not matter",
+          "Because all learners are identical"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 3 (question 89): how can a teacher support learners with 'Specific Learning Disabilities' (such as dyslexia or dyscalculia) effectively?",
+        "opts": [
+          "Through early identification, structured multisensory instruction, clear step-by-step scaffolding, extra time/accommodations where appropriate, and encouraging strengths",
+          "By public ridicule or assuming lack of intelligence",
+          "By ignoring reading or math difficulties",
+          "By removing all structured support"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 3 (question 90): what is 'Giftedness' in modern educational psychology understood to involve beyond a single IQ number?",
+        "opts": [
+          "High potential or performance in intellectual, creative, artistic, leadership, or specific academic domains requiring enriched, challenging, and engaging learning opportunities",
+          "Knowing every fact in the world without effort",
+          "Never making mistakes or needing guidance",
+          "Being older than classmates"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "10": [
+      {
+        "q": "In UGC NET Education Unit 3 (question 91): in transfer of learning, what is 'Positive Transfer' vs. 'Negative Transfer'?",
+        "opts": [
+          "Positive transfer occurs when prior learning facilitates new learning/performance, whereas negative transfer occurs when prior habits or rules interfere with or hinder a new task",
+          "Negative transfer means forgetting your name and positive transfer means winning a lottery",
+          "Both mean learning gets easier every time",
+          "Transfer never occurs between subjects"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 3 (question 92): what is 'Near Transfer' vs. 'Far Transfer' in learning?",
+        "opts": [
+          "Near transfer applies learning to closely similar contexts or tasks, while far transfer applies principles or strategies to noticeably different or novel contexts",
+          "Near transfer is in the front row and far transfer is in the back row",
+          "Both mean memorizing a poem",
+          "Far transfer is impossible in any situation"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 3 (question 93): in memory and cognitive psychology, what is 'Elaborative Rehearsal' vs. 'Maintenance Rehearsal'?",
+        "opts": [
+          "Maintenance rehearsal repeats information mechanically to keep it active, whereas elaborative rehearsal connects new information meaningfully to existing knowledge, examples, or personal significance",
+          "Maintenance rehearsal uses mind maps and elaborative rehearsal uses a metronome",
+          "Both mean copying notes from a book",
+          "Elaborative rehearsal causes immediate forgetting"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 3 (question 94): what is the 'Spacing Effect' (distributed practice) in learning and retention?",
+        "opts": [
+          "Spacing study/practice sessions over time generally produces stronger long-term retention than cramming the same total time into a single marathon session",
+          "Studying only once for ten hours straight is always superior",
+          "Spacing means leaving blank pages between lines",
+          "Spacing applies only to physical exercise"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 3 (question 95): what is 'Retrieval Practice' (testing effect) in effective learning?",
+        "opts": [
+          "Actively recalling information or solving problems from memory—such as through self-quizzing or low-stakes recall—which strengthens long-term retention more than passive re-reading alone",
+          "Re-reading a highlighted chapter silently five times without recalling anything",
+          "Looking at the answer key before reading the question",
+          "Skipping review completely"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 3 (question 96): in a constructivist classroom, what shifts in the traditional role of the teacher?",
+        "opts": [
+          "From being the sole transmitter of fixed facts to acting as a facilitator/designer of inquiry, dialogue, scaffolding, and meaningful learning tasks",
+          "From guiding students to doing nothing at all",
+          "From planning lessons to letting chaos rule",
+          "From supporting learners to lecturing without interaction"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 3 (question 97): what is 'Problem-Based Learning (PBL)'?",
+        "opts": [
+          "An instructional approach where learners work collaboratively to investigate and solve authentic, open-ended real-world problems while building domain knowledge and self-directed skills",
+          "Solving only routine end-of-chapter exercises with one fixed formula",
+          "Listening to a monologue on definitions",
+          "Memorizing lists of dates"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 3 (question 98): why is 'Constructive Feedback' essential for student learning?",
+        "opts": [
+          "Because timely, specific, actionable feedback helps learners understand where they stand, what to improve next, and how to refine strategies",
+          "Because vague praise or harsh criticism without guidance helps learners build mastery",
+          "Because feedback should be given only five years later",
+          "Because students learn better without knowing their errors"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 3 (question 99): how do 'Peer Learning' and 'Collaborative Dialogue' benefit students in classrooms?",
+        "opts": [
+          "They encourage articulating ideas, testing reasoning, hearing alternative perspectives, and co-constructing understanding",
+          "They prevent students from thinking independently",
+          "They replace all individual reading and reflection",
+          "They work only when one person dominates the group"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 3 (question 100): taken together, what is the central goal of Unit 3 ('Learner and Learning Process') for UGC NET / JRF aspirants?",
+        "opts": [
+          "Understanding how learners grow, develop, think, feel, stay motivated, and learn across diverse contexts so pedagogy and assessment support every learner effectively",
+          "Memorizing isolated theorist names without understanding how learning works",
+          "Treating all learners as identical passive machines",
+          "Separating psychology from classroom practice"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "11": [
+      {
+        "q": "In UGC NET Education Unit 3 (question 101): in human development, what is the key conceptual distinction between 'Growth' and 'Development'?",
+        "opts": [
+          "Growth generally refers to quantitative/physical increases such as height, weight, or size, whereas development refers to progressive qualitative and quantitative changes in structure, function, cognition, emotion, and social behavior across the lifespan",
+          "Growth refers only to moral values and development refers only to hair length",
+          "Both terms mean identical things in developmental psychology",
+          "Development stops completely at age five while growth continues until eighty"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 3 (question 102): what is 'Maturation' in educational and developmental psychology?",
+        "opts": [
+          "Biologically programmed, genetically guided unfolding of capacities and bodily/neural readiness that occurs largely independently of specific external training, though environment can support or hinder it",
+          "Learning a second language through classroom practice",
+          "Taking a standardized achievement test",
+          "Memorizing multiplication tables"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 3 (question 103): which principle of development describes progression from the head/upper region downward toward the feet?",
+        "opts": [
+          "Cephalocaudal principle",
+          "Proximodistal principle",
+          "Orthogenetic principle",
+          "Canalization principle"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 3 (question 104): which principle of development describes progression from the center/axis of the body outward toward extremities and fine motor control?",
+        "opts": [
+          "Proximodistal principle",
+          "Cephalocaudal principle",
+          "Recapitulation principle",
+          "Regression principle"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 3 (question 105): why is understanding 'Readiness' (or optimal timing) important for teachers planning instruction?",
+        "opts": [
+          "Because introducing complex skills before a learner has sufficient cognitive, motor, or experiential readiness can cause frustration or rote memorization without genuine understanding",
+          "Because students never need prior knowledge or readiness",
+          "Because readiness means delaying all learning until adulthood",
+          "Because every child matures at the exact same speed on every task"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 3 (question 106): in developmental psychology, what does 'Plasticity' refer to?",
+        "opts": [
+          "The capacity of the brain and individual development to adapt, reorganize, and change in response to experience, learning, and environment across life stages",
+          "Making plastic models in a craft class",
+          "Rigidity that prevents all learning after childhood",
+          "A fixed IQ score that never changes"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 3 (question 107): which stage of development is typically characterized by rapid identity exploration, abstract reasoning, peer orientation, and emotional/social transitions?",
+        "opts": [
+          "Adolescence",
+          "Infancy",
+          "Early childhood alone",
+          "Late adulthood alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 3 (question 108): according to Erik Erikson's psychosocial theory, what is the central developmental conflict typically associated with adolescence?",
+        "opts": [
+          "Identity vs. Role Confusion",
+          "Trust vs. Mistrust",
+          "Initiative vs. Guilt",
+          "Generativity vs. Stagnation"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 3 (question 109): according to Erik Erikson, what psychosocial crisis is central to early childhood (preschool/play age)?",
+        "opts": [
+          "Initiative vs. Guilt (alongside Autonomy vs. Shame and Doubt in toddlerhood)",
+          "Industry vs. Inferiority in late adulthood",
+          "Integrity vs. Despair in infancy",
+          "Identity vs. Role Confusion in infancy"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 3 (question 110): in middle childhood (elementary school years), which Eriksonian stage becomes particularly salient in school settings?",
+        "opts": [
+          "Industry vs. Inferiority",
+          "Trust vs. Mistrust",
+          "Intimacy vs. Isolation",
+          "Ego Integrity vs. Despair"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "12": [
+      {
+        "q": "In UGC NET Education Unit 3 (question 111): in Jean Piaget's cognitive development theory, what does 'Egocentrism' in the preoperational stage mean?",
+        "opts": [
+          "Difficulty viewing a situation or spatial/conceptual perspective from another person's point of view—not selfishness",
+          "Extreme arrogance toward classmates",
+          "Inability to recognize one's own name",
+          "Mastering formal algebraic proofs"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 3 (question 112): what is 'Conservation' in Piaget's theory of cognitive development?",
+        "opts": [
+          "Understanding that certain physical properties (such as mass, volume, or number) remain unchanged despite transformations in appearance or arrangement",
+          "Saving electricity in school buildings",
+          "Memorizing historical treaties",
+          "Sorting words alphabetically"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 3 (question 113): which stage of Piaget's cognitive development is characterized by hypothetical-deductive reasoning, systematic testing of variables, and abstract logic?",
+        "opts": [
+          "Formal operational stage (typically emerging around ~11–12 years and beyond)",
+          "Sensorimotor stage",
+          "Preoperational stage",
+          "Infancy"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 3 (question 114): in Lev Vygotsky's sociocultural theory, what is the 'Zone of Proximal Development (ZPD)'?",
+        "opts": [
+          "The gap between what a learner can do independently and what they can achieve with skilled guidance, collaboration, or scaffolding from a more knowledgeable other",
+          "A physical play zone in a school courtyard",
+          "A score on a memory test",
+          "A stage of forgetting"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 3 (question 115): what is 'Scaffolding' in Vygotskian and constructivist pedagogy?",
+        "opts": [
+          "Temporary, tailored instructional support—such as hints, modeling, prompts, or breaking tasks into steps—that is gradually removed as learner competence grows",
+          "Building wooden scaffolding around a school wall",
+          "Giving the final answer immediately every time",
+          "Punishing errors during practice"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 3 (question 116): how did Vygotsky view 'Private Speech' (children talking aloud to themselves during tasks)?",
+        "opts": [
+          "As a vital self-regulatory and cognitive tool guiding planning, problem-solving, and behavior before becoming inner speech",
+          "As a sign of cognitive deficiency to be silenced immediately",
+          "As mere random noise with no function",
+          "As a foreign language"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 3 (question 117): in Lawrence Kohlberg's theory of moral development, which level judges right and wrong primarily by external rewards, punishment, or self-interest?",
+        "opts": [
+          "Pre-conventional level",
+          "Conventional level",
+          "Post-conventional level",
+          "Universal ethical level"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 3 (question 118): at Kohlberg's 'Conventional level' of moral reasoning, how do individuals typically justify moral choices?",
+        "opts": [
+          "By conforming to social rules, expectations of others/authority, law and order, and maintaining social harmony",
+          "By avoiding physical pain alone",
+          "By appealing solely to self-chosen universal ethical principles above law",
+          "By flipping a coin"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 3 (question 119): which linguist proposed the concept of a 'Language Acquisition Device (LAD)' and 'Universal Grammar'?",
+        "opts": [
+          "Noam Chomsky",
+          "B.F. Skinner",
+          "Ivan Pavlov",
+          "Edward Thorndike"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 3 (question 120): why do educators value understanding a child's home language/mother tongue in early learning?",
+        "opts": [
+          "Because strong foundations in a familiar language support concept formation, confidence, classroom participation, and bridge smoothly to additional languages",
+          "Because home language prevents children from learning anything else",
+          "Because children have no language before entering school",
+          "Because all textbooks must ignore local languages"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "13": [
+      {
+        "q": "In UGC NET Education Unit 3 (question 121): in classical conditioning, what is 'Extinction'?",
+        "opts": [
+          "Gradual weakening and disappearance of a conditioned response when the conditioned stimulus is repeatedly presented without the unconditioned stimulus",
+          "Permanent brain damage",
+          "Immediate doubling of test scores",
+          "Forgetting one's own name"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 3 (question 122): what is 'Spontaneous Recovery' in classical conditioning?",
+        "opts": [
+          "The reappearance of an extinguished conditioned response after a rest/time interval following extinction",
+          "Recovering from a cold without medicine",
+          "Remembering a dream in full detail",
+          "Solving a math puzzle instantly"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 3 (question 123): in operant conditioning, what is 'Shaping' (successive approximations)?",
+        "opts": [
+          "Reinforcing behaviors that progressively approximate a target complex behavior step by step until the desired behavior is performed",
+          "Cutting clay into geometric shapes",
+          "Giving a single exam at the end of five years",
+          "Ignoring all student effort"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 3 (question 124): which reinforcement schedule produces high, steady response rates and strong resistance to extinction in operant conditioning?",
+        "opts": [
+          "Variable-ratio schedule",
+          "Fixed-interval schedule with zero variation",
+          "Continuous reinforcement only on Mondays",
+          "Non-contingent random rewards"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 3 (question 125): in cognitive learning theory, what is 'Insight Learning' (demonstrated by Wolfgang Köhler)?",
+        "opts": [
+          "Sudden, holistic reorganization or comprehension of a problem's structure and solution rather than purely blind trial-and-error",
+          "Memorizing a list of dates by chanting",
+          "Copying a classmate's worksheet",
+          "Guessing randomly without thinking"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 3 (question 126): what is 'Meaningful Reception Learning' and 'Advance Organizers' primarily associated with in educational psychology?",
+        "opts": [
+          "David Ausubel",
+          "John B. Watson",
+          "Kurt Lewin",
+          "Sigmund Freud"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 3 (question 127): why does an 'Advance Organizer' help learners grasp new material?",
+        "opts": [
+          "Because it provides an introductory conceptual bridge linking new information to relevant existing knowledge structures in the learner's cognitive framework",
+          "Because it replaces reading the chapter entirely",
+          "Because it lists exam roll numbers",
+          "Because it gives answers without explanation"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 3 (question 128): in motivation theory, what is the difference between 'Intrinsic Motivation' and 'Extrinsic Motivation'?",
+        "opts": [
+          "Intrinsic motivation stems from internal interest, curiosity, mastery, or personal fulfillment in the activity itself, whereas extrinsic motivation is driven by external rewards, grades, approval, or avoiding punishment",
+          "Extrinsic motivation comes from inside the soul and intrinsic motivation comes from money",
+          "Both mean the exact same psychological state",
+          "Intrinsic motivation only occurs in adults"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 3 (question 129): what is 'Self-Determination Theory' (associated with Deci and Ryan) particularly known for emphasizing in motivation?",
+        "opts": [
+          "Three basic psychological needs—autonomy, competence, and relatedness—that nurture intrinsic motivation and well-being",
+          "Punishment schedules alone",
+          "IQ scores above 140 alone",
+          "Rote drill without choice"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 3 (question 130): in attribution theory (associated with Bernard Weiner), how does attributing failure to 'lack of effort' vs. 'fixed unchangeable ability' affect a student's future motivation?",
+        "opts": [
+          "Attributing setbacks to modifiable effort/strategy supports persistence and hope for improvement, whereas attributing failure to fixed unchangeable ability often breeds helplessness",
+          "Attributing failure to fixed ability always increases confidence",
+          "Attributions have no effect on persistence",
+          "Effort never influences learning outcomes"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "14": [
+      {
+        "q": "In UGC NET Education Unit 3 (question 131): what is the distinction between 'Convergent Thinking' and 'Divergent Thinking' (a distinction highlighted by J.P. Guilford and creativity researchers)?",
+        "opts": [
+          "Convergent thinking narrows down to a single best or conventional answer, whereas divergent thinking generates multiple varied, original, and flexible ideas or possibilities",
+          "Divergent thinking means using only one formula and convergent thinking means daydreaming",
+          "Both mean memorizing definitions word for word",
+          "Convergent thinking applies only to art and divergent thinking only to arithmetic"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 3 (question 132): which four components are commonly associated with measuring or fostering 'Divergent Thinking' / creativity?",
+        "opts": [
+          "Fluency, flexibility, originality, and elaboration",
+          "Speed, height, weight, and attendance",
+          "Fear, silence, obedience, and conformity",
+          "Memory, recall, spelling, and neatness"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 3 (question 133): in educational psychology, what is 'Emotional Intelligence' (popularized in educational/organizational contexts by Salovey, Mayer, and Daniel Goleman)?",
+        "opts": [
+          "The ability to perceive, understand, regulate, and use emotions constructively in oneself and in relationships with others",
+          "Having a high score on a spatial block test alone",
+          "Suppressing all emotions permanently",
+          "Memorizing dictionary synonyms"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 3 (question 134): how does high 'Test Anxiety' often affect a student's performance on complex cognitive tasks?",
+        "opts": [
+          "By consuming working-memory resources with worry and intrusive thoughts, which can interfere with attention, retrieval, and problem-solving",
+          "By automatically increasing working memory capacity",
+          "By eliminating the need to prepare",
+          "By improving eyesight"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 3 (question 135): what does 'Learned Helplessness' (studied by Martin Seligman) refer to in learning contexts?",
+        "opts": [
+          "A state in which repeated uncontrollable failures lead a learner to believe nothing they do matters, reducing effort even when opportunities for success arise",
+          "Learning how to swim in deep water",
+          "Asking a teacher for clarification",
+          "Working cooperatively in a study group"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 3 (question 136): what is 'Self-Efficacy' in Albert Bandura's theory?",
+        "opts": [
+          "A person's belief in their own capability to organize and execute actions required to manage prospective situations or achieve specific goals",
+          "General self-esteem or popularity alone",
+          "An inherited genetic trait that never changes",
+          "A standardized IQ score"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 3 (question 137): which four primary sources shape a learner's 'Self-Efficacy' according to Bandura?",
+        "opts": [
+          "Mastery experiences, vicarious experiences (social modeling), social/verbal persuasion, and physiological/affective states",
+          "Luck, astrology, birth month, and shoe size",
+          "Exam seating row, pen color, weather, and holidays",
+          "IQ test, blood group, height, and weight"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 3 (question 138): why should teachers avoid labeling students rigidly with fixed 'learning style' stereotypes (such as claiming a child can ONLY learn visually and never otherwise)?",
+        "opts": [
+          "Because empirical evidence shows learners benefit from multimodal representation and matching instruction to content and task demands rather than locking learners into rigid labels",
+          "Because students never use vision or hearing in class",
+          "Because teaching methods do not matter",
+          "Because all learners are identical"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 3 (question 139): how can a teacher support learners with 'Specific Learning Disabilities' (such as dyslexia or dyscalculia) effectively?",
+        "opts": [
+          "Through early identification, structured multisensory instruction, clear step-by-step scaffolding, extra time/accommodations where appropriate, and encouraging strengths",
+          "By public ridicule or assuming lack of intelligence",
+          "By ignoring reading or math difficulties",
+          "By removing all structured support"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 3 (question 140): what is 'Giftedness' in modern educational psychology understood to involve beyond a single IQ number?",
+        "opts": [
+          "High potential or performance in intellectual, creative, artistic, leadership, or specific academic domains requiring enriched, challenging, and engaging learning opportunities",
+          "Knowing every fact in the world without effort",
+          "Never making mistakes or needing guidance",
+          "Being older than classmates"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "15": [
+      {
+        "q": "In UGC NET Education Unit 3 (question 141): in transfer of learning, what is 'Positive Transfer' vs. 'Negative Transfer'?",
+        "opts": [
+          "Positive transfer occurs when prior learning facilitates new learning/performance, whereas negative transfer occurs when prior habits or rules interfere with or hinder a new task",
+          "Negative transfer means forgetting your name and positive transfer means winning a lottery",
+          "Both mean learning gets easier every time",
+          "Transfer never occurs between subjects"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 3 (question 142): what is 'Near Transfer' vs. 'Far Transfer' in learning?",
+        "opts": [
+          "Near transfer applies learning to closely similar contexts or tasks, while far transfer applies principles or strategies to noticeably different or novel contexts",
+          "Near transfer is in the front row and far transfer is in the back row",
+          "Both mean memorizing a poem",
+          "Far transfer is impossible in any situation"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 3 (question 143): in memory and cognitive psychology, what is 'Elaborative Rehearsal' vs. 'Maintenance Rehearsal'?",
+        "opts": [
+          "Maintenance rehearsal repeats information mechanically to keep it active, whereas elaborative rehearsal connects new information meaningfully to existing knowledge, examples, or personal significance",
+          "Maintenance rehearsal uses mind maps and elaborative rehearsal uses a metronome",
+          "Both mean copying notes from a book",
+          "Elaborative rehearsal causes immediate forgetting"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 3 (question 144): what is the 'Spacing Effect' (distributed practice) in learning and retention?",
+        "opts": [
+          "Spacing study/practice sessions over time generally produces stronger long-term retention than cramming the same total time into a single marathon session",
+          "Studying only once for ten hours straight is always superior",
+          "Spacing means leaving blank pages between lines",
+          "Spacing applies only to physical exercise"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 3 (question 145): what is 'Retrieval Practice' (testing effect) in effective learning?",
+        "opts": [
+          "Actively recalling information or solving problems from memory—such as through self-quizzing or low-stakes recall—which strengthens long-term retention more than passive re-reading alone",
+          "Re-reading a highlighted chapter silently five times without recalling anything",
+          "Looking at the answer key before reading the question",
+          "Skipping review completely"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 3 (question 146): in a constructivist classroom, what shifts in the traditional role of the teacher?",
+        "opts": [
+          "From being the sole transmitter of fixed facts to acting as a facilitator/designer of inquiry, dialogue, scaffolding, and meaningful learning tasks",
+          "From guiding students to doing nothing at all",
+          "From planning lessons to letting chaos rule",
+          "From supporting learners to lecturing without interaction"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 3 (question 147): what is 'Problem-Based Learning (PBL)'?",
+        "opts": [
+          "An instructional approach where learners work collaboratively to investigate and solve authentic, open-ended real-world problems while building domain knowledge and self-directed skills",
+          "Solving only routine end-of-chapter exercises with one fixed formula",
+          "Listening to a monologue on definitions",
+          "Memorizing lists of dates"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 3 (question 148): why is 'Constructive Feedback' essential for student learning?",
+        "opts": [
+          "Because timely, specific, actionable feedback helps learners understand where they stand, what to improve next, and how to refine strategies",
+          "Because vague praise or harsh criticism without guidance helps learners build mastery",
+          "Because feedback should be given only five years later",
+          "Because students learn better without knowing their errors"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 3 (question 149): how do 'Peer Learning' and 'Collaborative Dialogue' benefit students in classrooms?",
+        "opts": [
+          "They encourage articulating ideas, testing reasoning, hearing alternative perspectives, and co-constructing understanding",
+          "They prevent students from thinking independently",
+          "They replace all individual reading and reflection",
+          "They work only when one person dominates the group"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 3 (question 150): taken together, what is the central goal of Unit 3 ('Learner and Learning Process') for UGC NET / JRF aspirants?",
+        "opts": [
+          "Understanding how learners grow, develop, think, feel, stay motivated, and learn across diverse contexts so pedagogy and assessment support every learner effectively",
+          "Memorizing isolated theorist names without understanding how learning works",
+          "Treating all learners as identical passive machines",
+          "Separating psychology from classroom practice"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "16": [
+      {
+        "q": "In UGC NET Education Unit 3 (question 151): in human development, what is the key conceptual distinction between 'Growth' and 'Development'?",
+        "opts": [
+          "Growth generally refers to quantitative/physical increases such as height, weight, or size, whereas development refers to progressive qualitative and quantitative changes in structure, function, cognition, emotion, and social behavior across the lifespan",
+          "Growth refers only to moral values and development refers only to hair length",
+          "Both terms mean identical things in developmental psychology",
+          "Development stops completely at age five while growth continues until eighty"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 3 (question 152): what is 'Maturation' in educational and developmental psychology?",
+        "opts": [
+          "Biologically programmed, genetically guided unfolding of capacities and bodily/neural readiness that occurs largely independently of specific external training, though environment can support or hinder it",
+          "Learning a second language through classroom practice",
+          "Taking a standardized achievement test",
+          "Memorizing multiplication tables"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 3 (question 153): which principle of development describes progression from the head/upper region downward toward the feet?",
+        "opts": [
+          "Cephalocaudal principle",
+          "Proximodistal principle",
+          "Orthogenetic principle",
+          "Canalization principle"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 3 (question 154): which principle of development describes progression from the center/axis of the body outward toward extremities and fine motor control?",
+        "opts": [
+          "Proximodistal principle",
+          "Cephalocaudal principle",
+          "Recapitulation principle",
+          "Regression principle"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 3 (question 155): why is understanding 'Readiness' (or optimal timing) important for teachers planning instruction?",
+        "opts": [
+          "Because introducing complex skills before a learner has sufficient cognitive, motor, or experiential readiness can cause frustration or rote memorization without genuine understanding",
+          "Because students never need prior knowledge or readiness",
+          "Because readiness means delaying all learning until adulthood",
+          "Because every child matures at the exact same speed on every task"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 3 (question 156): in developmental psychology, what does 'Plasticity' refer to?",
+        "opts": [
+          "The capacity of the brain and individual development to adapt, reorganize, and change in response to experience, learning, and environment across life stages",
+          "Making plastic models in a craft class",
+          "Rigidity that prevents all learning after childhood",
+          "A fixed IQ score that never changes"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 3 (question 157): which stage of development is typically characterized by rapid identity exploration, abstract reasoning, peer orientation, and emotional/social transitions?",
+        "opts": [
+          "Adolescence",
+          "Infancy",
+          "Early childhood alone",
+          "Late adulthood alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 3 (question 158): according to Erik Erikson's psychosocial theory, what is the central developmental conflict typically associated with adolescence?",
+        "opts": [
+          "Identity vs. Role Confusion",
+          "Trust vs. Mistrust",
+          "Initiative vs. Guilt",
+          "Generativity vs. Stagnation"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 3 (question 159): according to Erik Erikson, what psychosocial crisis is central to early childhood (preschool/play age)?",
+        "opts": [
+          "Initiative vs. Guilt (alongside Autonomy vs. Shame and Doubt in toddlerhood)",
+          "Industry vs. Inferiority in late adulthood",
+          "Integrity vs. Despair in infancy",
+          "Identity vs. Role Confusion in infancy"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 3 (question 160): in middle childhood (elementary school years), which Eriksonian stage becomes particularly salient in school settings?",
+        "opts": [
+          "Industry vs. Inferiority",
+          "Trust vs. Mistrust",
+          "Intimacy vs. Isolation",
+          "Ego Integrity vs. Despair"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "17": [
+      {
+        "q": "In UGC NET Education Unit 3 (question 161): in Jean Piaget's cognitive development theory, what does 'Egocentrism' in the preoperational stage mean?",
+        "opts": [
+          "Difficulty viewing a situation or spatial/conceptual perspective from another person's point of view—not selfishness",
+          "Extreme arrogance toward classmates",
+          "Inability to recognize one's own name",
+          "Mastering formal algebraic proofs"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 3 (question 162): what is 'Conservation' in Piaget's theory of cognitive development?",
+        "opts": [
+          "Understanding that certain physical properties (such as mass, volume, or number) remain unchanged despite transformations in appearance or arrangement",
+          "Saving electricity in school buildings",
+          "Memorizing historical treaties",
+          "Sorting words alphabetically"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 3 (question 163): which stage of Piaget's cognitive development is characterized by hypothetical-deductive reasoning, systematic testing of variables, and abstract logic?",
+        "opts": [
+          "Formal operational stage (typically emerging around ~11–12 years and beyond)",
+          "Sensorimotor stage",
+          "Preoperational stage",
+          "Infancy"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 3 (question 164): in Lev Vygotsky's sociocultural theory, what is the 'Zone of Proximal Development (ZPD)'?",
+        "opts": [
+          "The gap between what a learner can do independently and what they can achieve with skilled guidance, collaboration, or scaffolding from a more knowledgeable other",
+          "A physical play zone in a school courtyard",
+          "A score on a memory test",
+          "A stage of forgetting"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 3 (question 165): what is 'Scaffolding' in Vygotskian and constructivist pedagogy?",
+        "opts": [
+          "Temporary, tailored instructional support—such as hints, modeling, prompts, or breaking tasks into steps—that is gradually removed as learner competence grows",
+          "Building wooden scaffolding around a school wall",
+          "Giving the final answer immediately every time",
+          "Punishing errors during practice"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 3 (question 166): how did Vygotsky view 'Private Speech' (children talking aloud to themselves during tasks)?",
+        "opts": [
+          "As a vital self-regulatory and cognitive tool guiding planning, problem-solving, and behavior before becoming inner speech",
+          "As a sign of cognitive deficiency to be silenced immediately",
+          "As mere random noise with no function",
+          "As a foreign language"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 3 (question 167): in Lawrence Kohlberg's theory of moral development, which level judges right and wrong primarily by external rewards, punishment, or self-interest?",
+        "opts": [
+          "Pre-conventional level",
+          "Conventional level",
+          "Post-conventional level",
+          "Universal ethical level"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 3 (question 168): at Kohlberg's 'Conventional level' of moral reasoning, how do individuals typically justify moral choices?",
+        "opts": [
+          "By conforming to social rules, expectations of others/authority, law and order, and maintaining social harmony",
+          "By avoiding physical pain alone",
+          "By appealing solely to self-chosen universal ethical principles above law",
+          "By flipping a coin"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 3 (question 169): which linguist proposed the concept of a 'Language Acquisition Device (LAD)' and 'Universal Grammar'?",
+        "opts": [
+          "Noam Chomsky",
+          "B.F. Skinner",
+          "Ivan Pavlov",
+          "Edward Thorndike"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 3 (question 170): why do educators value understanding a child's home language/mother tongue in early learning?",
+        "opts": [
+          "Because strong foundations in a familiar language support concept formation, confidence, classroom participation, and bridge smoothly to additional languages",
+          "Because home language prevents children from learning anything else",
+          "Because children have no language before entering school",
+          "Because all textbooks must ignore local languages"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "18": [
+      {
+        "q": "In UGC NET Education Unit 3 (question 171): in classical conditioning, what is 'Extinction'?",
+        "opts": [
+          "Gradual weakening and disappearance of a conditioned response when the conditioned stimulus is repeatedly presented without the unconditioned stimulus",
+          "Permanent brain damage",
+          "Immediate doubling of test scores",
+          "Forgetting one's own name"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 3 (question 172): what is 'Spontaneous Recovery' in classical conditioning?",
+        "opts": [
+          "The reappearance of an extinguished conditioned response after a rest/time interval following extinction",
+          "Recovering from a cold without medicine",
+          "Remembering a dream in full detail",
+          "Solving a math puzzle instantly"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 3 (question 173): in operant conditioning, what is 'Shaping' (successive approximations)?",
+        "opts": [
+          "Reinforcing behaviors that progressively approximate a target complex behavior step by step until the desired behavior is performed",
+          "Cutting clay into geometric shapes",
+          "Giving a single exam at the end of five years",
+          "Ignoring all student effort"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 3 (question 174): which reinforcement schedule produces high, steady response rates and strong resistance to extinction in operant conditioning?",
+        "opts": [
+          "Variable-ratio schedule",
+          "Fixed-interval schedule with zero variation",
+          "Continuous reinforcement only on Mondays",
+          "Non-contingent random rewards"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 3 (question 175): in cognitive learning theory, what is 'Insight Learning' (demonstrated by Wolfgang Köhler)?",
+        "opts": [
+          "Sudden, holistic reorganization or comprehension of a problem's structure and solution rather than purely blind trial-and-error",
+          "Memorizing a list of dates by chanting",
+          "Copying a classmate's worksheet",
+          "Guessing randomly without thinking"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 3 (question 176): what is 'Meaningful Reception Learning' and 'Advance Organizers' primarily associated with in educational psychology?",
+        "opts": [
+          "David Ausubel",
+          "John B. Watson",
+          "Kurt Lewin",
+          "Sigmund Freud"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 3 (question 177): why does an 'Advance Organizer' help learners grasp new material?",
+        "opts": [
+          "Because it provides an introductory conceptual bridge linking new information to relevant existing knowledge structures in the learner's cognitive framework",
+          "Because it replaces reading the chapter entirely",
+          "Because it lists exam roll numbers",
+          "Because it gives answers without explanation"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 3 (question 178): in motivation theory, what is the difference between 'Intrinsic Motivation' and 'Extrinsic Motivation'?",
+        "opts": [
+          "Intrinsic motivation stems from internal interest, curiosity, mastery, or personal fulfillment in the activity itself, whereas extrinsic motivation is driven by external rewards, grades, approval, or avoiding punishment",
+          "Extrinsic motivation comes from inside the soul and intrinsic motivation comes from money",
+          "Both mean the exact same psychological state",
+          "Intrinsic motivation only occurs in adults"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 3 (question 179): what is 'Self-Determination Theory' (associated with Deci and Ryan) particularly known for emphasizing in motivation?",
+        "opts": [
+          "Three basic psychological needs—autonomy, competence, and relatedness—that nurture intrinsic motivation and well-being",
+          "Punishment schedules alone",
+          "IQ scores above 140 alone",
+          "Rote drill without choice"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 3 (question 180): in attribution theory (associated with Bernard Weiner), how does attributing failure to 'lack of effort' vs. 'fixed unchangeable ability' affect a student's future motivation?",
+        "opts": [
+          "Attributing setbacks to modifiable effort/strategy supports persistence and hope for improvement, whereas attributing failure to fixed unchangeable ability often breeds helplessness",
+          "Attributing failure to fixed ability always increases confidence",
+          "Attributions have no effect on persistence",
+          "Effort never influences learning outcomes"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "19": [
+      {
+        "q": "In UGC NET Education Unit 3 (question 181): what is the distinction between 'Convergent Thinking' and 'Divergent Thinking' (a distinction highlighted by J.P. Guilford and creativity researchers)?",
+        "opts": [
+          "Convergent thinking narrows down to a single best or conventional answer, whereas divergent thinking generates multiple varied, original, and flexible ideas or possibilities",
+          "Divergent thinking means using only one formula and convergent thinking means daydreaming",
+          "Both mean memorizing definitions word for word",
+          "Convergent thinking applies only to art and divergent thinking only to arithmetic"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 3 (question 182): which four components are commonly associated with measuring or fostering 'Divergent Thinking' / creativity?",
+        "opts": [
+          "Fluency, flexibility, originality, and elaboration",
+          "Speed, height, weight, and attendance",
+          "Fear, silence, obedience, and conformity",
+          "Memory, recall, spelling, and neatness"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 3 (question 183): in educational psychology, what is 'Emotional Intelligence' (popularized in educational/organizational contexts by Salovey, Mayer, and Daniel Goleman)?",
+        "opts": [
+          "The ability to perceive, understand, regulate, and use emotions constructively in oneself and in relationships with others",
+          "Having a high score on a spatial block test alone",
+          "Suppressing all emotions permanently",
+          "Memorizing dictionary synonyms"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 3 (question 184): how does high 'Test Anxiety' often affect a student's performance on complex cognitive tasks?",
+        "opts": [
+          "By consuming working-memory resources with worry and intrusive thoughts, which can interfere with attention, retrieval, and problem-solving",
+          "By automatically increasing working memory capacity",
+          "By eliminating the need to prepare",
+          "By improving eyesight"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 3 (question 185): what does 'Learned Helplessness' (studied by Martin Seligman) refer to in learning contexts?",
+        "opts": [
+          "A state in which repeated uncontrollable failures lead a learner to believe nothing they do matters, reducing effort even when opportunities for success arise",
+          "Learning how to swim in deep water",
+          "Asking a teacher for clarification",
+          "Working cooperatively in a study group"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 3 (question 186): what is 'Self-Efficacy' in Albert Bandura's theory?",
+        "opts": [
+          "A person's belief in their own capability to organize and execute actions required to manage prospective situations or achieve specific goals",
+          "General self-esteem or popularity alone",
+          "An inherited genetic trait that never changes",
+          "A standardized IQ score"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 3 (question 187): which four primary sources shape a learner's 'Self-Efficacy' according to Bandura?",
+        "opts": [
+          "Mastery experiences, vicarious experiences (social modeling), social/verbal persuasion, and physiological/affective states",
+          "Luck, astrology, birth month, and shoe size",
+          "Exam seating row, pen color, weather, and holidays",
+          "IQ test, blood group, height, and weight"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 3 (question 188): why should teachers avoid labeling students rigidly with fixed 'learning style' stereotypes (such as claiming a child can ONLY learn visually and never otherwise)?",
+        "opts": [
+          "Because empirical evidence shows learners benefit from multimodal representation and matching instruction to content and task demands rather than locking learners into rigid labels",
+          "Because students never use vision or hearing in class",
+          "Because teaching methods do not matter",
+          "Because all learners are identical"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 3 (question 189): how can a teacher support learners with 'Specific Learning Disabilities' (such as dyslexia or dyscalculia) effectively?",
+        "opts": [
+          "Through early identification, structured multisensory instruction, clear step-by-step scaffolding, extra time/accommodations where appropriate, and encouraging strengths",
+          "By public ridicule or assuming lack of intelligence",
+          "By ignoring reading or math difficulties",
+          "By removing all structured support"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 3 (question 190): what is 'Giftedness' in modern educational psychology understood to involve beyond a single IQ number?",
+        "opts": [
+          "High potential or performance in intellectual, creative, artistic, leadership, or specific academic domains requiring enriched, challenging, and engaging learning opportunities",
+          "Knowing every fact in the world without effort",
+          "Never making mistakes or needing guidance",
+          "Being older than classmates"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "20": [
+      {
+        "q": "In UGC NET Education Unit 3 (question 191): in transfer of learning, what is 'Positive Transfer' vs. 'Negative Transfer'?",
+        "opts": [
+          "Positive transfer occurs when prior learning facilitates new learning/performance, whereas negative transfer occurs when prior habits or rules interfere with or hinder a new task",
+          "Negative transfer means forgetting your name and positive transfer means winning a lottery",
+          "Both mean learning gets easier every time",
+          "Transfer never occurs between subjects"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 3 (question 192): what is 'Near Transfer' vs. 'Far Transfer' in learning?",
+        "opts": [
+          "Near transfer applies learning to closely similar contexts or tasks, while far transfer applies principles or strategies to noticeably different or novel contexts",
+          "Near transfer is in the front row and far transfer is in the back row",
+          "Both mean memorizing a poem",
+          "Far transfer is impossible in any situation"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 3 (question 193): in memory and cognitive psychology, what is 'Elaborative Rehearsal' vs. 'Maintenance Rehearsal'?",
+        "opts": [
+          "Maintenance rehearsal repeats information mechanically to keep it active, whereas elaborative rehearsal connects new information meaningfully to existing knowledge, examples, or personal significance",
+          "Maintenance rehearsal uses mind maps and elaborative rehearsal uses a metronome",
+          "Both mean copying notes from a book",
+          "Elaborative rehearsal causes immediate forgetting"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 3 (question 194): what is the 'Spacing Effect' (distributed practice) in learning and retention?",
+        "opts": [
+          "Spacing study/practice sessions over time generally produces stronger long-term retention than cramming the same total time into a single marathon session",
+          "Studying only once for ten hours straight is always superior",
+          "Spacing means leaving blank pages between lines",
+          "Spacing applies only to physical exercise"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 3 (question 195): what is 'Retrieval Practice' (testing effect) in effective learning?",
+        "opts": [
+          "Actively recalling information or solving problems from memory—such as through self-quizzing or low-stakes recall—which strengthens long-term retention more than passive re-reading alone",
+          "Re-reading a highlighted chapter silently five times without recalling anything",
+          "Looking at the answer key before reading the question",
+          "Skipping review completely"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 3 (question 196): in a constructivist classroom, what shifts in the traditional role of the teacher?",
+        "opts": [
+          "From being the sole transmitter of fixed facts to acting as a facilitator/designer of inquiry, dialogue, scaffolding, and meaningful learning tasks",
+          "From guiding students to doing nothing at all",
+          "From planning lessons to letting chaos rule",
+          "From supporting learners to lecturing without interaction"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 3 (question 197): what is 'Problem-Based Learning (PBL)'?",
+        "opts": [
+          "An instructional approach where learners work collaboratively to investigate and solve authentic, open-ended real-world problems while building domain knowledge and self-directed skills",
+          "Solving only routine end-of-chapter exercises with one fixed formula",
+          "Listening to a monologue on definitions",
+          "Memorizing lists of dates"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 3 (question 198): why is 'Constructive Feedback' essential for student learning?",
+        "opts": [
+          "Because timely, specific, actionable feedback helps learners understand where they stand, what to improve next, and how to refine strategies",
+          "Because vague praise or harsh criticism without guidance helps learners build mastery",
+          "Because feedback should be given only five years later",
+          "Because students learn better without knowing their errors"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 3 (question 199): how do 'Peer Learning' and 'Collaborative Dialogue' benefit students in classrooms?",
+        "opts": [
+          "They encourage articulating ideas, testing reasoning, hearing alternative perspectives, and co-constructing understanding",
+          "They prevent students from thinking independently",
+          "They replace all individual reading and reflection",
+          "They work only when one person dominates the group"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 3 (question 200): taken together, what is the central goal of Unit 3 ('Learner and Learning Process') for UGC NET / JRF aspirants?",
+        "opts": [
+          "Understanding how learners grow, develop, think, feel, stay motivated, and learn across diverse contexts so pedagogy and assessment support every learner effectively",
+          "Memorizing isolated theorist names without understanding how learning works",
+          "Treating all learners as identical passive machines",
+          "Separating psychology from classroom practice"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "21": [
+      {
+        "q": "In UGC NET Education Unit 3 (question 201): in human development, what is the key conceptual distinction between 'Growth' and 'Development'?",
+        "opts": [
+          "Growth generally refers to quantitative/physical increases such as height, weight, or size, whereas development refers to progressive qualitative and quantitative changes in structure, function, cognition, emotion, and social behavior across the lifespan",
+          "Growth refers only to moral values and development refers only to hair length",
+          "Both terms mean identical things in developmental psychology",
+          "Development stops completely at age five while growth continues until eighty"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 3 (question 202): what is 'Maturation' in educational and developmental psychology?",
+        "opts": [
+          "Biologically programmed, genetically guided unfolding of capacities and bodily/neural readiness that occurs largely independently of specific external training, though environment can support or hinder it",
+          "Learning a second language through classroom practice",
+          "Taking a standardized achievement test",
+          "Memorizing multiplication tables"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 3 (question 203): which principle of development describes progression from the head/upper region downward toward the feet?",
+        "opts": [
+          "Cephalocaudal principle",
+          "Proximodistal principle",
+          "Orthogenetic principle",
+          "Canalization principle"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 3 (question 204): which principle of development describes progression from the center/axis of the body outward toward extremities and fine motor control?",
+        "opts": [
+          "Proximodistal principle",
+          "Cephalocaudal principle",
+          "Recapitulation principle",
+          "Regression principle"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 3 (question 205): why is understanding 'Readiness' (or optimal timing) important for teachers planning instruction?",
+        "opts": [
+          "Because introducing complex skills before a learner has sufficient cognitive, motor, or experiential readiness can cause frustration or rote memorization without genuine understanding",
+          "Because students never need prior knowledge or readiness",
+          "Because readiness means delaying all learning until adulthood",
+          "Because every child matures at the exact same speed on every task"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 3 (question 206): in developmental psychology, what does 'Plasticity' refer to?",
+        "opts": [
+          "The capacity of the brain and individual development to adapt, reorganize, and change in response to experience, learning, and environment across life stages",
+          "Making plastic models in a craft class",
+          "Rigidity that prevents all learning after childhood",
+          "A fixed IQ score that never changes"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 3 (question 207): which stage of development is typically characterized by rapid identity exploration, abstract reasoning, peer orientation, and emotional/social transitions?",
+        "opts": [
+          "Adolescence",
+          "Infancy",
+          "Early childhood alone",
+          "Late adulthood alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 3 (question 208): according to Erik Erikson's psychosocial theory, what is the central developmental conflict typically associated with adolescence?",
+        "opts": [
+          "Identity vs. Role Confusion",
+          "Trust vs. Mistrust",
+          "Initiative vs. Guilt",
+          "Generativity vs. Stagnation"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 3 (question 209): according to Erik Erikson, what psychosocial crisis is central to early childhood (preschool/play age)?",
+        "opts": [
+          "Initiative vs. Guilt (alongside Autonomy vs. Shame and Doubt in toddlerhood)",
+          "Industry vs. Inferiority in late adulthood",
+          "Integrity vs. Despair in infancy",
+          "Identity vs. Role Confusion in infancy"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 3 (question 210): in middle childhood (elementary school years), which Eriksonian stage becomes particularly salient in school settings?",
+        "opts": [
+          "Industry vs. Inferiority",
+          "Trust vs. Mistrust",
+          "Intimacy vs. Isolation",
+          "Ego Integrity vs. Despair"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "22": [
+      {
+        "q": "In UGC NET Education Unit 3 (question 211): in Jean Piaget's cognitive development theory, what does 'Egocentrism' in the preoperational stage mean?",
+        "opts": [
+          "Difficulty viewing a situation or spatial/conceptual perspective from another person's point of view—not selfishness",
+          "Extreme arrogance toward classmates",
+          "Inability to recognize one's own name",
+          "Mastering formal algebraic proofs"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 3 (question 212): what is 'Conservation' in Piaget's theory of cognitive development?",
+        "opts": [
+          "Understanding that certain physical properties (such as mass, volume, or number) remain unchanged despite transformations in appearance or arrangement",
+          "Saving electricity in school buildings",
+          "Memorizing historical treaties",
+          "Sorting words alphabetically"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 3 (question 213): which stage of Piaget's cognitive development is characterized by hypothetical-deductive reasoning, systematic testing of variables, and abstract logic?",
+        "opts": [
+          "Formal operational stage (typically emerging around ~11–12 years and beyond)",
+          "Sensorimotor stage",
+          "Preoperational stage",
+          "Infancy"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 3 (question 214): in Lev Vygotsky's sociocultural theory, what is the 'Zone of Proximal Development (ZPD)'?",
+        "opts": [
+          "The gap between what a learner can do independently and what they can achieve with skilled guidance, collaboration, or scaffolding from a more knowledgeable other",
+          "A physical play zone in a school courtyard",
+          "A score on a memory test",
+          "A stage of forgetting"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 3 (question 215): what is 'Scaffolding' in Vygotskian and constructivist pedagogy?",
+        "opts": [
+          "Temporary, tailored instructional support—such as hints, modeling, prompts, or breaking tasks into steps—that is gradually removed as learner competence grows",
+          "Building wooden scaffolding around a school wall",
+          "Giving the final answer immediately every time",
+          "Punishing errors during practice"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 3 (question 216): how did Vygotsky view 'Private Speech' (children talking aloud to themselves during tasks)?",
+        "opts": [
+          "As a vital self-regulatory and cognitive tool guiding planning, problem-solving, and behavior before becoming inner speech",
+          "As a sign of cognitive deficiency to be silenced immediately",
+          "As mere random noise with no function",
+          "As a foreign language"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 3 (question 217): in Lawrence Kohlberg's theory of moral development, which level judges right and wrong primarily by external rewards, punishment, or self-interest?",
+        "opts": [
+          "Pre-conventional level",
+          "Conventional level",
+          "Post-conventional level",
+          "Universal ethical level"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 3 (question 218): at Kohlberg's 'Conventional level' of moral reasoning, how do individuals typically justify moral choices?",
+        "opts": [
+          "By conforming to social rules, expectations of others/authority, law and order, and maintaining social harmony",
+          "By avoiding physical pain alone",
+          "By appealing solely to self-chosen universal ethical principles above law",
+          "By flipping a coin"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 3 (question 219): which linguist proposed the concept of a 'Language Acquisition Device (LAD)' and 'Universal Grammar'?",
+        "opts": [
+          "Noam Chomsky",
+          "B.F. Skinner",
+          "Ivan Pavlov",
+          "Edward Thorndike"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 3 (question 220): why do educators value understanding a child's home language/mother tongue in early learning?",
+        "opts": [
+          "Because strong foundations in a familiar language support concept formation, confidence, classroom participation, and bridge smoothly to additional languages",
+          "Because home language prevents children from learning anything else",
+          "Because children have no language before entering school",
+          "Because all textbooks must ignore local languages"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "23": [
+      {
+        "q": "In UGC NET Education Unit 3 (question 221): in classical conditioning, what is 'Extinction'?",
+        "opts": [
+          "Gradual weakening and disappearance of a conditioned response when the conditioned stimulus is repeatedly presented without the unconditioned stimulus",
+          "Permanent brain damage",
+          "Immediate doubling of test scores",
+          "Forgetting one's own name"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 3 (question 222): what is 'Spontaneous Recovery' in classical conditioning?",
+        "opts": [
+          "The reappearance of an extinguished conditioned response after a rest/time interval following extinction",
+          "Recovering from a cold without medicine",
+          "Remembering a dream in full detail",
+          "Solving a math puzzle instantly"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 3 (question 223): in operant conditioning, what is 'Shaping' (successive approximations)?",
+        "opts": [
+          "Reinforcing behaviors that progressively approximate a target complex behavior step by step until the desired behavior is performed",
+          "Cutting clay into geometric shapes",
+          "Giving a single exam at the end of five years",
+          "Ignoring all student effort"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 3 (question 224): which reinforcement schedule produces high, steady response rates and strong resistance to extinction in operant conditioning?",
+        "opts": [
+          "Variable-ratio schedule",
+          "Fixed-interval schedule with zero variation",
+          "Continuous reinforcement only on Mondays",
+          "Non-contingent random rewards"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 3 (question 225): in cognitive learning theory, what is 'Insight Learning' (demonstrated by Wolfgang Köhler)?",
+        "opts": [
+          "Sudden, holistic reorganization or comprehension of a problem's structure and solution rather than purely blind trial-and-error",
+          "Memorizing a list of dates by chanting",
+          "Copying a classmate's worksheet",
+          "Guessing randomly without thinking"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 3 (question 226): what is 'Meaningful Reception Learning' and 'Advance Organizers' primarily associated with in educational psychology?",
+        "opts": [
+          "David Ausubel",
+          "John B. Watson",
+          "Kurt Lewin",
+          "Sigmund Freud"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 3 (question 227): why does an 'Advance Organizer' help learners grasp new material?",
+        "opts": [
+          "Because it provides an introductory conceptual bridge linking new information to relevant existing knowledge structures in the learner's cognitive framework",
+          "Because it replaces reading the chapter entirely",
+          "Because it lists exam roll numbers",
+          "Because it gives answers without explanation"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 3 (question 228): in motivation theory, what is the difference between 'Intrinsic Motivation' and 'Extrinsic Motivation'?",
+        "opts": [
+          "Intrinsic motivation stems from internal interest, curiosity, mastery, or personal fulfillment in the activity itself, whereas extrinsic motivation is driven by external rewards, grades, approval, or avoiding punishment",
+          "Extrinsic motivation comes from inside the soul and intrinsic motivation comes from money",
+          "Both mean the exact same psychological state",
+          "Intrinsic motivation only occurs in adults"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 3 (question 229): what is 'Self-Determination Theory' (associated with Deci and Ryan) particularly known for emphasizing in motivation?",
+        "opts": [
+          "Three basic psychological needs—autonomy, competence, and relatedness—that nurture intrinsic motivation and well-being",
+          "Punishment schedules alone",
+          "IQ scores above 140 alone",
+          "Rote drill without choice"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 3 (question 230): in attribution theory (associated with Bernard Weiner), how does attributing failure to 'lack of effort' vs. 'fixed unchangeable ability' affect a student's future motivation?",
+        "opts": [
+          "Attributing setbacks to modifiable effort/strategy supports persistence and hope for improvement, whereas attributing failure to fixed unchangeable ability often breeds helplessness",
+          "Attributing failure to fixed ability always increases confidence",
+          "Attributions have no effect on persistence",
+          "Effort never influences learning outcomes"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "24": [
+      {
+        "q": "In UGC NET Education Unit 3 (question 231): what is the distinction between 'Convergent Thinking' and 'Divergent Thinking' (a distinction highlighted by J.P. Guilford and creativity researchers)?",
+        "opts": [
+          "Convergent thinking narrows down to a single best or conventional answer, whereas divergent thinking generates multiple varied, original, and flexible ideas or possibilities",
+          "Divergent thinking means using only one formula and convergent thinking means daydreaming",
+          "Both mean memorizing definitions word for word",
+          "Convergent thinking applies only to art and divergent thinking only to arithmetic"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 3 (question 232): which four components are commonly associated with measuring or fostering 'Divergent Thinking' / creativity?",
+        "opts": [
+          "Fluency, flexibility, originality, and elaboration",
+          "Speed, height, weight, and attendance",
+          "Fear, silence, obedience, and conformity",
+          "Memory, recall, spelling, and neatness"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 3 (question 233): in educational psychology, what is 'Emotional Intelligence' (popularized in educational/organizational contexts by Salovey, Mayer, and Daniel Goleman)?",
+        "opts": [
+          "The ability to perceive, understand, regulate, and use emotions constructively in oneself and in relationships with others",
+          "Having a high score on a spatial block test alone",
+          "Suppressing all emotions permanently",
+          "Memorizing dictionary synonyms"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 3 (question 234): how does high 'Test Anxiety' often affect a student's performance on complex cognitive tasks?",
+        "opts": [
+          "By consuming working-memory resources with worry and intrusive thoughts, which can interfere with attention, retrieval, and problem-solving",
+          "By automatically increasing working memory capacity",
+          "By eliminating the need to prepare",
+          "By improving eyesight"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 3 (question 235): what does 'Learned Helplessness' (studied by Martin Seligman) refer to in learning contexts?",
+        "opts": [
+          "A state in which repeated uncontrollable failures lead a learner to believe nothing they do matters, reducing effort even when opportunities for success arise",
+          "Learning how to swim in deep water",
+          "Asking a teacher for clarification",
+          "Working cooperatively in a study group"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 3 (question 236): what is 'Self-Efficacy' in Albert Bandura's theory?",
+        "opts": [
+          "A person's belief in their own capability to organize and execute actions required to manage prospective situations or achieve specific goals",
+          "General self-esteem or popularity alone",
+          "An inherited genetic trait that never changes",
+          "A standardized IQ score"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 3 (question 237): which four primary sources shape a learner's 'Self-Efficacy' according to Bandura?",
+        "opts": [
+          "Mastery experiences, vicarious experiences (social modeling), social/verbal persuasion, and physiological/affective states",
+          "Luck, astrology, birth month, and shoe size",
+          "Exam seating row, pen color, weather, and holidays",
+          "IQ test, blood group, height, and weight"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 3 (question 238): why should teachers avoid labeling students rigidly with fixed 'learning style' stereotypes (such as claiming a child can ONLY learn visually and never otherwise)?",
+        "opts": [
+          "Because empirical evidence shows learners benefit from multimodal representation and matching instruction to content and task demands rather than locking learners into rigid labels",
+          "Because students never use vision or hearing in class",
+          "Because teaching methods do not matter",
+          "Because all learners are identical"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 3 (question 239): how can a teacher support learners with 'Specific Learning Disabilities' (such as dyslexia or dyscalculia) effectively?",
+        "opts": [
+          "Through early identification, structured multisensory instruction, clear step-by-step scaffolding, extra time/accommodations where appropriate, and encouraging strengths",
+          "By public ridicule or assuming lack of intelligence",
+          "By ignoring reading or math difficulties",
+          "By removing all structured support"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 3 (question 240): what is 'Giftedness' in modern educational psychology understood to involve beyond a single IQ number?",
+        "opts": [
+          "High potential or performance in intellectual, creative, artistic, leadership, or specific academic domains requiring enriched, challenging, and engaging learning opportunities",
+          "Knowing every fact in the world without effort",
+          "Never making mistakes or needing guidance",
+          "Being older than classmates"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "25": [
+      {
+        "q": "In UGC NET Education Unit 3 (question 241): in transfer of learning, what is 'Positive Transfer' vs. 'Negative Transfer'?",
+        "opts": [
+          "Positive transfer occurs when prior learning facilitates new learning/performance, whereas negative transfer occurs when prior habits or rules interfere with or hinder a new task",
+          "Negative transfer means forgetting your name and positive transfer means winning a lottery",
+          "Both mean learning gets easier every time",
+          "Transfer never occurs between subjects"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 3 (question 242): what is 'Near Transfer' vs. 'Far Transfer' in learning?",
+        "opts": [
+          "Near transfer applies learning to closely similar contexts or tasks, while far transfer applies principles or strategies to noticeably different or novel contexts",
+          "Near transfer is in the front row and far transfer is in the back row",
+          "Both mean memorizing a poem",
+          "Far transfer is impossible in any situation"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 3 (question 243): in memory and cognitive psychology, what is 'Elaborative Rehearsal' vs. 'Maintenance Rehearsal'?",
+        "opts": [
+          "Maintenance rehearsal repeats information mechanically to keep it active, whereas elaborative rehearsal connects new information meaningfully to existing knowledge, examples, or personal significance",
+          "Maintenance rehearsal uses mind maps and elaborative rehearsal uses a metronome",
+          "Both mean copying notes from a book",
+          "Elaborative rehearsal causes immediate forgetting"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 3 (question 244): what is the 'Spacing Effect' (distributed practice) in learning and retention?",
+        "opts": [
+          "Spacing study/practice sessions over time generally produces stronger long-term retention than cramming the same total time into a single marathon session",
+          "Studying only once for ten hours straight is always superior",
+          "Spacing means leaving blank pages between lines",
+          "Spacing applies only to physical exercise"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 3 (question 245): what is 'Retrieval Practice' (testing effect) in effective learning?",
+        "opts": [
+          "Actively recalling information or solving problems from memory—such as through self-quizzing or low-stakes recall—which strengthens long-term retention more than passive re-reading alone",
+          "Re-reading a highlighted chapter silently five times without recalling anything",
+          "Looking at the answer key before reading the question",
+          "Skipping review completely"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 3 (question 246): in a constructivist classroom, what shifts in the traditional role of the teacher?",
+        "opts": [
+          "From being the sole transmitter of fixed facts to acting as a facilitator/designer of inquiry, dialogue, scaffolding, and meaningful learning tasks",
+          "From guiding students to doing nothing at all",
+          "From planning lessons to letting chaos rule",
+          "From supporting learners to lecturing without interaction"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 3 (question 247): what is 'Problem-Based Learning (PBL)'?",
+        "opts": [
+          "An instructional approach where learners work collaboratively to investigate and solve authentic, open-ended real-world problems while building domain knowledge and self-directed skills",
+          "Solving only routine end-of-chapter exercises with one fixed formula",
+          "Listening to a monologue on definitions",
+          "Memorizing lists of dates"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 3 (question 248): why is 'Constructive Feedback' essential for student learning?",
+        "opts": [
+          "Because timely, specific, actionable feedback helps learners understand where they stand, what to improve next, and how to refine strategies",
+          "Because vague praise or harsh criticism without guidance helps learners build mastery",
+          "Because feedback should be given only five years later",
+          "Because students learn better without knowing their errors"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 3 (question 249): how do 'Peer Learning' and 'Collaborative Dialogue' benefit students in classrooms?",
+        "opts": [
+          "They encourage articulating ideas, testing reasoning, hearing alternative perspectives, and co-constructing understanding",
+          "They prevent students from thinking independently",
+          "They replace all individual reading and reflection",
+          "They work only when one person dominates the group"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 3 (question 250): taken together, what is the central goal of Unit 3 ('Learner and Learning Process') for UGC NET / JRF aspirants?",
+        "opts": [
+          "Understanding how learners grow, develop, think, feel, stay motivated, and learn across diverse contexts so pedagogy and assessment support every learner effectively",
+          "Memorizing isolated theorist names without understanding how learning works",
+          "Treating all learners as identical passive machines",
+          "Separating psychology from classroom practice"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ]
+  }
+}

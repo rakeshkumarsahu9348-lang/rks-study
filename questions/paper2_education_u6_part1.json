@@ -1,0 +1,2808 @@
+{
+  "app": "RKS study (UGC/NET/JRF)",
+  "paperKey": "paper2_education",
+  "unitNumber": 6,
+  "unitTitle": "Education Unit 6 — Part 1 (Sets 1–25)",
+  "sets": {
+    "1": [
+      {
+        "q": "What distinguishes 'Scientific Method' in educational research from everyday opinion or authority?",
+        "opts": [
+          "Systematic problem formulation, empirical observation/measurement, testable hypotheses, controlled/transparent procedures, and open verification against evidence",
+          "Relying solely on personal authority without evidence",
+          "Guessing answers before defining a question",
+          "Ignoring counter-evidence that contradicts expectations"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "What is the difference between 'Positivist / Quantitative' and 'Interpretivist / Qualitative' research paradigms in education?",
+        "opts": [
+          "Positivist/quantitative research often seeks measurable variables, hypothesis testing, and statistical patterns, whereas interpretivist/qualitative research explores meanings, lived experiences, social contexts, and processes in depth",
+          "Quantitative research never uses statistical tests and qualitative research only uses percentages",
+          "Both paradigms forbid interviews or observations",
+          "Qualitative research applies only to chemistry labs"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "What is 'Mixed-Methods Research' in education?",
+        "opts": [
+          "Combining quantitative and qualitative approaches, data, or strands purposefully within a study to gain complementary breadth and depth",
+          "Mixing two unrelated research topics into one file",
+          "Using neither numbers nor words in a report",
+          "Conducting research without a research question"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Why is a thorough 'Review of Related Literature' essential before finalizing a research design?",
+        "opts": [
+          "Because it clarifies what is already known, identifies research gaps, refines concepts/variables, avoids unnecessary duplication, and situates the study in existing scholarship",
+          "Because it lets a researcher copy someone else's conclusions without data",
+          "Because older studies never inform current questions",
+          "Because literature review replaces ethical approval"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "What makes a 'Research Problem' clear and researchable in education?",
+        "opts": [
+          "It states a specific, feasible question or relationship involving clear variables/phenomena and available evidence rather than a vague, overly broad, or purely value-judgment slogan",
+          "It uses ambiguous words with no operational meaning",
+          "It requires impossible data that cannot be gathered ethically",
+          "It has no connection to theory or practice"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "What is the difference between a 'Directional Hypothesis' and a 'Non-Directional (Two-Tailed) Hypothesis'?",
+        "opts": [
+          "A directional (one-tailed) hypothesis predicts the specific direction of difference or relationship (e.g., A > B), whereas a non-directional (two-tailed) hypothesis predicts a difference or relationship exists without specifying its direction",
+          "Non-directional hypotheses never use statistical tests",
+          "Directional hypotheses apply only to interviews",
+          "Both mean there is zero relationship"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In experimental research, what is a 'Control Group' compared to an 'Experimental Group'?",
+        "opts": [
+          "The experimental group receives the treatment/intervention being studied, while the control group serves as a baseline comparison group without that experimental intervention",
+          "The control group always gets double marks",
+          "The experimental group never takes a post-test",
+          "Both groups are identical in having no variables"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "What is 'Random Assignment' in an experiment, and how does it differ from 'Random Selection'?",
+        "opts": [
+          "Random assignment allocates participants randomly to experimental or control groups to balance pre-existing differences across groups, whereas random selection draws a sample randomly from a population for generalizability",
+          "Random selection is for experiments and random assignment is for sampling alone",
+          "Both mean choosing friends by convenience",
+          "Neither reduces bias"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "What is 'Descriptive Research' in education?",
+        "opts": [
+          "Research that systematically describes characteristics, frequencies, status, or existing conditions of a population or phenomenon without manipulating variables experimentally",
+          "Research that alters brain chemistry in a lab",
+          "Research that predicts future stock prices",
+          "Research that writes fictional stories"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "What is 'Correlational Research' aimed at examining?",
+        "opts": [
+          "The degree and direction of statistical association/relationship between two or more variables as they naturally occur, without experimental manipulation",
+          "Proving causation automatically from a single survey",
+          "Counting classroom chairs",
+          "Setting school exam timetables"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "2": [
+      {
+        "q": "What is 'Probability Sampling' compared to 'Non-Probability Sampling'?",
+        "opts": [
+          "In probability sampling, every unit in the population has a known, non-zero chance of selection (supporting statistical generalization), whereas in non-probability sampling selection is non-random (e.g., purposive, convenience, snowball)",
+          "Non-probability sampling always gives higher statistical precision than random sampling",
+          "Probability sampling never uses a sampling frame",
+          "Both mean picking volunteers randomly"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "When is 'Purposive Sampling' especially appropriate in educational research?",
+        "opts": [
+          "When selecting information-rich cases, specific roles, or particular contexts intentionally suited to the study's qualitative or targeted purpose",
+          "When aiming for an unbiased probability estimate of an entire national population",
+          "When picking names blindly with eyes closed",
+          "When no research goal exists"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "What is 'Snowball Sampling' often used for?",
+        "opts": [
+          "Reaching hard-to-find, hidden, or specialized networks/participants where existing participants refer or introduce other eligible participants",
+          "Measuring snowfall in mountain schools",
+          "Calculating standard deviation",
+          "Testing reading speed in Class 2"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "What is the difference between a 'Rating Scale' and an 'Attitude Scale' (such as a Likert scale)?",
+        "opts": [
+          "A rating scale records judgments of frequency, degree, or quality on a graded continuum, whereas an attitude scale (like Likert) measures agreement/disposition across statements reflecting favorable or unfavorable attitudes toward an object/issue",
+          "Both are identical to an IQ test",
+          "Attitude scales measure physical height",
+          "Rating scales are used only in chemistry"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Why is 'Pilot Testing' (try-out) of a questionnaire or test important before main data collection?",
+        "opts": [
+          "Because it helps detect ambiguous wording, confusing instructions, item difficulty/timing issues, or technical flaws before investing in the full study",
+          "Because pilot testing replaces analyzing final data",
+          "Because pilot participants are always the researcher's relatives",
+          "Because instruments never have unclear items"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "What is 'Test-Retest Reliability'?",
+        "opts": [
+          "Administering the same instrument to the same group after a time interval to assess temporal stability of scores",
+          "Comparing odd and even items on one test",
+          "Having two raters score an essay",
+          "Checking whether a test covers the syllabus"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "What is 'Inter-Rater (Inter-Scorer) Reliability'?",
+        "opts": [
+          "The degree of consistency or agreement between two or more independent observers or scorers evaluating the same performance, observation, or open response",
+          "Whether a test predicts college grades ten years later",
+          "Whether a questionnaire has ten pages",
+          "Average score of a class"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "What is 'Criterion-Related Validity' (concurrent and predictive validity)?",
+        "opts": [
+          "Evaluating how well test scores relate to an external criterion measured at roughly the same time (concurrent) or at a later time (predictive)",
+          "Counting how many multiple-choice options exist",
+          "Checking the paper thickness of a test booklet",
+          "Computing mode alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In a multiple-choice item, what is a 'Distractor'?",
+        "opts": [
+          "An incorrect alternative option designed to attract examinees who have not fully mastered the concept or who hold common misconceptions",
+          "The correct answer key",
+          "The stem of the question",
+          "The total marks of the paper"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Why is 'Item Analysis' performed on a draft achievement test?",
+        "opts": [
+          "To evaluate item difficulty and discrimination—retaining effective items, revising flawed ones, and discarding poor/ambiguous items—to improve test quality",
+          "To increase exam anxiety among students",
+          "To shorten grading time without checking validity",
+          "To assign random grades"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "3": [
+      {
+        "q": "When is the 'Mode' particularly useful as a measure of central tendency?",
+        "opts": [
+          "For nominal/categorical data or identifying the most frequently occurring category or score in a distribution",
+          "When data is strictly continuous ratio with no repeated values",
+          "When calculating standard deviation",
+          "When testing a null hypothesis"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In a 'Normal Probability Curve (NPC)', what approximate percentage of scores falls within ±1 standard deviation of the mean?",
+        "opts": [
+          "About 68.26% (roughly 68%)",
+          "About 99.7%",
+          "About 25%",
+          "About 10%"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In a Normal Probability Curve, what approximate percentage of scores falls within ±2 standard deviations of the mean?",
+        "opts": [
+          "About 95.44% (roughly 95%)",
+          "About 50%",
+          "About 34%",
+          "About 100%"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "What is a 'z-score' (standard score)?",
+        "opts": [
+          "The number of standard deviations a raw score lies above or below the mean of a distribution: z = (X - μ) / σ",
+          "The raw number of right answers",
+          "The percentile rank multiplied by two",
+          "The range of a dataset"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "What does 'p-value' (probability value) in hypothesis testing represent?",
+        "opts": [
+          "The probability of obtaining test results at least as extreme as the observed data assuming the null hypothesis is true",
+          "The probability that the researcher is morally right",
+          "The percentage of students who passed an exam",
+          "The correlation coefficient between two tests"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "What does 'Statistical Significance' (e.g., p < 0.05) tell a researcher—and what does it NOT automatically tell them?",
+        "opts": [
+          "It indicates results are unlikely to occur by chance alone under the null hypothesis at the chosen alpha level, but it does not by itself prove large real-world/practical importance or causation without design/effect-size context",
+          "It proves a finding is important in every practical classroom automatically",
+          "It proves the null hypothesis is true",
+          "It means zero measurement error exists"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "What is 'ANOVA' (Analysis of Variance) commonly used for in educational research?",
+        "opts": [
+          "Comparing means across three or more groups/conditions simultaneously while controlling family-wise error inflation compared to running many separate pairwise t-tests",
+          "Comparing only two categorical frequencies",
+          "Transcribing qualitative interviews",
+          "Drawing a histogram"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "What is a 't-test' typically used to compare?",
+        "opts": [
+          "Means between two groups (independent samples t-test) or two paired/repeated measurements on the same group (paired t-test)",
+          "Frequencies in five nominal categories alone",
+          "Theme codes in a focus group transcript",
+          "Book citations in a bibliography"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "What does 'Degrees of Freedom (df)' represent in statistical tests?",
+        "opts": [
+          "The number of independent values/pieces of information free to vary given sample size and constraints/parameters estimated",
+          "Freedom to skip statistical assumptions",
+          "Number of pages in a statistical table",
+          "Total number of hypotheses in a thesis"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Why is reporting 'Effect Size' alongside statistical significance helpful in educational research?",
+        "opts": [
+          "Because effect size indicates the magnitude/practical strength of a difference or relationship independent of large sample sizes that can make tiny differences statistically significant",
+          "Because effect size replaces sample size completely",
+          "Because effect size is always equal to the p-value",
+          "Because effect size applies only to nominal labels"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "4": [
+      {
+        "q": "What is a 'Case Study' in educational research?",
+        "opts": [
+          "An in-depth, multi-source investigation of a bounded system—such as a single learner, classroom, school, program, or community—within its real-life context",
+          "A large-scale national census of ten million people",
+          "A purely chemical lab experiment on plants",
+          "A one-line statistical table"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "What is 'Ethnography' in educational and social research?",
+        "opts": [
+          "Immersive study of a cultural group or setting over time—often using participant observation, field notes, and interviews—to understand insider ('emic') perspectives and shared practices",
+          "Testing a drug in a laboratory",
+          "Counting coins in a museum",
+          "Running an ANOVA on test scores"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In qualitative research, what is the difference between 'Emic' and 'Etic' perspectives?",
+        "opts": [
+          "'Emic' reflects the insider's own meanings, categories, and worldview from within the culture/group, whereas 'etic' reflects an external or comparative analytical framework brought by the observer",
+          "'Emic' means quantitative and 'etic' means qualitative",
+          "Both mean the exact same thing",
+          "'Etic' is spoken and 'emic' is written"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "What is 'Grounded Theory' (associated with Glaser and Strauss)?",
+        "opts": [
+          "A qualitative research approach that builds theory inductively/iteratively from systematically collected and analyzed data rather than testing a rigid pre-existing hypothesis first",
+          "Testing a theory exclusively through controlled lab experiments",
+          "Collecting no data at all",
+          "Counting word frequencies alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "What is 'Phenomenology' in qualitative research?",
+        "opts": [
+          "Exploring how individuals experience and make meaning of a shared phenomenon (such as grief, first-generation college entry, or teaching online)",
+          "Measuring skull sizes",
+          "Cataloging archival file numbers",
+          "Calculating variance"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In 'Historical Research' in education, what is 'External Criticism' vs. 'Internal Criticism'?",
+        "opts": [
+          "External criticism verifies authenticity, provenance, and textual integrity of a historical source, while internal criticism assesses accuracy, bias, intent, and credibility of its content",
+          "External criticism is reading the cover and internal criticism is reading the index",
+          "Both mean counting pages",
+          "Neither applies to historical documents"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Why is 'Reflexivity' important in qualitative educational research?",
+        "opts": [
+          "Because the researcher's background, assumptions, role, and interactions shape data collection and interpretation, making self-awareness and transparency essential",
+          "Because qualitative researchers have zero influence on interviews or observations",
+          "Because reflexivity means writing autobiography instead of research",
+          "Because bias never occurs in qualitative work"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "What is 'Saturation' (data saturation) in qualitative sampling?",
+        "opts": [
+          "The point where gathering additional interviews or observations yields little or no new themes, insights, or conceptual variation relevant to the study",
+          "Reaching exactly one hundred participants in every study",
+          "Stopping after one single sentence",
+          "Filling a notebook with random numbers"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "What is 'Coding' in qualitative data analysis?",
+        "opts": [
+          "Categorizing, labeling, and organizing segments of text, transcripts, or observations into meaningful concepts or themes to trace patterns across data",
+          "Writing computer viruses",
+          "Assigning random ID numbers without analysis",
+          "Deleting interview recordings"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Why is 'Trustworthiness' (credibility, transferability, dependability, confirmability—terms associated with Lincoln and Guba) central in qualitative research?",
+        "opts": [
+          "Because qualitative studies evaluate rigor through criteria suited to interpretive inquiry—such as triangulation, thick description, audit trails, and reflexivity—rather than rigid quantitative criteria alone",
+          "Because qualitative research has no standards of rigor",
+          "Because trustworthiness means guessing",
+          "Because quantitative tests cannot be used anywhere"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "5": [
+      {
+        "q": "What is 'Plagiarism' in academic and educational research?",
+        "opts": [
+          "Using another person's ideas, words, data, or creative work without appropriate acknowledgment or permission and presenting it as one's own",
+          "Citing sources accurately in a reference list",
+          "Paraphrasing an idea with clear attribution",
+          "Conducting original data collection"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "What is 'Informed Consent' in research involving human participants?",
+        "opts": [
+          "Ensuring participants understand the purpose, procedures, potential risks/benefits, voluntary nature, and right to withdraw before agreeing to take part",
+          "Tricking participants into signing a blank page",
+          "Forcing students to participate under threat of lower grades",
+          "Skipping consent for vulnerable groups"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "What is the difference between 'Anonymity' and 'Confidentiality' in research ethics?",
+        "opts": [
+          "Anonymity means even the researcher cannot link responses to a specific individual's identity, whereas confidentiality means the researcher knows or can link data but protects identities from unauthorized disclosure",
+          "Both mean publishing names in a newspaper",
+          "Confidentiality means sharing raw data publicly",
+          "Anonymity applies only to physical objects"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Why is avoiding 'Fabrication' and 'Falsification' of data fundamental to research integrity?",
+        "opts": [
+          "Because inventing data ('fabrication') or manipulating data/results ('falsification') distorts scientific knowledge, harms policy and practice, and betrays public trust",
+          "Because false numbers make a thesis look longer",
+          "Because data accuracy is optional in social sciences",
+          "Because falsification improves validity"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In structuring a research report or dissertation, what typically connects the 'Statement of the Problem', 'Objectives/Hypotheses', 'Methodology', 'Results', and 'Discussion/Conclusions'?",
+        "opts": [
+          "A coherent logical thread where methods test the stated questions/hypotheses, results report findings objectively, and discussion interprets implications and limitations grounded in evidence",
+          "Putting unrelated chapters from different books together",
+          "Skipping methodology completely",
+          "Drawing conclusions unrelated to findings"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Why should a researcher state 'Limitations of the Study' honestly?",
+        "opts": [
+          "Because acknowledging constraints—such as sample scope, instruments, time, or uncontrolled variables—helps readers interpret findings responsibly and suggests directions for future research",
+          "Because admitting limitations proves the study is worthless",
+          "Because limitations are meant to hide mistakes",
+          "Because every study is universally valid everywhere"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "How do 'Implications / Recommendations' in an educational research report differ from 'Findings'?",
+        "opts": [
+          "Findings report what the data/analysis actually showed, whereas implications and recommendations suggest practical, policy, or further-research steps informed by those findings",
+          "Findings are guesses and recommendations are raw numbers",
+          "Both mean listing bibliography entries",
+          "There is no difference between them"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Why is 'Action Research' particularly empowering for teachers and school leaders?",
+        "opts": [
+          "Because it bridges research and everyday practice directly—allowing educators to test solutions to real local challenges in their own setting and learn systematically from outcomes",
+          "Because it replaces all national education statistics",
+          "Because it requires no planning or evidence",
+          "Because it is done only by outside consultants"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "How do 'Quantitative', 'Qualitative', and 'Mixed-Methods' approaches enrich educational research when chosen appropriately?",
+        "opts": [
+          "Each fits different research questions—measuring patterns and relationships, exploring meanings and lived contexts, or combining both when a question calls for both breadth and depth",
+          "One single method is mechanically best for every possible question",
+          "Quantitative and qualitative methods can never inform one another",
+          "Methods are chosen without matching the research question"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "Taken together, what is the core goal of Unit 6 ('Research in Education') for UGC NET / JRF aspirants?",
+        "opts": [
+          "Mastering systematic inquiry, research designs, sampling, instruments, statistical and qualitative analysis, and research ethics to read, critique, and conduct sound educational research",
+          "Memorizing formulas without understanding when or why to use them",
+          "Treating research as disconnected from classroom and policy realities",
+          "Ignoring ethical duties toward participants and sources"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "6": [
+      {
+        "q": "In UGC NET Education Unit 6 (question 51): what distinguishes 'Scientific Method' in educational research from everyday opinion or authority?",
+        "opts": [
+          "Systematic problem formulation, empirical observation/measurement, testable hypotheses, controlled/transparent procedures, and open verification against evidence",
+          "Relying solely on personal authority without evidence",
+          "Guessing answers before defining a question",
+          "Ignoring counter-evidence that contradicts expectations"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 (question 52): what is the difference between 'Positivist / Quantitative' and 'Interpretivist / Qualitative' research paradigms in education?",
+        "opts": [
+          "Positivist/quantitative research often seeks measurable variables, hypothesis testing, and statistical patterns, whereas interpretivist/qualitative research explores meanings, lived experiences, social contexts, and processes in depth",
+          "Quantitative research never uses statistical tests and qualitative research only uses percentages",
+          "Both paradigms forbid interviews or observations",
+          "Qualitative research applies only to chemistry labs"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 (question 53): what is 'Mixed-Methods Research' in education?",
+        "opts": [
+          "Combining quantitative and qualitative approaches, data, or strands purposefully within a study to gain complementary breadth and depth",
+          "Mixing two unrelated research topics into one file",
+          "Using neither numbers nor words in a report",
+          "Conducting research without a research question"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 (question 54): why is a thorough 'Review of Related Literature' essential before finalizing a research design?",
+        "opts": [
+          "Because it clarifies what is already known, identifies research gaps, refines concepts/variables, avoids unnecessary duplication, and situates the study in existing scholarship",
+          "Because it lets a researcher copy someone else's conclusions without data",
+          "Because older studies never inform current questions",
+          "Because literature review replaces ethical approval"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 (question 55): what makes a 'Research Problem' clear and researchable in education?",
+        "opts": [
+          "It states a specific, feasible question or relationship involving clear variables/phenomena and available evidence rather than a vague, overly broad, or purely value-judgment slogan",
+          "It uses ambiguous words with no operational meaning",
+          "It requires impossible data that cannot be gathered ethically",
+          "It has no connection to theory or practice"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 (question 56): what is the difference between a 'Directional Hypothesis' and a 'Non-Directional (Two-Tailed) Hypothesis'?",
+        "opts": [
+          "A directional (one-tailed) hypothesis predicts the specific direction of difference or relationship (e.g., A > B), whereas a non-directional (two-tailed) hypothesis predicts a difference or relationship exists without specifying its direction",
+          "Non-directional hypotheses never use statistical tests",
+          "Directional hypotheses apply only to interviews",
+          "Both mean there is zero relationship"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 (question 57): in experimental research, what is a 'Control Group' compared to an 'Experimental Group'?",
+        "opts": [
+          "The experimental group receives the treatment/intervention being studied, while the control group serves as a baseline comparison group without that experimental intervention",
+          "The control group always gets double marks",
+          "The experimental group never takes a post-test",
+          "Both groups are identical in having no variables"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 (question 58): what is 'Random Assignment' in an experiment, and how does it differ from 'Random Selection'?",
+        "opts": [
+          "Random assignment allocates participants randomly to experimental or control groups to balance pre-existing differences across groups, whereas random selection draws a sample randomly from a population for generalizability",
+          "Random selection is for experiments and random assignment is for sampling alone",
+          "Both mean choosing friends by convenience",
+          "Neither reduces bias"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 (question 59): what is 'Descriptive Research' in education?",
+        "opts": [
+          "Research that systematically describes characteristics, frequencies, status, or existing conditions of a population or phenomenon without manipulating variables experimentally",
+          "Research that alters brain chemistry in a lab",
+          "Research that predicts future stock prices",
+          "Research that writes fictional stories"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 (question 60): what is 'Correlational Research' aimed at examining?",
+        "opts": [
+          "The degree and direction of statistical association/relationship between two or more variables as they naturally occur, without experimental manipulation",
+          "Proving causation automatically from a single survey",
+          "Counting classroom chairs",
+          "Setting school exam timetables"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "7": [
+      {
+        "q": "In UGC NET Education Unit 6 (question 61): what is 'Probability Sampling' compared to 'Non-Probability Sampling'?",
+        "opts": [
+          "In probability sampling, every unit in the population has a known, non-zero chance of selection (supporting statistical generalization), whereas in non-probability sampling selection is non-random (e.g., purposive, convenience, snowball)",
+          "Non-probability sampling always gives higher statistical precision than random sampling",
+          "Probability sampling never uses a sampling frame",
+          "Both mean picking volunteers randomly"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 (question 62): when is 'Purposive Sampling' especially appropriate in educational research?",
+        "opts": [
+          "When selecting information-rich cases, specific roles, or particular contexts intentionally suited to the study's qualitative or targeted purpose",
+          "When aiming for an unbiased probability estimate of an entire national population",
+          "When picking names blindly with eyes closed",
+          "When no research goal exists"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 (question 63): what is 'Snowball Sampling' often used for?",
+        "opts": [
+          "Reaching hard-to-find, hidden, or specialized networks/participants where existing participants refer or introduce other eligible participants",
+          "Measuring snowfall in mountain schools",
+          "Calculating standard deviation",
+          "Testing reading speed in Class 2"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 (question 64): what is the difference between a 'Rating Scale' and an 'Attitude Scale' (such as a Likert scale)?",
+        "opts": [
+          "A rating scale records judgments of frequency, degree, or quality on a graded continuum, whereas an attitude scale (like Likert) measures agreement/disposition across statements reflecting favorable or unfavorable attitudes toward an object/issue",
+          "Both are identical to an IQ test",
+          "Attitude scales measure physical height",
+          "Rating scales are used only in chemistry"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 (question 65): why is 'Pilot Testing' (try-out) of a questionnaire or test important before main data collection?",
+        "opts": [
+          "Because it helps detect ambiguous wording, confusing instructions, item difficulty/timing issues, or technical flaws before investing in the full study",
+          "Because pilot testing replaces analyzing final data",
+          "Because pilot participants are always the researcher's relatives",
+          "Because instruments never have unclear items"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 (question 66): what is 'Test-Retest Reliability'?",
+        "opts": [
+          "Administering the same instrument to the same group after a time interval to assess temporal stability of scores",
+          "Comparing odd and even items on one test",
+          "Having two raters score an essay",
+          "Checking whether a test covers the syllabus"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 (question 67): what is 'Inter-Rater (Inter-Scorer) Reliability'?",
+        "opts": [
+          "The degree of consistency or agreement between two or more independent observers or scorers evaluating the same performance, observation, or open response",
+          "Whether a test predicts college grades ten years later",
+          "Whether a questionnaire has ten pages",
+          "Average score of a class"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 (question 68): what is 'Criterion-Related Validity' (concurrent and predictive validity)?",
+        "opts": [
+          "Evaluating how well test scores relate to an external criterion measured at roughly the same time (concurrent) or at a later time (predictive)",
+          "Counting how many multiple-choice options exist",
+          "Checking the paper thickness of a test booklet",
+          "Computing mode alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 (question 69): in a multiple-choice item, what is a 'Distractor'?",
+        "opts": [
+          "An incorrect alternative option designed to attract examinees who have not fully mastered the concept or who hold common misconceptions",
+          "The correct answer key",
+          "The stem of the question",
+          "The total marks of the paper"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 (question 70): why is 'Item Analysis' performed on a draft achievement test?",
+        "opts": [
+          "To evaluate item difficulty and discrimination—retaining effective items, revising flawed ones, and discarding poor/ambiguous items—to improve test quality",
+          "To increase exam anxiety among students",
+          "To shorten grading time without checking validity",
+          "To assign random grades"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "8": [
+      {
+        "q": "In UGC NET Education Unit 6 (question 71): when is the 'Mode' particularly useful as a measure of central tendency?",
+        "opts": [
+          "For nominal/categorical data or identifying the most frequently occurring category or score in a distribution",
+          "When data is strictly continuous ratio with no repeated values",
+          "When calculating standard deviation",
+          "When testing a null hypothesis"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 (question 72): in a 'Normal Probability Curve (NPC)', what approximate percentage of scores falls within ±1 standard deviation of the mean?",
+        "opts": [
+          "About 68.26% (roughly 68%)",
+          "About 99.7%",
+          "About 25%",
+          "About 10%"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 (question 73): in a Normal Probability Curve, what approximate percentage of scores falls within ±2 standard deviations of the mean?",
+        "opts": [
+          "About 95.44% (roughly 95%)",
+          "About 50%",
+          "About 34%",
+          "About 100%"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 (question 74): what is a 'z-score' (standard score)?",
+        "opts": [
+          "The number of standard deviations a raw score lies above or below the mean of a distribution: z = (X - μ) / σ",
+          "The raw number of right answers",
+          "The percentile rank multiplied by two",
+          "The range of a dataset"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 (question 75): what does 'p-value' (probability value) in hypothesis testing represent?",
+        "opts": [
+          "The probability of obtaining test results at least as extreme as the observed data assuming the null hypothesis is true",
+          "The probability that the researcher is morally right",
+          "The percentage of students who passed an exam",
+          "The correlation coefficient between two tests"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 (question 76): what does 'Statistical Significance' (e.g., p < 0.05) tell a researcher—and what does it NOT automatically tell them?",
+        "opts": [
+          "It indicates results are unlikely to occur by chance alone under the null hypothesis at the chosen alpha level, but it does not by itself prove large real-world/practical importance or causation without design/effect-size context",
+          "It proves a finding is important in every practical classroom automatically",
+          "It proves the null hypothesis is true",
+          "It means zero measurement error exists"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 (question 77): what is 'ANOVA' (Analysis of Variance) commonly used for in educational research?",
+        "opts": [
+          "Comparing means across three or more groups/conditions simultaneously while controlling family-wise error inflation compared to running many separate pairwise t-tests",
+          "Comparing only two categorical frequencies",
+          "Transcribing qualitative interviews",
+          "Drawing a histogram"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 (question 78): what is a 't-test' typically used to compare?",
+        "opts": [
+          "Means between two groups (independent samples t-test) or two paired/repeated measurements on the same group (paired t-test)",
+          "Frequencies in five nominal categories alone",
+          "Theme codes in a focus group transcript",
+          "Book citations in a bibliography"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 (question 79): what does 'Degrees of Freedom (df)' represent in statistical tests?",
+        "opts": [
+          "The number of independent values/pieces of information free to vary given sample size and constraints/parameters estimated",
+          "Freedom to skip statistical assumptions",
+          "Number of pages in a statistical table",
+          "Total number of hypotheses in a thesis"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 (question 80): why is reporting 'Effect Size' alongside statistical significance helpful in educational research?",
+        "opts": [
+          "Because effect size indicates the magnitude/practical strength of a difference or relationship independent of large sample sizes that can make tiny differences statistically significant",
+          "Because effect size replaces sample size completely",
+          "Because effect size is always equal to the p-value",
+          "Because effect size applies only to nominal labels"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "9": [
+      {
+        "q": "In UGC NET Education Unit 6 (question 81): what is a 'Case Study' in educational research?",
+        "opts": [
+          "An in-depth, multi-source investigation of a bounded system—such as a single learner, classroom, school, program, or community—within its real-life context",
+          "A large-scale national census of ten million people",
+          "A purely chemical lab experiment on plants",
+          "A one-line statistical table"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 (question 82): what is 'Ethnography' in educational and social research?",
+        "opts": [
+          "Immersive study of a cultural group or setting over time—often using participant observation, field notes, and interviews—to understand insider ('emic') perspectives and shared practices",
+          "Testing a drug in a laboratory",
+          "Counting coins in a museum",
+          "Running an ANOVA on test scores"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 (question 83): in qualitative research, what is the difference between 'Emic' and 'Etic' perspectives?",
+        "opts": [
+          "'Emic' reflects the insider's own meanings, categories, and worldview from within the culture/group, whereas 'etic' reflects an external or comparative analytical framework brought by the observer",
+          "'Emic' means quantitative and 'etic' means qualitative",
+          "Both mean the exact same thing",
+          "'Etic' is spoken and 'emic' is written"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 (question 84): what is 'Grounded Theory' (associated with Glaser and Strauss)?",
+        "opts": [
+          "A qualitative research approach that builds theory inductively/iteratively from systematically collected and analyzed data rather than testing a rigid pre-existing hypothesis first",
+          "Testing a theory exclusively through controlled lab experiments",
+          "Collecting no data at all",
+          "Counting word frequencies alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 (question 85): what is 'Phenomenology' in qualitative research?",
+        "opts": [
+          "Exploring how individuals experience and make meaning of a shared phenomenon (such as grief, first-generation college entry, or teaching online)",
+          "Measuring skull sizes",
+          "Cataloging archival file numbers",
+          "Calculating variance"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 (question 86): in 'Historical Research' in education, what is 'External Criticism' vs. 'Internal Criticism'?",
+        "opts": [
+          "External criticism verifies authenticity, provenance, and textual integrity of a historical source, while internal criticism assesses accuracy, bias, intent, and credibility of its content",
+          "External criticism is reading the cover and internal criticism is reading the index",
+          "Both mean counting pages",
+          "Neither applies to historical documents"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 (question 87): why is 'Reflexivity' important in qualitative educational research?",
+        "opts": [
+          "Because the researcher's background, assumptions, role, and interactions shape data collection and interpretation, making self-awareness and transparency essential",
+          "Because qualitative researchers have zero influence on interviews or observations",
+          "Because reflexivity means writing autobiography instead of research",
+          "Because bias never occurs in qualitative work"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 (question 88): what is 'Saturation' (data saturation) in qualitative sampling?",
+        "opts": [
+          "The point where gathering additional interviews or observations yields little or no new themes, insights, or conceptual variation relevant to the study",
+          "Reaching exactly one hundred participants in every study",
+          "Stopping after one single sentence",
+          "Filling a notebook with random numbers"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 (question 89): what is 'Coding' in qualitative data analysis?",
+        "opts": [
+          "Categorizing, labeling, and organizing segments of text, transcripts, or observations into meaningful concepts or themes to trace patterns across data",
+          "Writing computer viruses",
+          "Assigning random ID numbers without analysis",
+          "Deleting interview recordings"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 (question 90): why is 'Trustworthiness' (credibility, transferability, dependability, confirmability—terms associated with Lincoln and Guba) central in qualitative research?",
+        "opts": [
+          "Because qualitative studies evaluate rigor through criteria suited to interpretive inquiry—such as triangulation, thick description, audit trails, and reflexivity—rather than rigid quantitative criteria alone",
+          "Because qualitative research has no standards of rigor",
+          "Because trustworthiness means guessing",
+          "Because quantitative tests cannot be used anywhere"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "10": [
+      {
+        "q": "In UGC NET Education Unit 6 (question 91): what is 'Plagiarism' in academic and educational research?",
+        "opts": [
+          "Using another person's ideas, words, data, or creative work without appropriate acknowledgment or permission and presenting it as one's own",
+          "Citing sources accurately in a reference list",
+          "Paraphrasing an idea with clear attribution",
+          "Conducting original data collection"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 (question 92): what is 'Informed Consent' in research involving human participants?",
+        "opts": [
+          "Ensuring participants understand the purpose, procedures, potential risks/benefits, voluntary nature, and right to withdraw before agreeing to take part",
+          "Tricking participants into signing a blank page",
+          "Forcing students to participate under threat of lower grades",
+          "Skipping consent for vulnerable groups"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 (question 93): what is the difference between 'Anonymity' and 'Confidentiality' in research ethics?",
+        "opts": [
+          "Anonymity means even the researcher cannot link responses to a specific individual's identity, whereas confidentiality means the researcher knows or can link data but protects identities from unauthorized disclosure",
+          "Both mean publishing names in a newspaper",
+          "Confidentiality means sharing raw data publicly",
+          "Anonymity applies only to physical objects"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 (question 94): why is avoiding 'Fabrication' and 'Falsification' of data fundamental to research integrity?",
+        "opts": [
+          "Because inventing data ('fabrication') or manipulating data/results ('falsification') distorts scientific knowledge, harms policy and practice, and betrays public trust",
+          "Because false numbers make a thesis look longer",
+          "Because data accuracy is optional in social sciences",
+          "Because falsification improves validity"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 (question 95): in structuring a research report or dissertation, what typically connects the 'Statement of the Problem', 'Objectives/Hypotheses', 'Methodology', 'Results', and 'Discussion/Conclusions'?",
+        "opts": [
+          "A coherent logical thread where methods test the stated questions/hypotheses, results report findings objectively, and discussion interprets implications and limitations grounded in evidence",
+          "Putting unrelated chapters from different books together",
+          "Skipping methodology completely",
+          "Drawing conclusions unrelated to findings"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 (question 96): why should a researcher state 'Limitations of the Study' honestly?",
+        "opts": [
+          "Because acknowledging constraints—such as sample scope, instruments, time, or uncontrolled variables—helps readers interpret findings responsibly and suggests directions for future research",
+          "Because admitting limitations proves the study is worthless",
+          "Because limitations are meant to hide mistakes",
+          "Because every study is universally valid everywhere"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 (question 97): how do 'Implications / Recommendations' in an educational research report differ from 'Findings'?",
+        "opts": [
+          "Findings report what the data/analysis actually showed, whereas implications and recommendations suggest practical, policy, or further-research steps informed by those findings",
+          "Findings are guesses and recommendations are raw numbers",
+          "Both mean listing bibliography entries",
+          "There is no difference between them"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 (question 98): why is 'Action Research' particularly empowering for teachers and school leaders?",
+        "opts": [
+          "Because it bridges research and everyday practice directly—allowing educators to test solutions to real local challenges in their own setting and learn systematically from outcomes",
+          "Because it replaces all national education statistics",
+          "Because it requires no planning or evidence",
+          "Because it is done only by outside consultants"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 (question 99): how do 'Quantitative', 'Qualitative', and 'Mixed-Methods' approaches enrich educational research when chosen appropriately?",
+        "opts": [
+          "Each fits different research questions—measuring patterns and relationships, exploring meanings and lived contexts, or combining both when a question calls for both breadth and depth",
+          "One single method is mechanically best for every possible question",
+          "Quantitative and qualitative methods can never inform one another",
+          "Methods are chosen without matching the research question"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 (question 100): taken together, what is the core goal of Unit 6 ('Research in Education') for UGC NET / JRF aspirants?",
+        "opts": [
+          "Mastering systematic inquiry, research designs, sampling, instruments, statistical and qualitative analysis, and research ethics to read, critique, and conduct sound educational research",
+          "Memorizing formulas without understanding when or why to use them",
+          "Treating research as disconnected from classroom and policy realities",
+          "Ignoring ethical duties toward participants and sources"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "11": [
+      {
+        "q": "In UGC NET Education Unit 6 (question 101): what distinguishes 'Scientific Method' in educational research from everyday opinion or authority?",
+        "opts": [
+          "Systematic problem formulation, empirical observation/measurement, testable hypotheses, controlled/transparent procedures, and open verification against evidence",
+          "Relying solely on personal authority without evidence",
+          "Guessing answers before defining a question",
+          "Ignoring counter-evidence that contradicts expectations"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 (question 102): what is the difference between 'Positivist / Quantitative' and 'Interpretivist / Qualitative' research paradigms in education?",
+        "opts": [
+          "Positivist/quantitative research often seeks measurable variables, hypothesis testing, and statistical patterns, whereas interpretivist/qualitative research explores meanings, lived experiences, social contexts, and processes in depth",
+          "Quantitative research never uses statistical tests and qualitative research only uses percentages",
+          "Both paradigms forbid interviews or observations",
+          "Qualitative research applies only to chemistry labs"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 (question 103): what is 'Mixed-Methods Research' in education?",
+        "opts": [
+          "Combining quantitative and qualitative approaches, data, or strands purposefully within a study to gain complementary breadth and depth",
+          "Mixing two unrelated research topics into one file",
+          "Using neither numbers nor words in a report",
+          "Conducting research without a research question"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 (question 104): why is a thorough 'Review of Related Literature' essential before finalizing a research design?",
+        "opts": [
+          "Because it clarifies what is already known, identifies research gaps, refines concepts/variables, avoids unnecessary duplication, and situates the study in existing scholarship",
+          "Because it lets a researcher copy someone else's conclusions without data",
+          "Because older studies never inform current questions",
+          "Because literature review replaces ethical approval"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 (question 105): what makes a 'Research Problem' clear and researchable in education?",
+        "opts": [
+          "It states a specific, feasible question or relationship involving clear variables/phenomena and available evidence rather than a vague, overly broad, or purely value-judgment slogan",
+          "It uses ambiguous words with no operational meaning",
+          "It requires impossible data that cannot be gathered ethically",
+          "It has no connection to theory or practice"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 (question 106): what is the difference between a 'Directional Hypothesis' and a 'Non-Directional (Two-Tailed) Hypothesis'?",
+        "opts": [
+          "A directional (one-tailed) hypothesis predicts the specific direction of difference or relationship (e.g., A > B), whereas a non-directional (two-tailed) hypothesis predicts a difference or relationship exists without specifying its direction",
+          "Non-directional hypotheses never use statistical tests",
+          "Directional hypotheses apply only to interviews",
+          "Both mean there is zero relationship"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 (question 107): in experimental research, what is a 'Control Group' compared to an 'Experimental Group'?",
+        "opts": [
+          "The experimental group receives the treatment/intervention being studied, while the control group serves as a baseline comparison group without that experimental intervention",
+          "The control group always gets double marks",
+          "The experimental group never takes a post-test",
+          "Both groups are identical in having no variables"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 (question 108): what is 'Random Assignment' in an experiment, and how does it differ from 'Random Selection'?",
+        "opts": [
+          "Random assignment allocates participants randomly to experimental or control groups to balance pre-existing differences across groups, whereas random selection draws a sample randomly from a population for generalizability",
+          "Random selection is for experiments and random assignment is for sampling alone",
+          "Both mean choosing friends by convenience",
+          "Neither reduces bias"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 (question 109): what is 'Descriptive Research' in education?",
+        "opts": [
+          "Research that systematically describes characteristics, frequencies, status, or existing conditions of a population or phenomenon without manipulating variables experimentally",
+          "Research that alters brain chemistry in a lab",
+          "Research that predicts future stock prices",
+          "Research that writes fictional stories"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 (question 110): what is 'Correlational Research' aimed at examining?",
+        "opts": [
+          "The degree and direction of statistical association/relationship between two or more variables as they naturally occur, without experimental manipulation",
+          "Proving causation automatically from a single survey",
+          "Counting classroom chairs",
+          "Setting school exam timetables"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "12": [
+      {
+        "q": "In UGC NET Education Unit 6 (question 111): what is 'Probability Sampling' compared to 'Non-Probability Sampling'?",
+        "opts": [
+          "In probability sampling, every unit in the population has a known, non-zero chance of selection (supporting statistical generalization), whereas in non-probability sampling selection is non-random (e.g., purposive, convenience, snowball)",
+          "Non-probability sampling always gives higher statistical precision than random sampling",
+          "Probability sampling never uses a sampling frame",
+          "Both mean picking volunteers randomly"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 (question 112): when is 'Purposive Sampling' especially appropriate in educational research?",
+        "opts": [
+          "When selecting information-rich cases, specific roles, or particular contexts intentionally suited to the study's qualitative or targeted purpose",
+          "When aiming for an unbiased probability estimate of an entire national population",
+          "When picking names blindly with eyes closed",
+          "When no research goal exists"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 (question 113): what is 'Snowball Sampling' often used for?",
+        "opts": [
+          "Reaching hard-to-find, hidden, or specialized networks/participants where existing participants refer or introduce other eligible participants",
+          "Measuring snowfall in mountain schools",
+          "Calculating standard deviation",
+          "Testing reading speed in Class 2"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 (question 114): what is the difference between a 'Rating Scale' and an 'Attitude Scale' (such as a Likert scale)?",
+        "opts": [
+          "A rating scale records judgments of frequency, degree, or quality on a graded continuum, whereas an attitude scale (like Likert) measures agreement/disposition across statements reflecting favorable or unfavorable attitudes toward an object/issue",
+          "Both are identical to an IQ test",
+          "Attitude scales measure physical height",
+          "Rating scales are used only in chemistry"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 (question 115): why is 'Pilot Testing' (try-out) of a questionnaire or test important before main data collection?",
+        "opts": [
+          "Because it helps detect ambiguous wording, confusing instructions, item difficulty/timing issues, or technical flaws before investing in the full study",
+          "Because pilot testing replaces analyzing final data",
+          "Because pilot participants are always the researcher's relatives",
+          "Because instruments never have unclear items"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 (question 116): what is 'Test-Retest Reliability'?",
+        "opts": [
+          "Administering the same instrument to the same group after a time interval to assess temporal stability of scores",
+          "Comparing odd and even items on one test",
+          "Having two raters score an essay",
+          "Checking whether a test covers the syllabus"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 (question 117): what is 'Inter-Rater (Inter-Scorer) Reliability'?",
+        "opts": [
+          "The degree of consistency or agreement between two or more independent observers or scorers evaluating the same performance, observation, or open response",
+          "Whether a test predicts college grades ten years later",
+          "Whether a questionnaire has ten pages",
+          "Average score of a class"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 (question 118): what is 'Criterion-Related Validity' (concurrent and predictive validity)?",
+        "opts": [
+          "Evaluating how well test scores relate to an external criterion measured at roughly the same time (concurrent) or at a later time (predictive)",
+          "Counting how many multiple-choice options exist",
+          "Checking the paper thickness of a test booklet",
+          "Computing mode alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 (question 119): in a multiple-choice item, what is a 'Distractor'?",
+        "opts": [
+          "An incorrect alternative option designed to attract examinees who have not fully mastered the concept or who hold common misconceptions",
+          "The correct answer key",
+          "The stem of the question",
+          "The total marks of the paper"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 (question 120): why is 'Item Analysis' performed on a draft achievement test?",
+        "opts": [
+          "To evaluate item difficulty and discrimination—retaining effective items, revising flawed ones, and discarding poor/ambiguous items—to improve test quality",
+          "To increase exam anxiety among students",
+          "To shorten grading time without checking validity",
+          "To assign random grades"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "13": [
+      {
+        "q": "In UGC NET Education Unit 6 (question 121): when is the 'Mode' particularly useful as a measure of central tendency?",
+        "opts": [
+          "For nominal/categorical data or identifying the most frequently occurring category or score in a distribution",
+          "When data is strictly continuous ratio with no repeated values",
+          "When calculating standard deviation",
+          "When testing a null hypothesis"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 (question 122): in a 'Normal Probability Curve (NPC)', what approximate percentage of scores falls within ±1 standard deviation of the mean?",
+        "opts": [
+          "About 68.26% (roughly 68%)",
+          "About 99.7%",
+          "About 25%",
+          "About 10%"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 (question 123): in a Normal Probability Curve, what approximate percentage of scores falls within ±2 standard deviations of the mean?",
+        "opts": [
+          "About 95.44% (roughly 95%)",
+          "About 50%",
+          "About 34%",
+          "About 100%"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 (question 124): what is a 'z-score' (standard score)?",
+        "opts": [
+          "The number of standard deviations a raw score lies above or below the mean of a distribution: z = (X - μ) / σ",
+          "The raw number of right answers",
+          "The percentile rank multiplied by two",
+          "The range of a dataset"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 (question 125): what does 'p-value' (probability value) in hypothesis testing represent?",
+        "opts": [
+          "The probability of obtaining test results at least as extreme as the observed data assuming the null hypothesis is true",
+          "The probability that the researcher is morally right",
+          "The percentage of students who passed an exam",
+          "The correlation coefficient between two tests"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 (question 126): what does 'Statistical Significance' (e.g., p < 0.05) tell a researcher—and what does it NOT automatically tell them?",
+        "opts": [
+          "It indicates results are unlikely to occur by chance alone under the null hypothesis at the chosen alpha level, but it does not by itself prove large real-world/practical importance or causation without design/effect-size context",
+          "It proves a finding is important in every practical classroom automatically",
+          "It proves the null hypothesis is true",
+          "It means zero measurement error exists"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 (question 127): what is 'ANOVA' (Analysis of Variance) commonly used for in educational research?",
+        "opts": [
+          "Comparing means across three or more groups/conditions simultaneously while controlling family-wise error inflation compared to running many separate pairwise t-tests",
+          "Comparing only two categorical frequencies",
+          "Transcribing qualitative interviews",
+          "Drawing a histogram"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 (question 128): what is a 't-test' typically used to compare?",
+        "opts": [
+          "Means between two groups (independent samples t-test) or two paired/repeated measurements on the same group (paired t-test)",
+          "Frequencies in five nominal categories alone",
+          "Theme codes in a focus group transcript",
+          "Book citations in a bibliography"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 (question 129): what does 'Degrees of Freedom (df)' represent in statistical tests?",
+        "opts": [
+          "The number of independent values/pieces of information free to vary given sample size and constraints/parameters estimated",
+          "Freedom to skip statistical assumptions",
+          "Number of pages in a statistical table",
+          "Total number of hypotheses in a thesis"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 (question 130): why is reporting 'Effect Size' alongside statistical significance helpful in educational research?",
+        "opts": [
+          "Because effect size indicates the magnitude/practical strength of a difference or relationship independent of large sample sizes that can make tiny differences statistically significant",
+          "Because effect size replaces sample size completely",
+          "Because effect size is always equal to the p-value",
+          "Because effect size applies only to nominal labels"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "14": [
+      {
+        "q": "In UGC NET Education Unit 6 (question 131): what is a 'Case Study' in educational research?",
+        "opts": [
+          "An in-depth, multi-source investigation of a bounded system—such as a single learner, classroom, school, program, or community—within its real-life context",
+          "A large-scale national census of ten million people",
+          "A purely chemical lab experiment on plants",
+          "A one-line statistical table"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 (question 132): what is 'Ethnography' in educational and social research?",
+        "opts": [
+          "Immersive study of a cultural group or setting over time—often using participant observation, field notes, and interviews—to understand insider ('emic') perspectives and shared practices",
+          "Testing a drug in a laboratory",
+          "Counting coins in a museum",
+          "Running an ANOVA on test scores"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 (question 133): in qualitative research, what is the difference between 'Emic' and 'Etic' perspectives?",
+        "opts": [
+          "'Emic' reflects the insider's own meanings, categories, and worldview from within the culture/group, whereas 'etic' reflects an external or comparative analytical framework brought by the observer",
+          "'Emic' means quantitative and 'etic' means qualitative",
+          "Both mean the exact same thing",
+          "'Etic' is spoken and 'emic' is written"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 (question 134): what is 'Grounded Theory' (associated with Glaser and Strauss)?",
+        "opts": [
+          "A qualitative research approach that builds theory inductively/iteratively from systematically collected and analyzed data rather than testing a rigid pre-existing hypothesis first",
+          "Testing a theory exclusively through controlled lab experiments",
+          "Collecting no data at all",
+          "Counting word frequencies alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 (question 135): what is 'Phenomenology' in qualitative research?",
+        "opts": [
+          "Exploring how individuals experience and make meaning of a shared phenomenon (such as grief, first-generation college entry, or teaching online)",
+          "Measuring skull sizes",
+          "Cataloging archival file numbers",
+          "Calculating variance"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 (question 136): in 'Historical Research' in education, what is 'External Criticism' vs. 'Internal Criticism'?",
+        "opts": [
+          "External criticism verifies authenticity, provenance, and textual integrity of a historical source, while internal criticism assesses accuracy, bias, intent, and credibility of its content",
+          "External criticism is reading the cover and internal criticism is reading the index",
+          "Both mean counting pages",
+          "Neither applies to historical documents"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 (question 137): why is 'Reflexivity' important in qualitative educational research?",
+        "opts": [
+          "Because the researcher's background, assumptions, role, and interactions shape data collection and interpretation, making self-awareness and transparency essential",
+          "Because qualitative researchers have zero influence on interviews or observations",
+          "Because reflexivity means writing autobiography instead of research",
+          "Because bias never occurs in qualitative work"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 (question 138): what is 'Saturation' (data saturation) in qualitative sampling?",
+        "opts": [
+          "The point where gathering additional interviews or observations yields little or no new themes, insights, or conceptual variation relevant to the study",
+          "Reaching exactly one hundred participants in every study",
+          "Stopping after one single sentence",
+          "Filling a notebook with random numbers"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 (question 139): what is 'Coding' in qualitative data analysis?",
+        "opts": [
+          "Categorizing, labeling, and organizing segments of text, transcripts, or observations into meaningful concepts or themes to trace patterns across data",
+          "Writing computer viruses",
+          "Assigning random ID numbers without analysis",
+          "Deleting interview recordings"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 (question 140): why is 'Trustworthiness' (credibility, transferability, dependability, confirmability—terms associated with Lincoln and Guba) central in qualitative research?",
+        "opts": [
+          "Because qualitative studies evaluate rigor through criteria suited to interpretive inquiry—such as triangulation, thick description, audit trails, and reflexivity—rather than rigid quantitative criteria alone",
+          "Because qualitative research has no standards of rigor",
+          "Because trustworthiness means guessing",
+          "Because quantitative tests cannot be used anywhere"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "15": [
+      {
+        "q": "In UGC NET Education Unit 6 (question 141): what is 'Plagiarism' in academic and educational research?",
+        "opts": [
+          "Using another person's ideas, words, data, or creative work without appropriate acknowledgment or permission and presenting it as one's own",
+          "Citing sources accurately in a reference list",
+          "Paraphrasing an idea with clear attribution",
+          "Conducting original data collection"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 (question 142): what is 'Informed Consent' in research involving human participants?",
+        "opts": [
+          "Ensuring participants understand the purpose, procedures, potential risks/benefits, voluntary nature, and right to withdraw before agreeing to take part",
+          "Tricking participants into signing a blank page",
+          "Forcing students to participate under threat of lower grades",
+          "Skipping consent for vulnerable groups"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 (question 143): what is the difference between 'Anonymity' and 'Confidentiality' in research ethics?",
+        "opts": [
+          "Anonymity means even the researcher cannot link responses to a specific individual's identity, whereas confidentiality means the researcher knows or can link data but protects identities from unauthorized disclosure",
+          "Both mean publishing names in a newspaper",
+          "Confidentiality means sharing raw data publicly",
+          "Anonymity applies only to physical objects"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 (question 144): why is avoiding 'Fabrication' and 'Falsification' of data fundamental to research integrity?",
+        "opts": [
+          "Because inventing data ('fabrication') or manipulating data/results ('falsification') distorts scientific knowledge, harms policy and practice, and betrays public trust",
+          "Because false numbers make a thesis look longer",
+          "Because data accuracy is optional in social sciences",
+          "Because falsification improves validity"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 (question 145): in structuring a research report or dissertation, what typically connects the 'Statement of the Problem', 'Objectives/Hypotheses', 'Methodology', 'Results', and 'Discussion/Conclusions'?",
+        "opts": [
+          "A coherent logical thread where methods test the stated questions/hypotheses, results report findings objectively, and discussion interprets implications and limitations grounded in evidence",
+          "Putting unrelated chapters from different books together",
+          "Skipping methodology completely",
+          "Drawing conclusions unrelated to findings"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 (question 146): why should a researcher state 'Limitations of the Study' honestly?",
+        "opts": [
+          "Because acknowledging constraints—such as sample scope, instruments, time, or uncontrolled variables—helps readers interpret findings responsibly and suggests directions for future research",
+          "Because admitting limitations proves the study is worthless",
+          "Because limitations are meant to hide mistakes",
+          "Because every study is universally valid everywhere"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 (question 147): how do 'Implications / Recommendations' in an educational research report differ from 'Findings'?",
+        "opts": [
+          "Findings report what the data/analysis actually showed, whereas implications and recommendations suggest practical, policy, or further-research steps informed by those findings",
+          "Findings are guesses and recommendations are raw numbers",
+          "Both mean listing bibliography entries",
+          "There is no difference between them"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 (question 148): why is 'Action Research' particularly empowering for teachers and school leaders?",
+        "opts": [
+          "Because it bridges research and everyday practice directly—allowing educators to test solutions to real local challenges in their own setting and learn systematically from outcomes",
+          "Because it replaces all national education statistics",
+          "Because it requires no planning or evidence",
+          "Because it is done only by outside consultants"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 (question 149): how do 'Quantitative', 'Qualitative', and 'Mixed-Methods' approaches enrich educational research when chosen appropriately?",
+        "opts": [
+          "Each fits different research questions—measuring patterns and relationships, exploring meanings and lived contexts, or combining both when a question calls for both breadth and depth",
+          "One single method is mechanically best for every possible question",
+          "Quantitative and qualitative methods can never inform one another",
+          "Methods are chosen without matching the research question"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 (question 150): taken together, what is the core goal of Unit 6 ('Research in Education') for UGC NET / JRF aspirants?",
+        "opts": [
+          "Mastering systematic inquiry, research designs, sampling, instruments, statistical and qualitative analysis, and research ethics to read, critique, and conduct sound educational research",
+          "Memorizing formulas without understanding when or why to use them",
+          "Treating research as disconnected from classroom and policy realities",
+          "Ignoring ethical duties toward participants and sources"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "16": [
+      {
+        "q": "In UGC NET Education Unit 6 (question 151): what distinguishes 'Scientific Method' in educational research from everyday opinion or authority?",
+        "opts": [
+          "Systematic problem formulation, empirical observation/measurement, testable hypotheses, controlled/transparent procedures, and open verification against evidence",
+          "Relying solely on personal authority without evidence",
+          "Guessing answers before defining a question",
+          "Ignoring counter-evidence that contradicts expectations"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 (question 152): what is the difference between 'Positivist / Quantitative' and 'Interpretivist / Qualitative' research paradigms in education?",
+        "opts": [
+          "Positivist/quantitative research often seeks measurable variables, hypothesis testing, and statistical patterns, whereas interpretivist/qualitative research explores meanings, lived experiences, social contexts, and processes in depth",
+          "Quantitative research never uses statistical tests and qualitative research only uses percentages",
+          "Both paradigms forbid interviews or observations",
+          "Qualitative research applies only to chemistry labs"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 (question 153): what is 'Mixed-Methods Research' in education?",
+        "opts": [
+          "Combining quantitative and qualitative approaches, data, or strands purposefully within a study to gain complementary breadth and depth",
+          "Mixing two unrelated research topics into one file",
+          "Using neither numbers nor words in a report",
+          "Conducting research without a research question"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 (question 154): why is a thorough 'Review of Related Literature' essential before finalizing a research design?",
+        "opts": [
+          "Because it clarifies what is already known, identifies research gaps, refines concepts/variables, avoids unnecessary duplication, and situates the study in existing scholarship",
+          "Because it lets a researcher copy someone else's conclusions without data",
+          "Because older studies never inform current questions",
+          "Because literature review replaces ethical approval"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 (question 155): what makes a 'Research Problem' clear and researchable in education?",
+        "opts": [
+          "It states a specific, feasible question or relationship involving clear variables/phenomena and available evidence rather than a vague, overly broad, or purely value-judgment slogan",
+          "It uses ambiguous words with no operational meaning",
+          "It requires impossible data that cannot be gathered ethically",
+          "It has no connection to theory or practice"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 (question 156): what is the difference between a 'Directional Hypothesis' and a 'Non-Directional (Two-Tailed) Hypothesis'?",
+        "opts": [
+          "A directional (one-tailed) hypothesis predicts the specific direction of difference or relationship (e.g., A > B), whereas a non-directional (two-tailed) hypothesis predicts a difference or relationship exists without specifying its direction",
+          "Non-directional hypotheses never use statistical tests",
+          "Directional hypotheses apply only to interviews",
+          "Both mean there is zero relationship"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 (question 157): in experimental research, what is a 'Control Group' compared to an 'Experimental Group'?",
+        "opts": [
+          "The experimental group receives the treatment/intervention being studied, while the control group serves as a baseline comparison group without that experimental intervention",
+          "The control group always gets double marks",
+          "The experimental group never takes a post-test",
+          "Both groups are identical in having no variables"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 (question 158): what is 'Random Assignment' in an experiment, and how does it differ from 'Random Selection'?",
+        "opts": [
+          "Random assignment allocates participants randomly to experimental or control groups to balance pre-existing differences across groups, whereas random selection draws a sample randomly from a population for generalizability",
+          "Random selection is for experiments and random assignment is for sampling alone",
+          "Both mean choosing friends by convenience",
+          "Neither reduces bias"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 (question 159): what is 'Descriptive Research' in education?",
+        "opts": [
+          "Research that systematically describes characteristics, frequencies, status, or existing conditions of a population or phenomenon without manipulating variables experimentally",
+          "Research that alters brain chemistry in a lab",
+          "Research that predicts future stock prices",
+          "Research that writes fictional stories"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 (question 160): what is 'Correlational Research' aimed at examining?",
+        "opts": [
+          "The degree and direction of statistical association/relationship between two or more variables as they naturally occur, without experimental manipulation",
+          "Proving causation automatically from a single survey",
+          "Counting classroom chairs",
+          "Setting school exam timetables"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "17": [
+      {
+        "q": "In UGC NET Education Unit 6 (question 161): what is 'Probability Sampling' compared to 'Non-Probability Sampling'?",
+        "opts": [
+          "In probability sampling, every unit in the population has a known, non-zero chance of selection (supporting statistical generalization), whereas in non-probability sampling selection is non-random (e.g., purposive, convenience, snowball)",
+          "Non-probability sampling always gives higher statistical precision than random sampling",
+          "Probability sampling never uses a sampling frame",
+          "Both mean picking volunteers randomly"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 (question 162): when is 'Purposive Sampling' especially appropriate in educational research?",
+        "opts": [
+          "When selecting information-rich cases, specific roles, or particular contexts intentionally suited to the study's qualitative or targeted purpose",
+          "When aiming for an unbiased probability estimate of an entire national population",
+          "When picking names blindly with eyes closed",
+          "When no research goal exists"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 (question 163): what is 'Snowball Sampling' often used for?",
+        "opts": [
+          "Reaching hard-to-find, hidden, or specialized networks/participants where existing participants refer or introduce other eligible participants",
+          "Measuring snowfall in mountain schools",
+          "Calculating standard deviation",
+          "Testing reading speed in Class 2"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 (question 164): what is the difference between a 'Rating Scale' and an 'Attitude Scale' (such as a Likert scale)?",
+        "opts": [
+          "A rating scale records judgments of frequency, degree, or quality on a graded continuum, whereas an attitude scale (like Likert) measures agreement/disposition across statements reflecting favorable or unfavorable attitudes toward an object/issue",
+          "Both are identical to an IQ test",
+          "Attitude scales measure physical height",
+          "Rating scales are used only in chemistry"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 (question 165): why is 'Pilot Testing' (try-out) of a questionnaire or test important before main data collection?",
+        "opts": [
+          "Because it helps detect ambiguous wording, confusing instructions, item difficulty/timing issues, or technical flaws before investing in the full study",
+          "Because pilot testing replaces analyzing final data",
+          "Because pilot participants are always the researcher's relatives",
+          "Because instruments never have unclear items"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 (question 166): what is 'Test-Retest Reliability'?",
+        "opts": [
+          "Administering the same instrument to the same group after a time interval to assess temporal stability of scores",
+          "Comparing odd and even items on one test",
+          "Having two raters score an essay",
+          "Checking whether a test covers the syllabus"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 (question 167): what is 'Inter-Rater (Inter-Scorer) Reliability'?",
+        "opts": [
+          "The degree of consistency or agreement between two or more independent observers or scorers evaluating the same performance, observation, or open response",
+          "Whether a test predicts college grades ten years later",
+          "Whether a questionnaire has ten pages",
+          "Average score of a class"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 (question 168): what is 'Criterion-Related Validity' (concurrent and predictive validity)?",
+        "opts": [
+          "Evaluating how well test scores relate to an external criterion measured at roughly the same time (concurrent) or at a later time (predictive)",
+          "Counting how many multiple-choice options exist",
+          "Checking the paper thickness of a test booklet",
+          "Computing mode alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 (question 169): in a multiple-choice item, what is a 'Distractor'?",
+        "opts": [
+          "An incorrect alternative option designed to attract examinees who have not fully mastered the concept or who hold common misconceptions",
+          "The correct answer key",
+          "The stem of the question",
+          "The total marks of the paper"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 (question 170): why is 'Item Analysis' performed on a draft achievement test?",
+        "opts": [
+          "To evaluate item difficulty and discrimination—retaining effective items, revising flawed ones, and discarding poor/ambiguous items—to improve test quality",
+          "To increase exam anxiety among students",
+          "To shorten grading time without checking validity",
+          "To assign random grades"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "18": [
+      {
+        "q": "In UGC NET Education Unit 6 (question 171): when is the 'Mode' particularly useful as a measure of central tendency?",
+        "opts": [
+          "For nominal/categorical data or identifying the most frequently occurring category or score in a distribution",
+          "When data is strictly continuous ratio with no repeated values",
+          "When calculating standard deviation",
+          "When testing a null hypothesis"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 (question 172): in a 'Normal Probability Curve (NPC)', what approximate percentage of scores falls within ±1 standard deviation of the mean?",
+        "opts": [
+          "About 68.26% (roughly 68%)",
+          "About 99.7%",
+          "About 25%",
+          "About 10%"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 (question 173): in a Normal Probability Curve, what approximate percentage of scores falls within ±2 standard deviations of the mean?",
+        "opts": [
+          "About 95.44% (roughly 95%)",
+          "About 50%",
+          "About 34%",
+          "About 100%"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 (question 174): what is a 'z-score' (standard score)?",
+        "opts": [
+          "The number of standard deviations a raw score lies above or below the mean of a distribution: z = (X - μ) / σ",
+          "The raw number of right answers",
+          "The percentile rank multiplied by two",
+          "The range of a dataset"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 (question 175): what does 'p-value' (probability value) in hypothesis testing represent?",
+        "opts": [
+          "The probability of obtaining test results at least as extreme as the observed data assuming the null hypothesis is true",
+          "The probability that the researcher is morally right",
+          "The percentage of students who passed an exam",
+          "The correlation coefficient between two tests"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 (question 176): what does 'Statistical Significance' (e.g., p < 0.05) tell a researcher—and what does it NOT automatically tell them?",
+        "opts": [
+          "It indicates results are unlikely to occur by chance alone under the null hypothesis at the chosen alpha level, but it does not by itself prove large real-world/practical importance or causation without design/effect-size context",
+          "It proves a finding is important in every practical classroom automatically",
+          "It proves the null hypothesis is true",
+          "It means zero measurement error exists"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 (question 177): what is 'ANOVA' (Analysis of Variance) commonly used for in educational research?",
+        "opts": [
+          "Comparing means across three or more groups/conditions simultaneously while controlling family-wise error inflation compared to running many separate pairwise t-tests",
+          "Comparing only two categorical frequencies",
+          "Transcribing qualitative interviews",
+          "Drawing a histogram"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 (question 178): what is a 't-test' typically used to compare?",
+        "opts": [
+          "Means between two groups (independent samples t-test) or two paired/repeated measurements on the same group (paired t-test)",
+          "Frequencies in five nominal categories alone",
+          "Theme codes in a focus group transcript",
+          "Book citations in a bibliography"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 (question 179): what does 'Degrees of Freedom (df)' represent in statistical tests?",
+        "opts": [
+          "The number of independent values/pieces of information free to vary given sample size and constraints/parameters estimated",
+          "Freedom to skip statistical assumptions",
+          "Number of pages in a statistical table",
+          "Total number of hypotheses in a thesis"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 (question 180): why is reporting 'Effect Size' alongside statistical significance helpful in educational research?",
+        "opts": [
+          "Because effect size indicates the magnitude/practical strength of a difference or relationship independent of large sample sizes that can make tiny differences statistically significant",
+          "Because effect size replaces sample size completely",
+          "Because effect size is always equal to the p-value",
+          "Because effect size applies only to nominal labels"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "19": [
+      {
+        "q": "In UGC NET Education Unit 6 (question 181): what is a 'Case Study' in educational research?",
+        "opts": [
+          "An in-depth, multi-source investigation of a bounded system—such as a single learner, classroom, school, program, or community—within its real-life context",
+          "A large-scale national census of ten million people",
+          "A purely chemical lab experiment on plants",
+          "A one-line statistical table"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 (question 182): what is 'Ethnography' in educational and social research?",
+        "opts": [
+          "Immersive study of a cultural group or setting over time—often using participant observation, field notes, and interviews—to understand insider ('emic') perspectives and shared practices",
+          "Testing a drug in a laboratory",
+          "Counting coins in a museum",
+          "Running an ANOVA on test scores"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 (question 183): in qualitative research, what is the difference between 'Emic' and 'Etic' perspectives?",
+        "opts": [
+          "'Emic' reflects the insider's own meanings, categories, and worldview from within the culture/group, whereas 'etic' reflects an external or comparative analytical framework brought by the observer",
+          "'Emic' means quantitative and 'etic' means qualitative",
+          "Both mean the exact same thing",
+          "'Etic' is spoken and 'emic' is written"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 (question 184): what is 'Grounded Theory' (associated with Glaser and Strauss)?",
+        "opts": [
+          "A qualitative research approach that builds theory inductively/iteratively from systematically collected and analyzed data rather than testing a rigid pre-existing hypothesis first",
+          "Testing a theory exclusively through controlled lab experiments",
+          "Collecting no data at all",
+          "Counting word frequencies alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 (question 185): what is 'Phenomenology' in qualitative research?",
+        "opts": [
+          "Exploring how individuals experience and make meaning of a shared phenomenon (such as grief, first-generation college entry, or teaching online)",
+          "Measuring skull sizes",
+          "Cataloging archival file numbers",
+          "Calculating variance"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 (question 186): in 'Historical Research' in education, what is 'External Criticism' vs. 'Internal Criticism'?",
+        "opts": [
+          "External criticism verifies authenticity, provenance, and textual integrity of a historical source, while internal criticism assesses accuracy, bias, intent, and credibility of its content",
+          "External criticism is reading the cover and internal criticism is reading the index",
+          "Both mean counting pages",
+          "Neither applies to historical documents"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 (question 187): why is 'Reflexivity' important in qualitative educational research?",
+        "opts": [
+          "Because the researcher's background, assumptions, role, and interactions shape data collection and interpretation, making self-awareness and transparency essential",
+          "Because qualitative researchers have zero influence on interviews or observations",
+          "Because reflexivity means writing autobiography instead of research",
+          "Because bias never occurs in qualitative work"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 (question 188): what is 'Saturation' (data saturation) in qualitative sampling?",
+        "opts": [
+          "The point where gathering additional interviews or observations yields little or no new themes, insights, or conceptual variation relevant to the study",
+          "Reaching exactly one hundred participants in every study",
+          "Stopping after one single sentence",
+          "Filling a notebook with random numbers"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 (question 189): what is 'Coding' in qualitative data analysis?",
+        "opts": [
+          "Categorizing, labeling, and organizing segments of text, transcripts, or observations into meaningful concepts or themes to trace patterns across data",
+          "Writing computer viruses",
+          "Assigning random ID numbers without analysis",
+          "Deleting interview recordings"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 (question 190): why is 'Trustworthiness' (credibility, transferability, dependability, confirmability—terms associated with Lincoln and Guba) central in qualitative research?",
+        "opts": [
+          "Because qualitative studies evaluate rigor through criteria suited to interpretive inquiry—such as triangulation, thick description, audit trails, and reflexivity—rather than rigid quantitative criteria alone",
+          "Because qualitative research has no standards of rigor",
+          "Because trustworthiness means guessing",
+          "Because quantitative tests cannot be used anywhere"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "20": [
+      {
+        "q": "In UGC NET Education Unit 6 (question 191): what is 'Plagiarism' in academic and educational research?",
+        "opts": [
+          "Using another person's ideas, words, data, or creative work without appropriate acknowledgment or permission and presenting it as one's own",
+          "Citing sources accurately in a reference list",
+          "Paraphrasing an idea with clear attribution",
+          "Conducting original data collection"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 (question 192): what is 'Informed Consent' in research involving human participants?",
+        "opts": [
+          "Ensuring participants understand the purpose, procedures, potential risks/benefits, voluntary nature, and right to withdraw before agreeing to take part",
+          "Tricking participants into signing a blank page",
+          "Forcing students to participate under threat of lower grades",
+          "Skipping consent for vulnerable groups"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 (question 193): what is the difference between 'Anonymity' and 'Confidentiality' in research ethics?",
+        "opts": [
+          "Anonymity means even the researcher cannot link responses to a specific individual's identity, whereas confidentiality means the researcher knows or can link data but protects identities from unauthorized disclosure",
+          "Both mean publishing names in a newspaper",
+          "Confidentiality means sharing raw data publicly",
+          "Anonymity applies only to physical objects"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 (question 194): why is avoiding 'Fabrication' and 'Falsification' of data fundamental to research integrity?",
+        "opts": [
+          "Because inventing data ('fabrication') or manipulating data/results ('falsification') distorts scientific knowledge, harms policy and practice, and betrays public trust",
+          "Because false numbers make a thesis look longer",
+          "Because data accuracy is optional in social sciences",
+          "Because falsification improves validity"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 (question 195): in structuring a research report or dissertation, what typically connects the 'Statement of the Problem', 'Objectives/Hypotheses', 'Methodology', 'Results', and 'Discussion/Conclusions'?",
+        "opts": [
+          "A coherent logical thread where methods test the stated questions/hypotheses, results report findings objectively, and discussion interprets implications and limitations grounded in evidence",
+          "Putting unrelated chapters from different books together",
+          "Skipping methodology completely",
+          "Drawing conclusions unrelated to findings"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 (question 196): why should a researcher state 'Limitations of the Study' honestly?",
+        "opts": [
+          "Because acknowledging constraints—such as sample scope, instruments, time, or uncontrolled variables—helps readers interpret findings responsibly and suggests directions for future research",
+          "Because admitting limitations proves the study is worthless",
+          "Because limitations are meant to hide mistakes",
+          "Because every study is universally valid everywhere"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 (question 197): how do 'Implications / Recommendations' in an educational research report differ from 'Findings'?",
+        "opts": [
+          "Findings report what the data/analysis actually showed, whereas implications and recommendations suggest practical, policy, or further-research steps informed by those findings",
+          "Findings are guesses and recommendations are raw numbers",
+          "Both mean listing bibliography entries",
+          "There is no difference between them"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 (question 198): why is 'Action Research' particularly empowering for teachers and school leaders?",
+        "opts": [
+          "Because it bridges research and everyday practice directly—allowing educators to test solutions to real local challenges in their own setting and learn systematically from outcomes",
+          "Because it replaces all national education statistics",
+          "Because it requires no planning or evidence",
+          "Because it is done only by outside consultants"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 (question 199): how do 'Quantitative', 'Qualitative', and 'Mixed-Methods' approaches enrich educational research when chosen appropriately?",
+        "opts": [
+          "Each fits different research questions—measuring patterns and relationships, exploring meanings and lived contexts, or combining both when a question calls for both breadth and depth",
+          "One single method is mechanically best for every possible question",
+          "Quantitative and qualitative methods can never inform one another",
+          "Methods are chosen without matching the research question"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 (question 200): taken together, what is the core goal of Unit 6 ('Research in Education') for UGC NET / JRF aspirants?",
+        "opts": [
+          "Mastering systematic inquiry, research designs, sampling, instruments, statistical and qualitative analysis, and research ethics to read, critique, and conduct sound educational research",
+          "Memorizing formulas without understanding when or why to use them",
+          "Treating research as disconnected from classroom and policy realities",
+          "Ignoring ethical duties toward participants and sources"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "21": [
+      {
+        "q": "In UGC NET Education Unit 6 (question 201): what distinguishes 'Scientific Method' in educational research from everyday opinion or authority?",
+        "opts": [
+          "Systematic problem formulation, empirical observation/measurement, testable hypotheses, controlled/transparent procedures, and open verification against evidence",
+          "Relying solely on personal authority without evidence",
+          "Guessing answers before defining a question",
+          "Ignoring counter-evidence that contradicts expectations"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 (question 202): what is the difference between 'Positivist / Quantitative' and 'Interpretivist / Qualitative' research paradigms in education?",
+        "opts": [
+          "Positivist/quantitative research often seeks measurable variables, hypothesis testing, and statistical patterns, whereas interpretivist/qualitative research explores meanings, lived experiences, social contexts, and processes in depth",
+          "Quantitative research never uses statistical tests and qualitative research only uses percentages",
+          "Both paradigms forbid interviews or observations",
+          "Qualitative research applies only to chemistry labs"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 (question 203): what is 'Mixed-Methods Research' in education?",
+        "opts": [
+          "Combining quantitative and qualitative approaches, data, or strands purposefully within a study to gain complementary breadth and depth",
+          "Mixing two unrelated research topics into one file",
+          "Using neither numbers nor words in a report",
+          "Conducting research without a research question"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 (question 204): why is a thorough 'Review of Related Literature' essential before finalizing a research design?",
+        "opts": [
+          "Because it clarifies what is already known, identifies research gaps, refines concepts/variables, avoids unnecessary duplication, and situates the study in existing scholarship",
+          "Because it lets a researcher copy someone else's conclusions without data",
+          "Because older studies never inform current questions",
+          "Because literature review replaces ethical approval"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 (question 205): what makes a 'Research Problem' clear and researchable in education?",
+        "opts": [
+          "It states a specific, feasible question or relationship involving clear variables/phenomena and available evidence rather than a vague, overly broad, or purely value-judgment slogan",
+          "It uses ambiguous words with no operational meaning",
+          "It requires impossible data that cannot be gathered ethically",
+          "It has no connection to theory or practice"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 (question 206): what is the difference between a 'Directional Hypothesis' and a 'Non-Directional (Two-Tailed) Hypothesis'?",
+        "opts": [
+          "A directional (one-tailed) hypothesis predicts the specific direction of difference or relationship (e.g., A > B), whereas a non-directional (two-tailed) hypothesis predicts a difference or relationship exists without specifying its direction",
+          "Non-directional hypotheses never use statistical tests",
+          "Directional hypotheses apply only to interviews",
+          "Both mean there is zero relationship"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 (question 207): in experimental research, what is a 'Control Group' compared to an 'Experimental Group'?",
+        "opts": [
+          "The experimental group receives the treatment/intervention being studied, while the control group serves as a baseline comparison group without that experimental intervention",
+          "The control group always gets double marks",
+          "The experimental group never takes a post-test",
+          "Both groups are identical in having no variables"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 (question 208): what is 'Random Assignment' in an experiment, and how does it differ from 'Random Selection'?",
+        "opts": [
+          "Random assignment allocates participants randomly to experimental or control groups to balance pre-existing differences across groups, whereas random selection draws a sample randomly from a population for generalizability",
+          "Random selection is for experiments and random assignment is for sampling alone",
+          "Both mean choosing friends by convenience",
+          "Neither reduces bias"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 (question 209): what is 'Descriptive Research' in education?",
+        "opts": [
+          "Research that systematically describes characteristics, frequencies, status, or existing conditions of a population or phenomenon without manipulating variables experimentally",
+          "Research that alters brain chemistry in a lab",
+          "Research that predicts future stock prices",
+          "Research that writes fictional stories"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 (question 210): what is 'Correlational Research' aimed at examining?",
+        "opts": [
+          "The degree and direction of statistical association/relationship between two or more variables as they naturally occur, without experimental manipulation",
+          "Proving causation automatically from a single survey",
+          "Counting classroom chairs",
+          "Setting school exam timetables"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "22": [
+      {
+        "q": "In UGC NET Education Unit 6 (question 211): what is 'Probability Sampling' compared to 'Non-Probability Sampling'?",
+        "opts": [
+          "In probability sampling, every unit in the population has a known, non-zero chance of selection (supporting statistical generalization), whereas in non-probability sampling selection is non-random (e.g., purposive, convenience, snowball)",
+          "Non-probability sampling always gives higher statistical precision than random sampling",
+          "Probability sampling never uses a sampling frame",
+          "Both mean picking volunteers randomly"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 (question 212): when is 'Purposive Sampling' especially appropriate in educational research?",
+        "opts": [
+          "When selecting information-rich cases, specific roles, or particular contexts intentionally suited to the study's qualitative or targeted purpose",
+          "When aiming for an unbiased probability estimate of an entire national population",
+          "When picking names blindly with eyes closed",
+          "When no research goal exists"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 (question 213): what is 'Snowball Sampling' often used for?",
+        "opts": [
+          "Reaching hard-to-find, hidden, or specialized networks/participants where existing participants refer or introduce other eligible participants",
+          "Measuring snowfall in mountain schools",
+          "Calculating standard deviation",
+          "Testing reading speed in Class 2"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 (question 214): what is the difference between a 'Rating Scale' and an 'Attitude Scale' (such as a Likert scale)?",
+        "opts": [
+          "A rating scale records judgments of frequency, degree, or quality on a graded continuum, whereas an attitude scale (like Likert) measures agreement/disposition across statements reflecting favorable or unfavorable attitudes toward an object/issue",
+          "Both are identical to an IQ test",
+          "Attitude scales measure physical height",
+          "Rating scales are used only in chemistry"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 (question 215): why is 'Pilot Testing' (try-out) of a questionnaire or test important before main data collection?",
+        "opts": [
+          "Because it helps detect ambiguous wording, confusing instructions, item difficulty/timing issues, or technical flaws before investing in the full study",
+          "Because pilot testing replaces analyzing final data",
+          "Because pilot participants are always the researcher's relatives",
+          "Because instruments never have unclear items"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 (question 216): what is 'Test-Retest Reliability'?",
+        "opts": [
+          "Administering the same instrument to the same group after a time interval to assess temporal stability of scores",
+          "Comparing odd and even items on one test",
+          "Having two raters score an essay",
+          "Checking whether a test covers the syllabus"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 (question 217): what is 'Inter-Rater (Inter-Scorer) Reliability'?",
+        "opts": [
+          "The degree of consistency or agreement between two or more independent observers or scorers evaluating the same performance, observation, or open response",
+          "Whether a test predicts college grades ten years later",
+          "Whether a questionnaire has ten pages",
+          "Average score of a class"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 (question 218): what is 'Criterion-Related Validity' (concurrent and predictive validity)?",
+        "opts": [
+          "Evaluating how well test scores relate to an external criterion measured at roughly the same time (concurrent) or at a later time (predictive)",
+          "Counting how many multiple-choice options exist",
+          "Checking the paper thickness of a test booklet",
+          "Computing mode alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 (question 219): in a multiple-choice item, what is a 'Distractor'?",
+        "opts": [
+          "An incorrect alternative option designed to attract examinees who have not fully mastered the concept or who hold common misconceptions",
+          "The correct answer key",
+          "The stem of the question",
+          "The total marks of the paper"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 (question 220): why is 'Item Analysis' performed on a draft achievement test?",
+        "opts": [
+          "To evaluate item difficulty and discrimination—retaining effective items, revising flawed ones, and discarding poor/ambiguous items—to improve test quality",
+          "To increase exam anxiety among students",
+          "To shorten grading time without checking validity",
+          "To assign random grades"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "23": [
+      {
+        "q": "In UGC NET Education Unit 6 (question 221): when is the 'Mode' particularly useful as a measure of central tendency?",
+        "opts": [
+          "For nominal/categorical data or identifying the most frequently occurring category or score in a distribution",
+          "When data is strictly continuous ratio with no repeated values",
+          "When calculating standard deviation",
+          "When testing a null hypothesis"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 (question 222): in a 'Normal Probability Curve (NPC)', what approximate percentage of scores falls within ±1 standard deviation of the mean?",
+        "opts": [
+          "About 68.26% (roughly 68%)",
+          "About 99.7%",
+          "About 25%",
+          "About 10%"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 (question 223): in a Normal Probability Curve, what approximate percentage of scores falls within ±2 standard deviations of the mean?",
+        "opts": [
+          "About 95.44% (roughly 95%)",
+          "About 50%",
+          "About 34%",
+          "About 100%"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 (question 224): what is a 'z-score' (standard score)?",
+        "opts": [
+          "The number of standard deviations a raw score lies above or below the mean of a distribution: z = (X - μ) / σ",
+          "The raw number of right answers",
+          "The percentile rank multiplied by two",
+          "The range of a dataset"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 (question 225): what does 'p-value' (probability value) in hypothesis testing represent?",
+        "opts": [
+          "The probability of obtaining test results at least as extreme as the observed data assuming the null hypothesis is true",
+          "The probability that the researcher is morally right",
+          "The percentage of students who passed an exam",
+          "The correlation coefficient between two tests"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 (question 226): what does 'Statistical Significance' (e.g., p < 0.05) tell a researcher—and what does it NOT automatically tell them?",
+        "opts": [
+          "It indicates results are unlikely to occur by chance alone under the null hypothesis at the chosen alpha level, but it does not by itself prove large real-world/practical importance or causation without design/effect-size context",
+          "It proves a finding is important in every practical classroom automatically",
+          "It proves the null hypothesis is true",
+          "It means zero measurement error exists"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 (question 227): what is 'ANOVA' (Analysis of Variance) commonly used for in educational research?",
+        "opts": [
+          "Comparing means across three or more groups/conditions simultaneously while controlling family-wise error inflation compared to running many separate pairwise t-tests",
+          "Comparing only two categorical frequencies",
+          "Transcribing qualitative interviews",
+          "Drawing a histogram"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 (question 228): what is a 't-test' typically used to compare?",
+        "opts": [
+          "Means between two groups (independent samples t-test) or two paired/repeated measurements on the same group (paired t-test)",
+          "Frequencies in five nominal categories alone",
+          "Theme codes in a focus group transcript",
+          "Book citations in a bibliography"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 (question 229): what does 'Degrees of Freedom (df)' represent in statistical tests?",
+        "opts": [
+          "The number of independent values/pieces of information free to vary given sample size and constraints/parameters estimated",
+          "Freedom to skip statistical assumptions",
+          "Number of pages in a statistical table",
+          "Total number of hypotheses in a thesis"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 (question 230): why is reporting 'Effect Size' alongside statistical significance helpful in educational research?",
+        "opts": [
+          "Because effect size indicates the magnitude/practical strength of a difference or relationship independent of large sample sizes that can make tiny differences statistically significant",
+          "Because effect size replaces sample size completely",
+          "Because effect size is always equal to the p-value",
+          "Because effect size applies only to nominal labels"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "24": [
+      {
+        "q": "In UGC NET Education Unit 6 (question 231): what is a 'Case Study' in educational research?",
+        "opts": [
+          "An in-depth, multi-source investigation of a bounded system—such as a single learner, classroom, school, program, or community—within its real-life context",
+          "A large-scale national census of ten million people",
+          "A purely chemical lab experiment on plants",
+          "A one-line statistical table"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 (question 232): what is 'Ethnography' in educational and social research?",
+        "opts": [
+          "Immersive study of a cultural group or setting over time—often using participant observation, field notes, and interviews—to understand insider ('emic') perspectives and shared practices",
+          "Testing a drug in a laboratory",
+          "Counting coins in a museum",
+          "Running an ANOVA on test scores"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 (question 233): in qualitative research, what is the difference between 'Emic' and 'Etic' perspectives?",
+        "opts": [
+          "'Emic' reflects the insider's own meanings, categories, and worldview from within the culture/group, whereas 'etic' reflects an external or comparative analytical framework brought by the observer",
+          "'Emic' means quantitative and 'etic' means qualitative",
+          "Both mean the exact same thing",
+          "'Etic' is spoken and 'emic' is written"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 (question 234): what is 'Grounded Theory' (associated with Glaser and Strauss)?",
+        "opts": [
+          "A qualitative research approach that builds theory inductively/iteratively from systematically collected and analyzed data rather than testing a rigid pre-existing hypothesis first",
+          "Testing a theory exclusively through controlled lab experiments",
+          "Collecting no data at all",
+          "Counting word frequencies alone"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 (question 235): what is 'Phenomenology' in qualitative research?",
+        "opts": [
+          "Exploring how individuals experience and make meaning of a shared phenomenon (such as grief, first-generation college entry, or teaching online)",
+          "Measuring skull sizes",
+          "Cataloging archival file numbers",
+          "Calculating variance"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 (question 236): in 'Historical Research' in education, what is 'External Criticism' vs. 'Internal Criticism'?",
+        "opts": [
+          "External criticism verifies authenticity, provenance, and textual integrity of a historical source, while internal criticism assesses accuracy, bias, intent, and credibility of its content",
+          "External criticism is reading the cover and internal criticism is reading the index",
+          "Both mean counting pages",
+          "Neither applies to historical documents"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 (question 237): why is 'Reflexivity' important in qualitative educational research?",
+        "opts": [
+          "Because the researcher's background, assumptions, role, and interactions shape data collection and interpretation, making self-awareness and transparency essential",
+          "Because qualitative researchers have zero influence on interviews or observations",
+          "Because reflexivity means writing autobiography instead of research",
+          "Because bias never occurs in qualitative work"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 (question 238): what is 'Saturation' (data saturation) in qualitative sampling?",
+        "opts": [
+          "The point where gathering additional interviews or observations yields little or no new themes, insights, or conceptual variation relevant to the study",
+          "Reaching exactly one hundred participants in every study",
+          "Stopping after one single sentence",
+          "Filling a notebook with random numbers"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 (question 239): what is 'Coding' in qualitative data analysis?",
+        "opts": [
+          "Categorizing, labeling, and organizing segments of text, transcripts, or observations into meaningful concepts or themes to trace patterns across data",
+          "Writing computer viruses",
+          "Assigning random ID numbers without analysis",
+          "Deleting interview recordings"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 (question 240): why is 'Trustworthiness' (credibility, transferability, dependability, confirmability—terms associated with Lincoln and Guba) central in qualitative research?",
+        "opts": [
+          "Because qualitative studies evaluate rigor through criteria suited to interpretive inquiry—such as triangulation, thick description, audit trails, and reflexivity—rather than rigid quantitative criteria alone",
+          "Because qualitative research has no standards of rigor",
+          "Because trustworthiness means guessing",
+          "Because quantitative tests cannot be used anywhere"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ],
+    "25": [
+      {
+        "q": "In UGC NET Education Unit 6 (question 241): what is 'Plagiarism' in academic and educational research?",
+        "opts": [
+          "Using another person's ideas, words, data, or creative work without appropriate acknowledgment or permission and presenting it as one's own",
+          "Citing sources accurately in a reference list",
+          "Paraphrasing an idea with clear attribution",
+          "Conducting original data collection"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 (question 242): what is 'Informed Consent' in research involving human participants?",
+        "opts": [
+          "Ensuring participants understand the purpose, procedures, potential risks/benefits, voluntary nature, and right to withdraw before agreeing to take part",
+          "Tricking participants into signing a blank page",
+          "Forcing students to participate under threat of lower grades",
+          "Skipping consent for vulnerable groups"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 (question 243): what is the difference between 'Anonymity' and 'Confidentiality' in research ethics?",
+        "opts": [
+          "Anonymity means even the researcher cannot link responses to a specific individual's identity, whereas confidentiality means the researcher knows or can link data but protects identities from unauthorized disclosure",
+          "Both mean publishing names in a newspaper",
+          "Confidentiality means sharing raw data publicly",
+          "Anonymity applies only to physical objects"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 (question 244): why is avoiding 'Fabrication' and 'Falsification' of data fundamental to research integrity?",
+        "opts": [
+          "Because inventing data ('fabrication') or manipulating data/results ('falsification') distorts scientific knowledge, harms policy and practice, and betrays public trust",
+          "Because false numbers make a thesis look longer",
+          "Because data accuracy is optional in social sciences",
+          "Because falsification improves validity"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 (question 245): in structuring a research report or dissertation, what typically connects the 'Statement of the Problem', 'Objectives/Hypotheses', 'Methodology', 'Results', and 'Discussion/Conclusions'?",
+        "opts": [
+          "A coherent logical thread where methods test the stated questions/hypotheses, results report findings objectively, and discussion interprets implications and limitations grounded in evidence",
+          "Putting unrelated chapters from different books together",
+          "Skipping methodology completely",
+          "Drawing conclusions unrelated to findings"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 (question 246): why should a researcher state 'Limitations of the Study' honestly?",
+        "opts": [
+          "Because acknowledging constraints—such as sample scope, instruments, time, or uncontrolled variables—helps readers interpret findings responsibly and suggests directions for future research",
+          "Because admitting limitations proves the study is worthless",
+          "Because limitations are meant to hide mistakes",
+          "Because every study is universally valid everywhere"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 (question 247): how do 'Implications / Recommendations' in an educational research report differ from 'Findings'?",
+        "opts": [
+          "Findings report what the data/analysis actually showed, whereas implications and recommendations suggest practical, policy, or further-research steps informed by those findings",
+          "Findings are guesses and recommendations are raw numbers",
+          "Both mean listing bibliography entries",
+          "There is no difference between them"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 (question 248): why is 'Action Research' particularly empowering for teachers and school leaders?",
+        "opts": [
+          "Because it bridges research and everyday practice directly—allowing educators to test solutions to real local challenges in their own setting and learn systematically from outcomes",
+          "Because it replaces all national education statistics",
+          "Because it requires no planning or evidence",
+          "Because it is done only by outside consultants"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 (question 249): how do 'Quantitative', 'Qualitative', and 'Mixed-Methods' approaches enrich educational research when chosen appropriately?",
+        "opts": [
+          "Each fits different research questions—measuring patterns and relationships, exploring meanings and lived contexts, or combining both when a question calls for both breadth and depth",
+          "One single method is mechanically best for every possible question",
+          "Quantitative and qualitative methods can never inform one another",
+          "Methods are chosen without matching the research question"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      },
+      {
+        "q": "In UGC NET Education Unit 6 (question 250): taken together, what is the core goal of Unit 6 ('Research in Education') for UGC NET / JRF aspirants?",
+        "opts": [
+          "Mastering systematic inquiry, research designs, sampling, instruments, statistical and qualitative analysis, and research ethics to read, critique, and conduct sound educational research",
+          "Memorizing formulas without understanding when or why to use them",
+          "Treating research as disconnected from classroom and policy realities",
+          "Ignoring ethical duties toward participants and sources"
+        ],
+        "ans": 0,
+        "tag": "UGC NET Education"
+      }
+    ]
+  }
+}
