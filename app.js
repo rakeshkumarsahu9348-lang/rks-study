@@ -2146,20 +2146,8 @@ ${sumData.extract}`;
         : "🙏 Namaskar! Main RKS Universal AI Tutor hoon. Aap mujhse UGC NET Paper 1, Odia Sahitya, History, Education, Pol. Science, CHSE +2, +3, PG CPET ya B.Ed ke kisi bhi topic ka sawaal pooch sakte hain!";
     } else if (low.includes("price") || low.includes("plan") || low.includes("fee") || low.includes("unlock")) {
       reply = wantsOdia
-        ? "💳 RKS study ପ୍ଲାନ୍‌ଗୁଡ଼ିକ:
-• ଗୋଟିଏ Unit: ₹15 / ମାସ
-• କେବଳ Paper 1 କିମ୍ବା Paper 2: ₹100 / ମାସ
-• P1 + P2 Combo: ₹150 (1M) | ₹200 (2M) | ₹400 (6M) | ₹499 (Lifetime)
-• +3 UG: ₹50/1M | ₹180/6M | ₹250/1Y | ₹400 Lifetime
-• PG CPET: ₹100/1M | ₹200/6M | ₹300/1Y | ₹499 Lifetime
-• Odisha B.Ed: ₹100/1M | ₹250/6M | ₹320/1Y"
-        : "💳 RKS study Plans:
-• Single Unit: ₹15 / Month
-• Only Paper 1 or Paper 2: ₹100 / Month
-• P1 + P2 Combo: ₹150 (1M) | ₹200 (2M) | ₹400 (6M) | ₹499 (Lifetime)
-• +3 UG: ₹50/1M | ₹180/6M | ₹250/1Y | ₹400 Lifetime
-• PG CPET: ₹100/1M | ₹200/6M | ₹300/1Y | ₹499 Lifetime
-• Odisha B.Ed: ₹100/1M | ₹250/6M | ₹320/1Y";
+        ? "💳 RKS study ପ୍ଲାନ୍‌ଗୁଡ଼ିକ:\n• ଗୋଟିଏ Unit: ₹15 / ମାସ\n• କେବଳ Paper 1 କିମ୍ବା Paper 2: ₹100 / ମାସ\n• P1 + P2 Combo: ₹150 (1M) | ₹200 (2M) | ₹400 (6M) | ₹499 (Lifetime)\n• +3 UG: ₹50/1M | ₹180/6M | ₹250/1Y | ₹400 Lifetime\n• PG CPET: ₹100/1M | ₹200/6M | ₹300/1Y | ₹499 Lifetime\n• Odisha B.Ed: ₹100/1M | ₹250/6M | ₹320/1Y"
+        : "💳 RKS study Plans:\n• Single Unit: ₹15 / Month\n• Only Paper 1 or Paper 2: ₹100 / Month\n• P1 + P2 Combo: ₹150 (1M) | ₹200 (2M) | ₹400 (6M) | ₹499 (Lifetime)\n• +3 UG: ₹50/1M | ₹180/6M | ₹250/1Y | ₹400 Lifetime\n• PG CPET: ₹100/1M | ₹200/6M | ₹300/1Y | ₹499 Lifetime\n• Odisha B.Ed: ₹100/1M | ₹250/6M | ₹320/1Y";
     } else if (wantsOdia) {
       reply = `ମୁଁ ଆପଣଙ୍କ ପ୍ରଶ୍ନ ପାଇଛି: "${msg}"।
 
