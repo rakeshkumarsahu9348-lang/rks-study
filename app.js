@@ -28,7 +28,6 @@ const PAPER_META = {
   paper1: { badge: "UGC NET PAPER 1", title: "UGC NET Paper 1 (General Paper)", fullPlan: "paper1_1m" },
   paper2_odia: { badge: "PAPER 2 • CODE 23", title: "UGC NET Paper 2 — Odia (ଓଡ଼ିଆ)", fullPlan: "paper2_1m" },
   paper2_education: { badge: "PAPER 2 • CODE 09", title: "UGC NET Paper 2 — Education", fullPlan: "paper2_education_1m" },
-  paper2_polsci: { badge: "PAPER 2 • CODE 02", title: "UGC NET Paper 2 — Political Science", fullPlan: "paper2_polsci_1m" },
   paper2_history: { badge: "PAPER 2 • CODE 06", title: "UGC NET Paper 2 — History", fullPlan: "paper2_history_1m" },
   pg_odia: { badge: "CPET PG ENTRANCE", title: "PG Entrance (CPET) — Odia (ଓଡ଼ିଆ)", fullPlan: "pg_1m" },
   pg_polsci: { badge: "CPET PG ENTRANCE", title: "PG Entrance (CPET) — Political Science", fullPlan: "pg_1m" },
@@ -73,18 +72,6 @@ const PAPER_UNITS = {
     { title: "Unit 8: Technology in/for Education", desc: "Instructional Design, MOOCs, OER & E-Learning" },
     { title: "Unit 9: Educational Management & Leadership", desc: "Administration, TQM, Change Management & Quality" },
     { title: "Unit 10: Inclusive Education", desc: "RPWD Act, Diverse Learners, Assistive Tech & Barriers" }
-  ],
-  paper2_polsci: [
-    { title: "Unit 1: Political Theory", desc: "Liberty, Equality, Justice, Rights, Democracy & Power" },
-    { title: "Unit 2: Political Thought", desc: "Plato, Aristotle, Machiavelli, Marx, Rawls" },
-    { title: "Unit 3: Indian Political Thought", desc: "Kautilya, Gandhi, Ambedkar, Tagore, Nehru, Lohia" },
-    { title: "Unit 4: Comparative Political Analysis", desc: "Constitutionalism, Electoral Systems, Social Movements" },
-    { title: "Unit 5: International Relations", desc: "Realism, Liberalism, UN, Globalisation & Security" },
-    { title: "Unit 6: India's Foreign Policy", desc: "NAM, Neighbourhood Policy, Major Powers & Multilateralism" },
-    { title: "Unit 7: Political Institutions in India", desc: "Constitution, Parliament, Judiciary, Federalism" },
-    { title: "Unit 8: Political Processes in India", desc: "Parties, Elections, Caste, Gender & Regionalism" },
-    { title: "Unit 9: Public Administration", desc: "Theories, Organisations, Leadership & Accountability" },
-    { title: "Unit 10: Governance & Public Policy in India", desc: "Panchayati Raj, RTI, Welfare Schemes & E-Governance" }
   ],
   paper2_history: [
     { title: "Unit 1: Negotiating the Sources", desc: "Archaeological, Literary, Pre-History & Harappan" },
@@ -1755,18 +1742,26 @@ function renderPaymentPlanSelector(selectedKey) {
   const keys = Object.keys(PRICING_PLANS).filter(k => PRICING_PLANS[k].group === group);
   document.getElementById("pay-plan-selector").innerHTML = keys.map(k => {
     const p = PRICING_PLANS[k];
+    const mrp = Math.round(p.amount / 0.3);
     const active = k === selectedKey;
     return `
       <button type="button" onclick="renderPaymentPlanSelector('${k}')" class="text-left p-2.5 rounded-2xl border-2 text-xs transition ${active ? 'border-indigo-600 bg-indigo-50 text-indigo-950' : 'border-slate-200 bg-white text-slate-700'}">
-        <div class="font-black text-sm">₹${p.amount}</div>
+        <div class="flex items-center justify-between gap-1">
+          <span class="font-black text-sm text-emerald-700">₹${p.amount}</span>
+          <span class="bg-rose-100 text-rose-700 text-[9px] font-black px-1.5 py-0.5 rounded-md">70% OFF</span>
+        </div>
+        <div class="text-[10px] text-slate-400 line-through font-bold">MRP ₹${mrp}</div>
         <div class="text-[10px] font-bold leading-tight mt-0.5">${escapeHtml(p.validity)}</div>
       </button>
     `;
   }).join("");
+  const selMrp = Math.round(selPlan.amount / 0.3);
   document.getElementById("pay-plan-title").textContent = selPlan.title;
-  document.getElementById("pay-plan-validity").textContent = selPlan.validity;
+  document.getElementById("pay-plan-validity").textContent = `${selPlan.validity} • 🎉 New Year 70% OFF (ନୂତନ ବର୍ଷ ଅଫର୍)`;
+  const mrpEl = document.getElementById("pay-amount-mrp");
+  if (mrpEl) mrpEl.textContent = `₹${selMrp}`;
   document.getElementById("pay-amount-offer").textContent = `₹${selPlan.amount}`;
-  document.getElementById("pay-benefits-box").innerHTML = `<strong>Plan Benefits:</strong> ${escapeHtml(selPlan.desc)}`;
+  document.getElementById("pay-benefits-box").innerHTML = `<strong>Plan Benefits:</strong> ${escapeHtml(selPlan.desc)}<div class="mt-1 text-emerald-800 font-bold">🎉 ନୂତନ ବର୍ଷର ସ୍ୱତନ୍ତ୍ର ଅଫର୍ — ସମସ୍ତ କୋର୍ସ ଉପରେ 70% ରିହାତି!</div>`;
   const upiId = encodeURIComponent(HOSTING_CONFIG.upiId || "8456072626-6@ibl");
   document.getElementById("pay-upi-deeplink").href = `upi://pay?pa=${upiId}&pn=RKS%20study&am=${selPlan.amount}&cu=INR`;
 }
