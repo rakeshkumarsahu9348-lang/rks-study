@@ -758,6 +758,466 @@ let activePlus3Sem = 1;
 let currentPayContext = { planKey: "unit", paperKey: "paper1", unitIndex: 0 };
 let quizState = { questions: [], answers: [], currentIdx: 0, timerSec: 600, timerId: null };
 let authMode = "login";
+const DEVICE_ID_STORAGE_KEY = "rks_study_device_id_v1";
+const LOCAL_LOGIN_LOGS_KEY = "rks_study_login_logs_cache_v1";
+let allLoginLogsList = [];
+let loginLogFilter = "all";
+let loginLogSearch = "";
+let pendingActionAfterLogin = null;
+let adminPollTick = 0;
+
+function requireLogin(msg = "Please Login or Create a Free Account first!", resumeFn = null) {
+  if (currentUser && currentUser.email) return true;
+  pendingActionAfterLogin = typeof resumeFn === "function" ? resumeFn : null;
+  showToast(msg, "🔐");
+  openAuthModal("login");
+  return false;
+}
+
+function getOrCreateDeviceId() {
+  try {
+    let existing = localStorage.getItem(DEVICE_ID_STORAGE_KEY);
+    if (existing && /^DEV-[A-Z0-9-]+$/.test(existing)) return existing;
+    existing = "DEV-" + Math.random().toString(36).slice(2, 6).toUpperCase() + "-" + Date.now().toString(36).slice(-4).toUpperCase();
+    localStorage.setItem(DEVICE_ID_STORAGE_KEY, existing);
+    return existing;
+  } catch {
+    return "DEV-TEMP-" + Math.random().toString(36).slice(2, 6).toUpperCase();
+  }
+}
+
+async function collectDeviceInfo() {
+  const ua = String(navigator.userAgent || "");
+  const platform = String(navigator.platform || "");
+  const uaLow = ua.toLowerCase();
+  const maxTouch = Number(navigator.maxTouchPoints || 0);
+  const screen = (window.screen && window.screen.width && window.screen.height)
+    ? `${window.screen.width}x${window.screen.height}` : "Unknown";
+  let deviceType = "Desktop / Laptop";
+  if (/ipad|tablet|playbook|silk/i.test(ua) || (/android/i.test(ua) && !/mobile/i.test(ua)) || (platform === "MacIntel" && maxTouch > 1)) {
+    deviceType = "Tablet";
+  } else if (/mobi|iphone|ipod|android.*mobile|windows phone|opera mini/i.test(ua)) {
+    deviceType = "Mobile";
+  }
+  let os = "Unknown OS", model = "";
+  const androidM = ua.match(/Android\s+([0-9.]+)/i);
+  const iosM = ua.match(/(?:iPhone|iPad|iPod).*OS\s+([0-9_]+)/i);
+  const winM = ua.match(/Windows NT\s+([0-9.]+)/i);
+  if (androidM) {
+    os = `Android ${androidM[1]}`;
+    const mm = ua.match(/Android\s+[0-9.]+;\s*([^;)]+)/i);
+    if (mm && mm[1]) {
+      const cand = mm[1].replace(/\s*Build\/.*$/i, "").trim();
+      if (cand && cand.toLowerCase() !== "k" && cand.length < 40) model = cand;
+    }
+  } else if (iosM) {
+    os = `iOS ${iosM[1].replace(/_/g, ".")}`;
+    model = /ipad/i.test(ua) ? "iPad" : (/iphone/i.test(ua) ? "iPhone" : "iPod");
+  } else if (winM) {
+    os = winM[1] === "10.0" ? "Windows 10/11" : `Windows (${winM[1]})`;
+    model = "Windows PC";
+  } else if (/CrOS/i.test(ua)) { os = "ChromeOS"; model = "Chromebook"; }
+  else if (/Mac OS X/i.test(ua)) { os = "macOS"; model = "Mac"; }
+  else if (/Linux/i.test(ua)) { os = "Linux"; model = "Linux PC"; }
+  try {
+    if (navigator.userAgentData && navigator.userAgentData.getHighEntropyValues) {
+      const ch = await navigator.userAgentData.getHighEntropyValues(["model", "platform", "platformVersion"]);
+      if (ch && ch.model && String(ch.model).trim()) model = String(ch.model).trim();
+      if (ch && ch.platform === "Windows" && ch.platformVersion) {
+        const maj = parseInt(String(ch.platformVersion).split(".")[0], 10);
+        if (!isNaN(maj)) os = maj >= 13 ? "Windows 11" : "Windows 10";
+      }
+      if (ch && ch.platform === "Android" && ch.platformVersion) {
+        const maj = String(ch.platformVersion).split(".")[0];
+        if (maj && maj !== "0") os = `Android ${maj}`;
+      }
+    }
+  } catch {}
+  if (!model) model = deviceType === "Mobile" ? "Smartphone" : (deviceType === "Tablet" ? "Tablet" : "Desktop / Laptop");
+  let browser = "Browser", bm = null;
+  if ((bm = ua.match(/SamsungBrowser\/([0-9.]+)/i))) browser = `Samsung Internet ${bm[1].split(".")[0]}`;
+  else if ((bm = ua.match(/EdgA?\/([0-9.]+)/i))) browser = `Edge ${bm[1].split(".")[0]}`;
+  else if ((bm = ua.match(/OPR\/([0-9.]+)/i))) browser = `Opera ${bm[1].split(".")[0]}`;
+  else if ((bm = ua.match(/Firefox\/([0-9.]+)/i))) browser = `Firefox ${bm[1].split(".")[0]}`;
+  else if ((bm = ua.match(/Chrome\/([0-9.]+)/i)) && !uaLow.includes("edg")) browser = `Chrome ${bm[1].split(".")[0]}`;
+  else if ((bm = ua.match(/Version\/([0-9.]+).*Safari/i))) browser = `Safari ${bm[1].split(".")[0]}`;
+  else if (uaLow.includes("wv") || uaLow.includes("whatsapp")) browser = "In-App Browser";
+  return {
+    deviceId: getOrCreateDeviceId(),
+    deviceType,
+    deviceModel: model,
+    os,
+    browser,
+    screen,
+    userAgent: ua.slice(0, 220),
+    deviceSummary: `${deviceType} • ${model} • ${os} • ${browser}`
+  };
+}
+
+function mergeLoginLogsLists(listA = [], listB = []) {
+  const map = new Map();
+  [...listB, ...listA].forEach(item => {
+    if (!item || !item.id) return;
+    map.set(item.id, item);
+  });
+  return Array.from(map.values())
+    .sort((a, b) => Number(b.createdAt || 0) - Number(a.createdAt || 0))
+    .slice(0, 300);
+}
+
+function persistLoginLogsLocal() {
+  try {
+    localStorage.setItem(LOCAL_LOGIN_LOGS_KEY, JSON.stringify(allLoginLogsList.slice(0, 250)));
+  } catch {}
+}
+
+function loadLoginLogsLocal() {
+  try {
+    const raw = JSON.parse(localStorage.getItem(LOCAL_LOGIN_LOGS_KEY) || "[]");
+    if (Array.isArray(raw) && raw.length) {
+      allLoginLogsList = mergeLoginLogsLists(allLoginLogsList, raw);
+    }
+  } catch {}
+}
+
+async function recordUserLoginEvent(userObj, eventType = "login", preCollectedDevice = null) {
+  if (!userObj || !userObj.email) return null;
+  const email = userObj.email.trim().toLowerCase();
+  const now = Date.now();
+  const dev = preCollectedDevice || await collectDeviceInfo();
+  const existingDevices = { ...(userObj.devices || {}) };
+  const isNewDeviceForUser = !existingDevices[dev.deviceId];
+  const prevDevCount = Object.keys(existingDevices).length;
+  const prevDevRec = existingDevices[dev.deviceId] || {};
+
+  existingDevices[dev.deviceId] = {
+    deviceId: dev.deviceId,
+    deviceType: dev.deviceType,
+    deviceModel: dev.deviceModel,
+    os: dev.os,
+    browser: dev.browser,
+    screen: dev.screen,
+    deviceSummary: dev.deviceSummary,
+    firstLoginAt: prevDevRec.firstLoginAt || now,
+    lastLoginAt: now,
+    loginCount: Number(prevDevRec.loginCount || 0) + 1
+  };
+
+  userObj.devices = existingDevices;
+  userObj.lastDevice = {
+    deviceId: dev.deviceId,
+    deviceType: dev.deviceType,
+    deviceModel: dev.deviceModel,
+    os: dev.os,
+    browser: dev.browser,
+    screen: dev.screen,
+    deviceSummary: dev.deviceSummary
+  };
+  userObj.lastLoginAt = now;
+  userObj.lastSeenAt = now;
+  userObj.loginCount = Number(userObj.loginCount || 0) + 1;
+
+  const logId = `log_${now}_${Math.random().toString(36).slice(2, 6)}`;
+  const logEntry = {
+    id: logId,
+    email,
+    name: userObj.name || email,
+    isAdmin: !!userObj.isAdmin,
+    eventType,
+    deviceId: dev.deviceId,
+    deviceType: dev.deviceType,
+    deviceModel: dev.deviceModel,
+    os: dev.os,
+    browser: dev.browser,
+    screen: dev.screen,
+    deviceSummary: dev.deviceSummary,
+    userAgent: dev.userAgent,
+    createdAt: now
+  };
+
+  allLoginLogsList = mergeLoginLogsLists([logEntry], allLoginLogsList);
+  persistLoginLogsLocal();
+
+  if (isCloudReady && db && window._FB_SDK) {
+    try {
+      await window._FB_SDK.setDoc(cloudDocRef("login_logs", logId), logEntry);
+    } catch {}
+    if (!userObj.isAdmin) {
+      try {
+        await window._FB_SDK.setDoc(cloudDocRef("users", email), {
+          email,
+          name: userObj.name || email,
+          devices: userObj.devices,
+          lastDevice: userObj.lastDevice,
+          lastLoginAt: userObj.lastLoginAt,
+          lastSeenAt: userObj.lastSeenAt,
+          loginCount: userObj.loginCount
+        }, { merge: true });
+      } catch {}
+      if (eventType === "signup" || (isNewDeviceForUser && prevDevCount >= 1)) {
+        const nid = `notif_dev_${now}_${Math.random().toString(36).slice(2, 5)}`;
+        const nText = eventType === "signup"
+          ? `🆕 New Signup: ${userObj.name || email} (${email}) — ${dev.deviceSummary} [${dev.deviceId}]`
+          : `⚠️ Multi-Device Login: ${userObj.name || email} (${email}) logged in on NEW device #${prevDevCount + 1}: ${dev.deviceSummary} [${dev.deviceId}]`;
+        const nObj = { id: nid, text: nText, createdAt: now, read: false };
+        allNotifsList = [nObj, ...allNotifsList.filter(x => x.id !== nid)];
+        persistLocalPaymentsAndNotifs();
+        try { await window._FB_SDK.setDoc(cloudDocRef("notifs", nid), nObj); } catch {}
+      }
+    }
+  }
+  return logEntry;
+}
+
+function computeEmailDeviceStats() {
+  const byEmail = {};
+  const addDevice = (email, name, isAdmin, devObj, ts) => {
+    const em = String(email || "").trim().toLowerCase();
+    if (!em) return;
+    if (!byEmail[em]) byEmail[em] = { email: em, name: name || em, isAdmin: !!isAdmin, devices: {}, lastLoginAt: 0 };
+    if (name && byEmail[em].name === em) byEmail[em].name = name;
+    if (isAdmin) byEmail[em].isAdmin = true;
+    const did = devObj && devObj.deviceId ? devObj.deviceId : "";
+    if (did) {
+      const prev = byEmail[em].devices[did] || {};
+      byEmail[em].devices[did] = {
+        deviceId: did,
+        deviceSummary: devObj.deviceSummary || prev.deviceSummary || `${devObj.deviceType || "Device"} • ${devObj.os || ""} • ${devObj.browser || ""}`,
+        lastLoginAt: Math.max(Number(prev.lastLoginAt || 0), Number(ts || devObj.lastLoginAt || 0))
+      };
+    }
+    byEmail[em].lastLoginAt = Math.max(byEmail[em].lastLoginAt, Number(ts || 0));
+  };
+
+  Object.values(allUsersMap || {}).forEach(u => {
+    if (!u || !u.email) return;
+    const em = u.email.toLowerCase();
+    const isAdm = !!u.isAdmin || em === ADMIN_EMAIL.toLowerCase();
+    if (u.devices && typeof u.devices === "object") {
+      Object.values(u.devices).forEach(d => addDevice(em, u.name, isAdm, d, d.lastLoginAt || u.lastLoginAt));
+    } else {
+      addDevice(em, u.name, isAdm, u.lastDevice || null, u.lastLoginAt);
+    }
+  });
+
+  allLoginLogsList.forEach(l => {
+    if (!l || !l.email) return;
+    addDevice(l.email, l.name, l.isAdmin, l, l.createdAt);
+  });
+
+  return byEmail;
+}
+
+async function syncCurrentUserFromCloud() {
+  if (!currentUser || !currentUser.email || currentUser.isAdmin) return;
+  if (!isCloudReady || !db || !window._FB_SDK) return;
+  try {
+    const em = currentUser.email.toLowerCase();
+    const snap = await window._FB_SDK.getDoc(cloudDocRef("users", em));
+    if (snap.exists()) {
+      currentUser = mergeUserRecords(currentUser, snap.data());
+      currentUser.email = em;
+      currentUser.isAdmin = false;
+      setHistoryMap = { ...(currentUser.setHistory || {}) };
+      allUsersMap[em] = currentUser;
+      saveSessionToMemory();
+      persistLocalPaymentsAndNotifs();
+      updateUserNavUI();
+    }
+  } catch {}
+}
+
+async function refreshAdminUsersFromCloud() {
+  if (!currentUser || !currentUser.isAdmin) return;
+  if (isCloudReady && db && window._FB_SDK) {
+    try {
+      const uSnap = await window._FB_SDK.getDocs(cloudColRef("users"));
+      uSnap.forEach(d => {
+        const data = d.data() || {};
+        const em = String(data.email || d.id || "").trim().toLowerCase();
+        if (!em) return;
+        allUsersMap[em] = mergeUserRecords(allUsersMap[em] || {}, { ...data, email: em });
+      });
+      persistLocalPaymentsAndNotifs();
+    } catch {}
+  }
+}
+
+async function refreshAdminLoginLogs(showMsg = false) {
+  if (!currentUser || !currentUser.isAdmin) return;
+  loadLoginLogsLocal();
+  if (isCloudReady && db && window._FB_SDK) {
+    await refreshAdminUsersFromCloud();
+    try {
+      const lSnap = await window._FB_SDK.getDocs(cloudColRef("login_logs"));
+      const fetched = [];
+      lSnap.forEach(d => fetched.push({ id: d.id, ...d.data() }));
+      if (fetched.length) {
+        allLoginLogsList = mergeLoginLogsLists(fetched, allLoginLogsList);
+        persistLoginLogsLocal();
+      }
+    } catch {}
+  }
+  renderAdminLoginLogs();
+  if (activeViewId === "view-admin") renderAdminUsers();
+  if (showMsg) showToast(isCloudReady ? "📱 Login & Device logs synced!" : "Local device logs refreshed!", "🔄");
+}
+
+function setLoginLogFilter(filter) {
+  loginLogFilter = filter;
+  ["all", "today", "multi", "signup", "mobile", "desktop"].forEach(f => {
+    const btn = document.getElementById(`dev-filter-${f}`);
+    if (btn) btn.classList.toggle("active", f === filter);
+  });
+  renderAdminLoginLogs();
+}
+
+function onLoginLogSearchInput(val) {
+  loginLogSearch = String(val || "").trim().toLowerCase();
+  renderAdminLoginLogs();
+}
+
+function filterLogsByEmail(email) {
+  const inp = document.getElementById("admin-login-search");
+  if (inp) inp.value = email;
+  loginLogSearch = String(email || "").trim().toLowerCase();
+  setLoginLogFilter("all");
+}
+
+function renderAdminLoginLogs() {
+  const listEl = document.getElementById("admin-login-logs-list");
+  if (!listEl) return;
+  const emailStats = computeEmailDeviceStats();
+  const studentEntries = Object.values(emailStats).filter(e => !e.isAdmin);
+  const multiEntries = studentEntries.filter(e => Object.keys(e.devices).length >= 2);
+  const multiEmails = new Set(multiEntries.map(e => e.email));
+
+  const todayStart = new Date();
+  todayStart.setHours(0, 0, 0, 0);
+  const todayMs = todayStart.getTime();
+  const todayLogins = allLoginLogsList.filter(l => Number(l.createdAt || 0) >= todayMs).length;
+
+  const setElText = (id, v) => { const el = document.getElementById(id); if (el) el.textContent = String(v); };
+  setElText("dev-stat-students", studentEntries.length);
+  setElText("dev-stat-logins", allLoginLogsList.length);
+  setElText("dev-stat-today", todayLogins);
+  setElText("dev-stat-multi", multiEntries.length);
+
+  const alertBox = document.getElementById("admin-multidevice-alerts");
+  if (alertBox) {
+    if (multiEntries.length > 0) {
+      alertBox.classList.remove("hidden");
+      alertBox.innerHTML = `
+        <div class="bg-rose-50 border-2 border-rose-300 rounded-2xl p-3.5 space-y-2">
+          <div class="text-xs font-black text-rose-900">⚠️ Multi-Device Alerts (${multiEntries.length} Student Email(s))</div>
+          <div class="space-y-1.5">
+            ${multiEntries.slice(0, 10).map(m => {
+              const devs = Object.values(m.devices);
+              const safeEmail = escapeHtml(m.email);
+              return `
+                <div class="bg-white border border-rose-200 rounded-xl px-3 py-2 flex flex-wrap items-center justify-between gap-2 text-[11px]">
+                  <div class="min-w-0">
+                    <span class="font-black text-slate-900">${escapeHtml(m.name)}</span>
+                    <span class="text-rose-700 font-bold break-all"> (${safeEmail})</span>
+                    <span class="ml-1 bg-rose-600 text-white text-[9px] font-black px-2 py-0.5 rounded-full">${devs.length} Devices</span>
+                    <div class="text-[10px] text-slate-600 mt-0.5">${devs.map(d => escapeHtml(d.deviceSummary)).join(" &nbsp;|&nbsp; ")}</div>
+                  </div>
+                  <button type="button" onclick="filterLogsByEmail('${escJsAttr(m.email)}')" class="bg-rose-100 hover:bg-rose-200 text-rose-900 font-black px-2.5 py-1 rounded-lg text-[10px] shrink-0">View Logs</button>
+                </div>
+              `;
+            }).join("")}
+          </div>
+        </div>
+      `;
+    } else {
+      alertBox.classList.add("hidden");
+      alertBox.innerHTML = "";
+    }
+  }
+
+  let rows = [...allLoginLogsList];
+  if (loginLogFilter === "today") rows = rows.filter(r => Number(r.createdAt || 0) >= todayMs);
+  else if (loginLogFilter === "multi") rows = rows.filter(r => multiEmails.has(String(r.email || "").toLowerCase()));
+  else if (loginLogFilter === "signup") rows = rows.filter(r => r.eventType === "signup");
+  else if (loginLogFilter === "mobile") rows = rows.filter(r => /mobile|tablet/i.test(String(r.deviceType || "")));
+  else if (loginLogFilter === "desktop") rows = rows.filter(r => /desktop|laptop/i.test(String(r.deviceType || "")));
+
+  if (loginLogSearch) {
+    rows = rows.filter(r => [
+      r.email, r.name, r.deviceType, r.deviceModel, r.os, r.browser, r.deviceId, r.screen, r.eventType
+    ].some(v => String(v || "").toLowerCase().includes(loginLogSearch)));
+  }
+
+  if (!rows.length) {
+    listEl.innerHTML = '<div class="text-xs text-slate-500 text-center py-6 bg-slate-50 border border-slate-200 rounded-2xl">Abhi is filter mein koi login/device record nahi hai.</div>';
+    return;
+  }
+
+  listEl.innerHTML = rows.map(r => {
+    const em = String(r.email || "").toLowerCase();
+    const isMulti = !r.isAdmin && multiEmails.has(em);
+    const devCount = (emailStats[em] && Object.keys(emailStats[em].devices).length) || 1;
+    const isMob = /mobile/i.test(String(r.deviceType || ""));
+    const isTab = /tablet/i.test(String(r.deviceType || ""));
+    const devIcon = isMob ? "📱" : (isTab ? "📲" : "💻");
+    const badgeCls = r.isAdmin
+      ? "bg-slate-900 text-amber-300"
+      : (r.eventType === "signup" ? "bg-emerald-100 text-emerald-800" : "bg-sky-100 text-sky-900");
+    const badgeTxt = r.isAdmin ? "ADMIN" : (r.eventType === "signup" ? "SIGNUP" : "LOGIN");
+    return `
+      <div class="bg-white border ${isMulti ? 'border-rose-300' : 'border-sky-200'} rounded-2xl p-3.5 flex flex-col sm:flex-row sm:items-center justify-between gap-2 text-xs shadow-sm">
+        <div class="min-w-0 space-y-1">
+          <div class="flex flex-wrap items-center gap-1.5">
+            <span class="${badgeCls} text-[9px] font-black px-2 py-0.5 rounded-full uppercase">${badgeTxt}</span>
+            <span class="font-black text-slate-900">${escapeHtml(r.name || "Student")}</span>
+            <span class="text-indigo-700 font-bold break-all">(${escapeHtml(r.email)})</span>
+            ${isMulti ? `<span class="bg-rose-600 text-white text-[9px] font-black px-2 py-0.5 rounded-full">⚠️ ${devCount} Devices</span>` : ""}
+          </div>
+          <div class="text-slate-700 font-semibold">${devIcon} ${escapeHtml(r.deviceSummary || `${r.deviceType} • ${r.os} • ${r.browser}`)}</div>
+          <div class="flex flex-wrap gap-x-3 gap-y-0.5 text-[10px] text-slate-500 font-mono">
+            <span>ID: <strong>${escapeHtml(r.deviceId || "N/A")}</strong></span>
+            <span>Screen: ${escapeHtml(r.screen || "Unknown")}</span>
+          </div>
+        </div>
+        <div class="text-[10px] font-bold text-slate-500 shrink-0 sm:text-right">
+          <div>${new Date(r.createdAt || Date.now()).toLocaleDateString()}</div>
+          <div>${new Date(r.createdAt || Date.now()).toLocaleTimeString()}</div>
+        </div>
+      </div>
+    `;
+  }).join("");
+}
+
+function exportLoginLogsCsv() {
+  if (!allLoginLogsList.length) {
+    showToast("No login logs to export yet.", "ℹ️");
+    return;
+  }
+  const csvEsc = (val) => `"${String(val == null ? "" : val).replace(/"/g, '""').replace(/[\r\n]+/g, " ")}"`;
+  const headers = ["Date Time", "Event", "Role", "Name", "Email", "Device Type", "Model", "OS", "Browser", "Screen", "Device ID"];
+  const lines = [headers.map(csvEsc).join(",")];
+  allLoginLogsList.forEach(r => {
+    lines.push([
+      new Date(r.createdAt || Date.now()).toLocaleString(),
+      r.eventType || "login",
+      r.isAdmin ? "ADMIN" : "STUDENT",
+      r.name || "",
+      r.email || "",
+      r.deviceType || "",
+      r.deviceModel || "",
+      r.os || "",
+      r.browser || "",
+      r.screen || "",
+      r.deviceId || ""
+    ].map(csvEsc).join(","));
+  });
+  const blob = new Blob([lines.join("\n")], { type: "text/csv;charset=utf-8;" });
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(blob);
+  a.download = `rks_study_login_device_logs_${Date.now()}.csv`;
+  a.click();
+  showToast("Login & Device Logs CSV exported!", "⬇️");
+}
 
 // 5. UTILITIES & TOAST
 function escapeHtml(str) {
@@ -767,6 +1227,13 @@ function escapeHtml(str) {
     .replace(/>/g, "&gt;")
     .replace(/"/g, "&quot;")
     .replace(/'/g, "&#39;");
+}
+
+function escJsAttr(str) {
+  return escapeHtml(String(str == null ? "" : str)
+    .replace(/\\/g, "\\\\")
+    .replace(/'/g, "\\'")
+    .replace(/\r?\n/g, " "));
 }
 
 let toastTimer = null;
@@ -813,6 +1280,9 @@ const ALL_VIEWS = [
 let isHandlingPopState = false;
 
 function showView(viewId, pushToHistory = true) {
+  if (viewId !== "view-dashboard" && !requireLogin("Please Login or Create a Free Account first!")) {
+    return;
+  }
   ALL_VIEWS.forEach(id => {
     const el = document.getElementById(id);
     if (el) el.classList.toggle("hidden", id !== viewId);
@@ -957,7 +1427,8 @@ function openAuthModal(mode = "login") {
   m.classList.add("flex");
 }
 
-function closeAuthModal() {
+function closeAuthModal(keepPending = false) {
+  if (!keepPending) pendingActionAfterLogin = null;
   const m = document.getElementById("auth-modal");
   m.classList.add("hidden");
   m.classList.remove("flex");
@@ -982,11 +1453,26 @@ function mergeUserRecords(baseRec = {}, incomingRec = {}) {
     mergedUnlocks[k] = Math.max(Number(mergedUnlocks[k] || 0), Number(v || 0));
   });
   const mergedHistory = { ...(baseRec.setHistory || {}), ...(incomingRec.setHistory || {}) };
+  const mergedDevices = { ...(baseRec.devices || {}) };
+  Object.entries(incomingRec.devices || {}).forEach(([did, d]) => {
+    if (!d || typeof d !== "object") return;
+    const prev = mergedDevices[did] || {};
+    mergedDevices[did] = {
+      ...prev,
+      ...d,
+      firstLoginAt: (prev.firstLoginAt && d.firstLoginAt) ? Math.min(prev.firstLoginAt, d.firstLoginAt) : (prev.firstLoginAt || d.firstLoginAt || 0),
+      lastLoginAt: Math.max(Number(prev.lastLoginAt || 0), Number(d.lastLoginAt || 0)),
+      loginCount: Math.max(Number(prev.loginCount || 0), Number(d.loginCount || 0))
+    };
+  });
   return {
     ...baseRec,
     ...incomingRec,
     unlocks: mergedUnlocks,
-    setHistory: mergedHistory
+    setHistory: mergedHistory,
+    devices: mergedDevices,
+    lastLoginAt: Math.max(Number(baseRec.lastLoginAt || 0), Number(incomingRec.lastLoginAt || 0)),
+    loginCount: Math.max(Number(baseRec.loginCount || 0), Number(incomingRec.loginCount || 0))
   };
 }
 
@@ -1060,11 +1546,22 @@ function updateUserNavUI() {
 function logoutUser() {
   currentUser = null;
   setHistoryMap = {};
+  pendingActionAfterLogin = null;
+  if (adminPollTimer) { clearInterval(adminPollTimer); adminPollTimer = null; }
   try {
     sessionStorage.removeItem(SESSION_STORAGE_KEY);
     localStorage.removeItem(LOCAL_USER_BACKUP_KEY);
     window.name = "";
   } catch {}
+  ["chse-syllabus-modal", "pdf-reader-modal", "payment-modal", "admin-pdf-upload-modal", "live-payment-popup"].forEach(id => {
+    const el = document.getElementById(id);
+    if (el) { el.classList.add("hidden"); el.classList.remove("flex"); }
+  });
+  const frame = document.getElementById("pdf-reader-frame");
+  if (frame) frame.src = "";
+  const aiDrawer = document.getElementById("ai-drawer");
+  if (aiDrawer) { aiDrawer.classList.add("hidden"); aiDrawer.classList.remove("flex"); }
+  clearAIChat();
   updateUserNavUI();
   checkAdminLivePayments();
   goHome();
@@ -1109,14 +1606,20 @@ async function handleAuthSubmit(ev) {
       return;
     }
     delete failedLoginAttempts[email];
-    currentUser = { email, name: "Rakesh Kumar Sahu", isAdmin: true, unlocks: {}, setHistory: {} };
+    const adminResume = pendingActionAfterLogin;
+    pendingActionAfterLogin = null;
+    const admDev = await collectDeviceInfo();
+    currentUser = { email, name: "Rakesh Kumar Sahu", isAdmin: true, unlocks: {}, setHistory: {}, devices: {} };
+    await recordUserLoginEvent(currentUser, "login", admDev);
     saveSessionToMemory();
     updateUserNavUI();
-    closeAuthModal();
+    closeAuthModal(true);
     startAdminLivePolling();
     await refreshPaymentsFromCloud(false);
+    await refreshAdminLoginLogs(false);
     checkAdminLivePayments();
     showToast("Welcome back, Rakesh Sir (Admin)!", "🛡️");
+    if (typeof adminResume === "function") adminResume();
     return;
   }
 
@@ -1147,12 +1650,19 @@ async function handleAuthSubmit(ev) {
       return;
     }
     delete failedLoginAttempts[email];
+    const loginResume = pendingActionAfterLogin;
+    pendingActionAfterLogin = null;
+    const stuDev = await collectDeviceInfo();
     currentUser = mergeUserRecords(existingRec, { email, isAdmin: false });
+    await recordUserLoginEvent(currentUser, "login", stuDev);
+    allUsersMap[email] = currentUser;
+    persistLocalPaymentsAndNotifs();
     setHistoryMap = { ...(currentUser.setHistory || {}) };
     saveSessionToMemory();
     updateUserNavUI();
-    closeAuthModal();
+    closeAuthModal(true);
     showToast(`Welcome back, ${currentUser.name || email}!`, "✅");
+    if (typeof loginResume === "function") loginResume();
     return;
   }
 
@@ -1174,6 +1684,9 @@ async function handleAuthSubmit(ev) {
     return;
   }
 
+  const signupResume = pendingActionAfterLogin;
+  pendingActionAfterLogin = null;
+  const regDev = await collectDeviceInfo();
   const newUser = mergeUserRecords(existingRec || {}, {
     email,
     name: nameVal,
@@ -1181,14 +1694,16 @@ async function handleAuthSubmit(ev) {
     isAdmin: false,
     createdAt: Date.now(),
     unlocks: (existingRec && existingRec.unlocks) || {},
-    setHistory: (existingRec && existingRec.setHistory) || {}
+    setHistory: (existingRec && existingRec.setHistory) || {},
+    devices: (existingRec && existingRec.devices) || {}
   });
+  await recordUserLoginEvent(newUser, "signup", regDev);
   allUsersMap[email] = newUser;
   persistLocalPaymentsAndNotifs();
 
   if (isCloudReady && db && window._FB_SDK) {
     try {
-      await window._FB_SDK.setDoc(cloudDocRef("users", email), newUser);
+      await window._FB_SDK.setDoc(cloudDocRef("users", email), newUser, { merge: true });
     } catch {}
     try {
       if (auth && window._FB_SDK.createUserWithEmailAndPassword) {
@@ -1204,8 +1719,9 @@ async function handleAuthSubmit(ev) {
   setHistoryMap = { ...(currentUser.setHistory || {}) };
   saveSessionToMemory();
   updateUserNavUI();
-  closeAuthModal();
+  closeAuthModal(true);
   showToast(`Account created! Welcome, ${nameVal}!`, "🎉");
+  if (typeof signupResume === "function") signupResume();
 }
 
 // 8. ACCESS / SUBSCRIPTION CHECKS
@@ -1294,6 +1810,7 @@ async function loadExternalUnitJson(paperKey, unitIndex, force = false) {
 
 // 10. PAPER HUBS, UNIT SETS & QUIZ ENGINE
 function openPaperHub(paperKey) {
+  if (!requireLogin("Please Login first to access UGC NET courses!", () => openPaperHub(paperKey))) return;
   activePaperKey = paperKey;
   if (paperKey.startsWith("pg_")) { openPgHub(paperKey); return; }
   if (paperKey === "bed_odisha") { openBedHub(); return; }
@@ -1334,6 +1851,7 @@ function backToPaperHub() {
 }
 
 async function openUnitSets(paperKey, unitIndex) {
+  if (!requireLogin("Please Login first to view Practice Sets & PDFs!", () => openUnitSets(paperKey, unitIndex))) return;
   activePaperKey = paperKey;
   activeUnitIndex = unitIndex;
   const u = (PAPER_UNITS[paperKey] || [])[unitIndex] || { title: `Unit ${unitIndex + 1}` };
@@ -1375,11 +1893,7 @@ async function openUnitSets(paperKey, unitIndex) {
 }
 
 function startQuizSet(setNum) {
-  if (!currentUser) {
-    showToast("Please Login first to attempt Practice Set 1 (FREE)!", "🔐");
-    openAuthModal("login");
-    return;
-  }
+  if (!requireLogin("Please Login first to attempt any Practice Set (Set 1 FREE)!", () => startQuizSet(setNum))) return;
   const unlocked = isUnitUnlocked(activePaperKey, activeUnitIndex);
   if (setNum > 1 && !unlocked) {
     openPaymentModal("unit", activePaperKey, activeUnitIndex);
@@ -1411,6 +1925,11 @@ function startQuizSet(setNum) {
   document.getElementById("quiz-header-title").textContent = `Practice Set ${setNum}`;
   renderQuizQuestion();
   showView("view-quiz");
+  try {
+    if (document.activeElement && document.activeElement.blur) document.activeElement.blur();
+    const sel = window.getSelection && window.getSelection();
+    if (sel && sel.removeAllRanges) sel.removeAllRanges();
+  } catch {}
   if (quizState.timerId) clearInterval(quizState.timerId);
   quizState.timerId = setInterval(() => {
     quizState.timerSec--;
@@ -1437,16 +1956,47 @@ function renderQuizQuestion() {
     pBox.classList.add("hidden");
   }
   document.getElementById("quiz-q-text").innerHTML = escapeHtml(qObj.q).replace(/\n/g, "<br>");
-  const chosen = quizState.answers[idx];
+  const chosen = Number.isInteger(quizState.answers[idx]) ? quizState.answers[idx] : -1;
   document.getElementById("quiz-options").innerHTML = (qObj.opts || []).map((opt, oi) => `
-    <button onclick="selectQuizOption(${oi})" class="w-full text-left p-3.5 rounded-2xl border-2 text-xs sm:text-sm font-semibold transition ${chosen === oi ? 'border-sky-600 bg-sky-50 text-sky-950' : 'border-slate-200 bg-white hover:border-sky-300 text-slate-800'}">
-      <span class="inline-flex w-6 h-6 rounded-lg ${chosen === oi ? 'bg-sky-600 text-white' : 'bg-slate-100 text-slate-700'} items-center justify-center font-black text-xs mr-2">${String.fromCharCode(65 + oi)}</span>
-      ${escapeHtml(opt)}
+    <button type="button" onclick="this.blur(); selectQuizOption(${oi})" class="quiz-opt-btn text-xs sm:text-sm font-semibold ${chosen === oi ? 'is-selected' : ''}">
+      <span class="quiz-opt-badge">${String.fromCharCode(65 + oi)}</span>
+      <span class="flex-1 break-words">${escapeHtml(opt)}</span>
+      <span class="quiz-opt-check" aria-hidden="true">✓</span>
     </button>
   `).join("");
 
+  try {
+    const sel = window.getSelection && window.getSelection();
+    if (sel && sel.removeAllRanges) sel.removeAllRanges();
+    const quizSection = document.getElementById("view-quiz");
+    if (document.activeElement && document.activeElement.blur && quizSection && quizSection.contains(document.activeElement)) {
+      document.activeElement.blur();
+    }
+  } catch {}
+
+  const totalQ = quizState.questions.length;
+  const isFirst = idx === 0;
+  const isLast = idx >= totalQ - 1;
+  const prevBtn = document.getElementById("quiz-prev-btn");
+  const nextBtn = document.getElementById("quiz-next-btn");
+  const submitBtn = document.getElementById("quiz-submit-btn");
+  if (prevBtn) {
+    prevBtn.disabled = isFirst;
+    prevBtn.classList.toggle("opacity-45", isFirst);
+    prevBtn.classList.toggle("cursor-not-allowed", isFirst);
+  }
+  if (nextBtn) nextBtn.classList.toggle("hidden", isLast);
+  if (submitBtn) submitBtn.classList.toggle("hidden", !isLast);
+  const ansCount = quizState.answers.filter(a => Number.isInteger(a) && a >= 0).length;
+  const progEl = document.getElementById("quiz-progress-note");
+  if (progEl) {
+    progEl.textContent = isLast
+      ? `Answered: ${ansCount} / ${totalQ} • Set complete! Neeche Submit Test par click karein.`
+      : `Answered: ${ansCount} / ${totalQ}`;
+  }
+
   document.getElementById("quiz-palette").innerHTML = quizState.questions.map((_, i) => `
-    <button onclick="jumpQuizQ(${i})" class="h-9 rounded-xl font-black text-xs border ${i === idx ? 'bg-sky-600 text-white border-sky-700' : (quizState.answers[i] >= 0 ? 'bg-emerald-100 text-emerald-800 border-emerald-300' : 'bg-white text-slate-700 border-slate-200')}">${i + 1}</button>
+    <button type="button" onclick="this.blur(); jumpQuizQ(${i})" class="h-9 rounded-xl font-black text-xs border ${i === idx ? 'bg-sky-600 text-white border-sky-700' : (quizState.answers[i] >= 0 ? 'bg-emerald-100 text-emerald-800 border-emerald-300' : 'bg-white text-slate-700 border-slate-200')}">${i + 1}</button>
   `).join("");
 }
 
@@ -1481,7 +2031,7 @@ async function submitQuiz(auto = false) {
     saveSessionToMemory();
     persistLocalPaymentsAndNotifs();
     if (isCloudReady && db && window._FB_SDK && !currentUser.isAdmin) {
-      try { await window._FB_SDK.setDoc(cloudDocRef("users", currentUser.email.toLowerCase()), currentUser); } catch {}
+      try { await window._FB_SDK.setDoc(cloudDocRef("users", currentUser.email.toLowerCase()), currentUser, { merge: true }); } catch {}
     }
   }
   renderQuizResult(histObj);
@@ -1510,11 +2060,13 @@ function renderQuizResult(hist) {
 
 // 11. +2 ARTS, +3, PG CPET & B.ED HUBS
 function openPlus2Hub() {
+  if (!requireLogin("Please Login first to access CHSE +2 Arts (FREE)!", () => openPlus2Hub())) return;
   selectPlus2Year(activePlus2Year);
   showView("view-plus2-hub");
 }
 
 function selectPlus2Year(yr) {
+  if (!requireLogin("Please Login first to access CHSE +2 Arts!", () => selectPlus2Year(yr))) return;
   activePlus2Year = yr;
   document.getElementById("plus2-card-y1").classList.toggle("border-sky-500", yr === "year1");
   document.getElementById("plus2-card-y2").classList.toggle("border-emerald-500", yr === "year2");
@@ -1531,6 +2083,7 @@ function selectPlus2Year(yr) {
 
 let activeChseModalCtx = { yr: "", subjId: "" };
 function openChseSubjectModal(yr, subjId) {
+  if (!requireLogin("Please Login first to view Books, Q&A & PDFs!", () => openChseSubjectModal(yr, subjId))) return;
   activeChseModalCtx = { yr, subjId };
   const subj = (CHSE_PLUS2_DATA[yr] || []).find(x => x.id === subjId);
   if (!subj) return;
@@ -1548,7 +2101,7 @@ function openChseSubjectModal(yr, subjId) {
           <div class="flex flex-wrap items-center justify-between gap-2">
             <div class="text-xs font-extrabold text-slate-900">📌 ${escapeHtml(tName)}</div>
             <div class="flex items-center gap-1.5">
-              ${isAdm ? `<button type="button" onclick="openUniversalPdfUpload('${topicKey}', '${escapeHtml(subj.name + " • " + u.title + " • " + tName).replace(/'/g, "\'")}')" class="btn-3d bg-emerald-600 text-white font-black text-[10px] px-2.5 py-1 rounded-lg">➕ PDF</button>` : ""}
+              ${isAdm ? `<button type="button" onclick="openUniversalPdfUpload('${escJsAttr(topicKey)}', '${escJsAttr(subj.name + " • " + u.title + " • " + tName)}')" class="btn-3d bg-emerald-600 text-white font-black text-[10px] px-2.5 py-1 rounded-lg">➕ PDF</button>` : ""}
             </div>
           </div>
           ${tPdfs.length ? `<div class="grid sm:grid-cols-2 gap-1.5">${buildPdfCardsHtml(topicKey, tPdfs)}</div>` : `<div class="text-[10px] text-slate-400">Is topic ka PDF abhi upload nahi hua hai.</div>`}
@@ -1560,7 +2113,7 @@ function openChseSubjectModal(yr, subjId) {
       <div class="bg-indigo-50/60 border border-indigo-200 rounded-2xl p-4 space-y-3">
         <div class="flex flex-wrap items-center justify-between gap-2">
           <div class="text-xs sm:text-sm font-black text-indigo-950">${escapeHtml(u.title)}</div>
-          ${isAdm ? `<button type="button" onclick="openUniversalPdfUpload('${unitKey}', '${escapeHtml(subj.name + " • " + u.title).replace(/'/g, "\'")}')" class="btn-3d bg-indigo-600 text-white font-black text-[10px] px-2.5 py-1 rounded-lg">➕ Unit PDF</button>` : ""}
+          ${isAdm ? `<button type="button" onclick="openUniversalPdfUpload('${escJsAttr(unitKey)}', '${escJsAttr(subj.name + " • " + u.title)}')" class="btn-3d bg-indigo-600 text-white font-black text-[10px] px-2.5 py-1 rounded-lg">➕ Unit PDF</button>` : ""}
         </div>
         ${uPdfs.length ? `<div class="grid sm:grid-cols-2 gap-2">${buildPdfCardsHtml(unitKey, uPdfs)}</div>` : ""}
         <div class="space-y-2">${topicsHtml}</div>
@@ -1579,7 +2132,7 @@ function openChseSubjectModal(yr, subjId) {
     <div class="bg-emerald-50/70 border border-emerald-200 rounded-2xl p-3.5 space-y-2">
       <div class="flex flex-wrap items-center justify-between gap-2">
         <div class="text-xs font-black text-emerald-900">📄 Full Book / Subject PDFs (${mergedPdfs.length})</div>
-        ${isAdm ? `<button type="button" onclick="openUniversalPdfUpload('${subjId}', '${escapeHtml(subj.name).replace(/'/g, "\'")}')" class="btn-3d bg-emerald-600 text-white font-black text-[11px] px-3 py-1 rounded-xl">➕ Upload Subject PDF</button>` : ""}
+        ${isAdm ? `<button type="button" onclick="openUniversalPdfUpload('${escJsAttr(subjId)}', '${escJsAttr(subj.name)}')" class="btn-3d bg-emerald-600 text-white font-black text-[11px] px-3 py-1 rounded-xl">➕ Upload Subject PDF</button>` : ""}
       </div>
       <div class="grid sm:grid-cols-2 gap-2">${buildPdfCardsHtml(subjId, mergedPdfs)}</div>
     </div>
@@ -1598,6 +2151,7 @@ function closeChseSyllabusModal() {
 }
 
 function openPlus3Hub() {
+  if (!requireLogin("Please Login first to access +3 Graduation courses!", () => openPlus3Hub())) return;
   renderPlus3Hub();
   showView("view-plus3-hub");
 }
@@ -1618,7 +2172,7 @@ function renderPlus3Hub() {
   const units = [...baseUnits, ...(plus3CustomUnits[customKey] || [])];
   const unlocked = isPlus3Unlocked();
   document.getElementById("plus3-units-grid").innerHTML = units.map((ut, idx) => `
-    <div onclick="openPlus3UnitContent('${customKey}_u${idx}', '${escapeHtml(ut)}')" class="card-3d cursor-pointer rounded-2xl p-4 space-y-2">
+    <div onclick="openPlus3UnitContent('${escJsAttr(customKey + '_u' + idx)}', '${escJsAttr(ut)}')" class="card-3d cursor-pointer rounded-2xl p-4 space-y-2">
       <div class="flex items-center justify-between"><span class="text-[10px] font-black text-indigo-700 uppercase">SEM ${activePlus3Sem}</span><span class="text-xs">${unlocked || idx === 0 ? '🔓' : '🔒'}</span></div>
       <div class="text-sm font-black text-slate-900">${escapeHtml(ut)}</div>
       <div class="text-[11px] font-bold text-sky-700">Notes, Q&amp;A &amp; PDFs &rarr;</div>
@@ -1628,6 +2182,7 @@ function renderPlus3Hub() {
 
 let activePlus3ModalCtx = { unitKey: "", title: "" };
 function openPlus3UnitContent(unitKey, title) {
+  if (!requireLogin("Please Login first to view +3 Unit Notes & PDFs!", () => openPlus3UnitContent(unitKey, title))) return;
   if (!isPlus3Unlocked() && !unitKey.endsWith("_u0")) {
     openPaymentModal("plus3_1m", "plus3");
     return;
@@ -1641,7 +2196,7 @@ function openPlus3UnitContent(unitKey, title) {
     <div class="bg-emerald-50/70 border border-emerald-200 rounded-2xl p-4 space-y-2.5">
       <div class="flex flex-wrap items-center justify-between gap-2">
         <div class="text-xs font-black text-emerald-900">📄 Unit Study PDFs (${(data.pdfs || []).length})</div>
-        ${isAdm ? `<button type="button" onclick="openUniversalPdfUpload('${unitKey}', '${escapeHtml(title).replace(/'/g, "\'")}')" class="btn-3d bg-emerald-600 text-white font-black text-[11px] px-3 py-1.5 rounded-xl">➕ Upload PDF (Admin)</button>` : ''}
+        ${isAdm ? `<button type="button" onclick="openUniversalPdfUpload('${escJsAttr(unitKey)}', '${escJsAttr(title)}')" class="btn-3d bg-emerald-600 text-white font-black text-[11px] px-3 py-1.5 rounded-xl">➕ Upload PDF (Admin)</button>` : ''}
       </div>
       <div class="grid sm:grid-cols-2 gap-2">${buildPdfCardsHtml(unitKey, data.pdfs || [])}</div>
     </div>
@@ -1671,6 +2226,7 @@ function renderPgDashboardCards() {
 }
 
 function openPgHub(paperKey) {
+  if (!requireLogin("Please Login first to access PG Entrance (CPET)!", () => openPgHub(paperKey))) return;
   activePaperKey = paperKey;
   const meta = PAPER_META[paperKey] || { title: "PG Entrance" };
   document.getElementById("pg-hub-title").textContent = meta.title;
@@ -1685,7 +2241,7 @@ function openPgHub(paperKey) {
     <div class="bg-emerald-50 border border-emerald-200 rounded-2xl p-4 text-xs space-y-2">
       <div class="flex items-center justify-between gap-2">
         <div class="font-black text-emerald-900">📄 Study PDFs (${(data.pdfs || []).length})</div>
-        ${currentUser && currentUser.isAdmin ? `<button type="button" onclick="openUniversalPdfUpload('${paperKey}', '${escapeHtml(meta.title).replace(/'/g, "\'")}')" class="btn-3d bg-emerald-600 text-white font-black text-[10px] px-2.5 py-1 rounded-lg">➕ Upload PDF</button>` : ''}
+        ${currentUser && currentUser.isAdmin ? `<button type="button" onclick="openUniversalPdfUpload('${escJsAttr(paperKey)}', '${escJsAttr(meta.title)}')" class="btn-3d bg-emerald-600 text-white font-black text-[10px] px-2.5 py-1 rounded-lg">➕ Upload PDF</button>` : ''}
       </div>
       <div class="grid gap-2">${buildPdfCardsHtml(paperKey, data.pdfs || [])}</div>
     </div>
@@ -1702,6 +2258,7 @@ function openPgHub(paperKey) {
 }
 
 function openBedHub() {
+  if (!requireLogin("Please Login first to access Odisha State B.Ed Entrance!", () => openBedHub())) return;
   activePaperKey = "bed_odisha";
   const units = PAPER_UNITS.bed_odisha || [];
   document.getElementById("bed-units-grid").innerHTML = units.map((u, idx) => `
@@ -1717,11 +2274,7 @@ function openBedHub() {
 
 // 12. PAYMENT MODAL, SCREENSHOT COMPRESSION & LIVE ADMIN ALERTS
 function openPaymentModal(planKey = "unit", paperKey = activePaperKey, unitIndex = activeUnitIndex) {
-  if (!currentUser) {
-    showToast("Please Login first to unlock plans!", "🔐");
-    openAuthModal("login");
-    return;
-  }
+  if (!requireLogin("Please Login first to unlock plans!", () => openPaymentModal(planKey, paperKey, unitIndex))) return;
   currentPayContext = { planKey, paperKey, unitIndex };
   document.getElementById("pay-form-body").classList.remove("hidden");
   document.getElementById("pay-success-box").classList.add("hidden");
@@ -2150,8 +2703,16 @@ function startAdminLivePolling() {
         }
       } catch {}
     }
+    adminPollTick++;
+    if (adminPollTick % 3 === 0 && isCloudReady && db && window._FB_SDK) {
+      await refreshAdminLoginLogs(false);
+    }
     checkAdminLivePayments();
-    if (activeViewId === "view-admin") renderAdminPayments();
+    if (activeViewId === "view-admin") {
+      renderAdminPayments();
+      const devPanel = document.getElementById("admin-panel-devices");
+      if (devPanel && !devPanel.classList.contains("hidden")) renderAdminLoginLogs();
+    }
   }, 4000);
 }
 
@@ -2178,7 +2739,7 @@ function openAdminDashboard(tab = "payments") {
 }
 
 function switchAdminTab(tab) {
-  ["payments", "users", "cloud", "extractor"].forEach(t => {
+  ["payments", "users", "cloud", "extractor", "devices"].forEach(t => {
     const panel = document.getElementById(`admin-panel-${t}`);
     const btn = document.getElementById(`admin-tab-${t}`);
     if (panel) panel.classList.toggle("hidden", t !== tab);
@@ -2189,7 +2750,7 @@ function switchAdminTab(tab) {
     }
   });
   if (tab === "payments") { renderAdminNotifs(); renderAdminPayments(); }
-  if (tab === "users") renderAdminUsers();
+  if (tab === "users") { renderAdminUsers(); refreshAdminUsersFromCloud().then(() => renderAdminUsers()); }
   if (tab === "cloud") {
     if (HOSTING_CONFIG.firebaseConfig) document.getElementById("admin-fb-config").value = JSON.stringify(HOSTING_CONFIG.firebaseConfig, null, 2);
     if (HOSTING_CONFIG.geminiApiKey) document.getElementById("admin-gemini-key").value = HOSTING_CONFIG.geminiApiKey;
@@ -2197,6 +2758,7 @@ function switchAdminTab(tab) {
     document.getElementById("admin-wa-input").value = HOSTING_CONFIG.whatsapp || "918456072626";
   }
   if (tab === "extractor") updateExtractorPaperOptions();
+  if (tab === "devices") { renderAdminLoginLogs(); refreshAdminLoginLogs(false); }
 }
 
 function openAdminForCourseManager(courseType, targetId) {
@@ -2270,7 +2832,7 @@ async function approvePaymentById(payId) {
   if (isCloudReady) {
     try {
       await window._FB_SDK.setDoc(cloudDocRef("payments", payId), p);
-      await window._FB_SDK.setDoc(cloudDocRef("users", email), userRec);
+      await window._FB_SDK.setDoc(cloudDocRef("users", email), userRec, { merge: true });
     } catch {}
   }
   renderAdminPayments();
@@ -2292,16 +2854,32 @@ async function rejectPaymentById(payId) {
 }
 
 function renderAdminUsers() {
-  const list = Object.values(allUsersMap);
-  document.getElementById("admin-users-list").innerHTML = list.length ? list.map(u => {
+  const listEl = document.getElementById("admin-users-list");
+  if (!listEl) return;
+  const emailStats = computeEmailDeviceStats();
+  const list = Object.values(allUsersMap).sort((a, b) => Number(b.lastLoginAt || b.createdAt || 0) - Number(a.lastLoginAt || a.createdAt || 0));
+  listEl.innerHTML = list.length ? list.map(u => {
+    const em = String(u.email || "").toLowerCase();
     const activePlans = Object.entries(u.unlocks || {}).filter(([, exp]) => Number(exp) > Date.now()).map(([k]) => k);
+    const st = emailStats[em] || { devices: {} };
+    const devCount = Object.keys(st.devices || {}).length;
+    const isMulti = devCount >= 2;
+    const lastDev = (u.lastDevice && u.lastDevice.deviceSummary) ? u.lastDevice.deviceSummary : (Object.values(st.devices)[0] ? Object.values(st.devices)[0].deviceSummary : "");
+    const lastSeen = u.lastLoginAt || st.lastLoginAt || 0;
     return `
-      <div class="bg-white border border-sky-200 rounded-2xl p-4 flex flex-wrap items-center justify-between gap-2 text-xs">
-        <div>
-          <div class="font-black text-slate-900">${escapeHtml(u.name || "Student")}</div>
-          <div class="text-slate-600">${escapeHtml(u.email)}</div>
+      <div class="bg-white border ${isMulti ? 'border-rose-300' : 'border-sky-200'} rounded-2xl p-4 flex flex-wrap items-center justify-between gap-2 text-xs">
+        <div class="space-y-0.5 min-w-0">
+          <div class="flex flex-wrap items-center gap-1.5">
+            <span class="font-black text-slate-900">${escapeHtml(u.name || "Student")}</span>
+            ${devCount > 0 ? `<span class="${isMulti ? 'bg-rose-600 text-white' : 'bg-sky-100 text-sky-900'} text-[9px] font-black px-2 py-0.5 rounded-full">${isMulti ? '⚠️ ' : '📱 '}${devCount} Device${devCount > 1 ? 's' : ''}</span>` : ""}
+          </div>
+          <div class="text-slate-600 break-all">${escapeHtml(u.email)}</div>
+          ${lastDev ? `<div class="text-[10px] text-slate-500 font-semibold">Last: ${escapeHtml(lastDev)}${lastSeen ? ' • ' + new Date(lastSeen).toLocaleString() : ''}</div>` : ""}
         </div>
-        <div class="font-bold text-emerald-700">${activePlans.length ? `🔓 ${activePlans.join(", ")}` : "Free User"}</div>
+        <div class="flex flex-col items-end gap-1 shrink-0">
+          <div class="font-bold text-emerald-700">${activePlans.length ? `🔓 ${escapeHtml(activePlans.join(", "))}` : "Free User"}</div>
+          ${devCount > 0 ? `<button type="button" onclick="switchAdminTab('devices'); filterLogsByEmail('${escJsAttr(em)}')" class="text-[10px] font-black text-indigo-700 hover:underline">View Device Logs &rarr;</button>` : ""}
+        </div>
       </div>
     `;
   }).join("") : '<div class="text-xs text-slate-500">No registered students yet.</div>';
@@ -2318,7 +2896,7 @@ async function adminManualUnlock() {
   allUsersMap[email] = userRec;
   persistLocalPaymentsAndNotifs();
   if (isCloudReady && db && window._FB_SDK) {
-    try { await window._FB_SDK.setDoc(cloudDocRef("users", email), userRec); } catch {}
+    try { await window._FB_SDK.setDoc(cloudDocRef("users", email), userRec, { merge: true }); } catch {}
   }
   renderAdminUsers();
   showToast(`Access granted to ${email}!`, "⚡");
@@ -2373,7 +2951,7 @@ async function uploadPaymentQrToCloud(input) {
 }
 
 function downloadFullCloudBackup() {
-  const payload = { exportedAt: new Date().toISOString(), users: allUsersMap, payments: allPaymentsList, notifs: allNotifsList, customQBank };
+  const payload = { exportedAt: new Date().toISOString(), users: allUsersMap, payments: allPaymentsList, notifs: allNotifsList, loginLogs: allLoginLogsList, customQBank };
   const blob = new Blob([JSON.stringify(payload, null, 2)], { type: "application/json" });
   const a = document.createElement("a");
   a.href = URL.createObjectURL(blob);
@@ -2613,6 +3191,7 @@ async function adminAddCoursePDF() {
 
 // 15. UNIVERSAL AI TUTOR DRAWER
 function toggleAIDrawer(open) {
+  if (open && !requireLogin("Please Login first to use RKS Universal AI Tutor!", () => toggleAIDrawer(true))) return;
   const d = document.getElementById("ai-drawer");
   if (!d) return;
   d.classList.toggle("hidden", !open);
@@ -2628,6 +3207,7 @@ function clearAIChat() {
 }
 
 function askCurrentQuestionAI() {
+  if (!requireLogin("Please Login first to use AI Explanations!")) return;
   const qObj = quizState.questions[quizState.currentIdx];
   if (!qObj) return;
   toggleAIDrawer(true);
@@ -2670,6 +3250,7 @@ function detectOdiaIntent(msg) {
 
 async function handleAISubmit(ev) {
   ev.preventDefault();
+  if (!requireLogin("Please Login first to ask Universal AI!")) return;
   const inp = document.getElementById("ai-input");
   const msg = (inp.value || "").trim();
   if (!msg) return;
@@ -2783,6 +3364,20 @@ async function refreshPaymentsFromCloud(showMsg = false) {
       }
     } catch {}
   }
+  if (currentUser && currentUser.isAdmin) {
+    await refreshAdminUsersFromCloud();
+    try {
+      if (isCloudReady && db && window._FB_SDK) {
+        const lSnap = await window._FB_SDK.getDocs(cloudColRef("login_logs"));
+        const fetchedLogs = [];
+        lSnap.forEach(d => fetchedLogs.push({ id: d.id, ...d.data() }));
+        if (fetchedLogs.length) {
+          allLoginLogsList = mergeLoginLogsLists(fetchedLogs, allLoginLogsList);
+          persistLoginLogsLocal();
+        }
+      }
+    } catch {}
+  }
   await loadCourseContentFromCloud();
   renderCurrentViewPdfs();
   checkAdminLivePayments();
@@ -2847,6 +3442,7 @@ async function initFirebaseCloud(customCfg = null) {
     if (badge) badge.textContent = "☁️ Connected";
     attachRealtimeCloudListeners();
     await loadHostingConfigFromCloud();
+    await syncCurrentUserFromCloud();
     await refreshPaymentsFromCloud(false);
   } catch (err) {
     console.error("Firebase init failed:", err);
@@ -2862,9 +3458,13 @@ window.addEventListener("rks-fb-ready", () => initFirebaseCloud());
 window.onload = function () {
   try { history.replaceState({ rksView: "view-dashboard", t: Date.now() }, "", window.location.href); } catch {}
   loadLocalPaymentsAndNotifs();
+  loadLoginLogsLocal();
   applyBrandMediaUI();
   initLivePaymentChannel();
   restoreSessionFromMemory();
+  if (!currentUser && window.location.hash && window.location.hash !== "#home") {
+    try { history.replaceState({ rksView: "view-dashboard" }, "", "#home"); } catch {}
+  }
   renderPgDashboardCards();
   updateExtractorPaperOptions();
   populateAdminPlus2Subjects();
@@ -2896,6 +3496,7 @@ function normalizePdfDownloadUrl(url) {
 
 let activePdfBlobUrl = null;
 function openPdfReader(url, title = "Study PDF") {
+  if (!requireLogin("Please Login first to read PDFs!", () => openPdfReader(url, title))) return;
   let viewUrl = normalizePdfViewUrl(url);
   let dlUrl = normalizePdfDownloadUrl(url);
   if (!viewUrl) { showToast("Invalid PDF link!", "⚠️"); return; }
@@ -3052,8 +3653,10 @@ function buildPdfCardsHtml(key, pdfs) {
           </div>
         </div>
         <div class="flex flex-wrap items-center gap-1.5">
-          <button type="button" onclick="openPdfReader('${safeUrl.replace(/'/g, "\\'")}', '${safeTitle.replace(/'/g, "\\'")}')" class="btn-3d flex-1 bg-indigo-600 hover:bg-indigo-700 text-white font-black text-[11px] px-3 py-1.5 rounded-xl">📖 Read PDF</button>
-          <a href="${dlUrl}" target="_blank" download class="btn-3d bg-emerald-500 hover:bg-emerald-600 text-slate-950 font-black text-[11px] px-3 py-1.5 rounded-xl">⬇️ Download</a>
+          ${currentUser
+            ? `<button type="button" onclick="openPdfReader('${escJsAttr(p.url || "")}', '${escJsAttr(p.title || "Study PDF")}')" class="btn-3d flex-1 bg-indigo-600 hover:bg-indigo-700 text-white font-black text-[11px] px-3 py-1.5 rounded-xl">📖 Read PDF</button>
+               <a href="${dlUrl}" target="_blank" download class="btn-3d bg-emerald-500 hover:bg-emerald-600 text-slate-950 font-black text-[11px] px-3 py-1.5 rounded-xl">⬇️ Download</a>`
+            : `<button type="button" onclick="requireLogin('Please Login first to read or download PDFs!')" class="btn-3d flex-1 bg-slate-800 text-white font-black text-[11px] px-3 py-1.5 rounded-xl">🔒 Login to View / Download</button>`}
           ${isAdm ? `<button type="button" onclick="deleteCoursePdf('${key}', '${pid}')" class="bg-rose-100 hover:bg-rose-200 text-rose-800 font-black text-[11px] px-2.5 py-1.5 rounded-xl" title="Delete PDF">🗑️</button>` : ""}
         </div>
       </div>

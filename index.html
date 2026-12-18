@@ -54,7 +54,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Noto+Sans+Oriya:wght@400;600;700;800&display=swap" rel="stylesheet" />
 
   <!-- External Design Stylesheet -->
-  <link rel="stylesheet" href="style.css?v=7" />
+  <link rel="stylesheet" href="style.css?v=9" />
 
   <!-- Firebase v11 Modular SDK -->
   <script type="module">
@@ -513,10 +513,7 @@
           <div id="quiz-header-meta" class="text-xs font-extrabold text-sky-700 uppercase">Paper 1 &bull; Unit 1 &bull; Set 1</div>
           <h2 id="quiz-header-title" class="text-base sm:text-lg font-black text-slate-900">Practice Set 1</h2>
         </div>
-        <div class="flex flex-wrap items-center gap-2">
-          <div class="bg-slate-900 text-amber-300 font-mono font-black text-sm px-3.5 py-1.5 rounded-xl shadow">⏱️ <span id="quiz-timer">10:00</span></div>
-          <button onclick="submitQuiz(false)" class="btn-3d bg-emerald-600 hover:bg-emerald-700 text-white font-black text-xs px-4 py-2 rounded-xl">✅ Submit Test</button>
-        </div>
+        <div class="bg-slate-900 text-amber-300 font-mono font-black text-sm px-3.5 py-1.5 rounded-xl shadow">⏱️ <span id="quiz-timer">10:00</span></div>
       </div>
       <div class="grid lg:grid-cols-12 gap-5">
         <div class="lg:col-span-8 glass-water rounded-3xl p-5 sm:p-7 space-y-5">
@@ -530,11 +527,13 @@
           </div>
           <h3 id="quiz-q-text" class="text-base sm:text-lg font-extrabold text-slate-900 leading-relaxed"></h3>
           <div id="quiz-options" class="space-y-2.5"></div>
-          <div class="flex items-center justify-between pt-3 border-t border-sky-200/70">
-            <button onclick="prevQuizQ()" class="btn-3d bg-white border border-sky-200 text-slate-800 font-bold text-xs sm:text-sm px-4 py-2.5 rounded-xl">&larr; Previous</button>
-            <button onclick="askCurrentQuestionAI()" class="btn-3d bg-indigo-50 border border-indigo-200 text-indigo-700 font-extrabold text-xs px-3.5 py-2.5 rounded-xl">🤖 Explain with AI</button>
-            <button onclick="nextQuizQ()" class="btn-3d bg-sky-600 text-white font-bold text-xs sm:text-sm px-5 py-2.5 rounded-xl">Next &rarr;</button>
+          <div class="flex flex-wrap items-center justify-between gap-2 pt-3 border-t border-slate-200">
+            <button id="quiz-prev-btn" type="button" onclick="prevQuizQ()" class="btn-3d bg-white border border-slate-200 text-slate-800 font-bold text-xs sm:text-sm px-4 py-2.5 rounded-xl">&larr; Previous</button>
+            <button type="button" onclick="askCurrentQuestionAI()" class="btn-3d bg-indigo-50 border border-indigo-200 text-indigo-700 font-extrabold text-xs px-3.5 py-2.5 rounded-xl">🤖 Explain with AI</button>
+            <button id="quiz-next-btn" type="button" onclick="nextQuizQ()" class="btn-3d bg-sky-600 text-white font-bold text-xs sm:text-sm px-5 py-2.5 rounded-xl">Next &rarr;</button>
+            <button id="quiz-submit-btn" type="button" onclick="submitQuiz(false)" class="hidden btn-3d bg-emerald-600 hover:bg-emerald-700 text-white font-black text-xs sm:text-sm px-5 py-2.5 rounded-xl">✅ Submit Test</button>
           </div>
+          <div id="quiz-progress-note" class="text-[11px] font-bold text-slate-500 text-center"></div>
         </div>
         <div class="lg:col-span-4 glass-water rounded-3xl p-5 space-y-4">
           <h4 class="text-sm font-black text-slate-900">🧭 Question Palette</h4>
@@ -583,6 +582,7 @@
         <button id="admin-tab-users" onclick="switchAdminTab('users')" class="bg-white border border-sky-200 text-slate-700 font-bold text-xs sm:text-sm px-4 py-2.5 rounded-xl">2. 👥 Users &amp; Pre-Unlock</button>
         <button id="admin-tab-cloud" onclick="switchAdminTab('cloud')" class="bg-white border border-sky-200 text-slate-700 font-bold text-xs sm:text-sm px-4 py-2.5 rounded-xl">3. ☁️ Cloud &amp; AI Setup</button>
         <button id="admin-tab-extractor" onclick="switchAdminTab('extractor')" class="bg-white border border-sky-200 text-slate-700 font-bold text-xs sm:text-sm px-4 py-2.5 rounded-xl">4. 📄 JSON Bank, Clear &amp; PDFs</button>
+        <button id="admin-tab-devices" onclick="switchAdminTab('devices')" class="bg-white border border-sky-200 text-slate-700 font-bold text-xs sm:text-sm px-4 py-2.5 rounded-xl">5. 📱 Login &amp; Device Logs</button>
       </div>
 
       <!-- Tab 1: Payments -->
@@ -836,6 +836,42 @@
           </div>
         </div>
       </div>
+
+      <!-- Tab 5: Login & Device Logs -->
+      <div id="admin-panel-devices" class="hidden space-y-5">
+        <div class="glass-water rounded-3xl p-5 space-y-4">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <div>
+              <h3 class="text-base sm:text-lg font-black text-slate-900">📱 Student Login &amp; Device Tracker</h3>
+              <p class="text-[11px] text-slate-600 font-medium">Dekhein kaun sa email kis device, OS aur browser par login hua hai.</p>
+            </div>
+            <div class="flex flex-wrap gap-2">
+              <button type="button" onclick="refreshAdminLoginLogs(true)" class="btn-3d bg-sky-500 text-slate-950 font-black text-xs px-3.5 py-2 rounded-xl">🔄 Refresh Logs</button>
+              <button type="button" onclick="exportLoginLogsCsv()" class="btn-3d bg-emerald-500 text-slate-950 font-black text-xs px-3.5 py-2 rounded-xl">⬇️ Export CSV</button>
+            </div>
+          </div>
+          <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 text-center">
+            <div class="bg-sky-50 border border-sky-200 rounded-2xl p-3"><div class="text-[10px] font-black text-sky-700 uppercase">Students</div><div id="dev-stat-students" class="text-xl font-black text-slate-900">0</div></div>
+            <div class="bg-indigo-50 border border-indigo-200 rounded-2xl p-3"><div class="text-[10px] font-black text-indigo-700 uppercase">Total Logins</div><div id="dev-stat-logins" class="text-xl font-black text-slate-900">0</div></div>
+            <div class="bg-emerald-50 border border-emerald-200 rounded-2xl p-3"><div class="text-[10px] font-black text-emerald-700 uppercase">Today Logins</div><div id="dev-stat-today" class="text-xl font-black text-slate-900">0</div></div>
+            <div class="bg-rose-50 border border-rose-200 rounded-2xl p-3"><div class="text-[10px] font-black text-rose-700 uppercase">Multi-Device</div><div id="dev-stat-multi" class="text-xl font-black text-rose-700">0</div></div>
+          </div>
+          <div id="admin-multidevice-alerts" class="hidden space-y-2"></div>
+          <div class="flex flex-col sm:flex-row sm:items-center gap-2">
+            <input id="admin-login-search" type="text" oninput="onLoginLogSearchInput(this.value)" placeholder="Search email, name, device, OS, browser, Device ID..." class="flex-1 px-3.5 py-2 rounded-xl border border-slate-300 bg-white text-xs" />
+            <div class="flex flex-wrap gap-1.5">
+              <button type="button" id="dev-filter-all" onclick="setLoginLogFilter('all')" class="dev-filter-pill active">All</button>
+              <button type="button" id="dev-filter-today" onclick="setLoginLogFilter('today')" class="dev-filter-pill">Today</button>
+              <button type="button" id="dev-filter-multi" onclick="setLoginLogFilter('multi')" class="dev-filter-pill">Multi-Device</button>
+              <button type="button" id="dev-filter-signup" onclick="setLoginLogFilter('signup')" class="dev-filter-pill">Signups</button>
+              <button type="button" id="dev-filter-mobile" onclick="setLoginLogFilter('mobile')" class="dev-filter-pill">Mobile</button>
+              <button type="button" id="dev-filter-desktop" onclick="setLoginLogFilter('desktop')" class="dev-filter-pill">PC/Laptop</button>
+            </div>
+          </div>
+          <div id="admin-login-logs-list" class="space-y-2.5 max-h-[520px] overflow-y-auto"></div>
+          <div class="text-[10px] text-slate-500">Note: Browser privacy ke kaaran exact IMEI/serial websites ko nahi milta — Device Type, Model (available hone par), OS, Browser, Screen Size aur unique Browser Device ID track hota hai.</div>
+        </div>
+      </div>
     </section>
   </main>
 
@@ -914,6 +950,9 @@
       <div class="grid grid-cols-2 bg-sky-50 p-1 rounded-2xl border border-sky-100">
         <button id="auth-tab-login" onclick="switchAuthMode('login')" class="bg-sky-600 text-white font-black text-xs py-2.5 rounded-xl">Login</button>
         <button id="auth-tab-register" onclick="switchAuthMode('register')" class="text-slate-700 font-bold text-xs py-2.5 rounded-xl">Create Account</button>
+      </div>
+      <div class="bg-sky-50 border border-sky-200 text-sky-900 text-[11px] font-bold px-3.5 py-2 rounded-xl">
+        🔒 Sabhi FREE aur Paid courses, Set 1, Notes, PDFs &amp; Universal AI ke liye Login zaroori hai.
       </div>
       <div id="auth-error-box" class="hidden bg-rose-50 border border-rose-200 text-rose-700 text-xs font-bold px-3.5 py-2.5 rounded-xl"></div>
       <div id="auth-info-box" class="hidden bg-sky-50 border border-sky-200 text-sky-900 text-xs font-semibold px-3.5 py-2.5 rounded-xl space-y-2"></div>
@@ -1046,6 +1085,6 @@
   </div>
 
   <!-- External Application Logic -->
-  <script src="app.js?v=8"></script>
+  <script src="app.js?v=10"></script>
 </body>
 </html>

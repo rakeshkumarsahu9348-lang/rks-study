@@ -162,3 +162,133 @@ main > section:not(.hidden) {
   .float-letter { animation: none; }
   main > section:not(.hidden) { animation: none; }
 }
+
+/* ==================== CLEAN QUIZ OPTION STYLES (NO UNSELECTED BLUE LINE / FOCUS RING) ==================== */
+#quiz-options {
+  outline: none;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.quiz-opt-btn {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  text-align: left;
+  padding: 0.9rem 1rem;
+  border-radius: 1rem;
+  background: #FFFFFF;
+  border: 2px solid #E2E8F0;
+  color: #1E293B;
+  appearance: none;
+  -webkit-appearance: none;
+  outline: 0 !important;
+  outline-offset: 0 !important;
+  box-shadow: none !important;
+  -webkit-tap-highlight-color: transparent;
+  user-select: none;
+  -webkit-user-select: none;
+  transition: background-color 0.14s ease, border-color 0.14s ease, color 0.14s ease;
+}
+
+.quiz-opt-btn:focus,
+.quiz-opt-btn:focus-visible,
+.quiz-opt-btn:active,
+#quiz-options button:focus,
+#quiz-options button:focus-visible,
+#quiz-options button:active {
+  outline: 0 !important;
+  outline-offset: 0 !important;
+  box-shadow: none !important;
+  transform: none !important;
+}
+
+#quiz-options button:not(.is-selected),
+#quiz-options button:not(.is-selected):focus,
+#quiz-options button:not(.is-selected):focus-visible,
+#quiz-options button:not(.is-selected):active {
+  border-color: #E2E8F0 !important;
+  background: #FFFFFF !important;
+  color: #1E293B !important;
+  box-shadow: none !important;
+}
+
+/* Only apply gentle neutral hover on real mouse/desktop devices (never stick on mobile touch) */
+@media (hover: hover) and (pointer: fine) {
+  .quiz-opt-btn:not(.is-selected):hover {
+    border-color: #CBD5E1 !important;
+    background: #F8FAFC !important;
+  }
+}
+
+.quiz-opt-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 1.65rem;
+  height: 1.65rem;
+  border-radius: 0.55rem;
+  background: #F1F5F9;
+  color: #334155;
+  font-weight: 800;
+  font-size: 0.75rem;
+  flex-shrink: 0;
+}
+
+.quiz-opt-btn.is-selected {
+  border-color: #4F46E5 !important;
+  background: #EEF2FF !important;
+  color: #1E1B4B !important;
+  box-shadow: 0 2px 10px -2px rgba(79, 70, 229, 0.22) !important;
+}
+
+.quiz-opt-btn.is-selected .quiz-opt-badge {
+  background: #4F46E5;
+  color: #FFFFFF;
+}
+
+.quiz-opt-check {
+  display: none;
+  margin-left: auto;
+  flex-shrink: 0;
+  width: 1.35rem;
+  height: 1.35rem;
+  border-radius: 999px;
+  background: #4F46E5;
+  color: #FFFFFF;
+  font-size: 0.7rem;
+  font-weight: 900;
+  align-items: center;
+  justify-content: center;
+}
+
+.quiz-opt-btn.is-selected .quiz-opt-check {
+  display: inline-flex;
+}
+
+/* Clean quiz palette & nav button focus */
+#quiz-palette button:focus,
+#quiz-palette button:focus-visible,
+#quiz-prev-btn:focus,
+#quiz-next-btn:focus,
+#quiz-submit-btn:focus {
+  outline: none !important;
+}
+
+/* Admin login filter pills */
+.dev-filter-pill {
+  background: #FFFFFF;
+  border: 1px solid #CBD5E1;
+  color: #334155;
+  font-weight: 700;
+  font-size: 0.7rem;
+  padding: 0.38rem 0.75rem;
+  border-radius: 999px;
+  transition: all 0.15s ease;
+}
+.dev-filter-pill.active {
+  background: #4F46E5;
+  border-color: #4F46E5;
+  color: #FFFFFF;
+  box-shadow: 0 2px 8px rgba(79, 70, 229, 0.3);
+}
